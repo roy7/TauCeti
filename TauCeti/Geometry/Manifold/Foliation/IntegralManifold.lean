@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.Foliation.Leaf
 
 import Mathlib.Geometry.Manifold.Instances.Icc
 import TauCeti.Geometry.Manifold.Foliation.Horizontal
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Leaves of a foliation as maximal integral manifolds

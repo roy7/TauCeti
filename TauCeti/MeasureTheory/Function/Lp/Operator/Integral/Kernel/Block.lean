@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.CompletelyBounded
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.HilbertSchmidt
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.HilbertSchmidt
 public import TauCeti.MeasureTheory.Function.Lp.PiLp
 import TauCeti.MeasureTheory.Measure.Prod
+public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Unitary
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Kernels of block operators on `L²(μ ⊗ count)`

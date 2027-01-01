@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.NovikovModule.InjectiveGrading
-public import TauCeti.RingTheory.NovikovModule.DiscretePeriod
+import TauCeti.RingTheory.NovikovModule.InjectiveGrading
+import TauCeti.RingTheory.NovikovModule.DiscretePeriod
 public import TauCeti.Geometry.Symplectic.Floer.PeriodGroup
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.RingTheory.NovikovModule.Grading
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Data.Nat.Totient
+import Mathlib.GroupTheory.SpecificGroups.Cyclic.Basic
 
 /-!
 # Cochain degrees of supported Floer products

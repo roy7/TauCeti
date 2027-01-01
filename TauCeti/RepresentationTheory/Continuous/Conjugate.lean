@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Conjugation
-public import TauCeti.RepresentationTheory.Continuous.MatrixCoefficient.Basic
+import TauCeti.RepresentationTheory.Continuous.MatrixCoefficient.Basic
 public import TauCeti.RepresentationTheory.Continuous.LinHom
+import TauCeti.Analysis.InnerProductSpace.Isometry
 
 /-!
 # The conjugate of a continuous representation

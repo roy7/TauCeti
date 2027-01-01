@@ -9,6 +9,13 @@ public import Mathlib.RingTheory.Artinian.Module
 public import TauCeti.RingTheory.MatlisDuality.Basic
 
 import TauCeti.RingTheory.Artinian.Module
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Embedding Artinian modules into finite powers of the dual regular module

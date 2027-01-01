@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.PiecewisePath
-public import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+public import Mathlib.Geometry.Manifold.VectorBundle.Basic
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Piecewise smooth sections along an interval

@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.GorensteinProjective.Hypersurface
-public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Resolution
-public import TauCeti.RingTheory.RegularLocalRing.AuslanderBuchsbaum.Hypersurface
+import TauCeti.Algebra.Homology.GorensteinProjective.Hypersurface
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Resolution
+import TauCeti.RingTheory.RegularLocalRing.AuslanderBuchsbaum.Hypersurface
+import TauCeti.RingTheory.CohenMacaulay.Hypersurface
+public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Basic
+public import TauCeti.CommutativeAlgebra.MatrixFactorization.BaseChange.Basic
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import TauCeti.RingTheory.CohenMacaulay.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
+import Mathlib.RingTheory.Ideal.Quotient.Noetherian
 
 /-!
 # Maximal Cohen–Macaulay modules and matrix factorizations over a local hypersurface

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Grading.Unblocked.Transpose
+import TauCeti.KnotTheory.Grid.Grading.Unblocked.Transpose
 public import TauCeti.KnotTheory.Grid.Homology.Bigraded.Collapsed
 public import TauCeti.KnotTheory.Grid.Homology.Bigraded.Relation
+public import TauCeti.KnotTheory.Grid.Differential.Transpose
 
 /-!
 # The diagonal reflection on unblocked grid homology

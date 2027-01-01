@@ -7,15 +7,18 @@ module
 
 public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 public import Mathlib.RingTheory.TensorProduct.Nontrivial
-public import TauCeti.AlgebraicGeometry.Pullback.SpecMap
+import TauCeti.AlgebraicGeometry.Pullback.SpecMap
 public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
-public import TauCeti.FieldTheory.AlgebraicClosure
-public import TauCeti.FieldTheory.FunctionField.ConstantField
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.TensorProduct
-public import TauCeti.RingTheory.TensorProduct.IsDomain
-public import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.FieldTheory.AlgebraicClosure
+import TauCeti.FieldTheory.FunctionField.ConstantField
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.TensorProduct
+import TauCeti.RingTheory.TensorProduct.IsDomain
+import TauCeti.RingTheory.TensorProduct.Reduced
 import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
 import TauCeti.FieldTheory.Separable.Regular
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
 
 /-!
 # The function field of a geometrically integral scheme

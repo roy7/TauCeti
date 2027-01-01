@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.JordanSplitting
+import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.JordanSplitting
+public import TauCeti.NumberTheory.IntegralLattice.Dyadic.DensityExponent.JordanSplitting
+public import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.Basic
+public import TauCeti.NumberTheory.Padics.BilinearForm.Classification.Invariants
 
 /-!
 # Compartments of `2`-adic symbols

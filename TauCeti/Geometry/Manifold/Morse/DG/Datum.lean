@@ -11,6 +11,14 @@ public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region.Datum
 import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap.Independence
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Components
 import TauCeti.Geometry.Manifold.Morse.DG.CriticalLevel.Representing
+public import TauCeti.Geometry.Manifold.Morse.DG.Cell.Evaluation
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BaseChange
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+public import TauCeti.Topology.PathSpace.Moore.From.Map
+public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Map
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # DG Morse data of closed manifolds

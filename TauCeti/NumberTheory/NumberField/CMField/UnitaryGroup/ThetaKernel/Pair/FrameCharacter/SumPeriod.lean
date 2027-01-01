@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.
 import TauCeti.LinearAlgebra.Matrix.Block.Congruence
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar.Unimodular
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Periods over a summand against the characters of its complementary frame

@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Geometry.Manifold.Lorentzian.Null.Hypersurface
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.InducedForm
-public import TauCeti.LinearAlgebra.BilinearMap.QuotKer
+import TauCeti.LinearAlgebra.BilinearMap.QuotKer
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # The screen space of a null hypersurface

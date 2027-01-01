@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal
+import TauCeti.Geometry.Manifold.FiberBundle.Principal
+public import TauCeti.Topology.FiberBundle.Principal.Basic
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
 
 /-!
 # Lifting a principal bundle along a homomorphism of structure groups

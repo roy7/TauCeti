@@ -15,6 +15,7 @@ import TauCeti.Topology.Homeomorph.SetCongr
 import TauCeti.Topology.Instances.AddCircle.UnitAddTorus
 import TauCeti.Topology.Maps.IsOpenMap
 import Mathlib.Tactic.FinCases
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The regions of the straight lens space diagram

@@ -11,6 +11,7 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Topology
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pulling back group-level moment maps along equivariant maps

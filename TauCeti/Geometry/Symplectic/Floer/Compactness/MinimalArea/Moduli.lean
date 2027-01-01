@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.MinimalArea
+import TauCeti.Geometry.Symplectic.Floer.Compactness.MinimalArea
 public import TauCeti.Geometry.Symplectic.Manifold.Sphere.Moduli
 import Mathlib.Topology.Compactness.CountablyCompact
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Euclidean
 import TauCeti.Topology.Compactification.OnePoint.SecondCountable
+import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compactness of the moduli spaces of pseudoholomorphic spheres of minimal area

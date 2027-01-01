@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.LeftTranslation
+import TauCeti.MeasureTheory.Function.Lp.LeftTranslation
 public import TauCeti.MeasureTheory.Function.Lp.RightTranslation
 public import TauCeti.MeasureTheory.Group.OpenSubgroup.Basic
+import TauCeti.MeasureTheory.Group.ModularCharacter
+public import TauCeti.MeasureTheory.Group.Measure
+public import TauCeti.MeasureTheory.Group.Arithmetic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Subgroup equivariance of `Lᵖ` restriction and extension by zero

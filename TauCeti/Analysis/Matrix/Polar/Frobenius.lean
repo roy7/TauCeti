@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Cartan.Basic
-public import TauCeti.Analysis.Matrix.Exponential.Frobenius
+import TauCeti.Analysis.Matrix.Cartan.Basic
+import TauCeti.Analysis.Matrix.Exponential.Frobenius
 import TauCeti.Analysis.Matrix.GramFactorization.Uniqueness
+import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic
+import TauCeti.Analysis.Matrix.Frobenius
+public import Mathlib.Analysis.Matrix.Order
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Frobenius displacement of the polar unitary factor

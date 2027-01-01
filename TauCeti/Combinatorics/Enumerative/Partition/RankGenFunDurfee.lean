@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Inverse
-public import TauCeti.Algebra.Ring.QPochhammer.Basic
+import TauCeti.Algebra.Ring.QPochhammer.Basic
 public import TauCeti.Combinatorics.Enumerative.Partition.RankCrank
 public import TauCeti.Combinatorics.Enumerative.Partition.BoundedGenFun
 import TauCeti.Combinatorics.Enumerative.Partition.DurfeeGenFun

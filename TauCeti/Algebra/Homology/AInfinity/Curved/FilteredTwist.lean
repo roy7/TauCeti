@@ -13,6 +13,8 @@ public import TauCeti.Topology.Algebra.Nonarchimedean.EnergyFiltration
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Order.Filter.AtTopBot.Archimedean
 import Mathlib.Order.Filter.AtTopBot.Field
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.OddSquare
+import TauCeti.Algebra.BigOperators.NatAntidiagonal
 
 /-!
 # Deforming a filtered curved `A∞` algebra by an element of positive energy

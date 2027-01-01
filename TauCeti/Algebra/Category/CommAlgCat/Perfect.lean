@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.Adjunction.Reflective
 public import Mathlib.FieldTheory.Perfect
 public import TauCeti.Algebra.Category.CommAlgCat.Away.Basic
 public import TauCeti.Algebra.Category.CommAlgCat.Quotient
-public import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
+import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
 public import TauCeti.RingTheory.Ideal.Maps
 public import TauCeti.RingTheory.Ideal.Quotient.Defs
 public import TauCeti.RingTheory.Perfect.Colimit
@@ -21,6 +21,7 @@ import TauCeti.RingTheory.Ideal.Quotient.Operations
 import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.Perfect.IsPRadical.Basic
 import TauCeti.RingTheory.Perfect.Localization
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Perfect algebras of characteristic `p`

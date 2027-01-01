@@ -11,6 +11,7 @@ public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 
 import TauCeti.RingTheory.NoetherNormalization
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite flat parameter spaces over fields

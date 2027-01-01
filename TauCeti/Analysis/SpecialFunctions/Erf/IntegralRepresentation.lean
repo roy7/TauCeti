@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Erf.Complex
-public import TauCeti.Analysis.SpecialFunctions.Gaussian.RepeatedIntegral
+import TauCeti.Analysis.SpecialFunctions.Gaussian.RepeatedIntegral
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex

@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Polynomial.Roots
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Data.Set.Card.Arithmetic
-public import TauCeti.Algebra.Polynomial.Card.BoundedCoeff
+import TauCeti.Algebra.Polynomial.Card.BoundedCoeff
 
 /-!
 # Counting the roots of all polynomials of bounded degree and bounded coefficients

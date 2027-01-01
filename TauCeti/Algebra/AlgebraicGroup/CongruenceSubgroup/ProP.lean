@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Topology
+import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Topology
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
 import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.Topology.Algebra.Ring.Compact
+public import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Basic
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 
 /-!
 # The first congruence subgroup is pro-`p`

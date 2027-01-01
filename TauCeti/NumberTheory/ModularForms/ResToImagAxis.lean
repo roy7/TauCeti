@@ -12,6 +12,7 @@ public import TauCeti.Analysis.Complex.UpperHalfPlane.ResToImagAxis
 public import TauCeti.NumberTheory.ModularForms.SlashActionRat
 import Mathlib.NumberTheory.ModularForms.NormTrace
 import Mathlib.NumberTheory.ModularForms.QExpansion
+public import Mathlib.NumberTheory.ModularForms.Basic
 
 /-!
 # The slash action on the imaginary axis

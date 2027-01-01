@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Sym.Sym2
-public import TauCeti.Data.Sym.Sym2
+import TauCeti.Data.Sym.Sym2
 public import TauCeti.Dynamics.HardSphere.Configurations
 import TauCeti.Data.Fin.Basic
 

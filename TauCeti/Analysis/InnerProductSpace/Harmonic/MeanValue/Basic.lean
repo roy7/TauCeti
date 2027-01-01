@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.Ball
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Ball
 public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 public import Mathlib.MeasureTheory.Integral.Average
 import TauCeti.Analysis.Calculus.ContDiff.Translation
@@ -18,6 +18,9 @@ import TauCeti.MeasureTheory.Group.Integral
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Analysis.Normed.MulAction
+public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The mean-value property and the sub-mean-value inequality

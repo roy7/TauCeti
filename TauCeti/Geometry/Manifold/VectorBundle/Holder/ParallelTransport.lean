@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Parallel.Estimate
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Parallel.Estimate
 public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Holder.Atlas
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.FiberNorm
@@ -13,7 +13,9 @@ import TauCeti.Analysis.Holder.OpenSet.Zero
 import TauCeti.Analysis.SpecialFunctions.Pow.Scaling
 import TauCeti.Geometry.Manifold.Riemannian.ShortCurve
 import TauCeti.Topology.MetricSpace.Holder.BoundedIncrement
-import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Parallel.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 
 /-!
 # Hölder sections and parallel transport

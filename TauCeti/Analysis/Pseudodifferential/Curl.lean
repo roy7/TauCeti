@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.CurlSymbol
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
+import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Analysis.Pseudodifferential.Quantization
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Elliptic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The curl in dimension three as a classical symbol

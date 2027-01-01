@@ -10,6 +10,9 @@ public import TauCeti.Analysis.Semigroups.Group.Generator
 public import TauCeti.Analysis.Semigroups.Generator.ComplexLinear
 public import Mathlib.Algebra.Star.NonUnitalSubalgebra
 public import Mathlib.Analysis.Calculus.Deriv.Star
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.Deriv.Mul
 
 /-!
 # Generators of C⋆-algebra actions

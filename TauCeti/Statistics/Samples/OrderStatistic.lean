@@ -6,9 +6,13 @@ Authors: Codex
 module
 
 public import TauCeti.Statistics.Experiments.Density
-public import TauCeti.Probability.Distributions.OrderStatistic.Basic
+import TauCeti.Probability.Distributions.OrderStatistic.Basic
 import TauCeti.Probability.Distributions.OrderStatistic.Joint
 import TauCeti.Probability.Distributions.Beta.Basic
+public import TauCeti.Data.Fin.Tuple.OrderStatistic
+import TauCeti.MeasureTheory.MeasurableSpace.StrictMono
+import TauCeti.MeasureTheory.Measure.WithDensity
+public import Mathlib.Probability.CDF
 
 /-!
 # Densities of order statistics

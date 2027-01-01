@@ -14,6 +14,7 @@ import TauCeti.Analysis.Convolution.Pairing
 import TauCeti.Analysis.Distribution.TestFunction.Lp
 import TauCeti.Analysis.Sobolev.WeakDeriv.Symmetry
 import TauCeti.MeasureTheory.Function.Lp.Duality
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 
 /-!
 # Curl-free fields in `Lᵖ`

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Polynomial.SymmetricPower.ProjectiveLine
-public import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Topology.Algebra.Projectivization
 public import TauCeti.Topology.Sym.Basic
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Topology.Algebra.Polynomial.Basic
+public import Mathlib.Topology.Algebra.Projectivization
 
 /-!
 # The symmetric power of the Riemann sphere is complex projective space

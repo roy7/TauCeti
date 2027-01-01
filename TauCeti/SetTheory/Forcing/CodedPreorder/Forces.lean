@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Finite.Sum
-public import TauCeti.SetTheory.Forcing.CodedPreorder.Atomic
+import TauCeti.SetTheory.Forcing.CodedPreorder.Atomic
 public import TauCeti.SetTheory.Forcing.PName.Forces
+public import TauCeti.SetTheory.Forcing.CodedPreorder.Name
+import TauCeti.SetTheory.Forcing.CodedPreorder.Definable
+public import TauCeti.SetTheory.Forcing.CodedPreorder.RegularCompletion
+import TauCeti.ModelTheory.Definability.Basic
 
 /-!
 # Forcing over the ground names is definable over the ground

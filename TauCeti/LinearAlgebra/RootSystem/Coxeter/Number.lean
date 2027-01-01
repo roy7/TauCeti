@@ -7,12 +7,15 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Classical
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Eigen
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.NumberOfRoots
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.NumberOfRoots
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Exponents
 import TauCeti.RingTheory.Polynomial.Vieta
 import TauCeti.RingTheory.RootsOfUnity.Complex.Exp
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Every
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classification
+public import TauCeti.LinearAlgebra.RootSystem.NumberOfRoots
 
 /-!
 # The Coxeter number, exponents, root counts, and coprime-exponent Galois conjugacy

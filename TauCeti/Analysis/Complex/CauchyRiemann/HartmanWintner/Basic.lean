@@ -16,6 +16,7 @@ import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Complex.CauchyRiemann.Similarity
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.MeasureTheory.Function.RankOne
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Hartman–Wintner expansion at a zero

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.MaslovIndex
+import TauCeti.LowDimTopology.Heegaard.MaslovIndex
 public import TauCeti.LowDimTopology.Heegaard.RegionBoundary
 import Mathlib.Data.Fintype.EquivFin
 

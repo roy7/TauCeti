@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Signature
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.OpensModelSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Nondegenerate metrics on an open subset of a normed space

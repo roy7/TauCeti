@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.CharacterSum
+import TauCeti.InformationTheory.Coding.CharacterSum
 public import TauCeti.InformationTheory.Coding.Weight.Enumerator
-public import TauCeti.InformationTheory.Hamming
-public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.InformationTheory.Hamming
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+public import TauCeti.InformationTheory.Coding.EuclideanDual
+public import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
 
 /-!
 # The MacWilliams identity

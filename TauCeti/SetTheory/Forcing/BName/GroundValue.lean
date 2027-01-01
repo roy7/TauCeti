@@ -8,8 +8,9 @@ module
 public import Mathlib.SetTheory.Cardinal.Regular
 public import TauCeti.SetTheory.Forcing.BName.Check
 public import TauCeti.SetTheory.Forcing.ChainCondition
-public import TauCeti.SetTheory.Forcing.RegularCompletion.Antichain
-public import TauCeti.SetTheory.ZFC.PSet
+import TauCeti.SetTheory.Forcing.RegularCompletion.Antichain
+import TauCeti.SetTheory.ZFC.PSet
+public import TauCeti.SetTheory.Forcing.RegularCompletion
 
 /-!
 # Names for members of a ground set and their possible values

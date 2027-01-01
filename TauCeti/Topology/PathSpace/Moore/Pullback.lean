@@ -10,7 +10,7 @@ public import TauCeti.Topology.PathSpace.Moore.From
 public import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
 public import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.Basic
 public import Mathlib.Analysis.Convex.PathConnected
-public import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
+import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
 public import TauCeti.Topology.Homotopy.HurewiczFibration.Basic
 import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
 

@@ -7,14 +7,16 @@ module
 
 public import Mathlib.Algebra.Module.ZMod
 public import Mathlib.Topology.Instances.ZMod
-public import TauCeti.GroupTheory.GroupAction.FixedPoints
-public import TauCeti.RepresentationTheory.Continuous.Restriction
-public import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.RepresentationTheory.Continuous.Restriction
+import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.InnerConjugation
+import TauCeti.RepresentationTheory.Homological.ContCohomology.InnerConjugation
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Restriction
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Torsion
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Torsion
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The trivial F₂ coefficient representation

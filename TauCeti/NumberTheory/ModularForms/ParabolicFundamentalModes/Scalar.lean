@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ParabolicFundamentalModes.Jordan
+import TauCeti.NumberTheory.ModularForms.ParabolicFundamentalModes.Jordan
 public import TauCeti.Analysis.SpecialFunctions.Integrals.RpowPrimitive
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import TauCeti.Analysis.Matrix.Exponential.Diagonal
+public import TauCeti.NumberTheory.ModularForms.ParabolicFundamentalModes.Core
 
 /-!
 # Scalar parabolic modes and nilpotent power primitives

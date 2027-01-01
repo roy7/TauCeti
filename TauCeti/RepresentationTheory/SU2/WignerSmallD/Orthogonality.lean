@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.Euler.Haar
+import TauCeti.RepresentationTheory.SU2.Euler.Haar
 public import TauCeti.RepresentationTheory.SU2.WignerSmallD.Basic
+import TauCeti.RepresentationTheory.SU2.MatrixElement.Orthogonality
 
 /-!
 # Orthogonality of Wigner's small `d` functions

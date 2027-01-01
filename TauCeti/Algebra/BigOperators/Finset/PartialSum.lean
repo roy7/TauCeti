@@ -17,6 +17,7 @@ import Mathlib.Tactic.Abel
 import TauCeti.Data.Finset.Basic
 import TauCeti.Data.Finset.Sort
 import TauCeti.Data.Fintype.Sort
+public import Mathlib.Data.Finset.Sort
 
 /-!
 # Finite partial sums

@@ -11,6 +11,8 @@ import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.BilinearForm
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable.Simple
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
 import TauCeti.RingTheory.SimpleModule.Pairing
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The contravariant form on `V(λ)`

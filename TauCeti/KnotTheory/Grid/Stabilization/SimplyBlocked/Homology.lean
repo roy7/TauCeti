@@ -10,6 +10,7 @@ public import TauCeti.KnotTheory.Grid.Stabilization.SimplyBlocked.Basic
 public import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Basic
 
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Stabilization invariance of simply blocked grid homology

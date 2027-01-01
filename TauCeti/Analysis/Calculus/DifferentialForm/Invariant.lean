@@ -7,8 +7,9 @@ module
 
 public import Mathlib.RepresentationTheory.Continuous.Basic
 public import Mathlib.RepresentationTheory.Invariants
-public import TauCeti.Analysis.Calculus.DifferentialForm.Poincare
+import TauCeti.Analysis.Calculus.DifferentialForm.Poincare
 import TauCeti.RepresentationTheory.Invariants
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
 
 /-!
 # The Poincaré lemma for differential forms invariant under a linear action

@@ -6,10 +6,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
-public import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Curve.Speed
+import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Curve.Speed
 import TauCeti.Analysis.Calculus.ParametricFDeriv
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Acceleration
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Squared speed in a varying Riemannian metric

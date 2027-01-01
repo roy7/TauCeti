@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.Combinatorics.Network.Decomposition
+import TauCeti.Combinatorics.Network.Decomposition
 public import TauCeti.Combinatorics.Network.SetFlow
 import TauCeti.Combinatorics.Network.Path.Trimming
 import Mathlib.Tactic.Linarith

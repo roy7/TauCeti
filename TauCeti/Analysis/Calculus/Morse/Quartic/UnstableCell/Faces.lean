@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Calculus.Morse.Quartic.UnstableCell
 public import TauCeti.Data.SignType.Specializes
-public import TauCeti.Topology.Compactification.SeparationMatrix.Stratum
+import TauCeti.Topology.Compactification.SeparationMatrix.Stratum
 import TauCeti.Data.SignType.Basic
 
 /-!

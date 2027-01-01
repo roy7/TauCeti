@@ -10,6 +10,7 @@ public import TauCeti.Dynamics.Flow.ExitTime
 import TauCeti.AlgebraicTopology.AlexanderSpanier.Continuity
 import TauCeti.AlgebraicTopology.AlexanderSpanier.Homotopy
 import TauCeti.Dynamics.Flow.OmegaLimit
+import TauCeti.Dynamics.Flow.Basic
 
 /-!
 # The injectivity lemma of Conley and Zehnder

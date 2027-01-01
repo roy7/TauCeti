@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Complex.Circle.ContinuousMonoidHom
+import TauCeti.Analysis.SpecialFunctions.Complex.Circle.ContinuousMonoidHom
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
+import TauCeti.Geometry.Lie.Exponential.Classification
+import TauCeti.Geometry.Lie.Exponential.Trotter
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cocharacters and the period lattice

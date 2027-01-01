@@ -13,7 +13,7 @@ public import TauCeti.Topology.Algebra.Module.Matrix
 public import TauCeti.Analysis.HeisenbergModel.Fock.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.KDominant
-public import TauCeti.LinearAlgebra.Matrix.PrincipalMinorProd
+import TauCeti.LinearAlgebra.Matrix.PrincipalMinorProd
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Inverse
 import TauCeti.Analysis.Matrix.L2OpNorm

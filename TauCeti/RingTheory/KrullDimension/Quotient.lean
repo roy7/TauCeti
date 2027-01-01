@@ -20,6 +20,7 @@ import TauCeti.RingTheory.Ideal.MinimalPrime.Finite
 import TauCeti.RingTheory.KrullDimension.Basic
 import TauCeti.Order.KrullDimension
 import TauCeti.Topology.KrullDimension.ClosedCover
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Krull dimension and heights under quotients

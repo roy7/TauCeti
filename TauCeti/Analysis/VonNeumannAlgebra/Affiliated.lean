@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.VonNeumannAlgebra.Unitary
+import TauCeti.Analysis.VonNeumannAlgebra.Unitary
 public import TauCeti.Analysis.VonNeumannAlgebra.Lattice
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Conj
+import TauCeti.Topology.Algebra.Module.LinearPMap.Conj
+public import TauCeti.LinearAlgebra.LinearPMap.Conj
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Intertwining
+public import Mathlib.Topology.Algebra.Module.LinearPMap
 
 /-!
 # Partial operators affiliated with a von Neumann algebra

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Positive.SquareRoot
+import TauCeti.Analysis.InnerProductSpace.Positive.SquareRoot
 public import TauCeti.LinearAlgebra.Charpoly.EigenvalueModuli
 import TauCeti.Analysis.InnerProductSpace.EigenvalueInequalities.GelfandNaimark
 import TauCeti.Analysis.InnerProductSpace.EigenvalueInequalities.PositiveProduct.Basic
@@ -13,6 +13,8 @@ import TauCeti.Analysis.InnerProductSpace.Positive.EigenvalueModuli
 import TauCeti.Analysis.InnerProductSpace.SingularValues
 import TauCeti.Analysis.InnerProductSpace.Spectrum
 import TauCeti.LinearAlgebra.Charpoly.Comp
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # A lower bound for the eigenvalues of a product of positive operators

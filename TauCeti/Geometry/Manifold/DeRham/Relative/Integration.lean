@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Basic
 import TauCeti.Algebra.Homology.Embedding.Extend
 import TauCeti.Algebra.Homology.ModuleCat.LinearYoneda
 import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Relative integration over smooth chains

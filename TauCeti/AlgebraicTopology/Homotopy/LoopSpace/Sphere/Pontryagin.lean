@@ -7,11 +7,16 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Wang
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Sphere.Basic
-public import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
-public import TauCeti.AlgebraicTopology.Singular.Pontryagin.Cubical
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Sphere.Basic
-import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
+import TauCeti.AlgebraicTopology.Singular.Pontryagin.Cubical
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Sphere.Basic
+public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 import TauCeti.Geometry.Sphere.LinearIsometry
+public import TauCeti.AlgebraicTopology.Singular.Pontryagin.Basic
+public import TauCeti.Topology.Category.TopCat.MonObj
+import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
+import TauCeti.Topology.Homotopy.Cube.Radius
+import Mathlib.Analysis.Normed.Module.Connected
 
 /-!
 # Multiplication by the boundary loops of the top cell on the homology of `Ω Sⁿ⁺¹`

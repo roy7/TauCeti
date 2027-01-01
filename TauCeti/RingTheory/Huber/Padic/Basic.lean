@@ -8,8 +8,9 @@ module
 public import Mathlib.NumberTheory.Padics.ProperSpace
 public import Mathlib.Topology.Algebra.Ring.Compact
 public import TauCeti.RingTheory.AdicRing.Basic
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 import TauCeti.Topology.Algebra.Ring.Compact
+import TauCeti.RingTheory.Huber.Adic
 
 /-!
 # The p-adic integers are an adic ring, a Huber ring, and not a Tate ring

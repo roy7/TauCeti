@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Algebra.Ring.IsFormallyReal
 public import Mathlib.RingTheory.Localization.FractionRing
-public import TauCeti.FieldTheory.RatFunc.Laurent.Regular
+import TauCeti.FieldTheory.RatFunc.Laurent.Regular
 import Mathlib.Algebra.Ring.Semireal.Basic
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.Algebra.Ring.IsFormallyReal
 import TauCeti.RingTheory.Valuation.ValuationSubring
 import TauCeti.RingTheory.Valuation.ValuationSubring.ResidueFieldMap
+public import Mathlib.RingTheory.Valuation.ValuationSubring
 
 /-!
 # The valuation at infinity on a fraction field of integral Laurent polynomials

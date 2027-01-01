@@ -8,6 +8,10 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Cauchy.Basic
 
 import Mathlib.RingTheory.MvPolynomial.Tower
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The internal coproduct of the symmetric functions

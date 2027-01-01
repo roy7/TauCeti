@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.RingTheory.Huber.RingOfDefinition
 public import TauCeti.RingTheory.WittVector.IntervalRing.Basic
+import TauCeti.RingTheory.Huber.Completion.Basic
+import TauCeti.RingTheory.Huber.Normed
 
 /-!
 # The window subring of `𝕎 O[1/(p [ϖ])]` and the interval norm

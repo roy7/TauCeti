@@ -16,6 +16,7 @@ import TauCeti.Analysis.SpecialFunctions.OrdinaryHypergeometric
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex.CauchyKernel
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Elementary
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Gauss
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The incomplete beta function as a vertical-line integral

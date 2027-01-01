@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.ContMDiff.Basic
 public import TauCeti.Geometry.Manifold.Corners.CornerBall
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Corner charts in which a map is `C¹`

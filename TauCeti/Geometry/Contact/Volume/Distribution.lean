@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Distribution
-public import TauCeti.Geometry.Contact.Volume
+import TauCeti.Geometry.Contact.Volume
+import TauCeti.Geometry.Contact.Levi
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The volume criterion for contact structures

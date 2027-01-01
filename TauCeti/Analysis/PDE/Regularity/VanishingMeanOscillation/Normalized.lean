@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.SmallMeanOscillation.Normalized
-public import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.Basic
+import TauCeti.Analysis.PDE.Regularity.SmallMeanOscillation.Normalized
+import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.Basic
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The VMO `W^{1,p}` estimates for coefficients of small mean oscillation, normalized by `λ`

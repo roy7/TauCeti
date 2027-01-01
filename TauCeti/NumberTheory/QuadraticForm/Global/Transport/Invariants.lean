@@ -8,10 +8,13 @@ module
 public import TauCeti.Algebra.Module.Equiv.Basic
 public import TauCeti.NumberTheory.QuadraticForm.Global.FormInvariants
 public import TauCeti.NumberTheory.QuadraticForm.Global.LocalRealization
-public import TauCeti.NumberTheory.QuadraticForm.Global.Transport.Predicates
+import TauCeti.NumberTheory.QuadraticForm.Global.Transport.Predicates
 import TauCeti.LinearAlgebra.Basis.Semilinear
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Hasse
 import TauCeti.NumberTheory.QuadraticForm.Global.Transport.Basic
+public import TauCeti.NumberTheory.NumberField.InfinitePlace.Transport
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Transport
+import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 
 /-!
 # Transporting systems of local invariants along field isomorphisms

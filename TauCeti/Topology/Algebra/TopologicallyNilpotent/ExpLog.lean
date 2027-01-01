@@ -11,11 +11,12 @@ public import Mathlib.RingTheory.Derivation.Basic
 public import Mathlib.RingTheory.PowerSeries.Log
 public import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
 public import TauCeti.RingTheory.Ideal.PrincipalUnitGroup
-public import TauCeti.RingTheory.MvPowerSeries.Substitution
-public import TauCeti.RingTheory.PowerSeries.Evaluation
-public import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
-public import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
+import TauCeti.RingTheory.MvPowerSeries.Substitution
+import TauCeti.RingTheory.PowerSeries.Evaluation
+import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
+import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 /-!
 # Exponential and logarithm of topologically nilpotent elements

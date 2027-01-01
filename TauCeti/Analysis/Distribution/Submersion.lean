@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Analysis.Distribution.ChangeOfVariables
 public import TauCeti.Analysis.Distribution.TestFunction.FiberIntegral
-public import TauCeti.Topology.Sets.Opens.Prod
+import TauCeti.Topology.Sets.Opens.Prod
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+public import TauCeti.Analysis.Distribution.TensorProduct
 
 /-!
 # Pullback of distributions along submersions

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Polynomial.Basis
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Polynomial.Basis
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Form
-public import TauCeti.RingTheory.Polynomial.Binomial.Basis
-public import TauCeti.RingTheory.DividedPowers.Basis
+import TauCeti.RingTheory.Polynomial.Binomial.Basis
+import TauCeti.RingTheory.DividedPowers.Basis
 public import Mathlib.LinearAlgebra.Basis.Submodule
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 
 /-!
 # Mixed binomial and divided-power PBW bases

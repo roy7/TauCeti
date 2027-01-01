@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Order.GeneralizedLimit
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Diagonal
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Modulus
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Diagonal
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Modulus
 public import TauCeti.Analysis.OperatorIdeal.Family.Logarithmic
-public import TauCeti.Analysis.SpecificLimits.LogarithmicTauberian
+import TauCeti.Analysis.SpecificLimits.LogarithmicTauberian
 import Mathlib.NumberTheory.Harmonic.Bounds
+import TauCeti.Analysis.SpecialFunctions.Log.NatCastAdd
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Isometry
+public import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
+public import TauCeti.Analysis.InnerProductSpace.Modulus
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Adjoint
 
 /-!
 # Dixmier traces

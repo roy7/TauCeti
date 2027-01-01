@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.DoubleDual
+import TauCeti.Geometry.Manifold.VectorBundle.DoubleDual
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+public import TauCeti.Topology.VectorBundle.DoubleDual
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
 
 /-!
 # Sections of the double dual of a finite-rank bundle

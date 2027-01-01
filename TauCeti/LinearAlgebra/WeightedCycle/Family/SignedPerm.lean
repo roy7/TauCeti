@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Perm.Cycle.Coeff
-public import TauCeti.LinearAlgebra.WeightedCycle.Family.BaseChange
+import TauCeti.LinearAlgebra.WeightedCycle.Family.BaseChange
+public import TauCeti.LinearAlgebra.FixedSubmodule.BaseChange
+import TauCeti.GroupTheory.Perm.Cycle.Enumeration
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The integral fixed basis of a signed permutation of a basis

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Sites.PreservesLimits
 public import Mathlib.CategoryTheory.Sites.RegularEpi
-public import TauCeti.CategoryTheory.Sites.Canonical
+import TauCeti.CategoryTheory.Sites.Canonical
 public import TauCeti.CategoryTheory.Sites.QuotientSheaf
 
 /-!

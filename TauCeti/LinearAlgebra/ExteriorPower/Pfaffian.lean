@@ -7,11 +7,15 @@ module
 
 public import Mathlib.RingTheory.TensorProduct.Finite
 public import TauCeti.LinearAlgebra.ExteriorPower.AlternatingMatrix
-public import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
-public import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
-public import TauCeti.LinearAlgebra.Matrix.Pfaffian.Determinant
+import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import TauCeti.LinearAlgebra.Matrix.Pfaffian.Determinant
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.LinearAlgebra.Matrix.Pfaffian.DividedPower
+import TauCeti.LinearAlgebra.Matrix.Pfaffian.Congruence
+public import TauCeti.LinearAlgebra.Matrix.Pfaffian.Basic
+public import Mathlib.LinearAlgebra.ExteriorPower.WedgePairing
+public import TauCeti.LinearAlgebra.ExteriorPower.Basis
 
 /-!
 # Pfaffian of an exterior two-form

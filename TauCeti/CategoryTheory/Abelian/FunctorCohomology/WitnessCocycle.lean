@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 public import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.FunctorCategory
 public import Mathlib.CategoryTheory.Monoidal.Types.Basic
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 public import TauCeti.CategoryTheory.Subfunctor.Basic
 public import TauCeti.CategoryTheory.Limits.FunctorCategory.Shapes.FiberPower
@@ -21,6 +21,10 @@ import Mathlib.CategoryTheory.Limits.Shapes.Kernels
 import TauCeti.Algebra.Category.Grp.Preadditive
 import Mathlib.CategoryTheory.Limits.Types.Pullbacks
 import TauCeti.AlgebraicTopology.ExtraDegeneracy
+public import TauCeti.Algebra.Category.Grp.Adjunctions
+public import Mathlib.CategoryTheory.Abelian.FunctorCategory
+public import Mathlib.Algebra.Category.Grp.Abelian
+import Mathlib.CategoryTheory.Abelian.Exact
 
 /-!
 # Witnessed chains and cocycle classes in functor cohomology

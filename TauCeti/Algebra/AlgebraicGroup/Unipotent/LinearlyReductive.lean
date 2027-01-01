@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Embedding
-public import TauCeti.Algebra.Coalgebra.Subcoalgebra.RegularSubcomodule
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Embedding
+import TauCeti.Algebra.Coalgebra.Subcoalgebra.RegularSubcomodule
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
 import TauCeti.Algebra.Coalgebra.Basic
 import TauCeti.Algebra.Coalgebra.Subcoalgebra.Finite
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # A linearly reductive unipotent affine group is trivial

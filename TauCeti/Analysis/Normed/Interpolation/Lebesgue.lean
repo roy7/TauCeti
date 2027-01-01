@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.CompatibleCouple
-public import TauCeti.Analysis.Normed.Interpolation.CompatibleCouple.Restrict
+import TauCeti.Analysis.Normed.Interpolation.CompatibleCouple
+import TauCeti.Analysis.Normed.Interpolation.CompatibleCouple.Restrict
 public import TauCeti.Analysis.Normed.Interpolation.KFunctional
 public import TauCeti.Analysis.Normed.Interpolation.Regular
 public import TauCeti.MeasureTheory.Function.Lp.L1AddLinfty
 import TauCeti.Analysis.Normed.Interpolation.RealMethod.Contraction
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.SimpleFunc.Dense
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
 
 /-!
 # The Lebesgue couple `(L^{p₀}, L^{p₁})`

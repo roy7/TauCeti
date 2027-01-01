@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Comass
+import TauCeti.Analysis.InnerProductSpace.Comass
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
-public import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
+import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
 import TauCeti.Analysis.Normed.Module.Alternating.Bilinear
 import TauCeti.Geometry.Symplectic.MixedWedge
+import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+public import TauCeti.Analysis.Normed.Module.Alternating.Dual
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Mass of the Kähler bivector

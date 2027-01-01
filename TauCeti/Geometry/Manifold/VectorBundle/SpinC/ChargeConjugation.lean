@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.ChargeConjugation
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Gauge
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Gauge
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.SpinC
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Gauge
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.LogDeriv
 
 /-!
 # Charge conjugation of `Spinᶜ` connections

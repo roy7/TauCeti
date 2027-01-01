@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.GeneralizedGamma.Transforms
+import TauCeti.Probability.Distributions.GeneralizedGamma.Transforms
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Moments.IntegrableExpMul
+import TauCeti.Probability.Distributions.GeneralizedGamma.Moments
+public import TauCeti.Probability.Distributions.GeneralizedGamma.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Observables of random variables with generalized gamma laws

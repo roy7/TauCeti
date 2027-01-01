@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.ClosedUpperHalfPlane
-public import TauCeti.Analysis.Complex.RealDeriv
+import TauCeti.Analysis.Complex.RealDeriv
 public import Mathlib.Analysis.Complex.CauchyIntegral
 
 /-!

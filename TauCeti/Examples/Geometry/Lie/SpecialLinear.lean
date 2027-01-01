@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Exponential.Diagonal
+import TauCeti.Analysis.Matrix.Exponential.Diagonal
 public import TauCeti.Geometry.Manifold.Instances.SpecialLinearGroup
-public import TauCeti.Geometry.Lie.ContinuousFunctor
-public import TauCeti.Geometry.Lie.Exponential.Matrix.Compatibility
+import TauCeti.Geometry.Lie.ContinuousFunctor
+import TauCeti.Geometry.Lie.Exponential.Matrix.Compatibility
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
+public import TauCeti.Geometry.Lie.Exponential.Basic
+public import TauCeti.Geometry.Lie.Interior
 
 /-!
 # A non-exponential element of the real special linear group

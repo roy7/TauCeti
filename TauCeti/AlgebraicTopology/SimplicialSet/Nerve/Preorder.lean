@@ -7,9 +7,10 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.Nerve
 public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
+import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
 import Mathlib.CategoryTheory.Limits.Types.Pullbacks
 import Mathlib.CategoryTheory.Limits.Types.Pushouts
+public import Mathlib.AlgebraicTopology.SimplicialSet.StdSimplex
 
 /-!
 # Maps to the nerve of a preorder

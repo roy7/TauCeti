@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CategoryTheory.FullSubcategory
-public import TauCeti.Topology.CategoryTheory.Functor.EssentialEquivalence
+import TauCeti.Topology.CategoryTheory.FullSubcategory
+import TauCeti.Topology.CategoryTheory.Functor.EssentialEquivalence
 public import TauCeti.Topology.CategoryTheory.InducedCategory
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Properness along topological essential equivalences

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Complex.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ChernConnection.Curvature
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ChernConnection.Frame
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ChernConnection.Curvature
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ChernConnection.Frame
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.CauchyRiemann
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trivial
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ChernConnection.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Chern connection of a Hermitian holomorphic vector bundle

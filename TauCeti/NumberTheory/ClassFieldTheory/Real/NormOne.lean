@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.Norm.Cyclic
+import TauCeti.FieldTheory.GaloisCohomology.Norm.Cyclic
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Real
+public import TauCeti.FieldTheory.GaloisCohomology.Norm.One
 
 /-!
 # Odd cohomology of the real norm-one torus

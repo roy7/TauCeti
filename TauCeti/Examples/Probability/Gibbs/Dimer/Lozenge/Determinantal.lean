@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.Tiling.Lozenge.SineWeights
 public import TauCeti.Examples.Combinatorics.Tiling.Lozenge.CharacteristicFunction
 import TauCeti.Examples.Combinatorics.Tiling.Lozenge.KernelAngles
 import TauCeti.Examples.Combinatorics.Tiling.Lozenge.SineWeights
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks for the determinantal Gibbs measure of liquid weights

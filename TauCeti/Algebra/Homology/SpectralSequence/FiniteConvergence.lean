@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Basic
-public import TauCeti.CategoryTheory.Filtration.Finite
-public import TauCeti.CategoryTheory.Abelian.SerreClass.Noetherian
+import TauCeti.CategoryTheory.Filtration.Finite
+import TauCeti.CategoryTheory.Abelian.SerreClass.Noetherian
 import TauCeti.CategoryTheory.Filtration.Concentrated
+public import Mathlib.CategoryTheory.Abelian.SerreClass.Basic
+public import Mathlib.CategoryTheory.Subobject.NoetherianObject
 
 /-!
 # Weak convergence with finite abutment filtrations

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 public import TauCeti.AlgebraicGeometry.LineBundle.Pullback.Dual
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Adjunction
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Pullback

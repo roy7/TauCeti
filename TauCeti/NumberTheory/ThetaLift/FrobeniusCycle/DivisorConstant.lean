@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Basic
 
 import Mathlib.Data.Nat.Log
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The divisor constant of a Frobenius cycle

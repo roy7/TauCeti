@@ -8,12 +8,12 @@ module
 public import Mathlib.Algebra.Ring.Invertible
 public import Mathlib.LinearAlgebra.ExteriorPower.Pairing
 public import Mathlib.LinearAlgebra.TensorPower.Basic
-public import TauCeti.LinearAlgebra.ExteriorPower.Basic
-public import TauCeti.LinearAlgebra.PiTensorProduct.TwoStrand
-public import TauCeti.LinearAlgebra.SymmetricPower.Basis
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.PiTensorProduct.TwoStrand
+import TauCeti.LinearAlgebra.SymmetricPower.Basis
 public import TauCeti.LinearAlgebra.TensorPower.Symmetric.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Symmetric
-public import TauCeti.LinearAlgebra.Trace.Exact
+import TauCeti.LinearAlgebra.Trace.Exact
 
 import Mathlib.LinearAlgebra.PiTensorProduct.Basis
 import Mathlib.Tactic.FinCases
@@ -21,6 +21,8 @@ import TauCeti.Data.Fin.Basic
 import TauCeti.LinearAlgebra.PiTensorProduct.Trace
 import TauCeti.LinearAlgebra.TensorPower.Symmetric.Comparison
 import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.LinearAlgebra.Trace.Square
+public import TauCeti.LinearAlgebra.SymmetricPower.Basic
 
 /-!
 # Decomposing a tensor square

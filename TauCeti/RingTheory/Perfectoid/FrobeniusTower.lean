@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.Ring.FilteredColimits
-public import TauCeti.RingTheory.Perfectoid.Away
+import TauCeti.RingTheory.Perfectoid.Away
 public import TauCeti.RingTheory.Perfectoid.Integral.Basic
 import TauCeti.Algebra.Category.Ring.FilteredColimits
 import TauCeti.RingTheory.Ideal.Quotient.Frobenius.Colimit
 import TauCeti.RingTheory.Perfectoid.Integral.Completion
+public import TauCeti.RingTheory.Huber.LocalizationTopology.Away
+public import TauCeti.RingTheory.Perfectoid.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Completed Frobenius-controlled towers are perfectoid

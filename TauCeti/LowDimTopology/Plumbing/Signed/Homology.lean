@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import TauCeti.Algebra.Homology.SquareZero
 public import TauCeti.LowDimTopology.Plumbing.Signed.Differential
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Lattice homology over `R[U]`

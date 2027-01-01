@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Matrix.Basis
-public import TauCeti.Data.Finsupp.Pointwise
-public import TauCeti.RingTheory.Idempotented.Center
+import TauCeti.Data.Finsupp.Pointwise
+import TauCeti.RingTheory.Idempotented.Center
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Checks for bimodule endomorphisms acting on nondegenerate modules

@@ -11,6 +11,8 @@ import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.RingTheory.Huber.Normed
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
 import TauCeti.Topology.Homeomorph.SetCongr
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Holed discs in the closed unit disc

@@ -8,11 +8,13 @@ module
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.Algebra.Homology.HomologySequenceLemmas
 public import Mathlib.Algebra.Homology.TotalComplexSymmetry
-public import TauCeti.Algebra.Homology.Embedding.StupidTrunc
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
-public import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
-public import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.Algebra.Homology.Embedding.StupidTrunc
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+import TauCeti.CategoryTheory.Limits.Shapes.Products
 import TauCeti.Algebra.Homology.TotalComplex.Basic
+public import Mathlib.Algebra.Homology.Embedding.StupidTrunc
+public import Mathlib.Algebra.Homology.HomotopyCategory.Shift
 
 /-!
 # The acyclic assembly lemma for finite antidiagonals

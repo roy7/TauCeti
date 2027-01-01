@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Basic
 public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Section
 import TauCeti.Geometry.Manifold.MFDeriv.Localized
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
 
 /-!
 # The principal symbol of a formal adjoint

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.FormalAdjoint
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Fredholm
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.FormalAdjoint
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Fredholm
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Pairing
 import TauCeti.Analysis.Fredholm.Compatibility
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
@@ -16,6 +16,10 @@ import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Rellich
 import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Complex
 import TauCeti.Geometry.Manifold.Measure.PositiveDensity
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Smooth
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Analysis.InnerProductSpace.Complex.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Solvability of elliptic equations between vector bundles on a compact manifold

@@ -9,6 +9,10 @@ public import TauCeti.NumberTheory.Padics.Distribution.Amice.Basis
 public import TauCeti.NumberTheory.Padics.Distribution.Comul
 import TauCeti.Data.Finset.NatAntidiagonal
 import TauCeti.Data.Nat.Factorial.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Comultiplication on Amice's basis vectors

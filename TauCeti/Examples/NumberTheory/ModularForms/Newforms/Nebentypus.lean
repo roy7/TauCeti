@@ -11,6 +11,10 @@ import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Genus
 import TauCeti.Examples.Analysis.Complex.ModularForms.CongruenceSubgroups.Dimension
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Index
 import TauCeti.NumberTheory.ModularForms.SturmBound
+import TauCeti.NumberTheory.ModularForms.Newforms.DirectSum
+import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Dimension
+import TauCeti.NumberTheory.ModularForms.Newforms.Nebentypus
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 
 /-!
 # Checks for the old and new parts of `S₂(N, 1)` at levels `11`, `22`, `27` and `37`

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Polar.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.RadialLength
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Polar.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.RadialLength
 import TauCeti.Topology.Order.Interval.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The escape estimate for normal neighbourhoods

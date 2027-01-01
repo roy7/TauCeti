@@ -11,6 +11,50 @@ public import TauCeti.CategoryTheory.Preadditive.SingleObj
 public import TauCeti.RingTheory.Idempotents.Corner.Basic
 public import TauCeti.RingTheory.Morita.ModCat
 public import TauCeti.RingTheory.TwoSidedIdeal.Span
+public import Mathlib.RingTheory.TwoSidedIdeal.Operations
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+public import Mathlib.Data.Matrix.Basic
+import TauCeti.RingTheory.Idempotents.Corner.Opposite
+import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Cover
+import TauCeti.CategoryTheory.Idempotents.Corner
+import TauCeti.CategoryTheory.Preadditive.ModCat.Morita
+import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.Assoc
+import TauCeti.CategoryTheory.Idempotents.AdditiveFunctor
+import TauCeti.CategoryTheory.Idempotents.Opposite
+import TauCeti.RingTheory.Morita.Corner.Basic
+import TauCeti.CategoryTheory.Preadditive.ModCat.Presentable
+import TauCeti.CategoryTheory.Preadditive.Mat.Karoubi
+import TauCeti.CategoryTheory.Preadditive.Projective.FiniteProducts
+import TauCeti.CategoryTheory.Idempotents.Karoubi
+import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Adjunction
+import TauCeti.CategoryTheory.Limits.Shapes.Coend.EssentiallySmall
+import TauCeti.CategoryTheory.Retract.Basic
+import TauCeti.RingTheory.TwoSidedIdeal.Full
+import TauCeti.CategoryTheory.Linear.Biproduct
+import TauCeti.CategoryTheory.Preadditive.IdentityDecomposition
+import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
+import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.CategoryTheory.Functor.OfSequence
+import TauCeti.CategoryTheory.Functor.LocallySmall
+import TauCeti.CategoryTheory.Linear.LinearFunctor
+import TauCeti.CategoryTheory.Preadditive.Mono
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.CategoryTheory.Functor.RingEquivEnd
+import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
+import TauCeti.LinearAlgebra.PerfectPairing.Basis
+import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.RingTheory.Idempotents.Primitive.Basic
+import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Tests: matrix and corner Morita equivalences from modules over preadditive categories

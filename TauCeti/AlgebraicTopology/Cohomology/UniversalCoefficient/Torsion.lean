@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The torsion of singular cohomology

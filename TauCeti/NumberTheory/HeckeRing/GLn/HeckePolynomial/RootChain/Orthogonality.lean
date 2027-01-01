@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.RootChain
-public import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.RootChain.Basic
+import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.RootChain.Basic
 
 import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+public import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.Basic
+public import Mathlib.Analysis.Complex.Order
 
 /-!
 # Root-chain orthogonality for `GL n` Hecke polynomials

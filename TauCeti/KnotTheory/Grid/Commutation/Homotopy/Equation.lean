@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Unpaired
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Unpaired
 public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Mixed.Side
 import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Pentagon.Partner
 import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The homotopy equation of a grid commutation

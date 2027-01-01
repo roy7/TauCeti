@@ -8,6 +8,19 @@ module
 public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Basic
 import TauCeti.GroupTheory.FreeGroup.Centralizer
 import TauCeti.Algebra.Group.Subgroup.Centralizer
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup
+import Mathlib.Tactic.Group
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import TauCeti.GroupTheory.PushoutI.Reduced
+import TauCeti.GroupTheory.HNNExtension.Basic
+import TauCeti.GroupTheory.FreeGroup.ProperPower.Basic
+import TauCeti.GroupTheory.ProperPower
+import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Basic
+import TauCeti.Algebra.Group.Hom.Defs
 
 /-!
 # Partial exponentiation by the indeterminate

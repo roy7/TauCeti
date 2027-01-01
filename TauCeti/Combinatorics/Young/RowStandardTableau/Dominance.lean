@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.RowStandardTableau.Basic
+import TauCeti.Combinatorics.Young.RowStandardTableau.Basic
 public import TauCeti.Combinatorics.Young.StandardTableau.Content
 public import TauCeti.Combinatorics.Young.StandardTableau.Order
 import Mathlib.Order.SuccPred.Fin
 import Mathlib.Order.SuccPred.LinearLocallyFinite
 import Mathlib.Order.SuccPred.Nat
 import TauCeti.Combinatorics.Young.Dominance
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # The dominance order on tableaux

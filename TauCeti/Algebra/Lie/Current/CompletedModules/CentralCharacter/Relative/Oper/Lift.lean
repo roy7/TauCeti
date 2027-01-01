@@ -8,7 +8,13 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Isomonodromy
 public import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.OperFamily
 public import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.Relative.Oper.Fiber
-public import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.Relative.SpecialLinear
+import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.Relative.SpecialLinear
+public import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.Relative.ArtinianLift
+public import TauCeti.Algebra.Lie.Current.AdjointLift.BaseChange.SpecialLinear
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Lifts of the critical categories of opers over Artinian coefficients

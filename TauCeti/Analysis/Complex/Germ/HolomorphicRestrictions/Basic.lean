@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.HolomorphicFunctions.Germ
-public import TauCeti.Analysis.Complex.RealDeriv
-public import TauCeti.Topology.ContinuousMap.Polynomial
+import TauCeti.Analysis.Complex.RealDeriv
+import TauCeti.Topology.ContinuousMap.Polynomial
 public import Mathlib.Analysis.Calculus.Deriv.Polynomial
 public import Mathlib.Topology.Perfect
 import Mathlib.Analysis.Analytic.IsolatedZeros
+public import Mathlib.Topology.ContinuousMap.Polynomial
 
 /-!
 # Restrictions to a set of functions holomorphic near it

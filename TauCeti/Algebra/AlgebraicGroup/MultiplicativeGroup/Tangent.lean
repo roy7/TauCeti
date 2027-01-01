@@ -7,12 +7,18 @@ module
 
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Points
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.DerivationMap
+import TauCeti.Algebra.AlgebraicGroup.Tangent.DerivationMap
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Naturality
-public import TauCeti.Algebra.DualNumber.Basic
-public import TauCeti.Algebra.Polynomial.Laurent.Basic
+import TauCeti.Algebra.DualNumber.Basic
+import TauCeti.Algebra.Polynomial.Laurent.Basic
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Map
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The tangent Lie algebra of the multiplicative group

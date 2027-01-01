@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ProjectiveCover.Basic
-public import TauCeti.CategoryTheory.Abelian.Projective.Cover
+import TauCeti.CategoryTheory.Abelian.Projective.Cover
 public import TauCeti.CategoryTheory.Preadditive.LeftPerfect
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Semiperfect
+import TauCeti.CategoryTheory.Preadditive.ModCat.Semiperfect
 
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 import Mathlib.Algebra.Module.ULift
@@ -21,6 +21,16 @@ import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.Projective
 import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.TNilpotent
 import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
 import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.Nakayama
+public import TauCeti.CategoryTheory.Projective.Cover
+import TauCeti.CategoryTheory.Subobject.Limits
+import TauCeti.CategoryTheory.Preadditive.ModCat.Grothendieck
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Projective covers over left perfect categories

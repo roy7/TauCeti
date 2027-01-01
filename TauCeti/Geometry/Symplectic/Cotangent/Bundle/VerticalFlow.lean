@@ -10,6 +10,10 @@ public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
 import TauCeti.Geometry.Manifold.FiberBundle.Basic
 import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Geometry.Manifold.VectorBundle.Submersion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hamiltonian flows of functions on the base of a cotangent bundle

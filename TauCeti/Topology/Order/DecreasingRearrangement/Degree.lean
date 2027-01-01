@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Finsupp.Weight
+import TauCeti.Data.Finsupp.Weight
 public import TauCeti.Data.Nat.Choose.MonomialDegree
 public import TauCeti.Topology.Order.DecreasingRearrangement.Basic
+public import Mathlib.Data.Finsupp.Weight
 
 /-!
 # Decreasing rearrangement by total degree

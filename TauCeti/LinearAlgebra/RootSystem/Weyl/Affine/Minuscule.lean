@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
 import TauCeti.LinearAlgebra.RootSystem.Base.CorootBasis
 import TauCeti.LinearAlgebra.RootSystem.Chamber
 import TauCeti.LinearAlgebra.RootSystem.CoweightLattice.Basis
 import TauCeti.LinearAlgebra.RootSystem.Flip
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Alcove
+import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+public import TauCeti.LinearAlgebra.RootSystem.HighestRoot.Basic
+public import Mathlib.LinearAlgebra.RootSystem.CartanMatrix
 
 /-!
 # Minuscule coweights and the determinant of the Cartan matrix

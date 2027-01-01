@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ExtremeIndex
-public import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.Functoriality
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ExtremeIndex
+import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.Functoriality
+public import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.TotalSpace
+import TauCeti.Geometry.Manifold.Morse.DG.Continuation.Augmentation
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Sign
+public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap.Augmentation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The degree-zero condition of DG Morse direct maps from orientations

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.QInvariant
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Rank.One
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Rank.One
 import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import TauCeti.Topology.Separation.TypeTags
+import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # `ℤ/2` is the unique finite Demushkin group

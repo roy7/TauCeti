@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.HopfAlgebra.Augmentation
-public import TauCeti.Algebra.HopfAlgebra.Antipode
+import TauCeti.Algebra.HopfAlgebra.Augmentation
+import TauCeti.Algebra.HopfAlgebra.Antipode
 public import TauCeti.RingTheory.Idempotents.Connected.Component
+public import TauCeti.Algebra.Bialgebra.Augmentation
+public import Mathlib.RingTheory.HopfAlgebra.Convolution
 
 /-!
 # The identity component of an affine group

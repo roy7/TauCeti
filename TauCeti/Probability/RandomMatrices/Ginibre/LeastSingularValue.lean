@@ -10,6 +10,7 @@ public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
 public import TauCeti.Analysis.Matrix.RowMajor
 import TauCeti.Probability.Distributions.Chi.Gaussian
 import TauCeti.Probability.RandomMatrices.Ginibre.Gordon
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The smallest singular value of a Gaussian matrix

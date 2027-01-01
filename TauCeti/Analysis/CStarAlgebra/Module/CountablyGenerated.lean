@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.StrictlyPositive
-public import TauCeti.Analysis.CStarAlgebra.Ideal
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.StrictlyPositive
+import TauCeti.Analysis.CStarAlgebra.Ideal
 public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Compact
-public import TauCeti.Analysis.CStarAlgebra.Module.Factorization
-public import TauCeti.Analysis.CStarAlgebra.Module.Unitary
+import TauCeti.Analysis.CStarAlgebra.Module.Factorization
+import TauCeti.Analysis.CStarAlgebra.Module.Unitary
 import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Multiplier
 import TauCeti.Analysis.CStarAlgebra.PositiveLinearFunctional.Basic
 import TauCeti.Topology.Algebra.Module.Span
+import TauCeti.Analysis.CStarAlgebra.Module.Action
+public import TauCeti.Analysis.CStarAlgebra.Hereditary.Ideal
 
 /-!
 # Countably generated Hilbert C⋆-modules

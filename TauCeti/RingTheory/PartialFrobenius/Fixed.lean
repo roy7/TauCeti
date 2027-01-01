@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IsTensorProduct
-public import TauCeti.FieldTheory.Finite.FrobeniusFixed
+import TauCeti.FieldTheory.Finite.FrobeniusFixed
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.RingTheory.TensorProduct.IsBaseChangeFree
 import TauCeti.LinearAlgebra.Basis.Semilinear
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Elements fixed by the partial Frobenius of `Ω ⊗ V`

@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.AevalOfCommute
+import TauCeti.Algebra.MvPolynomial.AevalOfCommute
 public import TauCeti.RingTheory.MvPolynomial.Demazure.Basic
-public import TauCeti.RingTheory.MvPolynomial.End
+import TauCeti.RingTheory.MvPolynomial.End
 public import Mathlib.Algebra.MvPolynomial.PDeriv
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.RingTheory.MvPolynomial.EulerIdentity
 import TauCeti.RingTheory.MvPolynomial.Demazure.Grading
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Type-A Dunkl operators on polynomials

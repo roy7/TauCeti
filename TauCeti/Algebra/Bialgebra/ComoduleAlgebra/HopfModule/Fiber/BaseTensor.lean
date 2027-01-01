@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule.BaseTensor
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule.Stabilizer
+import TauCeti.Algebra.Coalgebra.Comodule.EvalBaseChange
+import TauCeti.LinearAlgebra.TensorProduct.Tower
 
 /-!
 # The fibres of a tensor product of relative Hopf modules

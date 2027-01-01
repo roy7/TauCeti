@@ -5,11 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.CoordinateCompactness
+import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.CoordinateCompactness
 public import Mathlib.Topology.Sets.Opens
 import TauCeti.Order.Filter.AtTopBot
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Basic
 
 /-!
 # Smooth metric compactness on countably many coordinate domains

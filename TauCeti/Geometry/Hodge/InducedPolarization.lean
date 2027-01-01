@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hodge.Orthogonal
+import TauCeti.Geometry.Hodge.Orthogonal
 public import TauCeti.Geometry.Hodge.SubquotientModel
+public import TauCeti.Geometry.Hodge.RationalSubstructure
+public import TauCeti.Geometry.Hodge.Polarization
+import TauCeti.LinearAlgebra.Submodule.Compl
 
 /-!
 # Polarizations on rational Hodge substructures

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Monoidal.Braided
-public import TauCeti.Algebra.Category.HopfModuleCat.Triangular
+import TauCeti.Algebra.Category.HopfModuleCat.Triangular
+import TauCeti.Algebra.Bialgebra.Module.Triangular
 
 /-!
 # Triangular R-matrices and symmetric braidings on finite-dimensional modules

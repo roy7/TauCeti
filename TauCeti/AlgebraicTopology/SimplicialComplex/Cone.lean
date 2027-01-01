@@ -7,9 +7,10 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.IsCone
 public import Mathlib.Data.Fintype.Powerset
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Basic
 import Mathlib.Basic.Finite.Prod
 import Mathlib.Data.Set.Finite.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Basic
 
 /-!
 # Cones of simplicial complexes

@@ -8,10 +8,11 @@ module
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.Combinatorics.Matroid.Rank.ENat
 public import Mathlib.Data.Set.Finite.Lemmas
-public import TauCeti.Algebra.BigOperators.Finprod
-public import TauCeti.Combinatorics.Matroid.SymmExchange
+import TauCeti.Algebra.BigOperators.Finprod
+import TauCeti.Combinatorics.Matroid.SymmExchange
 import TauCeti.Algebra.BigOperators.Group.Finset.Indicator
 import TauCeti.Algebra.Order.BigOperators.Sum.Indicator
+public import Mathlib.Algebra.BigOperators.Finprod
 
 /-!
 # Bases of maximum weight

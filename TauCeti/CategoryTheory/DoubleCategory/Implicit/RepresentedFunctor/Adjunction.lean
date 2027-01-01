@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Singleton
+import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Singleton
 public import TauCeti.CategoryTheory.DoubleCategory.Representation.Adjunction
+public import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Bicategory
+import TauCeti.CategoryTheory.Bicategory.Adj.Basic
 
 /-!
 # Naturality of the adjunction transfer comparisons

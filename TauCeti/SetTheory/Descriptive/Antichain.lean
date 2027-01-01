@@ -8,12 +8,14 @@ module
 public import Mathlib.Topology.Perfect
 public import Mathlib.SetTheory.Cardinal.Continuum
 public import Mathlib.Topology.Metrizable.CompletelyMetrizable
-public import TauCeti.MeasureTheory.Constructions.Polish.Perfect
+import TauCeti.MeasureTheory.Constructions.Polish.Perfect
 import Mathlib.Topology.DerivedSet
 import Mathlib.Topology.MetricSpace.Perfect
 import TauCeti.Topology.Bases
 import TauCeti.Topology.Compactness.Perfect
 import TauCeti.Topology.Perfect
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
+public import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # Perfect and Cantor antichains of an equivalence relation

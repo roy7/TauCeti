@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # An affinoid adic space as a complete affinoid open of itself

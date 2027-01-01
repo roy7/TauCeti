@@ -7,18 +7,19 @@ module
 
 public import Mathlib.CategoryTheory.Bicategory.Functor.Cat
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.Categorical.Basic
-public import TauCeti.CategoryTheory.Bicategory.Basic
+import TauCeti.CategoryTheory.Bicategory.Basic
 public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
 public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Basic
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Equivalence
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Groupoid
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Equivalence
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Groupoid
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Pasting
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Symmetry
 
-import TauCeti.CategoryTheory.Bicategory.Functor.Cat
-import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Map
+public import TauCeti.CategoryTheory.Bicategory.Functor.Cat
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Map
+import Mathlib.Tactic.SetLike
 
 /-!
 # The 2-fiber product of pseudofunctors

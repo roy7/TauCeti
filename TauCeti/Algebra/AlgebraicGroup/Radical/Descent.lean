@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.FiniteType
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Descent
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Descent
 import Mathlib.FieldTheory.IsSepClosed
 import TauCeti.FieldTheory.IsAlgClosed.Automorphism
+public import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.Equiv
+public import Mathlib.RingTheory.Invariant.Defs
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-!
 # Descent of radical families

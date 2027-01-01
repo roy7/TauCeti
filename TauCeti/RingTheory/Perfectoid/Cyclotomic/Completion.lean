@@ -20,6 +20,7 @@ import TauCeti.NumberTheory.Padics.Complex.Basic
 import TauCeti.Analysis.Normed.Ring.Basic
 import TauCeti.RingTheory.Huber.Normed
 import TauCeti.RingTheory.RootsOfUnity.Ultrametric
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The completed cyclotomic field is perfectoid

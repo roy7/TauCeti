@@ -7,9 +7,20 @@ module
 
 public import Mathlib.RingTheory.Smooth.Basic
 public import Mathlib.Topology.Connected.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.GroupLike
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.BigCell
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Representability
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
+public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
+import Mathlib.RingTheory.Smooth.Flat
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Weights of a representation induced from a character of a dynamic parabolic

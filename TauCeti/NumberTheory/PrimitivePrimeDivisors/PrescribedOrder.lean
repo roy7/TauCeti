@@ -10,6 +10,7 @@ public import Mathlib.GroupTheory.OrderOfElement
 import Mathlib.RingTheory.Fintype
 import TauCeti.Data.ZMod.OrderOf
 import TauCeti.NumberTheory.PrimitivePrimeDivisors.Zsigmondy
+import TauCeti.GroupTheory.OrderOfElement.NegOne
 
 /-!
 # Moduli with prescribed order of a residue and without `-1` among its powers

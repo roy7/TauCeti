@@ -17,6 +17,10 @@ import TauCeti.Algebra.Ring.Parity
 -- Proof-only: `ΨSqₙ` is nonzero on a nonsingular curve. This also carries the degree,
 -- torsion-vanishing and algebraic-closure material the count uses.
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Coprimality
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.ZSMul
+public import Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Jacobian.Point
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 
 /-!
 # Division polynomials are separable when `n` is invertible

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Sturm.Sequence
-public import TauCeti.RingTheory.Polynomial.Subresultant.Euclidean
+import TauCeti.Algebra.Polynomial.Sturm.Sequence
+import TauCeti.RingTheory.Polynomial.Subresultant.Euclidean
 import TauCeti.Data.List.GetElem
+public import Mathlib.Algebra.Polynomial.Sturm.Sequence
+public import TauCeti.RingTheory.Polynomial.Subresultant.Polynomial
 
 /-!
 # Exact scaling along the signed remainder sequence

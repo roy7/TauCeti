@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
 public import TauCeti.RingTheory.Huber.LocalizationTopology.BaseChange
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.RationalOpen
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Comap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Restricting induced morphisms over rational subsets

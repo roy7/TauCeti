@@ -12,6 +12,7 @@ import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.AlgebraicGeometry.AlgebraicCycle.OverField
 import TauCeti.AlgebraicGeometry.CartierDivisor.ProjectionFormula
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Over
+import TauCeti.AlgebraicGeometry.ResidueDegree
 
 /-!
 # The projection formula for the first Chern class

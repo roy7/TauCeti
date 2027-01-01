@@ -9,6 +9,8 @@ public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import TauCeti.MeasureTheory.Covering.DyadicCubes.ClosedCubes
 import Mathlib.Order.Filter.Germ.Basic
 import Mathlib.Order.PiLex
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tree order and nested partitions in a net tree

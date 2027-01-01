@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Module.Lattice
 import Mathlib.RingTheory.Finiteness.Cofinite
 import TauCeti.RingTheory.Valuation.ValuationRing.Free
+public import Mathlib.Algebra.Module.Lattice.Full
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Full lattices over a valuation ring

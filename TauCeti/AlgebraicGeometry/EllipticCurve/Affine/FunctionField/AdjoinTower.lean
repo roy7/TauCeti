@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
-public import TauCeti.FieldTheory.IntermediateField.ExtendRight
+import TauCeti.FieldTheory.IntermediateField.ExtendRight
 import Mathlib.FieldTheory.RatFunc.IntermediateField
+public import Mathlib.FieldTheory.IntermediateField.ExtendRight
 
 /-!
 # The tower `K⟮g⟯ ⊆ K(x) ⊆ K(W)` over an arbitrary generator

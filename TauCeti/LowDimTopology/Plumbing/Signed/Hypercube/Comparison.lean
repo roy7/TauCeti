@@ -11,6 +11,7 @@ public import TauCeti.LowDimTopology.Plumbing.Signed.Hypercube.Basic
 import Mathlib.Data.Finset.Grade
 import TauCeti.Algebra.Homology.Contraction.Linear.HomotopyEquiv
 import TauCeti.LowDimTopology.Plumbing.Cube.Gauge
+import Mathlib.Tactic.LinearCombination
 
 /-!
 # Comparing hypercubes with the oriented lattice complex

@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Bialgebra.Module.TensorProduct
 public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Binomial
 import TauCeti.QuantumGroups.QuantumInteger.Laurent.Vandermonde
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Toral binomials on tensor products of weight vectors

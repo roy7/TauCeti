@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Poles
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Poles
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Remainder
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
 
 /-!
 # A two-sided bound for `R_q` makes the zeros of the two families cancel

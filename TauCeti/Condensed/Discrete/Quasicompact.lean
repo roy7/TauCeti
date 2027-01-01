@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Condensed.Discrete.LocallyConstant
-public import TauCeti.Condensed.Quasiseparated
+import TauCeti.Condensed.Discrete.LocallyConstant
+import TauCeti.Condensed.Quasiseparated
+import TauCeti.Condensed.Quasicompact
+public import Mathlib.Condensed.Discrete.Characterization
+import TauCeti.Condensed.Projective
+public import TauCeti.CategoryTheory.Topos.Quasicompact
 
 /-!
 # Quasicompact and quasiseparated discrete condensed sets

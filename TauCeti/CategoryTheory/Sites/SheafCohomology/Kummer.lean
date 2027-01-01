@@ -9,6 +9,10 @@ public import Mathlib.CategoryTheory.Sites.SheafCohomology.ExactSequences
 public import TauCeti.Algebra.Group.PowerClassGroup.Basic
 import TauCeti.Algebra.Exact.Basic
 import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Kummer sequences in sheaf cohomology

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.GeneratedField.Basic
-public import TauCeti.RingTheory.Ideal.LiesOver
-public import TauCeti.RingTheory.RamificationInertia.Frobenius
-public import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
-public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
+import TauCeti.NumberTheory.NumberField.GeneratedField.Basic
+import TauCeti.RingTheory.Ideal.LiesOver
+import TauCeti.RingTheory.RamificationInertia.Frobenius
+import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
+import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 import TauCeti.NumberTheory.NumberField.Global.Orders.Discriminant
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
+import TauCeti.NumberTheory.RamificationInertia.Splitting
+public import Mathlib.NumberTheory.NumberField.Basic
+import TauCeti.RingTheory.Ideal.Span.Basic
 
 /-!
 # Complete splitting after adjoining an integral generator

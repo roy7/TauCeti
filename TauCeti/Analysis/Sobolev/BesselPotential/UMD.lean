@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
+import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 public import TauCeti.Analysis.Normed.Module.UMD.Basic
 public import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Cpow
 import Mathlib.Analysis.Complex.LocallyUniformLimit
@@ -13,7 +13,7 @@ import TauCeti.Analysis.Fourier.Multiplier.ImaginaryPower
 import TauCeti.Analysis.Normed.Group.UniformConvergence
 import TauCeti.Analysis.Sobolev.BesselPotential.AnalyticFamily
 import TauCeti.Analysis.Sobolev.BesselPotential.BoundedImaginaryPowers
-import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
+public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.Indicator
 

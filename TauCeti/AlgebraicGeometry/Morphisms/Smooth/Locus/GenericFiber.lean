@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Fiber
-public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
-public import TauCeti.Topology.Maps.SpecializingMap
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Fiber
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import TauCeti.Topology.Maps.SpecializingMap
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+public import Mathlib.AlgebraicGeometry.Fiber
 
 /-!
 # Smoothness along the generic fibre and over a dense open

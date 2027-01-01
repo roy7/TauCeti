@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.Semilocal
+import TauCeti.CategoryTheory.Preadditive.Semilocal
 public import TauCeti.CategoryTheory.Preadditive.Semiperfect
 public import TauCeti.RingTheory.Jacobson.LeftPerfect
-public import TauCeti.RingTheory.Jacobson.Semiperfect
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.TNilpotent.SingleObj
+import TauCeti.RingTheory.Jacobson.Semiperfect
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.TNilpotent.SingleObj
 import TauCeti.CategoryTheory.Preadditive.Radical.Functor
 import TauCeti.CategoryTheory.Preadditive.Radical.Nilpotent
 import TauCeti.CategoryTheory.Preadditive.Radical.SingleObj
 import TauCeti.RingTheory.Jacobson.MulOpposite
 import TauCeti.RingTheory.Jacobson.Quotient
+public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.TNilpotent.Basic
+import TauCeti.CategoryTheory.Functor.OfSequence
 
 /-!
 # Left perfect preadditive categories

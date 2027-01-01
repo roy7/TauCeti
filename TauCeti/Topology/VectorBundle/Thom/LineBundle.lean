@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.LocalCoefficient.Sign.Permutation
-public import TauCeti.AlgebraicTopology.LocalCoefficient.TransferSequence
+import TauCeti.AlgebraicTopology.LocalCoefficient.TransferSequence
 public import TauCeti.AlgebraicTopology.Singular.Transfer.CoveringPair
 public import TauCeti.Topology.VectorBundle.Orientation.TwistedHomology.Basic
 public import TauCeti.Topology.VectorBundle.SphereBundle.Orientation
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Thom isomorphism of a real line bundle in homology

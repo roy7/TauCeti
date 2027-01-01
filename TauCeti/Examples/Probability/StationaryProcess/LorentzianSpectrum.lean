@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Cauchy
-public import TauCeti.Probability.StationaryProcess.WienerKhinchin
+import TauCeti.Probability.StationaryProcess.WienerKhinchin
 import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.Probability.Distributions.Cauchy.Basic
 import TauCeti.Probability.StationaryProcess.Spectral.Moment
+public import TauCeti.Probability.StationaryProcess.Periodogram
+import TauCeti.Analysis.Fourier.ExpNegAbs
+import TauCeti.MeasureTheory.Integral.Exp.Decay
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # The Lorentzian spectrum

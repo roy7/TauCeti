@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.ForwardDiff
-public import TauCeti.RingTheory.Polynomial.Bernstein.Basic
+import TauCeti.RingTheory.Polynomial.Bernstein.Basic
 import TauCeti.Algebra.Group.ForwardDiff.Basic
 import TauCeti.Algebra.Polynomial.Degree.Operations
+public import Mathlib.RingTheory.Polynomial.Bernstein
 
 /-!
 # The Bernstein polynomial of a function

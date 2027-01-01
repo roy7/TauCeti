@@ -5,14 +5,28 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Annihilator
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Embedding
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Annihilator
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Embedding
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.ArtinMap
 import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.Length.Card.Basic
 import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Inertia.Subgroup
 import TauCeti.RingTheory.Valuation.ResidueCharacteristic
 import TauCeti.Topology.Algebra.GroupAction.InternalHom.FixedPoints
+public import TauCeti.Topology.Algebra.GroupAction.InternalHom.Module
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Over
+public import TauCeti.NumberTheory.Padics.Complex.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.RingTheory.RootsOfUnity.Action
+public import Mathlib.RingTheory.Valuation.RamificationGroup
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.Algebra.CharP.LocalRing
+import TauCeti.FieldTheory.IsSepClosed
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.FieldTheory.KrullTopology
+import TauCeti.RingTheory.RootsOfUnity.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The order of `H¹` of a decomposition group with coefficients prime to the place

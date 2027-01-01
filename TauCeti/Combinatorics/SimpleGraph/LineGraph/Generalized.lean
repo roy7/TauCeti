@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.LineGraph.Basic
+import TauCeti.Combinatorics.SimpleGraph.LineGraph.Basic
 public import Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite
 public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Eigenvalues
 import TauCeti.Combinatorics.SimpleGraph.LineGraph.Spectrum
 import TauCeti.Combinatorics.SimpleGraph.RootRepresentation
+public import Mathlib.Combinatorics.SimpleGraph.LineGraph
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Generalized line graphs

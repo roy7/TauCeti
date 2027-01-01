@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Gradients at critical points

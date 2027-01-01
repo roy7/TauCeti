@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DiscreteValuationRing.IntegrallyClosed
-public import TauCeti.RingTheory.Henselian.Integral
+import TauCeti.RingTheory.DiscreteValuationRing.IntegrallyClosed
+import TauCeti.RingTheory.Henselian.Integral
 public import Mathlib.RingTheory.AdicCompletion.Basic
 import Mathlib.LinearAlgebra.Dimension.Free
 import Mathlib.LinearAlgebra.Dimension.Localization
@@ -18,6 +18,9 @@ import Mathlib.RingTheory.Localization.Module
 import TauCeti.RingTheory.AdicCompletion.Pi
 import TauCeti.RingTheory.DedekindDomain.IntegralClosure
 import TauCeti.RingTheory.Flat.ResidueBasis
+public import Mathlib.RingTheory.Henselian
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 
 /-!
 # Integral closures of henselian and complete discrete valuation rings

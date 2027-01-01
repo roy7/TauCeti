@@ -5,8 +5,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Clopen
+import TauCeti.AlgebraicGeometry.Cohomology.Clopen
 public import TauCeti.AlgebraicGeometry.Scheme.Connected.Component
+public import TauCeti.AlgebraicGeometry.Cohomology.ClosedImmersion.Linear
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Cohomology on connected components

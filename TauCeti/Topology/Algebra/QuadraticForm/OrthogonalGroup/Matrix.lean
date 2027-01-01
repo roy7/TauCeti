@@ -9,6 +9,10 @@ public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.QuadraticForm
 public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
 import Mathlib.Topology.Algebra.Star.Unitary
 import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Orthogonal groups in continuous matrix coordinates

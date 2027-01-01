@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Pinning.Antidiagonal.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Points of the torus and Borel subgroup of the antidiagonal symplectic pinning

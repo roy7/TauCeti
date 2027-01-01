@@ -24,6 +24,13 @@ import TauCeti.GroupTheory.Subgroup.Center
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Basic
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Block
 import TauCeti.LinearAlgebra.Matrix.Charpoly.FinTwo
+import Mathlib.Algebra.Central.Matrix
+import TauCeti.RingTheory.AdjoinRoot.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Central.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Matching the conjugacy classes of a quaternion algebra and of `GL₂`

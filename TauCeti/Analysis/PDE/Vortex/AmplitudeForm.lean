@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
-public import TauCeti.Analysis.PDE.Vortex.EndFraming
+import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
+import TauCeti.Analysis.PDE.Vortex.EndFraming
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.Complex.Polynomial.ProdSub
+import TauCeti.Analysis.PDE.Vortex.Uniqueness
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Basic
+import TauCeti.Analysis.PDE.Vortex.ScalarEquation
+import TauCeti.Analysis.PDE.Vortex.Zeros
+public import TauCeti.Analysis.PDE.Vortex.Reconstruction
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Every framed plane vortex is a reconstructed amplitude field

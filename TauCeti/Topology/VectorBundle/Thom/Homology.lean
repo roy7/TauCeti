@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Pushforward
-public import TauCeti.AlgebraicTopology.Singular.BettiNumber
-public import TauCeti.CategoryTheory.Preadditive.Injective.Basic
+import TauCeti.AlgebraicTopology.Singular.BettiNumber
+import TauCeti.CategoryTheory.Preadditive.Injective.Basic
 public import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
 public import TauCeti.Topology.VectorBundle.Thom.Isomorphism
 import TauCeti.Topology.VectorBundle.ModelFiber
 import TauCeti.Algebra.Category.ModuleCat.Finrank
 import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.Algebra.Category.ModuleCat.AB
+import Mathlib.Algebra.Category.ModuleCat.Algebra
 
 /-!
 # The homology Thom map and the Thom isomorphism in homology

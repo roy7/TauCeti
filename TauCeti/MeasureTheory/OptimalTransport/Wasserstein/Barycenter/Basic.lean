@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.FrechetMean.TwoPoint
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Rearrangement
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Rearrangement
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
 import TauCeti.Analysis.Normed.Group.WeightedVariance
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Borel
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.FrechetMean
+public import TauCeti.Probability.Quantile
+import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # Wasserstein barycenters on the real line

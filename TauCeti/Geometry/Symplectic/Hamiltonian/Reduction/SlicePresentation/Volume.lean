@@ -17,6 +17,10 @@ import TauCeti.Geometry.Symplectic.Lagrangian.SymplecticTangent
 import TauCeti.Geometry.Symplectic.Manifold.Opens
 import TauCeti.Topology.Algebra.ProperAction.Basic
 import TauCeti.Topology.Compactness.LocallyCompact
+public import TauCeti.Topology.CategoryTheory.InducedCategory
+public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Basic
+import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orbifold volume of a slice presentation

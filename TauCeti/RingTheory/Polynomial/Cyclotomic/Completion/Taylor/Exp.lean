@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.PowerSeries.Exp
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
 import TauCeti.RingTheory.PowerSeries.Rescale
 import TauCeti.RingTheory.PowerSeries.Substitution
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The exponential-coordinate Taylor expansion

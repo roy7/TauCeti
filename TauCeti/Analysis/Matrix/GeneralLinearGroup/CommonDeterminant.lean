@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Components
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.CommonDeterminant
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.Components
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.CommonDeterminant
 import TauCeti.Topology.Algebra.Group.Units.Real
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Diagonal
 import TauCeti.Topology.Connected.Pi
 import TauCeti.Topology.Connected.Sign
 import TauCeti.Topology.ConnectedComponents
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.CommonDeterminant
+import TauCeti.Algebra.Group.Subgroup.Ker
+import Mathlib.CategoryTheory.Category.Basic
+public import Mathlib.Topology.Algebra.Algebra.Equiv
+public import Mathlib.Topology.Instances.Matrix
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Connected components of products of real general linear groups

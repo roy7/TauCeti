@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.LFunction
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Analytic
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.OfLocalPowerSeries
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.OfLocalPowerSeries
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.Topology.Order.IntermediateValue
 import TauCeti.AlgebraicGeometry.EllipticCurve.LFunction.Basic
@@ -21,6 +21,7 @@ import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Convolution.B
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Data
 import TauCeti.NumberTheory.ArithmeticFunction.LFunction
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.AlgebraicGeometry.EllipticCurve.LocalPolynomial.Basic
 
 /-!
 # The Euler product of the `L`-series of a Weierstrass curve

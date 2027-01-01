@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Family.Basic
+import TauCeti.Algebra.Module.ZLattice.Family.Basic
 public import TauCeti.Algebra.Module.ZLattice.Family.Fiber
 public import TauCeti.Algebra.Module.ZLattice.Family.Translation
 public import Mathlib.Topology.LocalAtTarget

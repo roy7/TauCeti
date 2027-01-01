@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.Lp
-public import TauCeti.Analysis.Fourier.Multiplier.RealSchwartz.Tensor
+import TauCeti.Analysis.Fourier.RieszTransform.Lp
+import TauCeti.Analysis.Fourier.Multiplier.RealSchwartz.Tensor
+public import TauCeti.Analysis.Fourier.RieszTransform.Regularized
+public import TauCeti.Probability.Distributions.Gaussian.Complexification.Space
+public import TauCeti.Analysis.Fourier.Multiplier.Norm
 
 /-!
 # Identifying real Riesz transforms by scalar Schwartz tensors

@@ -5,12 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.BaseChange
-public import TauCeti.Algebra.Coalgebra.Comodule.Basic
+import TauCeti.Algebra.Coalgebra.BaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Tower
 import TauCeti.LinearAlgebra.LinearMap.BaseChange
+public import Mathlib.RingTheory.Coalgebra.TensorProduct
+public import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
 
 /-!
 # Base change of comodules and their coefficient coalgebras

@@ -11,6 +11,10 @@ public import TauCeti.RingTheory.Idempotents.Primitive.Basic
 import Mathlib.Algebra.CharP.Invertible
 import TauCeti.Algebra.Group.Action.Basic
 import TauCeti.Algebra.Jordan.Spectral
+import TauCeti.Algebra.Jordan.Basic
+import TauCeti.Algebra.Ring.IsFormallyReal
+public import Mathlib.Algebra.Ring.IsFormallyReal
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Primitive idempotents and their Peirce spaces

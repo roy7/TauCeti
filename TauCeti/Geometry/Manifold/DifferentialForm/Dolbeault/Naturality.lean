@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Cohomology
 public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Wedge
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Naturality of Dolbeault products

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Borel
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Separable
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.WeakConvergence
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Borel
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Separable
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.WeakConvergence
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.LowerSemicontinuous
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
 
 /-!
 # The Wasserstein spaces are Borel spaces

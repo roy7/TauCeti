@@ -7,10 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.KerReduction
-public import TauCeti.RingTheory.FormalGroup.NSMul.Basic
+import TauCeti.RingTheory.FormalGroup.NSMul.Basic
 -- Proof-only: evaluating a power series at a point, and evaluating a renamed series.
 import TauCeti.RingTheory.MvPowerSeries.Rename
 import TauCeti.RingTheory.PowerSeries.Evaluation
+import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
+import TauCeti.RingTheory.MvPowerSeries.Evaluation.Basic
 
 /-!
 # Torsion in the formal group when ramification is small relative to `p`

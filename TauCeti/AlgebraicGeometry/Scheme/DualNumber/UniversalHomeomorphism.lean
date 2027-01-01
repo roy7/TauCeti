@@ -5,8 +5,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.Algebra.DualNumber.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Thickening
+import TauCeti.Algebra.DualNumber.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Thickening
+public import TauCeti.AlgebraicGeometry.Morphisms.UniversalHomeomorphism
+public import Mathlib.Algebra.DualNumber
 
 /-!
 # Universal homeomorphism of the dual-number projection

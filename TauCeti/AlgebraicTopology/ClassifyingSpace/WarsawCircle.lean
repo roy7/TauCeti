@@ -10,6 +10,7 @@ public import TauCeti.Topology.CWComplex.Classical.CWType
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Contractible
 import TauCeti.AlgebraicTopology.ClassifyingSpace.EilenbergMacLane
 import TauCeti.AlgebraicTopology.WarsawCircle.Homotopy
+import TauCeti.AlgebraicTopology.ClassifyingSpace.CWComplex
 
 /-!
 # Sharpness of CW type in `K(G, 1)` uniqueness via the Warsaw circle

@@ -5,8 +5,8 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Distance.Energy
-public import TauCeti.Geometry.Manifold.Riemannian.SecondVariation.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Distance.Energy
+import TauCeti.Geometry.Manifold.Riemannian.SecondVariation.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 import TauCeti.Analysis.Calculus.DerivativeTest
 import TauCeti.Analysis.Calculus.LocalExtr.Touching
@@ -14,8 +14,14 @@ import TauCeti.Geometry.Manifold.Riemannian.Hessian.ChainRule
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.Geodesic
 import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.Exponential
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ParallelFrame
-public import TauCeti.Geometry.Manifold.Riemannian.IndexForm.ParallelTrace
+import TauCeti.Geometry.Manifold.Riemannian.IndexForm.ParallelTrace
 import TauCeti.Topology.Order.LocalExtr
+public import TauCeti.Geometry.Manifold.Riemannian.IndexForm.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Directional upper supports for squared distance

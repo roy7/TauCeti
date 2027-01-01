@@ -7,11 +7,17 @@ module
 
 import Mathlib.Analysis.Complex.Polynomial.Basic
 public import TauCeti.RepresentationTheory.ClassicalGroups.Rational.SpecialLinear
-public import TauCeti.RepresentationTheory.ClassicalGroups.SpecialLinear
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.CentralCharacter
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Classification
+import TauCeti.RepresentationTheory.ClassicalGroups.SpecialLinear
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.CentralCharacter
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Classification
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.HighestWeight
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.HighestWeight
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Tensor
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Irreducible
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Weyl modules restricted to the special linear group

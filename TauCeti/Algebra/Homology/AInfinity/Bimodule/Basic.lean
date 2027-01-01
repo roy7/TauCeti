@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Coalgebra.Comodule.GradedCoderivation
 public import TauCeti.Algebra.Coalgebra.Comodule.LeftCoderivation
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.CoaugmentedBar
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Grading
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Grading
 
 /-!
 # A-infinity bimodules: the suspended two-sided bar differential

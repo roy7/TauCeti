@@ -15,6 +15,7 @@ import TauCeti.Analysis.SpecialFunctions.Trigonometric.Deriv
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.InnerProductSpace.Calculus
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # Model checks for the Euclidean minimal graph equation

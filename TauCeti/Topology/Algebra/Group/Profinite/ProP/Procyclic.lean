@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.MaximalSubgroup
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.MaximalSubgroup
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
 import Mathlib.Topology.Separation.Connected
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Topological generators of a procyclic pro-`p` group

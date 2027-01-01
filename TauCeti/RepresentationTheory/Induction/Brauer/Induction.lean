@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Brauer.PSection
+import TauCeti.RepresentationTheory.Induction.Brauer.PSection
 public import TauCeti.RepresentationTheory.Induction.Spanning
 import TauCeti.RingTheory.RootsOfUnity.Adjoin
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+public import TauCeti.GroupTheory.Elementary
+import TauCeti.GroupTheory.Index.Basic
 
 /-!
 # Brauer's induction theorem

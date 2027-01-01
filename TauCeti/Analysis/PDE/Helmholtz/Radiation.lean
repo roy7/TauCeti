@@ -12,6 +12,8 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.GreenShell
 import TauCeti.Analysis.Normed.Group.BallSphere
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.Geometry.Euclidean.Volume.Sphere
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Sommerfeld condition and mean square on spheres

@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Bundle.IndexFiltration
 import TauCeti.Algebra.Category.ModuleCat.Basic
-public import TauCeti.Algebra.Homology.HomologicalComplex.HomologyIsoOfScMap
-public import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+import TauCeti.Algebra.Homology.HomologicalComplex.HomologyIsoOfScMap
+import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
 public import TauCeti.Geometry.Manifold.Morse.Bott.Product
+import TauCeti.Data.Int.Interval
 
 /-!
 # The second page of the index spectral sequence of a pulled-back Morse function

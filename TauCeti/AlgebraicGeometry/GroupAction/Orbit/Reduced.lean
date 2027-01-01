@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.BaseChange
+import TauCeti.AlgebraicGeometry.GroupAction.Orbit.BaseChange
 public import TauCeti.AlgebraicGeometry.Morphisms.Thickening
 import TauCeti.AlgebraicGeometry.Morphisms.OverTensorUnit
 import TauCeti.AlgebraicGeometry.Scheme.ReducedSubscheme
+public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Action
+import TauCeti.AlgebraicGeometry.GroupAction.LocallyClosed
+public import TauCeti.AlgebraicGeometry.Pullback.Over
+import TauCeti.AlgebraicGeometry.Morphisms.Immersion
+import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # The reduced subscheme on an orbit

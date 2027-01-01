@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Resolvent.Basic
-public import TauCeti.Analysis.Matrix.Trace.Rank
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import TauCeti.Analysis.Matrix.Trace.Rank
 
 import TauCeti.Analysis.Matrix.Resolvent.Stability
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Quadratic expansion of Hermitian resolvents

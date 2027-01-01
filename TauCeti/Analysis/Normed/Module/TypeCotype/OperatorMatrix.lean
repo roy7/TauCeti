@@ -16,6 +16,8 @@ import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Matrix
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Norming
 import TauCeti.Analysis.OperatorIdeal.Family.TraceClass
 import TauCeti.MeasureTheory.Constructions.Pi
+import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Mask constants of operator matrices

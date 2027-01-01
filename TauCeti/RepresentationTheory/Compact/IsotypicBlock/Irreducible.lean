@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Compact.TraceCoefficient.Basic
+import TauCeti.RepresentationTheory.Irreducible
 
 /-!
 # Irreducibility of the Peter-Weyl blocks

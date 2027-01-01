@@ -8,6 +8,8 @@ module
 public import Mathlib.FieldTheory.RatFunc.Basic
 public import TauCeti.Analysis.Polynomial.BestApproximation
 import TauCeti.FieldTheory.RatFunc.NumDenom
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Algebra.Order.Field.Power
 
 /-!
 # Rational functions of type `(m, n)` on an interval

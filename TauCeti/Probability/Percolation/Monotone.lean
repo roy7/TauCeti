@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Probability.Percolation.Basic
 import TauCeti.MeasureTheory.MeasurableSpace.SimpleGraph
+import TauCeti.Probability.Percolation.CriticalParameter
+import TauCeti.Probability.Distributions.SetBernoulli
+public import TauCeti.Probability.StochasticOrder.UpperSets
 
 /-!
 # Monotonicity of bond percolation in the parameter

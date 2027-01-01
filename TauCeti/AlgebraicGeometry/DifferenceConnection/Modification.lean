@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.DifferenceConnection.LocalLattice
+import TauCeti.AlgebraicGeometry.DifferenceConnection.LocalLattice
 import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.Gluing
+public import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.Basic
+public import TauCeti.AlgebraicGeometry.DifferenceConnection.Basic
 
 /-!
 # Modifying a rational difference connection

@@ -5,16 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.CounitPoints
+import TauCeti.Algebra.AlgebraicGroup.Tangent.CounitPoints
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Cotangent
-public import TauCeti.Algebra.DualNumber.Map
-public import TauCeti.RingTheory.Derivation.DualNumber
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Basic
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Cotangent
+import TauCeti.Algebra.DualNumber.Map
+import TauCeti.RingTheory.Derivation.DualNumber
 public import TauCeti.RingTheory.Derivation.FirstOrderAut
 public import Mathlib.Algebra.Lie.Derivation.BaseChange
 import TauCeti.Algebra.DualNumber.Convolution
+public import TauCeti.RingTheory.Derivation.Convolution
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Naturality
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The infinitesimal gauge action

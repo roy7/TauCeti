@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Function.SimpleFunc
 public import TauCeti.MeasureTheory.Constructions.Baire.Basic
-public import TauCeti.MeasureTheory.Measure.Regular
+import TauCeti.MeasureTheory.Measure.Regular
 
 /-!
 # Baire representatives for regular measures

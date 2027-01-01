@@ -15,6 +15,8 @@ import TauCeti.Analysis.CStarAlgebra.Action.Generator.Resolvent
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 import TauCeti.LinearAlgebra.LinearPMap.Basic
 import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The GNS covariant representation of an invariant positive functional

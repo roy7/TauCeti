@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.IntegralAdeleNorm
+import TauCeti.NumberTheory.NumberField.CMField.IntegralAdeleNorm
 
 import TauCeti.LinearAlgebra.Matrix.IsotropicFrame.Existence
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 
 /-!
 # Integral isotropic frames

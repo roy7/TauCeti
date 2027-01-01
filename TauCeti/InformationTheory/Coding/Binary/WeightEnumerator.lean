@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.Coding.Binary.Basic
-public import TauCeti.InformationTheory.Coding.MacWilliams.Basic
+import TauCeti.InformationTheory.Coding.MacWilliams.Basic
 
-import Mathlib.Basic.Complex.Basic
+public import Mathlib.Basic.Complex.Basic
+public import TauCeti.InformationTheory.Coding.Weight.Enumerator
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Weight-enumerator symmetries of binary codes

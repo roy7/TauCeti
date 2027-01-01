@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.IntervalBase.Basic
-public import TauCeti.Analysis.Calculus.Morse.Prod
+import TauCeti.Analysis.Calculus.Morse.IntervalBase.Basic
+import TauCeti.Analysis.Calculus.Morse.Prod
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.Analysis.ODE.ExistUnique
 import TauCeti.Topology.LocallyConstant.Preconnected
+public import TauCeti.Analysis.Calculus.Morse.IntervalBase.Potential
 
 /-!
 # The large-constant product continuation potential

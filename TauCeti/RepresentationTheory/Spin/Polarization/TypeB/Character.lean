@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.CartanWeights
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.CartanWeights
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.Representation
+import TauCeti.Algebra.Lie.Weights.Basis
+public import TauCeti.RepresentationTheory.Spin.Weight
+public import TauCeti.Algebra.Lie.Weights.FormalCharacter
 
 /-!
 # The formal character of the type-B spinor module

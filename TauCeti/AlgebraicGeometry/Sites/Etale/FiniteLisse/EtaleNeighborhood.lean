@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
 import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.Extensions
 import TauCeti.AlgebraicGeometry.Sites.Etale.GeometricPoint
 import TauCeti.CategoryTheory.Sites.Grothendieck
+import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Basic
+import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # Finite lisse sheaves on étale neighbourhoods of a geometric point

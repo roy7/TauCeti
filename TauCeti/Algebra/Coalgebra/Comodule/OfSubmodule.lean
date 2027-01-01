@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.OfInjective
+import TauCeti.Algebra.Coalgebra.Comodule.OfInjective
 import TauCeti.Algebra.Coalgebra.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Basic
 
 /-!
 # Stable submodules as comodules

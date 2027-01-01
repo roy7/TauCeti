@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.LocalToGlobal.Operations
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.LocalCrossSection
+import TauCeti.Analysis.Convex.LocalToGlobal.Operations
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.LocalCrossSection
 public import TauCeti.Topology.Algebra.GroupAction.PrincipalPoints
 
 import TauCeti.Geometry.Lie.Adjoint.Representation.InvariantNeighborhood
@@ -15,6 +15,23 @@ import TauCeti.Geometry.Lie.Subgroup.Torus.Stabilizer
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.PrincipalIsotropy
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Wall
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.CrossSection
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Saturation
+import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType.Principal
+import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+public import TauCeti.Analysis.Convex.LocalToGlobal
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Kirwan convexity near a principal point

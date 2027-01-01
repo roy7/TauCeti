@@ -15,6 +15,7 @@ import TauCeti.NumberTheory.NumberField.Quadratic.ClassNumber
 import TauCeti.NumberTheory.NumberField.Quadratic.Prime.Decomposition
 import TauCeti.NumberTheory.NumberField.WorkedExamples.SqrtNegFive.Norm
 import TauCeti.RingTheory.DedekindDomain.Basic
+import TauCeti.NumberTheory.QuadraticOrder.PrimeIdeal
 
 /-!
 # The class group of `ℚ(√-5)` and the failure of unique factorization in `ℤ[√-5]`

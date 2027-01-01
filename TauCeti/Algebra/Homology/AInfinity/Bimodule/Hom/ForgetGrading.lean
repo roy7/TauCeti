@@ -10,6 +10,10 @@ public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Hom.Homotopy
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Hom.Ungraded
 import TauCeti.Algebra.CharP.NegOnePow
 import TauCeti.LinearAlgebra.Multilinear.Flip
+public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Hom.Components
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Forgetting the grading of a morphism of `A∞` bimodules in characteristic two

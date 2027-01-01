@@ -5,9 +5,10 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Finite
-public import TauCeti.Data.Finset.Basic
+import TauCeti.Combinatorics.SimpleGraph.Finite
+import TauCeti.Data.Finset.Basic
 public import Mathlib.Data.Matrix.Mul
+public import Mathlib.Combinatorics.SimpleGraph.Basic
 
 /-!
 # The Möbius function of the lattice of graphs on a fixed vertex set

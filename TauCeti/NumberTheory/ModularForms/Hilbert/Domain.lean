@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.TotallyPositive
 import Mathlib.Analysis.Complex.UpperHalfPlane.FixedPoints
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+public import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # The domain and action for Hilbert modular forms

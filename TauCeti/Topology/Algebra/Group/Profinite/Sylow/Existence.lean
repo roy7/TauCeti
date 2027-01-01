@@ -7,8 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.CofilteredSystem
 public import TauCeti.Topology.Algebra.Group.Profinite.Limit
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
 public import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Basic
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Existence of Sylow subgroups in profinite groups

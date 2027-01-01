@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.Covering
+import TauCeti.Geometry.Manifold.Flow.Covering
 public import TauCeti.Geometry.Manifold.MFDeriv.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.OneForm.Pullback
+import TauCeti.Geometry.Manifold.Riemannian.OneForm.Pullback
+public import TauCeti.Geometry.Manifold.Riemannian.OneForm.Basic
+public import TauCeti.Geometry.Manifold.Flow.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Metric-dual flows on Riemannian coverings

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.PeriodRing.ChangeOfRing
+import TauCeti.RepresentationTheory.PeriodRing.ChangeOfRing
 public import TauCeti.RingTheory.Perfectoid.ACris.AwayPeriod
 public import TauCeti.RingTheory.Perfectoid.AMax.AwayPeriod.Action
 public import TauCeti.RingTheory.Perfectoid.AMax.Galois
+public import TauCeti.RepresentationTheory.PeriodRing.Admissible
 
 /-!
 # Comparing `B⁺_cris[1/t]` with `B_max`

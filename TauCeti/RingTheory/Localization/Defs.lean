@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Field.Subfield.Basic
 public import Mathlib.RingTheory.Localization.Defs
-public import TauCeti.GroupTheory.MonoidLocalization.Basic
+import TauCeti.GroupTheory.MonoidLocalization.Basic
 import Mathlib.Algebra.Algebra.Tower
 import Mathlib.RingTheory.Localization.Basic
 

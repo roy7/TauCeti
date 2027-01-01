@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Dual.Opposite.Basic
-public import TauCeti.RingTheory.MatlisDuality.ArtinAlgebra
+import TauCeti.RingTheory.MatlisDuality.ArtinAlgebra
 import TauCeti.RingTheory.Artinian.FiniteLength
+public import TauCeti.RingTheory.MatlisDuality.Basic
+import TauCeti.RingTheory.MatlisDuality.Semilocal
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
 
 /-!
 # The Nakayama functor of an Artin algebra

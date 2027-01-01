@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeometricallyReduced.PerfectField
-public import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.GeometricallyReduced.PerfectField
+import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # Smooth affine groups over perfect fields

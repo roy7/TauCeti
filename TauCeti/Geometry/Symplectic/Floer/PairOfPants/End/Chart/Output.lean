@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RealChart
+import TauCeti.Analysis.Complex.RealChart
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Analysis.Complex.ThricePuncturedSphere.Exchange
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The positive end chart of the output end

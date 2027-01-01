@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Positive.Monotone
+import TauCeti.Analysis.InnerProductSpace.Positive.Monotone
 public import TauCeti.Analysis.InnerProductSpace.Projection.Completeness
+public import Mathlib.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+import TauCeti.Analysis.InnerProductSpace.Positive.Basic
+public import Mathlib.Analysis.InnerProductSpace.Positive
 
 /-!
 # Von Neumann's alternating projection theorem

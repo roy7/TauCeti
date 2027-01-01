@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Basic
 
 import TauCeti.Analysis.SpecialFunctions.Log.Base
 import TauCeti.RingTheory.Subsemiring.SpanSingleton
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The spectral gauge of a pseudouniformiser with compatible roots

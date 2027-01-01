@@ -5,10 +5,11 @@ Authors: Eduardo Nava-Hernández, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Spectrum
+import TauCeti.Analysis.Matrix.Spectrum
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Sum
+public import Mathlib.Analysis.Matrix.Spectrum
 
 /-!
 

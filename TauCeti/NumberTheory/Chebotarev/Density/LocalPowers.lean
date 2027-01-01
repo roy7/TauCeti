@@ -17,6 +17,8 @@ import TauCeti.NumberTheory.Cyclotomic.Aut
 import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
 import TauCeti.RingTheory.RootsOfUnity.Adjoin
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Local and global `n`-th powers via Chebotarev density

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Comp
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Comp
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Hom
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.MapsInfinity
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Isogenies commute with multiplication

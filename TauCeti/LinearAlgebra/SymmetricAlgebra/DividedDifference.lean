@@ -7,9 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear
-public import TauCeti.RingTheory.GradedAlgebra.Basic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear
+import TauCeti.RingTheory.GradedAlgebra.Basic
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Divided-difference operators on a symmetric algebra

@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.DivisionValues
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Weighted
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The division values of `℘` and `℘'` are weak forms

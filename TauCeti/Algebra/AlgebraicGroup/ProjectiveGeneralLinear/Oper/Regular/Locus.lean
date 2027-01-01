@@ -8,9 +8,13 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Poisson
 public import TauCeti.RingTheory.LaurentSeries.CoordinateAlgebra.Regular
 public import TauCeti.RingTheory.Poisson.Conormal
-public import TauCeti.RingTheory.Poisson.LaurentCoordinateAlgebra
+import TauCeti.RingTheory.Poisson.LaurentCoordinateAlgebra
 public import TauCeti.RingTheory.Poisson.Reduction
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import Mathlib.RingTheory.MvPolynomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The coisotropic locus of regular `PGL₂`-opers

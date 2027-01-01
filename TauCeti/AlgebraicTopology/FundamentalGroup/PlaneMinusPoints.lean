@@ -20,6 +20,8 @@ import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Basic
 import TauCeti.GroupTheory.CoprodI
 import TauCeti.Topology.Homotopy.DeformationRetract
 import TauCeti.Topology.MetricSpace.SeparatedBalls
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import Mathlib.Analysis.LocallyConvex.WithSeminorms
 
 /-!
 # The fundamental group of the plane minus finitely many points

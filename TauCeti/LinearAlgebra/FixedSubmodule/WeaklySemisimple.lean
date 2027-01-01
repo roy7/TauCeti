@@ -9,12 +9,14 @@ public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.LinearAlgebra.Projection
 public import Mathlib.RingTheory.OrzechProperty
-public import TauCeti.LinearAlgebra.FixedSubmodule
-public import TauCeti.LinearAlgebra.Pi
-public import TauCeti.LinearAlgebra.Pi.Map
-public import TauCeti.LinearAlgebra.Semisimple
+import TauCeti.LinearAlgebra.FixedSubmodule
+import TauCeti.LinearAlgebra.Pi
+import TauCeti.LinearAlgebra.Pi.Map
+import TauCeti.LinearAlgebra.Semisimple
 import TauCeti.LinearAlgebra.End.Prod
 import TauCeti.LinearAlgebra.Submodule.Transversality
+public import Mathlib.LinearAlgebra.Semisimple
+public import Mathlib.LinearAlgebra.FixedSubmodule
 
 /-!
 # Weak semisimplicity at the eigenvalue one

@@ -8,7 +8,7 @@ module
 public import Mathlib.RepresentationTheory.Tannaka
 public import TauCeti.NumberTheory.ModularForms.Adelization.Hecke.Cosets
 public import TauCeti.NumberTheory.ModularForms.Adelization.Nebentypus
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
 public import TauCeti.NumberTheory.ModularForms.Newforms.Eigenform
 public import TauCeti.NumberTheory.ModularForms.UnitaryEigenvalue
 public import TauCeti.RepresentationTheory.HeckeOperator.Basic
@@ -18,6 +18,7 @@ import TauCeti.NumberTheory.ModularForms.SlashActionRat
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel.Determinant
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel.Local.Factor
 import TauCeti.RingTheory.Ideal.Span.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.RingEigenvalue
 
 /-!
 # Hecke operators on adelic lifts

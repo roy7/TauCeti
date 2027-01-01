@@ -11,6 +11,10 @@ import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Crossing
 import TauCeti.Geometry.Manifold.Morse.Stable.Compactification
 import TauCeti.Geometry.Manifold.Morse.Stable.Unstable.Compactification
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The gluing equations of a broken half-trajectory

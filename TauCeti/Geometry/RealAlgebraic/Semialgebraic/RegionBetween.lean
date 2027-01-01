@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Semialgebraic band interpolation constraints

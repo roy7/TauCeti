@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Module.TransferInstance
 public import TauCeti.Algebra.Homology.DG.Bimodule.Defs
-public import TauCeti.Algebra.Homology.DG.Module.Right.Hom.Complex
+import TauCeti.Algebra.Homology.DG.Module.Right.Hom.Complex
 public import TauCeti.Algebra.Homology.DG.Module.Right.Yoneda
 
 /-!

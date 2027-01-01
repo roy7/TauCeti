@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Depth.Basic
 public import TauCeti.RingTheory.TrivSqZeroExt
+public import Mathlib.RingTheory.Depth.Basic
 
 /-!
 # Trivial square-zero extensions of depth zero

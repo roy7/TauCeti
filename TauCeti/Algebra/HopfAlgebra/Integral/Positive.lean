@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.HopfAlgebra.Integral
-public import TauCeti.Analysis.StarAlgebra.GNS.Basic
+import TauCeti.Analysis.StarAlgebra.GNS.Basic
+public import Mathlib.Analysis.Complex.Order
 
 /-!
 # Strict positivity of positive invariant integrals

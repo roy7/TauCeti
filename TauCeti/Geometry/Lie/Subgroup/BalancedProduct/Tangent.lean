@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.BalancedProduct
-public import TauCeti.Geometry.Lie.Adjoint.Basic
+import TauCeti.Geometry.Lie.Adjoint.Basic
 import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 
 /-!
 # The tangent space of `G ×_K Z` over a point fixed by `K`

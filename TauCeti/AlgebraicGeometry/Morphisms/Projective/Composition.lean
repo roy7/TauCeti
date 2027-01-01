@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.RelativelyAmple
-public import TauCeti.CategoryTheory.Limits.MorphismProperty
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.RelativelyAmple
+import TauCeti.CategoryTheory.Limits.MorphismProperty
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.Finite
 import TauCeti.AlgebraicGeometry.Modules.SchemeTheoreticSupport
 import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.BaseChange.Basic
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.Map
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.Projective.Basic
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
 
 /-!
 # Composites and finite products of projective morphisms

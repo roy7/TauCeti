@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Analytic.OfScalars
 public import TauCeti.Analysis.Asymptotics.Gevrey.Basic
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Growth
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Reciprocal.Reflection
+import TauCeti.Analysis.SpecialFunctions.Gamma.Growth
+import TauCeti.Analysis.SpecialFunctions.Gamma.Reciprocal.Reflection
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The formal Borel transform of level `k`

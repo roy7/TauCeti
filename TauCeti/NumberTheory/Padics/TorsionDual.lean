@@ -10,13 +10,15 @@ public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.LinearAlgebra.Dual.Defs
 public import Mathlib.LinearAlgebra.FreeModule.PID
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.NumberTheory.Padics.Module
+import TauCeti.NumberTheory.Padics.Module
 import TauCeti.Algebra.Module.Injective.PrincipalIdealRing
 import Mathlib.Algebra.Module.Projective
 import Mathlib.LinearAlgebra.BilinearMap
 import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
+import TauCeti.NumberTheory.Padics.Basic
+public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # `Ext¹(-, ℤ_p)` of a presented module is the dual of its `p`-power torsion

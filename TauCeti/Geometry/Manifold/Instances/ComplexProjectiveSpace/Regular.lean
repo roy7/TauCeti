@@ -15,6 +15,9 @@ import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Projectivizati
 import TauCeti.Geometry.Manifold.Projectivization.VectorField
 import TauCeti.Geometry.Manifold.VectorField.GlobalGeneration
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Holomorphic
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Holomorphic spheres in complex projective space are regular

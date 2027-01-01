@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
-public import TauCeti.Analysis.SpecificLimits.Normed
+import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
+import TauCeti.Analysis.SpecificLimits.Normed
 public import TauCeti.Analysis.Analytic.MultiIndex.TaylorCoeff
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Analysis.Normed.Group.FunctionSeries
 import Mathlib.Analysis.Calculus.FDeriv.Pi
 import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.MeasureTheory.Integral.TorusIntegral
 
 /-!
 # Multivariate Cauchy expansions on polydiscs

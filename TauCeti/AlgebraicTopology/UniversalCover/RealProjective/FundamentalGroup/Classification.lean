@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.FundamentalGroup.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.FundamentalGroup.Line
-public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.FundamentalGroup.Zero
-public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
+import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.FundamentalGroup.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.FundamentalGroup.Line
+import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.FundamentalGroup.Zero
+import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
+public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Basic
+public import Mathlib.Topology.Algebra.Projectivization
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Fundamental groups of real projective spaces in every dimension

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.TemperedDistribution
-public import TauCeti.Analysis.Pseudodifferential.Lp.Tempered
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.FourierMultiplier
+import TauCeti.Analysis.Pseudodifferential.Lp.Tempered
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.FourierMultiplier
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Little
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Postcomp
 import TauCeti.Analysis.Pseudodifferential.Symbol.Dyadic

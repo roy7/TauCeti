@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors, Wentao Li
 module
 
 public import Mathlib.RingTheory.Finiteness.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.SignedOpposite
+import TauCeti.Algebra.Category.GradedModuleCat.SignedOpposite
 public import TauCeti.Algebra.Homology.DG.Module.Opposite
 public import TauCeti.Algebra.Homology.DG.Module.Right.DGCategory
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Hom
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Grading
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Adjacent
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
 
 /-!
 # Zero-DG vertex projectives and their corner dictionary

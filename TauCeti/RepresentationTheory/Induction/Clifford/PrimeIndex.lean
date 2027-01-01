@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Table
-public import TauCeti.RepresentationTheory.Induction.FrobeniusReciprocity
+import TauCeti.RepresentationTheory.Induction.FrobeniusReciprocity
 public import TauCeti.RepresentationTheory.Induction.Inertia
 import Mathlib.GroupTheory.IndexNormal
 import TauCeti.RepresentationTheory.Induction.Mackey.Split
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.RepresentationTheory.Induction.Character
+public import TauCeti.RepresentationTheory.Induction.ClassFunction
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+import TauCeti.RepresentationTheory.Simple.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
 
 /-!
 # The induced branch of Clifford theory in prime index

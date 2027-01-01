@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HermitianDilation
 public import TauCeti.RepresentationTheory.Continuous.GraphSpace
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Adjoints and Hermitian dilations of equivariant operators

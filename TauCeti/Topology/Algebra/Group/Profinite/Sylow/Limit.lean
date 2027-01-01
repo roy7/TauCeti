@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Existence
+import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Existence
+public import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Limit
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Sylow pro-`p` subgroups as inverse limits of Sylow subgroups

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Lang.Grp
-public import TauCeti.AlgebraicGeometry.GroupScheme.Torsor
+import TauCeti.AlgebraicGeometry.GroupScheme.Lang.Grp
+import TauCeti.AlgebraicGeometry.GroupScheme.Torsor
 import TauCeti.AlgebraicGeometry.Frobenius.FieldPoints
 import TauCeti.AlgebraicGeometry.Geometrically.Connected
 import TauCeti.AlgebraicGeometry.RationalPoint.Image
+public import TauCeti.AlgebraicGeometry.Frobenius.GroupScheme
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.GrpObj
+public import Mathlib.CategoryTheory.Sites.SubcanonicalOver
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Torsors over a finite field

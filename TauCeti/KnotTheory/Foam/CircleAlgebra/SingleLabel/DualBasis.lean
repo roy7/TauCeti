@@ -7,7 +7,14 @@ module
 
 public import TauCeti.KnotTheory.Foam.CircleAlgebra.SingleLabel.Basic
 public import TauCeti.KnotTheory.Foam.CircleAlgebra.Trace
-public import TauCeti.Algebra.Algebra.Frobenius.AdjoinRoot.DualBasis
+import TauCeti.Algebra.Algebra.Frobenius.AdjoinRoot.DualBasis
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.RingTheory.AdjoinRoot.Horner
+import TauCeti.Algebra.Polynomial.DivX
+public import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Complementary dual bases for one-labelled circles

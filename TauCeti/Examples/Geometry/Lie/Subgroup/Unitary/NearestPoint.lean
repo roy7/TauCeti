@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.Examples
+import TauCeti.Geometry.Lie.Subgroup.Unitary.Examples
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.NearestPoint
 import TauCeti.Analysis.InnerProductSpace.Normalize
 import TauCeti.Analysis.Matrix.UnitaryGroup.Basic

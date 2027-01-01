@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.AtkinLehner.NewSpace
+import TauCeti.NumberTheory.ModularForms.AtkinLehner.NewSpace
 public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Sign
 public import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Descent
-public import TauCeti.NumberTheory.ModularForms.Newforms.FullEigenform
+import TauCeti.NumberTheory.ModularForms.Newforms.FullEigenform
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # The bad-prime eigenvalue of a newform when `p` exactly divides the level

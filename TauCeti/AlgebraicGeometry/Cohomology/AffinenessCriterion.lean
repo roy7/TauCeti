@@ -6,16 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.LocallyFree
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
-public import TauCeti.AlgebraicGeometry.Cohomology.Affine
-public import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Image.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Sequence
-public import TauCeti.AlgebraicGeometry.Modules.LinearCombination
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.AlgebraicGeometry.Cohomology.Affine
+import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
+import TauCeti.AlgebraicGeometry.IdealSheaf.Image.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.Sequence
+import TauCeti.AlgebraicGeometry.Modules.LinearCombination
 import Mathlib.Algebra.Category.Grp.Zero
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Cohomology
 import TauCeti.AlgebraicGeometry.VectorBundle.Free.Basic
 import TauCeti.CategoryTheory.Thin
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
+public import TauCeti.AlgebraicGeometry.Modules.Unit
 
 /-!
 # Serre's criterion for affineness

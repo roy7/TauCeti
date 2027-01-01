@@ -7,6 +7,11 @@ module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.GaloisCategory
 public import TauCeti.CategoryTheory.Action.ProfiniteCompletion
+public import TauCeti.CategoryTheory.Galois.Transport
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The profinite fundamental group of the finite-cover fibre functor

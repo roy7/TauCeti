@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.PrescribedAction
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.W1p
+import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.W1p
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Geometry.Symplectic.Floer.Plane.End.Data
@@ -15,6 +15,10 @@ import TauCeti.Geometry.Symplectic.Floer.Pregluing.Convergence.BandChart
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.EndChart.APriori
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization.Bounds
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.ThinNeck
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
 
 /-!
 # Floer planes that converge without breaking converge in `W^{1,p}`

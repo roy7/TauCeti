@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Geometry.Convex.PolyhedralCochain.Basic
 public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Basic
-public import TauCeti.Geometry.ScatteringDiagram.Path.Log
+import TauCeti.Geometry.ScatteringDiagram.Path.Log
 public import TauCeti.Geometry.ScatteringDiagram.WallSpace.Joint
 import TauCeti.Analysis.Convex.Polyhedron.Rational.Direction
+public import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Sum
 
 /-!
 # Loop obstructions for directed scattering diagrams

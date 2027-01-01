@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupExtension.LiftObstruction
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression.Character
-import Mathlib.GroupTheory.NoncommCoprod
+import TauCeti.GroupTheory.GroupExtension.LiftObstruction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression.Character
+public import Mathlib.GroupTheory.NoncommCoprod
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.DiscreteTransgression
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ConjInvariants
+public import Mathlib.GroupTheory.GroupExtension.Defs
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lifts through a central extension with a prescribed restriction

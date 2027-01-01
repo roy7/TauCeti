@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GaloisRepresentation.FrobeniusRecognition
+import TauCeti.NumberTheory.GaloisRepresentation.FrobeniusRecognition
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.DenseRecognition
+public import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Chebotarev
+public import Mathlib.NumberTheory.NumberField.DirichletDensity
+public import TauCeti.RepresentationTheory.Semisimplification
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Recognition of global Galois representations by Frobenius traces

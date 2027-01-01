@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Analytic.MultiIndex.TaylorCoeff
-public import TauCeti.NumberTheory.Transcendental.Baker.Schwarz
+import TauCeti.NumberTheory.Transcendental.Baker.Schwarz
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 import TauCeti.Analysis.Complex.PowerSeries.Polydisc
 import TauCeti.GroupTheory.Perm.FiberSubgroup
+public import TauCeti.NumberTheory.Transcendental.Baker.MDeriv
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Mixed partial derivatives, Taylor coefficients and Schwarz's lemma for Cartesian products

@@ -7,9 +7,10 @@ module
 
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.OfModule
+import TauCeti.RepresentationTheory.OfModule
 import TauCeti.LinearAlgebra.TensorProduct.Balanced.IsTensorProduct
 import TauCeti.RingTheory.TensorProduct.MonoidAlgebra
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Extension of scalars of a group-algebra module is scalar extension of the representation

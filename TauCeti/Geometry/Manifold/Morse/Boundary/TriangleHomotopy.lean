@@ -8,6 +8,11 @@ module
 public import TauCeti.Analysis.Calculus.Morse.TriangleBase
 public import TauCeti.Geometry.Manifold.Morse.Boundary.DegreeOneHomotopy
 import TauCeti.Data.Set.Card
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The mod-two triangle homotopy of a composition of continuations

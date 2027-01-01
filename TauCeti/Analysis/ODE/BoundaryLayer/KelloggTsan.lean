@@ -10,6 +10,7 @@ import TauCeti.Analysis.Calculus.ContDiff.IntervalExtension
 import TauCeti.Analysis.Calculus.Deriv.MeanValue
 import TauCeti.Analysis.ODE.BoundaryLayer.FirstOrder
 import TauCeti.Analysis.ODE.SecondOrder.Comparison
+import TauCeti.Analysis.Calculus.IteratedDeriv.Basic
 
 /-!
 # The Kellogg–Tsan derivative bounds

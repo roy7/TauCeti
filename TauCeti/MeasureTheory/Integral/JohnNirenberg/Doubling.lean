@@ -10,6 +10,7 @@ import TauCeti.Data.Real.Supremum
 import TauCeti.MeasureTheory.Covering.DensityTheorem
 import TauCeti.MeasureTheory.Integral.Average.Oscillation
 import TauCeti.MeasureTheory.Integral.Average.Oscillation.LevelShift
+import TauCeti.MeasureTheory.Integral.Average
 
 /-!
 # Geometric decay of level sets of `BMO` functions on doubling spaces

@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Aspherical.Homology
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Loop
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Uniqueness
+import TauCeti.RepresentationTheory.Homological.GroupHomology.LowDegree
 
 /-!
 # The first homology of a CW `K(G, 1)`

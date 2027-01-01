@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.AffineTransitionLimit
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Limit.Hom.OnCover
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Limit.Hom.OnCover
 import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
 import TauCeti.AlgebraicGeometry.Limits.Affine.OpensDiagram
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
@@ -14,6 +14,13 @@ import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Coherence
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Extension.FinitePresentation
 import TauCeti.CategoryTheory.Functor.Basic
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FinitePresentation
+import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finitely presented modules on a limit come from a finite stage

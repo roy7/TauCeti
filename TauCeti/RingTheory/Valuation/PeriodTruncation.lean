@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Valuation.Integers
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import TauCeti.RingTheory.DeltaRing.Basic
-public import TauCeti.RingTheory.Valuation.Basic
+import TauCeti.RingTheory.Valuation.Basic
 
 /-!
 # Fontaine's filtered truncation of a valuation ring

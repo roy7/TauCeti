@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Chain.Induction
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Chain.Induction
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Transport
-public import TauCeti.NumberTheory.HilbertSymbol.Binary
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
+import TauCeti.NumberTheory.HilbertSymbol.Binary
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.RingTheory.Henselian
+import TauCeti.Algebra.BigOperators.Finset.Pairs
 
 /-!
 # The local Hasse invariant

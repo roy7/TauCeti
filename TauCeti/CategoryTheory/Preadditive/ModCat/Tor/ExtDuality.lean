@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 public import Mathlib.CategoryTheory.Linear.Yoneda
 public import TauCeti.CategoryTheory.Abelian.Projective.Ext
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Dual
+import TauCeti.CategoryTheory.Preadditive.ModCat.Dual
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Dual
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Linear
 

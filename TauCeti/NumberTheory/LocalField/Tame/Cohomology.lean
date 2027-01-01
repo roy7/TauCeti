@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Tame.Quotient
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 public import TauCeti.NumberTheory.LocalField.Unramified.Cohomology
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.Evaluation
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Cocycle

@@ -10,6 +10,8 @@ public import TauCeti.Topology.VectorBundle.Projectivization.StiefelWhitney
 import Mathlib.Topology.Algebra.Module.Equiv.Submodule
 import TauCeti.Topology.VectorBundle.OrthonormalFrame.Associated
 import TauCeti.Topology.VectorBundle.Thom.FiberwiseEquiv
+import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Changing the model space of a projectivization

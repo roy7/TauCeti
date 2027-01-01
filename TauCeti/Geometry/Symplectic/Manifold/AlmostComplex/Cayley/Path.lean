@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Symplectic.Cayley.Smooth
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback
 import TauCeti.Geometry.Symplectic.Cayley.Bundle.Smooth
 import TauCeti.Topology.VectorBundle.Coordinates
+import TauCeti.Geometry.Symplectic.Cayley.Bundle.Basic
 
 /-!
 # Smooth Cayley paths of almost complex structures

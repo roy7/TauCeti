@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Eisenstein.PowerBasis
+import TauCeti.NumberTheory.LocalField.Eisenstein.PowerBasis
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.NumberTheory.LocalField.Monogenic
 import TauCeti.RingTheory.Polynomial.Eisenstein.LocalRing
 import TauCeti.RingTheory.Polynomial.Eisenstein.Minpoly
 import TauCeti.RingTheory.DiscreteValuationRing.TotallyRamified
+public import TauCeti.NumberTheory.LocalField.RamificationIndex
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Totally ramified extensions of local fields are Eisenstein

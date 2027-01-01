@@ -13,6 +13,7 @@ import TauCeti.Algebra.Lie.Submodule.Atom
 import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Differential
 import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Differential
 import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.HighestWeight
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Gelfand–Tsetlin lines are joint eigenlines of the Gelfand–Tsetlin generators

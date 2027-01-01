@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Basic
-public import TauCeti.AlgebraicGeometry.Fibers.MorphismProperties
+import TauCeti.AlgebraicGeometry.Fibers.MorphismProperties
 
 /-!
 # Isogenies on the fibres of abelian schemes

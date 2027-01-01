@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.Trace.Basic
-public import TauCeti.RingTheory.SimpleModule.Isotypic
+import TauCeti.RingTheory.SimpleModule.Isotypic
+public import Mathlib.RingTheory.SimpleModule.Isotypic
 
 /-!
 # Traces of simple modules

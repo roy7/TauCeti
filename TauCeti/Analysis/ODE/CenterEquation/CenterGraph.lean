@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Basic
-public import TauCeti.Analysis.ODE.CenterEquation.ExponentialRemainder
+import TauCeti.Analysis.ODE.CenterEquation.ExponentialRemainder
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Comp
@@ -15,6 +15,8 @@ import Mathlib.Analysis.Calculus.FDeriv.Linear
 import Mathlib.Analysis.Calculus.FDeriv.Comp
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Asymptotics.Lemmas
+public import TauCeti.Analysis.ODE.CenterEquation
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # Fold bounds for a trajectory on or near a center graph

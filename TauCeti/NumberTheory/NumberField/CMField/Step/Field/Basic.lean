@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Conjugation
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Conjugation
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.Step.Basic
 import TauCeti.FieldTheory.Galois.Abelian.Maximal
 import TauCeti.FieldTheory.Galois.OpenSubgroup
 import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.TotallyPositiveNorm
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Image
 import TauCeti.RingTheory.DedekindDomain.Different.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.Symmetrize
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteArtinMap
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
 
 /-!
 # The step field of a Galois character of a CM field

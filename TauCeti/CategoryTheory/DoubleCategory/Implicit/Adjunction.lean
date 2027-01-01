@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.DoubleCategory.Implicit.TwoCategory
 public import TauCeti.CategoryTheory.DoubleCategory.Representation.Adjunction
 import TauCeti.CategoryTheory.Bicategory.Adjunction.Pseudofunctor
+public import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
 
 /-!
 # Singleton-path adjunctions in implicit 2-categories

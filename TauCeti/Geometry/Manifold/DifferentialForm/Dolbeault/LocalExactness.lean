@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ComplexManifold
+import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ComplexManifold
 public import TauCeti.Analysis.Complex.Polydisc.Basic
-public import TauCeti.Analysis.Complex.Wirtinger.Polydisc
+import TauCeti.Analysis.Complex.Wirtinger.Polydisc
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Leibniz
 import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Opens.Contraction
+import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ModelSpace
+public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Opens.ModelSpace
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
 
 /-!
 # Local exactness for smooth forms of type `(p,q)`

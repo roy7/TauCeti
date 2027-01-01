@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Adic
-public import TauCeti.RingTheory.WittVector.Complete
+import TauCeti.RingTheory.Huber.Adic
+import TauCeti.RingTheory.WittVector.Complete
+public import Mathlib.RingTheory.WittVector.Teichmuller
+public import TauCeti.RingTheory.Huber.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Witt vectors with the `(p, [ϖ])`-adic topology: Huber structure and Tate criterion

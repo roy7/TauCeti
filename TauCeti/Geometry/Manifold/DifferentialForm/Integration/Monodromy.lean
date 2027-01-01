@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
 public import TauCeti.Geometry.Manifold.DifferentialForm.LocalPrimitive.Basic
-public import TauCeti.Geometry.Manifold.Topology
+import TauCeti.Geometry.Manifold.Topology
 public import Mathlib.Topology.Homotopy.Lifting
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 

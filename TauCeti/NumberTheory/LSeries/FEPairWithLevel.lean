@@ -9,8 +9,8 @@ public import TauCeti.NumberTheory.LSeries.AbstractFuncEq
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.Normed.Module.Connected
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.Analysis.Asymptotics.Lemmas
-public import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import TauCeti.Analysis.Asymptotics.Lemmas
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
 
 /-!
 # Functional-equation pairs with a level

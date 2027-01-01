@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Positive
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.PermutationGL
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.PermutationGL
 -- The units of an ordered field are infinite, hence nontrivial, which the coordinate permutation of
 -- a monomial matrix needs.
 public import Mathlib.Algebra.CharZero.Infinite
 public import TauCeti.Algebra.GroupWithZero.Units.Basic
 import Mathlib.Data.Finite.Perm
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
 
 /-!
 # The restricted Weyl group of the general linear group

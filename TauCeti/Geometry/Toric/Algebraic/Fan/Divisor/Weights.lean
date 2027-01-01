@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Toric.Algebraic.Divisor.ClassGroup
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Ray
-public import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
 
 /-!
 # Character weights of invariant divisors

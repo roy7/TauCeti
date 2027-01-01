@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Gibbs.Specification
 public import Mathlib.Data.Matrix.Mul
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Positive homogeneous Markov specifications on `ℤ`

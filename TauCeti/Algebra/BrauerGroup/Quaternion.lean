@@ -13,12 +13,12 @@ module
 -- `TauCeti.BrauerGroup.orderOf_mk_eq_two_of_algEquiv_op` and `TauCeti.Algebra.IsSplittingField`,
 -- and with the order results Mathlib's `orderOf`, which occurs in the statement of the order
 -- computation below; that is why `Mathlib.GroupTheory.OrderOfElement` is not imported again here.
-public import TauCeti.Algebra.BrauerGroup.Splitting
+import TauCeti.Algebra.BrauerGroup.Splitting
 -- `TauCeti.Algebra.CentralSimple.Quaternion` is imported publicly because `ℍ[ℝ]` occurs in every
 -- statement below; it re-exports `Mathlib.Algebra.Quaternion`, hence the `ℍ[·]` notation and
 -- quaternion conjugation `Quaternion.starAe`, and `TauCeti.Quaternion.instIsCentral`, which is what
 -- puts `ℍ[ℝ]` in the scope of the Brauer-group API at all.
-public import TauCeti.Algebra.CentralSimple.Quaternion
+import TauCeti.Algebra.CentralSimple.Quaternion
 -- `TauCeti.Algebra.Quaternion.BrauerClass` is imported publicly because
 -- `BrauerGroup.quaternionClass` occurs in
 -- `TauCeti.BrauerGroup.quaternionClass_neg_one_neg_one_real`.
@@ -27,6 +27,9 @@ public import TauCeti.Algebra.Quaternion.BrauerClass
 -- the worked examples closing the file, so downstream importers do not pay for them.
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.BrauerGroup.BaseChange
+public import TauCeti.Algebra.Central.Quaternion
+public import Mathlib.Algebra.CharP.Invertible
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # The Brauer class of the real quaternions has order two

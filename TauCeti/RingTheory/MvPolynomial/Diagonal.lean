@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.MvPolynomial
-public import TauCeti.RingTheory.Kaehler.Diagonal
-public import TauCeti.RingTheory.MvPolynomial.Triangular
+import TauCeti.RingTheory.Kaehler.Diagonal
+import TauCeti.RingTheory.MvPolynomial.Triangular
+public import TauCeti.RingTheory.TensorProduct.Enveloping
+public import Mathlib.RingTheory.Kaehler.Basic
+public import Mathlib.RingTheory.Regular.RegularSequence
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The diagonal of a polynomial algebra

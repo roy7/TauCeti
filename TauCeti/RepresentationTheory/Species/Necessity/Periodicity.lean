@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Species.Necessity.Basic
+import TauCeti.RepresentationTheory.Species.Necessity.Basic
+import TauCeti.RepresentationTheory.Species.Necessity.Reflection
+public import TauCeti.RepresentationTheory.Species.Necessity.Vectors
+public import TauCeti.RepresentationTheory.Species.Reconstruction
 
 /-!
 # Periodicity of the dimension multipliers

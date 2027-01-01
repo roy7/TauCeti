@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Cech
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Cech
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.CauchyRiemann
-public import TauCeti.Topology.Sheaves.Cech.Cocycle.Class
+import TauCeti.Topology.Sheaves.Cech.Cocycle.Class
 import TauCeti.Geometry.Manifold.PartitionOfUnity.CechSplitting
 import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.LocalForcing
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Smooth
+public import TauCeti.Topology.Sheaves.Cech.Cocycle.Basic
+public import TauCeti.Topology.Sheaves.CoverSystems
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Čech cocycles of holomorphic sections and smooth `(0,1)`-forms

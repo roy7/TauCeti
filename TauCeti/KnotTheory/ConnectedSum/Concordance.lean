@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Concordance
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Concordance
 public import TauCeti.KnotTheory.ConnectedSum.Basic
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The connected sum of concordances

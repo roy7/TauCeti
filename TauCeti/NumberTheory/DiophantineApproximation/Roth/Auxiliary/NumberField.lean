@@ -8,10 +8,13 @@ module
 public import Mathlib.NumberTheory.Height.NumberField
 public import TauCeti.MeasureTheory.Measure.Lebesgue.SimplexVolume.Basic
 public import TauCeti.NumberTheory.Height.MvPolynomial
-public import TauCeti.RingTheory.MvPolynomial.IndexConditions
+import TauCeti.RingTheory.MvPolynomial.IndexConditions
 import TauCeti.Analysis.SpecialFunctions.Log.Limits
 import TauCeti.MeasureTheory.Measure.Lebesgue.SimplexVolume.Asymptotics
 import TauCeti.NumberTheory.Height.Arakelov.RelativeSiegel
+public import TauCeti.RingTheory.MvPolynomial.WeightedIndex
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The auxiliary polynomial over a number field

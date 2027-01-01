@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.FieldTheory.MilnorK.RestrictionKernel
+import TauCeti.FieldTheory.MilnorK.RestrictionKernel
 
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.FieldTheory.PrimeToClosure
 import TauCeti.RingTheory.MilnorK.Sign
+public import TauCeti.FieldTheory.PExtension.Basic
+public import TauCeti.RingTheory.MilnorK.Grading
 
 /-!
 # Checks for the kernel of restriction on Milnor K-groups

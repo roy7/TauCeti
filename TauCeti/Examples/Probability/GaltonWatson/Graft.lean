@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.Graft
+import TauCeti.Probability.GaltonWatson.Graft
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
 import TauCeti.Probability.GaltonWatson.SubtreeIndependence
+public import TauCeti.Probability.GaltonWatson.Tree
+public import TauCeti.Combinatorics.Tree.Plane.Graft
 
 /-!
 # Examples: grafting on BGW trees and on Kesten's tree

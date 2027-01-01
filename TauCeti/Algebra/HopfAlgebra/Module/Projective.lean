@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Bialgebra.Module.Finsupp
-public import TauCeti.Algebra.HopfAlgebra.Module.Regular
+import TauCeti.Algebra.Bialgebra.Module.Finsupp
+import TauCeti.Algebra.HopfAlgebra.Module.Regular
 public import Mathlib.LinearAlgebra.TensorProduct.Projective
+public import TauCeti.Algebra.Bialgebra.Module.TensorProduct
+public import Mathlib.RingTheory.HopfAlgebra.Basic
 
 /-!
 # Tensor products with projective modules over a Hopf algebra

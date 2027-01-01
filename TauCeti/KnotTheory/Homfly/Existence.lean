@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Braid.HeckeSkein
+import TauCeti.GroupTheory.SpecificGroups.Braid.HeckeSkein
 public import TauCeti.KnotTheory.Homfly.Specialization
 public import TauCeti.KnotTheory.Jimbo.Normalization
 import Mathlib.Algebra.MonoidAlgebra.Lift
 import TauCeti.KnotTheory.Markov.Skein
+import TauCeti.KnotTheory.Jimbo.Stabilization
+import TauCeti.KnotTheory.Jimbo.StrandInclusion
 
 /-!
 # Existence of the HOMFLY polynomial

@@ -11,6 +11,9 @@ import Mathlib.Analysis.Matrix.MeasurableSpace
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Data.Fintype.Fin
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The invariant measure on affine flats

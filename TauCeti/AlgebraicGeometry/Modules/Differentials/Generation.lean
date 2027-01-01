@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Stalk
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Stalk
 import TauCeti.RingTheory.Kaehler.LocalRing
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
 
 /-!
 # Generation of the differentials at a point

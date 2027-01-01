@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.PullbackGroupoid
+import TauCeti.Geometry.Manifold.PullbackGroupoid
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame.Pullback
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Chart readings of pulled-back sections

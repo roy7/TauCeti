@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.Norm.Index
-public import TauCeti.FieldTheory.Galois.Complex
-public import TauCeti.RingTheory.Norm.Archimedean
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.CyclicAutomorphism
+import TauCeti.FieldTheory.GaloisCohomology.Norm.Index
+import TauCeti.FieldTheory.Galois.Complex
+import TauCeti.RingTheory.Norm.Archimedean
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.CyclicAutomorphism
 import Mathlib.Analysis.Complex.Polynomial.Basic
+public import TauCeti.RepresentationTheory.Cyclic.Automorphism
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
+import Mathlib.RepresentationTheory.Homological.GroupCohomology.Hilbert90
+import Mathlib.RingTheory.Complex
+import TauCeti.FieldTheory.Galois.Basic
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # Archimedean multiplicative-group Herbrand quotients

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.GramSchmidt.LLL.Basic
 import TauCeti.Analysis.InnerProductSpace.CompleteSquare
 import TauCeti.Analysis.InnerProductSpace.GramSchmidt.Swap
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The exchange step of the LLL algorithm

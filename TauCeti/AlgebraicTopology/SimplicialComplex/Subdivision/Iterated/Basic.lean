@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.SimplicialApproximation
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Homeomorph
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Homeomorph
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Algebra.Order.BigOperators.Sum.CommonLowerBound
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
 import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Ball
 import TauCeti.Order.Chain
 import TauCeti.Topology.MetricSpace.Lebesgue
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Realization
 
 /-!
 # Iterated barycentric subdivisions and the simplicial approximation theorem

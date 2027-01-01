@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Scheme.Place.Injective
+import TauCeti.AlgebraicGeometry.Scheme.Place.Injective
 public import TauCeti.FieldTheory.FunctionField.Repartition.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.Place.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The repartition of a rational function outside an open subset

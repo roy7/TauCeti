@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
-public import TauCeti.Algebra.Homology.HomologicalComplex.MapHomologyFunctorIso
+import TauCeti.Algebra.Homology.HomologicalComplex.MapHomologyFunctorIso
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
+public import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 
 /-!
 # Changing the category of coefficients of twisted singular homology

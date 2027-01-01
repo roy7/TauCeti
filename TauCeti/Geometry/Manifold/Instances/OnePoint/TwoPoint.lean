@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.SecondJet.Basic
+import TauCeti.Geometry.Manifold.Instances.OnePoint.SecondJet.Basic
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Stabilizer
 public import TauCeti.GroupTheory.GroupAction.FixingSubgroup
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Deriv
 import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
+import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The two-point orbit map of the Möbius action and the first-jet chart

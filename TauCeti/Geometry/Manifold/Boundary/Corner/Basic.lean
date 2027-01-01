@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.Boundary.Collar.Local
 public import Mathlib.Topology.Instances.NNReal.Lemmas
 import Mathlib.Analysis.Real.Sqrt
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Prod
+import TauCeti.Geometry.Manifold.Boundary.Collar.Basic
+public import TauCeti.Geometry.Manifold.Boundary.Model
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The corner of a product of half-spaces, topologically

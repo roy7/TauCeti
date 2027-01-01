@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
-public import TauCeti.RepresentationTheory.Continuous.TopRep.KernelCokernel
+import TauCeti.RepresentationTheory.Continuous.TopRep.KernelCokernel
 
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 

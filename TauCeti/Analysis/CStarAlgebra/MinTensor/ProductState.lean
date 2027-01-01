@@ -6,16 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Commutative
-public import TauCeti.Analysis.CStarAlgebra.Matrix.Trace.Basic
+import TauCeti.Analysis.CStarAlgebra.Matrix.Trace.Basic
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.Functional
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.Matrix.Basic
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.Scalar
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Unital
-public import TauCeti.Analysis.CStarAlgebra.PositiveLinearFunctional.Gram
-public import TauCeti.Analysis.CStarAlgebra.State.Space
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Unital
+import TauCeti.Analysis.CStarAlgebra.PositiveLinearFunctional.Gram
+import TauCeti.Analysis.CStarAlgebra.State.Space
 public import TauCeti.Analysis.CStarAlgebra.State.Tracial
 import Mathlib.Analysis.Matrix.Order
 import Mathlib.LinearAlgebra.TensorProduct.Finiteness
+public import TauCeti.Analysis.CStarAlgebra.TensorProduct.Unital
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Product states and product functionals on the minimal tensor product

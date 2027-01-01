@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Geometry.Convex.Cone.FiniteGeneration
-public import TauCeti.Geometry.Convex.Cone.FiniteDuality
+import TauCeti.Geometry.Convex.Cone.FiniteGeneration
+import TauCeti.Geometry.Convex.Cone.FiniteDuality
+public import Mathlib.Geometry.Convex.Cone.DualFinite
+import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-!
 # Minkowski–Weyl duality for pointed cones

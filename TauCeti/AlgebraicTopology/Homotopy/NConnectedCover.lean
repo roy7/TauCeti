@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.HomotopyEquiv
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.LoopSpace
+import TauCeti.AlgebraicTopology.EilenbergMacLane.HomotopyEquiv
+import TauCeti.AlgebraicTopology.EilenbergMacLane.LoopSpace
 public import TauCeti.AlgebraicTopology.Homotopy.KillHomotopyGroups
-public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
 public import TauCeti.Topology.Homotopy.MappingPath.Exact
-public import TauCeti.Topology.Homotopy.MappingPath.PathFibration
-public import TauCeti.Topology.Homotopy.SerreFibration.Connected
+import TauCeti.Topology.Homotopy.MappingPath.PathFibration
+import TauCeti.Topology.Homotopy.SerreFibration.Connected
+import TauCeti.Topology.Homotopy.MappingPath.WeakHomotopyEquivalence
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The `n`-connected cover of a space

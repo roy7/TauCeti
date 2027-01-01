@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.HomotopyEquiv
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.HomotopyEquiv
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
 import TauCeti.Geometry.Manifold.Boundary.FundamentalGroupoid
 import Mathlib.Tactic.TypeStar
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Simply connected interior vertex stars

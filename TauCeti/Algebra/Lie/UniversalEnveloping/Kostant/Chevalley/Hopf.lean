@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Chevalley.Straightening
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Functoriality
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Functoriality
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.MixedBasis.Coalgebra
-public import TauCeti.Algebra.Lie.Chevalley.SignComparison
+import TauCeti.Algebra.Lie.Chevalley.SignComparison
 public import TauCeti.Algebra.Lie.BaseChange.Hom
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootNormalization
 import TauCeti.Algebra.Module.Submodule.Lattice
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.OrderedCoproduct
+public import Mathlib.LinearAlgebra.RootSystem.Base
+import Mathlib.RingTheory.HopfAlgebra.Convolution
 
 /-!
 # The full-lattice Kostant form as an integral Hopf algebra

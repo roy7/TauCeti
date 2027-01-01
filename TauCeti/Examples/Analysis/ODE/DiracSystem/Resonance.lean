@@ -9,6 +9,8 @@ public import TauCeti.Analysis.ODE.DiracSystem.Resonance.Basic
 public import TauCeti.Analysis.ODE.DiracSystem.Resonance.Factor
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks for resonance sets and resonance-free points

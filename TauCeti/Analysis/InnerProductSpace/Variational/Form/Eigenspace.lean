@@ -10,6 +10,7 @@ public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Con
 import Mathlib.Order.Northcott
 import TauCeti.Analysis.Normed.Operator.Compact.Estimate
 import TauCeti.Analysis.Normed.Operator.Compact.Orthonormal
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # Variational eigenspaces of a compact form pair

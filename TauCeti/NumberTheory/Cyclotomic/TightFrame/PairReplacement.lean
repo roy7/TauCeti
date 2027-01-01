@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Cyclotomic.TightFrame.Basic
-public import TauCeti.RingTheory.Trace.EmbeddingsMatrix
+import TauCeti.NumberTheory.Cyclotomic.TightFrame.Basic
+import TauCeti.RingTheory.Trace.EmbeddingsMatrix
 import TauCeti.RingTheory.RootsOfUnity.Complex
+public import Mathlib.RingTheory.Trace.Basic
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # Pairing inverse powers of a root of unity with trace-dual vectors

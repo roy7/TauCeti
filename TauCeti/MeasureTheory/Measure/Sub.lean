@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Sub
 public import Mathlib.MeasureTheory.Measure.GiryMonad
-public import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.Dirac
 
 /-!
 # Removing one occurrence from a measure

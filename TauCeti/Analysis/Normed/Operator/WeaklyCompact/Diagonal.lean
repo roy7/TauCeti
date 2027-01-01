@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Analysis.Normed.Operator.WeaklyCompact.Basic
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Bidual
-public import TauCeti.Analysis.Normed.Operator.Compact.Diagonal
+import TauCeti.Analysis.Normed.Operator.Compact.Diagonal
 public import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
 public import TauCeti.Analysis.Normed.Lp.BoundedContinuous
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Diagonal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weakly compact diagonal operators on the space of null families

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Exact
-public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Unital
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Exact
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Unital
 public import TauCeti.Analysis.Fredholm.Adjoint
 public import TauCeti.Analysis.Normed.Operator.Compact.Calkin
 import TauCeti.Analysis.CStarAlgebra.Projection.KZero.BoundedOperator
@@ -15,6 +15,10 @@ import TauCeti.Analysis.Fredholm.Polar
 import TauCeti.Analysis.Fredholm.SelfAdjoint
 import TauCeti.Analysis.InnerProductSpace.Polar.Bounded
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent.BoundedOperator
+public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Basic
+public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Unital
+import TauCeti.Analysis.Fredholm.CompactPerturbation
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The index map of the Calkin extension

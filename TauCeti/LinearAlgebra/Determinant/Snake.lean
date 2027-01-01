@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Module.SnakeLemma
 public import TauCeti.LinearAlgebra.Determinant.DirectSum.LinearMap
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # The determinant line of a map of short exact sequences

@@ -7,7 +7,8 @@ Authors: jcguu95
 module
 
 public import TauCeti.Algebra.Lie.Heisenberg.Fock.Basic
-public import TauCeti.RingTheory.Derivation.LocallyNilpotent
+import TauCeti.RingTheory.Derivation.LocallyNilpotent
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-! # Local nilpotence of nonnegative Fock modes and finite positive currents
 

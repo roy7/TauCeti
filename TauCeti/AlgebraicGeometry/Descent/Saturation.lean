@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Descent.Open
+import TauCeti.CategoryTheory.EquivalenceRelation
 
 /-!
 # Saturating opens of a descent datum

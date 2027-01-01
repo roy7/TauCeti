@@ -7,6 +7,10 @@ module
 
 public import Mathlib.Algebra.Central.Basic
 public import TauCeti.RingTheory.HochschildCohomology.Matrix.Derivation
+public import TauCeti.RingTheory.HochschildCohomology.Bimodule
+import TauCeti.RingTheory.HochschildCohomology.Separable
+import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
+import TauCeti.Algebra.Ring.NegOnePow
 
 /-!
 # Hochschild cohomology and derivations of `k` and `M₂(k)`

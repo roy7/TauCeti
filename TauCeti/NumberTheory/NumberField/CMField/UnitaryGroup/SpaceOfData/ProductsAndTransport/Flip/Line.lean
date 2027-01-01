@@ -7,7 +7,10 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ProductsAndTransport.Flip.ThetaFunctional
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SignedSpace
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Scalar
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Scalar
+public import TauCeti.NumberTheory.NumberField.CMField.IntegralAdeleNorm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Algebra.Star.Unitary.Basic
 
 /-!
 # The flip of a line

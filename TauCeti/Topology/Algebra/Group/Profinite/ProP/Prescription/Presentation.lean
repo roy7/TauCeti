@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Prescription
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.MinimalPresentation
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Prescription
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.MinimalPresentation
+import TauCeti.Topology.Algebra.Group.CrossedHom
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.CompatibleSystem
+public import TauCeti.Topology.Algebra.Group.Profinite.Presentation.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
+public import TauCeti.Algebra.Group.CrossedHom
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The prescription property of a presented pro-`p` group

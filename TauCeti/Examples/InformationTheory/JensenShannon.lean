@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Bernoulli
-public import TauCeti.InformationTheory.JensenShannon.BinaryEntropy
+import TauCeti.InformationTheory.JensenShannon.BinaryEntropy
 import TauCeti.InformationTheory.KullbackLeibler.Bernoulli
 import TauCeti.Probability.Distributions.Bernoulli.Basic
 

@@ -8,6 +8,10 @@ module
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
 public import TauCeti.Analysis.ODE.TrajectoryOperator.HalfLine
 public import TauCeti.LinearAlgebra.Determinant.InfSup
+import TauCeti.Analysis.ODE.EnergyEstimate.Lyapunov
+import TauCeti.Analysis.ODE.EnergyEstimate.Cokernel
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The determinant line of the trajectory operator

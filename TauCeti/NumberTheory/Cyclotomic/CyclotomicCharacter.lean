@@ -7,8 +7,9 @@ module
 
 public import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
 public import TauCeti.Algebra.Algebra.Equiv
-public import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.NumberTheory.Padics.RingHoms
 public import TauCeti.RingTheory.RootsOfUnity.ZMod
+public import Mathlib.Topology.Instances.ZMod
 
 /-!
 # Naturality of the cyclotomic character

@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Induced.DualWeylModule
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Weight
-public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.GroupLike
+import TauCeti.Algebra.Bialgebra.MonoidAlgebra.GroupLike
 public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Character
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Induced
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
 
 /-!
 # The formal character of the lower-Borel induced module of GLₙ

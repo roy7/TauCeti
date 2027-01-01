@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Crosscut.Path
+import TauCeti.Analysis.Complex.Conformal.Crosscut.Path
 public import TauCeti.Topology.JordanCurve.Basic
 import TauCeti.Analysis.Complex.Conformal.Crosscut.Endpoints
 import TauCeti.Analysis.Complex.Conformal.Crosscut.Image
 import TauCeti.Topology.JordanCurve.Path
+public import TauCeti.Analysis.Complex.Conformal.LengthArea
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The distinct-end case of an image crosscut

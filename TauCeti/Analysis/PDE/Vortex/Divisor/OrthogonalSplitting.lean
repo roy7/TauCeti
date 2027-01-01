@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.OrthogonalSplitting
-public import TauCeti.Analysis.PDE.Vortex.Divisor.RealCoordinates
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.SliceChart
+import TauCeti.Analysis.Fredholm.OrthogonalSplitting
+import TauCeti.Analysis.PDE.Vortex.Divisor.RealCoordinates
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.SliceChart
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.LocalModuli
+public import TauCeti.Analysis.PDE.Vortex.Divisor.Normalized
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth orthogonal splittings of the vortex operator on the Sobolev scale

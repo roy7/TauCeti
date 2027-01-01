@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Basic
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Basic
 public import TauCeti.KnotTheory.Grid.Differential.Square.Repartition
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
+public import TauCeti.KnotTheory.Grid.Commutation.Hexagon
+public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Composite domains in the grid-commutation homotopy equation

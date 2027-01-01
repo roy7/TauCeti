@@ -12,6 +12,7 @@ import TauCeti.NumberTheory.Chebotarev.Crossing.TaggedFibres
 import TauCeti.NumberTheory.Chebotarev.Density.Cyclotomic
 import TauCeti.NumberTheory.Chebotarev.Density.FixedField
 import TauCeti.NumberTheory.Chebotarev.TaggedFixedField
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Basic
 
 /-!
 # Chebotarev density for abelian extensions

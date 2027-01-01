@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Determinant.Line
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Determinant.Line
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.TensorPowDet
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.Pairing
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.Restrict
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Braided
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Exact
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.DetLinePairing
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.DetLinePairing
 public import TauCeti.Algebra.TemperleyLieb.Category.DetGraded.GroupLike
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.CentralWeight
 

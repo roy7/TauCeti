@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Derivation.CompletedDifferential
+import TauCeti.Algebra.Lie.Derivation.CompletedDifferential
 public import TauCeti.Algebra.Lie.Derivation.DividedCommutator.Outer
 public import TauCeti.RingTheory.LaurentSeries.CoordinateAlgebra.OrderedLift
 

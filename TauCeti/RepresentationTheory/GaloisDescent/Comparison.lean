@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Fixed
-import TauCeti.Algebra.Algebra.SMulDistribClass
+public import TauCeti.Algebra.Algebra.SMulDistribClass
 import TauCeti.RepresentationTheory.PeriodRing.Regular
 
 /-!

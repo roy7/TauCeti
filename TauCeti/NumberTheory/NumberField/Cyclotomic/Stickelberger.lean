@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Cyclotomic.Stickelberger.Smoothing
+import TauCeti.NumberTheory.Cyclotomic.Stickelberger.Smoothing
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.ClassGroupAction
 public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
 import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
 import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.StickelbergerPhi.Smoothing
+public import TauCeti.NumberTheory.Cyclotomic.Stickelberger.Ideal
 
 /-!
 # Stickelberger's theorem: the integral Stickelberger ideal annihilates the class group

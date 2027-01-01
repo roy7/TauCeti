@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import TauCeti.Algebra.Group.CrossedModule.Equivariant
-public import TauCeti.Topology.Algebra.Group.Exact
+import TauCeti.Topology.Algebra.Group.Exact
 
 /-!
 # Continuous homomorphisms attached to crossed modules with discrete source

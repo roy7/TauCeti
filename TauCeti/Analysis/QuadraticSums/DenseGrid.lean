@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.QuadraticSums.BoundedVariation
+import TauCeti.Analysis.QuadraticSums.BoundedVariation
 public import Mathlib.Topology.Order.Compact
 import TauCeti.Topology.Order.DenseGrid
+public import Mathlib.Topology.EMetricSpace.BoundedVariation
 
 /-!
 # Quadratic sums along grids which become dense

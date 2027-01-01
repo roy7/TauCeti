@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianScheme.Etale
+import TauCeti.AlgebraicGeometry.AbelianScheme.Etale
 public import TauCeti.AlgebraicGeometry.GroupScheme.Reduction
-public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Equalizer
+import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Equalizer
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+public import TauCeti.AlgebraicGeometry.AbelianScheme.Basic
 
 /-!
 # Unramified torsion of an abelian scheme

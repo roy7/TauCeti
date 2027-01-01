@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Pinching
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Pinching
 public import TauCeti.Analysis.Fourier.Multiplier.Basic
 public import Mathlib.MeasureTheory.Integral.Average
 import TauCeti.Analysis.Fourier.Multiplier.TrigonometricSum
 import TauCeti.Analysis.InnerProductSpace.Operator.OrthogonalSum
 import TauCeti.MeasureTheory.Integral.Average.Tendsto
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
+public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Spectral Schur multipliers from Fourier multipliers on Schatten classes

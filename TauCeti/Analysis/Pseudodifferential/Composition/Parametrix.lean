@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Composition.Associativity
-public import TauCeti.Analysis.Pseudodifferential.Composition.Uniform.Basic
+import TauCeti.Analysis.Pseudodifferential.Composition.Associativity
+import TauCeti.Analysis.Pseudodifferential.Composition.Uniform.Basic
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Elliptic
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Elliptic
+import TauCeti.Analysis.Pseudodifferential.Symbol.Elliptic
+public import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
+public import TauCeti.Analysis.Pseudodifferential.SchwartzMapping
+import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 
 /-!
 # Parametrix symbols of elliptic symbols

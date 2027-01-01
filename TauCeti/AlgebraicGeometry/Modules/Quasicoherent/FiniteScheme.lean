@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
-public import TauCeti.AlgebraicGeometry.Modules.FiniteType
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Stalk
-public import TauCeti.AlgebraicGeometry.ResidueDegree
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Stalk
+import TauCeti.AlgebraicGeometry.ResidueDegree
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
 import TauCeti.RingTheory.Artinian.Finrank
 import TauCeti.RingTheory.Length
+public import TauCeti.AlgebraicGeometry.Modules.Stalk
+public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+public import Mathlib.RingTheory.Length
 
 /-!
 # Global sections on a finite scheme over a field

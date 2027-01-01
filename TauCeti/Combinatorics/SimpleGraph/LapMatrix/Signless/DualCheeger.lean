@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Real.Sqrt
 public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Signless.Basic
 import TauCeti.Algebra.Order.Ring.Abs
 import TauCeti.Basic.Real.Sign
+import TauCeti.Combinatorics.SimpleGraph.LapMatrix.QuadraticForm
 
 /-!
 # The dual Cheeger inequality

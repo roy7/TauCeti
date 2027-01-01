@@ -7,11 +7,12 @@ module
 
 public import TauCeti.NumberTheory.HilbertSymbol.Conic
 public import TauCeti.NumberTheory.LocalField.NormResidueSymbol.SymbolGroup
-public import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
 import Mathlib.Algebra.QuadraticAlgebra.IsQuadraticExtension
 import TauCeti.Algebra.QuadraticAlgebra.Basic
 import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Steinberg
 import TauCeti.RingTheory.Norm.Quadratic
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The quadratic norm-residue symbol and the Hilbert homomorphism on `K₂`

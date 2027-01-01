@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Yamabe.Bubble.SobolevQuotient
+import TauCeti.Analysis.PDE.Yamabe.Bubble.SobolevQuotient
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.PDE.Yamabe.Bubble.Decay
+public import TauCeti.Analysis.PDE.Yamabe.SphereConstant
+import TauCeti.Analysis.PDE.Yamabe.Bubble.Energy
+public import TauCeti.Analysis.PDE.Yamabe.Bubble.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Compactly supported Yamabe bubbles

@@ -8,7 +8,11 @@ module
 public import Mathlib.Data.Finsupp.Indicator
 public import TauCeti.FieldTheory.FunctionField.Place.Adic
 public import TauCeti.FieldTheory.FunctionField.Repartition.Basic
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
+public import Mathlib.RingTheory.DedekindDomain.FiniteAdeleRing
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Repartitions and the finite adeles of an affine model

@@ -13,6 +13,7 @@ import TauCeti.Geometry.Symplectic.Floer.Plane.Linearization
 import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Transfer
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
 
 /-!
 # The pre-gluing error of the pre-glued PSS plane in `L²` and in `Lᵖ`

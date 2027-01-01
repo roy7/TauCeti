@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Homology.Series.SimplyBlocked
-public import TauCeti.KnotTheory.Grid.XHomotopy.Grading
+import TauCeti.KnotTheory.Grid.XHomotopy.Grading
 import TauCeti.Algebra.Homology.SquareZero.Quotient
+public import TauCeti.KnotTheory.Grid.XHomotopy.Complex
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Simply blocked grid homology does not depend on the blocked `O`-marking

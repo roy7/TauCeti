@@ -7,10 +7,11 @@ module
 
 public import Mathlib.RingTheory.Flat.Basic
 public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Augmentation
-public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Grading
+import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Grading
 
 import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.RingTheory.Flat.Equalizer
+import TauCeti.LinearAlgebra.TensorProduct.Decomposition
 
 /-!
 # Coinvariants of a braided coaction

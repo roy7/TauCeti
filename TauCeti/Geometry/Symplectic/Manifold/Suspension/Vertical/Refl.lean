@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Map
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.Map
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Transgression
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Chern transgression of the identity

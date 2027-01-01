@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.ShapeOperator
+import TauCeti.Analysis.Calculus.Morse.ShapeOperator
 public import TauCeti.Geometry.Manifold.Immersion.SecondFundamentalForm
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 public import TauCeti.Geometry.Manifold.Morse.Hessian
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.LinearAlgebra.Eigenspace.Smul
 import TauCeti.LinearAlgebra.Eigenspace.Transport
+public import TauCeti.Analysis.InnerProductSpace.ShapeOperator
+import TauCeti.Analysis.InnerProductSpace.SquaredDistance
+import TauCeti.Analysis.InnerProductSpace.Nondegenerate
+public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The shape operator and focal points of a map from a manifold into a real inner product space

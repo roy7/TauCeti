@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Analysis.OptimalControl.Hamiltonian
 public import TauCeti.Analysis.OptimalControl.ValueFunction
-public import TauCeti.Analysis.OptimalControl.Verification
+import TauCeti.Analysis.OptimalControl.Verification
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.Calculus.FDeriv.WithLp
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Analysis.OptimalControl.Trajectory
+public import TauCeti.Analysis.Calculus.ParametricFDeriv
 
 /-!
 # Examples for Pontryagin's minimum principle

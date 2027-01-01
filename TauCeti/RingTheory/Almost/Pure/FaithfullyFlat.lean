@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RingTheory.Almost.Flat
 public import TauCeti.RingTheory.Almost.Pure.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Almost faithfully flat algebras are almost pure

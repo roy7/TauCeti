@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.AreaMeasure
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.AreaMeasure
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Error
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Error
 import TauCeti.Geometry.Symplectic.Floer.EndLinearization.Chart
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Affine
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Newton estimates at a moved end of a domain with a band chart

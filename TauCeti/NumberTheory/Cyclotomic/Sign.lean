@@ -14,6 +14,7 @@ import TauCeti.FieldTheory.IntermediateField.Adjoin.AddInv
 import TauCeti.GroupTheory.Index.Two
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.GroupTheory.Index.Indicator
 
 /-!
 # The quadratic sign of a cyclotomic extension

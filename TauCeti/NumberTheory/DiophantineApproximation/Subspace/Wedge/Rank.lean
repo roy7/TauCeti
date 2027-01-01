@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.ExteriorPower.LinearForms
-public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Rank
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Rank
 
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.SuccessiveMinima
+public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Span
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Ranks of approximation domains in Plücker coordinates

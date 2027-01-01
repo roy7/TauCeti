@@ -8,7 +8,10 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 public import Mathlib.CategoryTheory.Adjunction.Restrict
 public import TauCeti.RepresentationTheory.OfMulAction.Hecke.Invariants
-public import TauCeti.RepresentationTheory.Smooth.Invariants.Exact
+import TauCeti.RepresentationTheory.Smooth.Invariants.Exact
+public import TauCeti.RepresentationTheory.Smooth.Invariants
+public import TauCeti.RepresentationTheory.Smooth.Abelian
+public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
 
 /-!
 # Invariants of smooth representations as modules over the Hecke algebra of a level

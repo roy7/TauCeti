@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Complex.Circle
 public import TauCeti.Geometry.Manifold.GroupAction.TangentRepresentation
 import TauCeti.Geometry.Manifold.GroupAction.IdentityPrinciple
 import TauCeti.LinearAlgebra.Basis.Rotation
+import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
 
 /-!
 # Stabilizer elements are determined by the characters of their tangent rotations

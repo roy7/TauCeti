@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Finance.SimpleStrategy.Approximation
+import TauCeti.Probability.Finance.SimpleStrategy.Approximation
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.MeasureTheory.Integral.Lebesgue.Subsequence
 import Mathlib.MeasureTheory.Measure.WithDensityFinite
+public import TauCeti.Probability.Finance.SimpleStrategy.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Pathwise weighted approximation of stock holdings

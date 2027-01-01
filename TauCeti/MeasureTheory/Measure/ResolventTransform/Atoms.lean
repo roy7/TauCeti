@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
 public import Mathlib.MeasureTheory.Integral.DominatedConvergence
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.Tactic.FunProp
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Linarith
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
 
 /-!
 # Atoms from the resolvent transform

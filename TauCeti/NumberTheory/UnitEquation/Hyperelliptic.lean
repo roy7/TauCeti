@@ -17,6 +17,8 @@ import TauCeti.RingTheory.DedekindDomain.SInteger.IntegralClosure
 import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.NumberField
 import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.Polynomial
 import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.Factor
+import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The hyperelliptic equation over `S`-integers

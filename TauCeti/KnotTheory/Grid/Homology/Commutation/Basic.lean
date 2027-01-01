@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Residual.Assembly
-public import TauCeti.KnotTheory.Grid.Commutation.Grading.Map
-public import TauCeti.KnotTheory.Grid.Homology.Bigraded.Basic
+import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Residual.Assembly
+import TauCeti.KnotTheory.Grid.Commutation.Grading.Map
+import TauCeti.KnotTheory.Grid.Homology.Bigraded.Basic
 public import TauCeti.KnotTheory.Grid.Homology.Bigraded.Collapsed
-public import TauCeti.KnotTheory.Grid.Homology.Alexander
+import TauCeti.KnotTheory.Grid.Homology.Alexander
 public import TauCeti.KnotTheory.Grid.Homology.KnotAlexander
+public import TauCeti.KnotTheory.Grid.Commutation.Grading.Basic
 
 /-!
 # The pentagon map on unblocked grid homology

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Partrec.Code
+import TauCeti.Computability.Partrec.Code
 public import TauCeti.Computability.SingleOracle.Domain
 
 /-!

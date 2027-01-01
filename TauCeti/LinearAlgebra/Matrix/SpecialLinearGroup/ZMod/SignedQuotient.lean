@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.SignedQuotient
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ZMod.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ZMod.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Card
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # `Nat.card` formulas for `SL₂(ℤ/Nℤ) ⧸ {±I}`

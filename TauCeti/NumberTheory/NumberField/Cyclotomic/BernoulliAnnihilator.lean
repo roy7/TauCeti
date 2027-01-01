@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Cyclotomic.Stickelberger.Teichmuller
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Stickelberger
+import TauCeti.NumberTheory.Cyclotomic.Stickelberger.Teichmuller
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Stickelberger
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.TameEigenspace
 import TauCeti.NumberTheory.Padics.PadicNorm
+public import TauCeti.NumberTheory.Cyclotomic.Stickelberger.Ideal
+public import Mathlib.NumberTheory.Padics.RingHoms
 
 /-!
 # Bernoulli annihilators of the tame components at prime level

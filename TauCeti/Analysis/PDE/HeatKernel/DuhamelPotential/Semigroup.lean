@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.Basic
-public import TauCeti.Analysis.PDE.HeatKernel.Generator
+import TauCeti.Analysis.PDE.HeatKernel.Generator
 public import TauCeti.Analysis.Semigroups.CauchyProblem.Inhomogeneous
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.Bochner.Lp
 import TauCeti.MeasureTheory.Measure.Interval
+public import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakLaplacianLp
+public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
+import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Duhamel's formula for the heat equation on `Lᵖ`

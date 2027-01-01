@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.Enumeration.Code
-public import TauCeti.Computability.RecursiveIn
+import TauCeti.Computability.RecursiveIn
 public import TauCeti.Computability.SingleOracle.Stage
 import TauCeti.Computability.Primrec.List
+import TauCeti.Computability.Primrec.FiniteSet
 
 /-!
 # Relative finite-stage domain enumerations of oracle programs

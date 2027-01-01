@@ -13,6 +13,8 @@ public import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.AffineIsom
 import TauCeti.Algebra.Polynomial.BigOperators
 import TauCeti.Analysis.PDE.Vortex.FramedGauge.Linearization
 import TauCeti.RingTheory.Polynomial.SymmetricPower
+import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Translation and rotation laws of the kernel frame and the `L²` metric of plane vortices

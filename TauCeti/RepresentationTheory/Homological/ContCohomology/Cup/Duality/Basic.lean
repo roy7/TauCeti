@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.ConnectingMap.Basic
-public import TauCeti.Topology.Algebra.GroupAction.InternalHom.DoubleDual
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.ConnectingMap.Basic
+import TauCeti.Topology.Algebra.GroupAction.InternalHom.DoubleDual
 
 import Mathlib.Data.FunLike.Fintype
 import TauCeti.Algebra.Group.Hom.Instances
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Comm
+import TauCeti.Algebra.Module.ZMod.Dual
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Evaluation cups for finite discrete modules

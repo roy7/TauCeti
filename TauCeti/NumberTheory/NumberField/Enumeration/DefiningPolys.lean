@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
-public import TauCeti.NumberTheory.NumberField.Index.PowerBasis
+import TauCeti.NumberTheory.NumberField.Index.PowerBasis
 import Mathlib.RingTheory.Polynomial.GaussLemma
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Roots
 import TauCeti.NumberTheory.NumberField.Minpoly
+public import TauCeti.NumberTheory.NumberField.Index.Basic
 
 /-!
 # The defining polynomials of a number field

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Basis
 import TauCeti.GroupTheory.Perm.LongestElement
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Bruhat straightening in quiver Hecke algebras

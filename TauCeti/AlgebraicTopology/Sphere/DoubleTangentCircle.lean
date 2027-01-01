@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
-public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
-public import TauCeti.AlgebraicTopology.Sphere.TangentCircle
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
+import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+import TauCeti.AlgebraicTopology.Sphere.TangentCircle
 public import TauCeti.AlgebraicTopology.Sphere.TwoFieldFamily
 import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.LoopSpace
 import TauCeti.Data.Fin.Basic
 import TauCeti.Topology.MappingSpace.Sphere.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
 
 /-!
 # Double loops of a sphere swept by tangent circles

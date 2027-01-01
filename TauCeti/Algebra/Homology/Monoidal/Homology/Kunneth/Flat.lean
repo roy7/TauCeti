@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Braiding
+import TauCeti.Algebra.Homology.Monoidal.Homology.Braiding
 import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Sequence.Left
+public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Basic
 
 /-!
 # The Künneth theorem for a second factor with flat homology

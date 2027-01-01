@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Polynomial.EquispacedNode
 public import TauCeti.Analysis.Polynomial.LebesgueConstant
 import TauCeti.Analysis.Polynomial.EquispacedNode.Lebesgue
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Lebesgue constants of equally spaced points

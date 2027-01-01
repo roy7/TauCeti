@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Topology.Instances.EReal.Lemmas
 public import Mathlib.Topology.MetricSpace.Pseudo.Defs
-public import TauCeti.Dynamics.Entropy.Pressure.LowerGrowth
+import TauCeti.Dynamics.Entropy.Pressure.LowerGrowth
 import TauCeti.Topology.MetricSpace.Pseudo.Defs
 import TauCeti.Topology.Order.Monotone.OneSidedLimit
+public import TauCeti.Dynamics.Entropy.Pressure
 
 /-!
 # Metric forms of topological pressure

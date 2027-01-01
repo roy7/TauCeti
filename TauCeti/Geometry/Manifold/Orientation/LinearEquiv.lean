@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.ModelWithCorners.LinearEquiv
 public import TauCeti.Geometry.Manifold.Orientation.Atlas
-public import TauCeti.Geometry.Manifold.Orientation.Pullback
+import TauCeti.Geometry.Manifold.Orientation.Pullback
 public import TauCeti.Geometry.Manifold.Orientation.Sign
 import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Recharting manifold orientations along continuous linear equivalences

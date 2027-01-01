@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Exchangeability.Basic
-public import TauCeti.Probability.PopulationSampling.Distinct
-public import TauCeti.Probability.PopulationSampling.Reindex
+import TauCeti.Probability.PopulationSampling.Distinct
+import TauCeti.Probability.PopulationSampling.Reindex
 import Mathlib.Data.Fin.Embedding
+public import TauCeti.Probability.PopulationSampling.Finite
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # Uniformly permuted finite populations and sharpness of finite de Finetti

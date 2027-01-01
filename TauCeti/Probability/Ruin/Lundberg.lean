@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Ruin.Basic
-public import TauCeti.Probability.Ruin.ExponentialMartingale
+import TauCeti.Probability.Ruin.ExponentialMartingale
 import TauCeti.Probability.IndependentSeries.MaximalChernoff
+public import Mathlib.Probability.Moments.Basic
 
 /-!
 # Lundberg's inequality

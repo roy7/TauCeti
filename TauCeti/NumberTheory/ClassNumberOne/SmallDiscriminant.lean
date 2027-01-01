@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.ClassNumberOne.HeegnerNumbers
 import Mathlib.NumberTheory.NumberField.QuadraticField.Basic
 import TauCeti.NumberTheory.FundamentalDiscriminant
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.ClassNumber
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Imaginary quadratic fields of class number one with small discriminant

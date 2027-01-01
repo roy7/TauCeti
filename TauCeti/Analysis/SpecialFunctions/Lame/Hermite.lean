@@ -14,6 +14,7 @@ import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Order
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.RationalFunction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Hermite's product solution of Lamé's equation

@@ -10,9 +10,15 @@ public import Mathlib.CategoryTheory.Sites.JointlySurjective
 public import Mathlib.CategoryTheory.Sites.Point.Category
 public import Mathlib.CategoryTheory.Sites.PrecoverageToGrothendieck
 public import TauCeti.CategoryTheory.Action.Smooth.Basic
-public import TauCeti.CategoryTheory.Action.Sheaf
+import TauCeti.CategoryTheory.Action.Sheaf
 public import TauCeti.CategoryTheory.Galois.ContAction
 import TauCeti.CategoryTheory.Sites.JointlySurjective
+public import TauCeti.CategoryTheory.Action.EssentiallySmall
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Sheaves on finite continuous `G`-sets

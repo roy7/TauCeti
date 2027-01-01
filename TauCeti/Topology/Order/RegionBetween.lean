@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import Mathlib.Analysis.Normed.Ring.Lemmas
-public import TauCeti.Topology.ContinuousOn.ClosedGraph
+import TauCeti.Topology.ContinuousOn.ClosedGraph
 public import Mathlib.Topology.OpenPartialHomeomorph.Defs
 import TauCeti.Algebra.Order.Field.Basic
 

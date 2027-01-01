@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Geodesic.Basic
+import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Geodesic.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Space
+public import TauCeti.Topology.MetricSpace.Length
 
 /-!
 # Gromov–Wasserstein geodesics from bicombings

@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Sobolev.W1p.Multiplication
 import Mathlib.MeasureTheory.Function.Holder
 import TauCeti.Analysis.Calculus.BumpFunction.AEEq
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Operators on `W^{1,p}(Ω)` commuting with smooth multiplication

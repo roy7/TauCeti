@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.UniversalCoefficient.Basic
+import TauCeti.Algebra.Homology.Ext.Presentation
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Naturality of the universal coefficient sequence

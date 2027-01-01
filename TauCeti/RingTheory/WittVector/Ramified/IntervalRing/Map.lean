@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Basic
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.Analysis.Normed.Operator.LinearIsometry
 import TauCeti.RingTheory.Localization.Away.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Maps between the rings of relative period annuli

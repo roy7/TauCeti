@@ -20,6 +20,9 @@ import TauCeti.RingTheory.SimpleModule.IndependentMaps
 -- Non-public: faithful flatness of a vector space is used only inside the proof that a
 -- multiplicity space is simple for a commuting action.
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
+import TauCeti.RingTheory.SimpleModule.Isotypic
+import Mathlib.RepresentationTheory.AlgebraRepresentation.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # An isotypic component is its type tensored with its multiplicity space

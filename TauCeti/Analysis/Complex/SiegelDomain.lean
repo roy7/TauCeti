@@ -19,6 +19,9 @@ import TauCeti.Analysis.Complex.QuadraticLeviForm
 import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
 import TauCeti.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.Topology.Compactification.OnePoint.Nhds
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Siegel domain and the Cayley transform of the ball

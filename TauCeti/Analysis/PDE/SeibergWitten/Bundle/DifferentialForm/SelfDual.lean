@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothCliffordMap
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SpinCConnection
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothCliffordMap
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SpinCConnection
 public import TauCeti.Geometry.Manifold.DifferentialOperator.ExteriorDerivative
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
 import TauCeti.Geometry.Lie.Representation
@@ -15,6 +15,12 @@ import TauCeti.Geometry.Manifold.VectorBundle.Associated.LinearMap
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartGram
 import TauCeti.Topology.VectorBundle.SpinStructure.Wedge
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.SpinC
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Bilinear
+public import TauCeti.Geometry.Manifold.Instances.Unitary
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Self-dual parts of forms and curvatures in the bundle `Λ⁺` of a `Spinᶜ` structure

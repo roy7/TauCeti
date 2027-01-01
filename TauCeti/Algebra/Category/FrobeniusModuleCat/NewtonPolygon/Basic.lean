@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.CyclicVector
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Companion.Presentation
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Valuation
-public import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.Module
-public import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.Polygon
+import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Companion.Presentation
+import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Valuation
+import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.Module
+import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.Polygon
 import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Quotient
 public import TauCeti.RingTheory.Valuation.AddValuation
+public import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.Basic
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Companion.Basic
+import TauCeti.Algebra.Category.FrobeniusModuleCat.CyclicVector
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Newton slopes and degree of difference modules

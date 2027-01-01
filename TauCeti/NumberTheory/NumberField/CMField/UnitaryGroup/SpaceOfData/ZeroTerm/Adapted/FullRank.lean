@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Basic
 import TauCeti.LinearAlgebra.Matrix.MapLeftInverse
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.SupportCondition
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Invariant maps on local data of full rank

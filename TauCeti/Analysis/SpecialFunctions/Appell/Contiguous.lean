@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Appell.Derivative
+import TauCeti.Analysis.SpecialFunctions.Appell.Derivative
 import TauCeti.Analysis.SpecialFunctions.Appell.GaussExpansion
 import TauCeti.Analysis.SpecialFunctions.Gamma.Recurrence
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Gauss
 import TauCeti.RingTheory.Polynomial.Pochhammer
+public import TauCeti.Analysis.SpecialFunctions.Appell.Series
+public import TauCeti.Analysis.SpecialFunctions.Appell.Domains
 
 /-!
 # Contiguous relations for the Appell series

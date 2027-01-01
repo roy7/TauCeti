@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.RootSystem.Bipartite.Flip
-public import TauCeti.Algebra.Cluster.RootSystem.Bipartite.RootLength
+import TauCeti.Algebra.Cluster.RootSystem.Bipartite.Flip
+import TauCeti.Algebra.Cluster.RootSystem.Bipartite.RootLength
 public import TauCeti.Algebra.Cluster.RootSystem.Compatibility.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Component.InvariantForm
-public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.FundamentalWeight
+import TauCeti.LinearAlgebra.RootSystem.Component.InvariantForm
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.FundamentalWeight
+import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Coefficients
+import TauCeti.Algebra.Cluster.RootSystem.Bipartite.Component
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.Basic
 
 /-!
 # Root-length duality, symmetry, and coroot-flip duality for compatibility

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.StandardEtale.Basic
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.TateSeries.Transport
-import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.GaussValuation
-import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.TateSeries.ChainRule
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.TateSeries.Transport
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.GaussValuation
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.TateSeries.ChainRule
+public import TauCeti.RingTheory.Huber.WeightedEval.Perturbation
+public import TauCeti.Topology.Algebra.Ring.Ideal
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Transport of standard étale presentations

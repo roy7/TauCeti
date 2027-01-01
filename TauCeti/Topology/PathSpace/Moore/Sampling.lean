@@ -9,7 +9,7 @@ public import Mathlib.Algebra.BigOperators.Fin
 public import Mathlib.Topology.EMetricSpace.Lipschitz
 public import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
 public import TauCeti.Topology.PathSpace.Moore.FreeLoop
-public import TauCeti.Topology.ContinuousMap.Ascoli
+import TauCeti.Topology.ContinuousMap.Ascoli
 public import TauCeti.Topology.MetricSpace.CyclicDistanceCut
 public import TauCeti.Topology.UnitInterval
 public import Mathlib.Topology.MetricSpace.Equicontinuity

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.Existence
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.Existence
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Weight
 public import TauCeti.RepresentationTheory.ClassicalGroups.DominantWeight
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.Dominant
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Dominance
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Basic
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
+public import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.Scheme
 
 /-!
 # The highest weight of a simple representation of `GLₙ`

@@ -5,9 +5,9 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Embedding
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Embedding
 public import TauCeti.AlgebraicGeometry.LineBundle.Transition
-public import TauCeti.AlgebraicGeometry.Morphisms.Finite.ProjectiveNorm
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.ProjectiveNorm
 public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Basic
 public import Mathlib.RingTheory.GradedAlgebra.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
@@ -15,6 +15,8 @@ import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
 import TauCeti.AlgebraicGeometry.Descent.Proper
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Coordinate.Ratio
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.FiniteSet
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+public import TauCeti.AlgebraicGeometry.Fibers.SubsetOpen
 
 /-!
 # Projectivity descent along finite locally free covers

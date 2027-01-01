@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ProjectiveCover.Basic
-public import TauCeti.RingTheory.Artinian.FiniteLength
-public import TauCeti.RingTheory.CompositionSeries.Additivity
+import TauCeti.RingTheory.Artinian.FiniteLength
+import TauCeti.RingTheory.CompositionSeries.Additivity
 import TauCeti.Algebra.Module.LinearMap.HomLength
 import TauCeti.Algebra.Module.Projective.LinearMap
 import TauCeti.RingTheory.Semisimple.Schur
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # Counting composition factors by Hom length out of a projective cover

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.Transcendental
-public import TauCeti.RingTheory.HahnSeries.PowerSeries
-public import TauCeti.RingTheory.LaurentSeries.RatFunc
-public import TauCeti.RingTheory.MvPowerSeries.Equiv
+import TauCeti.FieldTheory.IntermediateField.Adjoin.Transcendental
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+import TauCeti.RingTheory.LaurentSeries.RatFunc
+import TauCeti.RingTheory.MvPowerSeries.Equiv
+public import Mathlib.RingTheory.LaurentSeries
+public import Mathlib.RingTheory.MvPowerSeries.Equiv
 
 /-!
 # Linear independence of products in separate variables

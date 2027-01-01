@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Taylor.Basic
+import TauCeti.Analysis.Complex.Taylor.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import Mathlib.Tactic.Module
 import TauCeti.Analysis.Complex.SlitPlane
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
 
 /-!
 # Taylor expansions from Euler-operator towers

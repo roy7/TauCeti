@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Opposite
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Product.Pullback
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Representability
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Representability
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.WeightDegree
 public import Mathlib.RingTheory.Smooth.StandardSmooth
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Subsystem
@@ -16,6 +16,7 @@ import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.CommonKernel
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 import TauCeti.AlgebraicGeometry.Pullback.SpecMap
 import TauCeti.RingTheory.Ideal.Quotient.KerEquiv
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The unipotent closed subgroup schemes of a Chevalley group

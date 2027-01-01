@@ -9,13 +9,15 @@ public import TauCeti.Analysis.Matrix.Hermitian.Gram
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.FreeEntries
 public import TauCeti.MeasureTheory.Measure.FiberMeasure
 public import TauCeti.MeasureTheory.Measure.HermitianMatrix.SkewHermitian
-public import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
+import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Gram.Fiber
 import TauCeti.Analysis.Matrix.SelfAdjoint
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.MeasureTheory.Measure.Haar.Matrix.SkewAdjoint
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 
 /-!
 # The tuples dual to the isotropic frame vectors, in the coordinates of `U⁰`

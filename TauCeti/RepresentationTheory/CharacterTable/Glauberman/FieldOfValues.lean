@@ -10,6 +10,7 @@ import TauCeti.GroupTheory.Solvable.Basic
 import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic.FieldOfValues
 import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic.PowerTwist
 import TauCeti.RepresentationTheory.CharacterTable.Glauberman.CanonicalExtension.Values
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Galois conjugates and fields of values under the Glauberman correspondence

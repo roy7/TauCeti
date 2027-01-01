@@ -11,10 +11,11 @@ public import Mathlib.RingTheory.Ideal.Height
 public import Mathlib.RingTheory.IntegralClosure.GoingDown
 public import Mathlib.RingTheory.KrullDimension.Basic
 public import Mathlib.RingTheory.Localization.Integral
-public import TauCeti.RingTheory.IntegralClosure.GoingDown
+import TauCeti.RingTheory.IntegralClosure.GoingDown
 import TauCeti.RingTheory.Ideal.Height
 import TauCeti.RingTheory.KrullDimension.Basic
 import TauCeti.RingTheory.KrullDimension.Quotient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Krull dimension along integral extensions

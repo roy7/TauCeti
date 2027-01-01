@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 public import Mathlib.Algebra.GroupWithZero.Action.Regular
-public import TauCeti.Algebra.Group.Primary.Basic
+import TauCeti.Algebra.Group.Primary.Basic
 public import TauCeti.Algebra.Homology.DieudonneComplex.Basic
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.AddCommGrpCat.Basic
 
 /-!
 # The `p`-torsion-free quotient of a Dieudonné complex

@@ -6,7 +6,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Locus
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.LocallyConstant
+import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.LocallyConstant
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Degree decomposition of the Picard scheme

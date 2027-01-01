@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.Regular
-public import TauCeti.RingTheory.RegularLocalRing.PowerSeries
+import TauCeti.Algebra.Module.Torsion.Regular
+import TauCeti.RingTheory.RegularLocalRing.PowerSeries
 import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.Length.SMulTop
 import TauCeti.RingTheory.QuotSMulTop
 import TauCeti.RingTheory.RegularLocalRing.MinimalResolution
+public import Mathlib.RingTheory.MvPowerSeries.Inverse
+public import Mathlib.RingTheory.PowerSeries.Basic
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+import TauCeti.LinearAlgebra.Exact
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
+public import Mathlib.Algebra.Module.Torsion.Basic
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # The minimal resolution of an Iwasawa module

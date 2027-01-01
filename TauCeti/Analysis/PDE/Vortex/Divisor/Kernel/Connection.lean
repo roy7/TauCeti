@@ -10,6 +10,7 @@ import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 import TauCeti.Analysis.Calculus.ContDiff.Compact
 import TauCeti.Analysis.Calculus.ContDiff.ContinuousLinearMap
 import TauCeti.Analysis.Normed.Operator.CompactFamily
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `L²` connection of the vortex kernel bundle and its Cauchy–Riemann operator

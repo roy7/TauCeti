@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Finiteness.Basic
-public import TauCeti.Algebra.Coalgebra.GroupLike.Map
+import TauCeti.Algebra.Coalgebra.GroupLike.Map
 public import TauCeti.Algebra.Coalgebra.Subcoalgebra.Basic
 public import Mathlib.LinearAlgebra.Basis.Basic
 
 import Mathlib.LinearAlgebra.Span.Basic
 import TauCeti.Algebra.Coalgebra.Finsupp.Coderivation
+public import Mathlib.RingTheory.Coalgebra.GroupLike
 
 /-!
 # Subcoalgebras spanned by group-like elements

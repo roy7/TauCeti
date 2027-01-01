@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiplicity
-public import TauCeti.NumberTheory.PrimitivePrimeDivisors.Order
+import TauCeti.NumberTheory.Multiplicity
+import TauCeti.NumberTheory.PrimitivePrimeDivisors.Order
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.RingTheory.Multiplicity
 
 /-!
 # Valuations along the multiplicative-order tower

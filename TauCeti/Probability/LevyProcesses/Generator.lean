@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
-public import TauCeti.Probability.InfinitelyDivisible.Gaussian
+import TauCeti.Probability.InfinitelyDivisible.Gaussian
 public import TauCeti.Probability.InfinitelyDivisible.Poisson
-public import TauCeti.Probability.LevyProcesses.Triplet
+import TauCeti.Probability.LevyProcesses.Triplet
 import TauCeti.Analysis.Calculus.Deriv.Truncate
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
 import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
@@ -16,6 +16,9 @@ import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
 import TauCeti.Analysis.Fourier.Multiplier.Measure
 import TauCeti.Analysis.SpecialFunctions.Exp.Taylor
 import TauCeti.Probability.InfinitelyDivisible.Existence
+public import TauCeti.Probability.LevyProcesses.Basic
+import TauCeti.Analysis.Fourier.Continuous
+import Mathlib.Analysis.Normed.Module.DoubleDual
 
 /-!
 # The generator of a Lévy process

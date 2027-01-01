@@ -5,13 +5,14 @@ Authors: Claude Code
 -/
 module
 
-public import TauCeti.Probability.Kernel.Matrix.Invariance
+import TauCeti.Probability.Kernel.Matrix.Invariance
 public import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
 public import Mathlib.LinearAlgebra.Matrix.Permutation
 import Mathlib.Analysis.Convex.Mul
 import Mathlib.Analysis.Convex.SpecificFunctions.Deriv
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.Probability.Kernel.Invariance
+public import TauCeti.Probability.Kernel.Matrix.Basic
 
 /-!
 # Real transition matrices and the stationary matrix

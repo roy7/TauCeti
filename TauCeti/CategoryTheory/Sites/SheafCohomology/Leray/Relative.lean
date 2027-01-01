@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Comp.SpectralSequenceAbutment
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Comp.SpectralSequenceAbutment
 public import TauCeti.CategoryTheory.Abelian.RightDerived
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.HigherDirectImage
+public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Comp.SpectralSequence
+public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Comp.Basic
+public import Mathlib.CategoryTheory.Sites.Pullback
 
 /-!
 # The relative Leray spectral sequence

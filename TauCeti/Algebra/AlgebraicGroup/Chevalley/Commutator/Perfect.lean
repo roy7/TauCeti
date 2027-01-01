@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.G2
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.G2
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Elementary
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.StructureConstant.Simple
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.StructureConstant.Simple
 public import Mathlib.GroupTheory.IsPerfect
 import TauCeti.LinearAlgebra.RootSystem.Bond
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.Embedded
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.StructureConstant.G2
 import TauCeti.RingTheory.Ideal.Span.Basic
+import Mathlib.Combinatorics.SimpleGraph.Basic
 
 /-!
 # Elementary Chevalley groups of rank at least two are perfect

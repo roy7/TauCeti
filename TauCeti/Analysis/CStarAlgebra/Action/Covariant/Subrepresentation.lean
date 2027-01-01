@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Intertwiner
+import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Intertwiner
 import Mathlib.Logic.Small.List
 import Mathlib.RingTheory.Finiteness.Small
 import TauCeti.Analysis.CStarAlgebra.Representation.Compression
 import TauCeti.Analysis.InnerProductSpace.Small
 import TauCeti.Topology.Separation.Cardinality
+public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Integrated
+import TauCeti.Analysis.InnerProductSpace.PartialIsometry
 
 /-!
 # Covariant subrepresentations and the size of their Hilbert spaces

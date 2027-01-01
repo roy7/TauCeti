@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Smul
+import TauCeti.Topology.VectorBundle.Smul
 public import Mathlib.Analysis.Convex.Star
 public import Mathlib.Topology.Maps.Proper.Basic
+public import Mathlib.Topology.VectorBundle.Basic
 
 /-!
 # Star-convex shrinking in a vector bundle

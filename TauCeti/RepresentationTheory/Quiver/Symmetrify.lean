@@ -8,9 +8,10 @@ module
 public import Mathlib.Combinatorics.Quiver.Symmetric
 public import Mathlib.Basic.Finite.Defs
 public import Mathlib.Data.Fintype.Sum
-public import TauCeti.Combinatorics.Quiver.Path.Weight
+import TauCeti.Combinatorics.Quiver.Path.Weight
 public import TauCeti.Combinatorics.Quiver.Path.Factor
 import Mathlib.Combinatorics.Quiver.Covering
+public import Mathlib.Combinatorics.Quiver.Path.Weight
 
 /-!
 # Symmetrified quivers

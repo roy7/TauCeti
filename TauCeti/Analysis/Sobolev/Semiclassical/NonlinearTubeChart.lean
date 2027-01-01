@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Semiclassical.UniformlyLocal.TubeChart
+import TauCeti.Analysis.Sobolev.Semiclassical.UniformlyLocal.TubeChart
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompContinuousLinearEquiv
 import TauCeti.Analysis.Calculus.IteratedFDeriv.NormalDilationMap
+import TauCeti.Analysis.Sobolev.Semiclassical.TubeChart
+public import TauCeti.Analysis.Sobolev.Semiclassical.UniformlyLocal.Mixed
+public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Nonlinear changes of tube in the mixed semiclassical Sobolev norms

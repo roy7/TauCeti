@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.ModuleTopology.Basic
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.FiniteModule
-public import TauCeti.RingTheory.AdicCompletion.ModuleComparison
+import TauCeti.RingTheory.Huber.ModuleTopology.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.FiniteModule
+import TauCeti.RingTheory.AdicCompletion.ModuleComparison
+public import TauCeti.RingTheory.Huber.Basic
+import TauCeti.Topology.Algebra.IsUniformGroup.Subring
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The induced topology on a defining lattice

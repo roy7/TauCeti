@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Extend
-public import TauCeti.Analysis.Normed.Order.PositiveLinearMap
-public import TauCeti.MeasureTheory.Function.Lp.Indicator
+import TauCeti.Analysis.Normed.Order.PositiveLinearMap
+import TauCeti.MeasureTheory.Function.Lp.Indicator
 public import TauCeti.MeasureTheory.Function.Lp.LeftTranslation
-public import TauCeti.MeasureTheory.Integral.AddContent
+import TauCeti.MeasureTheory.Integral.AddContent
 public import TauCeti.MeasureTheory.Measure.AddContent.Completion
-public import TauCeti.MeasureTheory.SetAlgebra
+import TauCeti.MeasureTheory.SetAlgebra
 import TauCeti.Algebra.Order.Group.MinMax
 import TauCeti.MeasureTheory.Measure.AddContent.Basic
+import TauCeti.MeasureTheory.Function.Lp.Norm
 
 /-!
 # Functionals on `L∞` and finitely additive set functions on measurable sets

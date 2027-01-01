@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.AlmostComplex.Unitarization
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.Connected
 import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Smooth
@@ -19,6 +19,11 @@ import TauCeti.LinearAlgebra.Complex.LinearPart
 import TauCeti.Topology.Algebra.Module.ComplexSmulI
 import TauCeti.Topology.UnitInterval.Contractible
 import TauCeti.Topology.VectorBundle.Section.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Frame
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Unitary trivializations of the tangent bundle along maps from contractible spaces

@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.RealReductive.InvariantForm
-public import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.CartanInvolution
-public import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.SymmetricPair
-public import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.SymmetricPair.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.CartanInvolution
+import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.SymmetricPair
+import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.SymmetricPair.Curvature
+public import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.Basic
+public import TauCeti.Geometry.Lie.RealReductive.Quotient
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The metric on `G ⧸ K` of a reductive Cartan datum

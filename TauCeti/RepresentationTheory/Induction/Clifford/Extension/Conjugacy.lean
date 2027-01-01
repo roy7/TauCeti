@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Splitting
 public import Mathlib.GroupTheory.GroupExtension.Basic
-public import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.AsModule
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Isomorphisms of inertia extensions and conjugacy of splittings

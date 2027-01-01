@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovDiffusion.SubMarkov
+import TauCeti.Probability.MarkovDiffusion.SubMarkov
 public import TauCeti.MarkovDiffusionOperators.Basic
 import TauCeti.MeasureTheory.Function.Lp.MonotoneConvergence
+public import TauCeti.Probability.MarkovDiffusion.Semigroup
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Conservative diffusion triples

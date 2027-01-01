@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.FieldEmbedding
+import TauCeti.Analysis.Complex.FieldEmbedding
 
 import TauCeti.RingTheory.Algebraic.Basic
+public import Mathlib.SetTheory.Cardinal.Continuum
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.Analysis.Complex.Norm
 
 /-!
 # Algebraicity from bounded complex embeddings

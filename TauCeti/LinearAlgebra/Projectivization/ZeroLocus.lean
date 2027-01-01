@@ -9,8 +9,8 @@ public import Mathlib.Algebra.Module.LinearMap.Polynomial
 public import Mathlib.Basic.Complex.Basic
 public import Mathlib.LinearAlgebra.Projectivization.Cardinality
 public import TauCeti.LinearAlgebra.Projectivization.AffineChart
-public import TauCeti.LinearAlgebra.Projectivization.Basic
-public import TauCeti.RingTheory.MvPolynomial.Dehomogenization
+import TauCeti.LinearAlgebra.Projectivization.Basic
+import TauCeti.RingTheory.MvPolynomial.Dehomogenization
 public import TauCeti.RingTheory.MvPolynomial.Jacobian.Basic
 public import TauCeti.RingTheory.MvPolynomial.ZeroLocus
 

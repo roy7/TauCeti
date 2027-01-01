@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Subobject
+import TauCeti.Algebra.Category.ModuleCat.Subobject
 public import TauCeti.Algebra.Category.ModuleCat.Tower.MittagLeffler.Basic
 public import TauCeti.CategoryTheory.Functor.MittagLefflerTower
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # The two Mittag–Leffler conditions on a tower of modules agree

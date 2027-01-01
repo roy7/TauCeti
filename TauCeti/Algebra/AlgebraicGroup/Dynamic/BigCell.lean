@@ -6,10 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Cocharacter
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Weights
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Weights
 public import TauCeti.Algebra.Bialgebra.ProductIdeal
-public import TauCeti.AlgebraicGeometry.Morphisms.UniversallyInjective.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.UniversallyInjective.Basic
 import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.BaseChange.Ideals
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.Limit
@@ -24,6 +24,27 @@ import TauCeti.RingTheory.KrullDimension.FiniteType
 import TauCeti.RingTheory.Spectrum.Prime.Topology
 import TauCeti.Topology.Constructible.Basic
 import TauCeti.Topology.Irreducible
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.LeviDecomposition.Coordinate
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Connected.Irreducible
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Representability
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Opposite
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Regularity
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+import TauCeti.Algebra.AlgebraicGroup.Tangent.KrullDimension
+public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyInjective
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Translation
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
+public import Mathlib.RingTheory.Smooth.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import TauCeti.Algebra.HopfAlgebra.FiniteDual.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The dynamic big cell

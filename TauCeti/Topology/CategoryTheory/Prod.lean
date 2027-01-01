@@ -8,7 +8,8 @@ module
 public import Mathlib.CategoryTheory.Groupoid
 public import Mathlib.Combinatorics.Quiver.Subquiver
 public import Mathlib.Topology.Maps.Proper.Basic
-public import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Topology.IsLocalHomeomorph.Basic
+public import Mathlib.Topology.IsLocalHomeomorph
 
 /-!
 # Products of topological groupoids

@@ -6,10 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Maschke
-public import TauCeti.RepresentationTheory.Semisimple
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Free
+import TauCeti.RepresentationTheory.Semisimple
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Free
 import TauCeti.LinearAlgebra.Trace.AlgHom
 import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Flat
+public import TauCeti.RepresentationTheory.Pseudoreflection
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.HilbertIdeal
+import TauCeti.RepresentationTheory.Dual
+import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
+public import Mathlib.RepresentationTheory.Character
+import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # The coinvariant algebra is the regular representation

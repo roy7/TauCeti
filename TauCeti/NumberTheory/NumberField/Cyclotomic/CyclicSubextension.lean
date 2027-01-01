@@ -7,10 +7,11 @@ module
 
 public import Mathlib.NumberTheory.Cyclotomic.Gal
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
-public import TauCeti.Data.ZMod.TwoPowerCharacter
-public import TauCeti.NumberTheory.NumberField.ComplexConjugation.Cyclotomic
+import TauCeti.Data.ZMod.TwoPowerCharacter
+import TauCeti.NumberTheory.NumberField.ComplexConjugation.Cyclotomic
 import TauCeti.NumberTheory.Cyclotomic.Aut
 import TauCeti.NumberTheory.NumberField.Cyclotomic.InfinitePlace.PrimitiveRoot
+import TauCeti.Algebra.AddCircle
 
 /-!
 # Imaginary cyclic subextensions of prime-power cyclotomic extensions

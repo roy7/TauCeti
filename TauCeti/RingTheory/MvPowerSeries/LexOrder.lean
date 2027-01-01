@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPowerSeries.Basic
-public import TauCeti.RingTheory.MvPowerSeries.Convolution
+import TauCeti.RingTheory.MvPowerSeries.Basic
+import TauCeti.RingTheory.MvPowerSeries.Convolution
 
 import Mathlib.Algebra.Module.Torsion.Field
+public import Mathlib.RingTheory.MvPowerSeries.Basic
 
 /-!
 # Coefficient-subspace division for multivariate power series

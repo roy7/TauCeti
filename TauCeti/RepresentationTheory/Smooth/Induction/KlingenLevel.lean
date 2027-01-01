@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.Borel.KlingenLevel
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.Borel.KlingenLevel
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
-public import TauCeti.RepresentationTheory.Smooth.Induction.Invariants
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.SymplecticSimilitude
+import TauCeti.RepresentationTheory.Smooth.Induction.Invariants
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.SymplecticSimilitude
 -- Non-public, used only in the proofs: reduction modulo `p` is a local homomorphism.
 import TauCeti.NumberTheory.Padics.RingHoms
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.Borel.Basic
+public import Mathlib.RepresentationTheory.Coinduced
+public import TauCeti.RepresentationTheory.Smooth.Basic
 
 /-!
 # Klingen invariants of representations induced from the Borel subgroup of `GSp`

@@ -7,9 +7,13 @@ module
 
 public import TauCeti.Topology.ComplexProjectiveSpace.Conjugation
 public import TauCeti.Topology.ComplexProjectiveSpace.HermitianProjector
-public import TauCeti.Topology.Grassmannian.Plucker
+import TauCeti.Topology.Grassmannian.Plucker
 
 import TauCeti.LinearAlgebra.ExteriorPower.Plucker.CrossProduct
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The Plücker map of the planes of `ℂ³`

@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.Edges
 
 import Mathlib.Analysis.Complex.Convex
 import TauCeti.RingTheory.RootsOfUnity.Complex.Exp
+import TauCeti.Topology.Homotopy.Monodromy.BasepointChange
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 
 /-!
 # Rotations of the edges and positive triangles around the added points of a filled cover

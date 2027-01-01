@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.CalderonVaillancourt
-public import TauCeti.Analysis.Pseudodifferential.StandardKernel
-public import TauCeti.MeasureTheory.Integral.CalderonZygmund.InnerProductSpace
+import TauCeti.Analysis.Pseudodifferential.CalderonVaillancourt
+import TauCeti.Analysis.Pseudodifferential.StandardKernel
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.InnerProductSpace
 import TauCeti.Analysis.Normed.Lp.SmoothApprox
 import TauCeti.Analysis.Pseudodifferential.SchwartzMapping
 import TauCeti.MeasureTheory.Function.L2Space
@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Adjoint
 import TauCeti.MeasureTheory.Measure.LocallyNull
 import TauCeti.Topology.MetricSpace.Thickening
+public import TauCeti.Analysis.Pseudodifferential.OffDiagonalKernel
 
 /-!
 # `Lᵖ` boundedness of uniform symbols of order zero

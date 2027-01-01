@@ -14,6 +14,11 @@ import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Topology.Grassmannian.Orthonormal
+import TauCeti.Analysis.Calculus.ContDiff.Matrix
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import TauCeti.Algebra.GroupWithZero.Fin.Tuple
 
 /-!
 # The analytic Plücker embedding

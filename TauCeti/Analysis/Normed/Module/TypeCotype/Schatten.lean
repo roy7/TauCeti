@@ -13,6 +13,8 @@ import TauCeti.Analysis.Normed.Module.TypeCotype.Transport
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.EvenExponent
 import TauCeti.MeasureTheory.Integral.OddSymmetric
 import TauCeti.Probability.RandomSums.EvenMoment
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Type constants of Schatten classes at even exponents

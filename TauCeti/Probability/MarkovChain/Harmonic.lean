@@ -7,10 +7,10 @@ module
 
 public import TauCeti.Probability.Kernel.Lazy
 public import Mathlib.Dynamics.Ergodic.Ergodic
-public import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.MarkovChain.MarkovProperty
 public import Mathlib.Probability.Kernel.Irreducible
 public import Mathlib.Probability.Martingale.Convergence
-public import TauCeti.Probability.Process.Tail.ShiftInvariant
+import TauCeti.Probability.Process.Tail.ShiftInvariant
 public import TauCeti.Probability.MarkovChain.Recurrence
 import TauCeti.MeasureTheory.Measure.ZeroOne
 import TauCeti.MeasureTheory.OuterMeasure.AE
@@ -19,6 +19,10 @@ import TauCeti.Probability.MarkovChain.Invariant
 import TauCeti.Probability.MarkovChain.Reachability
 import TauCeti.Probability.MarkovChain.Returns
 import TauCeti.Probability.MarkovChain.Stationary
+public import Mathlib.MeasureTheory.MeasurableSpace.Invariants
+import TauCeti.Probability.Process.SuccessiveVisits
+import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Process.PathLaw.Filtration
 
 /-!
 # Harmonic functions of a Markov chain

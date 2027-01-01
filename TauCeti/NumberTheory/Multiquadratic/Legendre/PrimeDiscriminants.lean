@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Basic
-public import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Even
+import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Basic
+import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Even
 public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
+public import Mathlib.NumberTheory.LegendreSymbol.Basic
 
 /-!
 # Legendre symbols of prime discriminants

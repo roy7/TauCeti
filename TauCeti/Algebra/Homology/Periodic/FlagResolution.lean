@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
-public import TauCeti.Algebra.Homology.Periodic.GlobalDimension
+import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+import TauCeti.Algebra.Homology.Periodic.GlobalDimension
 public import TauCeti.Algebra.Homology.Periodic.ProjectiveFlag
-public import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+import TauCeti.Algebra.Homology.Periodic.QuasiIso
+import TauCeti.Algebra.Homology.Split
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # Projective flag resolutions of periodic complexes

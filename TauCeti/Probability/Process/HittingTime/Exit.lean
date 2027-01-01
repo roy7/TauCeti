@@ -11,6 +11,7 @@ import TauCeti.Probability.Process.HittingTime.Progressive
 import TauCeti.Probability.Process.StoppedValue.Basic
 import TauCeti.Probability.Process.Version
 import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
+import TauCeti.MeasureTheory.MeasurableSpace.Projection
 
 /-!
 # The exit of a continuous process from a Borel set

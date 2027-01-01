@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
-public import TauCeti.GroupTheory.Perm.Coxeter
+import TauCeti.GroupTheory.Perm.Coxeter
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+public import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
 
 /-!
 # Square quotients of braid groups

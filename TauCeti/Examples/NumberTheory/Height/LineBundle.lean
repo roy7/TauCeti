@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Height.NumberField
-public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Presentation
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Ample
-public import TauCeti.AlgebraicGeometry.Scheme.OverPoints
-public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Presentation
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Ample
+import TauCeti.AlgebraicGeometry.Scheme.OverPoints
+import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 public import TauCeti.NumberTheory.Height.LineBundle.ProjectiveSpace
 import TauCeti.NumberTheory.Height.Affine
 

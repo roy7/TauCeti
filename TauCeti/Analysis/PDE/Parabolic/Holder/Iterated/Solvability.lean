@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.CauchyProblem
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.CauchyProblem
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Backward
 import TauCeti.Analysis.Holder.Inclusion
 import TauCeti.Analysis.Normed.Operator.ContinuousLinearEquiv
 import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.DifferentiatedEquation
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.OfDeriv
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Bilinear
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Solvability
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The initial-data and terminal-data isomorphisms at every order, with their estimates

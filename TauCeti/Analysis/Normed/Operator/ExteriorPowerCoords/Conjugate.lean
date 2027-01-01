@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.ExteriorPowerCoords
-public import TauCeti.Analysis.Normed.Operator.IntrinsicStar
+import TauCeti.Analysis.Normed.Operator.IntrinsicStar
+public import Mathlib.Topology.Algebra.Star.LinearMap
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Conjugation of exterior powers of coordinate operators

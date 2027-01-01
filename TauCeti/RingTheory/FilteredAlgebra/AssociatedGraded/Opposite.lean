@@ -7,8 +7,9 @@ module
 
 public import Mathlib.GroupTheory.QuotientGroup.Defs
 public import Mathlib.RingTheory.Noetherian.Basic
-public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Noetherian
+import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Noetherian
 public import TauCeti.RingTheory.FilteredAlgebra.Opposite
+public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Basic
 
 /-!
 # The associated graded ring of the opposite filtration

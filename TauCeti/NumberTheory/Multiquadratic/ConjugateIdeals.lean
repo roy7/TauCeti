@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.MultiquadraticSplitting
-public import TauCeti.NumberTheory.Multiquadratic.ResidueDegree
-public import TauCeti.RingTheory.DedekindDomain.ConjugateFactorization
+import TauCeti.NumberTheory.Multiquadratic.MultiquadraticSplitting
+import TauCeti.NumberTheory.Multiquadratic.ResidueDegree
+import TauCeti.RingTheory.DedekindDomain.ConjugateFactorization
 import TauCeti.NumberTheory.NumberField.PrimeIdeal
+public import TauCeti.NumberTheory.Multiquadratic.Galois.Basic
+public import Mathlib.NumberTheory.LegendreSymbol.Basic
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # Conjugate-product factorizations in a multiquadratic field

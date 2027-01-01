@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.QuadraticForm.OpNorm
+import TauCeti.Analysis.InnerProductSpace.QuadraticForm.OpNorm
 public import Mathlib.Topology.MetricSpace.Cover
+public import Mathlib.Analysis.InnerProductSpace.Symmetric
 
 /-!
 # Quadratic-form bounds from sphere nets

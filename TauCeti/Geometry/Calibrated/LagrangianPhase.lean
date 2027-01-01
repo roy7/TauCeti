@@ -11,9 +11,13 @@ public import TauCeti.Geometry.Manifold.Instances.Stiefel.EqualityLocus
 public import TauCeti.Geometry.Manifold.Instances.Stiefel.UnitaryGroup
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Unitary
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Complex
 import TauCeti.Topology.Grassmannian.FrameQuotient
+import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The oriented Lagrangian Grassmannian of `ℂⁿ` and its phase

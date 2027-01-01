@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Distribution.Preserving.LieSubalgebra
 public import TauCeti.Geometry.Manifold.VectorField.Opens
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Restriction
 
 /-!
 # Restricting vector fields that preserve a distribution to an open subset

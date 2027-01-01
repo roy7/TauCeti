@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.Separating
-public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Separating
+import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
+public import Mathlib.Algebra.Homology.QuasiIso
+public import Mathlib.CategoryTheory.Generator.Basic
+public import Mathlib.CategoryTheory.Linear.Yoneda
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Detecting acyclicity and quasi-isomorphisms with a separating family

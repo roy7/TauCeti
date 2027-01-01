@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Leibniz
 public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Measure
-public import TauCeti.Data.Set.BoolIndicator
+import TauCeti.Data.Set.BoolIndicator
 public import TauCeti.MeasureTheory.Measure.Dirac
 public import Mathlib.MeasureTheory.Group.Defs
 public import Mathlib.MeasureTheory.MeasurableSpace.Constructions

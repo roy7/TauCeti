@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.Derivative
+import TauCeti.RingTheory.LaurentSeries.Derivative
 public import TauCeti.RingTheory.LaurentSeries.Puiseux.Valuation
+public import TauCeti.RingTheory.HahnSeries.Derivation
 
 /-!
 # The derivative of Puiseux series

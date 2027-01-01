@@ -16,6 +16,8 @@ import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Maxima
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
 import TauCeti.Geometry.Manifold.Orientation.Cover.Character
 import TauCeti.Geometry.Manifold.RegularValue.Fibre
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Counting configurations into a maximum with the holonomy of the orientation local system

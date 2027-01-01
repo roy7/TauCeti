@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.ShiftedConjugate
+import TauCeti.Algebra.Homology.DG.Twisted.ShiftedConjugate
 public import TauCeti.CategoryTheory.Shift.Conjugate
-public import TauCeti.Geometry.Manifold.Morse.DG.Identity
+import TauCeti.Geometry.Manifold.Morse.DG.Identity
 public import TauCeti.Geometry.Manifold.Morse.DG.Opposite.Poincare.Duality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Umkehr map of DG Morse complexes

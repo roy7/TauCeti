@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.UqSl2.ClebschGordan.Projection
-public import TauCeti.Algebra.Bialgebra.Module.Pi
-public import TauCeti.LinearAlgebra.Pi
+import TauCeti.Algebra.Bialgebra.Module.Pi
+import TauCeti.LinearAlgebra.Pi
 
 /-! # Two-pair channel coordinates for four signed ladders
 

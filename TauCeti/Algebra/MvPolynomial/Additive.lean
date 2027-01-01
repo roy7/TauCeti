@@ -7,8 +7,11 @@ module
 
 public import Mathlib.RingTheory.MvPolynomial.Basic
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
-public import TauCeti.Algebra.MvPolynomial.Eval
-public import TauCeti.Algebra.Polynomial.AdditivePolynomial
+import TauCeti.Algebra.MvPolynomial.Eval
+import TauCeti.Algebra.Polynomial.AdditivePolynomial
+public import Mathlib.Algebra.Polynomial.Bivariate
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Additive polynomials in several variables

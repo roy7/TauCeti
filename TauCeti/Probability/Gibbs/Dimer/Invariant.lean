@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.ErgodicExtreme
-public import TauCeti.Probability.Gibbs.Dimer.Specification
+import TauCeti.Probability.Gibbs.Dimer.Specification
 import TauCeti.MeasureTheory.Group.Arithmetic
 import TauCeti.MeasureTheory.Group.CountableAction
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Action
 import TauCeti.Probability.Gibbs.Extreme
 import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.Probability.Gibbs.Dimer.Basic
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # Invariant and ergodic dimer Gibbs measures

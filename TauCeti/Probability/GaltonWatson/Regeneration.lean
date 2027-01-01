@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Combinatorics.Tree.Plane.Regeneration
 public import Mathlib.Probability.Process.Adapted
-public import TauCeti.Probability.Independence.DrawShift
+import TauCeti.Probability.Independence.DrawShift
 import TauCeti.MeasureTheory.Constructions.Cylinder.Events
 import TauCeti.Probability.Independence.Basic
 import TauCeti.Probability.Process.Filtration.Natural
+public import TauCeti.Probability.Process.Filtration.Draw
+public import Mathlib.Probability.ProductMeasure
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Regeneration of the forest height process

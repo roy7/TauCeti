@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Annihilator
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Annihilator
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Polynomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The polynomial cokernel of cyclotomic induction

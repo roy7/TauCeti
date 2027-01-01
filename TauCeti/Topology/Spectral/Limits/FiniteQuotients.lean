@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.SetLike.Fintype
-public import TauCeti.CategoryTheory.Limits.Presentation
+import TauCeti.CategoryTheory.Limits.Presentation
 public import TauCeti.Order.Category.BddDistLat
-public import TauCeti.Topology.Spectral.Limits.LatticeSpectrum
+import TauCeti.Topology.Spectral.Limits.LatticeSpectrum
+public import TauCeti.Topology.Spectral.StoneDuality
+public import Mathlib.CategoryTheory.Limits.Presentation
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # A spectral space is a limit of finite T₀ spaces

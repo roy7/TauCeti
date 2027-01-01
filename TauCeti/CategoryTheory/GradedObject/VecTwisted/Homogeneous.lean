@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.GradedObject.VecTwisted.Braided
 import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
+import TauCeti.CategoryTheory.Linear.FullSubcategory
 
 /-!
 # Homogeneous elements of tensor products in `Vec^ω_G`

@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Tame.PadicCharacter
+import TauCeti.NumberTheory.LocalField.RootsOfUnity.AlgebraicClosure
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # Valuations and Kummer characters on inertia

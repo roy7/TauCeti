@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Category.Ring.LocallyConstant
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.IdealFamily.Basic
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Excision
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Excision
 
 import TauCeti.Algebra.Category.Grp.Preadditive
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
 
 /-!
 # Constant functions on closed loci

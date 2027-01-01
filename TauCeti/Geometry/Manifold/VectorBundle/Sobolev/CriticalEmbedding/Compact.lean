@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CriticalEmbedding.Infinity
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CriticalEmbedding.Infinity
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compactness of the critical Sobolev embedding into finite exponents

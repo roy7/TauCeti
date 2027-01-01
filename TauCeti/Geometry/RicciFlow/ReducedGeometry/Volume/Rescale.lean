@@ -6,8 +6,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Conformal
-public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Rescaling
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Conformal
+import TauCeti.Geometry.RicciFlow.ReducedGeometry.Rescaling
+public import TauCeti.Geometry.RicciFlow.ParabolicRescale
 
 /-!
 # Reduced volume under rescaling

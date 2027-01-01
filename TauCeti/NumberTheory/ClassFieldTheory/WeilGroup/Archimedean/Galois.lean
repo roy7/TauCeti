@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.Complex
+import TauCeti.FieldTheory.Galois.Complex
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Artin.Map
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import Mathlib.FieldTheory.KrullTopology
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 
 /-!
 # The Galois quotient of the real Weil group

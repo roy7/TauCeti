@@ -10,6 +10,7 @@ public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
 public import TauCeti.AlgebraicGeometry.Sites.Fppf.SheafLift
 import TauCeti.Algebra.Group.ULift
 import TauCeti.CategoryTheory.Sites.Preadditive
+public import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
 
 /-!
 # The multiplicative group on the big fppf site

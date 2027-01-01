@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.EightPeriodicity
+import TauCeti.LinearAlgebra.CliffordAlgebra.EightPeriodicity
 
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.CentralSimple.Quaternion
@@ -15,6 +15,8 @@ import TauCeti.LinearAlgebra.Matrix.TensorProduct
 import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Four
 import TauCeti.LinearAlgebra.CliffordAlgebra.Zero
 import TauCeti.RingTheory.TensorProduct.Pi
+import TauCeti.LinearAlgebra.CliffordAlgebra.NegativePlane
+public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Basic
 
 /-!
 # Classification of real Clifford algebras

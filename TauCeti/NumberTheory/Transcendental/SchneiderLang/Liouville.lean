@@ -13,6 +13,7 @@ import TauCeti.Analysis.SpecialFunctions.Log.Basic
 import TauCeti.Data.Nat.Choose.Bounds
 import TauCeti.NumberTheory.Height.Evaluation
 import TauCeti.NumberTheory.Height.FundamentalInequality
+import TauCeti.RingTheory.MvPolynomial.Abv.Eval
 
 /-!
 # Liouville's lower bound for the derivatives of Schneider–Lang auxiliary functions

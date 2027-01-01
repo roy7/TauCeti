@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Pompeiu.Weak
+import TauCeti.Analysis.Complex.Pompeiu.Weak
 public import TauCeti.Analysis.InnerProductSpace.Harmonic.Weyl
-public import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Sobolev.Local.Basic
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Analysis.Complex.Pompeiu.Lp
 import TauCeti.Analysis.Complex.Wirtinger.Laplacian
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.Analysis.InnerProductSpace.Harmonic.WeakInteriorLp
+public import TauCeti.Analysis.Complex.Pompeiu.Basic
+public import TauCeti.MeasureTheory.Function.MemLpLoc
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Cauchy transform and the divergence-form Laplace equation

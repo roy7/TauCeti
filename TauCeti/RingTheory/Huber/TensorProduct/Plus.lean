@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Huber.TensorProduct.Finite.Algebra
 public import TauCeti.RingTheory.Huber.TensorProduct.Pair
 import TauCeti.RingTheory.Huber.TensorProduct.Finite.Pushout
 import Mathlib.RingTheory.TensorProduct.Finite
+import TauCeti.RingTheory.Huber.ModuleTopology.FiniteAlgebra
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Plus rings of completed tensor products

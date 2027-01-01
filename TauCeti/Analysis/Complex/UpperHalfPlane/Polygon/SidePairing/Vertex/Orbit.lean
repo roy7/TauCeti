@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Stabilizer
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Stabilizer
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Ideal
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Basic
 
 /-!
 # Finite vertex cycles are vertex orbits

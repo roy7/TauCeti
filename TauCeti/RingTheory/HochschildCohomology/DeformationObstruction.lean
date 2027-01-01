@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finset.NatAntidiagonal
-public import TauCeti.LinearAlgebra.BilinearMap.Multilinear
+import TauCeti.LinearAlgebra.BilinearMap.Multilinear
 public import TauCeti.LinearAlgebra.Multilinear.Comp.Gerstenhaber
 public import TauCeti.RingTheory.HochschildCohomology.Bimodule
 import TauCeti.Algebra.BigOperators.NatAntidiagonal

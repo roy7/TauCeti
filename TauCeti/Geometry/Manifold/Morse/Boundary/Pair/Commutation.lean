@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Sign
 import TauCeti.Data.Set.Card
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The signed pair map commutes with the integral Morse boundaries when broken configurations cancel

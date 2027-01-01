@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hodge.Mixed.Decomposition
-public import TauCeti.Order.CompactlyGenerated
+import TauCeti.Geometry.Hodge.Mixed.Decomposition
+import TauCeti.Order.CompactlyGenerated
+public import TauCeti.Geometry.Hodge.Mixed.DeligneSplitting
 
 /-!
 # Strictness of a morphism of mixed Hodge structures

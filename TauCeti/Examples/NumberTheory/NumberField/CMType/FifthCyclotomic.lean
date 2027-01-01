@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
-public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Split
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.Split
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.NumberTheory.NumberField.WorkedExamples.FifthCyclotomic.Invariants
+public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Order
+public import TauCeti.NumberTheory.NumberField.Global.Orders.IntAddMulOrder
 
 /-!
 # Reflex orders in the fifth cyclotomic field

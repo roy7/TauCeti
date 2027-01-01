@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.BaseChange
-public import TauCeti.AlgebraicTopology.Cohomology.InjectiveMap
+import TauCeti.AlgebraicTopology.Cohomology.InjectiveMap
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
-public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.ComplexProjective
+import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.ComplexProjective
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
 public import TauCeti.Topology.VectorBundle.Projectivization.DirectSum
 public import TauCeti.Topology.VectorBundle.Projectivization.ModelChange
@@ -17,6 +17,11 @@ import TauCeti.AlgebraicTopology.Cohomology.BaseChange.Bockstein
 import TauCeti.AlgebraicTopology.Cohomology.Point
 import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Principal
 import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Tautological
+import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.ZMod
 
 /-!
 # The line class of a complex projective bundle

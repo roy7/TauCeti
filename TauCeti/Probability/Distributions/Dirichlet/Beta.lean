@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Probability.Distributions.Beta
 public import TauCeti.Probability.Distributions.Dirichlet.Density
+import TauCeti.MeasureTheory.Measure.WithDensity
 
 /-!
 # Two-category Dirichlet laws and the Beta distribution

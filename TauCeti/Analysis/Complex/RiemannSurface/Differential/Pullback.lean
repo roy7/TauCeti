@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Divisor
 public import TauCeti.Analysis.Complex.RiemannSurface.Ramification
+import TauCeti.Geometry.Manifold.Complex.Chart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pullback of meromorphic differentials

@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.NormalQuotient
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Stages.Residual
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Stages.Residual
 
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ReducedForm
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Stages.Normal
 import TauCeti.Topology.Algebra.ProperAction.Quotient
 import TauCeti.GroupTheory.GroupAction.Free
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Reduction in stages by a closed normal subgroup

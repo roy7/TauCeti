@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Sobolev.W1p.Basic
 public import TauCeti.MeasureTheory.Function.Lp.Complexification
 import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complex-valued Sobolev space `W^{1,2}(Ω)`

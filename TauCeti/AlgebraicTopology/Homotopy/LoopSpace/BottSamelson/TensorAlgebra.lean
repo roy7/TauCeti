@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.CWComplex.Classical.Basic
-public import TauCeti.AlgebraicTopology.JamesReducedProduct.Homology.Algebra
+import TauCeti.AlgebraicTopology.JamesReducedProduct.Homology.Algebra
 public import TauCeti.AlgebraicTopology.JamesReducedProduct.JamesMap
 import TauCeti.AlgebraicTopology.JamesReducedProduct.JamesTheorem
 import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
 import TauCeti.Topology.CWComplex.Classical.DeltaGenerated
 import TauCeti.Topology.Homotopy.Extension.CWComplex
 import TauCeti.Topology.PathSpace.Moore.Comparison.Homotopic
+public import TauCeti.AlgebraicTopology.JamesReducedProduct.TensorAlgebra
+public import TauCeti.AlgebraicTopology.Singular.Pontryagin.GradedAlgebra
+public import TauCeti.CategoryTheory.GradedObject.PreservesColimits
+public import TauCeti.CategoryTheory.Monoidal.TensorAlgebra.Lift
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Bott–Samelson theorem

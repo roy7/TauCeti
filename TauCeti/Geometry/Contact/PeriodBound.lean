@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Flow.ClosedOrbit
-public import TauCeti.Geometry.Contact.Flat
+import TauCeti.Geometry.Contact.Flat
 public import TauCeti.Geometry.Contact.Flow
 import TauCeti.Dynamics.Flow.PeriodBound
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # A positive lower bound for Reeb periods

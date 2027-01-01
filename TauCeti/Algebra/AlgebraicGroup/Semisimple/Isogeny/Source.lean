@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Isogeny.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Quotient
+import TauCeti.Algebra.AlgebraicGroup.Semisimple.Isogeny.Basic
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Quotient
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Isogeny.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Basic
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Semisimple
+public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Semisimplicity of the source of an isogeny

@@ -17,6 +17,8 @@ import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 import TauCeti.AlgebraicGeometry.Sites.Big.Zariski.LocallyBijective
 import TauCeti.CategoryTheory.Yoneda
 import Mathlib.CategoryTheory.Sites.SubcanonicalOver
+import TauCeti.AlgebraicGeometry.AffineSpace.Basic
+import TauCeti.RingTheory.Polynomial.DegreeLT
 
 /-!
 # Hilbert families on the affine line

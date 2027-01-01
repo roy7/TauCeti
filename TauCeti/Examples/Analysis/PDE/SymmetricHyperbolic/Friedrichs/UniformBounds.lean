@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Friedrichs.UniformBounds
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Friedrichs.UniformBounds
 import TauCeti.Examples.Analysis.PDE.SymmetricHyperbolic.Friedrichs.DifferenceQuotient
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Friedrichs.Energy
+public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Friedrichs.Scheme
 
 /-!
 # Checks for the uniform bounds of Friedrichs' scheme

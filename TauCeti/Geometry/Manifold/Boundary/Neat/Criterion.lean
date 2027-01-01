@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Neat.Transversality
+import TauCeti.Geometry.Manifold.Boundary.Neat.Transversality
 import TauCeti.Geometry.Manifold.Immersion.Boundary
 import TauCeti.Geometry.Manifold.Immersion.Interior
+public import TauCeti.Geometry.Manifold.Boundary.Neat.Basic
+import TauCeti.Geometry.Manifold.Immersion.Basic
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Neat embeddings from injective differentials

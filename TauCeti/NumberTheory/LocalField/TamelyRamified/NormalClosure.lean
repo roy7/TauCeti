@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.TamelyRamified.BaseChange
-public import TauCeti.FieldTheory.Normal.Closure
+import TauCeti.NumberTheory.LocalField.TamelyRamified.BaseChange
+import TauCeti.FieldTheory.Normal.Closure
+import TauCeti.NumberTheory.LocalField.TamelyRamified.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+public import TauCeti.NumberTheory.LocalField.RamificationIndex
 
 /-!
 # Tame ramification of normal closures

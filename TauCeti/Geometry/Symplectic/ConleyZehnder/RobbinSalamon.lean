@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Symplectic.Lagrangian.MaslovIndex.Neg
 import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Conley–Zehnder index as the Robbin–Salamon index of the graph

@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Grading
 
 import TauCeti.RingTheory.GradedAlgebra.Generators
+public import TauCeti.RingTheory.GradedAlgebra.Coarsen
 
 /-!
 # Braided tensor products and change of grading

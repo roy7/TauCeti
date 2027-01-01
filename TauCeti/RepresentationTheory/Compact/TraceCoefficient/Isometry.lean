@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Compact.TraceCoefficient.Basic
 public import Mathlib.Analysis.CStarAlgebra.Matrix
-public import TauCeti.RepresentationTheory.Continuous.Transport
+import TauCeti.RepresentationTheory.Continuous.Transport
+import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
 
 /-!
 # Normalized trace coefficients and Hilbert-Schmidt coordinates

@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Groupoid.Basic
-public import TauCeti.AlgebraicGeometry.Stack.Representable.Diagonal
+import TauCeti.AlgebraicGeometry.Stack.Representable.Diagonal
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Isom
 
 import TauCeti.AlgebraicGeometry.Stack.Representable.Comp
+import TauCeti.AlgebraicGeometry.Stack.Representable.Equivalence
+public import TauCeti.AlgebraicGeometry.Stack.Representable
+public import TauCeti.AlgebraicGeometry.Stack.Pi
+import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.TwoFiberProduct
 
 /-!
 # The groupoid of isomorphisms of a morphism from a sheaf to a stack

@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.ParameterMap
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.ParameterMap
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.FamilyLinearAction
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
+public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # Parameter naturality of projective linear families

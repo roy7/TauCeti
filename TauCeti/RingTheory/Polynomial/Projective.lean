@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Projective.RestrictScalars
-public import TauCeti.Algebra.Polynomial.Div
+import TauCeti.Algebra.Module.Projective.RestrictScalars
+import TauCeti.Algebra.Polynomial.Div
 public import TauCeti.LinearAlgebra.TensorProduct.KoszulDiff
 public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.Algebra.Module.FinitePresentation

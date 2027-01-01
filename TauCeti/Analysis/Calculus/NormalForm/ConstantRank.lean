@@ -9,6 +9,9 @@ public import Mathlib.Analysis.RCLike.Basic
 public import TauCeti.Analysis.Calculus.NormalForm.Abstract
 import TauCeti.Analysis.Calculus.FDeriv.Dimension
 import TauCeti.Analysis.Calculus.MeanValue
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Abstract normal forms of constant rank

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.E2.Bounds
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.E2.Bounds
 public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.E2.MDifferentiable
-public import TauCeti.NumberTheory.ModularForms.Cusps.Basic
-public import TauCeti.NumberTheory.ModularForms.Degeneracy
-public import TauCeti.NumberTheory.ModularForms.Cusps.Rat.Slash
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import TauCeti.NumberTheory.ModularForms.Degeneracy
+import TauCeti.NumberTheory.ModularForms.Cusps.Rat.Slash
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
+public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
+public import Mathlib.NumberTheory.ModularForms.CuspFormSubmodule
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The corrected weight-two Eisenstein series

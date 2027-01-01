@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Bockstein.Rational
-public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.RationalCharacter
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.RationalCharacter
+public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
+import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Integral second cohomology of the profinite integers

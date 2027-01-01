@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.Cyclotomic.Basic
 public import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
-public import TauCeti.RepresentationTheory.Induction.ClassFunction
+import TauCeti.RepresentationTheory.Induction.ClassFunction
 import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.NormOne
 import TauCeti.RepresentationTheory.CharacterTable.Coset.Orthogonality

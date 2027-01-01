@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Homology.CochainComplex.NormalizedDecalage.Basic
 public import TauCeti.Algebra.Homology.HomologicalComplex.QuotSMulTop
+import TauCeti.Algebra.Homology.AddCommGrpCat.Basic
+import Mathlib.Algebra.Homology.HomologySequenceLemmas
 
 /-!
 # The Bockstein complex and the reduction of the normalized décalage

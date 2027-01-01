@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Diagonal.Full
-public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Integral.EventualContainment
+import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Integral.EventualContainment
 import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.LowRank
 import TauCeti.NumberTheory.Padics.RatCast
 import TauCeti.Topology.Algebra.Group.Subgroup
+public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Integral.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Rational orthogonal and Spin points are discrete in the full adeles

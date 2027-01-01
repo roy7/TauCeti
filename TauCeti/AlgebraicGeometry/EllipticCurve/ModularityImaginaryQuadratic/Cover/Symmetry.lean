@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularityImaginaryQuadrat
 public import TauCeti.FieldTheory.Kummer.Dihedral
 import TauCeti.GroupTheory.Subgroup.CyclicExtension
 import TauCeti.GroupTheory.Subgroup.InvertingInvolution
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The dihedral symmetry of an elliptic cyclic cover

@@ -10,6 +10,7 @@ public import Mathlib.RepresentationTheory.Coinvariants
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.LinearAlgebra.Submodule.Quotient
 import TauCeti.RepresentationTheory.NormInvariants
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The norm and the torsion of the coinvariants

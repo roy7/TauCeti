@@ -7,7 +7,8 @@ module
 
 public import Mathlib.AlgebraicTopology.ExtraDegeneracy
 public import Mathlib.AlgebraicTopology.SimplicialObject.ChainHomotopy
-public import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+public import Mathlib.CategoryTheory.MorphismProperty.LiftingProperty
 
 /-!
 # Chains of a trivial Kan augmentation

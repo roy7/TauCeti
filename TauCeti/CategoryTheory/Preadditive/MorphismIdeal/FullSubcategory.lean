@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Linear
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Linear
+public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Functor
 
 /-!
 # Equivalences with full subcategories of ideal quotients

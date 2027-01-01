@@ -9,8 +9,8 @@ public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.Topology.Algebra.Algebra
 public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 public import TauCeti.RingTheory.WittVector.Ramified.Teichmuller
-public import TauCeti.RingTheory.WittVector.Ramified.Truncated
-public import TauCeti.RingTheory.WittVector.Ramified.Verschiebung
+import TauCeti.RingTheory.WittVector.Ramified.Truncated
+import TauCeti.RingTheory.WittVector.Ramified.Verschiebung
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.AdicCompletion.Coordinates
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Module.Basic

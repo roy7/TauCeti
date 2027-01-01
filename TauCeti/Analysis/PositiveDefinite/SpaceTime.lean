@@ -22,6 +22,8 @@ import TauCeti.Analysis.CompletelyMonotone.Laplace.Kernel
 import TauCeti.Analysis.Fourier.Decay
 import TauCeti.Analysis.PositiveDefinite.CompletelyMonotone
 import TauCeti.Analysis.PositiveDefinite.Integral
+import TauCeti.Analysis.CompletelyMonotone.Composition
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Space–time covariance functions

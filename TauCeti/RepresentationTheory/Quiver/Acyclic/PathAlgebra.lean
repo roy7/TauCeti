@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Artinian.Module
-public import TauCeti.RepresentationTheory.Quiver.Acyclic.FinitePaths
+import TauCeti.RepresentationTheory.Quiver.Acyclic.FinitePaths
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Basic
+public import TauCeti.RepresentationTheory.Quiver.Acyclic.Basic
 
 /-!
 # The path algebra of an acyclic quiver

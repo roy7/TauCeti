@@ -14,6 +14,8 @@ public import TauCeti.Algebra.AlgebraicGroup.Reductive.CompleteReducibility
 import TauCeti.Algebra.AlgebraicGroup.Center.GeometricPoints
 import TauCeti.Algebra.AlgebraicGroup.Center.Isomorphism
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The positive part of the centre of a complex reductive group

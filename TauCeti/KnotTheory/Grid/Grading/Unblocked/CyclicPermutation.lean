@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Grading.CyclicPermutation
-public import TauCeti.KnotTheory.Grid.Grading.Unblocked.Chain
+import TauCeti.KnotTheory.Grid.Grading.CyclicPermutation
+import TauCeti.KnotTheory.Grid.Grading.Unblocked.Chain
 public import TauCeti.KnotTheory.Grid.Grading.Unblocked.Collapsed
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cyclic permutations preserve the bigrading of the unblocked grid complex

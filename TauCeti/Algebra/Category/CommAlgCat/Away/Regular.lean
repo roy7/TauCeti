@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Category.CommAlgCat.Away.Basic
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.RingTheory.Localization.Away.Basic
 import TauCeti.RingTheory.Regular.RegularSequence
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Gluing principal localizations along a weakly regular pair

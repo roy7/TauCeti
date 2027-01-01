@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.CWComplex.Classical.Subcomplex
-public import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
-public import TauCeti.Topology.CWComplex.Classical.Quotient
+import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
+import TauCeti.Topology.CWComplex.Classical.Quotient
 public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
+public import Mathlib.Data.ENat.Lattice
 
 /-!
 # Skeletal induction for relative CW complexes

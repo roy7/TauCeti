@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Twisted.LocallyFinite.Tower
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Milnor.Naturality
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Comparing compact exhaustions in Borel–Moore homology

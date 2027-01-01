@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Decomposition
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.GaussSum
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Comparison
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Decomposition
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.GaussSum
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Comparison
 
 import TauCeti.LinearAlgebra.FiniteBilinearModule.ZMod.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Classification
 import Mathlib.FieldTheory.Finiteness
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Cyclic
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.RankTwo.Basic
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.GaussSum
+import TauCeti.LinearAlgebra.QuadraticForm.Prod
+import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Two-elementary finite quadratic modules

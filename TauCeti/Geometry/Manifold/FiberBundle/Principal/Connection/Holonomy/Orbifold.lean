@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.RepresentationSpace.Orbifold
+import TauCeti.Geometry.Lie.RepresentationSpace.Orbifold
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.RegularLocus
 import TauCeti.Geometry.Lie.Adjoint.InvariantForm
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Lift
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Germ
-import TauCeti.Geometry.Manifold.Topology
+public import TauCeti.Geometry.Manifold.Topology
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Homeomorph
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Topology
 
 /-!
 # Orbifold charts of the moduli space of flat connections over a surface

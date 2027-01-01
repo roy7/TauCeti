@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.Multiquadratic.Three.Basic
 import TauCeti.NumberTheory.NumberField.ClassNumber.SmallDiscriminant
 import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
 import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
 
 /-!
 # The class number of `ℚ(√3)`

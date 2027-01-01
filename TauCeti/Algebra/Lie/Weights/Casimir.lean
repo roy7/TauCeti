@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Lie.UniversalEnveloping.Casimir
 public import TauCeti.Algebra.Lie.Weights.InvariantForm
 public import TauCeti.Algebra.Lie.Weights.Projection
 public import TauCeti.Algebra.Lie.Weights.Trace
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The trace of the Casimir operator on a weight space

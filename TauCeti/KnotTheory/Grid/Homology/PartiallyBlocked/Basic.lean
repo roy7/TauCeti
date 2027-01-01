@@ -8,11 +8,13 @@ module
 public import TauCeti.Algebra.Homology.SquareZero.Quotient
 public import TauCeti.KnotTheory.Grid.Grading.Unblocked.MonomialDegree
 public import TauCeti.KnotTheory.Grid.Homology.Basic
-public import TauCeti.KnotTheory.Grid.XHomotopy.SimplyBlocked
+import TauCeti.KnotTheory.Grid.XHomotopy.SimplyBlocked
 public import Mathlib.Algebra.Module.ZMod
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import TauCeti.LinearAlgebra.Dimension.Prod
 import TauCeti.RingTheory.MvPolynomial.Ideal
+public import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Basic
+import TauCeti.KnotTheory.Grid.XHomotopy.Complex
 
 /-!
 # Partially blocked grid homology and the dimension of fully blocked grid homology

@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Coprime.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.Pairing.FpqcDescent
+import TauCeti.AlgebraicGeometry.LineBundle.Pairing.FpqcDescent
 public import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Kernel
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp
 import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp.Torsion
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidity
+public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Points killed by one of two homomorphisms with the same pullback of classes

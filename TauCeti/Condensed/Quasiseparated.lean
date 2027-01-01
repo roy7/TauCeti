@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Mono
-public import TauCeti.Condensed.Projective
-public import TauCeti.Condensed.Quasicompact
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Mono
+import TauCeti.Condensed.Projective
+import TauCeti.Condensed.Quasicompact
+import TauCeti.Condensed.Colimits
+import TauCeti.Condensed.Functors
+public import Mathlib.Condensed.Functors
+public import Mathlib.Condensed.TopComparison
+public import Mathlib.Condensed.Limits
+import TauCeti.CategoryTheory.Topos.Quasicompact.Sheaf
+public import TauCeti.CategoryTheory.Topos.Quasicompact
 
 /-!
 # Quasiseparated condensed sets: colimits, products, equalizers, points and Hausdorff spaces

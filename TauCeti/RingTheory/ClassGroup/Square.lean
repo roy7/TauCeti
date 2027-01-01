@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.ClassGroup.Basic
+import TauCeti.RingTheory.ClassGroup.Basic
+public import Mathlib.RingTheory.ClassGroup.Basic
 
 /-!
 # Square ideal classes

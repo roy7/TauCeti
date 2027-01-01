@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Charts
+import TauCeti.Geometry.Manifold.Boundary.Charts
 public import Mathlib.Analysis.Calculus.LocalExtr.Basic
 public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
+public import Mathlib.Geometry.Manifold.Instances.Real
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.LinearAlgebra.Dual.Lemmas
 
 /-!
 # Positive normal derivative of half-space coordinate transitions

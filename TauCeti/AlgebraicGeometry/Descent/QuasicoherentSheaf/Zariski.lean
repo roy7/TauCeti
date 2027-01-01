@@ -5,8 +5,8 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Prestack
-public import TauCeti.AlgebraicGeometry.Modules.Gluing
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Prestack
+import TauCeti.AlgebraicGeometry.Modules.Gluing
 public import Mathlib.CategoryTheory.Sites.Descent.IsStack
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Restriction
 import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
@@ -14,6 +14,9 @@ import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.CategoryTheory.Sites.Descent.DescentData
 import Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion
 import Mathlib.CategoryTheory.Sites.Descent.Precoverage
+public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Basic
+public import Mathlib.AlgebraicGeometry.Sites.BigZariski
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Zariski descent of quasi-coherent modules

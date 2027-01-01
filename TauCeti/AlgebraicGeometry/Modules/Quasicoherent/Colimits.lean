@@ -7,8 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.Localization
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Restriction
-public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Restriction
+import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 import Mathlib.Algebra.Category.ModuleCat.Kernels
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
 

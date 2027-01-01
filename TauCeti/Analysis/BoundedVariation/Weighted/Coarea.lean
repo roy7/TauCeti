@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.VariationMeasure
-public import TauCeti.Analysis.BoundedVariation.Coarea
-public import TauCeti.MeasureTheory.Function.Coarea.Lipschitz
+import TauCeti.Analysis.BoundedVariation.Weighted.VariationMeasure
+import TauCeti.Analysis.BoundedVariation.Coarea
+import TauCeti.MeasureTheory.Function.Coarea.Lipschitz
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+public import TauCeti.Analysis.BoundedVariation.VariationMeasure
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.InnerProductSpace.NormDet
 
 /-!
 # The weighted coarea formula

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Presheaf
-public import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Restriction.Presheaf
+import TauCeti.CategoryTheory.Abelian.RightDerived
 
 /-!
 # Higher direct images commute with restriction to opens of the target

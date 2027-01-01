@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.RationalPoint.Image
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+import TauCeti.AlgebraicGeometry.RationalPoint.Image
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.OverPoints
+public import Mathlib.AlgebraicGeometry.Morphisms.UnderlyingMap
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Surjective morphisms are surjective on rational points

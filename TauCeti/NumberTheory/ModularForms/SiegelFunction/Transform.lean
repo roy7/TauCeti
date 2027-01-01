@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.DedekindEta.Power
+import TauCeti.NumberTheory.ModularForms.DedekindEta.Power
 public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Basic
 import Mathlib.LinearAlgebra.Matrix.FixedDetMatrices
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.QTheta
+public import TauCeti.NumberTheory.ModularForms.DedekindEta.Transformation
 
 /-!
 # The transformation of Siegel functions under `SL₂(ℤ)`

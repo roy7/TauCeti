@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Composition.Parametrix
-public import TauCeti.Analysis.Pseudodifferential.Lp.BesselPotentialSpace
+import TauCeti.Analysis.Pseudodifferential.Composition.Parametrix
+import TauCeti.Analysis.Pseudodifferential.Lp.BesselPotentialSpace
 public import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
+public import TauCeti.Analysis.Pseudodifferential.BesselPotentialSpace
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Elliptic
 
 /-!
 # Elliptic estimates and regularity on `H^{s,p}(ℝⁿ)` for uniform symbols

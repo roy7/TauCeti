@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Acyclic.TopologicalSort
+import TauCeti.RepresentationTheory.Quiver.Acyclic.TopologicalSort
 public import TauCeti.RepresentationTheory.Quiver.Reflection.Iterate
+public import TauCeti.RepresentationTheory.Quiver.Acyclic.Basic
 
 /-!
 # Sink- and source-admissible lists of vertices of a quiver

@@ -12,6 +12,8 @@ import TauCeti.Algebra.Group.Prod
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.DiscrNondegenerate
 import TauCeti.LinearAlgebra.QuadraticForm.Isometry.OfSimilitude
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Similitudes of a quadratic map

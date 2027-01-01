@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Separability
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Factorisation
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Kernel
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Kernel
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Separability
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Factorisation
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Kernel
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Kernel
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Comp
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Degree
 -- Proof-only: base change preserves the degree of an isogeny, and `[n]`.
@@ -18,6 +18,12 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.BaseChange
 -- Proof-only: Galois descent of isogenies from a separable closure, and faithful base change.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.BaseChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Descent
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Kernel
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.MapsInfinity
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Factoring multiplication through a separable isogeny

@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.AB
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
-public import TauCeti.Topology.Sheaves.Cech.Cofinal
-public import TauCeti.Topology.Sheaves.Flasque.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
+import TauCeti.Topology.Sheaves.Cech.Cofinal
+import TauCeti.Topology.Sheaves.Flasque.Basic
+public import TauCeti.Topology.Sheaves.Cech.Colimit
+import TauCeti.Topology.Sheaves.Cech.Basic
+public import Mathlib.Topology.Sheaves.Flasque
+import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-!
 # Flasque sheaves of modules have no higher Čech cohomology on compact spaces

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.Approximation
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Approximation
 import TauCeti.RingTheory.Perfectoid.UniformTilt.OfHom
+public import TauCeti.RingTheory.Perfectoid.UniformTilt.Gauge
+import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Existence
+public import TauCeti.RingTheory.Perfectoid.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Strict inclusions under tilting

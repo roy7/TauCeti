@@ -5,14 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.FiniteInertia
-public import TauCeti.NumberTheory.NumberField.ComplexConjugation.Friendly.HalfWeight
-public import TauCeti.NumberTheory.NumberField.ComplexConjugation.PadicAlgCl
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.FinitePadicExtension
+import TauCeti.NumberTheory.ClassFieldTheory.Local.FiniteInertia
+import TauCeti.NumberTheory.NumberField.ComplexConjugation.Friendly.HalfWeight
+import TauCeti.NumberTheory.NumberField.ComplexConjugation.PadicAlgCl
+import TauCeti.NumberTheory.NumberField.LocalGlobal.FinitePadicExtension
 import Mathlib.Algebra.AlgebraicCard
 import TauCeti.NumberTheory.NumberField.Embeddings
 import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.AlgClEmbedding
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum
+public import TauCeti.NumberTheory.LocalField.CharacterWeight
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
+public import TauCeti.NumberTheory.NumberField.ComplexConjugation.ConjugatePlace
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.ArtinMap
+public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+public import Mathlib.NumberTheory.Padics.Complex
+public import TauCeti.RingTheory.Ideal.PrimesOver
+import TauCeti.FieldTheory.IsSepClosed
+public import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Half-weight and the local norm at a self-conjugate place

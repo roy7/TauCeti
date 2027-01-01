@@ -12,6 +12,8 @@ public import TauCeti.RingTheory.StrictHenselization.FromHenselization
 public import TauCeti.RingTheory.StrictHenselization.Henselian
 public import TauCeti.RingTheory.StrictHenselization.IndEtale
 public import TauCeti.RingTheory.StrictHenselization.ResidueField
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Recognising the strict henselization

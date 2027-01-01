@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge
-public import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge.FirstChernClass
+import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge
+import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge.FirstChernClass
 public import TauCeti.Geometry.Symplectic.Manifold.LimitZeroCharge
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
-public import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import TauCeti.Topology.VectorBundle.Trivialization
 import Mathlib.Topology.MetricSpace.ProperSpace.Lemmas
+public import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge.FramedTube
+public import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge.Tube
+public import TauCeti.Geometry.Manifold.PontryaginThom.DivisorLine
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern class of a line bundle along a zero-charge limit of its sections

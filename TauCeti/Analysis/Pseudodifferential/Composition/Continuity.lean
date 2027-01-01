@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Composition.Classical
-public import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
+import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
 public import TauCeti.Analysis.Pseudodifferential.Composition.FrameChange
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Continuity
+import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Continuity
 import TauCeti.Analysis.Pseudodifferential.Composition.Leibniz
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Topology
 
 /-!
 # Continuity of the composition symbol and of its remainders

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.FGModuleCat.EssentiallySmall
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Transport
+import TauCeti.Algebra.Coalgebra.Comodule.Transport
 
 /-!
 # Finitely generated comodules form an essentially small category

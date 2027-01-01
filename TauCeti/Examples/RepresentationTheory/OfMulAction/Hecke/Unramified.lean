@@ -9,7 +9,10 @@ public import TauCeti.NumberTheory.LocalField.Padic
 public import TauCeti.NumberTheory.LocalField.Unramified.Character
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 public import TauCeti.RepresentationTheory.OfMulAction.Hecke.HeckeSum
-public import TauCeti.RepresentationTheory.OfMulAction.Hecke.Normal
+import TauCeti.RepresentationTheory.OfMulAction.Hecke.Normal
+public import TauCeti.NumberTheory.HeckeRing.Commensurated
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The Hecke-sum direction for an unramified character of `F^×`

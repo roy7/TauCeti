@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.FiberSubgroup
+import TauCeti.GroupTheory.Perm.FiberSubgroup
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.Group.Pointwise.Set.Card
 import Mathlib.Data.Finite.Perm
 import Mathlib.Data.Finset.Pairwise
-import Mathlib.Data.Nat.Log
+public import Mathlib.Data.Nat.Log
 import Mathlib.GroupTheory.Exponent
 import Mathlib.GroupTheory.Perm.ClosureSwap
-import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.Algebra.Group.Subgroup.Lattice
 
 /-!
 # Permutation networks

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.SingleHomology
-public import TauCeti.CategoryTheory.GradedObject.Monoidal
+import TauCeti.CategoryTheory.GradedObject.Monoidal
+public import Mathlib.CategoryTheory.GradedObject.Bifunctor
 
 /-!
 # Bifunctors applied to the homology of a single complex

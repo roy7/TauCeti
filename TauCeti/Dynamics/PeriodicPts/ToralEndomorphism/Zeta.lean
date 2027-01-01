@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.Matrix.Determinant.FinTwo
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo.DetOneSubPow
+import TauCeti.RingTheory.PowerSeries.Log.Basic
 
 /-!
 # The zeta function of a hyperbolic automorphism of the two-torus

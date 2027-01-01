@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.BasisChange
-public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Enveloping
+import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.BasisChange
+import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Enveloping
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology
+public import TauCeti.Geometry.Lie.Adjoint.Derivation
 
 /-!
 # Each group element acts continuously on the smooth vectors

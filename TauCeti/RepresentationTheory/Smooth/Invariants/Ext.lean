@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Ext
-public import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
+import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
 public import TauCeti.RepresentationTheory.Smooth.Invariants.Level
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 public import TauCeti.Topology.Algebra.Group.Quotient.Compact
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Finiteness
 import TauCeti.RepresentationTheory.Smooth.Induction.Exact
+import TauCeti.RepresentationTheory.Smooth.Res.Exact
+public import TauCeti.RepresentationTheory.Smooth.Abelian
+import Mathlib.Data.EReal.Inv
 
 /-!
 # `Ext` groups out of `A[G ⧸ U]` and group cohomology

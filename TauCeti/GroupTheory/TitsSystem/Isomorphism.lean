@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.Algebra.Group.Subgroup.Map
 public import TauCeti.GroupTheory.TitsSystem.Coxeter
 public import TauCeti.GroupTheory.TitsSystem.FixedPoints.Basic
-public import TauCeti.GroupTheory.TitsSystem.Parabolic.Classification
+import TauCeti.GroupTheory.TitsSystem.Parabolic.Classification
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.Geometry.Group.WordMetric.Basic
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Uniqueness
 
 /-!
 # Isomorphisms of groups with Tits systems

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
 public import Mathlib.CategoryTheory.Preadditive.Yoneda.Basic
-public import TauCeti.Algebra.Category.ModuleCat.FinitePresentation.Presentable
+import TauCeti.Algebra.Category.ModuleCat.FinitePresentation.Presentable
 import TauCeti.CategoryTheory.Limits.Preserves.Filtered
 import TauCeti.CategoryTheory.Presentable.Preadditive
+public import Mathlib.Algebra.Module.FinitePresentation
 
 /-!
 # Detecting finite presentation by directed colimits of Hom groups

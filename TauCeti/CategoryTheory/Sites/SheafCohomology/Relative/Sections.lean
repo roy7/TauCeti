@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.Ext.Relative
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeSheafSections
 import TauCeti.CategoryTheory.Yoneda
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Relative free sheaves and sections vanishing along a morphism

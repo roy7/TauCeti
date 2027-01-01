@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.CrossedCocycle.Splitting
 public import Mathlib.Algebra.Field.Rat
 public import Mathlib.Data.Int.Cast.Lemmas
 public import Mathlib.GroupTheory.Perm.Fin
+import TauCeti.GroupTheory.GroupExtension.Splitting
 
 /-!
 # Conventions for crossed cocycles and gauge

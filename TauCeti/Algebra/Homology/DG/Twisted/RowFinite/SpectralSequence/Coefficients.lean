@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence.Classical
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence.Continuation
 import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.ZeroAction
 import TauCeti.Algebra.Homology.HomologySequenceLemmas
 import TauCeti.CategoryTheory.CommSq
+import TauCeti.Algebra.Homology.ModuleCat.Subobject
+public import TauCeti.Algebra.Homology.DG.Module.Right.QuasiIso
 
 /-!
 # The row-finite index spectral sequence is functorial in the DG coefficients

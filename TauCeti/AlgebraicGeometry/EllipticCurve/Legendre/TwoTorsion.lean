@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.Equation
 import Mathlib.Data.Set.Card
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TwoTorsion
 import TauCeti.AlgebraicGeometry.EllipticCurve.NormalForms
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.TwoTorsion
 
 /-!
 # The three points of order two on a scaled Legendre equation

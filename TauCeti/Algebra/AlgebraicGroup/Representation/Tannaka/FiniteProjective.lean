@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.FiberFunctor
+import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.FiberFunctor
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.FiberFunctor
 public import TauCeti.Algebra.Coalgebra.Subcomodule.ResolutionProperty
 
@@ -13,6 +13,15 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Unit
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
 import TauCeti.Algebra.Coalgebra.Comodule.PointSeparation
 import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarExtension.FiberFunctor
+public import TauCeti.CategoryTheory.Tannaka.TensorAutFunctor
+import TauCeti.LinearAlgebra.Submodule.DirectedUnion
+import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Multiplication
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
+public import TauCeti.LinearAlgebra.End.ScalarExtension
+import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
+public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
+public import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
 
 /-!
 # Tannakian reconstruction from finite projective comodules

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Cycle.Winding
+import TauCeti.Analysis.Contour.Cycle.Winding
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.StarConvex
+public import TauCeti.Analysis.Contour.Cycle.Basic
 
 /-!
 # Cycles in a star-shaped set are null-homologous there

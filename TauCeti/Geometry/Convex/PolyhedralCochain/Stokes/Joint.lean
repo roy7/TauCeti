@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Convex.PolyhedralCochain.Coboundary
-public import TauCeti.Geometry.Convex.PolyhedralCochain.Stokes.Facet
-public import TauCeti.Geometry.Convex.PolyhedralComplex.Skeleton
+import TauCeti.Geometry.Convex.PolyhedralCochain.Stokes.Facet
+import TauCeti.Geometry.Convex.PolyhedralComplex.Skeleton
 import TauCeti.LinearAlgebra.AffineSpace.Simplex.Basic
+import TauCeti.Geometry.Convex.PolyhedralCochain.Stokes.Basic
+public import TauCeti.Geometry.Convex.PolyhedralCochain.Pairing.Basic
+import TauCeti.LinearAlgebra.AffineSpace.Transverse
 
 /-!
 # Local Stokes for wall presentations near a joint

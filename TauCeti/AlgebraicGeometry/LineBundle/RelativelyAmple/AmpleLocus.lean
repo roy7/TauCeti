@@ -13,6 +13,10 @@ import TauCeti.AlgebraicGeometry.Descent.Ample
 import TauCeti.AlgebraicGeometry.Fibers.BaseChange
 import TauCeti.AlgebraicGeometry.LineBundle.Limit.Noetherian
 import TauCeti.AlgebraicGeometry.Morphisms.Affine.TargetLocal
+import TauCeti.AlgebraicGeometry.LineBundle.Limit.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The ample locus of a line bundle on a proper family

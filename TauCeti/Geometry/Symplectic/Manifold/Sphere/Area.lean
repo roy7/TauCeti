@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure
-public import TauCeti.Geometry.Symplectic.Manifold.Sphere
+import TauCeti.Geometry.Symplectic.Manifold.Sphere
 import TauCeti.Geometry.Manifold.Instances.OnePoint.Sphere
+public import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The symplectic area of the two-sphere

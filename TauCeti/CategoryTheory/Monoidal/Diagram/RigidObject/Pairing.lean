@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Diagram.RigidObject.Evaluation
+import TauCeti.CategoryTheory.Monoidal.EqToHom
 
 /-!
 # Pairings of winding words and the normalization comparison

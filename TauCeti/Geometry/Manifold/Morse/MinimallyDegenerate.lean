@@ -17,6 +17,9 @@ import TauCeti.Geometry.Manifold.RegularValue.Open
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Geometry.Manifold.Submersion.Split
 import TauCeti.LinearAlgebra.Dimension.Submodule
+import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # Minimally degenerate critical points

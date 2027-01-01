@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.ArithmeticExactSequence
 import TauCeti.AlgebraicGeometry.Geometrically.Connected
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The arithmetic fundamental group sequence of a point

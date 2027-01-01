@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.EffectiveCartier
+import TauCeti.AlgebraicGeometry.Blowup.EffectiveCartier
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Colon
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
+import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.FinitePresentation
 import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
 import TauCeti.RingTheory.Ideal.Colon
+public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.NonZeroDivisors
 
 /-!
 # Colon ideals by the exceptional divisor on blowup charts

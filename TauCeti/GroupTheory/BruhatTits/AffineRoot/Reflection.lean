@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.BruhatTits.AffineRoot
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
 
 /-!
 # Reflections in affine root walls

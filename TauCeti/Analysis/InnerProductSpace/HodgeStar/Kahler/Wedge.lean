@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.AlternatingForm
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
-public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
+import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
 -- Private: orthonormal coordinates and the `4 × 4` determinant are used only in proofs.
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Sum
 import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
 import TauCeti.LinearAlgebra.Matrix.Determinant.FinFour
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Wedge products with the Kähler form on a Hermitian four-space

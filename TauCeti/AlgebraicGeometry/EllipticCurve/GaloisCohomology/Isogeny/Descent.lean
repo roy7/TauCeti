@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Descent
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Descent
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
 -- Proof-only: separability of an isogeny survives base change to `Kˢ`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Separability
 -- Proof-only: a separable isogeny is onto on points over a separably closed field.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Fiber
+public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Coefficients
+public import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Kummer sequence of an isogeny and the `φ`-descent sequence

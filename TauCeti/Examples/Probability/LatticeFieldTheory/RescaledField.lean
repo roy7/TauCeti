@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.Distributions.Rademacher.Basic
 public import TauCeti.Probability.LatticeFieldTheory.RescaledField
+import TauCeti.Data.Pi.Interval
+import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
 
 /-!
 # Rescaled fields of independent spins, and the direction of the coordinate symmetries

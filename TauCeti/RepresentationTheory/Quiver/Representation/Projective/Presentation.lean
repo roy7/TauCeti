@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
 import TauCeti.Algebra.Category.FGModuleCat.Projective
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Projective presentations of finite-dimensional quiver representations

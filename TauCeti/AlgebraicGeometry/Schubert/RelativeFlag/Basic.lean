@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Basic
 public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.BaseChange
 
 import TauCeti.AlgebraicGeometry.Gluing.Relative
+import TauCeti.AlgebraicGeometry.Cover.Open
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 
 /-!
 # The flag bundle of a quasi-coherent sheaf

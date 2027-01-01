@@ -8,7 +8,9 @@ module
 public import Mathlib.RingTheory.HopkinsLevitzki
 public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
 public import Mathlib.RingTheory.Noetherian.Nilpotent
-public import TauCeti.CategoryTheory.Preadditive.LeftPerfect
+import TauCeti.CategoryTheory.Preadditive.LeftPerfect
+public import TauCeti.RingTheory.Jacobson.LeftPerfect
+import TauCeti.RingTheory.Idempotents.Semiperfect
 
 /-!
 # Commutative semiperfect and perfect rings

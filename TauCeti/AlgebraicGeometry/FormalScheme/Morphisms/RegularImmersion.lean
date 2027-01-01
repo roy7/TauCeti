@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FormalScheme.Codimension
-public import TauCeti.AlgebraicGeometry.FormalScheme.Regular
+import TauCeti.AlgebraicGeometry.FormalScheme.Regular
 public import TauCeti.AlgebraicGeometry.FormalScheme.SchemeOverSpf.Basic
 public import Mathlib.RingTheory.Regular.RegularSequence
 
@@ -16,6 +16,7 @@ import TauCeti.RingTheory.Regular.Generators
 import TauCeti.RingTheory.Regular.Localization.Basic
 import TauCeti.RingTheory.Regular.RegularSequence
 import TauCeti.RingTheory.RegularLocalRing.Quotient
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # Regular immersions of formal schemes at a point

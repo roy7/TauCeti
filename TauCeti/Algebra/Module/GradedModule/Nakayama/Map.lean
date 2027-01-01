@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Projective
-public import TauCeti.Algebra.Module.GradedModule.Nakayama.Basic
-public import TauCeti.Algebra.Module.GradedModule.Quotient
+import TauCeti.Algebra.Module.GradedModule.Nakayama.Basic
+import TauCeti.Algebra.Module.GradedModule.Quotient
 import TauCeti.Algebra.Module.Submodule.Map
+public import TauCeti.Algebra.Module.GradedModule.Internal
 
 /-!
 # Graded Nakayama for linear maps

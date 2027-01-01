@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Norm
-public import TauCeti.RepresentationTheory.Compact.PeterWeyl
+import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.RepresentationTheory.Compact.PeterWeyl
 public import TauCeti.RepresentationTheory.SU2.MatrixElement.Basic
+public import TauCeti.RepresentationTheory.SU2.Borel
+import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
 
 /-!
 # Schur orthogonality and Plancherel for the matrix elements of `SU(2)`

@@ -11,6 +11,10 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.Invariants
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.LinearlyReductive
 import TauCeti.Algebra.Coalgebra.Subcomodule.PointSeparation
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Embedding
+import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Normal unipotent subgroups of linearly reductive affine groups

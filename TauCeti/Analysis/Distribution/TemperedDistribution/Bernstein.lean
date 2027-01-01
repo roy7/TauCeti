@@ -17,6 +17,7 @@ import TauCeti.Analysis.Distribution.TemperedDistribution.FourierMultiplier
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.Distribution.TemperedDistribution.Support
 import TauCeti.Analysis.Fourier.ChangeOfVariables
+public import Mathlib.Analysis.Distribution.FourierMultiplier
 
 /-!
 # Bernstein's inequalities

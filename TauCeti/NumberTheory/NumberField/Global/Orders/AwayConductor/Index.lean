@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.RingTheory.FractionalIdeal.Operations
 import TauCeti.RingTheory.FractionalIdeal.Projective
 import TauCeti.RingTheory.PicardGroup.CardQuot
+import TauCeti.RingTheory.Ideal.Conductor
 
 /-!
 # Indices of ideal products away from the conductor

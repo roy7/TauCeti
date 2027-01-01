@@ -12,6 +12,9 @@ import TauCeti.Algebra.Category.ModuleCat.Colimits
 import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 import TauCeti.CategoryTheory.ObjectProperty.Kernels
 import TauCeti.CategoryTheory.Sites.Limits
+import TauCeti.Topology.Sheaves.Functors
+public import Mathlib.CategoryTheory.Sites.Abelian
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Finite colimits of constructible sheaves

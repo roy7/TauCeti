@@ -14,6 +14,8 @@ import TauCeti.Analysis.ODE.Gronwall.TwoSided
 import TauCeti.Analysis.ODE.Propagator.Perturbation
 import TauCeti.Analysis.ODE.SingularPerturbation.SlowlyVarying
 import TauCeti.Topology.MetricSpace.Lipschitz.Compact
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Slow–fast solutions near a solution of the reduced problem

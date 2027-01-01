@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Similarity.Basic
-public import TauCeti.Analysis.Complex.Wirtinger.Similarity.Transported
-public import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Complex.Wirtinger.Similarity.Basic
+import TauCeti.Analysis.Complex.Wirtinger.Similarity.Transported
+import TauCeti.Analysis.Sobolev.Local.Basic
 public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 public import Mathlib.Analysis.Analytic.Order
 import TauCeti.MeasureTheory.Integral.NormRpow
@@ -15,6 +15,9 @@ import TauCeti.Analysis.Analytic.Order
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Analysis.Complex.Wirtinger.Radial
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples for the similarity principle

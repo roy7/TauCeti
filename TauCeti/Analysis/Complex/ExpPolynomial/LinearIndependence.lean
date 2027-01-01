@@ -12,6 +12,10 @@ public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 import TauCeti.Analysis.SpecialFunctions.Exp.ExponentialPolynomial
 import TauCeti.LinearAlgebra.LinearIndependent.Rat
 import TauCeti.RingTheory.MvPolynomial.DirectionalOrder
+import TauCeti.RingTheory.MvPolynomial.Line.Restriction
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.MvPolynomial.CommRing
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Linear independence of multivariate complex exponential polynomials

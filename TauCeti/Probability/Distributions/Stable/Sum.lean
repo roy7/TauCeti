@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Stable.Basic
-public import TauCeti.Probability.InfinitelyDivisible.Stable
+import TauCeti.Probability.InfinitelyDivisible.Stable
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Basic.Real.Sign
 import TauCeti.Probability.Independence.ConvolutionPower
+public import TauCeti.Probability.InfinitelyDivisible.Basic
+import TauCeti.Analysis.Bochner.CharFun.Basic
 
 /-!
 # Sums of independent draws from a stable law

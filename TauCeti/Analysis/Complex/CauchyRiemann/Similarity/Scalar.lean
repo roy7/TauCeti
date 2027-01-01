@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.Similarity.Weak
-public import TauCeti.Analysis.Complex.Wirtinger.Similarity.Basic
+import TauCeti.Analysis.Complex.CauchyRiemann.Similarity.Weak
+import TauCeti.Analysis.Complex.Wirtinger.Similarity.Basic
 public import TauCeti.Analysis.Sobolev.Local.Norm
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
+public import Mathlib.Analysis.Analytic.Order
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Scalar and weak vector similarity

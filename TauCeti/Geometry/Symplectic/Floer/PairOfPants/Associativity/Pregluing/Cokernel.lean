@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Pregluing.Adjoint
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Pregluing.Adjoint
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Fredholm
 import TauCeti.Analysis.Complex.RealChart
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
+public import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Patching
 
 /-!
 # The cokernel along the associativity family pre-glued at an end

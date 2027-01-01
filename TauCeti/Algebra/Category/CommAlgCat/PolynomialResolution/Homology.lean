@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.CommAlgCat.PolynomialResolution.Augmented
-public import TauCeti.AlgebraicTopology.SimplicialObject.ExtraDegeneracy
+import TauCeti.AlgebraicTopology.SimplicialObject.ExtraDegeneracy
+public import Mathlib.Algebra.Homology.QuasiIso
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The standard polynomial resolution is a resolution

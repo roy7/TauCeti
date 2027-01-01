@@ -7,12 +7,16 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
 public import TauCeti.RingTheory.LaurentSeries.Rescale
-public import TauCeti.Analysis.Complex.UpperHalfPlane.FixedDetMatrices
+import TauCeti.Analysis.Complex.UpperHalfPlane.FixedDetMatrices
 import TauCeti.NumberTheory.ModularForms.QExpansion.Order
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.Analysis.Complex.UpperHalfPlane.IdentityTheorem
+public import TauCeti.LinearAlgebra.Matrix.FixedDetMatrices
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.Analysis.Complex.Periodic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Laurent `q`-expansions under real translations and positive scalings

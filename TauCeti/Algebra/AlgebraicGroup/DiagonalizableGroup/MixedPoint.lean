@@ -12,6 +12,9 @@ import TauCeti.Algebra.Bialgebra.GroupLike.BaseChange
 import TauCeti.Algebra.Bialgebra.MonoidAlgebra.GroupLike
 import TauCeti.Algebra.Coalgebra.Comodule.Weight.PointsAction
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.LinearAlgebra.Charpoly.Roots
+import Mathlib.LinearAlgebra.Eigenspace.Charpoly
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # Mixed points of diagonalizable groups

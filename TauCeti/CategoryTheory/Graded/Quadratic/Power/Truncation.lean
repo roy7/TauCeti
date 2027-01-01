@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Graded.Quadratic.Power.IdealProjection
+import TauCeti.CategoryTheory.Graded.Quadratic.Power.IdealProjection
 public import TauCeti.CategoryTheory.Graded.Quadratic.Power.Kernel
-public import TauCeti.CategoryTheory.Graded.Quadratic.Restriction.Orthogonal
-public import TauCeti.LinearAlgebra.Quotient.MapQ
+import TauCeti.CategoryTheory.Graded.Quadratic.Restriction.Orthogonal
+import TauCeti.LinearAlgebra.Quotient.MapQ
+public import TauCeti.CategoryTheory.Graded.Quadratic.Power.Relations
+public import TauCeti.CategoryTheory.Graded.Quadratic.Orthogonal
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Truncating homogeneous components of quadratic quotients

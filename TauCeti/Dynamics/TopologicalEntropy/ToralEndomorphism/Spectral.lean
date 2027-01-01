@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.TopologicalEntropy.ToralEndomorphism
+import TauCeti.Dynamics.TopologicalEntropy.ToralEndomorphism
 public import Mathlib.Analysis.Asymptotics.ExpGrowth
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.LinearAlgebra.Charpoly.ToMatrix
@@ -14,6 +14,9 @@ import TauCeti.Dynamics.TopologicalEntropy.LinearBowenVolume
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Roots
 import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
 import TauCeti.Order.CompleteLattice.Basic
+import TauCeti.Dynamics.TopologicalEntropy.AdditiveBowen
+public import TauCeti.Dynamics.Ergodic.ToralEndomorphism
+public import Mathlib.Dynamics.TopologicalEntropy.CoverEntropy
 
 /-!
 # The topological entropy of toral endomorphisms

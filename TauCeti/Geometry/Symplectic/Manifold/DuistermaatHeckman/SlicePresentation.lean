@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.SlicePresentation
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.LocallyFree
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.SlicePresentation
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.LocallyFree
+import TauCeti.Geometry.Manifold.Etale.Proper.Slice.InvariantForm
+public import TauCeti.Geometry.Manifold.Category.InvariantForm
+public import TauCeti.Geometry.Manifold.Etale.Proper.Slice
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+public import TauCeti.Geometry.Manifold.RegularValue
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Duistermaat–Heckman variation on the slice presentations of locally free levels

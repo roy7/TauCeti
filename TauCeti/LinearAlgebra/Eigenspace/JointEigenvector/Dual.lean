@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Dual.Annihilator
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.LinearAlgebra.Dual.Annihilator
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.LinearAlgebra.Projection
 import TauCeti.Order.SupIndep
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Joint eigenspaces of the transposes of a spanning family

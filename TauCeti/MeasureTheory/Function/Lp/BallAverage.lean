@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.MeasureTheory.Function.Lp.Translation
-public import TauCeti.MeasureTheory.Integral.Average
+import TauCeti.MeasureTheory.Integral.Average
 public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 public import Mathlib.Topology.MetricSpace.Equicontinuity
 -- `Mathlib.MeasureTheory.Group.Integral` is imported privately: translation invariance of the
@@ -29,6 +29,8 @@ import Mathlib.MeasureTheory.Measure.Tight
 import TauCeti.Topology.MetricSpace.Bounded
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.MeasureTheory.Integral.Average.ChangeOfVariables
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Average
 
 /-!
 # The ball average of an `Lᵖ` function

@@ -8,6 +8,7 @@ module
 public import Mathlib.SetTheory.Cardinal.Finite
 public import TauCeti.Combinatorics.Quiver.Path.Factor
 import Mathlib.Combinatorics.Quiver.Path.Vertices
+import TauCeti.Combinatorics.Quiver.Symmetric
 
 /-!
 # Positions of a quiver path

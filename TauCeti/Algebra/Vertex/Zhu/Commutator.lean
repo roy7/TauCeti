@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Vertex.Zhu.Algebra
 import TauCeti.Algebra.Vertex.SkewSymmetry
 import TauCeti.RingTheory.Binomial.Convolution
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The commutator formula in Zhu's algebra

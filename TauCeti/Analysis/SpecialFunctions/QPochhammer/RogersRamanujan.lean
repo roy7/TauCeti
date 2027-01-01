@@ -17,6 +17,7 @@ import TauCeti.Analysis.SpecialFunctions.QPochhammer
 import TauCeti.Analysis.SpecialFunctions.QPochhammer.Taylor
 import TauCeti.Analysis.SpecificLimits.Basic
 import TauCeti.RingTheory.QCalculus.RogersRamanujan
+import TauCeti.Analysis.Normed.Ring.Basic
 
 /-!
 # The Rogers–Ramanujan identities for `|q| < 1`

@@ -9,12 +9,13 @@ public import Mathlib.Analysis.Complex.Trigonometric
 public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 public import Mathlib.MeasureTheory.Measure.Decomposition.Hahn
 public import Mathlib.MeasureTheory.Measure.Dirac.Basic
-public import TauCeti.MeasureTheory.VectorMeasure.Decomposition.Jordan
+import TauCeti.MeasureTheory.VectorMeasure.Decomposition.Jordan
 import Mathlib.MeasureTheory.Measure.TotalVariation.Basic
 import Mathlib.MeasureTheory.VectorMeasure.Variation.SignedMeasure
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 import TauCeti.MeasureTheory.Measure.Smul
 import TauCeti.Order.ConditionallyCompletePartialOrder.Indexed
+public import Mathlib.MeasureTheory.VectorMeasure.Decomposition.Jordan
 
 /-!
 # Total variation distance as a supremum over events

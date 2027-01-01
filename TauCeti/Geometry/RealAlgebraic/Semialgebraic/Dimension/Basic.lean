@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
-public import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
+import TauCeti.Geometry.RealAlgebraic.CAD.Existence
 import TauCeti.Topology.LocallyClosed
+public import TauCeti.Geometry.RealAlgebraic.CAD.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Data.ENat.Lattice
 
 /-!
 # Dimension of semialgebraic sets

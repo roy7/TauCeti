@@ -8,6 +8,7 @@ module
 import Mathlib.MeasureTheory.Constructions.UnitInterval
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Rooted.Space
 import TauCeti.Topology.UnitInterval.Isometry
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Examples for the rooted Gromov–Hausdorff–Prokhorov space

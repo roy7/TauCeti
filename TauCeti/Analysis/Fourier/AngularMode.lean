@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Fourier.AddCircle
 public import TauCeti.Geometry.Euclidean.Circle
 import TauCeti.Analysis.Fourier.Monomial
 import TauCeti.Analysis.Normed.MulAction
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Angular modes on the Euclidean plane

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.Representability.ParamLaw
-public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.DissociatedRepresentation
-public import TauCeti.Combinatorics.DenseGraphLimits.Representability.HomDensity
+import TauCeti.Combinatorics.DenseGraphLimits.Representability.ParamLaw
+import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.DissociatedRepresentation
+import TauCeti.Combinatorics.DenseGraphLimits.Representability.HomDensity
+public import TauCeti.Combinatorics.DenseGraphLimits.Representability.ConnectionMatrix
+public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Basic
 
 /-!
 # The Lovász–Szegedy characterization of homomorphism densities

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.Resolution
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.ChangeOfGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Coefficient naturality of the tensor norm of a cocycle

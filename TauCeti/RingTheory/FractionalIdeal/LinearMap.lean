@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TensorProduct.Tower
-public import TauCeti.RingTheory.FractionalIdeal.Saturation
+import TauCeti.RingTheory.FractionalIdeal.Saturation
 public import TauCeti.RingTheory.FractionalIdeal.Section
 
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Algebra.Module.LocalizedModule.Submodule
+public import Mathlib.RingTheory.DedekindDomain.Factorization
+public import TauCeti.Algebra.Module.Submodule.Saturation
 
 /-!
 # Fractional ideal of a linear map between generic fibres

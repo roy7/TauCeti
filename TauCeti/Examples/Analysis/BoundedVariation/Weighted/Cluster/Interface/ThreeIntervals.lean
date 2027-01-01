@@ -9,6 +9,9 @@ public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Interface.Opera
 public import TauCeti.Examples.Analysis.BoundedVariation.Gaussian.Clusters
 import TauCeti.Analysis.BoundedVariation.ReducedBoundary.LowDimension
 import TauCeti.Geometry.Euclidean.Volume.Measure
+import TauCeti.Analysis.BoundedVariation.Weighted.Gaussian.Basic
+import TauCeti.MeasureTheory.Covering.EssentialBoundary.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The interfaces of three intervals

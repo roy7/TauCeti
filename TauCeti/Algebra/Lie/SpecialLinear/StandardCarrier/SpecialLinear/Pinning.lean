@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Pinning.Isomorphism
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Pinning.Basic
+import TauCeti.Algebra.AlgebraicGroup.Pinning.Isomorphism
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Pinning.Basic
 public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.SpecialLinear.Integral
 public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.UpperTriangular
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Reductive.Over
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.Adjoint
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Base
+public import TauCeti.Algebra.AlgebraicGroup.Pinning.Basic
+public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Tangent
 
 /-!
 # An integral pinning on the explicit type A carrier

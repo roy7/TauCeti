@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Filtration.DeterminantLine.BaseChange
+import TauCeti.RingTheory.PicardGroup.TensorPower
 
 /-!
 # Wedge sections of the determinant line of a filtration

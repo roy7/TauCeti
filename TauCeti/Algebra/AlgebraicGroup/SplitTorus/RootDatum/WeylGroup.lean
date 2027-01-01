@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.Basic
 import Mathlib.GroupTheory.Perm.Sign
+public import Mathlib.LinearAlgebra.RootSystem.WeylGroup
 
 /-!
 # Weyl groups of coordinate-difference root data

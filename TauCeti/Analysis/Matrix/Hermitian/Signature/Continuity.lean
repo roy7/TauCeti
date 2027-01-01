@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Hermitian.Signature.Basic
-public import TauCeti.Analysis.Normed.Algebra.SquareRoot
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.Analysis.Normed.Algebra.SquareRoot
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
 import Mathlib.Analysis.Matrix.Normed
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 
 /-!
 # Local constancy of the Hermitian signature

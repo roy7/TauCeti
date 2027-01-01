@@ -7,6 +7,12 @@ module
 
 public import TauCeti.LinearAlgebra.AffineSpace.Generic
 public import Mathlib.Topology.Separation.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Generic affine germs in scalar neighborhoods

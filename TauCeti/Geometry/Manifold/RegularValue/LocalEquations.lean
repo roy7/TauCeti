@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LinearSlice
-public import TauCeti.Geometry.Manifold.Submersion.Split
+import TauCeti.Geometry.Manifold.LinearSlice
+import TauCeti.Geometry.Manifold.Submersion.Split
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+public import TauCeti.Geometry.Manifold.RegularValue
+public import Mathlib.Geometry.Manifold.Submersion
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Submanifolds defined by local regular equations

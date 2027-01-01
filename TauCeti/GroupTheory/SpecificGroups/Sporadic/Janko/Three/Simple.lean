@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Simple.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Three.Perfect
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Three.Primitive
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Three.Sylow
+import TauCeti.GroupTheory.GroupAction.Simple.Basic
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Three.Perfect
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Three.Primitive
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Three.Sylow
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Three.Basic
 
 /-!
 # Simplicity of the permutation model of the third Janko group

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.LinearAlgebra.IntegralLattice.Gram
+import TauCeti.LinearAlgebra.IntegralLattice.Gram
 public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Minimum
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.LinearAlgebra.BilinearForm.Hermite
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
 
 /-!
 # Hermite's inequality for the minimum of a positive definite lattice

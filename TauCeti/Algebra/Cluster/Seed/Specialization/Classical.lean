@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Cluster.Seed.ClusterAlgebra
 
 import TauCeti.Algebra.Cluster.Seed.Laurent.Word
+public import TauCeti.Algebra.Cluster.Seed.Expansion
 
 /-!
 # Ambient specialization of classical cluster algebras

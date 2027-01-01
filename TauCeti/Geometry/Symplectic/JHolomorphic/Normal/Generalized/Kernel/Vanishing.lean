@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.FundamentalClass
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.FirstChernClass
+import TauCeti.Analysis.Complex.RiemannSurface.FundamentalClass
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.FirstChernClass
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.Kernel
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.MultipleCover
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.MultipleCover
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroCount
+public import TauCeti.Geometry.Symplectic.JHolomorphic.MultipleCover
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Vanishing of the normal kernel in negative degree

@@ -12,6 +12,7 @@ public import Mathlib.MeasureTheory.Measure.Restrict
 
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 
 /-!
 # Inverse-coercive ellipticity

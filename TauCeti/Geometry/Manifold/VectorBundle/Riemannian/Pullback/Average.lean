@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Mean
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Pullback.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Mean
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Pullback.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 
 /-!
 # Averaging a bundle metric with its pullback by a fibre automorphism

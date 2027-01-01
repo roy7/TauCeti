@@ -11,6 +11,7 @@ import Mathlib.Analysis.LocallyConvex.WeakDual
 import Mathlib.Analysis.LocallyConvex.WeakSpace
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.MeasureTheory.Measure.Dirac
+import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 /-!
 # Maximal measures and extreme points

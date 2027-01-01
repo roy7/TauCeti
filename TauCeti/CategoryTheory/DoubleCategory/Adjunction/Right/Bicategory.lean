@@ -7,8 +7,11 @@ module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Representation
 public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Bicategory
-public import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Biequivalence
+import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Biequivalence
 import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Reduction
+public import TauCeti.CategoryTheory.DoubleCategory.Representation.Path.Comparison
+public import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Bicategory
+public import TauCeti.CategoryTheory.Bicategory.FunctorBicategory.Postcomposition
 
 /-!
 # The horizontal bicategory of right-adjoint squares

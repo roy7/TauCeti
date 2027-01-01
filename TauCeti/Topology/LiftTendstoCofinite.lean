@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Filter.Cofinite.Lift
+import TauCeti.Order.Filter.Cofinite.Lift
 public import Mathlib.Topology.Basic
+public import Mathlib.Order.Filter.Cofinite
 
 /-!
 # Lifting a convergent family along a map

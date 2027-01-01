@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Data.Finsupp.Weight
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Functors
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Composites of cyclotomic restriction

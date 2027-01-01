@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.DifferentialPolynomial.LambdaBracket.Heisenberg
 public import TauCeti.RingTheory.DifferentialPolynomial.Screening
+import TauCeti.RingTheory.DifferentialPolynomial.LambdaBracket.Jacobi
 
 /-!
 # The Virasoro λ-bracket and the Miura transformation

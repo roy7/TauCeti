@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.TypeTags.IntDual
-public import TauCeti.LinearAlgebra.AffineSpace.NewtonPoint
+import TauCeti.LinearAlgebra.AffineSpace.NewtonPoint
 public import TauCeti.RepresentationTheory.Cyclic.ZPowers
 import TauCeti.Algebra.Module.Projective.Schanuel
 import TauCeti.GroupTheory.FixedSubgroup.Lang
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Twisted conjugacy classes of character groups and their averages

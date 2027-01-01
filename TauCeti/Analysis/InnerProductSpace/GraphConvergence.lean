@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Resolvent
-public import TauCeti.Topology.Sets.GraphConvergence
+import TauCeti.Topology.Sets.GraphConvergence
 import Mathlib.Topology.MetricSpace.UniformConvergence
+public import TauCeti.Topology.Sets.KuratowskiLimit
 
 /-!
 # Graphical convergence of maximal monotone relations

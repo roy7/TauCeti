@@ -11,6 +11,7 @@ public import TauCeti.Probability.Moments.Covariance.Basic
 import Mathlib.Probability.CentralLimitTheorem
 import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.Probability.Distributions.Gaussian.Affine
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Linear images of the multivariate central limit theorem

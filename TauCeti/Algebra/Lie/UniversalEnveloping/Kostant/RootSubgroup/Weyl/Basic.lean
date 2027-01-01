@@ -6,7 +6,10 @@ Authors: Claude
 module
 
 public import TauCeti.Algebra.Lie.Sl2.Weyl.Automorphism
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Exponential
+public import TauCeti.RingTheory.Nilpotent.BaseChangeAction
+import TauCeti.RingTheory.Nilpotent.Exp.Basic
 
 /-!
 # Basic properties of the Weyl element of a Kostant root subgroup pair

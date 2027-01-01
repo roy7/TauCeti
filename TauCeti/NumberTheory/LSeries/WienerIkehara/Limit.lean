@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Integrable
-public import TauCeti.MeasureTheory.Integral.Exp.Damped
-public import TauCeti.NumberTheory.LSeries.WienerIkehara.Fourier
+import TauCeti.Analysis.Fourier.Integrable
+import TauCeti.MeasureTheory.Integral.Exp.Damped
+import TauCeti.NumberTheory.LSeries.WienerIkehara.Fourier
 
 import TauCeti.NumberTheory.LSeries.Continuity
+public import Mathlib.NumberTheory.LSeries.Basic
+public import Mathlib.Analysis.Fourier.FourierTransform
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # The limiting Fourier identity for Wiener--Ikehara

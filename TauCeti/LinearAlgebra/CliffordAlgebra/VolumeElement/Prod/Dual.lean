@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Prod.Orientation
-public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Dual
-public import TauCeti.LinearAlgebra.TensorProduct.Dual
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Prod.Orientation
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Dual
+import TauCeti.LinearAlgebra.TensorProduct.Dual
 import TauCeti.LinearAlgebra.CliffordAlgebra.Prod.Dual
+public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Prod.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Dual
 
 /-!
 # Reverse duality of graded tensor products of complex Clifford modules

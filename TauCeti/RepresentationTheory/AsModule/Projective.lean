@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.AsModule
 import Mathlib.RingTheory.LocalRing.Module
 import TauCeti.Algebra.MonoidAlgebra.CosetBasis
+public import Mathlib.RepresentationTheory.Basic
 
 /-!
 # Projective group-algebra modules: restriction to subgroups and to scalars

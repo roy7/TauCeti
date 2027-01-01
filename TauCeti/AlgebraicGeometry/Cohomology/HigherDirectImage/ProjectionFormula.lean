@@ -18,6 +18,9 @@ import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Pullback
 import TauCeti.AlgebraicGeometry.VectorBundle.ProjectionFormula
 import TauCeti.CategoryTheory.Abelian.RightDerived.TensorIdentity
 import TauCeti.CategoryTheory.Limits.Preserves.NatTrans
+import Mathlib.CategoryTheory.Monoidal.Closed.Braided
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The projection formula for higher direct images

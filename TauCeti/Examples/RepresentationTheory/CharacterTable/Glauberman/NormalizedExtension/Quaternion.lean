@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.RepresentationTheory.CharacterTable.Automorphism
-public import TauCeti.Examples.RepresentationTheory.CharacterTable.Glauberman.Invariant
+import TauCeti.Examples.RepresentationTheory.CharacterTable.Glauberman.Invariant
 public import TauCeti.GroupTheory.SpecificGroups.Quaternion.ComplexMatrix
-public import TauCeti.RepresentationTheory.CharacterTable.Determined
-public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.NormalizedExtension
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.CharacterTable.Determined
+import TauCeti.RepresentationTheory.CharacterTable.Glauberman.NormalizedExtension
+import TauCeti.RepresentationTheory.Intertwining
 public import TauCeti.RepresentationTheory.SU2.BinaryTetrahedral
+import TauCeti.GroupTheory.SpecificGroups.Quaternion.Basic
+public import Mathlib.GroupTheory.SemidirectProduct
 
 /-!
 # Checks for Gallagher's normalized extension over `Q₈`

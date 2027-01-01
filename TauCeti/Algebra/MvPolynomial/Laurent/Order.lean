@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.Valuation
+import TauCeti.Algebra.MonoidAlgebra.Valuation
 public import TauCeti.Algebra.MvPolynomial.Laurent.Partial
+public import Mathlib.RingTheory.Valuation.Basic
 
 /-!
 # Order in a Laurent variable

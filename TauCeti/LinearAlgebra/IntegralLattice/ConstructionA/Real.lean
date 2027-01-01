@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Pi
-public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 public import Mathlib.LinearAlgebra.BilinearForm.IsometryEquiv
 public import Mathlib.Analysis.SpecialFunctions.Sqrt
 public import Mathlib.Algebra.BigOperators.Field

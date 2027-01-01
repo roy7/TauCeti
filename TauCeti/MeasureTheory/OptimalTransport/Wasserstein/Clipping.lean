@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Quantization
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Quantization
 import TauCeti.Topology.MetricSpace.HausdorffDistance
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Wasserstein distance under upper clipping on the real line

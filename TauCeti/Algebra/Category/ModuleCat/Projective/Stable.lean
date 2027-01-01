@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Indecomposable
+import TauCeti.Algebra.Category.ModuleCat.Indecomposable
 public import TauCeti.CategoryTheory.Exact.Stable.Basic
 import TauCeti.CategoryTheory.Functor.LocalEnd
+public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Additive
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.RingTheory.FiniteLength
 
 /-!
 # Indecomposable modules in the projective stable category

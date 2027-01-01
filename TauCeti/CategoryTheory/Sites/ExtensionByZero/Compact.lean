@@ -7,7 +7,10 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Over.Extension
 public import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
-public import TauCeti.Algebra.Category.ModuleCat.Compact
+import TauCeti.Algebra.Category.ModuleCat.Compact
+public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
+public import Mathlib.CategoryTheory.Sites.ConstantSheaf
+public import Mathlib.Algebra.Category.ModuleCat.Limits
 
 /-!
 # Compactness of extension by zero on a slice site

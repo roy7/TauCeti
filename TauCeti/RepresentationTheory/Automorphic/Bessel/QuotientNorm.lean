@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.InnerProduct
+import TauCeti.MeasureTheory.Group.OrbitCutoff.InnerProduct
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
 
 /-!
 # The quotient norm of a Bessel average

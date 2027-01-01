@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
 public import TauCeti.Algebra.AlgebraicGroup.CharacterValue
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Basic
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PrimeWeilPoint
-public import TauCeti.Algebra.Coalgebra.Comodule.Weight.PointsAction
+import TauCeti.Algebra.Coalgebra.Comodule.Weight.PointsAction
 import Mathlib.Analysis.Complex.Polynomial.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
 
 /-!
 # Prime-Weil points of groups of multiplicative type

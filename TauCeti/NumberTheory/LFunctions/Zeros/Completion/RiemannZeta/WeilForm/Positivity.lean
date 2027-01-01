@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.WeilForm
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.WeilForm
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Uniqueness
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Strict positivity of Weil's form

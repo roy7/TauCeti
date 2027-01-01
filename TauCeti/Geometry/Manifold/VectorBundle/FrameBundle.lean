@@ -12,6 +12,7 @@ public import Mathlib.Geometry.Manifold.VectorBundle.Hom
 public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The smooth frame bundle of a smooth vector bundle

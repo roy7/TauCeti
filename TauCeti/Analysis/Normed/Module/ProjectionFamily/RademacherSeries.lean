@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.ProjectionFamily.Randomized
-public import TauCeti.Probability.Distributions.Rademacher.Series
+import TauCeti.Analysis.Normed.Module.ProjectionFamily.Randomized
+import TauCeti.Probability.Distributions.Rademacher.Series
 import TauCeti.MeasureTheory.Function.Lp.Unconditional
+public import TauCeti.Analysis.Normed.Module.ProjectionFamily.Basic
+public import TauCeti.Probability.Distributions.Rademacher.Basic
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
+import TauCeti.MeasureTheory.Function.Lp.Basic
 
 /-!
 # Testing unconditional decompositions by Rademacher series

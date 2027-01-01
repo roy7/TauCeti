@@ -12,6 +12,8 @@ public import TauCeti.RingTheory.Affinoid.Subdomain.Rational.Basis
 import TauCeti.RingTheory.Affinoid.Subdomain.Rational.Valuation
 import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Complete
 import TauCeti.RingTheory.Huber.TopologicallyFiniteType.ResidueField
+import TauCeti.RingTheory.Huber.OpenIdeal
+import TauCeti.RingTheory.Huber.Normed
 
 /-!
 # Density of the classical points in the adic spectrum of an affinoid algebra

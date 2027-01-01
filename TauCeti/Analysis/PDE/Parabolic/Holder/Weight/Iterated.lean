@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Bilinear
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Solvability
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.TimeIndependent
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Bilinear
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Solvability
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.TimeIndependent
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.UniformlyContinuousData
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Weight.Basic
 import TauCeti.Analysis.Holder.CompLinear
 import TauCeti.Analysis.Holder.Sigmoid
 import TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weighted parabolic problems at every Hölder order

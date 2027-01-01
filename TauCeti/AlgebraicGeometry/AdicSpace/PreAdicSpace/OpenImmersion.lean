@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Restrict
-public import TauCeti.Geometry.RingedSpace.OpenImmersion
+import TauCeti.Geometry.RingedSpace.OpenImmersion
 
 import TauCeti.Topology.Category.TopCat.Opens
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # Open immersions of pre-adic spaces

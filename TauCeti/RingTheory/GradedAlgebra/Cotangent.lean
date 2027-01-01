@@ -9,14 +9,15 @@ public import Mathlib.RingTheory.KrullDimension.Field
 public import Mathlib.RingTheory.KrullDimension.Polynomial
 public import Mathlib.RingTheory.MvPolynomial.Basic
 public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
-public import TauCeti.RingTheory.GradedAlgebra.Nakayama
+import TauCeti.RingTheory.GradedAlgebra.Nakayama
 public import TauCeti.RingTheory.GradedAlgebra.Quotient
-public import TauCeti.RingTheory.Ideal.Cotangent.Basic
-public import TauCeti.RingTheory.KrullDimension.Basic
+import TauCeti.RingTheory.Ideal.Cotangent.Basic
+import TauCeti.RingTheory.KrullDimension.Basic
 import TauCeti.Algebra.MvPolynomial.Eval
 import TauCeti.RingTheory.GradedAlgebra.Generators
 import TauCeti.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.MvPolynomial.Quotient.Variables
+public import Mathlib.RingTheory.Ideal.Cotangent
 
 /-!
 # The cotangent space of the irrelevant ideal and polynomial presentations

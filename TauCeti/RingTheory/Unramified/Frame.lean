@@ -7,14 +7,16 @@ module
 
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
-public import TauCeti.RingTheory.Etale.PiTensorProduct
+import TauCeti.RingTheory.Etale.PiTensorProduct
 public import TauCeti.RingTheory.PiTensorProduct.Equiv
-public import TauCeti.RingTheory.Unramified.Diagonal
+import TauCeti.RingTheory.Unramified.Diagonal
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.LinearAlgebra.PiTensorProduct.Finite
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 import Mathlib.RingTheory.TensorProduct.Pi
 import TauCeti.RingTheory.Etale.Idempotent
+public import Mathlib.RingTheory.Etale.Pi
+public import Mathlib.RingTheory.Unramified.Finite
 
 /-!
 # The frame algebra of ordered tuples of distinct points

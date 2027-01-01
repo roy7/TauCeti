@@ -10,6 +10,8 @@ public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import TauCeti.Topology.Algebra.ContinuousZModDual
 public import TauCeti.Topology.Algebra.Group.Profinite.Rank
 import Mathlib.LinearAlgebra.Basis.VectorSpace
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The continuous `ZMod p`-dual is bounded by the topological generator rank

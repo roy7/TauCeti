@@ -9,8 +9,9 @@ public import Mathlib.CategoryTheory.Limits.FullSubcategory
 public import Mathlib.CategoryTheory.ObjectProperty.ContainsZero
 public import Mathlib.CategoryTheory.ObjectProperty.Local
 public import Mathlib.Condensed.Solid
-public import TauCeti.CategoryTheory.ObjectProperty.Kernels
-public import TauCeti.Topology.Category.Profinite.Basic
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.Topology.Category.Profinite.Basic
+public import Mathlib.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Solid condensed modules are closed under limits

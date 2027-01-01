@@ -9,6 +9,8 @@ public import TauCeti.Combinatorics.Young.OfColCounts
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.Basic
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Dual.MixedCartan
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Product.Poly
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The Fock polynomial of a descent pair

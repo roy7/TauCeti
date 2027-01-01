@@ -8,11 +8,14 @@ module
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Orientation.BasepointChange
 public import TauCeti.Geometry.Manifold.Morse.DG.BasepointChange.RankOneTwist
 public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Twisted
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.BasepointChange
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.BasepointChange
 import TauCeti.Algebra.Homology.Homotopy.CommSq
 import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
 import TauCeti.CategoryTheory.Functor.Basic
 import TauCeti.Geometry.Manifold.Morse.DG.BasepointChange.Naturality
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The twisted Umkehr maps of DG Morse homology are natural in the basepoint

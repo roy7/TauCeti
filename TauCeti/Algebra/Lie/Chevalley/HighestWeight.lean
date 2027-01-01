@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Chevalley.Basic
+import TauCeti.Algebra.Lie.Chevalley.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Chamber
 public import Mathlib.Algebra.Lie.BaseChange
 public import Mathlib.Algebra.Lie.Semisimple.Defs
 
 import TauCeti.Algebra.Lie.Chevalley.BaseChange
-import TauCeti.Algebra.Lie.Chevalley.Basis
+public import TauCeti.Algebra.Lie.Chevalley.Basis
 import TauCeti.Algebra.Lie.Chevalley.Frame.Components
 import TauCeti.Algebra.Lie.HighestWeight.Basis
 import TauCeti.Algebra.Lie.HighestWeight.FiniteDimensional

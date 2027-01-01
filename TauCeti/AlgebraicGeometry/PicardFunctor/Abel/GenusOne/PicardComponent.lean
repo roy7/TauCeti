@@ -6,10 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.CurveDifference
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.GenusOne.Represented
+import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.GenusOne.Represented
 import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
 import TauCeti.AlgebraicGeometry.PicardFunctor.FinitePresentation
+import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Translation
+import TauCeti.AlgebraicGeometry.Pullback.FieldValued
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A curve of genus one is its degree-one Picard component

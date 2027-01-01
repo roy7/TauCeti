@@ -10,6 +10,7 @@ public import Mathlib.Algebra.Lie.InvariantForm
 import TauCeti.Algebra.Lie.HighestWeight.Endomorphism
 import TauCeti.Algebra.Lie.Dual
 import TauCeti.Algebra.Lie.HighestWeight.CompleteReducibility
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Invariant forms on cyclic highest weight modules

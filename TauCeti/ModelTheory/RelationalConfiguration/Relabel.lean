@@ -7,6 +7,7 @@ module
 
 public import TauCeti.ModelTheory.RelationalConfiguration.Structure
 public import TauCeti.ModelTheory.RelationalConfiguration.Topology
+import TauCeti.ModelTheory.Infinitary.Equiv
 
 /-!
 # Relabelling configurations along a bijection of carriers

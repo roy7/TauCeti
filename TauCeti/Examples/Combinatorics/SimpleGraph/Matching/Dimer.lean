@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Basic.ExistsUnique
+import TauCeti.Basic.ExistsUnique
 public import TauCeti.Combinatorics.SimpleGraph.Matching.Dimer
 public import Mathlib.Algebra.Group.Int.Even
 public import Mathlib.Data.ZMod.Basic
+public import TauCeti.Combinatorics.SimpleGraph.Maps
 
 /-!
 # Checks for dimer configurations

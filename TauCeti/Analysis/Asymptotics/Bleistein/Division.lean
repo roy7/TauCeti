@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.CauchyIntegral
 public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
-public import TauCeti.Analysis.Calculus.DSlope.Basic
+import TauCeti.Analysis.Calculus.DSlope.Basic
 
 /-!
 # Bleistein's division by `t ^ 2 - ζ`

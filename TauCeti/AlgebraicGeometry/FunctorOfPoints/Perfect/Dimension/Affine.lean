@@ -13,6 +13,8 @@ import TauCeti.FieldTheory.Perfect
 import TauCeti.RingTheory.AlgebraicIndependent.TranscendenceBasis
 import TauCeti.RingTheory.KrullDimension.FiniteType
 import TauCeti.RingTheory.Perfect.IsPRadical.Basic
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 
 /-!
 # The dimension of perfect affine schemes

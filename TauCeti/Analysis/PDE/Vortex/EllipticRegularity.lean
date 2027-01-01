@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Analysis.PDE.Vortex.FieldSpace
 public import TauCeti.Analysis.PDE.Vortex.RightInverse
-public import TauCeti.Analysis.PDE.Vortex.VacuumOperator.Sobolev
+import TauCeti.Analysis.PDE.Vortex.VacuumOperator.Sobolev
 import Mathlib.MeasureTheory.SpecificCodomains.WithLp
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.Distribution.TemperedDistribution.TestFunction
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.PDE.Vortex.EquationMap
+import TauCeti.Analysis.PDE.Vortex.Multiplier
+import TauCeti.MeasureTheory.Function.L2Space
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elliptic regularity of the gauge-fixed vortex operator

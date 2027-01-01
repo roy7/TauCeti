@@ -8,7 +8,12 @@ module
 public import Mathlib.NumberTheory.MulChar.Basic
 public import TauCeti.GroupTheory.DoubleCoset.ClassSum
 public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.MatchedPoly
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Level.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Level.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair
+public import TauCeti.Analysis.HeisenbergModel.ThetaFunctional
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 public import
   TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Determinant
 -- Non-public: `Matrix.of_curry_kronecker_one_mulVec` reads the Kronecker action on matrices.

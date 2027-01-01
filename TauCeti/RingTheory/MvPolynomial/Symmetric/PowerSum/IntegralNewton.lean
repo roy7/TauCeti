@@ -8,6 +8,11 @@ module
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import Mathlib.Tactic.Ring
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Integral Newton polynomials in power sums

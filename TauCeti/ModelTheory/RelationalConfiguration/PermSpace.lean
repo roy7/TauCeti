@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.RelationalConfiguration.BorelComplete
-public import TauCeti.ModelTheory.RelationalConfiguration.Universal
+import TauCeti.ModelTheory.RelationalConfiguration.Universal
 import TauCeti.Topology.Algebra.MulAction.ULift
 import TauCeti.Topology.MetricSpace.Polish.ULift
+import TauCeti.SetTheory.Descriptive.BorelAction
+public import TauCeti.MeasureTheory.Constructions.BorelSpace.Perm
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Borel completeness and orbit relations of `S∞`-spaces

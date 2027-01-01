@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.IntegralInner
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `H^{s,p}` pairing on `L²` pairings with smooth sections

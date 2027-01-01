@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Prod
-public import TauCeti.Combinatorics.SimpleGraph.Ends.Basic
+import TauCeti.Combinatorics.SimpleGraph.Ends.Basic
 import TauCeti.Combinatorics.SimpleGraph.Prod
+public import Mathlib.Combinatorics.SimpleGraph.Ends.Defs
 
 /-!
 # The box product of two infinite connected graphs has one end

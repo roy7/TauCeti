@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Multinomial.Transforms
+import TauCeti.Probability.Distributions.Multinomial.Transforms
 public import Mathlib.Topology.Algebra.Monoid.FunOnFinite
+public import TauCeti.Probability.Distributions.Multinomial.Basic
 
 /-!
 # Aggregation of multinomial cells

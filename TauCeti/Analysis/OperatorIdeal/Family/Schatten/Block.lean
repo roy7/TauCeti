@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.ProdL2
-public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
+public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Schatten classes of block operators

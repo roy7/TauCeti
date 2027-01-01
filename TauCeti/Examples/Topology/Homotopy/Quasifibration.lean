@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.Quasifibration.Deformation
-public import TauCeti.Topology.PathComponent
-public import TauCeti.Topology.UnitInterval.Contractible
+import TauCeti.Topology.Homotopy.Quasifibration.Deformation
+import TauCeti.Topology.PathComponent
+import TauCeti.Topology.UnitInterval.Contractible
+public import TauCeti.Topology.Homotopy.Quasifibration.Basic
 
 /-!
 # Quasifibrations over the interval

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
-public import TauCeti.RingTheory.HochschildHomology.Basic
+import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+import TauCeti.RingTheory.HochschildHomology.Basic
 public import TauCeti.RingTheory.HochschildHomology.Functoriality
 import TauCeti.Algebra.Homology.HomologicalComplex.MapHomologyFunctorIso
 import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 
 /-!
 # Hochschild chains of a commutative algebra as a complex of modules over the algebra

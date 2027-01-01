@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Kaehler.Polynomial
-public import TauCeti.RingTheory.DeRham.Logarithmic.Basic
+import TauCeti.RingTheory.DeRham.Logarithmic.Basic
 public import TauCeti.RingTheory.DeRham.Logarithmic.WeightFiltration
 import TauCeti.RingTheory.MvPolynomial.Ideal
 import TauCeti.Algebra.MvPolynomial.Division

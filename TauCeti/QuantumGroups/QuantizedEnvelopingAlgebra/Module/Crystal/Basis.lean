@@ -7,8 +7,10 @@ module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Crystal.Operators
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable.Integrable
-public import TauCeti.RepresentationTheory.Crystal.Basis.StrictIso
+import TauCeti.RepresentationTheory.Crystal.Basis.StrictIso
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable.RankOne
+public import TauCeti.RepresentationTheory.Crystal.Basis.Crystal
+public import TauCeti.RepresentationTheory.Crystal.Kashiwara.String.Basic
 
 /-!
 # Crystal bases of integrable modules, and the rank-one module

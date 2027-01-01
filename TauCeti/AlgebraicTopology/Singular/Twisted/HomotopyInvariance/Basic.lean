@@ -8,11 +8,12 @@ module
 public import Mathlib.Algebra.Homology.HomotopyCategory
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.Topology.Homotopy.TopCat.ToSSet
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
-public import TauCeti.CategoryTheory.EqToHom
+import TauCeti.CategoryTheory.EqToHom
 import TauCeti.CategoryTheory.EpiMono
 import TauCeti.Topology.UnitInterval.Contractible
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
 
 /-!
 # Homotopy invariance of singular homology with local coefficients

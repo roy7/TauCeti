@@ -11,6 +11,8 @@ public import TauCeti.NumberTheory.ModularForms.QExpansion.FunctionField
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.QExpansion
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.ScaledJ.QExpansion
 import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.ArithmeticFunctionField
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Topology.Sheaves.Presheaf
 
 /-!
 # The formal `q`-expansion field in characteristic zero

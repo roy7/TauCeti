@@ -10,6 +10,30 @@ public import TauCeti.Dynamics.Rotation.Orbit
 public import TauCeti.Dynamics.Rotation.ThreeGap.Basic
 public import TauCeti.Analysis.Fourier.AddCircle
 public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents
+public import TauCeti.Probability.Process.EmpiricalMeasure
+public import Mathlib.Analysis.Fourier.AddCircle
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Basic
+import TauCeti.Data.Rat.BoundedDen
+import TauCeti.Analysis.Normed.Operator.Compact.Orthonormal
+import TauCeti.MeasureTheory.Function.Lp.DenseSpan
+import TauCeti.Analysis.Normed.Lp.Diagonal.Positive
+import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
+import TauCeti.Algebra.Order.Group.List
+import TauCeti.NumberTheory.Real.Irrational
+import TauCeti.Analysis.Normed.Lp.MapCLM
+import TauCeti.Algebra.ContinuedFractions.Approximations
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+import TauCeti.Analysis.Normed.Order.PositiveLinearMap
+import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.Normed.Lp.Basic
+import TauCeti.Algebra.Order.Floor.Ring
+import TauCeti.Data.Finset.Sort
+import TauCeti.Data.List.Sort
+import TauCeti.Data.List.GetD
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Data.List.Zip
+import TauCeti.Algebra.AddCircle
 
 /-!
 # Worked examples: rotations by rational amounts

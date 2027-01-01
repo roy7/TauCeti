@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Forget
 public import TauCeti.Order.Fin.Tuple
 import Mathlib.CategoryTheory.Functor.ReflectsIso.Limits
 import TauCeti.CategoryTheory.Sites.Hypercover.Zero
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Products of intermediate flags over a retained flag

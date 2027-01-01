@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Trivialization
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Trivialization
 import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Transition
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Topology
+import TauCeti.Analysis.Normed.Operator.QuotientRange
 
 /-!
 # Intrinsic normal vector bundles in manifolds

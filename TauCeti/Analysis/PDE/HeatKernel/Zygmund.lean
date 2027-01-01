@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Zygmund.Little
+import TauCeti.Analysis.Holder.Zygmund.Little
 public import TauCeti.Analysis.PDE.HeatKernel.Besov
 import TauCeti.Topology.Order.Squeeze
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The heat flow of the cusp in Hölder–Zygmund spaces

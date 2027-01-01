@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.Jacobian
+import TauCeti.Analysis.MvPolynomial.Jacobian
 public import TauCeti.RingTheory.MvPolynomial.Harmonic
 public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic

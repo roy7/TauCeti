@@ -12,6 +12,7 @@ import Mathlib.Algebra.Order.Interval.Set.SuccPred
 import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Augmentation
 import TauCeti.Algebra.MonoidAlgebra.Ideal
 import TauCeti.Data.Nat.Choose.Lucas
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The algebra of distributions of the additive group

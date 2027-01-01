@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Envelope
+import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Envelope
 
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Reciprocal
 import TauCeti.Analysis.SpecialFunctions.Integrals.Periodic.Bernoulli
 import TauCeti.NumberTheory.ZetaValues
+public import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Series
+import TauCeti.Analysis.Complex.Sector.Bounds
 
 /-!
 # Stieltjes' sharp sector bounds for Stirling's series

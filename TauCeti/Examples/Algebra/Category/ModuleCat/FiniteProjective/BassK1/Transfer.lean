@@ -7,6 +7,34 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.BassK1.Transfer
 public import Mathlib.RingTheory.Complex
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Free.ScalarChange
+import TauCeti.Algebra.Module.Opposite
+import TauCeti.CategoryTheory.GrothendieckGroup.ProjectiveResolution
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Sum
+import TauCeti.Algebra.Category.FGModuleCat.Zero
+import TauCeti.Algebra.Homology.ShortComplex.Opposite
+import TauCeti.CategoryTheory.Preadditive.Mono
+import TauCeti.Algebra.Colimit.CommonStage
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
+import TauCeti.Algebra.Star.PartialIsometry
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.Limits.Shapes.Kernels
+import TauCeti.Algebra.Module.GradedModule.Quotient
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Pi
+import TauCeti.LinearAlgebra.Matrix.Idempotent.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.Data.Matrix.Basis
+import TauCeti.Data.List.ProdOfFn
+import TauCeti.LinearAlgebra.TensorProduct.Decomposition
+import TauCeti.LinearAlgebra.Matrix.ToLin
+import TauCeti.LinearAlgebra.ExtendByZero
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.Data.Matrix.Block
+import TauCeti.Data.Matrix.Mul
+import TauCeti.LinearAlgebra.Submodule.Independent
 
 /-!
 # The transfer on `K₁` along `ℝ → ℂ`: examples

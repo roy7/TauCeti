@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Path
 
 import Mathlib.Topology.Subpath
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Concatenation and base-point invariance of the Maslov index of loops

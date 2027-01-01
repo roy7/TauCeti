@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.CylinderAction.Flux
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction.Flux
 public import TauCeti.Geometry.Symplectic.Floer.Seamed.Action
 import TauCeti.Geometry.Symplectic.Hamiltonian.Action.Flux
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The energy of seamed Floer cylinders

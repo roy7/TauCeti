@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.PlusWeaklyFiniteType
-public import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.Affinoid
-public import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.Cover
-public import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.OpenImmersion
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.Affinoid
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.Cover
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.OpenImmersion
 
 import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Chart
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Points
@@ -16,6 +16,8 @@ import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Sheafy
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Mono
 import TauCeti.RingTheory.Huber.TensorProduct.TopologicallyFiniteType
 import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Cancel
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Adic
+import TauCeti.Topology.Spectral.SpectralMap
 
 /-!
 # Existence and base-change stability of fibre products of adic spaces

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CentralSimple.BaseChange
-public import TauCeti.Algebra.CentralSimple.MaximalSubfield.Separable
+import TauCeti.Algebra.CentralSimple.BaseChange
+import TauCeti.Algebra.CentralSimple.MaximalSubfield.Separable
 public import Mathlib.Algebra.Central.Matrix
 public import Mathlib.RingTheory.SimpleRing.Matrix
 import Mathlib.Data.Matrix.Composition
@@ -14,6 +14,11 @@ import TauCeti.Algebra.Algebra.Tower
 import TauCeti.Algebra.CentralSimple.Wedderburn
 import TauCeti.RingTheory.Semisimple.MatrixDivisionRing
 import TauCeti.RingTheory.Semisimple.SimpleArtinian
+public import TauCeti.Algebra.CentralSimple.Splitting
+public import TauCeti.Algebra.Central.BaseChange
+import TauCeti.Algebra.Matrix.BaseChange
+public import TauCeti.Algebra.CentralSimple.TensorProduct
+public import Mathlib.RingTheory.TensorProduct.Finite
 
 /-!
 # The index of a central simple algebra

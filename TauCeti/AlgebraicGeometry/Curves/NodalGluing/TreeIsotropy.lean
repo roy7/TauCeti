@@ -7,6 +7,15 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.MapGroupoid
 public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.SerreGraph
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.FiniteAutomorphisms
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Automorphism
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Sheaves.Presheaf
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Maps injective on one component of a tree of components have no automorphisms

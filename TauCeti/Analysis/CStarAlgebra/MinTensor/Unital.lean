@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.Product
 public import TauCeti.Analysis.CStarAlgebra.TensorProduct.Unital
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The minimal tensor product of unital C*-algebras

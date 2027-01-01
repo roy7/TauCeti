@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.FiniteAbelian.Basic
-public import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Basic
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Basic
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # Finiteness of the homology of a finite group

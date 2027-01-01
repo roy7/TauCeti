@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.ChainMap
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Direction
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Direction
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.OrientingCoordinates
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Signed.Broken
 import TauCeti.Analysis.Normed.Module.Orientation
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.LeafBroken
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.RootBroken
+import TauCeti.Geometry.Manifold.Morse.Stable.Breaking
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The orientation near the broken ends of a one-dimensional Y-slice, read through crossing times

@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.GraphPair
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.LagrangianCrossing
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.GraphPair
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.LagrangianCrossing
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Analysis.Calculus.Deriv.Matrix
 import TauCeti.LinearAlgebra.Matrix.Symmetric
 import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+public import TauCeti.Geometry.Symplectic.Lagrangian.Crossing
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Localization
+public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import TauCeti.LinearAlgebra.Matrix.OfReal
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.Deriv.Add
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The crossing form formula for the Maslov index of a path of unitary frames

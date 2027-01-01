@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.Zero
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.IndexTwo.CupExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.Zero
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.IndexTwo.CupExact
 import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialGroup
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 import Mathlib.Algebra.DirectSum.Finsupp
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.GradedAlgebra
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2.Character
+public import TauCeti.GroupTheory.Index.Two
+import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # The mod-two cohomology algebra of a group of order two

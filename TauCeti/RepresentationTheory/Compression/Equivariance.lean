@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Unitary
+import TauCeti.RepresentationTheory.Unitary
+public import Mathlib.RepresentationTheory.Basic
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Equivariance from compressed matrix coefficients

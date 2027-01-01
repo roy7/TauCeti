@@ -12,6 +12,7 @@ import TauCeti.AlgebraicGeometry.Morphisms.Unramified.Section
 import TauCeti.AlgebraicGeometry.Curves.Node.Conductor
 import TauCeti.AlgebraicGeometry.Curves.Node.Reduced
 import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.GeometricPushout
+import TauCeti.AlgebraicGeometry.Curves.Node.FiniteEtale
 
 /-!
 # Recovering a nodal curve from its branches

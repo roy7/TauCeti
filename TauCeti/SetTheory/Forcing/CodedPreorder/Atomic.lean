@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SetTheory.Rank
-public import TauCeti.SetTheory.Forcing.CodedPreorder.Definable
+import TauCeti.ModelTheory.SetTheory.Rank
+import TauCeti.SetTheory.Forcing.CodedPreorder.Definable
 public import TauCeti.SetTheory.Forcing.CodedPreorder.Name
 public import TauCeti.SetTheory.Forcing.CodedPreorder.RegularCompletion
 public import TauCeti.SetTheory.Forcing.PName.Atomic
+import TauCeti.ModelTheory.SetTheory.Recursion
+import TauCeti.SetTheory.ZFC.Rank
+import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.Definability.Basic
+import TauCeti.SetTheory.ZFC.Basic
 
 /-!
 # Atomic forcing is definable over the ground

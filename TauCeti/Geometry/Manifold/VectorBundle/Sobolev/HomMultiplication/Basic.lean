@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.ContinuousMultilinearMap
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Hom
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bilinear
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.LinearAlgebra.Multilinear.Basis
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Products of Sobolev sections of real hom and multilinear bundles with sections

@@ -14,6 +14,7 @@ import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
 import TauCeti.LinearAlgebra.TensorProduct.Hom
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.Irreducible.Absolute.Independence
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Residually absolutely irreducible representations

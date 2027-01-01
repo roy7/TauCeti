@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.NoncrossingPartition.Narayana
-public import TauCeti.Probability.FreeProbability.Cumulant.Series
+import TauCeti.Combinatorics.NoncrossingPartition.Narayana
+import TauCeti.Probability.FreeProbability.Cumulant.Series
 public import TauCeti.Probability.FreeProbability.Semicircular.Basic
+import TauCeti.Probability.FreeProbability.Cumulant.Free
+import TauCeti.Probability.FreeProbability.Cumulant.Multilinear
+import TauCeti.Combinatorics.NoncrossingPartition.Catalan
 
 /-!
 # Free Poisson elements

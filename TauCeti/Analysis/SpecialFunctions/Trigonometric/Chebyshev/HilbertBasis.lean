@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.l2Space
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Span
-public import TauCeti.Probability.Moments.VanishingMoments
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Span
+import TauCeti.Probability.Moments.VanishingMoments
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Measure
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Chebyshev `T` polynomials as a Hilbert basis of `L²(measureT)`

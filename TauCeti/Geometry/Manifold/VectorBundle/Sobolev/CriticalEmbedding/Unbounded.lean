@@ -13,6 +13,7 @@ import TauCeti.Analysis.Sobolev.Wkp.Unbounded
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SectionChartData.Inclusion
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Unbounded sections in the critical Sobolev spaces of a vector bundle

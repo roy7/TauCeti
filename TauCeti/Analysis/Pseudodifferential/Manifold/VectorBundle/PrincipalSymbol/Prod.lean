@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Q
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Basic
 import TauCeti.Analysis.Normed.Module.TensorProduct.FiniteDimension
 import TauCeti.Geometry.Manifold.BumpFunction
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bundle-valued homogeneous symbols lifted from a factor to a product, cut off near an axis

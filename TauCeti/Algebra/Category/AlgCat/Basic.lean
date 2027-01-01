@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import Mathlib.Algebra.Category.AlgCat.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Basic
+import TauCeti.Algebra.Category.ModuleCat.Basic
 
 /-!
 # Forgetting algebra structure

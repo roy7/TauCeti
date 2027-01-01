@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
-public import TauCeti.Geometry.Lie.Prod
-public import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
+import TauCeti.Geometry.Lie.Prod
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
 import TauCeti.Geometry.Lie.Covering
 import TauCeti.Geometry.Lie.Faithfulness
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import TauCeti.Geometry.Lie.Functor
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Integrating Lie-algebra homomorphisms out of simply connected Lie groups

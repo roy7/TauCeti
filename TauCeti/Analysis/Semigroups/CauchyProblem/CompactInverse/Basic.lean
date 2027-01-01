@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.CauchyProblem.InverseEvolution
-public import TauCeti.Analysis.Semigroups.Multiplication.Lp.Derivatives
+import TauCeti.Analysis.Semigroups.CauchyProblem.InverseEvolution
+import TauCeti.Analysis.Semigroups.Multiplication.Lp.Derivatives
 public import Mathlib.Analysis.InnerProductSpace.Positive
 import TauCeti.Analysis.InnerProductSpace.Spectrum
+public import TauCeti.Analysis.Semigroups.Multiplication.Lp.Basic
+public import Mathlib.Analysis.InnerProductSpace.l2Space
 
 /-!
 # Smoothing for equations with a compact positive inverse

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ConnectedSum.Independence
+import TauCeti.Geometry.Manifold.ConnectedSum.Independence
 public import TauCeti.Geometry.Manifold.ConnectedSum.Sphere.Basic
-public import TauCeti.Geometry.Manifold.ConnectedSum.Topology
+import TauCeti.Geometry.Manifold.ConnectedSum.Topology
 import TauCeti.Geometry.Manifold.ConnectedSum.Sphere.Reduction
 import TauCeti.Geometry.Manifold.Orientation.CoordinateBall
+import TauCeti.Geometry.Manifold.ConnectedSum.Congr
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.GDelta.MetrizableSpace
 
 /-!
 # The oriented connected sum of connected oriented manifolds

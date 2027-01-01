@@ -8,14 +8,22 @@ module
 public import Mathlib.Algebra.Lie.SkewAdjoint
 public import Mathlib.LinearAlgebra.QuadraticForm.Radical
 public import Mathlib.LinearAlgebra.Quotient.Bilinear
-public import TauCeti.Geometry.Symplectic.ExistsCompatible
-public import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
+import TauCeti.Geometry.Symplectic.ExistsCompatible
+import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
 public import TauCeti.LinearAlgebra.BilinearMap.QuotKer
 public import TauCeti.RepresentationTheory.InvariantForm
-public import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
 
 import TauCeti.Algebra.Lie.SkewAdjoint
 import TauCeti.Geometry.Symplectic.Invariants
+public import TauCeti.Geometry.Symplectic.Restrict
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+public import Mathlib.RepresentationTheory.Semisimple
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Linear symplectic reduction

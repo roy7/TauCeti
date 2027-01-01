@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Bounded
-public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Cartan
+import TauCeti.RingTheory.AffineGrassmannian.Lattice.Cartan
 
 /-!
 # Bounded lattices in rank one over a field

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.CommAlgCat.HodgePair.Basic
-public import TauCeti.Algebra.Category.Grp.FunctorTensor.MulPairing
+import TauCeti.Algebra.Category.Grp.FunctorTensor.MulPairing
+public import TauCeti.Algebra.Category.Grp.FunctorTensor
 
 /-!
 # The wedge product of the exterior-algebra coefficients on Hodge pairs

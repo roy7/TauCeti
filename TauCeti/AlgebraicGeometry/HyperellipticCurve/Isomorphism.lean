@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.HyperellipticCurve.CoordChange
+import TauCeti.AlgebraicGeometry.HyperellipticCurve.CoordChange
 public import TauCeti.AlgebraicGeometry.HyperellipticCurve.FunctionField
 public import TauCeti.FieldTheory.RatFunc.Mobius
 -- Proof-only: an isomorphism carries the rational subfield of index two onto the other one.
@@ -18,6 +18,10 @@ import TauCeti.FieldTheory.RatFunc.Transcendental
 import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
 -- Proof-only: a square root lying in a simple quadratic field is a multiple of the generator.
 import TauCeti.FieldTheory.IntermediateField.Quadratic
+import TauCeti.FieldTheory.RatFunc.Automorphism
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Isomorphisms of hyperelliptic function fields are changes of coordinates

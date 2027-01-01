@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
-public import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
-public import TauCeti.FieldTheory.IsAlgClosed.Automorphism
+import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
+import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+import TauCeti.FieldTheory.IsAlgClosed.Automorphism
 import TauCeti.Algebra.Field.Subfield.Basic
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 
 /-!
 # Automorphisms of complex roots of unity

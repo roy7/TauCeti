@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.QuadraticCorrection.Basic
+import TauCeti.Analysis.Normed.Operator.QuadraticCorrection.Basic
+public import Mathlib.Analysis.Normed.Group.Defs
 
 /-!
 # Charts of a Lyapunov–Schmidt reduction: uniqueness and overlaps

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
-public import TauCeti.Topology.MetricSpace.Kuratowski
+import TauCeti.Topology.MetricSpace.Kuratowski
 
 /-!
 # Absolutely continuous curves in pseudometric spaces

@@ -6,13 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.BoundedCoefficients
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Haar
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Haar
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IdealCharacter
 import TauCeti.MeasureTheory.Constructions.Polish.Units
 import TauCeti.NumberTheory.NumberField.Countable
 import TauCeti.NumberTheory.NumberField.Global.Adeles.NormalizedHaar
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
 import TauCeti.RingTheory.FractionalIdeal.Norm
+public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralIdeal
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.BorelSpace
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+import TauCeti.RingTheory.Noetherian.Countable
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The finite Tate integral

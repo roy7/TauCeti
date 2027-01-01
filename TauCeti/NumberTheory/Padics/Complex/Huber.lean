@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.Complex
-public import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.Normed
 public import TauCeti.RingTheory.Huber.Pair
 
 import TauCeti.NumberTheory.Padics.Complex.Basic
+public import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # Integral elements of the p-adic complex numbers

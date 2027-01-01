@@ -8,7 +8,7 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.Cayley
 public import Mathlib.Data.ZMod.Defs
 public import TauCeti.Combinatorics.SimpleGraph.Hamming
-public import TauCeti.Data.ZMod.Two
+import TauCeti.Data.ZMod.Two
 import TauCeti.InformationTheory.Hamming
 
 /-!

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Pompeiu.Pointwise
+import TauCeti.Analysis.Complex.Pompeiu.Pointwise
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import Mathlib.Tactic.TypeStar
 import TauCeti.Basic.Real.ConjExponents
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+public import TauCeti.Analysis.Complex.Pompeiu.Basic
 
 /-!
 # Global Hölder estimate for the planar Cauchy transform of `Lᵖ` data

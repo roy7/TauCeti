@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Projective.Resolution
-public import TauCeti.Algebra.Homology.ChainComplex.Exact
-public import TauCeti.Algebra.Category.GradedModuleCat.Projective
-public import TauCeti.Algebra.Homology.Ext.Projective.Resolution
+import TauCeti.CategoryTheory.Abelian.Projective.Resolution
+import TauCeti.Algebra.Homology.ChainComplex.Exact
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import TauCeti.Algebra.Homology.Ext.Projective.Resolution
 public import TauCeti.Algebra.Module.GradedModule.Resolution
+public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+public import Mathlib.CategoryTheory.Preadditive.Projective.Resolution
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # Concrete graded resolutions as categorical projective resolutions

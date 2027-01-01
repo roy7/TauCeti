@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
 import TauCeti.MeasureTheory.Function.Lp.LiftSimpleFunc
 import TauCeti.MeasureTheory.Function.LpSeminorm.DisjointSum
 import TauCeti.MeasureTheory.OuterMeasure.AE
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The second mean in the Bochner couple

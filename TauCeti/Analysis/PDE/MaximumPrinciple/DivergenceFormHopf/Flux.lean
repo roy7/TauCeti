@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.DivergenceFormHopf.Ball
+import TauCeti.Analysis.PDE.MaximumPrinciple.DivergenceFormHopf.Ball
 import TauCeti.Analysis.PDE.DirichletProblem
 import TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.Basic
 import TauCeti.Analysis.PDE.EnergyForm.Restriction
@@ -21,6 +21,16 @@ import TauCeti.Analysis.Normed.Operator.Holder
 import TauCeti.Topology.Instances.Matrix
 import TauCeti.Analysis.SpecialFunctions.Exp.Lipschitz
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Analysis.PDE.MaximumPrinciple.DivergenceFormHopf
+public import TauCeti.MeasureTheory.Function.Morrey
+import TauCeti.Analysis.PDE.EnergyForm.LowerOrder
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Sobolev.FiniteMeasure
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # Hopf's boundary-point lemma with a flux term inside the divergence

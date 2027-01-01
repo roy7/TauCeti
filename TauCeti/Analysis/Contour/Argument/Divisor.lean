@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Meromorphic.Divisor
-public import TauCeti.Analysis.Contour.Argument.Cycle
-public import TauCeti.Analysis.Contour.Argument.Principle
+import TauCeti.Analysis.Contour.Argument.Cycle
+import TauCeti.Analysis.Contour.Argument.Principle
 public import TauCeti.Analysis.Meromorphic.Counting.Basic
 import Mathlib.Analysis.Meromorphic.NormalForm
 import TauCeti.Analysis.Calculus.Deriv.CountableLevels
 import TauCeti.Analysis.Normed.Module.Connected
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+public import Mathlib.MeasureTheory.Integral.CircleIntegral
 
 /-!
 # The argument principle against the divisor

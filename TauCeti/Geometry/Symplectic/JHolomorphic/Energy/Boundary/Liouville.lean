@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.Convergence
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.Decay
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.Convergence
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.Decay
 import Mathlib.Analysis.Complex.Convex
 import Mathlib.Analysis.Complex.ReImTopology
 import TauCeti.Analysis.Complex.EvenReflection
@@ -14,6 +14,14 @@ import TauCeti.Analysis.Complex.ReImTopology
 import TauCeti.Analysis.RCLike.OperatorNorm
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Liouville
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Finite-energy pseudoholomorphic half-planes with isotropic boundary, and no bubbling

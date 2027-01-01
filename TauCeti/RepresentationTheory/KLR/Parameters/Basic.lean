@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.CrossingDegree
 public import Mathlib.Algebra.MvPolynomial.Rename
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Parameters for quiver Hecke algebras

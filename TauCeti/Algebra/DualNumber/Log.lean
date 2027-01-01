@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.DualNumber.Basic
 public import TauCeti.RingTheory.Nilpotent.Log
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The logarithm of an infinitesimal dual-number unit

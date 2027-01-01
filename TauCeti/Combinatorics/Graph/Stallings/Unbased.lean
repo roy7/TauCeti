@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Stallings.Folded
+import TauCeti.Combinatorics.Graph.Stallings.Folded
 public import TauCeti.Combinatorics.Graph.Stallings.Isomorphism
 
 /-!

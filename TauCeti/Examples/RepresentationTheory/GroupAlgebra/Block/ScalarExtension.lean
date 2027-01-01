@@ -6,9 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.PrincipalBlock
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter.ScalarExtension
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.ScalarExtension
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.PrincipalBlock
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter.ScalarExtension
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.ScalarExtension
+import TauCeti.RingTheory.Idempotents.Corner.Line
+public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Principal
+public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Basic
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Criterion
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.CenterMap
+public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Blocks of `S₃` and `C₃` in characteristic `2` under scalar extension

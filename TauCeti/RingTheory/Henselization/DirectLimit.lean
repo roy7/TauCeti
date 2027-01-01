@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Henselization.Map
-public import TauCeti.RingTheory.Henselian.DirectLimit
+import TauCeti.RingTheory.Henselian.DirectLimit
+import TauCeti.RingTheory.Henselization.Henselian
+import TauCeti.RingTheory.Henselization.Lift
+import TauCeti.RingTheory.Henselization.Jacobson
+import TauCeti.Algebra.Colimit.Ring.Basic
+public import Mathlib.Algebra.Colimit.Ring
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Henselization commutes with directed colimits of pairs

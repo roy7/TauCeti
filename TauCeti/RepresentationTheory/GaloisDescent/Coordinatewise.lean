@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Algebra.Equiv
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.LinearAlgebra.Pi.Descent
+import TauCeti.LinearAlgebra.Pi.Descent
 import TauCeti.FieldTheory.IsAlgClosed.Automorphism
 
 /-!

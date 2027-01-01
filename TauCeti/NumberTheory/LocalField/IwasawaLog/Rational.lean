@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.IwasawaLog.Basic
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.Completion
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Completion
 import TauCeti.NumberTheory.Padics.ContinuousMapLattice
 import TauCeti.NumberTheory.Padics.FractionField
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Torsion.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.Group.Profinite.MaximalProP
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Base change of the Iwasawa logarithm on local units

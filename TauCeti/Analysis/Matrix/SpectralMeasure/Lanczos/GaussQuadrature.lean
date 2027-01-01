@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpectralMeasure.Support
+import TauCeti.Analysis.Matrix.SpectralMeasure.Support
 public import TauCeti.Analysis.OrthogonalPolynomials.GaussQuadrature
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Vector
 
 /-!
 # The Gauss rules of the spectral measure of a Hermitian matrix

@@ -18,7 +18,7 @@ import Mathlib.RingTheory.Ideal.GoingUp
 import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 import TauCeti.Algebra.Algebra.Pi
 import TauCeti.RingTheory.Spectrum.Prime.TensorProduct
-import TauCeti.RingTheory.TensorProduct.Maps
+public import TauCeti.RingTheory.TensorProduct.Maps
 import TauCeti.RingTheory.Valuation.Extension
 import TauCeti.RingTheory.Valuation.ValuationSubring
 

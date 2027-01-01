@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Adic.UniformizerAdmissible
-public import TauCeti.RepresentationTheory.Continuous.Adic
+import TauCeti.RepresentationTheory.Continuous.Adic
 import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 import TauCeti.RingTheory.AdicCompletion.Finite
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 
 /-!
 # Adically admissible representations

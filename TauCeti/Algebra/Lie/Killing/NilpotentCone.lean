@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.BasicInvariants
+import TauCeti.Algebra.Lie.HighestWeight.BasicInvariants
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.HilbertIdeal
 public import Mathlib.Algebra.Polynomial.Module.Basic
 public import Mathlib.RingTheory.Regular.RegularSequence
@@ -22,7 +22,7 @@ import TauCeti.Algebra.Lie.Sl2.SlodowySlice.Regular
 import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Dominant
 import TauCeti.Algebra.Lie.Weights.Rank
 import TauCeti.Data.Set.Card
-import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
 import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
 import TauCeti.LinearAlgebra.SymmetricAlgebra.KrullDimension
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Regular
@@ -32,6 +32,16 @@ import TauCeti.RingTheory.KrullDimension.FiniteType
 import TauCeti.RingTheory.CohenMacaulay.Unmixed
 import TauCeti.RingTheory.KrullDimension.Quotient
 import TauCeti.RingTheory.RegularLocalRing.Basic
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Noetherian
+import TauCeti.Algebra.Lie.Weights.Killing
+public import Mathlib.Algebra.Lie.Sl2
+import TauCeti.Algebra.Lie.Submodule.Finrank
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+public import Mathlib.Algebra.Lie.Killing
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The nilpotent cone: dimension, complete intersection, irreducibility and reducedness

@@ -9,11 +9,12 @@ public import Mathlib.Algebra.Colimit.DirectLimit
 public import Mathlib.Analysis.CStarAlgebra.Classes
 public import Mathlib.Topology.Algebra.LinearMapCompletion
 public import TauCeti.Analysis.CStarAlgebra.Completion
-public import TauCeti.Analysis.CStarAlgebra.Hom
+import TauCeti.Analysis.CStarAlgebra.Hom
 public import TauCeti.Analysis.Normed.Ring.DirectLimit
 import Mathlib.Analysis.CStarAlgebra.Spectrum
 import TauCeti.Analysis.CStarAlgebra.Quotient
 import TauCeti.Analysis.Normed.Operator.Completion
+public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic
 
 /-!
 # C⋆-inductive limits

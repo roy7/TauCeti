@@ -7,10 +7,11 @@ module
 
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.PowerSeries.Basic
-public import TauCeti.RingTheory.Polynomial.Eisenstein.Basic
+import TauCeti.RingTheory.Polynomial.Eisenstein.Basic
 
 import Mathlib.RingTheory.PowerSeries.Inverse
 import TauCeti.RingTheory.Polynomial.Eisenstein.DiscreteValuationRing
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
 
 /-!
 # Eisenstein polynomials in power series rings over discrete valuation rings

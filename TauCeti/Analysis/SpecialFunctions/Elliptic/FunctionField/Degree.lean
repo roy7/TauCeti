@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Degree
+import TauCeti.Analysis.Complex.RiemannSurface.Degree
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.FunctionField.Basic
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Order
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Divisor
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.PointSeparation
+import TauCeti.Algebra.Module.ZLattice.Quotient
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The degree of an elliptic function on its torus

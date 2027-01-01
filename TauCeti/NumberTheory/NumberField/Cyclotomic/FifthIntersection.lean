@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.IntermediateField.Quadratic
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.SqrtFive
+import TauCeti.FieldTheory.IntermediateField.Quadratic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.SqrtFive
 import Mathlib.FieldTheory.Relrank
 import Mathlib.RingTheory.RootsOfUnity.Complex
 import Mathlib.Tactic.NormNum.Prime
 import TauCeti.Algebra.Squarefree
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Finrank
+import TauCeti.RingTheory.RootsOfUnity.Fifth
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # A fifth cyclotomic field meets `ℚ(√5, √2)` in `ℚ(√5)`

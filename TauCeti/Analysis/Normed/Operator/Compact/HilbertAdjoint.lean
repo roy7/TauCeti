@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Adjoint
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Adjoint
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Compact
+public import TauCeti.Analysis.InnerProductSpace.Compression
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # Compactness of Hilbert-space adjoints

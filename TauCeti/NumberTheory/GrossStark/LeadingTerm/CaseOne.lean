@@ -9,6 +9,8 @@ public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 public import TauCeti.NumberTheory.GrossStark.ArtinAlgebra.CaseOne
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.Matrix.Determinant.LeadingTerm
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The leading-term comparison in Case 1 of the Gross–Stark conjecture

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors, Taylor Dupuy, Thomas Tucker, Zhuoran Wang
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.RingTheory.KrullDimension.Regular
-public import TauCeti.RingTheory.LocalRing.MaximalIdeal.Square
+import TauCeti.RingTheory.KrullDimension.Regular
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Square
 public import Mathlib.RingTheory.DiscreteValuationRing.TFAE
 public import Mathlib.RingTheory.Localization.LocalizationLocalization
 public import Mathlib.RingTheory.Localization.Submodule
@@ -17,6 +17,7 @@ import Mathlib.RingTheory.Nakayama
 import TauCeti.RingTheory.Ideal.Quotient.IsPrincipal
 import TauCeti.RingTheory.KrullDimension.Basic
 import TauCeti.RingTheory.Noetherian.Nilradical
+public import Mathlib.RingTheory.Ideal.Height
 
 /-!
 # Regular local rings are domains, and localizations of regular rings

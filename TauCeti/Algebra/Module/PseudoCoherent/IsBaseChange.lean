@@ -13,6 +13,8 @@ import TauCeti.RingTheory.Flat.Extensions
 import TauCeti.RingTheory.Flat.IsBaseChange
 import TauCeti.RingTheory.Flat.Pi
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Base change of resolutions of modules flat over the base

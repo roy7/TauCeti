@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.OpenMapping.Henkel
+import TauCeti.Topology.Algebra.OpenMapping.Henkel
 public import Mathlib.LinearAlgebra.Prod
 public import Mathlib.Topology.Algebra.Module.Equiv.Basic
 import Mathlib.Topology.Sequences
@@ -13,6 +13,7 @@ import TauCeti.Topology.Algebra.Group.Baire
 import TauCeti.Topology.Algebra.IsUniformGroup.Submodule
 import TauCeti.Topology.Algebra.OpenMapping.Factorization
 import TauCeti.Topology.Algebra.OpenMapping.NonMeagre
+public import TauCeti.Topology.Algebra.ZeroSequenceOfUnits
 
 /-!
 # The open mapping and closed graph theorems for F-spaces

@@ -13,7 +13,9 @@ import Mathlib.RingTheory.Trace.Basic
 import TauCeti.GroupTheory.GroupAction.Orbit.Finsum
 import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
 import TauCeti.NumberTheory.ModularForms.QExpansion.Sum
-import TauCeti.NumberTheory.ModularForms.SturmBound
+public import TauCeti.NumberTheory.ModularForms.SturmBound
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Trace forms of newforms and the separation of Galois orbits

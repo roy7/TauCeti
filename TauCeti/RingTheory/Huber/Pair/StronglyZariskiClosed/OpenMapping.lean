@@ -5,7 +5,7 @@ Authors: Han Jiadong
 -/
 module
 
-public import TauCeti.RingTheory.Huber.OpenMapping
+import TauCeti.RingTheory.Huber.OpenMapping
 public import TauCeti.RingTheory.Huber.QuotientMapping
 
 /-!

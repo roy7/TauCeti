@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Bockstein
-public import TauCeti.AlgebraicTopology.Singular.Twisted.EquivariantMap
+import TauCeti.AlgebraicTopology.Singular.Twisted.EquivariantMap
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.CoinvariantsTensor
-public import TauCeti.RepresentationTheory.Rep.Ihom
+import TauCeti.RepresentationTheory.Rep.Ihom
 public import TauCeti.RepresentationTheory.Rep.Trivial.Basic
+public import TauCeti.AlgebraicTopology.Singular.Twisted.GroupHomology
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Resolution
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
 
 /-!
 # Twisted cohomology of the base of a contractible free cover is group cohomology

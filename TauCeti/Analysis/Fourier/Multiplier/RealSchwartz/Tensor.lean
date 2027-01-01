@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.Complexification
+import TauCeti.Analysis.Fourier.Multiplier.Complexification
 public import TauCeti.Analysis.Fourier.Multiplier.Norm
 import TauCeti.Analysis.Distribution.SchwartzSpace.Lp.Tensor
 import TauCeti.Analysis.Fourier.Multiplier.OperatorNorm
+public import TauCeti.Probability.Distributions.Gaussian.Complexification.Space
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 
 /-!
 # Norms of real Fourier multipliers identified on Schwartz tensors

@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.MatlisDuality.Basic
-public import TauCeti.Algebra.Homology.DerivedCategory.Ext.WithSourceAction
+import TauCeti.Algebra.Homology.DerivedCategory.Ext.WithSourceAction
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 public import TauCeti.Algebra.Category.ModuleCat.End
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The source action of the dual right regular module on Ext

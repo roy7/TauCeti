@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Order.Nonneg.Basic
 public import Mathlib.Order.CompleteSublattice
 public import Mathlib.Topology.Algebra.Module.ClosedSubmodule
 public import TauCeti.Analysis.VonNeumannAlgebra.Factor
-public import TauCeti.Analysis.VonNeumannAlgebra.Lattice
+import TauCeti.Analysis.VonNeumannAlgebra.Lattice
 import Mathlib.Algebra.Order.Star.Projection
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.Topology.Algebra.Module.ClosedSubmodule

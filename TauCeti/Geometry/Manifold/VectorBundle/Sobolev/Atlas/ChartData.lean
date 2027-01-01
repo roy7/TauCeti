@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SectionChartData.Basic
 import Mathlib.Analysis.Normed.Operator.Banach
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Change of chart data for Sobolev spaces of sections

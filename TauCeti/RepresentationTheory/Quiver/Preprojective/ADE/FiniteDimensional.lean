@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.InfiniteDimensional
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.InfiniteDimensional
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Isomorphism
+import TauCeti.RepresentationTheory.Quiver.Preprojective.GraphOrientation
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimpleGraph
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Finite-dimensional preprojective algebras of finite ADE diagrams

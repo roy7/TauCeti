@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Powers
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Powers
+public import Mathlib.NumberTheory.NumberField.AdeleRing
 
 /-!
 # The squares in the ideles of `ℚ` are closed

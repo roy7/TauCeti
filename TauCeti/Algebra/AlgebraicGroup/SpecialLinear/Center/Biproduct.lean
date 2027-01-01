@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Center.Grading
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.InternalDirectSum
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.InternalDirectSum
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+public import Mathlib.RingTheory.Smooth.Flat
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # A representation of `SLₙ` as the biproduct of its parts for the characters of the centre

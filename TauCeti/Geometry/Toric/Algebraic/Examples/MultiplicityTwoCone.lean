@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Toric.Algebraic.Cone.Barycenter
 public import TauCeti.Geometry.Toric.Algebraic.Cone.Multiplicity
+import TauCeti.Geometry.Toric.Algebraic.Ray.Face
+import TauCeti.Geometry.Convex.Cone.Face.Simplicial
 
 /-!
 # A simplicial cone that is not regular

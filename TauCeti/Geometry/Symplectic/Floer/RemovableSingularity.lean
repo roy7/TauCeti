@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Energy
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.HigherIntegrability
-public import TauCeti.Geometry.Symplectic.JHolomorphic.WeakDerivative
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.HigherIntegrability
+import TauCeti.Geometry.Symplectic.JHolomorphic.WeakDerivative
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.Analysis.Calculus.FDeriv.Integrable.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Puncture
@@ -17,6 +17,11 @@ import TauCeti.Geometry.Symplectic.Floer.Compactness.Basic
 import TauCeti.Geometry.Symplectic.Floer.Graph.Basic
 import TauCeti.Geometry.Symplectic.JHolomorphic.Line
 import TauCeti.Geometry.Symplectic.JHolomorphic.RemovableSingularity
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+import TauCeti.Topology.Algebra.Module.BilinearForm
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Removal of finite-energy punctures of Floer solutions

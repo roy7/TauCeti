@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Restriction
-public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Adjunction
-public import TauCeti.Algebra.Homology.HomotopyCategory.Functor
-public import TauCeti.Algebra.Homology.HomotopyCategory.KInjective
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Restriction
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Adjunction
+import TauCeti.Algebra.Homology.HomotopyCategory.Functor
+import TauCeti.Algebra.Homology.HomotopyCategory.KInjective
 public import TauCeti.AlgebraicGeometry.Modules.Derived.Restrict
 public import TauCeti.AlgebraicGeometry.Modules.Derived.TotalDirectImage
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.ExtensionByZero.Basic
+import TauCeti.AlgebraicGeometry.Modules.Restriction.ExtensionByZero.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Restriction.Pushforward
+public import TauCeti.Algebra.Homology.Adjunction
 
 /-!
 # Total direct images along open immersions

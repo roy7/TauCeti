@@ -8,10 +8,11 @@ module
 public import Mathlib.FieldTheory.Galois.Basic
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.LocalUnits
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.LocalUnits
 
 import Mathlib.Topology.Algebra.OpenSubgroup
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Continuity
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Basic
 
 /-!
 # Steps of prime degree between CM fields

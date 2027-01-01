@@ -5,9 +5,9 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.NumberTheory.QuadraticOrder.Basic
+import TauCeti.NumberTheory.QuadraticOrder.Basic
 public import TauCeti.NumberTheory.QuadraticOrder.Split.Basic
-public import TauCeti.RingTheory.Norm.Units
+import TauCeti.RingTheory.Norm.Units
 public import Mathlib.NumberTheory.Pell
 import Mathlib.Algebra.QuadraticAlgebra.Int
 import Mathlib.RingTheory.Norm.Basic

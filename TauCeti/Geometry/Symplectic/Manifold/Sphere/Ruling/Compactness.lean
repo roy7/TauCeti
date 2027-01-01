@@ -10,6 +10,11 @@ public import TauCeti.Geometry.Symplectic.Manifold.Sphere.Moduli
 public import TauCeti.Geometry.Symplectic.Manifold.Sphere.Ruling.Bidegree
 import TauCeti.Geometry.Symplectic.Floer.Compactness.MinimalArea.Moduli
 import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.MinimalArea
+import TauCeti.Geometry.Symplectic.Manifold.Sphere.ProductCurve
+import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.FubiniStudy
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Compactness of the moduli spaces of the ruling classes of `S² × S²`

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Quaternion
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Four
+import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Quaternion
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Four
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
+public import TauCeti.Algebra.Quaternion.NormForm
 
 /-!
 # Ternary Spin groups and norm-one quaternions

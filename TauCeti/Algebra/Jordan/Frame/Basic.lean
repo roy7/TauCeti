@@ -14,6 +14,8 @@ import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Algebra.BigOperators.Group.Finset.Piecewise
 import TauCeti.Algebra.Regular.NatCast
 import TauCeti.Algebra.Ring.Idempotent.Basic
+import TauCeti.Algebra.Jordan.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Refinement to a Jordan frame

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.DenseRange
-public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.Estimate
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.DenseRange
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.Estimate
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
 import TauCeti.Analysis.Normed.Module.Annihilator
 import TauCeti.Analysis.Sobolev.Cylinder.LpEstimate
@@ -17,6 +17,11 @@ import TauCeti.Analysis.Sobolev.Circle.LinearODE.DeterminantLine
 import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 import TauCeti.Geometry.Symplectic.Complex.Module.Exp
 import TauCeti.Topology.Instances.Real.Periodic
+import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
+import TauCeti.Analysis.Sobolev.Strip.Operator
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The stationary cylinder operator on `W^{1,2}` and `W^{1,p}`, and its invertibility

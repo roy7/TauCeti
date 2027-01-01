@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Order.Grade
 public import Mathlib.Order.ModularLattice
-public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
 import TauCeti.Order.Grade
 import TauCeti.Order.Interval.Finset.Basic
 import TauCeti.Order.ModularLattice.Cover
+public import Mathlib.Combinatorics.Enumerative.IncidenceAlgebra
 
 /-!
 # The Möbius function of an upper semimodular lattice

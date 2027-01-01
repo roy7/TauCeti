@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Charpoly.Basic
-public import TauCeti.FieldTheory.Finite.Minpoly.Orbit
+import TauCeti.FieldTheory.Finite.Minpoly.Orbit
 import TauCeti.LinearAlgebra.Charpoly.Aeval.Comp
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Roots of the characteristic polynomial of left multiplication over a finite field

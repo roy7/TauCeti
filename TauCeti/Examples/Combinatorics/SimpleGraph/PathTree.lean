@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.PathTree.Divisibility
-public import TauCeti.Examples.Combinatorics.SimpleGraph.Matching.Polynomial
+import TauCeti.Combinatorics.SimpleGraph.PathTree.Divisibility
+import TauCeti.Examples.Combinatorics.SimpleGraph.Matching.Polynomial
 
 import Mathlib.Tactic.ComputeDegree
+import TauCeti.Combinatorics.SimpleGraph.PathTree.MatchingPolynomial
+public import TauCeti.Combinatorics.SimpleGraph.PathTree.Basic
+public import TauCeti.Combinatorics.SimpleGraph.Matching.Polynomial
 
 /-!
 # Matching polynomials of the path trees of small graphs

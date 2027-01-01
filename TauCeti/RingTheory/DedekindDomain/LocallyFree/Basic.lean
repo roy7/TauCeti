@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MonoidAlgebra.Module
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.FaithfullyFlat
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.FaithfullyFlat
 import Mathlib.LinearAlgebra.Dimension.FreeAndStrongRankCondition
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.RingTheory.TensorProduct.Free
+public import TauCeti.RingTheory.TensorProduct.CentralBaseChange.Basic
+import Mathlib.RingTheory.Henselian
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Locally free lattices over an order

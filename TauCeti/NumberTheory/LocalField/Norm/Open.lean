@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.NumberTheory.LocalField.Norm.Basic
 
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv
@@ -16,6 +16,10 @@ import TauCeti.NumberTheory.LocalField.NormedField
 import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
 import TauCeti.NumberTheory.LocalField.Units.Decomposition
 import TauCeti.RingTheory.Norm.Charpoly.Rev
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+import TauCeti.RingTheory.Henselian.Basic
+public import TauCeti.RingTheory.Norm.Units
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Open norm groups of finite local-field extensions

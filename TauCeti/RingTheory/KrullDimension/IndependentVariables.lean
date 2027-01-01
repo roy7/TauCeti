@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.KrullDimension.FiniteType
-public import TauCeti.RingTheory.MvPolynomial.Quotient.Variables
+import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.RingTheory.MvPolynomial.Quotient.Variables
 import TauCeti.RingTheory.MvPolynomial.Ideal
+public import Mathlib.Algebra.MvPolynomial.Variables
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.KrullDimension.Basic
+public import Mathlib.RingTheory.FiniteType
 
 /-!
 # Krull dimension by independent variables

@@ -10,14 +10,20 @@ public import Mathlib.CategoryTheory.Whiskering
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Component
 public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.BaseChange
 public import TauCeti.AlgebraicGeometry.Pullback.Over
-public import TauCeti.CategoryTheory.Comma.Over.Pullback
+import TauCeti.CategoryTheory.Comma.Over.Pullback
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.RepresentableBy
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
-public import TauCeti.CategoryTheory.Yoneda
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
+import TauCeti.CategoryTheory.Yoneda
 import TauCeti.AlgebraicGeometry.Curves.Degree.Pullback.Zero
 import TauCeti.AlgebraicGeometry.Pullback.FieldValued
 import TauCeti.CategoryTheory.Sites.Continuous
 import TauCeti.CategoryTheory.Sites.EpiMono
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.CategoryTheory.Sites.Limits
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Pullback of the degree-zero relative Picard sheaf

@@ -15,6 +15,8 @@ import TauCeti.Geometry.Lie.Exponential.Smoothness
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Topology.Algebra.ProperAction.Coset
 import TauCeti.Topology.Algebra.ProperAction.Slice
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The homogeneous space `G ⧸ K` of a real reductive group

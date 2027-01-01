@@ -5,9 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.TimeDependent.TimeSlab.Diffeomorph
-public import TauCeti.Geometry.RicciFlow.DeTurck.Recovery.Basic
+import TauCeti.Geometry.Manifold.Flow.TimeDependent.TimeSlab.Diffeomorph
+import TauCeti.Geometry.RicciFlow.DeTurck.Recovery.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype.Cutoff
+public import TauCeti.Geometry.RicciFlow.DeTurck.Tensor
+public import TauCeti.Geometry.RicciFlow.Equation
+public import TauCeti.Geometry.Manifold.Flow.TimeDependent.TimeSlab
+public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Ricci–DeTurck recovery on an open time interval

@@ -12,6 +12,8 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Boundary.LogBound
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Boundary.Uniqueness
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.HarmonicMeasure
 import TauCeti.MeasureTheory.Integral.Log.Norm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The logarithmic bound for Hardy functions on the upper half-plane

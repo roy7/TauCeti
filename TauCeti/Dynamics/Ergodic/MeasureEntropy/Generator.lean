@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.FinitePartition
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.IncreasingSigmaAlgebras
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Iterate
-public import TauCeti.InformationTheory.PartitionEntropy.Mismatch
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.FinitePartition
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.IncreasingSigmaAlgebras
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Iterate
+import TauCeti.InformationTheory.PartitionEntropy.Mismatch
 import Mathlib.MeasureTheory.Function.FactorsThrough
 import TauCeti.MeasureTheory.Measure.MonotoneApproximation
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
 
 /-!
 # The Kolmogorov–Sinai theorem for one-sided generators

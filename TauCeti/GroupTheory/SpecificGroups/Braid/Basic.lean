@@ -10,9 +10,12 @@ import TauCeti.Logic.Equiv.Basic
 import Mathlib.Data.Finite.Perm
 import Mathlib.GroupTheory.Perm.Cycle.Type
 public import TauCeti.GroupTheory.Coxeter.Artin
-public import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.GroupTheory.Perm.Basic
 import TauCeti.GroupTheory.Perm.Fin
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.GroupTheory.Coxeter.Matrix
+public import Mathlib.GroupTheory.Perm.Sign
 
 /-!
 # The Artin braid group

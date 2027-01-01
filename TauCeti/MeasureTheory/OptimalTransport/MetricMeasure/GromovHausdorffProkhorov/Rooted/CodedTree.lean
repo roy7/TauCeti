@@ -11,6 +11,9 @@ public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdor
 public import TauCeti.Topology.MetricSpace.RealTree.Reroot
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.RealTree
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Rooted.Estimates
+import TauCeti.Topology.MetricSpace.RealTree.CodedTree
+public import TauCeti.Topology.MetricSpace.RealTree.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Coded trees as rooted measured metric spaces

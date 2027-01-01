@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.Matrix
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Matrix
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Maps whose differentials are integer multiples of those of a local diffeomorphism

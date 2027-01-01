@@ -7,7 +7,7 @@ module
 
 public import TauCeti.GroupTheory.Perm.FinFour.Alternating
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.AlternatingFour
-public import TauCeti.RepresentationTheory.Induction.Clifford.Alternating.FixedConstituents
+import TauCeti.RepresentationTheory.Induction.Clifford.Alternating.FixedConstituents
 public import TauCeti.RepresentationTheory.Induction.Clifford.Alternating.Standard
 public import TauCeti.RepresentationTheory.Symmetric.Four.Basic
 public import TauCeti.RepresentationTheory.Symmetric.Three.Eigenvector
@@ -16,6 +16,8 @@ public import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
 public import Mathlib.RingTheory.RootsOfUnity.Basic
 import TauCeti.RepresentationTheory.Induction.Clifford.Alternating.Classification
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+public import TauCeti.RepresentationTheory.Induction.LiesOver
+import TauCeti.RepresentationTheory.Simple.Basic
 
 /-!
 # Restricting the representations of `S₄` to `A₄`

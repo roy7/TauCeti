@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Conjugation
 
 /-!
 # The orbit quotient of a regular deck action

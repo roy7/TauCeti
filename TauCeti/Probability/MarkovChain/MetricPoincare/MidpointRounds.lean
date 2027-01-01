@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.MarkovChain.MetricPoincare.FrechetVariance
 public import TauCeti.Probability.MarkovChain.MetricPoincare.PermKernel
 public import TauCeti.Probability.MarkovChain.MetricPoincare.RunExpect
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Random rounds of midpoint averaging

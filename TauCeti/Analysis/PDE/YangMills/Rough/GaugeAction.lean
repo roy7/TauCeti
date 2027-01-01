@@ -17,6 +17,9 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Symmetry
 import TauCeti.Analysis.Sobolev.WeakDeriv.Translation.Basic
 import TauCeti.Data.ENNReal.NatCastDiv
 import TauCeti.MeasureTheory.Function.Gluing
+import TauCeti.Analysis.PDE.YangMills.SobolevGauge.Group
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Gauge transformations of rough connections

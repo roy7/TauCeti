@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.LowEnergyNeck.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.APriori
+import TauCeti.Geometry.Symplectic.Floer.LowEnergyNeck.Basic
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.APriori
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Translation
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.EndChart.APriori
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay.Neck
+public import TauCeti.Geometry.Symplectic.Floer.Action
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+public import TauCeti.Analysis.Sobolev.Cylinder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Thin necks of Floer cylinders converging to a broken trajectory

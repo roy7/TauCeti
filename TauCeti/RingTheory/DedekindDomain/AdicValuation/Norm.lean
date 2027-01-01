@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
-public import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
+import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.InertiaDegree
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Normalized absolute values under extension of adic completions

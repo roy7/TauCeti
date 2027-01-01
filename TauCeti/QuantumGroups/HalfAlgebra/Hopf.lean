@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.HalfAlgebra.Antipode
-public import TauCeti.QuantumGroups.HalfAlgebra.Coproduct
-public import TauCeti.QuantumGroups.HalfAlgebra.Grading
+import TauCeti.QuantumGroups.HalfAlgebra.Coproduct
+import TauCeti.QuantumGroups.HalfAlgebra.Grading
 public import TauCeti.QuantumGroups.HalfAlgebra.Reversal
 public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Flip
-public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Hopf
+import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Hopf
 
 import TauCeti.Algebra.Group.AddChar.Nat
 import TauCeti.QuantumGroups.QuantumInteger.BraidedTensorProduct
+public import TauCeti.Algebra.FreeAlgebra.BraidedCoproduct
+import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Primitive
+public import Mathlib.RingTheory.Coalgebra.Basic
 
 /-!
 # The braided bialgebra structure of Lusztig's half

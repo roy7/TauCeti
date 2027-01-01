@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Interior
-public import TauCeti.Analysis.Sobolev.Local.Multiplication.Higher
+import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Interior
+import TauCeti.Analysis.Sobolev.Local.Multiplication.Higher
 import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.PartialDerivative
 import TauCeti.Analysis.Complex.OperatorNorm
 import TauCeti.Analysis.Distribution.TestFunction.Inner
 import TauCeti.Data.ENNReal.Holder
+public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Weak
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Interior regularity of every order for real Cauchy–Riemann equations with Sobolev coefficients

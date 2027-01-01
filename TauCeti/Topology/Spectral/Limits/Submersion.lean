@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Limits.ConcreteCategory.Basic
-public import TauCeti.Topology.Spectral.Limits.Descent
-public import TauCeti.Topology.Spectral.Limits.Detection
-public import TauCeti.Topology.Spectral.Limits.Maps
+import TauCeti.CategoryTheory.Limits.ConcreteCategory.Basic
+import TauCeti.Topology.Spectral.Limits.Descent
+import TauCeti.Topology.Spectral.Limits.Detection
+import TauCeti.Topology.Spectral.Limits.Maps
 public import TauCeti.Topology.Spectral.Submersion
+import TauCeti.Topology.Spectral.Limits.Basic
+import TauCeti.Topology.Spectral.ConstructibleTopology
+import TauCeti.Topology.Spectral.SpectralMap
+public import Mathlib.Topology.Category.TopCat.Limits.Basic
+public import Mathlib.CategoryTheory.Filtered.Basic
+public import Mathlib.Topology.Spectral.Basic
 
 /-!
 # Cofiltered limits of spectral submersions

@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Convergence
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Surjectivity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.ThinNeck
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Convergence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Surjectivity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.ThinNeck
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.FloerOperator
 import TauCeti.Analysis.SpecialFunctions.Exp.NeckBounds
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Linearization
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Action
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Pairs of pants converging to a broken pair of pants are glued solutions

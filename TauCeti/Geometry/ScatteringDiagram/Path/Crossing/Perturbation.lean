@@ -13,6 +13,7 @@ import TauCeti.Topology.Algebra.Affine.Span
 import TauCeti.Combinatorics.Quiver.Vertices
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.RingTheory.SimpleModule.Basic
+import TauCeti.LinearAlgebra.AffineSpace.Transverse
 
 /-!
 # Stability of signed wall crossings and transfer of loop consistency

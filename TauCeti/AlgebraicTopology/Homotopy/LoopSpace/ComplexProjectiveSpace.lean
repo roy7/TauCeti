@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.LoopSpace
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Refl
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Hurewicz
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Based.Retraction
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Sphere.Basic
+import TauCeti.Topology.ComplexProjectiveSpace.Hopf.LoopSpace
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.Refl
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Hurewicz
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Singular.Cubical.Based.Retraction
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Sphere.Basic
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
+public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Exact
+public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
 
 /-!
 # The homology of the loop space of `CPⁿ`

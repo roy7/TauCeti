@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CompletelyMonotone.Bernstein.HausdorffBernsteinWidder
-public import TauCeti.Analysis.CompletelyMonotone.Laplace.Measurability
+import TauCeti.Analysis.CompletelyMonotone.Laplace.Measurability
 public import Mathlib.Probability.Kernel.Defs
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Measurable Bernstein measures and their kernel form

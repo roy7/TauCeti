@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.LaurentCover.Module
-public import TauCeti.RingTheory.Huber.OpenMapping
+import TauCeti.RingTheory.Huber.OpenMapping
 import TauCeti.Topology.Algebra.Module.TensorProduct
 import TauCeti.Analysis.Normed.Group.Quotient
 import Mathlib.Topology.Baire.CompleteMetrizable
+import TauCeti.RingTheory.Affinoid.Continuity
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import TauCeti.RingTheory.Huber.Normed
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Strictness of the finite-module Laurent sequence

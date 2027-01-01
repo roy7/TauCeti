@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
+public import Mathlib.Algebra.Lie.UniversalEnveloping
 
 /-!
 # The image of a universal enveloping algebra

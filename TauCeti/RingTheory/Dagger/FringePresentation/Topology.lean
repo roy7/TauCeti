@@ -7,12 +7,14 @@ module
 
 public import TauCeti.RingTheory.Dagger.DaggerAlgebra.Completion
 public import TauCeti.RingTheory.Dagger.FringePresentation.Basic
-public import TauCeti.RingTheory.Dagger.GaussNorm
+import TauCeti.RingTheory.Dagger.GaussNorm
 public import Mathlib.Analysis.LocallyConvex.WithSeminorms
 public import Mathlib.Topology.Algebra.Ring.Ideal
 public import Mathlib.Topology.Algebra.Module.Basic
 
 import TauCeti.RingTheory.Dagger.DaggerAlgebra.Continuity
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The fringe topology of a presentation

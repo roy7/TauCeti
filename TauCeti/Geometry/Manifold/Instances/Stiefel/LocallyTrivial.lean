@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Reflection
 public import TauCeti.Geometry.Manifold.Instances.Stiefel.Fiber
-public import TauCeti.Geometry.Manifold.Instances.Stiefel.Homogeneous
+import TauCeti.Geometry.Manifold.Instances.Stiefel.Homogeneous
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 
 /-!

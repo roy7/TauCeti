@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Modules.GradedAlgebra.Sections
 public import TauCeti.CategoryTheory.GradedObject.Veronese
 public import TauCeti.RingTheory.GradedAlgebra.Veronese.Subalgebra
 import TauCeti.AlgebraicGeometry.Modules.Sections
+public import TauCeti.RingTheory.GradedAlgebra.DirectSum
 
 /-!
 # Graded sections of the Veronese subalgebra of a graded algebra

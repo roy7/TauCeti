@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Restricted.Polynomial
+import TauCeti.RingTheory.PowerSeries.Restricted.Polynomial
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Topology
 public import Mathlib.Topology.KrullDimension
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.FiniteSet
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Intersections of a restricted analytic arc with projective closed sets

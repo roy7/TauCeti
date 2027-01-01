@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.LowRank.Three
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpecialOrthogonal
+import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.LowRank.Three
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpecialOrthogonal
 public import Mathlib.Algebra.Quaternion
 import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Quaternion
 import TauCeti.LinearAlgebra.CliffordAlgebra.CartanDieudonne
 import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Kernel
 import TauCeti.Algebra.Quaternion.CentralSimple
 public import Mathlib.GroupTheory.QuotientGroup.Basic
+public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
+public import Mathlib.LinearAlgebra.CliffordAlgebra.Even
 
 /-!
 # Quaternion units and ternary special orthogonal groups

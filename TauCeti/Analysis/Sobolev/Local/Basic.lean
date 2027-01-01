@@ -9,12 +9,13 @@ public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 public import TauCeti.Analysis.Complex.ReImTopology
 public import TauCeti.Analysis.Sobolev.Local.Iterated
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Completion
-public import TauCeti.MeasureTheory.Function.MemLpLoc
-public import TauCeti.MeasureTheory.Function.LocallyIntegrable
-public import TauCeti.Topology.Sets.Opens
+import TauCeti.MeasureTheory.Function.MemLpLoc
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import TauCeti.Topology.Sets.Opens
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Local vector-valued Sobolev classes on planar domains

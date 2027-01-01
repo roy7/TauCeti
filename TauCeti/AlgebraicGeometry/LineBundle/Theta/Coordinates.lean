@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates
-public import TauCeti.Analysis.Complex.AppellHumbert.Proportional
+import TauCeti.Analysis.Complex.AppellHumbert.Proportional
 public import TauCeti.Analysis.Complex.AppellHumbert.Pullback
 import Mathlib.Analysis.Calculus.FDeriv.Mul
+import TauCeti.Analysis.Complex.AppellHumbert.Nonvanishing
+public import TauCeti.Analysis.Complex.AppellHumbert.Positive
+public import Mathlib.Algebra.Module.ZLattice.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Theta coordinates along a family of complex points

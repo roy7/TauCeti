@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Cup product with trivial integral coefficients in degree zero

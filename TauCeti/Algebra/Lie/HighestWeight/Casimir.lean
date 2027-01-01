@@ -7,10 +7,15 @@ module
 
 public import Mathlib.Algebra.CharP.Invertible
 public import TauCeti.Algebra.Lie.HighestWeight.Basic
-public import TauCeti.Algebra.Lie.Weights.Casimir
+import TauCeti.Algebra.Lie.Weights.Casimir
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 
 import TauCeti.Algebra.Lie.UniversalEnveloping.Module
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Casimir
+public import TauCeti.Algebra.Lie.Weights.InvariantForm
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Casimir eigenvalue on a highest weight module

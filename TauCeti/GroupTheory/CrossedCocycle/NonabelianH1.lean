@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.CrossedCocycle.Basic
+import TauCeti.GroupTheory.CrossedCocycle.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Continuous crossed cocycles and nonabelian first cohomology

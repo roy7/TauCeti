@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Normed.Module.Normalize
 public import Mathlib.Topology.VectorBundle.Hom
 public import TauCeti.Topology.VectorBundle.FiberNorm
 public import TauCeti.Topology.VectorBundle.Pullback
-public import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 import Mathlib.Analysis.Normed.Group.Bounded
 import Mathlib.Analysis.RCLike.Lemmas
 import Mathlib.Topology.Algebra.Support

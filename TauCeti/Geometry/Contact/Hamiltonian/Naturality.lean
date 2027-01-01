@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Contactomorphism
-public import TauCeti.Geometry.Contact.Rescale
-public import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import TauCeti.Geometry.Contact.Rescale
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+public import TauCeti.Geometry.Contact.Jacobi
+import TauCeti.Geometry.Contact.Pullback
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+public import Mathlib.Geometry.Manifold.IntegralCurve.Basic
 
 /-!
 # Naturality of contact Hamiltonian vector fields and Jacobi brackets

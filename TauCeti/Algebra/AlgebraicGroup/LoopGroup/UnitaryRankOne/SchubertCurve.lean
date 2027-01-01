@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.UnitaryRankOne.Basic
 public import TauCeti.CategoryTheory.CosetPresheaf
-public import TauCeti.RingTheory.Flat.FaithfullyFlat.Algebra
-public import TauCeti.RingTheory.HahnSeries.Multiplication
+import TauCeti.RingTheory.Flat.FaithfullyFlat.Algebra
+import TauCeti.RingTheory.HahnSeries.Multiplication
 import TauCeti.Algebra.Ring.Invertible
 import TauCeti.RingTheory.PowerSeries.Dvd
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 
 /-!
 # Rank-one Schubert curves for the unitary group in three variables

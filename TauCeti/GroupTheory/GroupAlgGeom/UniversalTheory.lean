@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GroupAlgGeom.Discrimination
-public import TauCeti.GroupTheory.GroupAlgGeom.Linear
+import TauCeti.GroupTheory.GroupAlgGeom.Linear
 public import TauCeti.ModelTheory.Algebra.Group.Basic
-public import TauCeti.ModelTheory.Algebra.Group.ExistentialUniversal
+import TauCeti.ModelTheory.Algebra.Group.ExistentialUniversal
 import Mathlib.Data.Int.Cast.Lemmas
 import TauCeti.GroupTheory.FiniteAbelian.TorsionFree
 import TauCeti.GroupTheory.FreeGroup.Basis
 import TauCeti.GroupTheory.GroupAlgGeom.CoordGroup
+public import TauCeti.GroupTheory.GroupAlgGeom.EquationallyNoetherian
+import TauCeti.ModelTheory.LanguageMap
+import TauCeti.ModelTheory.Complexity
 
 /-!
 # Discrimination and universal sentences

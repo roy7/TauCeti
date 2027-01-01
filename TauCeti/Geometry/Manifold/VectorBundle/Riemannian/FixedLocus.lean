@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Cone
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Cone
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.SectionTopology
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.FixedLocus
+import TauCeti.Geometry.Manifold.VectorBundle.Section.CompletelyMetrizable
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Riemannian metrics with prescribed values on a set

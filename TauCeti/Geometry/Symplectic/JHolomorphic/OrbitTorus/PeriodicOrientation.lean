@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.Fredholm.DeterminantLine.Complex
 public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Antiperiodic
-public import TauCeti.Analysis.Sobolev.Circle.LinearODE.ComplexOrientation
+import TauCeti.Analysis.Sobolev.Circle.LinearODE.ComplexOrientation
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.PeriodicSobolev
+import TauCeti.Analysis.Fredholm.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The determinant signs of the orbit-torus operators periodic along the circle factor

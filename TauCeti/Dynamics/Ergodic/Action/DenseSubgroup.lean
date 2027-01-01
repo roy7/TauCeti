@@ -9,8 +9,8 @@ public import Mathlib.Dynamics.Ergodic.Action.Basic
 public import Mathlib.MeasureTheory.Measure.Haar.Unique
 public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 public import Mathlib.Topology.Algebra.Order.Archimedean
-public import TauCeti.MeasureTheory.Group.AEStabilizer
-public import TauCeti.MeasureTheory.Group.Measure
+import TauCeti.MeasureTheory.Group.AEStabilizer
+import TauCeti.MeasureTheory.Group.Measure
 
 /-!
 # Translation by a dense subgroup is ergodic

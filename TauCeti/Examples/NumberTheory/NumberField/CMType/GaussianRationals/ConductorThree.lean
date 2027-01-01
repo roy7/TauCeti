@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Examples.NumberTheory.NumberField.CMType.GaussianRationals.ReflexOrder
 public import TauCeti.NumberTheory.QuadraticOrder.ComplexEmbedding
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.OrderOfConductor
+import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.OrderOfConductor
 public import Mathlib.RingTheory.PicardGroup
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Quadratic
 import TauCeti.NumberTheory.EffectiveBounds.WorkedExamples
 import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.ClassNumber
 import TauCeti.NumberTheory.QuadraticOrder.PrimeIdeal
 import TauCeti.RingTheory.FractionalIdeal.Divisibility
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Basic
+import TauCeti.NumberTheory.QuadraticOrder.CyclicQuotient
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
 
 /-!
 # The Gaussian order of conductor three

@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
 public import Mathlib.RingTheory.AdicCompletion.Completeness
 public import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
 public import TauCeti.RingTheory.DividedPowers.FactorialDvdPowIdeal
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The category of `p`-complete, `p`-torsion-free algebras and reduction modulo divided powers

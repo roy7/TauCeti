@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Haar.Basic
-public import TauCeti.Probability.PointProcess.Poisson.Laplace
+import TauCeti.Probability.PointProcess.Poisson.Laplace
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.Analysis.Convex.Hull
+public import TauCeti.Probability.PointProcess.Poisson.Basic
+public import TauCeti.MeasureTheory.Measure.Decomposition.Atomic
 
 /-!
 # The convex hull of the points of a stationary Poisson process

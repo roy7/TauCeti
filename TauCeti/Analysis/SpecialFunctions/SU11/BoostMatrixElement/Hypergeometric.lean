@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.SU11.BoostMatrixElement.Basic
 import TauCeti.Analysis.SpecialFunctions.OrdinaryHypergeometric
+import TauCeti.RingTheory.Binomial
 
 /-!
 # The `tanh²` hypergeometric form of `𝔓^τ_{mn}(cosh t)` with a Pochhammer prefactor

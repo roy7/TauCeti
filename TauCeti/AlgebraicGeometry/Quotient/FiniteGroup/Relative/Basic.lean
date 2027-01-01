@@ -8,13 +8,16 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.RingTheory.Invariant.Basic
 public import TauCeti.AlgebraicGeometry.Quotient.Affine
-public import TauCeti.AlgebraicGeometry.RelativeSpec.Equalizer
+import TauCeti.AlgebraicGeometry.RelativeSpec.Equalizer
 import Mathlib.RingTheory.RingHom.Injective
 import TauCeti.AlgebraicGeometry.Morphisms.Epi
 import TauCeti.AlgebraicGeometry.Morphisms.Integral.TargetLocal
 import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.UniversalProperty
 import TauCeti.GroupTheory.GroupAction.Closure
 import TauCeti.RingTheory.Invariant.Localization
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Affine
+public import TauCeti.AlgebraicGeometry.RelativeSpec.SubalgebraPresheaf
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Relative invariant quotients by finite groups

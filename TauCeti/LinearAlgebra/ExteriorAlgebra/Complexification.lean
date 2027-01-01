@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.ExteriorAlgebra.HermitianMetric
-public import TauCeti.LinearAlgebra.ExteriorPower.Complexification
+import TauCeti.LinearAlgebra.ExteriorPower.Complexification
+public import TauCeti.LinearAlgebra.BilinearForm.Complexification
+import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+public import Mathlib.LinearAlgebra.ExteriorAlgebra.BaseChange
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 
 /-!
 # Complexification of exterior sesquilinear Gram forms

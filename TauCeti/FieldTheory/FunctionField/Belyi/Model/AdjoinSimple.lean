@@ -8,6 +8,10 @@ module
 public import TauCeti.FieldTheory.FunctionField.Belyi.Model.Basic
 public import TauCeti.FieldTheory.FunctionField.Belyi.BaseChange
 public import TauCeti.FieldTheory.FunctionField.ConstantExtension.RatFunc
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Constructing a Belyi model by adjoining a primitive element

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.Connection
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.Magnetic.ReducedSpace
+import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Coadjoint
+import TauCeti.Geometry.Manifold.GroupAction.Quotient.Form
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Magnetic cotangent reduction from a principal connection

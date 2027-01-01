@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Product.DiracEnergy
-public import TauCeti.Analysis.PDE.SeibergWitten.Product.Torsor
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.Pairing
+import TauCeti.Analysis.PDE.SeibergWitten.Product.DiracEnergy
+import TauCeti.Analysis.PDE.SeibergWitten.Product.Torsor
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.Pairing
 import TauCeti.Geometry.Manifold.VectorField.AddCircle
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.AddCircleProd
+public import TauCeti.Topology.VectorBundle.SpinStructure.FirstChernClass
+public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Unperturbed Seiberg–Witten solutions on `(ℝ / pℤ) × Y` under a spinor curvature identity

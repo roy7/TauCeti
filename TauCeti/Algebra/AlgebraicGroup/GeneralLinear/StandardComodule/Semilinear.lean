@@ -7,9 +7,9 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Semilinear.Basic
-public import TauCeti.RingTheory.Isocrystal.DecentBasis
+import TauCeti.RingTheory.Isocrystal.DecentBasis
 public import TauCeti.RingTheory.Isocrystal.DecentBasis.BlockSlopes
-public import TauCeti.LinearAlgebra.Matrix.SemilinearMap
+import TauCeti.LinearAlgebra.Matrix.SemilinearMap
 import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
 
 /-!

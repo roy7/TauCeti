@@ -15,6 +15,7 @@ import TauCeti.Analysis.InnerProductSpace.QuadraticForm.OpNorm
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Analysis.Matrix.EuclideanLin.Transpose
 import TauCeti.InformationTheory.Hamming
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # The restricted isometry property

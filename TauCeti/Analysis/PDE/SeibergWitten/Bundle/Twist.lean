@@ -10,6 +10,9 @@ public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Spinor
 import Mathlib.LinearAlgebra.TensorProduct.Prod
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.NegativeHalfSpinor
 import TauCeti.Topology.FiberBundle.Prod
+import TauCeti.Topology.VectorBundle.Hom
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The twisted canonical `Spinᶜ` structure `s_ω ⊗ E`

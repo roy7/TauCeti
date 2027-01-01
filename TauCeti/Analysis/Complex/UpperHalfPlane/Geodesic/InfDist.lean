@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.ImaginaryAxisProjection
+import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.ImaginaryAxisProjection
 import Mathlib.Algebra.Order.Positive.Field
 import TauCeti.Analysis.Complex.NormSq
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
+import TauCeti.Topology.MetricSpace.HausdorffDistance
 
 /-!
 # Distance to a semicircular geodesic

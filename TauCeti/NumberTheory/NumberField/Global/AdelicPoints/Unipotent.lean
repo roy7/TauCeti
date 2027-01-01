@@ -18,6 +18,9 @@ import TauCeti.Algebra.AlgebraicGroup.Unipotent.GeometricPoints
 import TauCeti.NumberTheory.NumberField.Global.Adeles.CompactQuotient
 import TauCeti.Topology.Algebra.GroupAction.Quotient
 import TauCeti.Topology.Algebra.PointTopology.HopfIdeal
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Topology.Algebra.PointTopology.Group
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Compactness of the adelic quotient of a unipotent group

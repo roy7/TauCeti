@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.MinimalPolynomial
+import TauCeti.RingTheory.Affinoid.MinimalPolynomial
 import Mathlib.RingTheory.Polynomial.RationalRoot
 import TauCeti.RingTheory.Affinoid.Integral.Basic
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniqueFactorization
+public import TauCeti.RingTheory.Affinoid.SupSeminorm
+import TauCeti.FieldTheory.Minpoly.TorsionFree
 
 /-!
 # Minimal equations with zero divisors and nilpotents

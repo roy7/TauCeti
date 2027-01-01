@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.LaurentSeries.CoordinateAlgebra.CompletedLauren
 public import TauCeti.RingTheory.LaurentSeries.CoordinateAlgebra.Regular
 import Mathlib.Order.Filter.AtTopBot.Group
 import TauCeti.RingTheory.LaurentSeries.Basic
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Modes of differential polynomials

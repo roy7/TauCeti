@@ -13,6 +13,8 @@ import TauCeti.Geometry.Manifold.DeRham.DegreeZero
 import TauCeti.Geometry.Manifold.DeRham.SimplyConnected
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.UniversalCover
 import TauCeti.RepresentationTheory.Affine
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 
 /-!
 # The framed deformation space of a flat connection as a space of group cocycles

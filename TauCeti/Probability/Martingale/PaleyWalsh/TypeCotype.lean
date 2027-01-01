@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.PaleyWalsh.FiniteFiltration
+import TauCeti.Probability.Martingale.PaleyWalsh.FiniteFiltration
 public import TauCeti.Probability.Martingale.TypeCotype
+public import TauCeti.Probability.Martingale.PaleyWalsh.Basic
 
 /-!
 # Jump norms of finite Paley–Walsh paths

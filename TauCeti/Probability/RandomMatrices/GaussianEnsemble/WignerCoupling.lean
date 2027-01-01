@@ -14,6 +14,7 @@ import TauCeti.Probability.Distributions.Gaussian.Symmetry
 import TauCeti.Probability.Independence.DisjointBlocks
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Probability.ProductMeasure
+import TauCeti.Analysis.Complex.NormSq
 
 /-!
 # The Gaussian ensembles as corners of one Wigner matrix

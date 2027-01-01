@@ -5,10 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.CategoricalEquivalence
+import TauCeti.AlgebraicTopology.Quasicategory.CategoricalEquivalence
 public import TauCeti.AlgebraicTopology.Quasicategory.Limit.Leg
-public import TauCeti.AlgebraicTopology.Quasicategory.ZeroVertex
-public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Pushout
+import TauCeti.AlgebraicTopology.Quasicategory.ZeroVertex
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.Pushout
+public import TauCeti.AlgebraicTopology.Quasicategory.InitialVertex
+import TauCeti.AlgebraicTopology.Quasicategory.Slice
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Cones over two points and cocones under two points

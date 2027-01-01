@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.SquareFunction.Basic
+import TauCeti.Probability.Martingale.SquareFunction.Basic
 import TauCeti.Probability.Martingale.OnCover.OperatorField
 import TauCeti.Probability.Martingale.Subordination.L2
 import TauCeti.Probability.Martingale.Transform.Maximal.Extrapolation
+public import TauCeti.Probability.Martingale.TypeCotype
+import TauCeti.Probability.Martingale.Transform.Maximal.Lp
 
 /-!
 # The Davis inequality for Hilbert-valued martingales

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Smooth.Coinduction
-public import TauCeti.CategoryTheory.ObjectProperty.FiniteLimits
+import TauCeti.Algebra.Category.ModuleCat.Smooth.Coinduction
+import TauCeti.CategoryTheory.ObjectProperty.FiniteLimits
 
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
 import Mathlib.Algebra.Module.Torsion.Basic
 import TauCeti.Algebra.Category.ModuleCat.Colimits
 import TauCeti.Algebra.Category.ModuleCat.Quotient
+public import TauCeti.Algebra.Category.ModuleCat.Smooth.Coreflection
 
 /-!
 # Hereditary pretorsion classes of modules

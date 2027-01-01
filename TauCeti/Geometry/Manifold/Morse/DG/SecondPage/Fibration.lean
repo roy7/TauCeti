@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.FiberHomology
 public import TauCeti.Geometry.Manifold.Morse.DG.SecondPage
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The second page of the DG Morse complex with coefficients in the chains on a fibre

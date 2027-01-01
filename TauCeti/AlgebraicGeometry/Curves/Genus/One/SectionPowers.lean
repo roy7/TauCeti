@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Genus.One.PositiveDegree
+import TauCeti.AlgebraicGeometry.Curves.Genus.One.PositiveDegree
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Section.LineBundle
 import TauCeti.AlgebraicGeometry.Geometrically.Connected
+public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
+public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Linear systems of positive multiples of a section of a genus-one family

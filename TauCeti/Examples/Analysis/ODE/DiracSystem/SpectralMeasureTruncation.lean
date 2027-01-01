@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.SpectralMeasure.Truncation
+import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.SpectralMeasure.Truncation
+import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.SpectralMeasure.CircleMeasure
+public import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.SpectralMeasure
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.CircleMeasure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Checks for the circle measures of the spectral measures: the free case

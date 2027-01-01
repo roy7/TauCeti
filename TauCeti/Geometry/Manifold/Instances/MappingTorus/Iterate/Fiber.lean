@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Iterate.Basic
 import Mathlib.Data.Int.ModEq
 import Mathlib.Data.Set.Card
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Fibers of the integer-iterate map

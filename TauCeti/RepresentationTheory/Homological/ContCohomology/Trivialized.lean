@@ -11,6 +11,9 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 import Mathlib.Algebra.Group.Subgroup.Finite
 import Mathlib.GroupTheory.Index
 import TauCeti.GroupTheory.Index.Exact
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cocycles with specified trivialisations on a group action

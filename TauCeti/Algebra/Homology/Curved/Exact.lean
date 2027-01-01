@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Curved.Biproduct
-public import TauCeti.Algebra.Homology.Curved.Limits
+import TauCeti.Algebra.Homology.Curved.Limits
 public import TauCeti.CategoryTheory.Exact.Functor
 import TauCeti.CategoryTheory.Limits.Preserves.Shapes.Kernels
 

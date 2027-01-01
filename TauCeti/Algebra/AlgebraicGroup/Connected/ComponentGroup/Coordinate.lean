@@ -8,13 +8,16 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Group
 public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
-public import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.Algebra.Coalgebra.Convolution
 public import TauCeti.RingTheory.Idempotents.Connected.Components
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Coinvariants
 import Mathlib.Algebra.BigOperators.Pi
 import TauCeti.RingTheory.Idempotents.Combination
 import TauCeti.RingTheory.Idempotents.LinearIndependent
 import TauCeti.AlgebraicGeometry.AugmentationPoint.ConnectedComponent
+public import TauCeti.Algebra.AlgebraicGroup.FiniteType.ConnectedComponents
+import TauCeti.RingTheory.FiniteType.PointSeparation
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The coordinate map to the component group

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Integral.TruncatedMoment
-public import TauCeti.Probability.InfinitelyDivisible.ScaledRoot
+import TauCeti.Probability.InfinitelyDivisible.ScaledRoot
 import TauCeti.MeasureTheory.Function.LpSeminorm.Truncation
+public import TauCeti.Probability.InfinitelyDivisible.Convergence
+public import TauCeti.Probability.InfinitelyDivisible.Poisson
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 
 /-!
 # Truncated moments of rows of independent identically distributed variables

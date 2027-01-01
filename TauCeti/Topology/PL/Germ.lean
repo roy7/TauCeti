@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Module.Homogeneous
+import TauCeti.Topology.Algebra.Module.Homogeneous
 public import TauCeti.Topology.PL.Map
 
 /-!

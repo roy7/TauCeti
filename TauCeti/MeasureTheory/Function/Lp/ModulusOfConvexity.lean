@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.Uniform.Modulus
-public import TauCeti.MeasureTheory.Function.Lp.UniformConvex
+import TauCeti.MeasureTheory.Function.Lp.UniformConvex
+public import Mathlib.Analysis.InnerProductSpace.OfNorm
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 
 /-!
 # A quantitative modulus of convexity for `Lᵖ`

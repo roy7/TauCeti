@@ -7,6 +7,33 @@ module
 
 public import TauCeti.FieldTheory.MilnorK.FiniteField
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Monomial.Kernel
+public import Mathlib.Data.Nat.Notation
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Permutation
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Diagonal
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.StarProduct
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.UniversalCentralExtension
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Centrality
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.GroupTheory.Coxeter.Matrix
+import TauCeti.Algebra.Group.Action.End
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable.BlockSum
+import TauCeti.Algebra.Colimit.CommonStage
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
+import TauCeti.Algebra.Star.PartialIsometry
+import TauCeti.GroupTheory.Perm.Inversion
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.Data.Matrix.Basis
+import TauCeti.Algebra.Group.Hom.Lift
+import TauCeti.Algebra.Group.Prod
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.Data.Int.Cast.Basic
+import TauCeti.Algebra.Exact.Basic
 
 /-!
 # Steinberg's theorem on the monomial kernel: examples

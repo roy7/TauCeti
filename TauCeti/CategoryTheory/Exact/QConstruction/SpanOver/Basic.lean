@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.QConstruction.Factorization
+import TauCeti.CategoryTheory.Exact.QConstruction.Factorization
+public import TauCeti.CategoryTheory.Exact.QConstruction
+import TauCeti.CategoryTheory.Exact.Bicartesian
+public import Mathlib.Order.CompletePartialOrder
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Morphisms to a fixed object and Q-morphisms over it

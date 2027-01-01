@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Gauge.FormalAdjoint
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.CoulombSlice
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Gauge.FormalAdjoint
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.CoulombSlice
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
 import TauCeti.Analysis.Normed.Operator.RelativeBound
 import TauCeti.Geometry.Lie.Tangent.Bracket
 import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.WeakWhitney
@@ -17,6 +17,12 @@ import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Compactness
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Logarithm
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Gauge.Slice.Estimate
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Poincare
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Exterior
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Action
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import TauCeti.Topology.FiberBundle.Proper
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Coulomb slice meets gauge orbits in orbits of the stabilizer

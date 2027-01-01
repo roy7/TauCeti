@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Category.Ring.Basic
 public import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
 public import TauCeti.RingTheory.Prismatic.Hom
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The category of prisms

@@ -5,12 +5,13 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Data.Set.Restrict
+import TauCeti.Data.Set.Restrict
 public import TauCeti.Dynamics.Ergodic.Factor
 public import TauCeti.MeasureTheory.MeasurableSpace.Embedding
 public import TauCeti.MeasureTheory.Measure.Mod0MeasureIso
-public import TauCeti.MeasureTheory.Measure.Subtype
+import TauCeti.MeasureTheory.Measure.Subtype
 public import Mathlib.MeasureTheory.Measure.Count
+public import TauCeti.MeasureTheory.Measure.QuasiMeasurePreserving
 
 /-!
 # Isomorphism of measure-preserving systems mod 0

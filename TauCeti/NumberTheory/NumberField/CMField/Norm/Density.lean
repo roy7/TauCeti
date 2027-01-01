@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.NumberField.Global.Adeles.StandardFiniteAdele
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.MeasurableSpace.Embedding
 import TauCeti.NumberTheory.NumberField.Countable
+import TauCeti.Topology.Algebra.Star.SelfAdjoint
+import TauCeti.RingTheory.DedekindDomain.Countable
 
 /-!
 # The density of a function on the finite adeles at a norm

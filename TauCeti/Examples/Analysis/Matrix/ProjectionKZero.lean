@@ -8,6 +8,12 @@ module
 public import TauCeti.Analysis.Matrix.ProjectionKZero.Basic
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.UnitalComparison
 public import Mathlib.Analysis.Complex.Basic
+import TauCeti.Analysis.Matrix.MurrayVonNeumann
+import TauCeti.RingTheory.GrothendieckRing
+import TauCeti.Algebra.Star.PartialIsometry
+import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
+import TauCeti.Data.Matrix.Composition
+import TauCeti.LinearAlgebra.Matrix.Trace.Basic
 
 /-!
 # Checks for the projection monoid and `K₀` of `ℂ`

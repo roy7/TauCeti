@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.InvariantAction
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.GrpObj
-public import TauCeti.CategoryTheory.Sites.Over.Basic
+import TauCeti.CategoryTheory.Sites.Over.Basic
 
 /-!
 # Torsors over the target of an invariant morphism

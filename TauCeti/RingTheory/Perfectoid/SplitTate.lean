@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.FiniteEtaleSplit.Root
+import TauCeti.RingTheory.Huber.FiniteEtaleSplit.Root
 public import TauCeti.RingTheory.Perfectoid.Basic
 import TauCeti.RingTheory.Huber.FiniteEtaleSplit.Uniformizer
+public import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Frobenius over rings without nonsplit finite étale covers

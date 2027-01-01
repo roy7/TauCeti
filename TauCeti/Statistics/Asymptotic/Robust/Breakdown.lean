@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Basic
-public import TauCeti.InformationTheory.Hamming
+import TauCeti.InformationTheory.Hamming
 public import TauCeti.Statistics.Samples.EmpiricalCdf
+public import Mathlib.InformationTheory.Hamming
 
 /-!
 # Breakdown points

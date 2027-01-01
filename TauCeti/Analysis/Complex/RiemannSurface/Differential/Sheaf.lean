@@ -12,6 +12,7 @@ public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.IdentityTheorem
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Topology.ContinuousOn.PuncturedNhds
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The sheaf `Ω_D` of meromorphic `1`-forms bounded by a divisor

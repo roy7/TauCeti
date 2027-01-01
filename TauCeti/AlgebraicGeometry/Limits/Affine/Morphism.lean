@@ -6,7 +6,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.AlgebraicGeometry.AffineTransitionLimit
-public import TauCeti.AlgebraicGeometry.Morphisms.Affine.BaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.Affine.BaseChange
 public import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-!

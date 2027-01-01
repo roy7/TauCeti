@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Projection
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Extension
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Prod
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Extension
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Prod
+import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Basic
+public import TauCeti.Topology.FiberBundle.Principal.Prod
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
 
 /-!
 # The determinant circle bundle of a `Spinᶜ` lift and its map to `P ×_B Q`

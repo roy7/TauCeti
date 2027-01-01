@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Connection
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Connection
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Existence
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Existence of smooth real Cauchy–Riemann operators

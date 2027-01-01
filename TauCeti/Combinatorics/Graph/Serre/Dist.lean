@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.Tree
-public import TauCeti.Combinatorics.Quiver.Prefunctor
-public import TauCeti.Combinatorics.Quiver.Symmetric
+import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.Combinatorics.Quiver.Symmetric
 public import Mathlib.Combinatorics.Quiver.Path.Vertices
 public import Mathlib.Order.Lattice.Nat
+import TauCeti.Combinatorics.Graph.Serre.Reduction
 
 /-!
 # The path distance of a Serre graph

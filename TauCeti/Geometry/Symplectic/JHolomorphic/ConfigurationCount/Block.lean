@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.PointConfigurationCount.Block
+import TauCeti.Geometry.Symplectic.JHolomorphic.PointConfigurationCount.Block
+public import TauCeti.Geometry.Symplectic.JHolomorphic.ConfigurationCount
 
 /-!
 # The weighted configuration count over mutually compatible blocks of candidates

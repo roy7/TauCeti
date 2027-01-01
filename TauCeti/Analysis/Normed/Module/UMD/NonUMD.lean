@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Duality
-public import TauCeti.Analysis.Normed.Module.UMD.ScalarField
-public import TauCeti.Analysis.Normed.Module.UMD.FiniteRepresentability
+import TauCeti.Analysis.Normed.Module.UMD.Duality
+import TauCeti.Analysis.Normed.Module.UMD.ScalarField
+import TauCeti.Analysis.Normed.Module.UMD.FiniteRepresentability
 public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 public import Mathlib.Analysis.Normed.Lp.lpSpace
 import TauCeti.MeasureTheory.Function.LpSeminorm.Const
@@ -19,6 +19,10 @@ import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Dual
 import Mathlib.Data.Nat.Log
 import TauCeti.Analysis.RCLike.Pi
 import Mathlib.Analysis.Normed.Lp.LpEquiv
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+import TauCeti.Probability.Martingale.PaleyWalsh.Cube
+public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Basic
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Finite ℓ∞ and ℓ¹ blocks obstruct unconditional martingale differences

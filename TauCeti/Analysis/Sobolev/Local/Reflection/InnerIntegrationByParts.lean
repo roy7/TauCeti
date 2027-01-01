@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TestFunction.Inner
-public import TauCeti.Analysis.Sobolev.Local.Reflection.Odd
+import TauCeti.Analysis.Distribution.TestFunction.Inner
+import TauCeti.Analysis.Sobolev.Local.Reflection.Odd
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
-import TauCeti.Analysis.Complex.ReImTopology
+public import TauCeti.Analysis.Complex.ReImTopology
 import TauCeti.Analysis.Sobolev.Leibniz
 import TauCeti.MeasureTheory.Function.MemLpLoc.Inner
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+public import TauCeti.MeasureTheory.Function.MemLpLoc
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Integration by parts up to the real axis against compactly supported weights

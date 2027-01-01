@@ -14,6 +14,8 @@ import TauCeti.Analysis.Sobolev.BesselPotential.Algebra
 import TauCeti.Analysis.Sobolev.BesselPotential.Besov
 import TauCeti.Analysis.Sobolev.BesselPotential.FractionalMultiplication
 import TauCeti.Analysis.Sobolev.BesselPotential.MatrixMultiplier
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Products of locally `H^{s,p}` functions

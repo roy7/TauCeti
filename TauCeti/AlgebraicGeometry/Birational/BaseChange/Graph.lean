@@ -7,9 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.Birational.BaseChange.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.GraphClosure
-public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.FlatBaseChange
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.FlatBaseChange
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
 public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 
 /-!
 # Dominance and graph of the base change of a rational map

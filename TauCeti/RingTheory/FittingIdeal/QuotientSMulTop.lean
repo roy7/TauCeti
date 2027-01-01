@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.QuotSMulTop
-public import TauCeti.RingTheory.FittingIdeal.BaseChange
-public import TauCeti.RingTheory.FittingIdeal.Span
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+import TauCeti.RingTheory.FittingIdeal.Span
 
 import TauCeti.RingTheory.FittingIdeal.Determinant
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import Mathlib.RingTheory.TensorProduct.Finite
 
 /-!
 # Fitting ideals of a quotient by an ideal

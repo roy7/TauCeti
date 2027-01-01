@@ -9,6 +9,7 @@ public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Full
 public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.Discrete
 import TauCeti.MeasureTheory.Integral.Bochner.SumMeasure
 import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Universal
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Full crossed products by discrete groups

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Products.Basic
 public import TauCeti.CategoryTheory.DoubleCategory.Functor
-public import TauCeti.CategoryTheory.DoubleCategory.Transpose
+import TauCeti.CategoryTheory.DoubleCategory.Transpose
 
 /-!
 # Globular cells of a strict double category

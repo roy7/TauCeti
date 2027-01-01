@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.Inclusion
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.PlaneField
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.PlaneField
 public import TauCeti.Geometry.Manifold.VectorField.AddCircle
-public import TauCeti.Geometry.Manifold.VectorField.MappingTorus
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.SymplecticOrientation
+import TauCeti.Geometry.Manifold.VectorField.MappingTorus
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.SymplecticOrientation
 import TauCeti.Geometry.Symplectic.Plane
+public import TauCeti.Topology.VectorBundle.SpinStructure.PlaneField.Stabilization
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Orientation
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.AlmostComplex
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Metric
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The canonical `Spinᶜ` structure of a symplectic suspension

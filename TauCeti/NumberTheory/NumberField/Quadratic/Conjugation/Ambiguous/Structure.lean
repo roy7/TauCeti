@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Norm.Basic
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Norm.Basic
 public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 public import TauCeti.NumberTheory.NumberField.TotallyPositive
 import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Ambiguous.Basic
@@ -13,6 +13,8 @@ import TauCeti.NumberTheory.NumberField.Quadratic.Inert
 import TauCeti.NumberTheory.NumberField.Quadratic.TotalRamification
 import Mathlib.RingTheory.Ideal.Int
 import TauCeti.RingTheory.Ideal.Maps
+public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Basic
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
 
 /-!
 # The structure of an ambiguous ideal of a quadratic field

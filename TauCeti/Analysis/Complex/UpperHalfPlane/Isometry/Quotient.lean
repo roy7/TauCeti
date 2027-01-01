@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Isometry
-public import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction.Discrete
+import TauCeti.Analysis.Complex.UpperHalfPlane.Isometry
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction.Discrete
 public import TauCeti.Topology.MetricSpace.IsometricSMul
 public import TauCeti.Topology.MetricSpace.Orbit.Quotient
 import Mathlib.Analysis.Complex.UpperHalfPlane.FixedPoints
@@ -15,6 +15,9 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic
 import TauCeti.Analysis.Convex.Lipschitz
 import TauCeti.Topology.Algebra.ConstMulAction.TorsionFree
 import TauCeti.Topology.Covering.Quotient.Lift
+public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.ProjGenLinGroup
+public import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # Lifting isometries of hyperbolic quotients

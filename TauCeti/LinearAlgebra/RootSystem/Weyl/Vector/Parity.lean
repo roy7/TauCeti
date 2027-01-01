@@ -12,6 +12,7 @@ import Mathlib.Data.ZMod.Basic
 import TauCeti.LinearAlgebra.RootSystem.Flip
 import TauCeti.LinearAlgebra.RootSystem.Indivisible
 import TauCeti.LinearAlgebra.RootSystem.Weyl.BasedAut
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The parity of a coweight

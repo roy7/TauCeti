@@ -9,7 +9,7 @@ public import TauCeti.GroupTheory.GroupExtension.Quotient.Basic
 public import TauCeti.GroupTheory.Complement.Local
 public import TauCeti.Algebra.GroupAction.TypeTags
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
-public import TauCeti.GroupTheory.GroupAction.ConjAct
+import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.GroupTheory.SemidirectProduct
 
 /-!

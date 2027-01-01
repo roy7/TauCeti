@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Completion
 public import Mathlib.Analysis.Normed.Module.HahnBanach
-public import TauCeti.MeasureTheory.Measure.AEMeasurable
-public import TauCeti.MeasureTheory.Measure.CharacteristicFunction.CramerWold
-public import TauCeti.Probability.IdentDistrib.Embedding
+import TauCeti.MeasureTheory.Measure.AEMeasurable
+import TauCeti.MeasureTheory.Measure.CharacteristicFunction.CramerWold
+import TauCeti.Probability.IdentDistrib.Embedding
 import TauCeti.Probability.IdentDistrib.Basic
+public import Mathlib.Probability.IdentDistrib
 
 /-!
 # Identifying strongly measurable laws by scalar projections

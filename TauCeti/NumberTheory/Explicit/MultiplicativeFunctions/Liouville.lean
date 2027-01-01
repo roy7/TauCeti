@@ -16,6 +16,7 @@ import Mathlib.NumberTheory.ZetaValues
 import TauCeti.Analysis.PSeries
 import TauCeti.NumberTheory.AbelSummation
 import TauCeti.NumberTheory.ArithmeticFunction.Liouville
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The summatory function of the Liouville function

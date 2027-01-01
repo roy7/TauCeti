@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Endpoints
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.Endpoints
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Flag
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Head
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Head
 import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Kernel
 import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.ProjectiveFlag
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Support
+import TauCeti.CategoryTheory.Abelian.SerreClass.Orthogonal
+public import TauCeti.Algebra.Module.ProjectiveCover.LabelledCovers
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Recovering standards from standard flags

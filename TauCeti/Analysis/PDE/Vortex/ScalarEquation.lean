@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.Deformation
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.LocalExtr
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.LocalExtr
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions
+import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 
 /-!
 # The scalar equation of a plane vortex

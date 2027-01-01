@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.PointSubgroupClosure
+import TauCeti.AlgebraicGeometry.AbelianVariety.PointSubgroupClosure
 public import TauCeti.AlgebraicGeometry.GroupScheme.Translation.Stabilizer
 import TauCeti.AlgebraicGeometry.RationalPoint.Image
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Basic
 
 /-!
 # Finite translation stabilizers on abelian varieties

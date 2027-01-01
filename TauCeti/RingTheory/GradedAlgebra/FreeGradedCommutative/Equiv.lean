@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.GradedAlgebra.FreeGradedCommutative
 public import Mathlib.RingTheory.GradedAlgebra.AlgHom
-public import TauCeti.RingTheory.GradedAlgebra.Generators
+import TauCeti.RingTheory.GradedAlgebra.Generators
 import TauCeti.Algebra.GradedFunLike
 
 /-!

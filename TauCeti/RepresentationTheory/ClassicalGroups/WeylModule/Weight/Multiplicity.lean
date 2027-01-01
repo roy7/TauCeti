@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Character
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.Basic
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Character
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Character
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Character
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational
+public import TauCeti.Combinatorics.Young.Kostka
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Weight multiplicities and highest-weight lines of Weyl modules

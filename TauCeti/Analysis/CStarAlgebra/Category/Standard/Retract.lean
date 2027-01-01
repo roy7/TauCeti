@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Category.Standard
+import TauCeti.Analysis.CStarAlgebra.Category.Standard
+public import TauCeti.CategoryTheory.Dagger.Standard
+public import TauCeti.Analysis.CStarAlgebra.Category.Basic
 
 /-!
 # Subobjects and standard solutions in C*-tensor categories

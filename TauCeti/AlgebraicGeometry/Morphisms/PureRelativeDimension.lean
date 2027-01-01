@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
 public import TauCeti.Topology.PureDimension
 import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.AlgebraicGeometry.Scheme.PureDimensional
+import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 
 /-!
 # Morphisms of pure relative dimension

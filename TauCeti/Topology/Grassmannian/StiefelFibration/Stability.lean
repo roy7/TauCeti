@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.OrthogonalGroup
-public import TauCeti.Topology.Grassmannian.StiefelFibration.Basic
-public import TauCeti.Topology.Grassmannian.StiefelFibration.ForgetLast
+import TauCeti.Topology.Algebra.OrthogonalGroup
+import TauCeti.Topology.Grassmannian.StiefelFibration.Basic
+import TauCeti.Topology.Grassmannian.StiefelFibration.ForgetLast
+public import TauCeti.Topology.Grassmannian.FrameQuotient
+import TauCeti.Topology.Homotopy.SerreFibration.Connected
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The stable range of the special orthogonal groups

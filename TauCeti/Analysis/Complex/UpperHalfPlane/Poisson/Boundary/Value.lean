@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Function
 public import TauCeti.Analysis.PDE.PoissonIntegral.HalfSpace
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Boundary values of the Poisson integral at points of continuity

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.ConfigurationCount.Rigid
+import TauCeti.Geometry.Symplectic.JHolomorphic.ConfigurationCount.Rigid
 public import TauCeti.Geometry.Symplectic.JHolomorphic.PointConfigurationCount
 
 /-!

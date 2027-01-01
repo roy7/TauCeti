@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.ChangeBand.Stackification
-public import TauCeti.CategoryTheory.Sites.Descent.Gerbe.Equivalence
+import TauCeti.CategoryTheory.Sites.Descent.Gerbe.Equivalence
 public import TauCeti.CategoryTheory.Sites.Over.Iterated
+public import TauCeti.CategoryTheory.Sites.Descent.ChangeBand.Lift
+import TauCeti.CategoryTheory.Sites.Descent.Gerbe.HomSheaf
+import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.BandEquivalence
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
 
 /-!
 # Functoriality of the change of band

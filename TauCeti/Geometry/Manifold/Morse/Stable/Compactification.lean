@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Stable.SequentialCompactness
-public import TauCeti.Geometry.Manifold.Morse.Stable.Trajectory.Space
+import TauCeti.Geometry.Manifold.Morse.Stable.SequentialCompactness
+import TauCeti.Geometry.Manifold.Morse.Stable.Trajectory.Space
 import Mathlib.Geometry.Manifold.Metrizable
 import TauCeti.Data.Fin.Basic
 import TauCeti.Data.Fin.StrictAnti
 import TauCeti.Order.Interval.Set.Basic
+import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
+public import TauCeti.Geometry.Manifold.Morse.Stable.Transversality
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+public import TauCeti.Dynamics.Flow.ConnectingOrbit
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Compactified spaces of trajectories, recorded on countably many levels

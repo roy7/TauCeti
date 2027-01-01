@@ -8,7 +8,8 @@ module
 public import Mathlib.RingTheory.MvPolynomial.IrreducibleQuadratic
 public import Mathlib.RingTheory.Polynomial.UniqueFactorization
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Universal
-public import TauCeti.RingTheory.Ideal.Height
+import TauCeti.RingTheory.Ideal.Height
+public import Mathlib.RingTheory.Ideal.Height
 
 /-!
 # The cuspidal locus of the universal Weierstrass equation

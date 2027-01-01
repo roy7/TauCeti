@@ -10,6 +10,7 @@ import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Intertwining
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cpow.Basic
 import TauCeti.Analysis.InnerProductSpace.BorelCalculus.Basic
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Inverse
 
 /-!
 # Complex powers of a self-adjoint operator with compact resolvent

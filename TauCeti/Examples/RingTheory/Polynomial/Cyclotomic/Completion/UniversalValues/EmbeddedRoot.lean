@@ -11,6 +11,16 @@ public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.UniversalValue
 import Mathlib.Algebra.Polynomial.SpecificDegree
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Minpoly
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Jet
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Topology
+import TauCeti.Algebra.Polynomial.HasseDeriv
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
+import TauCeti.Algebra.Polynomial.Roots
+import TauCeti.Algebra.Order.Floor.Semifield
+import TauCeti.Algebra.Polynomial.Taylor
+import TauCeti.Algebra.Ring.Semireal
 
 /-!
 # The universal residue and the embedded ring `R[ζ]`: reference values

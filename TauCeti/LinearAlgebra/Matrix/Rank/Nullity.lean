@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Rank
-public import TauCeti.LinearAlgebra.Matrix.Block.Kernel
+import TauCeti.LinearAlgebra.Matrix.Block.Kernel
 import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Genus.One.Basic
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.DoubleFork
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Genus.One.Basic
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.DoubleFork
 import TauCeti.Algebra.Group.AffineSequence
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Linarith
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Fork
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Minimal
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Affine D numerical types

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Algebraic
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.RealParity
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.RealParity
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Dirichlet
 import Mathlib.NumberTheory.LegendreSymbol.ZModChar
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat

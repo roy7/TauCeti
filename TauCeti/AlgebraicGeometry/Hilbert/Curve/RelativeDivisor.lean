@@ -5,7 +5,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Hilbert.Curve.Basic
+import TauCeti.AlgebraicGeometry.Hilbert.Curve.Basic
 public import TauCeti.AlgebraicGeometry.Hilbert.RelativeDivisor
 
 /-!

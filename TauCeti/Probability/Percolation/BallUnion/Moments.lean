@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Percolation.BallUnion.Renormalisation.AnnulusCrossing
+import TauCeti.Probability.Percolation.BallUnion.Renormalisation.AnnulusCrossing
 import Mathlib.MeasureTheory.Measure.WithDensity
 import TauCeti.Analysis.SpecificLimits.ENNReal
 import TauCeti.Data.ENNReal.Mul
 import TauCeti.MeasureTheory.Integral.LayerCake
 import TauCeti.Probability.PointProcess.Poisson.Tail
+public import TauCeti.Probability.Percolation.BallUnion.Renormalisation.Inequality
+public import TauCeti.Probability.Percolation.BallUnion.BooleanLaw
 
 /-!
 # Finite moments of the subcritical cluster in the Poisson Boolean model

@@ -10,7 +10,7 @@ public import TauCeti.Topology.PL.Map
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Unit-cell excavation schedules, linear branches, and piecewise-affineness

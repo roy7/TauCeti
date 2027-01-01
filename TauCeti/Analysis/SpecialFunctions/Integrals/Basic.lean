@@ -27,6 +27,7 @@ import TauCeti.Analysis.SpecialFunctions.Trigonometric.LevelSet
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.MeasureTheory.Integral.OddSymmetric
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elementary interval integrals

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Normed.Lp.ProdLp
 public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
 public import TauCeti.Order.DecreasingMerge
+import TauCeti.LinearAlgebra.Dimension.Submodule
 
 /-!
 # Approximation numbers of orthogonal block sums

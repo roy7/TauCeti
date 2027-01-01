@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.FiberedCategory.BasedCategory
 public import TauCeti.CategoryTheory.FiberedCategory.Cleavage
 public import TauCeti.CategoryTheory.FiberedCategory.Fibered.InGroupoids
+public import TauCeti.CategoryTheory.FiberedCategory.Fiber
 
 /-!
 # Cartesian functors and their action on fibres

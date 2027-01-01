@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ModelCategory.BrownLemma
-public import TauCeti.CategoryTheory.Localization.DerivabilityStructure.Derives
+import TauCeti.AlgebraicTopology.ModelCategory.BrownLemma
+import TauCeti.CategoryTheory.Localization.DerivabilityStructure.Derives
 import Mathlib.AlgebraicTopology.ModelCategory.DerivabilityStructureCofibrant
 import Mathlib.AlgebraicTopology.ModelCategory.DerivabilityStructureFibrant
 import Mathlib.CategoryTheory.Localization.DerivabilityStructure.Product
+public import Mathlib.AlgebraicTopology.ModelCategory.CofibrantObjectHomotopy
+public import Mathlib.CategoryTheory.Functor.Derived.LeftDerivedTwo
+public import Mathlib.AlgebraicTopology.ModelCategory.FibrantObjectHomotopy
+public import Mathlib.CategoryTheory.Localization.DerivabilityStructure.Derives
 
 /-!
 # Derived functors on model categories

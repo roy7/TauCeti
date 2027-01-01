@@ -9,6 +9,8 @@ public import TauCeti.GroupTheory.Complement.Gaschutz
 public import TauCeti.GroupTheory.Perm.FinThree.Complement
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 import TauCeti.GroupTheory.Perm.AlternatingCharacter
+import TauCeti.GroupTheory.Transfer.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Crossed transfer and change-of-transversal normalization in `S₃`

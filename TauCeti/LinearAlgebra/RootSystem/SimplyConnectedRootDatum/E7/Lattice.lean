@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E7.Basic
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E8.Lattice
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Completeness of the E₇ coroot enumeration

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Filtered.Final
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
 
 /-!
 # The refinement index of compact open subgroups

@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Projective.Model
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Resolution.ProdTotal
+import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Projective.Model
+import TauCeti.Algebra.Homology.Curved.Module.Right.Resolution.ProdTotal
+public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Projective.Basic
+import TauCeti.CategoryTheory.Triangulated.Orthogonal.Localization
+import TauCeti.Algebra.Homology.Curved.Module.Right.Cone.Triangulated
+public import TauCeti.Algebra.Category.GradedModuleCat.Products
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The graded-projective model of the contraderived category

@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Algebra.MatrixExponential
 public import TauCeti.LinearAlgebra.Matrix.Exponential.Truncated
 import TauCeti.Analysis.Normed.Algebra.NilpotentExponential
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Truncated exponentials of nilpotent matrices

@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
 public import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Bivector.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.HalfSpinor
+import TauCeti.LinearAlgebra.CliffordAlgebra.Bivector.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.HalfSpinor
 import TauCeti.LinearAlgebra.CliffordAlgebra.Bivector.OrthonormalBasis
 import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.TorusCharacter
 import TauCeti.LinearAlgebra.Eigenspace.Involution
-import TauCeti.LinearAlgebra.End.Restrict
+public import TauCeti.LinearAlgebra.End.Restrict
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Chirality
+import TauCeti.Geometry.Symplectic.CompatibleMetric
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Clifford action of the Kähler form

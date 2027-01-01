@@ -7,8 +7,12 @@ module
 
 public import TauCeti.LinearAlgebra.PiTensorProduct.Slot.Sum
 public import TauCeti.RepresentationTheory.Tensor.Pi.Discrete
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Graded.Contraction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Graded.Contraction
 import TauCeti.Algebra.Ring.Commute
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Comparison
+public import TauCeti.RepresentationTheory.Continuous.TopRep.GradedCochainComplex
+import TauCeti.LinearAlgebra.PiTensorProduct.Map
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Contracted resolutions of finite dependent tensor products

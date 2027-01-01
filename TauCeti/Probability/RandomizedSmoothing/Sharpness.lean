@@ -7,6 +7,11 @@ module
 
 public import Mathlib.MeasureTheory.Function.Floor
 public import TauCeti.Probability.RandomizedSmoothing.CertifiedRadius
+import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
+import TauCeti.Probability.Distributions.Gaussian.Quantile
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Sharpness of the certified radius

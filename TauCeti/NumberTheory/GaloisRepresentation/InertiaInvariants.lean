@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Pointwise
-public import TauCeti.RepresentationTheory.BaseChange.OfGL
-public import TauCeti.RepresentationTheory.OfGL.Invariants
-public import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.RepresentationTheory.BaseChange.OfGL
+import TauCeti.RepresentationTheory.OfGL.Invariants
+import TauCeti.RepresentationTheory.Stabilizer
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Inertia invariants of a matrix representation

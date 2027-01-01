@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Orthogonal
-public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Pure.Blocks
-public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Pure.Pairing
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Orthogonal
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Pure.Blocks
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Pure.Pairing
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.RelationBlocks
+public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.DualGenerators
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.RightDual.External
+public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Dual.Basic
+import TauCeti.Algebra.TensorProduct.Submodule
 
 /-!
 # Pure blocks of the right orthogonal

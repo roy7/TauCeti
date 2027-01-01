@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.J
 public import TauCeti.RingTheory.Valuation.Ramification.Comap
 
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Conjugate
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Local data and Hodge–Tate jumps at conjugate places

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Unipotent.PowerOrder
-public import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Unipotent.PowerOrder
+import TauCeti.RepresentationTheory.Invariants
 public import Mathlib.GroupTheory.Sylow
 public import Mathlib.LinearAlgebra.FixedSubmodule
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo
@@ -19,6 +19,8 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.FinTwo
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Unipotent.Semisimple
 import TauCeti.RepresentationTheory.Unipotent.Solvable
+public import Mathlib.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Unipotent actions on a plane

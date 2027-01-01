@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.NormalCone.Pullback
 public import TauCeti.AlgebraicGeometry.NormalCone.Regular.NormalBundle
 public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Pullback
-public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Pullback
+import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Pullback
 import TauCeti.AlgebraicGeometry.VectorBundle.Epimorphism
 
 /-!

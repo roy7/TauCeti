@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Range
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Range
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Basic
 public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.LocalNorm
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Completion
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
 
 /-!
 # Principal ideles that are idele norms

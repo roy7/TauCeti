@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Basic
-public import TauCeti.AlgebraicGeometry.Rigidity.GroupScheme
+import TauCeti.AlgebraicGeometry.Rigidity.GroupScheme
 
 /-!
 # Morphisms of abelian varieties preserving the identity are homomorphisms

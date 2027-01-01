@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.Continuous
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.Inclusion
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.Continuous
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.Inclusion
 public import TauCeti.Topology.VectorBundle.Pullback
 
 /-!

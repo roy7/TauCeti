@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Geometry.Manifold.ChartedSpace
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.VectorSpace.Basic
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.SobolevConvergence
@@ -16,6 +16,7 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.VectorSpace.Sob
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.ZeroSet.Puncture
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 import TauCeti.Topology.OpenPartialHomeomorph.Embedding
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
 
 /-!
 # Regular moduli spaces of Floer pairs of pants are manifolds

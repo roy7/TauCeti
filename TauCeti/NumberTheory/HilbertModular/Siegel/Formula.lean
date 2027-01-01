@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
 public import TauCeti.NumberTheory.HilbertModular.Siegel.Sum
-public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Quadratic
+import TauCeti.NumberTheory.LFunctions.DedekindZeta.Quadratic
 import Mathlib.NumberTheory.ZetaValues
 import TauCeti.LinearAlgebra.Submodule.Zeta.Semilinear
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
@@ -15,10 +15,15 @@ import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Ded
 import TauCeti.NumberTheory.HilbertModular.Siegel.DirichletSeries
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.FunctionalEquation
-import TauCeti.NumberTheory.FundamentalDiscriminant
+public import TauCeti.NumberTheory.FundamentalDiscriminant
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 import TauCeti.NumberTheory.QuadraticOrder.Field
 import TauCeti.NumberTheory.QuadraticOrder.Zeta
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Realization
+public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Basic
+public import TauCeti.NumberTheory.DirichletCharacter.GeneralizedBernoulli
+import Mathlib.Tactic.NormNum.NatFib
+import Mathlib.Tactic.NormNum.Prime
 
 /-!
 # Siegel's formula for `ζ_K(-1)` of a real quadratic field

@@ -7,9 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.Charpoly.Basic
 public import Mathlib.RepresentationTheory.Stabilizer
-public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Isometry
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Isometry
 
 import TauCeti.LinearAlgebra.End.Regular
+public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Basic
+public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
 
 /-!
 # The conjugation representation of the unitary group

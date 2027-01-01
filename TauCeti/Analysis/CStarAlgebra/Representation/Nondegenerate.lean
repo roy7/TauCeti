@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.CStarAlgebra.ApproximateUnit
 public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Positive
-public import TauCeti.Analysis.CStarAlgebra.Multiplier.Basic
+import TauCeti.Analysis.CStarAlgebra.Multiplier.Basic
 public import TauCeti.Analysis.CStarAlgebra.Representation.VectorFunctional
 import Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional
 import TauCeti.Analysis.InnerProductSpace.Adjoint
@@ -16,6 +16,9 @@ import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
 import TauCeti.Analysis.Normed.Module.Multiplier
 import TauCeti.Analysis.Normed.Operator.Dense.Basic
 import TauCeti.Topology.Algebra.Module.Span
+import TauCeti.Analysis.Normed.Algebra.Multiplier.DoubleCentralizer
+public import Mathlib.Analysis.CStarAlgebra.Multiplier
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # Nondegenerate representations and their extension to multipliers

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Basic
-public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Localization
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Localization
 public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 import TauCeti.AlgebraicGeometry.Modules.LocallyBijective
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
+public import TauCeti.AlgebraicGeometry.Modules.Sections
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Sections of exterior powers

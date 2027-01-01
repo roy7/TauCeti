@@ -5,9 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature.Reparametrization
+import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature.Reparametrization
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
+public import TauCeti.Geometry.Manifold.Riemannian.Curve.OrientedNormal
+public import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature
 
 /-!
 # Reparametrizing the signed geodesic-curvature integral

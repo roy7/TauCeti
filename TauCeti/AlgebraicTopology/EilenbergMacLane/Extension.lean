@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.EilenbergMacLane.Existence
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.DiskBoundary
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
+import TauCeti.AlgebraicTopology.Cellular.CellAttachment
 
 /-!
 # Maps out of the presentation model of `K(A, n + 2)`

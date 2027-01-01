@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.LevyConvergence
-public import TauCeti.Probability.IndependentSeries.LevyEquivalence
+import TauCeti.Probability.IndependentSeries.LevyEquivalence
 import Mathlib.Probability.Independence.CharacteristicFunction
 import TauCeti.Analysis.Bochner.CharFun.PositiveDefinite
 import TauCeti.Analysis.PositiveDefinite.LocalConvergence
@@ -16,6 +16,8 @@ import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Concentration
 import TauCeti.MeasureTheory.Measure.Tight.Dual
 import TauCeti.MeasureTheory.Measure.Tight.Law
+public import TauCeti.Probability.IndependentSeries.PartialSum
+import TauCeti.Analysis.Bochner.CharFun.Basic
 
 /-!
 # Lévy's equivalence theorem for convergence in distribution

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.MulBy
-public import TauCeti.AlgebraicGeometry.GroupScheme.Multiplication.Etale
+import TauCeti.AlgebraicGeometry.GroupScheme.Multiplication.Etale
 import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Étale multiplication on an elliptic curve over an arbitrary base

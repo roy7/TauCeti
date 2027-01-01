@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Basic
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.BaseChange.Basic
 public import TauCeti.RepresentationTheory.KLR.Content.BaseChange
+import TauCeti.RingTheory.Idempotents.Corner.BaseChange
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Scalar extension of fixed-content cyclotomic quotients

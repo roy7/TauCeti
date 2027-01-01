@@ -12,6 +12,7 @@ import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
 import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Frobenius
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Primes with a prescribed Frobenius class modulo which an element is not an `n`-th power

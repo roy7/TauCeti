@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SquareZero.Localization
-public import TauCeti.Algebra.Module.LocalizedModule.Away.Cokernel
+import TauCeti.Algebra.Homology.SquareZero.Localization
+import TauCeti.Algebra.Module.LocalizedModule.Away.Cokernel
 public import TauCeti.LowDimTopology.Heegaard.Flavor.ExactSequence
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.RingTheory.Localization.BaseChange
 import TauCeti.Algebra.Module.LocalizedModule.Away.Basic
+public import Mathlib.Algebra.Module.LocalizedModule.Basic
 
 /-!
 # The homology of the flavors of a Heegaard diagram and the image of `HF^∞` in `HF⁺`

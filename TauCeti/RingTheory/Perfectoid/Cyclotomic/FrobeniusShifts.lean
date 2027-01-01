@@ -9,6 +9,11 @@ public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.Basic
 
 import Mathlib.RingTheory.Ideal.Prime
 import TauCeti.Algebra.GroupWithZero.Divisibility.Iterate
+import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Frobenius-shift divisibility and non-divisibility for cyclotomic periods

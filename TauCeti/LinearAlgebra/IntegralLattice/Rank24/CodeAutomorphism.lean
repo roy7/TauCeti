@@ -7,6 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.A1TwentyFour
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.A2Twelfth
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Golay code automorphisms act on the Niemeier lattices `A₁²⁴` and `A₂¹²`

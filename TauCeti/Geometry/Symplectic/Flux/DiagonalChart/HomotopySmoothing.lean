@@ -13,6 +13,11 @@ import TauCeti.Geometry.Diffeomorphism.Diffeotopy.PathClass.Continuous
 import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.InductiveLimit
 import TauCeti.Geometry.Symplectic.Flux.DiagonalChart.PathSmoothing
 import TauCeti.Geometry.Symplectic.Flux.DiagonalChart.ShortIsotopy
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Neighborhood
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Continuously homotopic symplectic isotopies are smoothly homotopic

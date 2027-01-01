@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Complex.Trigonometric
 public import Mathlib.Basic.Complex.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
-public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
 public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Unitary
 import TauCeti.Algebra.Star.Unitary.Basic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.MatrixFinTwo.Basic

@@ -5,16 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coset
+import TauCeti.RepresentationTheory.Coset
 public import TauCeti.RepresentationTheory.FunLeft
 public import TauCeti.NumberTheory.HeckeRing.Multiplication
 import TauCeti.NumberTheory.HeckeRing.Associativity
 public import TauCeti.RepresentationTheory.Invariants
 public import TauCeti.RepresentationTheory.Intertwining
-public import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
+import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.GroupTheory.DoubleCoset.Normalizer
 public import TauCeti.RepresentationTheory.HeckeOperator.Basic
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # Hecke sums on representations

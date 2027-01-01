@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Graph.Serre.Aut
 public import Mathlib.Algebra.Group.Action.Basic
+import TauCeti.Combinatorics.Graph.Serre.Reduction
 
 /-!
 # The Serre graph of a parent map

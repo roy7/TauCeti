@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.FDeriv
+import TauCeti.Analysis.Holder.FDeriv
 public import TauCeti.Analysis.Holder.OpenSet.Comp.HolderField.Moving
-public import TauCeti.Analysis.Holder.OpenSet.FDeriv
-public import TauCeti.Analysis.Holder.Bilinear
+import TauCeti.Analysis.Holder.OpenSet.FDeriv
+import TauCeti.Analysis.Holder.Bilinear
 import Mathlib.Analysis.Calculus.FDeriv.Partial
 
 /-!

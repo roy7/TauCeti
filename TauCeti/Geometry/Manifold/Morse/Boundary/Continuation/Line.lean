@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Curve
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Curve
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The continuation field along a line

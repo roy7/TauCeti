@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.GermKernel
+import TauCeti.Geometry.Manifold.GroupAction.GermKernel
 public import TauCeti.GroupTheory.GroupAction.Effective
+public import TauCeti.Topology.Algebra.GroupAction.GermKernel
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Effective reduction of a connected smooth torsion action

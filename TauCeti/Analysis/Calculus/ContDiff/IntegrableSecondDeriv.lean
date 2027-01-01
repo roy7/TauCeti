@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-public import TauCeti.Analysis.Calculus.ContDiff.ClosedInterval
-public import TauCeti.Analysis.Calculus.ContDiff.IntervalExtension
+import TauCeti.Analysis.Calculus.ContDiff.ClosedInterval
+import TauCeti.Analysis.Calculus.ContDiff.IntervalExtension
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # `C¹` regularity up to the endpoints from an integrable second derivative

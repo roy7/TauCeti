@@ -12,8 +12,9 @@ public import Mathlib.Algebra.Ring.Basic
 public import Mathlib.Algebra.Ring.Equiv
 public import Mathlib.Algebra.Ring.GeomSum
 public import Mathlib.Algebra.Module.LinearMap.End
-public import TauCeti.Algebra.Ring.Units
+import TauCeti.Algebra.Ring.Units
 import Mathlib.Tactic.NoncommRing
+public import Mathlib.Algebra.Group.End
 
 /-!
 # The Cayley chart on square roots of `-1`

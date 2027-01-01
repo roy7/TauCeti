@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Conductor
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Primitive
+public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteOrder
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The conductor of a ray class character

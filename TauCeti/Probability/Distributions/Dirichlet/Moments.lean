@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.BigOperators.Sum.Filter
-public import TauCeti.Probability.Distributions.Dirichlet.Marginal
+import TauCeti.Algebra.Order.BigOperators.Sum.Filter
+import TauCeti.Probability.Distributions.Dirichlet.Marginal
 public import TauCeti.Probability.Moments.Covariance.Basic
-public import TauCeti.Geometry.Convex.ConvexSpace.NNReal
+import TauCeti.Geometry.Convex.ConvexSpace.NNReal
+import TauCeti.Probability.Distributions.Beta.Basic
+public import TauCeti.Probability.Distributions.Dirichlet.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Mean and covariance of the Dirichlet distribution

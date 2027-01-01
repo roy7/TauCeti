@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Instances.Real
-public import TauCeti.Geometry.Manifold.Boundary.Charts
-public import TauCeti.Geometry.Manifold.LocallyFlat.Smooth
+import TauCeti.Geometry.Manifold.Boundary.Charts
+import TauCeti.Geometry.Manifold.LocallyFlat.Smooth
+public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Neat smooth embeddings of half-space charted spaces are locally flat

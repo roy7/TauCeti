@@ -8,11 +8,13 @@ module
 public import Mathlib.Algebra.GroupWithZero.Units.Fintype
 public import Mathlib.Geometry.Manifold.Instances.Sphere
 public import TauCeti.Topology.Circle.Lift
-public import TauCeti.Topology.Homotopy.Isotopy.Compact
-public import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup.Circle.Basic
-public import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup.CompactManifold
+import TauCeti.Topology.Homotopy.Isotopy.Compact
+import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup.Circle.Basic
+import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup.CompactManifold
 
 import TauCeti.Topology.Instances.AddCircle.Lift
+public import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup.Ambient
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.FreeLoop.Basic
 
 /-!
 # The ambient mapping class group of the circle

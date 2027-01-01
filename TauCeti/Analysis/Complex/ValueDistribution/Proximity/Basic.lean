@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.ValueDistribution.Proximity.Basic
-public import TauCeti.Analysis.SpecialFunctions.Integrability.PosLog
+import TauCeti.Analysis.SpecialFunctions.Integrability.PosLog
 import TauCeti.MeasureTheory.Integral.Circle.Average
 
 /-!

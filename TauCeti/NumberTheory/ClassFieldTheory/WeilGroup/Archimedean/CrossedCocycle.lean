@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.CrossedCocycle.Splitting
+import TauCeti.GroupTheory.CrossedCocycle.Splitting
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Galois
+import TauCeti.FieldTheory.Galois.Complex
+import TauCeti.FieldTheory.Galois.Basic
+public import TauCeti.GroupTheory.CrossedCocycle.Basic
 
 /-!
 # Crossed cocycles on the real Weil group

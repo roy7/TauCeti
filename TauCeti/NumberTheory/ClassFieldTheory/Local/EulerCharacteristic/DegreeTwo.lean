@@ -6,11 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.FiniteQuotient
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Cardinality
-public import TauCeti.RepresentationTheory.Dual
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Cardinality
+import TauCeti.RepresentationTheory.Dual
 
 import Mathlib.FieldTheory.Finite.GaloisField
 import TauCeti.NumberTheory.ClassFieldTheory.FiniteCohomology.DegreeTwo
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RepresentationTheory.Coinduced
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import Mathlib.NumberTheory.LocalField.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # `H²` of an inflated representation by duality

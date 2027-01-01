@@ -7,7 +7,12 @@ module
 
 import TauCeti.LinearAlgebra.Matrix.PolynomialPowers
 
-public import TauCeti.LinearAlgebra.ExponentialPolynomial.RealPath
+import TauCeti.LinearAlgebra.ExponentialPolynomial.RealPath
+public import TauCeti.LinearAlgebra.ExponentialPolynomial.MatrixFamily
+public import TauCeti.Algebra.ExponentialPolynomial.Characters
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # The unipotent factor

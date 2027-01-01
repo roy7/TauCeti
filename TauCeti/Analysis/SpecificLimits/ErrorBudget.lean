@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Order.PositiveSequence
+import TauCeti.Topology.Order.PositiveSequence
+public import Mathlib.Topology.Algebra.InfiniteSum.Defs
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Summable error budgets with decreasing tolerances

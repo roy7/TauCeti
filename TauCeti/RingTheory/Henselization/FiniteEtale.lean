@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Henselian.FiniteEtale
-public import TauCeti.RingTheory.Henselization.Henselian
+import TauCeti.RingTheory.Henselian.FiniteEtale
+import TauCeti.RingTheory.Henselization.Henselian
 public import TauCeti.RingTheory.Henselization.Local
 
 import Mathlib.Algebra.Category.Ring.FinitePresentation
@@ -14,6 +14,11 @@ import Mathlib.RingTheory.Finiteness.Small
 import Mathlib.RingTheory.TensorProduct.Quotient
 import TauCeti.RingTheory.Etale.Basic
 import TauCeti.RingTheory.Etale.NoetherianDescent
+import TauCeti.RingTheory.Henselization.Residue
+import TauCeti.RingTheory.Henselization.Filtered
+import TauCeti.RingTheory.Etale.BaseChange
+import TauCeti.Algebra.Category.CommAlgCat.FilteredColimits
+public import Mathlib.RingTheory.Etale.Finite
 
 /-!
 # Finite étale algebras over a henselization

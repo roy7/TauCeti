@@ -12,6 +12,12 @@ import TauCeti.Topology.Algebra.GroupAction.Quotient
 import TauCeti.Topology.Homotopy.Contractible
 import TauCeti.Topology.Homotopy.HomotopyClassGroup.Basic
 import TauCeti.Topology.Homotopy.Monodromy.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import Mathlib.Topology.Homotopy.Contractible
+public import Mathlib.Topology.Connected.LocallyPathConnected
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Homotopy of maps into additive quotients

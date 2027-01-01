@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.FiberProd
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Twist.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.FiberProd
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Twist.Basic
 public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Spinor
 
 /-!

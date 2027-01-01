@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Clifford.Basic
-public import TauCeti.RepresentationTheory.Subrepresentation.RelativeMaschke
-public import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Induction.Clifford.Basic
+import TauCeti.RepresentationTheory.Subrepresentation.RelativeMaschke
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
 import Mathlib.GroupTheory.QuotientGroup.Basic
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import TauCeti.RepresentationTheory.Irreducible
+public import Mathlib.RepresentationTheory.Semisimple
+import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Semisimplicity under restriction to normal and finite-index subgroups

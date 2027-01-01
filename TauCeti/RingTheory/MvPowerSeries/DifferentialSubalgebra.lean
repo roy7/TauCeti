@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPowerSeries.Derivative
+import TauCeti.RingTheory.MvPowerSeries.Derivative
 public import TauCeti.RingTheory.MvPowerSeries.Substitution
+public import Mathlib.RingTheory.PowerSeries.Derivative
 
 /-!
 # Partial differentiation of substitution subalgebras

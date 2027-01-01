@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ACL.Algebra
+import TauCeti.Analysis.Calculus.ACL.Algebra
 public import Mathlib.Analysis.BoundedVariation
 import Mathlib.Topology.MetricSpace.Thickening
 import TauCeti.Analysis.Calculus.ACL.Fubini
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
 import TauCeti.Topology.UrysohnsLemma
+public import TauCeti.Analysis.Calculus.ACL.Basic
 
 /-!
 # Partial derivatives of `ACL` maps

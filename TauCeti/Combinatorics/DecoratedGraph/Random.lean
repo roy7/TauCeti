@@ -17,6 +17,9 @@ import TauCeti.Probability.Independence.BorelCantelli
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Probability.ProductMeasure
 import TauCeti.Topology.Constructions.Pi
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Random decorated graphs are Rado

@@ -6,8 +6,10 @@ Authors: Fedor K. Popov, jcguu95
 module
 
 public import TauCeti.Algebra.Vertex.Module.Basic
-public import TauCeti.RingTheory.Binomial
+import TauCeti.RingTheory.Binomial
 import TauCeti.Algebra.BigOperators.Finprod
+public import TauCeti.Algebra.Vertex.NthProduct
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Mode identities of weak modules

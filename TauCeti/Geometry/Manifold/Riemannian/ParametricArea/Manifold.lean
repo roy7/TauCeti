@@ -6,10 +6,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartGram.BilinearForm
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Gram.MetricComparison
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Gram
 
 /-!
 # Parametric area on a Riemannian manifold

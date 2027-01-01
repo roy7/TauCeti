@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Root.Subgroup
-public import TauCeti.Algebra.Lie.F4.ShortRoot.RootRelations.DoubleBond
+import TauCeti.Algebra.Lie.F4.ShortRoot.RootRelations.DoubleBond
 import TauCeti.Algebra.CharP.Two
 import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.RootDatum
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Weyl.Basic
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.RingTheory.SimpleRing.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Torus
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The double-bond relation in the characteristic-two short-root F₄ carrier

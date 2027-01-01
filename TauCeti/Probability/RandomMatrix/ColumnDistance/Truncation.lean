@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Moments.SubspaceDistance.Truncation
-public import TauCeti.Probability.RandomMatrix.ColumnDistance.Basic
+import TauCeti.Probability.Moments.SubspaceDistance.Truncation
+import TauCeti.Probability.RandomMatrix.ColumnDistance.Basic
 import TauCeti.Analysis.InnerProductSpace.Projection.SupSpan
 import TauCeti.MeasureTheory.Measure.Real
 import TauCeti.Probability.HasLaw
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Probability.HasLaw
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Row distances of shifted matrices with i.i.d. entries of an arbitrary law

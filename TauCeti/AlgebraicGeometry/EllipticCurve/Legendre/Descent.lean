@@ -15,6 +15,7 @@ import TauCeti.Algebra.Polynomial.RingDivision
 import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.RingTheory.AdjoinRoot.ChineseRemainder
 import TauCeti.RingTheory.NormTrace.Pi
+import TauCeti.GroupTheory.QuotientGroup.PowMonoidHom
 
 /-!
 # Two-descent on the scaled Legendre equation

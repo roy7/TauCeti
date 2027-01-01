@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Basis
+import TauCeti.RepresentationTheory.KLR.Basis
 public import TauCeti.RepresentationTheory.KLR.Concatenation.Spanning
 import TauCeti.RepresentationTheory.KLR.Content.Basic
+import TauCeti.RingTheory.Idempotents.Combination
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The quiver Hecke algebra is free over a concatenation

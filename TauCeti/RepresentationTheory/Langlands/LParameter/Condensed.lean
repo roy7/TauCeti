@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Condensed.AffinePoints.RelativelyDiscrete
 public import TauCeti.RepresentationTheory.Langlands.LParameter.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # L-parameters as condensed crossed cocycles

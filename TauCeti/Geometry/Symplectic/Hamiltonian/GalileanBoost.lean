@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.FreeParticle
 public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Galilean boosts as time-dependent conserved quantities

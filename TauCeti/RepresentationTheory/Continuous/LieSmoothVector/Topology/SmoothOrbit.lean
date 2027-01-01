@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Orbit.SmoothWord
+import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Orbit.SmoothWord
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.Action
-public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.Dual
+import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.Dual
 
 /-!
 # Scalarwise smoothness of lifted orbit maps

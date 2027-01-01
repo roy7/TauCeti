@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Replete
-public import TauCeti.Algebra.Category.ModuleCat.Tower.MittagLeffler.Tower
-public import TauCeti.Algebra.Category.ModuleCat.Tower.TowerLim
-public import TauCeti.CategoryTheory.Abelian.Tower.MittagLeffler
-public import TauCeti.Examples.CategoryTheory.Functor.MittagLefflerTower
+import TauCeti.Algebra.Category.ModuleCat.Replete
+import TauCeti.Algebra.Category.ModuleCat.Tower.MittagLeffler.Tower
+import TauCeti.Algebra.Category.ModuleCat.Tower.TowerLim
+import TauCeti.CategoryTheory.Abelian.Tower.MittagLeffler
+import TauCeti.Examples.CategoryTheory.Functor.MittagLefflerTower
+public import TauCeti.CategoryTheory.Preadditive.Tower.Lim
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Limits
 
 /-!
 # `lim¹` of Mittag–Leffler towers of modules

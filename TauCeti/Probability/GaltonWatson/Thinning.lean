@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Binomial.Basic
+import TauCeti.Probability.Distributions.Binomial.Basic
 public import TauCeti.Probability.GaltonWatson.Kernel
 public import TauCeti.Probability.StochasticOrder.UpperSets
 import TauCeti.Analysis.Calculus.Deriv.Second
@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Measure.GiryMonad
 import TauCeti.Probability.Distributions.Binomial.LIntegral
 import TauCeti.Probability.Distributions.Binomial.StochasticOrder
 import TauCeti.Probability.Distributions.Binomial.Support
+public import Mathlib.Probability.Distributions.Binomial
 
 /-!
 # The binomial thinning of an offspring law

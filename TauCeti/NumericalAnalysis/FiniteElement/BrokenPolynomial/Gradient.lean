@@ -8,6 +8,8 @@ module
 public import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial
 public import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.Field
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The broken gradient in L²

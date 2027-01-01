@@ -14,6 +14,7 @@ import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.DegreeWeight
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.Spanning
 import TauCeti.RingTheory.Jacobson.Module.Largest
 import TauCeti.RingTheory.SimpleModule.Prod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Highest-weight modules over the specialized integral form

@@ -17,6 +17,8 @@ public import TauCeti.RingTheory.Flat.HasUniqueDiv
 import TauCeti.Algebra.Lie.Heisenberg.ZeroForm
 import TauCeti.Algebra.Lie.Sl2.Killing
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+import Mathlib.Algebra.Order.Star.Int
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The Wakimoto homomorphism of `sl₂`

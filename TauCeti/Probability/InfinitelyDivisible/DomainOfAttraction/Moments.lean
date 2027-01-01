@@ -25,6 +25,7 @@ import TauCeti.Probability.Independence.Integration
 import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Norming
 import TauCeti.Probability.Moments.Fractional
 import TauCeti.Topology.Compactness.Compact
+import TauCeti.Analysis.Bochner.CharFun.Basic
 
 /-!
 # Moments and centering at the mean in a stable domain of attraction

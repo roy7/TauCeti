@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Adjacent
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Adjacent
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Grading
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
+public import TauCeti.RingTheory.Idempotents.Corner.Basic
 
 /-!
 # Signed graded corners of the componentwise zigzag algebra

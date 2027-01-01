@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.SemiFredholm
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal
 import TauCeti.Analysis.Fredholm.Stabilization
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Fredholm
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
 
 /-!
 # Hamiltonian variations on the core of the pair of pants and the universal operator

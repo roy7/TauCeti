@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Quotient.Noetherian
-public import TauCeti.RingTheory.RegularLocalRing.Basic
-public import TauCeti.RingTheory.RegularLocalRing.OfQuotient
-public import TauCeti.RingTheory.RegularLocalRing.PowerSeries
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.RegularLocalRing.OfQuotient
+import TauCeti.RingTheory.RegularLocalRing.PowerSeries
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.RingTheory.PowerSeries.Basic
 
 /-!
 # Tests: a regular quotient by a nonzerodivisor is needed for regularity

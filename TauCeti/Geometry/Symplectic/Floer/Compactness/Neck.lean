@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Annulus.Energy
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Puncture
-public import TauCeti.Geometry.Symplectic.Floer.Chart.Structure
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Annulus.Energy
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Puncture
+import TauCeti.Geometry.Symplectic.Floer.Chart.Structure
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Analysis.RCLike.OperatorNorm
 import TauCeti.Geometry.Manifold.ExtChartAt.Image
@@ -18,6 +18,11 @@ import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Neck
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.Topology.MetricSpace.Annulus
 import TauCeti.Topology.MetricSpace.Lebesgue
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Long annuli of small energy for pseudoholomorphic maps in a closed manifold

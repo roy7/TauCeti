@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Comap
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Comap
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Place
 import Mathlib.Topology.Maps.Proper.Basic
 import TauCeti.FieldTheory.FunctionField.Place.OfValuationSubring
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Topology.Perfect
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Algebra maps of function fields come from maps of points

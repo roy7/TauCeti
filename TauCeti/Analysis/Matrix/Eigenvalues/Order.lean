@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 public import Mathlib.Analysis.Matrix.Order
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.Matrix.Spectrum
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
 
 /-!
 # Monotonicity of the sorted eigenvalues of Hermitian matrices

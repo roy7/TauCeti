@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow.AffineSpace
-public import TauCeti.AlgebraicGeometry.Chow.PointCycle
+import TauCeti.AlgebraicGeometry.Chow.AffineSpace
+import TauCeti.AlgebraicGeometry.Chow.PointCycle
+public import TauCeti.AlgebraicGeometry.Chow.Pushforward
+public import TauCeti.AlgebraicGeometry.AffineSpace.Line
+public import TauCeti.AlgebraicGeometry.RationalPoint.Basic
 
 /-!
 # Example: pushforward of cycles along the affine line does not descend to `CH_0`

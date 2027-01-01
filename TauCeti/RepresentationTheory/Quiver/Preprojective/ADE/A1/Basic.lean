@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Admissible
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Admissible
 public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Basic
-public import TauCeti.RepresentationTheory.Quiver.SemisimpleQuotient
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimpleGraph
+import TauCeti.RepresentationTheory.Quiver.SemisimpleQuotient
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimpleGraph
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Basic
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.TrivialCoeff
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The preprojective algebra of `A₁`

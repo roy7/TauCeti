@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.RingTheory.IntegralOrder.Star
+import TauCeti.Examples.RingTheory.IntegralOrder.Star
 public import TauCeti.RingTheory.IntegralOrder.Discriminant.ReducedTrace
 import Mathlib.RingTheory.QuadraticAlgebra
 import TauCeti.Algebra.Lie.GeneralLinear.TraceForm
+public import Mathlib.RingTheory.SimpleModule.WedderburnArtin
 
 /-!
 # Reduced trace discriminants of some orders

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Calculus.Morse.Cerf.Persistence
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Cerf genericity relative to the ends of the parameter interval

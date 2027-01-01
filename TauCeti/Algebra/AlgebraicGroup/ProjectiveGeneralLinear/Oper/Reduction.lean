@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Oper.Isomonodromy
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.RootDatum
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Scalar
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.RootDatum
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Scalar
 import TauCeti.RingTheory.Derivation.Matrix.CyclicVector
+public import TauCeti.RingTheory.Derivation.ScalarOperator.Companion
+public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Basic
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Gauge.Basic
+public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.DiagonalTorus.Base
 
 /-!
 # Oper reduction for `PGLₙ`

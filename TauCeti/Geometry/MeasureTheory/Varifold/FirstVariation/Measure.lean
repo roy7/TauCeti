@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.Mass.Polar.Vector
-public import TauCeti.Geometry.MeasureTheory.Varifold.Euclidean
+import TauCeti.Geometry.MeasureTheory.Varifold.Euclidean
 public import TauCeti.Geometry.MeasureTheory.Varifold.Stationary
 import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import TauCeti.Analysis.Distribution.Mass.Support
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # The total variation measure of the first variation

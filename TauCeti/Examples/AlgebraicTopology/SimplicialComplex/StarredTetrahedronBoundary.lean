@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.EulerChar
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.EulerChar
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.EulerChar
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.EulerChar
+public import TauCeti.AlgebraicTopology.SimplicialComplex.EulerPoincare
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Starring an edge of the tetrahedron boundary

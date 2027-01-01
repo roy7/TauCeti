@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.FlatLimit
+import TauCeti.Analysis.PDE.SeibergWitten.FlatLimit
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.Analysis.InnerProductSpace.Laplacian.DerivativeDecay.Interior
 import TauCeti.Analysis.PDE.SeibergWitten.LogModulusRatio
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Exponential decay of the covariant derivative and the phase form of flat limits

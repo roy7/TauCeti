@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.Variational
+import TauCeti.Dynamics.Flow.Variational
 public import Mathlib.Analysis.Calculus.VectorField
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
+public import TauCeti.Dynamics.Flow.OfLipschitz
 
 /-!
 # Lie brackets and commuting flows on Banach spaces

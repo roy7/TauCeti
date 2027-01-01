@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.Congruence.Basic
-public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.UpperTriangular.Borel
+import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.UpperTriangular.Borel
 import TauCeti.Algebra.AlgebraicGroup.Borel.Conjugacy.Existence
+public import TauCeti.Algebra.AlgebraicGroup.Borel.Over
+public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.UpperTriangular.Basic
 
 /-!
 # The Borel subgroup of `SO_l` transported from `SO_l^J`

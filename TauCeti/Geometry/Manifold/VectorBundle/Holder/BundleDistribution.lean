@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.Atlas
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hölder sections as distributional sections

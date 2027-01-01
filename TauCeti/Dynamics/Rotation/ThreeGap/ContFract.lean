@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Rotation.ThreeGap.Basic
-public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.BestApproximation
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.BestApproximation
+public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Basic
 
 /-!
 # The three gap lengths through the continued fraction

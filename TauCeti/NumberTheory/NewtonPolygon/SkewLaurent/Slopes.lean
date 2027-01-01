@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.Basic
 public import TauCeti.NumberTheory.NewtonPolygon.Slopes
 public import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.ShiftPoly
 import TauCeti.Analysis.Convex.Sequence.Rationality
+import TauCeti.Algebra.SkewMonoidAlgebra.Valuation
+import TauCeti.Analysis.Convex.Sequence.Vertex
+import TauCeti.Logic.Function.Extend
 
 /-!
 # Newton slope multisets of skew Laurent operators

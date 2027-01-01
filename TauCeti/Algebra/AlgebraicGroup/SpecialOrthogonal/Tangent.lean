@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Orthogonal.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Basic
+import TauCeti.Algebra.AlgebraicGroup.Orthogonal.Tangent
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.Basic
-public import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
+import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+public import TauCeti.Algebra.Lie.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Lie.Classical
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The tangent Lie algebra of the special orthogonal group

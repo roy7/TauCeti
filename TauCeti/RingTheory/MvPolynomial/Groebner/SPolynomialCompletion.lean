@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Groebner.Buchberger
+import TauCeti.RingTheory.MvPolynomial.Groebner.Buchberger
 public import TauCeti.RingTheory.MvPolynomial.Groebner.Completion
 
 /-!

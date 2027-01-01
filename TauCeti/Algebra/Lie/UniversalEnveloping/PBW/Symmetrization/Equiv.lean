@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Coalgebra
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Injective
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Coalgebra
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Injective
 public import Mathlib.RingTheory.Coalgebra.Equiv
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Map
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Bialgebra
+public import Mathlib.RingTheory.Bialgebra.SymmetricAlgebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The PBW symmetrization equivalence

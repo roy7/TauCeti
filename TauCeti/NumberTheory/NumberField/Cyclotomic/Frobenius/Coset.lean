@@ -10,6 +10,10 @@ public import TauCeti.NumberTheory.DirichletCharacter.FrobeniusCoset
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Subfield
 import Mathlib.RingTheory.Invariant.Basic
 import TauCeti.NumberTheory.NumberField.Frobenius.Restriction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.FieldTheory.Galois.IsGaloisGroup
+import Mathlib.RingTheory.Ideal.Int
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Cyclotomic Frobenius cosets contain the decomposition group

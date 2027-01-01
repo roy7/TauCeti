@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.InnerProduct
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.Tail
+import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.Tail
+public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Tail
 
 /-!
 # First-site orthogonal projections and Jucys–Murphy compression on the Hilbert shuffle carrier

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Langlands.LGroup.Algebraic
-import TauCeti.GroupTheory.SemidirectProduct.Coordinates
+public import TauCeti.GroupTheory.SemidirectProduct.Coordinates
 
 /-!
 # Admissible Langlands parameters

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Isom
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient
+import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
 
 /-!
 # Presentations of stacks by groupoids

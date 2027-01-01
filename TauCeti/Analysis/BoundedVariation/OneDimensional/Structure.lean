@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.OneDimensional.EssentialBoundary
+import TauCeti.Analysis.BoundedVariation.OneDimensional.EssentialBoundary
 import Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace
 import TauCeti.Topology.Instances.Real.RegularOpen
+import TauCeti.MeasureTheory.Covering.EssentialBoundary.Real
+public import TauCeti.MeasureTheory.Covering.EssentialBoundary.Basic
+public import TauCeti.Analysis.BoundedVariation.Perimeter
 
 /-!
 # Sets of locally finite perimeter on the line are unions of intervals

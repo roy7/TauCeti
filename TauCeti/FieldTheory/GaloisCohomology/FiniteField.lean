@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCyclic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.DegreeTwoDescent
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCyclic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.DegreeTwoDescent
 public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
 import Mathlib.Algebra.Group.Submonoid.BigOperators
 import Mathlib.FieldTheory.Finite.GaloisField
 import TauCeti.FieldTheory.Galois.OpenSubgroup
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
+public import TauCeti.Topology.Algebra.GroupAction.FixedPoints
 
 /-!
 # Degree-two Galois cohomology over a finite field

@@ -8,6 +8,11 @@ module
 public import TauCeti.Probability.Distributions.Gaussian.Section
 public import TauCeti.Probability.Distributions.Gaussian.Planar.Deformation
 import TauCeti.Probability.Cdf.Hypograph
+import TauCeti.Probability.Distributions.Gaussian.Strip
+import TauCeti.Analysis.Convex.Strip
+import TauCeti.Probability.Distributions.Gaussian.Quantile
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # An equal-mass planar profile for a symmetric convex set

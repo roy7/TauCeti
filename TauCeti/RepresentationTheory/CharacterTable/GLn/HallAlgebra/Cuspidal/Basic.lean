@@ -19,6 +19,8 @@ import TauCeti.LinearAlgebra.Charpoly.Degree
 import TauCeti.LinearAlgebra.Charpoly.Inverse
 import TauCeti.LinearAlgebra.Charpoly.Quotient
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Semisimple
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The inverse `μ` of `𝟙` and Green's cuspidal functions

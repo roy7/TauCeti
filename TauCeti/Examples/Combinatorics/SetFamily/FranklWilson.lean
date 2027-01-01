@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Fintype.Powerset
-public import TauCeti.Combinatorics.SetFamily.FranklWilson
+import TauCeti.Combinatorics.SetFamily.FranklWilson
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Data.Nat.Choose.Sum
+public import Mathlib.Combinatorics.SetFamily.Intersecting
+public import Mathlib.Order.Interval.Finset.Nat
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 
 /-!
 # Examples of the Frankl–Wilson inequalities

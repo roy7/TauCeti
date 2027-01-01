@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Determinant
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
+import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Determinant
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Form
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Gauge
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Gauge
 public import TauCeti.Topology.VectorBundle.SpinStructure.Spinor
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ScalarOneForm
+public import TauCeti.Geometry.Manifold.DifferentialForm.LogDeriv
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Changing the determinant connection of a `Spinᶜ` structure

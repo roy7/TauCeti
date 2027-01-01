@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.ChangeOfVariables
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Recenter
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.RestrTarget
@@ -17,6 +17,13 @@ import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 import TauCeti.Geometry.Symplectic.CompatibleMetric
 import TauCeti.Geometry.Symplectic.Manifold.Darboux
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.Geometry.Symplectic.Darboux.Basis
+public import TauCeti.Geometry.Symplectic.AlmostComplex.ContinuousLinearMap
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.ContDiff.RCLike
 
 /-!
 # Uniform unitary Darboux charts

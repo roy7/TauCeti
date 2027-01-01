@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Data.ZMod.Defs
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Defect.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The defect of the block of `k[C_p]`

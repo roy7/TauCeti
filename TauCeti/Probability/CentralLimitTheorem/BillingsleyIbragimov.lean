@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Dynamics.Ergodic.Ergodic
-public import TauCeti.Probability.CentralLimitTheorem.McLeish
+import TauCeti.Probability.CentralLimitTheorem.McLeish
 public import TauCeti.Probability.Process.PathLaw.Basic
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Analysis.SpecificLimits.Cesaro.FiniteMean
 import TauCeti.MeasureTheory.Order.Lattice
 import TauCeti.Probability.Ergodic.PointwiseErgodic
 import TauCeti.Probability.Process.PathLaw.Shift
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import Mathlib.Probability.Process.Filtration
 
 /-!
 # The Billingsley–Ibragimov central limit theorem

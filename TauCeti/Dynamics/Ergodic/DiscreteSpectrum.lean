@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Fourier.AddCircle
 public import TauCeti.Analysis.InnerProductSpace.LinearIsometry.PurePoint
-public import TauCeti.Dynamics.Ergodic.Eigenfunction
+import TauCeti.Dynamics.Ergodic.Eigenfunction
 import TauCeti.Analysis.InnerProductSpace.LinearIsometry.Eigenbasis
 import TauCeti.Analysis.Fourier.AddCircle
+public import Mathlib.Dynamics.Ergodic.Ergodic
 
 /-!
 # Measure-preserving maps with discrete spectrum

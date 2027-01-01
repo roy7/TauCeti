@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.Isotopy.Compact
+import TauCeti.Topology.Homotopy.Isotopy.Compact
 public import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup.Ambient
+public import Mathlib.Geometry.Manifold.ChartedSpace
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Ambient and topological mapping classes of compact manifolds

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Degree.Lemmas
-public import TauCeti.GroupTheory.Coxeter.Basic
-public import TauCeti.GroupTheory.Coxeter.Length
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.GroupTheory.Coxeter.Length
+public import Mathlib.GroupTheory.Coxeter.Length
 
 /-!
 # The Poincaré polynomial of a finite Coxeter system

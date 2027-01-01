@@ -7,9 +7,10 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.RootLattice
 public import TauCeti.RingTheory.HahnSeries.Cone
-public import TauCeti.RingTheory.HahnSeries.EmbDomain
+import TauCeti.RingTheory.HahnSeries.EmbDomain
 public import TauCeti.RingTheory.HahnSeries.Geometric
-public import TauCeti.RingTheory.HahnSeries.Multiplication
+import TauCeti.RingTheory.HahnSeries.Multiplication
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The character ring of a Cartan realization

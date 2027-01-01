@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.WittVector.ModP.ModifiedVerschiebung
 
 import TauCeti.LinearAlgebra.Basis.Exact
 import TauCeti.LinearAlgebra.Basis.Semilinear
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Bases of Witt vectors modulo `p`

@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Lazard.Valuation
-public import TauCeti.RingTheory.Polynomial.Resultant.Product
+import TauCeti.RingTheory.Polynomial.Resultant.Product
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Lazard valuations of discriminants of polynomial products

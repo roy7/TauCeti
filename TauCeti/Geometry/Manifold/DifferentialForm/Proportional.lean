@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
+import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.Geometry.Manifold.Algebra.Structures
 import TauCeti.LinearAlgebra.Dual.Lemmas
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Proportional smooth one-forms

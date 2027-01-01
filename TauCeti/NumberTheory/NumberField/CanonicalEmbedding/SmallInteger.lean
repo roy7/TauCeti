@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.ConvexBody
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.ConvexBody
 
 /-!
 # Algebraic integers of prescribed size at the infinite places

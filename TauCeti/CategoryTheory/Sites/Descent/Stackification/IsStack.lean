@@ -7,10 +7,11 @@ module
 
 public import Mathlib.CategoryTheory.Sites.Descent.Precoverage
 public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Pseudofunctor
-public import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
-public import TauCeti.CategoryTheory.Sites.Precoverage
+import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
+import TauCeti.CategoryTheory.Sites.Precoverage
 public import TauCeti.CategoryTheory.Sites.CofinalSmallCovers
-public import TauCeti.CategoryTheory.Sites.Sieves.Basic
+import TauCeti.CategoryTheory.Sites.Sieves.Basic
+public import Mathlib.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
 
 /-!
 # The stackification of a prestack is a stack

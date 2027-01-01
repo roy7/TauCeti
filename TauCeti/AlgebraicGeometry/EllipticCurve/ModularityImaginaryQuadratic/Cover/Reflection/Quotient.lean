@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.FixedFieldQuotient
+import TauCeti.AlgebraicGeometry.Curves.FixedFieldQuotient
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularityImaginaryQuadratic.Cover.Curve
 import TauCeti.AlgebraicGeometry.EllipticCurve.ModularityImaginaryQuadratic.Cover.Dihedral
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Section
 import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.AlgebraicGeometry.Curves.HomOfAlgHom
+import TauCeti.AlgebraicGeometry.Curves.Projectivity
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+import TauCeti.RingTheory.Nagata
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The quotient of an elliptic cyclic cover by its reflection

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Growth.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Growth.OrthogonalSum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Integral
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
 
 /-!
 # Theta integrals of an orthogonal sum, paired with functions on the summands

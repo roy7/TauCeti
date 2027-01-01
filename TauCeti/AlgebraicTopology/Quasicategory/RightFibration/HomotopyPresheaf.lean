@@ -14,6 +14,8 @@ import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.OfEdge
 import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
 import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
+import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Transport in the homotopy category of spaces

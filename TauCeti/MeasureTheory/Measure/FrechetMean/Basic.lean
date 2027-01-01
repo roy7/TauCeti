@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.MetricSpace.Bounded
 public import Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality
-public import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
+import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 

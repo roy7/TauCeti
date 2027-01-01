@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Interface.Basic
 public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 import TauCeti.Analysis.BoundedVariation.Weighted.ZeroPerimeter
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The interface graph of a cluster

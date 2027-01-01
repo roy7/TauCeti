@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.PadicNorm
-public import TauCeti.NumberTheory.Padics.Exp.Polynomial
+import TauCeti.NumberTheory.LocalField.FiniteExtension.PadicNorm
+import TauCeti.NumberTheory.Padics.Exp.Polynomial
 import TauCeti.NumberTheory.LocalField.UnitFiltration.RealAddValuation
 import TauCeti.NumberTheory.Padics.RingHoms
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Valuations of interpolated sums of products of deep-unit powers

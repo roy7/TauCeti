@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import TauCeti.Geometry.Manifold.Orientation.Preserving
 public import TauCeti.Analysis.InnerProductSpace.OrientedJacobian
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
 public import Mathlib.Analysis.InnerProductSpace.TwoDim
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Orientation-preserving maps of oriented Riemannian manifolds

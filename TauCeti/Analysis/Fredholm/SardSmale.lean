@@ -21,6 +21,7 @@ import TauCeti.Topology.Baire.Lindelof
 import TauCeti.Topology.Constructions.SumProd
 import TauCeti.Topology.Maps.Proper.CompactlyGenerated
 import Mathlib.Topology.Baire.CompleteMetrizable
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Sard--Smale theorem

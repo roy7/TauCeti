@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Analysis.PDE.DirichletProblem
 public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
-public import TauCeti.Analysis.PDE.EnergyForm.Restriction
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
 import TauCeti.Analysis.PDE.EnergyForm.Garding
 import TauCeti.Analysis.PDE.EnergyForm.SmallDrift
 import TauCeti.Analysis.PDE.SymmetricEnergy
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Analysis.Sobolev.W1p.Density
 import TauCeti.MeasureTheory.Function.Lp.Duality
+import TauCeti.Analysis.InnerProductSpace.LaxMilgram
+import TauCeti.Analysis.PDE.EnergyForm.VariableLp
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The whole-space equation with a zero-order shift

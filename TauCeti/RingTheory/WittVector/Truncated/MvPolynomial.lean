@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Defs
-public import TauCeti.Algebra.MvPolynomial.Lift
+import TauCeti.Algebra.MvPolynomial.Lift
 public import TauCeti.RingTheory.WittVector.Truncated.Basic
 
 /-!

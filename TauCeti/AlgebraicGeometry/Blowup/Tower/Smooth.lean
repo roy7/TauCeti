@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Blowup.Tower.ResidueDegree
-public import TauCeti.AlgebraicGeometry.Blowup.Point.Smooth
+import TauCeti.AlgebraicGeometry.Blowup.Point.Smooth
 import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Smoothness of towers of blow-ups at rational points

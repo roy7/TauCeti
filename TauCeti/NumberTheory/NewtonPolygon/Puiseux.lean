@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.Roots
+import TauCeti.NumberTheory.NewtonPolygon.Roots
 public import TauCeti.RingTheory.LaurentSeries.Puiseux.Valuation
 import TauCeti.RingTheory.LaurentSeries.Puiseux.AlgClosure
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
 
 /-!
 # Newton slopes over `K⸨X⸩` and the orders of Puiseux roots

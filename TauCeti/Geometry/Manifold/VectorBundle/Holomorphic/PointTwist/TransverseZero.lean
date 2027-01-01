@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.LinearDistortion
-public import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.EulerClass
+import TauCeti.Analysis.Complex.Wirtinger.LinearDistortion
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.EulerClass
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Negative.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Generic
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Generic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization
+public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Signs of transverse zeros of sections of complex line bundles

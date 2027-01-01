@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.GNS.RightRepresentation
-public import TauCeti.Analysis.CStarAlgebra.GNS.Uniqueness
+import TauCeti.Analysis.CStarAlgebra.GNS.Uniqueness
 public import TauCeti.Analysis.CStarAlgebra.State.Unitization
 import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 import TauCeti.Algebra.Algebra.Unitization
 import TauCeti.Analysis.Normed.Operator.Dense.Basic
+import Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional
 
 /-!
 # Unitization of the GNS representation

@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.WorkedExamples.DyadicSqrt.Five.Basic
-public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.QuadraticExtension
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Cup.PadicTwo
+import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.QuadraticExtension
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Cup.PadicTwo
 import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Evens.Kummer.Value
 import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Transfer
 import TauCeti.Algebra.Group.Units.Basic
+public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Class
+public import TauCeti.FieldTheory.GaloisCohomology.EvensNorm
+public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Basic
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Transfer
+import TauCeti.RingTheory.Norm.Quadratic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.NumberTheory.Padics.Basic
 
 /-!
 # Stiefel–Whitney and Evens values over `ℚ₂(√5)`

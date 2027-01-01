@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Geometry.RealAlgebraic.Stack.Root.Index
 import TauCeti.Algebra.Polynomial.RealClosed.Sign
+import Mathlib.FieldTheory.IsRealClosed.Real
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Data.Finset.Sort
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Stack cells from the roots of individual members

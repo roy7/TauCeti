@@ -12,6 +12,7 @@ import TauCeti.Algebra.Homology.Homotopy
 import TauCeti.Algebra.Module.GradedModule.Nakayama.Basic
 import TauCeti.Algebra.Module.Submodule.Map
 import TauCeti.CategoryTheory.EpiMono
+import TauCeti.Algebra.Category.GradedModuleCat.Abelian
 
 /-!
 # Minimal complexes of graded modules

@@ -17,6 +17,8 @@ import TauCeti.Probability.Martingale.Convergence
 import TauCeti.Probability.Martingale.CountableStopping
 import TauCeti.Probability.Martingale.MaximalInequality.FirstCrossing
 import TauCeti.Probability.Process.Stopping
+import TauCeti.Probability.Martingale.Basic
+import TauCeti.Probability.Process.StoppedValue.Basic
 
 /-!
 # The Itô–Nisio theorem for martingales

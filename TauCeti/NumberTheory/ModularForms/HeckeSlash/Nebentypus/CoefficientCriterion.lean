@@ -9,6 +9,18 @@ public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Coefficien
 public import TauCeti.NumberTheory.ModularForms.QExpansion.Positive
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.BadPrime.Eigenvector
 import TauCeti.NumberTheory.ArithmeticFunction.PrimeRecurrence
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Composite
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.LevelSupported
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Eigenvector
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Recurrence
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Composite
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Basic
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Action
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Recurrence
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import Mathlib.RingTheory.Radical.NatInt
+public import Mathlib.NumberTheory.MulChar.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The coefficient characterization of normalized modular eigenforms

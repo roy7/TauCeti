@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Gamma
-public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.SpectralIntegration
+import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.SpectralIntegration
 public import TauCeti.Probability.RandomMatrices.BetaEnsemble.Laguerre.Basic
 import TauCeti.Analysis.Matrix.PosDef.Measurable
 import TauCeti.Analysis.Matrix.Spectrum
 import TauCeti.Probability.RandomMatrices.BetaEnsemble.Eigenvalues
+public import TauCeti.RepresentationTheory.Compact.Haar
+public import TauCeti.Topology.Algebra.UnitaryGroup
 
 /-!
 # The Laguerre ensemble as the eigenvalue law of a matrix Gamma law

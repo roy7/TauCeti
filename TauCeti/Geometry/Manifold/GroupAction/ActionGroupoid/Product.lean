@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Geometry.Manifold.Algebra.Monoid
 public import TauCeti.Geometry.Manifold.GroupAction.ActionGroupoid.Basic
-public import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Geometry.Manifold.Submersion.LocalDiffeomorph
+public import Mathlib.Geometry.Manifold.Submersion
 
 /-!
 # The product atlas on an action groupoid

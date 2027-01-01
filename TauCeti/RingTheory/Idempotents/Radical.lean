@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Group.Subgroup.Map
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.Algebra.Ring.Idempotent
 public import Mathlib.Topology.Algebra.Ring.Basic
-public import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.Algebra.Group.Submonoid.Units
 public import TauCeti.Algebra.Ring.Idempotent.Units
 
 import Mathlib.Tactic.LinearCombination
@@ -17,6 +17,7 @@ import Mathlib.Tactic.NoncommRing
 import Mathlib.Topology.Algebra.Group.Units
 import TauCeti.Algebra.Group.Idempotent
 import TauCeti.Algebra.Polynomial.Semiconj
+public import Mathlib.Algebra.Group.Submonoid.Units
 
 /-!
 # The unipotent radical attached to an idempotent element

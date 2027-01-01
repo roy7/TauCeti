@@ -7,10 +7,13 @@ module
 
 public import Mathlib.RingTheory.Noetherian.Defs
 public import TauCeti.RingTheory.Affinoid.Basic
-public import TauCeti.RingTheory.Ideal.Quotient.Radical
+import TauCeti.RingTheory.Ideal.Quotient.Radical
 
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Nullstellensatz
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite infinitesimal quotients of affinoid algebras

@@ -8,7 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Boundary.DefiningFunction.Examples
 public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.InwardUnitNormal
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The gradient of the defining function of the closed unit ball

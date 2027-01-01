@@ -7,6 +7,8 @@ module
 
 public import TauCeti.GroupTheory.TitsSystem.Parabolic.Basic
 public import TauCeti.RepresentationTheory.Smooth.LocallyConstant
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Generalized Steinberg representations

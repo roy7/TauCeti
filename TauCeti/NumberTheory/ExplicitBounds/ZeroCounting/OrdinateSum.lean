@@ -9,6 +9,10 @@ public import TauCeti.Analysis.Asymptotics.BigOStar
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Multiplicity
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Meromorphic
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
+import TauCeti.Analysis.Meromorphic.Divisor
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The inverse-square sum over zeta zero ordinates

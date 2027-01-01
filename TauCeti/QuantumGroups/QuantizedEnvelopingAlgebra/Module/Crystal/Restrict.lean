@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Crystal.Operators
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Restrict
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Restrict
 public import TauCeti.RepresentationTheory.Crystal.Basis.Basic
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Restrict
 
 /-!
 # Crystal bases and restriction to the algebra of a set of simple roots

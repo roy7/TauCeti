@@ -8,6 +8,9 @@ module
 public import TauCeti.LinearAlgebra.JordanChevalley.Real.Basic
 public import TauCeti.LinearAlgebra.JordanChevalley.Matrix
 import TauCeti.LinearAlgebra.ExponentialPolynomial.Semisimple
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Real Jordan factors and the Jordan–Chevalley decomposition

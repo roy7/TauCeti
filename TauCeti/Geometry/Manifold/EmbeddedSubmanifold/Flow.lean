@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.Diffeomorph
-public import TauCeti.Dynamics.Flow.Stable
+import TauCeti.Dynamics.Flow.Diffeomorph
+import TauCeti.Dynamics.Flow.Stable
 public import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.Basic
+public import Mathlib.Dynamics.Flow
 
 /-!
 # Embedded submanifolds along a flow

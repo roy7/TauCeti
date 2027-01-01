@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.TranslationLift
+import TauCeti.AlgebraicGeometry.LineBundle.TranslationLift
 import TauCeti.AlgebraicGeometry.LineBundle.SectionLift.BaseChange
 import TauCeti.CategoryTheory.Monoidal.Grp.Translation.BaseChange
+public import TauCeti.AlgebraicGeometry.LineBundle.SectionLift
+public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Base change of commutators of lifts of translations

@@ -7,9 +7,9 @@ module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.Weierstrass
 public import Mathlib.RingTheory.LaurentSeries
-public import TauCeti.NumberTheory.ArithmeticFunction.Sigma.Congruence
+import TauCeti.NumberTheory.ArithmeticFunction.Sigma.Congruence
 public import TauCeti.NumberTheory.ArithmeticFunction.Sigma.Series
-public import TauCeti.RingTheory.HahnSeries.Map
+import TauCeti.RingTheory.HahnSeries.Map
 public import TauCeti.RingTheory.LaurentSeries.Ramified
 import TauCeti.RingTheory.HahnSeries.Inverse
 

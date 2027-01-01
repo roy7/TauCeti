@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Local
+import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Local
 public import TauCeti.CategoryTheory.Sites.Descent.Gerbe.Transport
+public import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Basic
+import TauCeti.CategoryTheory.Aut.Conjugation
 
 /-!
 # Lifting automorphisms to central sections of a gerbe with abelian inertia

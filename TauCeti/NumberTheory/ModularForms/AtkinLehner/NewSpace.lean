@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.AtkinLehner.OldSpace
-public import TauCeti.NumberTheory.ModularForms.Newforms.Nebentypus
-public import TauCeti.NumberTheory.ModularForms.Petersson.AtkinLehner
+import TauCeti.NumberTheory.ModularForms.AtkinLehner.OldSpace
+import TauCeti.NumberTheory.ModularForms.Newforms.Nebentypus
+import TauCeti.NumberTheory.ModularForms.Petersson.AtkinLehner
+public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Gamma1
+public import TauCeti.NumberTheory.ModularForms.Newforms.Basic
 
 /-!
 # Atkin–Lehner operators preserve the new subspace

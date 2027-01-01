@@ -5,8 +5,8 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorAlgebra.BaseChange
-public import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.LinearAlgebra.ExteriorAlgebra.BaseChange
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 public import Mathlib.LinearAlgebra.ExteriorPower.BaseChange
 public import TauCeti.LinearAlgebra.ExteriorPower.Square
 import Mathlib.LinearAlgebra.TensorProduct.Decomposition

@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
 import TauCeti.Geometry.RicciFlow.DistanceDistortion
 import TauCeti.Geometry.RicciFlow.MetricComparison.Completeness
 import TauCeti.Geometry.RicciFlow.Volume.Comparison
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Additive ball volume comparison under Ricci flow

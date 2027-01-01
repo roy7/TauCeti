@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.Yudovich.WeakContinuity
-public import TauCeti.Dynamics.Flow.Interval
+import TauCeti.Analysis.PDE.Incompressible.Yudovich.WeakContinuity
+import TauCeti.Dynamics.Flow.Interval
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import TauCeti.Analysis.PDE.Incompressible.BiotSavart.Flow
 import TauCeti.Analysis.PDE.Incompressible.BiotSavart.Lagrangian
@@ -14,6 +14,7 @@ import TauCeti.Analysis.PDE.Incompressible.BiotSavart.TimeContinuity
 import TauCeti.Analysis.PDE.Transport.LogLipschitz
 import TauCeti.Dynamics.Flow.LogLipschitz
 import TauCeti.Dynamics.Flow.Transport
+public import TauCeti.Analysis.PDE.Incompressible.Yudovich
 
 /-!
 # Uniqueness of Yudovich solutions

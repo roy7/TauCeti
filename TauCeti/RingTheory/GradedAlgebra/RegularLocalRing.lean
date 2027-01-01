@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.RingTheory.GradedAlgebra.Cotangent
+import TauCeti.RingTheory.GradedAlgebra.Cotangent
 import Mathlib.Algebra.Module.SpanRankOperations
 import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Ideal
 import TauCeti.RingTheory.Ideal.Cotangent.Localization
+public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 
 /-!
 # Connected graded algebras that are regular at the vertex

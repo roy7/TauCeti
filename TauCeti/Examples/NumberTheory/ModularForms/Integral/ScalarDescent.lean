@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Integral.Lattice
+import TauCeti.NumberTheory.ModularForms.Integral.Lattice
 public import TauCeti.NumberTheory.ModularForms.Integral.Rational
 import Mathlib.NumberTheory.Real.Irrational
 import TauCeti.Algebra.CharZero.RatCast
 import TauCeti.NumberTheory.ModularForms.QExpansion.Scalar
+public import TauCeti.NumberTheory.ModularForms.LevelOne.Newform
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rational descent and integrality on the discriminant line

@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Cohomology.Ring
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Infinite
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Cohomology.Ring
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Infinite
+public import TauCeti.Topology.CWComplex.Classical.RealProjective.Grassmannian
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
+import TauCeti.AlgebraicTopology.Cohomology.ConnectedMap
+import TauCeti.Algebra.DirectSum.Pow
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Dimension.FinrankOne
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The mod `2` cohomology ring of infinite real projective space

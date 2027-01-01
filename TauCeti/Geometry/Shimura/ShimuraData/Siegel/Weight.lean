@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Shimura.ShimuraData.Siegel.Points
+import TauCeti.Geometry.Shimura.ShimuraData.Siegel.Points
 public import TauCeti.Geometry.Shimura.ShimuraData.Weight
 import TauCeti.Geometry.Shimura.ShimuraData.GL2.Weight
+public import TauCeti.Geometry.Shimura.ShimuraData.Siegel.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The weight of the Siegel datum

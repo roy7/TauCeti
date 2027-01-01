@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
-public import TauCeti.RepresentationTheory.Quiver.Representation.DimensionVector
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
+import TauCeti.RepresentationTheory.Quiver.Representation.DimensionVector
+public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
 
 /-!
 # Dimension vectors of isomorphism classes of indecomposables

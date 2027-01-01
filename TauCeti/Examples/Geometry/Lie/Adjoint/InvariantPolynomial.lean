@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Geometry.Lie.Adjoint.InvariantPolynomial
 public import TauCeti.Analysis.Matrix.Normed
-public import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
+import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 import Mathlib.LinearAlgebra.Matrix.Swap
 import TauCeti.Geometry.Lie.Adjoint.Units.Basic
+public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 
 /-!
 # Invariant polynomials on real matrices

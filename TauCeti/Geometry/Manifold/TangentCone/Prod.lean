@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.TangentCone.Basic
 import TauCeti.Analysis.Calculus.TangentCone.Prod
 import TauCeti.Geometry.Manifold.ExtChartAt
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Tangent cones of products of sets

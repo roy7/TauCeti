@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGlueing.Torsion
-public import TauCeti.RingTheory.KoszulComplex.Ext
+import TauCeti.RingTheory.FormalGlueing.Torsion
+import TauCeti.RingTheory.KoszulComplex.Ext
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
+public import TauCeti.Algebra.Homology.LinearYoneda
+public import TauCeti.RingTheory.KoszulComplex.Basic
 
 /-!
 # From Koszul coefficient comparison to cyclic extensions

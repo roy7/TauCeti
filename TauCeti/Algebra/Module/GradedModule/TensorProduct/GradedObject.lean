@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 public import Mathlib.CategoryTheory.GradedObject.Monoidal
 public import TauCeti.Algebra.Module.GradedModule.GradedObject
-public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
+import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.KoszulComm
 import Mathlib.Algebra.Category.ModuleCat.EpiMono
 

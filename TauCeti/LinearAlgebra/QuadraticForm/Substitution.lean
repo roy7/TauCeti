@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.CasselsPfister
+import TauCeti.LinearAlgebra.QuadraticForm.CasselsPfister
 import Mathlib.Algebra.MvPolynomial.Polynomial
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.LinearAlgebra.Pi
 import Mathlib.Tactic.ComputeDegree
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Reflection
+import TauCeti.LinearAlgebra.QuadraticForm.PurelyTranscendental
+public import TauCeti.LinearAlgebra.QuadraticForm.ExtendScalars
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
 
 /-!
 # The substitution principle and the representation theorem

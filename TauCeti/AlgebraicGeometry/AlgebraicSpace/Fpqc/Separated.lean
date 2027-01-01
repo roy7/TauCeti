@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
 public import TauCeti.CategoryTheory.Sites.Over.Basic
 import Mathlib.CategoryTheory.ExtremalEpi
+import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic
 
 /-!
 # Sections of algebraic spaces are determined after an fpqc base change

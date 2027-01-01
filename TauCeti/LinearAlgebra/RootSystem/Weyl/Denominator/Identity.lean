@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Alternating
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Alternating
 -- Non-public: the positive-cone argument is used only inside proofs.
 import TauCeti.LinearAlgebra.RootSystem.DominantCone
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Numerator
+import TauCeti.LinearAlgebra.RootSystem.Reduced
 
 /-!
 # The Weyl denominator identity

@@ -7,14 +7,16 @@ module
 
 public import TauCeti.AlgebraicGeometry.Grassmannian.HopfIdeal
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Comap.Basic
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.IdealLocus
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.IdealLocus.BaseChange
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Properties
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.IdealLocus
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.IdealLocus.BaseChange
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Properties
 public import TauCeti.AlgebraicGeometry.Modules.Tilde.Pullback.Sections
-public import TauCeti.Algebra.Bialgebra.BaseChange
+import TauCeti.Algebra.Bialgebra.BaseChange
 
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
-import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.BaseChange
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 
 /-!
 # The closed subscheme of Hopf ideals in the relative Grassmannian

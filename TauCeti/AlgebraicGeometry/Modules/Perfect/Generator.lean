@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Koszul
 import TauCeti.AlgebraicGeometry.Modules.Derived.Locality
 import TauCeti.AlgebraicGeometry.Modules.Perfect.DirectImage
 import TauCeti.AlgebraicGeometry.Modules.Perfect.Extension
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 
 /-!
 # A perfect generator of `D_QCoh` on a quasi-compact quasi-separated scheme

@@ -10,7 +10,8 @@ public import Mathlib.LinearAlgebra.ExteriorPower.Basic
 public import TauCeti.Algebra.Lie.Derivation.Basic
 import TauCeti.Algebra.BigOperators.Ring.List
 import TauCeti.Algebra.DirectSum.Internal
-import TauCeti.LinearAlgebra.ExteriorAlgebra.Derivation.Basic
+public import TauCeti.LinearAlgebra.ExteriorAlgebra.Derivation.Basic
+import Mathlib.LinearAlgebra.ExteriorAlgebra.Basis
 
 /-!
 # Derivations of an exterior algebra induced by endomorphisms

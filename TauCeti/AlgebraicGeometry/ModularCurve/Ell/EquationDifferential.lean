@@ -8,7 +8,11 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.InvariantDifferential.Weierstrass
 public import TauCeti.AlgebraicGeometry.ModularCurve.Ell.InvariantDifferential
 public import TauCeti.AlgebraicGeometry.ModularCurve.Ell.Weierstrass
-public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+public import TauCeti.AlgebraicGeometry.LineBundle.Power.Sections
+public import Mathlib.AlgebraicGeometry.Group.Affine
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Sections of `ω^{⊗k}` on the elliptic curve of an equation

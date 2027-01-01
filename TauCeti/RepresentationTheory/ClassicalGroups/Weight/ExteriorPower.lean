@@ -8,7 +8,12 @@ module
 -- The exterior-power representation of `GL n k` and the basis of `⋀[k]^d (Fin n → k)`.
 public import TauCeti.RepresentationTheory.ClassicalGroups.ExteriorPower
 -- The weight spaces of a representation with a basis of weight vectors.
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basis
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basis
+public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.Diagonal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The weights of an exterior power of the standard representation

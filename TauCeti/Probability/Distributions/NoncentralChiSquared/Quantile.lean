@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.NoncentralChiSquared.Cdf
+import TauCeti.Probability.Distributions.NoncentralChiSquared.Cdf
 public import TauCeti.Probability.Quantile
 import Mathlib.Topology.Instances.EReal.Lemmas
+public import TauCeti.Probability.Distributions.NoncentralChiSquared.Basic
+import TauCeti.Probability.Distributions.Dirac
 
 /-!
 # Quantiles of noncentral chi-squared laws

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
 import TauCeti.Algebra.GroupWithZero.Pi
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Affine parametrization of vectors dual to `e_a` on a floor

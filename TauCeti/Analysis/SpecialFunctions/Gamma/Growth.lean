@@ -6,7 +6,7 @@ Authors: OpenAI Codex
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup
-public import TauCeti.Analysis.SpecialFunctions.Log.TwoAdd
+import TauCeti.Analysis.SpecialFunctions.Log.TwoAdd
 
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.Exp.RpowMul

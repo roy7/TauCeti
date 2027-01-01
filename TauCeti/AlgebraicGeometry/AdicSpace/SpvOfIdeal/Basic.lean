@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Basic
 public import TauCeti.RingTheory.Valuation.CofinalIdeal.Greatest
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The subspace `Spv (A, I)` of the valuation spectrum

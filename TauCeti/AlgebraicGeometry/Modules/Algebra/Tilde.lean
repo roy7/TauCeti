@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.Algebra.Functoriality
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Module maps from `M~` to a function algebra

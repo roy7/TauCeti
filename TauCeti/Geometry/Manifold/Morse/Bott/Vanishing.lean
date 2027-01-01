@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Sublevel
-public import TauCeti.Geometry.Manifold.Morse.Bott.Family
-public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.TwistedHomology
+import TauCeti.AlgebraicTopology.Singular.Sublevel
+import TauCeti.Geometry.Manifold.Morse.Bott.Family
+import TauCeti.Geometry.Manifold.Morse.Bott.Thom.TwistedHomology
+public import TauCeti.Geometry.Manifold.Morse.Bott.Family.NegativeOrientation
+import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Basic
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.AlgebraicTopology.Singular.Relative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Vanishing of homology from a Morse–Bott function over any ring

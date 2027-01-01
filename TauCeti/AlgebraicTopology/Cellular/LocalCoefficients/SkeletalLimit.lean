@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Chains
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Tower
 public import TauCeti.Topology.CWComplex.Classical.Skeleton.Colimit
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Cochains of a CW complex with values in a local system as a limit over its skeleta

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.BaseChange
-public import TauCeti.Algebra.Module.LocalizedModule.BaseChange
+import TauCeti.Algebra.Module.LocalizedModule.BaseChange
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
-public import TauCeti.Topology.Algebra.Module.GroupAction
+import TauCeti.Topology.Algebra.Module.GroupAction
 public import TauCeti.Topology.Algebra.Module.LatticeTopology
 
 /-!

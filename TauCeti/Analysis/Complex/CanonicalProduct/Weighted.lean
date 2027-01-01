@@ -5,8 +5,10 @@ Authors: Claude Code
 -/
 module
 
-public import TauCeti.Analysis.Complex.CanonicalProduct.Convergence
+import TauCeti.Analysis.Complex.CanonicalProduct.Convergence
 public import Mathlib.Analysis.Meromorphic.Divisor
+public import TauCeti.Analysis.Complex.CanonicalProduct.ElementaryFactor
+public import Mathlib.Topology.Algebra.InfiniteSum.UniformOn
 
 /-!
 # Genus-one products with prescribed weighted zeros

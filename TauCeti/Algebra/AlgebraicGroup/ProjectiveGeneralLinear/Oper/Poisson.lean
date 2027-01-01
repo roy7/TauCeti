@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Hamiltonian
-public import TauCeti.Algebra.Polynomial.Laurent.Derivative
-public import TauCeti.RingTheory.Poisson.MvPolynomial
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Hamiltonian
+import TauCeti.Algebra.Polynomial.Laurent.Derivative
+import TauCeti.RingTheory.Poisson.MvPolynomial
 import TauCeti.Algebra.Ring.Invertible
 import TauCeti.RingTheory.MvPolynomial.Derivation
+public import TauCeti.RingTheory.Poisson.Basic
+public import TauCeti.RingTheory.LaurentSeries.ResiduePairing
+public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Coordinate
+import Mathlib.RingTheory.MvPolynomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Poisson bracket of `PGL₂`-opers and the Virasoro relations

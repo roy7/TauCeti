@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Laurent.Limit
+import Mathlib.Algebra.Order.Floor.Semifield
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Checks for the Laurent presentation of cyclotomic completions

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.HopfAlgebra
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Antipode
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Antipode
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basic
 
 /-!
 # The order filtration of a Kostant integral form

@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
+import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
 public import TauCeti.Algebra.Bialgebra.GroupLike.Map
+public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
 
 /-!
 # Extending homomorphisms of group-like elements

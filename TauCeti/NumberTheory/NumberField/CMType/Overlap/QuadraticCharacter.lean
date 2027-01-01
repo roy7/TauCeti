@@ -11,6 +11,7 @@ import Mathlib.NumberTheory.NumberField.CMField
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Ring.Aut
 import TauCeti.FieldTheory.IsAlgClosed.AlgebraicEmbedding
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # The average CM character as an induced quadratic character

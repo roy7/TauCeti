@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.NormalForm.SymplecticSlice
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Cone.Chart
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.NormalForm.SymplecticSlice
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Cone.Chart
 import TauCeti.Geometry.Lie.Subgroup.Embedded
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Cone.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LinearNormalForm
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Slice.Module
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.OrbitPreimage
+public import TauCeti.Topology.Constructions.OpenCone
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.ProperAction.Orbit
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Conical charts of a singular reduced space at every point

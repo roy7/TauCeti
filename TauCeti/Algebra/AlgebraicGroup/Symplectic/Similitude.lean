@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.Basic
 import TauCeti.LinearAlgebra.Matrix.Congruence.Conjugation
 

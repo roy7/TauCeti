@@ -10,6 +10,7 @@ import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
 import TauCeti.Analysis.Matrix.IterativeMethods.Chebyshev
 import TauCeti.Analysis.Matrix.PosDef.Pencil
 import TauCeti.Analysis.Matrix.Sqrt
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Convergence of preconditioned conjugate gradients

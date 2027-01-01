@@ -13,12 +13,12 @@ Released under the Apache 2.0 license.
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
+import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
 public import Mathlib.Analysis.InnerProductSpace.Positive
 public import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
 public import Mathlib.MeasureTheory.Measure.MutuallySingular
 public import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
-public import TauCeti.MeasureTheory.Measure.DisjointUnion
+import TauCeti.MeasureTheory.Measure.DisjointUnion
 import TauCeti.Analysis.InnerProductSpace.Parallelogram
 import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 

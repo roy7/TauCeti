@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MilnorK.Grading
-public import TauCeti.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
+import TauCeti.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 public import TauCeti.RingTheory.Valuation.Discrete.TameSymbol.SymbolGroup
 import Mathlib.RingTheory.DedekindDomain.AdicValuation.Ramification
 import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
+public import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 
 /-!
 # The tame symbol of a discrete valuation ring on Milnor K-theory

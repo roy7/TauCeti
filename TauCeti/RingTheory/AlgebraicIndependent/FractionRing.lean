@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Localization.FractionRing
+import TauCeti.RingTheory.Localization.FractionRing
 public import Mathlib.RingTheory.AlgebraicIndependent.Defs
 
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.Algebra.MvPolynomial.Eval
+public import Mathlib.RingTheory.Localization.FractionRing
 
 /-!
 # Fraction fields from algebraically independent families

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.CentralSimple.Even
-public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.CentralSimple.Even
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
 
 import Mathlib.Algebra.Central.Basic
 import Mathlib.LinearAlgebra.Projection
@@ -14,6 +14,9 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
 import TauCeti.LinearAlgebra.CliffordAlgebra.PBW
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalBasis
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
+public import Mathlib.LinearAlgebra.CliffordAlgebra.Grading
+public import Mathlib.Algebra.Central.Defs
 
 /-!
 # The centre of a Clifford algebra

@@ -10,7 +10,7 @@ public import Mathlib.MeasureTheory.Group.Defs
 public import Mathlib.NumberTheory.LocalField.Basic
 public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
 public import TauCeti.MeasureTheory.Group.LocalFieldScaling
-public import TauCeti.RingTheory.Polynomial.Eisenstein.LocalRing
+import TauCeti.RingTheory.Polynomial.Eisenstein.LocalRing
 public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 import TauCeti.NumberTheory.LocalField.Uniformizer
 import TauCeti.RingTheory.DiscreteValuationRing.Basic

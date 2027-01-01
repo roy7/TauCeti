@@ -17,6 +17,7 @@ import TauCeti.Probability.Process.Adapted
 import TauCeti.Probability.Process.HittingTime.Sampled
 import TauCeti.Topology.ContinuousOn.Dense
 import TauCeti.Topology.Order.LeftRight
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Continuous local martingales and the plateaus of their quadratic variation

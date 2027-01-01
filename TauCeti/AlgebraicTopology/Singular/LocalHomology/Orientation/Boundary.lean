@@ -6,15 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalHomeomorph
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Chart
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Chart
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Corners.Basic
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.System
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.System
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Real
 public import TauCeti.Geometry.Manifold.Boundary.Charts
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Product
 import Mathlib.AlgebraicTopology.FundamentalGroupoid.InducedMaps
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Atlas
 import TauCeti.Geometry.Manifold.ModelTransport.Finrank
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
 
 /-!
 # The orientation local system along the boundary

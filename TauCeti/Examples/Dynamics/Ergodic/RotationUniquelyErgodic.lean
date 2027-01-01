@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.RotationUniquelyErgodic
-public import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+import TauCeti.Dynamics.Ergodic.RotationUniquelyErgodic
+import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
 public import Mathlib.Topology.Instances.AddCircle.DenseSubgroup
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
+public import TauCeti.Dynamics.Ergodic.InvariantProbabilities
 
 /-!
 # Worked examples: rotations of the circle

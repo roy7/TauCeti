@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Symplectic.Floer.Continuation.AlmostComplex
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition.Clamp
 import Mathlib.Geometry.Manifold.Algebra.LieGroup
 import Mathlib.Geometry.Manifold.Algebra.SMul
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Basic
+import TauCeti.Geometry.Symplectic.Cayley.Smooth
 
 /-!
 # Almost complex structures along the pair-of-pants continuation family

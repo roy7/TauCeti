@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.Adjunction.Restrict
 public import Mathlib.CategoryTheory.Adjunction.Unique
 public import TauCeti.Algebra.Homology.DerivedCategory.InternalHom.Basic
 public import TauCeti.Algebra.Homology.InternalHomComplex.Adjunction
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivabilityStructure
+import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivabilityStructure
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Basic
 
 /-!

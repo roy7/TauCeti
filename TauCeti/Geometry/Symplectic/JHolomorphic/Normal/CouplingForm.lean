@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Taming
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Taming
 public import TauCeti.Geometry.Symplectic.MinimalCoupling
 public import Mathlib.Analysis.InnerProductSpace.TwoDim
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
 import TauCeti.Data.Fin.VecNotation
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Rescaling
+import TauCeti.Analysis.Normed.Module.Alternating.Curry
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The coupling form of a Hermitian connection on the normal line

@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import Mathlib.Topology.JacobsonSpace
-public import TauCeti.Topology.Closure
+import TauCeti.Topology.Closure
 
 /-!
 # Closed points of Jacobson spaces

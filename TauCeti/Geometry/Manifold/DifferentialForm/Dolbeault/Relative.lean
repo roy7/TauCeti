@@ -8,9 +8,11 @@ module
 public import Mathlib.Algebra.Homology.Embedding.Extend
 public import Mathlib.Algebra.Homology.HomotopyCategory.Pretriangulated
 public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCocone.Relative
-public import TauCeti.Algebra.Homology.ModuleCat.Extend
-public import TauCeti.Algebra.Homology.ModuleCat.Shift.Sequence
+import TauCeti.Algebra.Homology.ModuleCat.Extend
+import TauCeti.Algebra.Homology.ModuleCat.Shift.Sequence
 public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Cohomology
+import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ComplexManifold
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The relative Dolbeault complex of an open pair

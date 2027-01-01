@@ -9,6 +9,10 @@ public import TauCeti.Probability.MarkovChain.CoverTime
 public import Mathlib.NumberTheory.Harmonic.Defs
 import TauCeti.NumberTheory.Harmonic.FinsetRecursion
 import TauCeti.Probability.MarkovChain.StrongMarkov.Lintegral
+import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Process.StoppedValue.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Matthews' bounds on the mean cover time

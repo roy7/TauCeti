@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Semiample.Contraction.BaseChange
+import TauCeti.AlgebraicGeometry.LineBundle.Semiample.Contraction.BaseChange
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Fiber.DimensionOne
+public import TauCeti.AlgebraicGeometry.Morphisms.Contraction.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
+public import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple
+public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The contraction of an invertible sheaf on a family of curves

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Average
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
 public import TauCeti.MeasureTheory.Measure.Haar.Quotient
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.MeasureTheory.Group.Action
@@ -14,6 +14,11 @@ import TauCeti.MeasureTheory.Group.FundamentalDomain.Discrete
 import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.MeasureTheory.Group.QuotientGroup
 import TauCeti.MeasureTheory.Measure.Count.Basic
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+import TauCeti.MeasureTheory.Measure.Haar.Basic
+import TauCeti.MeasureTheory.Measure.Count.Topology
+import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
+import TauCeti.GroupTheory.Coset.Basic
 
 /-!
 # Periodic means via orbit cutoffs

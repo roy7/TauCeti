@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Wirtinger
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
+import TauCeti.Analysis.Fourier.Wirtinger
+import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
 public import TauCeti.Analysis.Sobolev.W1p.Basic
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+public import Mathlib.MeasureTheory.Integral.IntervalAverage
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sharp periodic Wirtinger inequality for weak derivatives

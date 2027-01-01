@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.Continuity
+import TauCeti.RingTheory.Affinoid.Continuity
 import TauCeti.Analysis.Normed.Operator.ContinuousLinearEquiv
+public import TauCeti.RingTheory.Affinoid.Basic
+public import TauCeti.RingTheory.Huber.PowerBounded
 
 /-!
 # Invariance of boundedness and power-boundedness under changes of affinoid norm

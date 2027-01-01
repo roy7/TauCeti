@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.PosDef
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Instances.Matrix
 import Mathlib.Tactic.Abel
 import TauCeti.Algebra.Star.SelfAdjoint
 import TauCeti.Analysis.Matrix.DiscreteLyapunov
 import TauCeti.Analysis.Matrix.SpectralPower
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import TauCeti.Topology.Algebra.IsOpenUnits
+public import Mathlib.Topology.Algebra.TopologicallyNilpotent
 
 /-!
 # The Householder–John theorem

@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Basic
 public import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
 public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 import TauCeti.NumberTheory.Padics.Module
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Torsion in the p-adic completion of a multiplicative group

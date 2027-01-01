@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.Computability
-public import TauCeti.GroupTheory.FreeGroup.Reduce
+import TauCeti.GroupTheory.FreeGroup.Computability
+import TauCeti.GroupTheory.FreeGroup.Reduce
 import Mathlib.Algebra.Order.BigOperators.Group.List
+public import Mathlib.Computability.Primrec.List
+public import Mathlib.GroupTheory.FreeGroup.Reduce
 
 /-!
 # Primitive-recursive substitution of free-group words

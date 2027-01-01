@@ -8,7 +8,21 @@ module
 public import TauCeti.AlgebraicTopology.DGNerve.ConeSquare.Basic
 public import TauCeti.AlgebraicTopology.Quasicategory.Stable.Fiber
 import TauCeti.AlgebraicTopology.Quasicategory.Limit.EquivalenceSquare
-public import TauCeti.AlgebraicTopology.DGNerve.Zero
+import TauCeti.AlgebraicTopology.DGNerve.Zero
+import TauCeti.AlgebraicTopology.DGNerve.Equivalence
+import TauCeti.AlgebraicTopology.DGNerve.Quasicategory
+import TauCeti.Algebra.Homology.HomotopyCofiber
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Special cases of mapping cones and cocones in the dg nerve

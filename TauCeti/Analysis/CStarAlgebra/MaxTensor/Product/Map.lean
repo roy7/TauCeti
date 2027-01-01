@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.MaxTensor.Map
+import TauCeti.Analysis.CStarAlgebra.MaxTensor.Map
 public import TauCeti.Analysis.CStarAlgebra.MaxTensor.Product
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Functoriality and the flip of the maximal C*-tensor product

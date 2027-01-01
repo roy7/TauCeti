@@ -20,6 +20,10 @@ import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.RepNorm
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Ideles.GaloisModule
 import TauCeti.NumberTheory.ClassFieldTheory.Global.PlacewiseCohomology
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Galois.Invariance
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Galois.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Hilbert 90 on norm-one ideles

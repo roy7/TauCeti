@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Quaternion.NormForm
-public import TauCeti.Algebra.Quaternion.Split
-public import TauCeti.Algebra.Quaternion.SymbolEquiv
+import TauCeti.Algebra.Quaternion.Split
+import TauCeti.Algebra.Quaternion.SymbolEquiv
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Field.Basic
 import TauCeti.Algebra.Ring.Invertible
+public import Mathlib.Algebra.QuadraticAlgebra.Basic
 
 /-!
 # The splitting criterion for quaternion algebras

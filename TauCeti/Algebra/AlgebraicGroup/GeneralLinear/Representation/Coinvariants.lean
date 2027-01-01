@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Representation
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.NaturalAction
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.PointSeparation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Invariants of a comodule algebra of the general linear group

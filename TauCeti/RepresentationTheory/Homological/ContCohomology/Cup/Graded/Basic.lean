@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.BilinearMap.IntLinear
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
-public import TauCeti.Topology.CompactOpen
+import TauCeti.Topology.CompactOpen
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Alexander–Whitney cup product on homogeneous cochains

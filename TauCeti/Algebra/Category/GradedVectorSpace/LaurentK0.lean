@@ -11,6 +11,9 @@ public import TauCeti.Algebra.Homology.EulerCharacteristic.GradedDimension
 public import TauCeti.CategoryTheory.Exact.Graded.FullSubcategory
 public import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.Basic
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+import Mathlib.Algebra.NoZeroSMulDivisors.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The graded Grothendieck group of finite-dimensional graded vector spaces

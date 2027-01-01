@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.Extension
-public import TauCeti.Analysis.Normed.Operator.Dense.Basic
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
+import TauCeti.Analysis.Fourier.Multiplier.Extension
+import TauCeti.Analysis.Normed.Operator.Dense.Basic
+import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
+public import Mathlib.Analysis.Fourier.FourierTransform
 
 /-!
 # Strong convergence from agreement on compact frequency sets

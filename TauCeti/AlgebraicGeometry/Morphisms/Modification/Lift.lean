@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Comma.Over.OverClass
+import TauCeti.CategoryTheory.Comma.Over.OverClass
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.FunctionField
-public import TauCeti.AlgebraicGeometry.Morphisms.Proper.Lift
+import TauCeti.AlgebraicGeometry.Morphisms.Proper.Lift
 import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Centre
+public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Lifting dominant morphisms along modifications

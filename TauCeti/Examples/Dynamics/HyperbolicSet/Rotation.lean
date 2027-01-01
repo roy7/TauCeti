@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.HyperbolicSet.Linear
+import TauCeti.Dynamics.HyperbolicSet.Linear
 public import Mathlib.Analysis.Complex.Isometry
+public import TauCeti.Dynamics.HyperbolicSet.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+public import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
 
 /-!
 # Rotations of the plane are not hyperbolic

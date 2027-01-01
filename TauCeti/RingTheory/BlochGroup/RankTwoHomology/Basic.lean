@@ -8,8 +8,8 @@ module
 public import TauCeti.LinearAlgebra.Projectivization.Cardinality
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.FactorSwap
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.Configuration
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.Transgression
-public import TauCeti.RingTheory.BlochGroup.Basic
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.Transgression
+import TauCeti.RingTheory.BlochGroup.Basic
 public import TauCeti.RingTheory.BlochGroup.BoundaryLift
 public import TauCeti.RingTheory.BlochGroup.ConfigurationHomology
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.ProjectiveLine.Basic

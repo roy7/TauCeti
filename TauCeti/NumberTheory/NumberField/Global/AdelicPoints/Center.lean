@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Center
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Center
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Basic
-public import TauCeti.Topology.Algebra.PointTopology.HopfIdeal
+import TauCeti.Topology.Algebra.PointTopology.HopfIdeal
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.HopfIdeal
 

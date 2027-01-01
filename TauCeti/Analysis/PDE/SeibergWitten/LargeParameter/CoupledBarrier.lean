@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.BarrierGradient
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.BarrierGradient
 import TauCeti.Analysis.Calculus.DifferentialForm.Curl
 import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Curvature
 import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.FlatChart
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.HermitianBarrier
+public import TauCeti.Analysis.PDE.SeibergWitten.FlatWeitzenbock
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.MinimumPrinciple
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Hermitian
+public import TauCeti.Analysis.Calculus.DifferentialForm.Codifferential
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Hermitian barrier coupled with `r |β|²`

@@ -12,6 +12,7 @@ import TauCeti.Analysis.AbsoluteValue.Extension.Tower
 import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
 import TauCeti.Analysis.Normed.Ring.WithAbs
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
+import TauCeti.Analysis.AbsoluteValue.Extension.GeometricallyReduced
 
 /-!
 # Finite extensions of generalized global fields

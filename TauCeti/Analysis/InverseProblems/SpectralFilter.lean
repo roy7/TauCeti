@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Diagonal
-public import TauCeti.Analysis.InverseProblems.Picard
+import TauCeti.Analysis.InverseProblems.Picard
 public import TauCeti.Analysis.InverseProblems.RegularizationScheme
 import TauCeti.Analysis.InnerProductSpace.OrthogonalFamily
+public import TauCeti.Analysis.InverseProblems.SingularSystem
 
 /-!
 # Spectral filters and the spectral cut-off

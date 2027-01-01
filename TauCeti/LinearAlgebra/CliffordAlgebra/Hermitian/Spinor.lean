@@ -18,6 +18,8 @@ import TauCeti.Analysis.Normed.Module.QuadraticMap
 import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
 import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 import TauCeti.RepresentationTheory.Spin.Polarization.Fock.Metric
+import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Compatible Hermitian metrics on spinor modules

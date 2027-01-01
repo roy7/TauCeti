@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Schrodinger.Duhamel
-public import TauCeti.Analysis.Semigroups.CauchyProblem.Unitary
+import TauCeti.Analysis.Semigroups.CauchyProblem.Unitary
 import Mathlib.Analysis.Distribution.FourierMultiplier
 import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.PDE.HeatKernel.Core
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Weak solutions of the Schrödinger equation

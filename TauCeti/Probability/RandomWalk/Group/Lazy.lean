@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.Distributions.Binomial
 public import TauCeti.Probability.Kernel.Lazy
-public import TauCeti.Probability.Kernel.OfFunOfCountable
+import TauCeti.Probability.Kernel.OfFunOfCountable
 public import TauCeti.Probability.MarkovChain.RandomWalk
 public import TauCeti.Probability.RandomWalk.Group.AvezEntropy
 public import TauCeti.Probability.RandomWalk.Group.Speed
@@ -20,6 +20,7 @@ import TauCeti.MeasureTheory.Integral.Bind
 import TauCeti.Probability.Distributions.Binomial.Basic
 import TauCeti.Probability.Distributions.Binomial.LIntegral
 import TauCeti.Topology.Instances.ENNReal
+import TauCeti.InformationTheory.PartitionEntropy.Convolution
 
 /-!
 # Lazy random walks

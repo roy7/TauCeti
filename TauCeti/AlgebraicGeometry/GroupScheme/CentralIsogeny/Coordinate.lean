@@ -5,11 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
 public import TauCeti.AlgebraicGeometry.GroupScheme.CentralIsogeny.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
+public import Mathlib.AlgebraicGeometry.Group.Affine
 
 /-!
 # Coordinate criterion for central kernels

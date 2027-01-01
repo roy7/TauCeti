@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.ClosedSubmodule
-public import TauCeti.RingTheory.Huber.ModuleTopology.Complete
+import TauCeti.RingTheory.Huber.ClosedSubmodule
+import TauCeti.RingTheory.Huber.ModuleTopology.Complete
 public import TauCeti.RingTheory.Huber.NoetherianType.HuberStandard
-public import TauCeti.Topology.Algebra.Ring.Ideal
+import TauCeti.Topology.Algebra.Ring.Ideal
 
 import TauCeti.Topology.Maps.OpenQuotient
+import TauCeti.Topology.Algebra.Group.FirstCountable
 
 /-!
 # Ideals and quotients of Huber rings of noetherian type and in Huber's standing class

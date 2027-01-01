@@ -10,6 +10,7 @@ public import Mathlib.Geometry.Manifold.HasGroupoid
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 
 /-!
 # Maximal atlases under structomorphisms and diffeomorphisms

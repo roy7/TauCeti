@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Representation
-public import TauCeti.NumberTheory.QuadraticForm.Global.Operations
+import TauCeti.LinearAlgebra.QuadraticForm.Representation
+import TauCeti.NumberTheory.QuadraticForm.Global.Operations
 import Mathlib.RingTheory.Finiteness.Descent
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Transport
+public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 
 /-!
 # Local properties of quadratic forms over number fields

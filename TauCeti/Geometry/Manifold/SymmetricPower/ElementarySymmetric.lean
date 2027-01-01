@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
-import TauCeti.Analysis.Polynomial.SymmetricPower
+import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
+public import TauCeti.Analysis.Polynomial.SymmetricPower
+public import TauCeti.Geometry.Manifold.SymmetricPower
+public import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # The elementary symmetric chart of `Sym ℂ n` is a biholomorphism onto `ℂⁿ`

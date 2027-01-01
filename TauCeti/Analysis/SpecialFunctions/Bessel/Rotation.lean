@@ -14,6 +14,7 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.Analysis.SpecialFunctions.Pow.Sector
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.TwoMulIntMulPi
+import TauCeti.Analysis.Complex.IntegerCompl
 
 /-!
 # Bessel functions across the cut: rotation of the argument and conjugation

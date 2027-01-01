@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Exact.DerivedCategory.Singularity.Stable.Functor
 public import TauCeti.CategoryTheory.Exact.Karoubi.Stable
+import TauCeti.CategoryTheory.Exact.DerivedCategory.Singularity.KellerVossieck
 
 /-!
 # The singularity category of the idempotent completion

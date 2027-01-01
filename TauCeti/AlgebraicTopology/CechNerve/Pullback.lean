@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.CechNerve
-public import TauCeti.CategoryTheory.Limits.Shapes.WidePullback.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.WidePullback.Basic
 
 /-!
 # Base change of Čech nerves

@@ -11,6 +11,7 @@ public import TauCeti.Probability.Martingale.Transform.Basic
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Matrix
 import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Matrix
 import TauCeti.Probability.Martingale.Transform.Matrix
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Interpolation of finite scalar martingale transforms

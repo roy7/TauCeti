@@ -11,6 +11,7 @@ import Mathlib.Data.Finset.Sort
 import Mathlib.Tactic.FinCases
 import TauCeti.ModelTheory.Substructures
 import TauCeti.Order.Hom.Basic
+import TauCeti.ModelTheory.Syntax
 
 /-!
 # The Ehrenfeucht–Mostowski term model of a Skolem template

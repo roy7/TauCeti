@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.GramSchmidt
+import TauCeti.Topology.VectorBundle.GramSchmidt
 public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
 
 /-!

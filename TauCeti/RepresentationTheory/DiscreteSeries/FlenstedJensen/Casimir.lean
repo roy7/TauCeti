@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.DiscreteSeries.DoubledParameter
-public import TauCeti.RepresentationTheory.DiscreteSeries.FlenstedJensen.Splitting
-public import TauCeti.RepresentationTheory.DiscreteSeries.RightDeriv
+import TauCeti.RepresentationTheory.DiscreteSeries.FlenstedJensen.Splitting
+import TauCeti.RepresentationTheory.DiscreteSeries.RightDeriv
 import TauCeti.Analysis.Calculus.ContDiff.Matrix
 import TauCeti.Analysis.Calculus.RightLineDeriv.Integral
 import TauCeti.Analysis.Calculus.RightLineDeriv.PrincipalMinorProd
@@ -15,6 +15,12 @@ import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.CompactPart
 import TauCeti.Analysis.Matrix.Normed
 import TauCeti.Analysis.Matrix.UnitaryGroup.PrincipalMinor.ParametricIntegral
 import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.Order
+public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.Lie
+public import TauCeti.RepresentationTheory.DiscreteSeries.FlenstedJensen
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.PrincipalMinorProd
+public import TauCeti.Analysis.Matrix.Accretive
+public import TauCeti.Analysis.Calculus.RightLineDeriv.Casimir
+public import TauCeti.Algebra.Lie.GeneralLinear.Casimir.Relation
 
 /-!
 # The Casimir eigenvalue of Flensted-Jensen's function

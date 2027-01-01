@@ -8,6 +8,11 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.NormalizedDefiningFunction
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Basic
 import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.ConcaveLevelSet.Stability
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.SignedDistance
+public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Slight enlargements of regular domains

@@ -12,6 +12,7 @@ import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Covolume
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.ThetaProduct.Basic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Scale.Criterion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Uniform vacuum scales across the cyclotomic host tower

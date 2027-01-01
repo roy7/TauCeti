@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
-public import TauCeti.RingTheory.Perfectoid.Padic
+import TauCeti.RingTheory.Perfectoid.Padic
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
 import Mathlib.FieldTheory.Galois.Profinite
 import TauCeti.RingTheory.Perfectoid.PreTilt.TransitiveAction
+import TauCeti.FieldTheory.Galois.IsometricAction
+public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Transitivity of the Galois action on towers of roots in the tilt of `𝓞_ℂ_[p]`

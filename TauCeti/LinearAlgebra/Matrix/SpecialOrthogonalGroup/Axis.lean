@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
-public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Frame
+import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Frame
 
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.CrossProduct
 import TauCeti.Data.Matrix.DotProduct
+public import Mathlib.LinearAlgebra.UnitaryGroup
+public import Mathlib.LinearAlgebra.CrossProduct
 
 /-!
 # The axis of a rotation of `ℝ³`

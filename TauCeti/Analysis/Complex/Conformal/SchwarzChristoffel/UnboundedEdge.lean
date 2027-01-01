@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.ClosedEdge
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.ClosedEdge
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Basic
-public import TauCeti.Analysis.Convex.Segment.Basic
-public import TauCeti.Algebra.Order.BigOperators.Sum.Filter
-public import TauCeti.Topology.Order.Interval.Basic
+import TauCeti.Analysis.Convex.Segment.Basic
+import TauCeti.Algebra.Order.BigOperators.Sum.Filter
+import TauCeti.Topology.Order.Interval.Basic
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Boundary
 
 /-!
 # The unbounded Schwarz--Christoffel boundary edges

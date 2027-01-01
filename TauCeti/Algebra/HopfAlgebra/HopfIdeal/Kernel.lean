@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
 public import Mathlib.RingTheory.Flat.Basic
 public import TauCeti.Algebra.Bialgebra.Quotient
-public import TauCeti.Algebra.HopfAlgebra.Basic
+import TauCeti.Algebra.HopfAlgebra.Basic
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Basic
 
 import Mathlib.RingTheory.Nilpotent.Defs

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.TitsSystem.NormalClosure
+import TauCeti.GroupTheory.TitsSystem.NormalClosure
+public import TauCeti.GroupTheory.DerivedCentralQuotient
+public import TauCeti.GroupTheory.TitsSystem.Comap
 
 /-!
 # Split Tits systems

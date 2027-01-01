@@ -7,6 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.Triangular
 public import TauCeti.RingTheory.Nilpotent.Log
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite exponential and logarithm of triangular matrices

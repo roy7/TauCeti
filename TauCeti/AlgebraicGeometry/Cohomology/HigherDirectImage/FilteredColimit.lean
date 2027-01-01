@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Filtered.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Quasicoherent
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Quasicoherent
 import TauCeti.AlgebraicGeometry.Cohomology.FilteredColimit
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Colimits
+public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+public import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
 
 /-!
 # Higher direct images commute with filtered colimits of quasi-coherent modules

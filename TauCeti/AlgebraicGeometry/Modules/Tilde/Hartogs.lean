@@ -7,10 +7,11 @@ module
 
 public import Mathlib.AlgebraicGeometry.Modules.Tilde
 public import Mathlib.AlgebraicGeometry.Restrict
-public import TauCeti.RingTheory.Regular.RegularSequence
+import TauCeti.RingTheory.Regular.RegularSequence
 import Mathlib.RingTheory.Regular.Flat
 
 import TauCeti.RingTheory.Regular.Pair
+public import Mathlib.RingTheory.Depth.Basic
 
 /-!
 # Extending sections of `M~` across a closed subset of depth at least two

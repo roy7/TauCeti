@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FormalScheme.Basic
+import TauCeti.AlgebraicGeometry.FormalScheme.Basic
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.Topology.Instances.ZMod
 

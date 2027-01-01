@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Haar.Quotient
-public import TauCeti.MeasureTheory.Measure.Haar.Basic
-public import TauCeti.Topology.Algebra.Group.Quotient.Periodic
-public import TauCeti.Topology.Algebra.InfiniteSum.Automorphize
+import TauCeti.MeasureTheory.Measure.Haar.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Periodic
+import TauCeti.Topology.Algebra.InfiniteSum.Automorphize
 -- Proof-only: uniqueness of Haar measures on a compact group.
 import Mathlib.MeasureTheory.Group.Integral
 import TauCeti.MeasureTheory.Measure.Haar.Unique
@@ -19,6 +19,8 @@ import TauCeti.MeasureTheory.Integral.ContinuousMap
 -- Proof-only: a group with a finite Haar measure is compact.
 import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import TauCeti.GroupTheory.QuotientGroup.LiftPeriodic
+public import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 /-!
 # Weil's formula

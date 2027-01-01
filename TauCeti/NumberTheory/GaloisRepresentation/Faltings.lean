@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GaloisRepresentation.FrobeniusRecognition.Finite
-public import TauCeti.NumberTheory.GaloisRepresentation.Purity.Finiteness
+import TauCeti.NumberTheory.GaloisRepresentation.FrobeniusRecognition.Finite
+import TauCeti.NumberTheory.GaloisRepresentation.Purity.Finiteness
 import TauCeti.NumberTheory.Padics.Cardinality
+public import TauCeti.NumberTheory.GaloisRepresentation.Purity
+public import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.RepresentationTheory.Semisimple
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Faltings finiteness for semisimple p-adic representations

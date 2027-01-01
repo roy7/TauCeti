@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.HardSphere.Configurations
-public import TauCeti.Dynamics.HardSphere.PositionSpace.Packing
+import TauCeti.Dynamics.HardSphere.PositionSpace.Packing
 public import TauCeti.Dynamics.HardSphere.PositionSpace.Torus
+public import TauCeti.Geometry.Euclidean.Volume.UnitBall
 
 /-!
 # Packing bounds for hard-core sets

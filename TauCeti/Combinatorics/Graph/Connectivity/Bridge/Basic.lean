@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Combinatorics.Graph.Simple
 public import TauCeti.Combinatorics.Graph.Connectivity.Component
-public import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
-public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Decomposition
-public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Maps
+import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
+import TauCeti.Combinatorics.Graph.Connectivity.Walk.Decomposition
+import TauCeti.Combinatorics.Graph.Connectivity.Walk.Maps
 
 import Mathlib.SetTheory.Cardinal.NatCard
+import TauCeti.Combinatorics.Graph.Delete
+public import Mathlib.Combinatorics.Graph.Connected.EdgeCut
 
 /-!
 # Bridges and forests of multigraphs

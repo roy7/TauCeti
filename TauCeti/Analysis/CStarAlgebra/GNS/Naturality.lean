@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.GNS.Uniqueness
-public import TauCeti.Algebra.Order.Module.PositiveLinearMap
+import TauCeti.Analysis.CStarAlgebra.GNS.Uniqueness
+import TauCeti.Algebra.Order.Module.PositiveLinearMap
+public import TauCeti.Analysis.CStarAlgebra.GNS.Basic
 
 /-!
 # Naturality of the GNS construction

@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Regularity.Interior.DivMatrixGradient
-public import TauCeti.Analysis.PDE.Regularity.Smooth
+import TauCeti.Analysis.PDE.Regularity.Smooth
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import TauCeti.Analysis.PDE.Ellipticity.Regularity
 import TauCeti.Analysis.PDE.EnergyForm.LowerOrder
 import TauCeti.MeasureTheory.Function.Lp.Basic
+import TauCeti.Analysis.PDE.DirichletProblem
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # Classical and weak divergence-form solutions

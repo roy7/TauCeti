@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Bipartite
-public import TauCeti.Algebra.Algebra.CyclicQuotient
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+import TauCeti.Algebra.Algebra.CyclicQuotient
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
 import Mathlib.Data.List.ChainOfFn
 import TauCeti.Algebra.MonoidAlgebra.Basis
 import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
 import TauCeti.Combinatorics.SimpleGraph.Dart.Basic
 import TauCeti.RepresentationTheory.Quiver.PathAlgebra.OfArrows
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Grading
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Basic
 
 /-!
 # Anticyclic word weights and the cyclic quotient of the signless preprojective algebra

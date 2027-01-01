@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.DualNumber.TensorProduct
 import TauCeti.Algebra.DualNumber.Kernel
+public import TauCeti.Algebra.DualNumber.Basic
 
 /-!
 # Dual-number graph evaluation

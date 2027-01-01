@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.JohnNirenberg.Doubling
+import TauCeti.MeasureTheory.Integral.JohnNirenberg.Doubling
 import TauCeti.MeasureTheory.Integral.LayerCake.ExponentialTail
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
 
 /-!
 # Exponential averages of functions of bounded mean oscillation on doubling spaces

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Graph.Serre.Between
 public import TauCeti.GroupTheory.GTree.Collapse
+import TauCeti.Combinatorics.Graph.Serre.Reduction
 
 /-!
 # Collapse maps, refinements and geodesic morphisms of group actions on trees

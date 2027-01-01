@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.DeterminantBound
+import TauCeti.Analysis.Matrix.DeterminantBound
 import TauCeti.Analysis.Normed.Ring.ProdSubProd
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.Normed.Ring.Basic
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # The determinant is Lipschitz on entrywise bounded matrices

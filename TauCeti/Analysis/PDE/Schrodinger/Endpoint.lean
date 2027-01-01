@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Schrodinger.Strichartz
-public import TauCeti.Analysis.PDE.Strichartz.Admissible
+import TauCeti.Analysis.PDE.Schrodinger.Strichartz
+import TauCeti.Analysis.PDE.Strichartz.Admissible
 import TauCeti.MeasureTheory.Integral.Kernel.Pairing
 import TauCeti.MeasureTheory.Integral.Prod.Basic
+import TauCeti.Analysis.PDE.Strichartz.Endpoint
+import TauCeti.Analysis.PDE.Schrodinger.Dispersive
+public import TauCeti.Analysis.PDE.Schrodinger.Basic
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # The endpoint Strichartz estimate for the Schrödinger equation

@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Degenerate
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.HochschildClass
+import TauCeti.LinearAlgebra.TensorCoalgebra.Degenerate
+import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.HochschildClass
 import Mathlib.LinearAlgebra.Multilinear.Basis
 import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Loop.Basic
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+public import TauCeti.Algebra.Homology.AInfinity.Algebra.Obstruction
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Normalized Hochschild cocycles of zigzag algebras are loop operations

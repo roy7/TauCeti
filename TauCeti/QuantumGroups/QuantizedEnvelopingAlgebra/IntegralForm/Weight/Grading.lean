@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Module.GradedModule.DirectSum
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.Quotient
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Torus
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weight gradings

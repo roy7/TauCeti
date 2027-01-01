@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Almost.BasicSetup
+import TauCeti.RingTheory.Almost.BasicSetup
 import TauCeti.RingTheory.Flat.LocallyCyclic
 import Mathlib.LinearAlgebra.TensorProduct.Quotient
 import Mathlib.RingTheory.TensorProduct.DirectLimitFG
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.RingTheory.Flat.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Flatness of `m ⊗ m` for directed unions of principal ideals

@@ -12,6 +12,10 @@ public import TauCeti.RingTheory.Ideal.PrimesOver
 import TauCeti.NumberTheory.ClassFieldTheory.Global.FrobeniusGeneration
 import TauCeti.NumberTheory.NumberField.Frobenius.SplitBasis
 import TauCeti.NumberTheory.NumberField.Kummer.Unramified
+import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
+import TauCeti.FieldTheory.Galois.Restriction
+import TauCeti.FieldTheory.IntermediateField.ScalarTower
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Auxiliary places for the Kummer second inequality

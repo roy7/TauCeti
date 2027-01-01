@@ -5,9 +5,14 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Frobenius
+import TauCeti.Algebra.Homology.Curved.Module.Right.Frobenius
 public import TauCeti.CategoryTheory.Exact.Stable.Basic
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+public import TauCeti.Algebra.Homology.Curved.Module.Right.Exact
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The graded-split stable category is the curved homotopy category

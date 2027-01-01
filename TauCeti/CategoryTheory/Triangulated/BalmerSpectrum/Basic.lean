@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.Bases
 public import Mathlib.Topology.Separation.Basic
 public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Prime.Basic
+import TauCeti.CategoryTheory.Monoidal.TensorIdeal
 
 /-!
 # The Balmer spectrum

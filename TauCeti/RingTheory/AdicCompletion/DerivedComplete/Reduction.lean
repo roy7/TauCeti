@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Homology.ModuleCat.CompletelyFlat.ReductionTriangl
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete
 import TauCeti.Algebra.Homology.DerivedCategory.TStructure
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Quotient
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Derived complete objects and their derived reduction

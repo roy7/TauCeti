@@ -10,6 +10,7 @@ public import TauCeti.Dynamics.Billiard.GeneratingFunction
 import Mathlib.Analysis.Calculus.TangentCone.Real
 import TauCeti.Analysis.Calculus.Deriv.Norm.Sub
 import TauCeti.Topology.Order.OrderClosed
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The chord length of a convex table

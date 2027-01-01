@@ -4,12 +4,16 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: The Tau Ceti contributors
 -/
 module
-public import TauCeti.Analysis.Contour.Winding.Number.Segment.Formula
+import TauCeti.Analysis.Contour.Winding.Number.Segment.Formula
 import TauCeti.Analysis.Complex.WindingNormalization
 import Mathlib.Analysis.Calculus.Deriv.Linear
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Reparam
 import TauCeti.Analysis.Contour.Winding.Number.Reparam
 import Mathlib.Analysis.Calculus.ContDiff.Operations
+import TauCeti.Analysis.Contour.Winding.Number.Affine
+import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Winding bounds for a straight segment

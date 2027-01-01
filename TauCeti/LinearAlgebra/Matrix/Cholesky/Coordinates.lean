@@ -9,6 +9,8 @@ public import TauCeti.LinearAlgebra.Matrix.Cholesky.Basic
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Coordinates on positive-diagonal lower-triangular matrices

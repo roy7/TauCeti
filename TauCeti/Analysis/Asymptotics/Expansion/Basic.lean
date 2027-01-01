@@ -5,7 +5,8 @@ Authors: Bastiaan J Braams
 -/
 module
 
-public import TauCeti.Analysis.Asymptotics.Lemmas
+import TauCeti.Analysis.Asymptotics.Lemmas
+public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
 
 /-!
 # Asymptotic scales and asymptotic expansions

@@ -8,9 +8,9 @@ module
 public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 public import Mathlib.NumberTheory.NumberField.CanonicalEmbedding.FundamentalCone
 public import Mathlib.RingTheory.Complex
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.UnitAction
-public import TauCeti.RingTheory.NormTrace.Pi
-public import TauCeti.RingTheory.NormTrace.Prod
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.UnitAction
+import TauCeti.RingTheory.NormTrace.Pi
+import TauCeti.RingTheory.NormTrace.Prod
 import TauCeti.MeasureTheory.Integral.Bochner.Affine
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.Basic
 

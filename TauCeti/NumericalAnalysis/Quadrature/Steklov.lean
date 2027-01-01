@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Basic
+import TauCeti.Analysis.Normed.Module.Basic
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 public import Mathlib.Topology.ContinuousMap.Weierstrass
 import TauCeti.MeasureTheory.Function.L1Space.Integrable

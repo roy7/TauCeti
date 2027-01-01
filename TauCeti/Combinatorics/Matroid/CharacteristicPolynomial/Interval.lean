@@ -8,11 +8,13 @@ module
 public import Mathlib.Algebra.Polynomial.Reverse
 public import Mathlib.Combinatorics.Enumerative.IncidenceAlgebra
 public import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Basic
-public import TauCeti.Combinatorics.Matroid.Flat.Interval
+import TauCeti.Combinatorics.Matroid.Flat.Interval
 import TauCeti.Algebra.Polynomial.Reverse
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
 import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Flats
 import TauCeti.Combinatorics.Matroid.Rank.ENat
+public import Mathlib.Combinatorics.Matroid.Minor.Contract
+public import TauCeti.Combinatorics.Matroid.Flat.Lattice
 
 /-!
 # Characteristic polynomials of interval minors

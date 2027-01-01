@@ -11,6 +11,8 @@ public import TauCeti.LinearAlgebra.Matrix.Signature
 import TauCeti.Analysis.Matrix.Hermitian.Signature.RegularCrossings
 import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Crossing forms of matrices

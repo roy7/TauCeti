@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Height.NumberField
-public import TauCeti.Order.Northcott.Sequence
+import TauCeti.Order.Northcott.Sequence
 
 /-!
 # Sequences of rapidly growing height

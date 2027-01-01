@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Genus
+import TauCeti.Analysis.Complex.RiemannSurface.Genus
+public import TauCeti.Analysis.Complex.RiemannSurface.Ramification
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Branched covers of a surface of genus one

@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Group.Fin.Basic
 public import Mathlib.Probability.ConditionalProbability
-public import TauCeti.Probability.Independence.Block.Windows
+import TauCeti.Probability.Independence.Block.Windows
 import TauCeti.Probability.ConditionalProbability
+public import TauCeti.Probability.Independence.DisjointBlocks
 
 /-!
 # Failure probabilities for cyclic windows of independent blocks

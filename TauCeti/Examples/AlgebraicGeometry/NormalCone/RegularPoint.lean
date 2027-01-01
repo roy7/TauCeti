@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Eval.Defs
-public import TauCeti.AlgebraicGeometry.Morphisms.RegularImmersion.Spec
-public import TauCeti.AlgebraicGeometry.NormalCone.Regular.AffineSpace
+import TauCeti.AlgebraicGeometry.Morphisms.RegularImmersion.Spec
+import TauCeti.AlgebraicGeometry.NormalCone.Regular.AffineSpace
 import Mathlib.RingTheory.Polynomial.Ideal
 import TauCeti.RingTheory.Polynomial.RegularSequence
+public import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.AffineSpace
+public import TauCeti.AlgebraicGeometry.Morphisms.RegularImmersion
+public import TauCeti.AlgebraicGeometry.NormalCone.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import Mathlib.RingTheory.Ideal.AssociatedPrime.Finiteness
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Examples: the normal cone of a regular codimension-one `K`-point

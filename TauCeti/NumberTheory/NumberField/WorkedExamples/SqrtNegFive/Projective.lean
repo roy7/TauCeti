@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Invertible
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Invertible
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Idempotent
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.SqrtNegFive.ClassNumber
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
+import TauCeti.NumberTheory.NumberField.WorkedExamples.SqrtNegFive.ClassNumber
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Rank
 import TauCeti.NumberTheory.QuadraticOrder.PrimeIdeal
 import TauCeti.RingTheory.PicardGroup.RankOne
+public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Monoidal
+public import Mathlib.Algebra.QuadraticAlgebra.Basic
 
 /-!
 # A projective `ℤ[√-5]`-module invisible to all local ranks

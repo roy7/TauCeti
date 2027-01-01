@@ -16,7 +16,8 @@ import Mathlib.Tactic.FinCases
 public import TauCeti.LinearAlgebra.BilinearMap.Multilinear
 import TauCeti.LinearAlgebra.Alternating.Basic
 import TauCeti.LinearAlgebra.Determinant.Basic
-public import TauCeti.LinearAlgebra.PerfectPairing.Basis
+import TauCeti.LinearAlgebra.PerfectPairing.Basis
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 
 /-!
 # Top-degree alternating forms and hyperplanes

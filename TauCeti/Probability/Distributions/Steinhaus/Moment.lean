@@ -12,6 +12,7 @@ import Mathlib.MeasureTheory.Function.LpSeminorm.SMul
 import TauCeti.Analysis.Normed.Module.RademacherSum.Contraction
 import TauCeti.Probability.Distributions.Steinhaus.Comparison
 import TauCeti.Probability.Process.JohnNirenberg.UnitSum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Moments of phase sums and Rademacher moments

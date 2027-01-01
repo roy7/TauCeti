@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.Mass.Compactness
-public import TauCeti.Analysis.Distribution.Mass.FormCurrent
+import TauCeti.Analysis.Distribution.Mass.Compactness
+import TauCeti.Analysis.Distribution.Mass.FormCurrent
 public import TauCeti.Analysis.Distribution.PositiveCurrent.Basic
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Taming
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Taming
 import TauCeti.Analysis.InnerProductSpace.Comass
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Mass absorption and positive closed weak limits of approximately positive currents

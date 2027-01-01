@@ -10,6 +10,8 @@ public import TauCeti.Topology.Algebra.Group.NoSmallSubgroups
 public import TauCeti.Topology.Algebra.Group.SmoothCharacter
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Continuous homomorphisms from nonarchimedean groups into groups with no small subgroups

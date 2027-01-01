@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ProjectiveLattice.AwayNatCast
-public import TauCeti.Algebra.Module.ProjectiveLattice.Rigidified.BaseChange
+import TauCeti.Algebra.Module.ProjectiveLattice.AwayNatCast
+import TauCeti.Algebra.Module.ProjectiveLattice.Rigidified.BaseChange
 
 import TauCeti.Algebra.Group.Pi.Lemmas
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
+public import TauCeti.Algebra.Module.ProjectiveLattice.Rigidified.Jet
 
 /-!
 # Base change of rigidified lattices over `B[1/n]` along ring maps

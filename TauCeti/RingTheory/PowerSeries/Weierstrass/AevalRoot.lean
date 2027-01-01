@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Polynomial.Quotient
 public import TauCeti.RingTheory.Polynomial.Distinguished
 import Mathlib.RingTheory.AdjoinRoot
 import TauCeti.RingTheory.PowerSeries.Weierstrass.AlgHom.Basic
+import TauCeti.RingTheory.PowerSeries.Evaluation
 
 /-!
 # Evaluating power series at a root of a distinguished polynomial

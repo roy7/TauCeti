@@ -14,6 +14,8 @@ import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 import TauCeti.LinearAlgebra.PiTensorProduct.Hom
 import TauCeti.NumberTheory.Padics.SpecialLinearGroup.FirstCongruence
 import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Unitriangular
+import TauCeti.LinearAlgebra.SymmetricPower.Basis
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Symmetric powers of `K²` are absolutely irreducible on open subgroups of `SL₂(ℤ_p)`

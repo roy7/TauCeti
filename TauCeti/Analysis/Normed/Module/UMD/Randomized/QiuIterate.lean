@@ -7,13 +7,18 @@ module
 
 public import TauCeti.Analysis.Normed.Lp.PiLp.QiuIterate.Basic
 public import TauCeti.Analysis.Normed.Lp.ProdLp.QiuProjection.Basic
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Coordinates
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.Coordinates
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Analysis.Normed.Lp.ProdLp.FinTwo
 import TauCeti.Analysis.Normed.Lp.ProdLp.QiuProjection.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.Norm
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.Process.Filtration.TruncTop
+public import TauCeti.Analysis.Normed.Module.SteinConstant
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Constants
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Stein constants of the coordinates of iterated mixed norms

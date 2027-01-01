@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Erf.IncompleteGamma
+import TauCeti.Analysis.SpecialFunctions.Erf.IncompleteGamma
 import TauCeti.Analysis.Complex.IntegerCompl
 import TauCeti.MeasureTheory.Integral.OddSymmetric
+public import TauCeti.Analysis.SpecialFunctions.Erf.Basic
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Lower
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The unit-circle integral for the lower incomplete Gamma function

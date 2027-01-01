@@ -13,7 +13,7 @@ import Mathlib.FieldTheory.PurelyInseparable.Exponent
 import Mathlib.RingTheory.DedekindDomain.IntegralClosure
 import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
 import Mathlib.RingTheory.Localization.Finiteness
-import Mathlib.RingTheory.Trace.Basic
+public import Mathlib.RingTheory.Trace.Basic
 import Mathlib.RingTheory.Valuation.Integral
 import TauCeti.Algebra.MonoidAlgebra.Valuation
 import TauCeti.Algebra.MvPolynomial.Degrees

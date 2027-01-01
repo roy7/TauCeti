@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.XPow.SubC
-public import TauCeti.Analysis.Complex.Basic
-public import TauCeti.FieldTheory.SplittingField.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.Basic
+import TauCeti.Algebra.Polynomial.XPow.SubC
+import TauCeti.Analysis.Complex.Basic
+import TauCeti.FieldTheory.SplittingField.Basic
+import TauCeti.NumberTheory.NumberField.CMField.Basic
 
 import TauCeti.Algebra.Ring.Hom
+public import Mathlib.NumberTheory.NumberField.CMField
 
 /-!
 # Radical extensions of CM fields and discriminant descent

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Category.TopCat.GlueData
+import TauCeti.Topology.Category.TopCat.GlueData
+public import Mathlib.Topology.Gluing
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Products of open gluing data

@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Distribution.Sobolev
-public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
+import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
 public import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakLaplacianLp
 public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
 public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Basic
-public import TauCeti.Analysis.Semigroups.Generator.Basic
+import TauCeti.Analysis.Semigroups.Generator.Basic
 public import TauCeti.Analysis.Semigroups.Identity
 public import TauCeti.Topology.Algebra.Module.ClosedSubmodule
 import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
@@ -19,6 +19,8 @@ import TauCeti.Analysis.PDE.HeatKernel.SobolevDomain
 import TauCeti.Analysis.PDE.Incompressible.Convolution
 import TauCeti.Analysis.Semigroups.Rescale
 import TauCeti.Analysis.Semigroups.Restrict
+import TauCeti.Analysis.PDE.HeatKernel.Generator
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Stokes semigroup on the whole space

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Corestrict.Antipode
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Corestrict.Antipode
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Comodule.Action
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Corestrict
+public import TauCeti.Algebra.HopfAlgebra.Antipode
 
 /-!
 # Actions of commutative affine group schemes from comodule algebras

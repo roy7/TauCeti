@@ -5,11 +5,12 @@ Authors: Jin-Cheng Guu
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.Basic
+import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.Basic
 public import Mathlib.CategoryTheory.Adjunction.FullyFaithful
 public import Mathlib.CategoryTheory.Functor.EpiMono
 public import Mathlib.CategoryTheory.Functor.ReflectsIso.Balanced
 public import Mathlib.CategoryTheory.Monad.Monadicity
+public import Mathlib.CategoryTheory.Monoidal.Action.Basic
 
 /-!
 # Generation and conservativity of represented internal Homs

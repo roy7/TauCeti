@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Analysis.Matrix.PosDef
+import TauCeti.Analysis.Matrix.PosDef
 public import TauCeti.LinearAlgebra.BilinearForm.NegativeIndex
 
 /-!

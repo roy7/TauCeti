@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Parameters
 import TauCeti.Combinatorics.Additive.NoRelation
 import TauCeti.Data.ZMod.SignedPowers
+import Mathlib.RingTheory.ZMod.UnitsCyclic
 
 /-!
 # Large sparse sets in a cyclotomic tower

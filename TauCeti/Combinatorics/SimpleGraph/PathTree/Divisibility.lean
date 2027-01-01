@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.PathTree.MatchingPolynomial
+import TauCeti.Combinatorics.SimpleGraph.PathTree.MatchingPolynomial
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
+import TauCeti.Combinatorics.SimpleGraph.PathTree.RootDeletion
+public import TauCeti.Combinatorics.SimpleGraph.PathTree.Basic
+public import TauCeti.Combinatorics.SimpleGraph.Matching.Polynomial
 
 /-!
 # Godsil's divisibility theorem for the path tree

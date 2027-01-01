@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Hermitian
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth invariant fibre metrics by Haar averaging

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
 public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.ChartQuantization.Basic
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.OperatorParametrix
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.OperatorParametrix
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
+public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Balakrishnan
 
 /-!
 # Chart quantizations of weakly parametric symbols on the Sobolev spaces of a manifold

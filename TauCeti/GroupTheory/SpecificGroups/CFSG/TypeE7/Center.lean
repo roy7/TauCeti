@@ -5,8 +5,9 @@ Authors: Robert Joseph
 -/
 module
 
-public import TauCeti.Algebra.Lie.E7.Minuscule.ScalarCenter
+import TauCeti.Algebra.Lie.E7.Minuscule.ScalarCenter
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeE7.Frobenius
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The centre of the derived Steinberg fixed points of `E₇(q)`

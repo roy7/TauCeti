@@ -18,6 +18,9 @@ import TauCeti.Analysis.Calculus.PeriodicDeriv
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Global
 import TauCeti.Geometry.Manifold.Instances.AddCircle
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Tangent
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # A path of Morse–Smale functions on the circle along which continuation is not transverse

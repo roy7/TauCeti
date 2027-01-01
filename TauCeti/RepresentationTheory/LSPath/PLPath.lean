@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.List.Chain
-public import TauCeti.LinearAlgebra.Ray
+import TauCeti.LinearAlgebra.Ray
 
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.LinearAlgebra.Ray
 
 /-!
 # Piecewise-linear paths up to reparametrization

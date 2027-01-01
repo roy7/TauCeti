@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Deformation.Restriction
+import TauCeti.RingTheory.Deformation.Restriction
+public import TauCeti.RingTheory.Deformation.Lift
 
 /-!
 # Checks for restriction of lifts

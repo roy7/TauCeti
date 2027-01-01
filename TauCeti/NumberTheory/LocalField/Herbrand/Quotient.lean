@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Herbrand.Basic
-public import TauCeti.NumberTheory.LocalField.LowerIndex
+import TauCeti.NumberTheory.LocalField.LowerIndex
+public import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+import TauCeti.FieldTheory.Galois.Restriction
 
 /-!
 # Herbrand's theorem: the lower filtration of a quotient

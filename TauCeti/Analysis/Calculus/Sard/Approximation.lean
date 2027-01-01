@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import TauCeti.Analysis.Calculus.BumpFunction.DerivativeApproximation
 import TauCeti.Analysis.Calculus.Sard.OutermostStratum
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth approximation with a prescribed regular value

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Flow.ExitTime
+import TauCeti.Dynamics.Flow.Basic
 
 /-!
 # Exit times from a band of a function decreasing along a flow

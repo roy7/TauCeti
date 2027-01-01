@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Algebra.KoszulTwist
-public import TauCeti.Algebra.Homology.DG.Algebra.Subalgebra
+import TauCeti.Algebra.Homology.DG.Algebra.KoszulTwist
+import TauCeti.Algebra.Homology.DG.Algebra.Subalgebra
 public import TauCeti.RingTheory.GradedAlgebra.FreeGradedCommutative
+public import TauCeti.Algebra.Homology.DG.Algebra.Defs
 
 /-!
 # Sullivan algebras and minimality

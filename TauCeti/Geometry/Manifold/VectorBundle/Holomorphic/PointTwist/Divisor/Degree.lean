@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Divisor
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Negative.EulerClass
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Negative.EulerClass
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Generic
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.EulerClass
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.RealSmooth
+import TauCeti.Topology.VectorBundle.Section.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Chern number of a signed point divisor

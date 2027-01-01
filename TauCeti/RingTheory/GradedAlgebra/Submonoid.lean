@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.FiniteType
-public import TauCeti.RingTheory.GradedAlgebra.Noetherian
+import TauCeti.RingTheory.GradedAlgebra.Noetherian
 import Mathlib.Order.WellQuasiOrder
 import Mathlib.RingTheory.Finiteness.Cardinality
 import Mathlib.Tactic.TFAE
+public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 
 /-!
 # Noetherian multigraded rings and submonoids of degrees

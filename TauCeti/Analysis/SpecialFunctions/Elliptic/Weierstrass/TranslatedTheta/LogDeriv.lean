@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedTheta.Basic
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedCoordinates
-public import TauCeti.Analysis.Analytic.TaylorSeries
-public import TauCeti.RingTheory.PowerSeries.Log.Basic
+import TauCeti.Analysis.Analytic.TaylorSeries
+import TauCeti.RingTheory.PowerSeries.Log.Basic
 import TauCeti.Analysis.Calculus.LogDeriv.TaylorSeries
 import TauCeti.RingTheory.PowerSeries.Derivative
 import TauCeti.Analysis.Complex.AppellHumbert.Translation.LogDeriv
 import TauCeti.Analysis.Calculus.Deriv.Parity
 import TauCeti.Analysis.Calculus.LogDeriv
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.RingTheory.PowerSeries.Log
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Logarithmic derivatives of translated theta

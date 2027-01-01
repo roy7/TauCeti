@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Perturbation
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Perturbation
 
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import Mathlib.Topology.MetricSpace.Thickening
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LinearExtension.HalfSpace
 import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Approximation
 import TauCeti.Geometry.Manifold.SmoothTriangulation.Edgewise
+public import TauCeti.Geometry.Manifold.SmoothTriangulation.StarImmersion
 
 /-!
 # Making an embedding of a complex rectilinear near a compact set

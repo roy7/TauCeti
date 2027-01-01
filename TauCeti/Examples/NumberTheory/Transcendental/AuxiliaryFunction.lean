@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Transcendental.AuxiliaryFunction
+import TauCeti.NumberTheory.Transcendental.AuxiliaryFunction
 import Mathlib.Analysis.Analytic.Constructions
 import Mathlib.Analysis.Complex.ExponentialBounds
 

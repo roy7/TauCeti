@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.GraphOfSpaces.Basic
-public import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
+import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
 public import TauCeti.GroupTheory.GraphOfGroups.Pre.Basic
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.Topology.Homotopy.Path
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Basings of graphs of spaces and the induced pre-graph of groups

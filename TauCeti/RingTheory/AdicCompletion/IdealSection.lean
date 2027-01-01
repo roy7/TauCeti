@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TensorProduct.IdealSection
-public import TauCeti.RingTheory.AdicCompletion.Map
+import TauCeti.RingTheory.AdicCompletion.Map
+public import Mathlib.RingTheory.AdicCompletion.Functoriality
+import TauCeti.LinearAlgebra.TensorProduct.Tower
 
 /-!
 # Completed ideal-multiplication maps after base change

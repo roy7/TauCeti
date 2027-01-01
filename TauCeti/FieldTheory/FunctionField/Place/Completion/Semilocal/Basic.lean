@@ -7,15 +7,22 @@ module
 
 public import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 public import Mathlib.RingTheory.Nakayama
-public import TauCeti.FieldTheory.FunctionField.Place.Completion.Approximation
+import TauCeti.FieldTheory.FunctionField.Place.Completion.Approximation
 public import TauCeti.FieldTheory.FunctionField.Place.Completion.IntegralClosure
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Fundamental
-public import TauCeti.RingTheory.NormTrace.BaseChange
-public import TauCeti.RingTheory.NormTrace.Pi
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fundamental
+import TauCeti.RingTheory.NormTrace.BaseChange
+import TauCeti.RingTheory.NormTrace.Pi
 import Mathlib.LinearAlgebra.Dimension.Free
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Independence
 import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.Basic
 import TauCeti.LinearAlgebra.Span.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
+public import TauCeti.FieldTheory.FunctionField.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Semilocal decomposition, norm, and trace at a completed place

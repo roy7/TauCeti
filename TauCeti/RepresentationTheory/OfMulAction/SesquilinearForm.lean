@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.MonoidAlgebra.SesquilinearForm
 public import TauCeti.RepresentationTheory.InvariantForm.Hermitian
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The invariant sesquilinear form on a permutation representation

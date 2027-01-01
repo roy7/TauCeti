@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Exact.Prod
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Folded
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HermitianSum
+import TauCeti.Algebra.Exact.Prod
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Folded
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HermitianSum
 import TauCeti.Algebra.Exact.Basic
 import TauCeti.LinearAlgebra.Dimension.Prod
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.SmoothHodge.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.DirectSum
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Euler characteristic of elliptic complexes of length two and three

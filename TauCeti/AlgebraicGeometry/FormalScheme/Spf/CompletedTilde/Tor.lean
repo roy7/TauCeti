@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivedTor
+import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivedTor
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedTilde.Monoidal
 public import TauCeti.AlgebraicGeometry.FormalScheme.Tor
 import TauCeti.Algebra.Category.ModuleCat.AB
+public import TauCeti.AlgebraicGeometry.FormalScheme.Coherent.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
 
 /-!
 # Tor sheaves on a formal spectrum

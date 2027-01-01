@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Trivialized
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Corestriction of trivialised cocycles

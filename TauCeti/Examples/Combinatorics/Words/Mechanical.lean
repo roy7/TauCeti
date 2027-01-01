@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Real.GoldenRatio
-public import TauCeti.Combinatorics.Words.Mechanical.Complexity
+import TauCeti.Combinatorics.Words.Mechanical.Complexity
 import TauCeti.Analysis.Real.Sqrt.DecimalBounds
 import TauCeti.NumberTheory.Real.GoldenRatio
+public import TauCeti.Dynamics.Rotation.ThreeGap.Basic
+public import TauCeti.Combinatorics.Words.Mechanical.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.IntervalCases
 
 /-!
 # Worked examples: mechanical words and their complexity

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Henselian
+import TauCeti.NumberTheory.LocalField.Henselian
 public import TauCeti.RingTheory.Valuation.ValuativeRel.ModelField
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # Nonarchimedean local fields are model fields

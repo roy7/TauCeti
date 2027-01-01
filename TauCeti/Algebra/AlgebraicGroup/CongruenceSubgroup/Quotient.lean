@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
 public import TauCeti.NumberTheory.LocalField.Henselian
 import Mathlib.RingTheory.LocalRing.Module
 import Mathlib.RingTheory.Smooth.AdicCompletion
 import TauCeti.Algebra.Group.Pow
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
+public import Mathlib.RingTheory.Smooth.Basic
 
 /-!
 # Successive quotients of congruence subgroups

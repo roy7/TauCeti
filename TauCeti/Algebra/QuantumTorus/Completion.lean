@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.QuantumTorus.Positive
-public import TauCeti.RingTheory.FilteredAlgebra.AlgHom
+import TauCeti.RingTheory.FilteredAlgebra.AlgHom
 public import TauCeti.Algebra.Lie.Filtered.BCH
 
 import TauCeti.Algebra.Lie.InnerAutomorphism

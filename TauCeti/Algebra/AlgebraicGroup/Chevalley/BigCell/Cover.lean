@@ -9,13 +9,17 @@ public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Open
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Uniqueness
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.SchemePoints
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Quotient
-public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
+import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Isomorphism
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Smooth
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Points
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
 import TauCeti.RingTheory.Localization.Away.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Blocks
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.WeightDegree
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # The Weyl translates of the big cell cover a Chevalley group scheme

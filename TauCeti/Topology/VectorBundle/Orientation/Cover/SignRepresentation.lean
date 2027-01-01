@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Sign
-public import TauCeti.AlgebraicTopology.Singular.Twisted.EquivariantMap
+import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Sign
+import TauCeti.AlgebraicTopology.Singular.Twisted.EquivariantMap
 public import TauCeti.AlgebraicTopology.Singular.Twisted.GroupHomology
 public import TauCeti.Topology.VectorBundle.Orientation.Cover.Quotient
 public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The orientation local system as the local system of the sign representation

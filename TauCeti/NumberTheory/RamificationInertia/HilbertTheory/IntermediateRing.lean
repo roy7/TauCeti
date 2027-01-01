@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.Pointwise
-public import TauCeti.NumberTheory.RamificationInertia.ResidueSeparable
-public import TauCeti.NumberTheory.RamificationInertia.SeparableDegree
-public import TauCeti.RingTheory.Ideal.Pointwise
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.NumberTheory.RamificationInertia.ResidueSeparable
+import TauCeti.NumberTheory.RamificationInertia.SeparableDegree
+import TauCeti.RingTheory.Ideal.Pointwise
 import Mathlib.FieldTheory.PurelyInseparable.Tower
 import Mathlib.RingTheory.Finiteness.Quotient
+public import Mathlib.RingTheory.IsGaloisGroup.Defs
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # Ramification indices below an intermediate invariant ring

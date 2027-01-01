@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
 public import Mathlib.Topology.UniformSpace.LocallyUniformConvergence
-public import TauCeti.Analysis.Calculus.MeanValue
-public import TauCeti.Analysis.Normed.Module.Basic
-public import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.Calculus.MeanValue
+import TauCeti.Analysis.Normed.Module.Basic
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # Directional difference quotients

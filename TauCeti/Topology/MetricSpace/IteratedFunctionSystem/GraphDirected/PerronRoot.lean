@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Algebra.Spectrum
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.Combinatorics.MultiDigraph.AdjMatrix
+import TauCeti.Combinatorics.MultiDigraph.AdjMatrix
 public import TauCeti.Combinatorics.MultiDigraph.StronglyConnected
 public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.GraphDirected.Basic
 
@@ -16,6 +16,9 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Comparison
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Irreducible
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.NeumannSeries
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Nonnegative
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Positive
+import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 
 /-!
 # The weighted incidence matrix of a graph-directed system and its Perron root

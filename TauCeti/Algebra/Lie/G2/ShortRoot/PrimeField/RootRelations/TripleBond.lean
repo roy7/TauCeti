@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
-public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.RootRelations.TripleBond
+import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.RootRelations.TripleBond
+public import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Unitriangular
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The triple-bond commutator in the characteristic-three G₂ carrier

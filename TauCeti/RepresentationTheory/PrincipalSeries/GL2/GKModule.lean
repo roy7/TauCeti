@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GL2.CompactWeight.Admissible
+import TauCeti.RepresentationTheory.GL2.CompactWeight.Admissible
 public import TauCeti.RepresentationTheory.PrincipalSeries.GL2
 import TauCeti.RepresentationTheory.GL2.FiniteDimensional.Basic
+public import TauCeti.RepresentationTheory.GL2.CompactWeight.Orthogonal
 
 /-!
 # The principal series of `GL₂(ℝ)` as a `(𝔤𝔩₂(ℂ), O(2))`-module

@@ -15,6 +15,7 @@ import TauCeti.Probability.BrownianMotion.Vector.HausdorffDimension
 import TauCeti.Probability.Distributions.Gaussian.Cauchy
 import TauCeti.Topology.Order.IntermediateValue
 import TauCeti.Topology.Order.Record
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Record times of Brownian motion

@@ -10,6 +10,9 @@ public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Basic
 public import TauCeti.RepresentationTheory.SU2.Basic
 import TauCeti.Algebra.GroupWithZero.Units.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
+import TauCeti.LinearAlgebra.SymmetricPower.Basis
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The symmetric powers of the standard representation of `SU(2)`

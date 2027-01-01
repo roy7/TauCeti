@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
 import TauCeti.Analysis.Normed.Operator.Dense.ClosedGraph
 import TauCeti.Geometry.Manifold.DifferentialOperator.FiniteExpansion
@@ -13,6 +13,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.CompletelyMetrizable
 import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ScalarTopology
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.SmoothFamily
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.ComplexModule
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Complete
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuous families of differential operators on the Sobolev scale of a vector bundle

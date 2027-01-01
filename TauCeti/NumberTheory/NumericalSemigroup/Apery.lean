@@ -10,7 +10,7 @@ public import Mathlib.Data.Nat.ModEq
 public import Mathlib.Order.Interval.Set.Nat
 public import Mathlib.Algebra.BigOperators.Finprod
 public import TauCeti.NumberTheory.NumericalSemigroup.ResidueBasis
-public import TauCeti.Algebra.Group.Submonoid.Membership
+import TauCeti.Algebra.Group.Submonoid.Membership
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Data.Int.CardIntervalMod
 import Mathlib.Data.Nat.Cast.SetInterval

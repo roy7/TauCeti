@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.NilHecke.Concatenation.Basic
 public import TauCeti.Algebra.NilHecke.Polynomial.Basic
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The polynomial representation on a block of strands

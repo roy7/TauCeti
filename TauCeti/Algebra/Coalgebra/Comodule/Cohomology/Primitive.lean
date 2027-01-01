@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Bialgebra.Primitive
-public import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.Lift
+import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.Lift
 public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Restriction
 import TauCeti.Algebra.Homology.ModuleCat.HomologyOfDEqZero
+public import Mathlib.RingTheory.Bialgebra.SymmetricAlgebra
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # First cohomology and primitive elements

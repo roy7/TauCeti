@@ -7,9 +7,11 @@ module
 
 public import TauCeti.GroupTheory.Perm.WreathProduct.CycleProduct
 public import TauCeti.GroupTheory.TransversalWord
-public import TauCeti.GroupTheory.GroupAction.Orbit.Quotient
+import TauCeti.GroupTheory.GroupAction.Orbit.Quotient
 import TauCeti.GroupTheory.GroupAction.Quotient.Basic
 import Mathlib.GroupTheory.GroupAction.Period
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The monomial homomorphism of a subgroup transversal

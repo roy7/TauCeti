@@ -8,8 +8,10 @@ module
 import TauCeti.Data.Nat.Cast.IsUnit
 public import TauCeti.RepresentationTheory.CharacterTable.Specification
 public import TauCeti.RepresentationTheory.Symmetric.ClassSize
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Complex
+import TauCeti.RepresentationTheory.Symmetric.Specht.Complex
 import TauCeti.RepresentationTheory.Symmetric.Specht.StandardBasis
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Character
+import TauCeti.Algebra.Group.ConjFinite
 
 /-!
 # The character table of `Sₙ` is a character table, and its orthogonality relations

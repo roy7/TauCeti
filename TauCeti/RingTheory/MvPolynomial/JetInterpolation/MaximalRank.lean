@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.JetInterpolation
 import TauCeti.LinearAlgebra.Matrix.Rank
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Maximal rank of double points and the number of points

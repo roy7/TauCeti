@@ -15,6 +15,7 @@ import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Analysis.Normed.Module.TypeCotype.Length
 import TauCeti.Probability.RandomSums.Norm.Index
 import TauCeti.Probability.RandomSums.Norm.Sign
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # Type and cotype from dyadic sums of second-moment constants

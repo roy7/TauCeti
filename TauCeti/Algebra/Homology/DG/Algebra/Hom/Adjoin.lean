@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Basic
-public import TauCeti.Algebra.Homology.DG.Algebra.KoszulTwist
-public import TauCeti.RingTheory.GradedAlgebra.AlgHom
+import TauCeti.Algebra.Homology.DG.Algebra.KoszulTwist
+import TauCeti.RingTheory.GradedAlgebra.AlgHom
 public import TauCeti.RingTheory.GradedAlgebra.Generators
 
 /-!

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.PowerSeries.Log.Deriv
+import TauCeti.Analysis.Complex.PowerSeries.Log.Deriv
 import TauCeti.Analysis.Complex.BranchLogRoot
 import Mathlib.Analysis.Normed.Module.Connected
+import TauCeti.Analysis.Analytic.OfScalars
+public import Mathlib.Analysis.Analytic.OfScalars
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.RingTheory.PowerSeries.Log
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Analysis.SpecialFunctions.Complex.Log
 
 /-!
 # Formal logarithms of zero-free complex power series

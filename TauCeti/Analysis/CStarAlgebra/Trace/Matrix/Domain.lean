@@ -9,6 +9,9 @@ public import TauCeti.Analysis.CStarAlgebra.Trace.Domain
 public import TauCeti.Analysis.CStarAlgebra.Trace.Matrix.Basic
 import TauCeti.Analysis.CStarAlgebra.Matrix.MatrixUnit.Basic
 import TauCeti.Analysis.CStarAlgebra.Matrix.Order
+import TauCeti.Analysis.CStarAlgebra.CStarMatrix
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The domain of the matrix amplification of a trace

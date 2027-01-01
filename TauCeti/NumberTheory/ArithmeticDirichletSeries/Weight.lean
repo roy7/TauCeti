@@ -8,8 +8,9 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.NormCoeff
 public import TauCeti.RingTheory.DedekindDomain.Ideal.Away
-public import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
-public import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Transport
 
 /-!
 # Completely multiplicative ideal weights

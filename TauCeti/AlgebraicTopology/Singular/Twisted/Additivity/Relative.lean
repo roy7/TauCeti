@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Additivity.Basic
+import TauCeti.AlgebraicTopology.Singular.Twisted.Additivity.Basic
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # Additivity of relative singular homology with local coefficients

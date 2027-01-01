@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Bundle
+import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Bundle
 import all TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Bundle
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import TauCeti.Analysis.Calculus.FDeriv.Comp
 import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.Basic
 import TauCeti.Topology.VectorBundle.Trivialization
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Fibrewise
+public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 
 /-!
 # The normal disc map of a line subbundle

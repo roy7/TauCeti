@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.BaseChangeTwist.Family
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.Twist
 public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.Relative.Basic
+public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 
 /-!
 # Relative character fibers with their twists and base change

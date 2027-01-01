@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Combination
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.WeilRep
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Neighbor.Index
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.WeilRep
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Neighbor.Index
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVacuum.Torsion
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction.WeilRep
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Moved translates of the vacuum as bounded combinations

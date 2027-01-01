@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Antipode
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Form
+import TauCeti.RingTheory.Binomial
 
 /-!
 # The antipode on the Kostant integral form

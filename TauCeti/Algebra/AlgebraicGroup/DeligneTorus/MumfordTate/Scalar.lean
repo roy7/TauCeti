@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.ScalarTorus
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.ScalarTorus
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
+public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
 
 /-!
 # Scalars in the Mumford–Tate group

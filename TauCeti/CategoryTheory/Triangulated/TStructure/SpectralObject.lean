@@ -9,9 +9,9 @@ public import Mathlib.Algebra.Category.Grp.Zero
 public import Mathlib.CategoryTheory.Triangulated.TStructure.SpectralObject
 public import Mathlib.Algebra.Homology.SpectralObject.FirstPage
 public import Mathlib.CategoryTheory.Triangulated.Yoneda
-public import TauCeti.Algebra.Homology.SpectralObject.Abutment
+import TauCeti.Algebra.Homology.SpectralObject.Abutment
 public import TauCeti.Algebra.Homology.SpectralObject.ConvergenceBounds
-public import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
+import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
 
 /-!
 # The spectral sequence of a homological functor on a t-structure

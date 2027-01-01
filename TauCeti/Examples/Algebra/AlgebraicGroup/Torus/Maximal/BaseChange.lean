@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Maximal
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Maximal
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Split
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Split
+import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.BaseChange
 
 /-!
 # Checks: maximal tori after an extension of an algebraically closed field

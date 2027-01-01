@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Graph.Patch
-public import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.GlobalEstimate
+import TauCeti.Analysis.InnerProductSpace.Graph.Patch
+import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.GlobalEstimate
 public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
-import TauCeti.Analysis.InnerProductSpace.ReifenbergFlat
+public import TauCeti.Analysis.InnerProductSpace.ReifenbergFlat
 import TauCeti.Analysis.Matrix.EuclideanLin.BoundedMeanOscillation
 import TauCeti.Analysis.PDE.EnergyForm.Restriction
 import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.ZeroOrderShift.Basic
 import TauCeti.Topology.MetricSpace.Bounded
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Global `W^{1,p}` regularity on a `C¹` domain for coefficients of vanishing mean oscillation

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Finsupp.Pointwise
-public import TauCeti.RingTheory.Idempotented.Basic
+import TauCeti.RingTheory.Idempotented.Basic
+public import Mathlib.Algebra.Algebra.Unitization
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Checks for idempotented algebras and nondegenerate modules

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.InteriorDegree
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.LocalMultiplicity
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.InteriorDegree
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.LocalMultiplicity
 public import TauCeti.Analysis.Complex.RiemannSurface.Degree
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.Fiber
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.Fiber
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Map
+import TauCeti.Analysis.Complex.Fuchsian.Cusp.FiniteIndex
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+import TauCeti.GroupTheory.DoubleCoset.Fiber
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The degree of a finite-index map of compactified Fuchsian quotients

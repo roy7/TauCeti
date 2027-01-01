@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Homeomorph
-public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Adic
+import TauCeti.RingTheory.AdicCompletion.Homeomorph
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Adic
 
 import TauCeti.RingTheory.AdicCompletion.Topology
+public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Basic
 
 /-!
 # A completion criterion for topologically finite type adic algebras

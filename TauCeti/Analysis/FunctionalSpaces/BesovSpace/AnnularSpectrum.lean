@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.SingleBlock
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.SingleBlock
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Basic
 
 /-!
 # Besov norms of distributions with spectrum in a dyadic annulus

@@ -11,6 +11,7 @@ public import Mathlib.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Analysis.Analytic.Uniqueness
 import TauCeti.Analysis.SpecialFunctions.FlatShift
 import TauCeti.Geometry.Manifold.ContMDiff.Groupoid
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Quasi-analytic pseudogroups

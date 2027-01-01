@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.Riemannian.Codifferential.AlmostKahler
 import TauCeti.Geometry.Manifold.Riemannian.CoulombGauge
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.PhaseForm
 import TauCeti.Geometry.Symplectic.Complex.HilbertSchmidt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Kähler identity for sections of a Hermitian line

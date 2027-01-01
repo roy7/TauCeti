@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Branching.Product
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Dual.FullColumns
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Branching.Product
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Dual.FullColumns
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Product.Basic
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Succ
 
 /-!
 # The branching pairing of two interlacing weights

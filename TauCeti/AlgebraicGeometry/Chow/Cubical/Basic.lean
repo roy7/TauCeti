@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineSpace.Basic
+import TauCeti.AlgebraicGeometry.AffineSpace.Basic
 public import TauCeti.AlgebraicGeometry.AffineSpace.Cubical
-public import TauCeti.AlgebraicGeometry.Chow.OpenRestriction
-public import TauCeti.AlgebraicGeometry.Chow.ClosedImmersion
+import TauCeti.AlgebraicGeometry.Chow.OpenRestriction
+import TauCeti.AlgebraicGeometry.Chow.ClosedImmersion
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+public import TauCeti.AlgebraicGeometry.Chow.Basic
+import TauCeti.Topology.LocallyFinsupp.Supported
+import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Face-admissible cycles on algebraic cubes

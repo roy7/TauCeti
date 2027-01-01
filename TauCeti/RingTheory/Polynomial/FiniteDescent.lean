@@ -8,7 +8,11 @@ module
 public import Mathlib.Algebra.Polynomial.Lifts
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
 public import Mathlib.RingTheory.PolynomialAlgebra
-public import TauCeti.LinearAlgebra.Basis.Algebra
+import TauCeti.LinearAlgebra.Basis.Algebra
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.LinearAlgebra.FreeModule.Basic
 
 /-!
 # Descent of finite free algebras over a polynomial ring

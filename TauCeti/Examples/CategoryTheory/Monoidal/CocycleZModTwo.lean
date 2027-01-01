@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Cocycle
-public import TauCeti.Data.ZMod.Two
+import TauCeti.Data.ZMod.Two
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic.Scalar
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Normalized 3-cocycles on the group of order two

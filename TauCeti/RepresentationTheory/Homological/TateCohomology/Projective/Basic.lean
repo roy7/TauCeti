@@ -7,8 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 public import Mathlib.GroupTheory.Sylow
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
-public import TauCeti.RepresentationTheory.NormSplit.BaseChange
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
+import TauCeti.RepresentationTheory.NormSplit.BaseChange
 import Mathlib.Algebra.CharP.Quotient
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.RepresentationTheory.Coinvariants
@@ -17,6 +17,12 @@ import TauCeti.RepresentationTheory.NormSplit.PGroup
 import TauCeti.RepresentationTheory.Homological.TateCohomology.HomologySequence
 import TauCeti.RepresentationTheory.Rep.Projective
 import TauCeti.RepresentationTheory.Rep.TensorShortExact
+import TauCeti.RepresentationTheory.NormSplit.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
+public import Mathlib.RepresentationTheory.Coinduced
+public import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
 
 /-!
 # Projectivity and cohomological triviality

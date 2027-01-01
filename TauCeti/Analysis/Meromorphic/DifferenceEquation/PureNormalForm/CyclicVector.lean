@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.DifferenceEquation.PureNormalForm.Basic
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.CyclicVector
+import TauCeti.Algebra.Category.FrobeniusModuleCat.CyclicVector
 import TauCeti.RingTheory.Valuation.LinearIndependent
 import TauCeti.Analysis.Meromorphic.Ramification.Valuation
+public import TauCeti.LinearAlgebra.CyclicVector
 
 /-!
 # Cyclicity of pure rational-slope normal forms

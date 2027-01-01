@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
-public import TauCeti.Algebra.Homology.Ext.Presentation
-public import TauCeti.RingTheory.Node.Bidual
+import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.RingTheory.Node.Bidual
 import TauCeti.Algebra.Category.ModuleCat.Ext.Extension
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+public import TauCeti.RingTheory.Node.DualPresentation
+import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Vanishing of positive Ext for the section ideal of a pointed node

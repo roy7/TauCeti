@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.Basic
-public import TauCeti.RepresentationTheory.Tensor.Induction.TrivialF2.Pairing
+import TauCeti.RepresentationTheory.Tensor.Induction.TrivialF2.Pairing
 import TauCeti.RepresentationTheory.Tensor.Induction.Cup.DiagonalClass
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Multiplicativity of the Evens norm

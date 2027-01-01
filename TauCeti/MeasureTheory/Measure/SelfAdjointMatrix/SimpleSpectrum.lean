@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
-public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Basic
+import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Basic
 import TauCeti.Analysis.Matrix.Eigenvalues.Discriminant
 import TauCeti.MeasureTheory.Measure.Matrix.Charpoly.Discriminant
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Discriminant
+public import Mathlib.MeasureTheory.Group.Measure
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Almost every self-adjoint matrix has simple spectrum

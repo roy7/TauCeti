@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
 
 import TauCeti.RingTheory.Huber.Normed
 import TauCeti.RingTheory.MvPowerSeries.Inverse
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Basic
 
 /-!
 # Generators of the unit ideal of `A⟨X⟩` that are not units

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Map
+import TauCeti.Geometry.Manifold.DeRham.Map
 import TauCeti.Analysis.Calculus.DifferentialForm.Poincare
+public import TauCeti.Geometry.Manifold.DeRham.Basic
 
 /-!
 # De Rham cohomology of a normed space

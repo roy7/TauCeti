@@ -7,7 +7,13 @@ module
 
 public import TauCeti.RingTheory.GradedAlgebra.Koszul.Yoneda.Quadratic
 public import TauCeti.RingTheory.GradedAlgebra.Koszul.Yoneda.RightDual
-public import TauCeti.Algebra.Homology.Ext.ProjectivePresentation.Map
+import TauCeti.Algebra.Homology.Ext.ProjectivePresentation.Map
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The product of two diagonal right degree-one classes

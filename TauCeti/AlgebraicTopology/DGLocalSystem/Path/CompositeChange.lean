@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BasepointChange
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Concatenation
 public import TauCeti.Algebra.Homology.DG.Twisted.BimoduleContinuation.Comp
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Changing the basepoint twice

@@ -7,11 +7,17 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Action
 public import Mathlib.LinearAlgebra.StdBasis
-public import TauCeti.LinearAlgebra.GeneralLinearGroup.CompleteFlag
+import TauCeti.LinearAlgebra.GeneralLinearGroup.CompleteFlag
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 import TauCeti.GroupTheory.GroupAction.Transitive
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SubspaceOrbit
+import TauCeti.LinearAlgebra.Submodule.Flag.Basic
+public import TauCeti.Algebra.Order.Group.Action.Flag
+public import Mathlib.LinearAlgebra.Basis.Flag
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The complete flag of an invertible matrix

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Cutoff
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.InducedPrime
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Places inducing a marked set, and the Hecke scaling exponents

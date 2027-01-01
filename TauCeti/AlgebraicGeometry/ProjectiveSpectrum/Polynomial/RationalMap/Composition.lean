@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ChartEquality
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.FiniteSet
 import TauCeti.AlgebraicGeometry.Scheme.SectionValue
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Integral
 
 /-!
 # Composition of rational maps of projective spaces given by forms

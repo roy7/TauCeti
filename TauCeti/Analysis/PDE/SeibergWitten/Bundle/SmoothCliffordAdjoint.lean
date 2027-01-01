@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.Isomorphism
-public import TauCeti.Topology.VectorBundle.Associated.LinearMap
+import TauCeti.Topology.VectorBundle.Associated.LinearMap
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The adjoint of the Clifford map of a `Spinᶜ` structure as a smooth bundle map

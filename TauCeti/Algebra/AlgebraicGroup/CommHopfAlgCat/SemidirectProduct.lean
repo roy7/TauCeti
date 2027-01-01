@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
-public import TauCeti.Algebra.AlgebraicGroup.FiniteType.Product
+import TauCeti.Algebra.AlgebraicGroup.FiniteType.Product
 public import TauCeti.CategoryTheory.Monoidal.SemidirectProduct.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+public import Mathlib.RingTheory.Flat.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Coordinate Hopf algebras of semidirect products

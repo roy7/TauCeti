@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.AnalyticFamily
+import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.AnalyticFamily
+public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
 
 /-!
 # The commutator of two lifts of translations

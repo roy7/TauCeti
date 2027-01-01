@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Basic
-public import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
+public import Mathlib.Probability.Distributions.Uniform
 
 /-!
 # Exact Gromov–Wasserstein distance between uniform two-point spaces

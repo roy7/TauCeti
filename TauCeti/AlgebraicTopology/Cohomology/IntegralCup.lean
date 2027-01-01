@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
 public import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
-public import TauCeti.AlgebraicTopology.Cohomology.GradedCommutativity
-public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+import TauCeti.AlgebraicTopology.Cohomology.GradedCommutativity
+import TauCeti.AlgebraicTopology.Cohomology.Kronecker
 public import TauCeti.AlgebraicTopology.Singular.Coefficients.ULift
 public import TauCeti.CategoryTheory.Monoidal.Preadditive
 public import Mathlib.LinearAlgebra.Multilinear.Basic
-import TauCeti.CategoryTheory.Linear.Int
+public import TauCeti.CategoryTheory.Linear.Int
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The integral cup product

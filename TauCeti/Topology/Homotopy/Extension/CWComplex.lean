@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.CWComplex.Classical.Subcomplex
-public import TauCeti.Topology.CWComplex.Classical.Subcomplex
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Induction
-public import TauCeti.Topology.Homotopy.Extension.Ball
+import TauCeti.Topology.CWComplex.Classical.Subcomplex
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Induction
+import TauCeti.Topology.Homotopy.Extension.Ball
 import TauCeti.Topology.Homotopy.Extension.Segment
+import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
+public import TauCeti.Topology.Homotopy.Extension.Basic
 
 /-!
 # Relative CW inclusions are closed cofibrations

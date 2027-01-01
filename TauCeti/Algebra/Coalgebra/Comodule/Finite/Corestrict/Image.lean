@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.EssImage
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Surjective
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.EssImage
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Surjective
 public import TauCeti.Algebra.Coalgebra.Subcoalgebra.Range
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Exact
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The image of corestriction on finite comodules

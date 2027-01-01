@@ -9,6 +9,11 @@ public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.CupProduct
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diffeomorph
 import TauCeti.LinearAlgebra.DirectSum.Finsupp
 import TauCeti.LinearAlgebra.TensorProduct.Dual
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Diffeomorph
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Naturality of the Morse diagonal and the Morse cup product under diffeomorphisms

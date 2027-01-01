@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.Category.Presentation
+import TauCeti.Algebra.TemperleyLieb.Category.Presentation
 public import TauCeti.Algebra.TemperleyLieb.Category.Trace
 public import TauCeti.Algebra.TemperleyLieb.MarkovTrace
+import TauCeti.Algebra.TemperleyLieb.Tower
 
 /-!
 # The diagrammatic trace is the Markov trace of the presented tower

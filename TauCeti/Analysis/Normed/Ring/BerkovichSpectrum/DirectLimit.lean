@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum
 public import TauCeti.Analysis.Normed.Ring.DirectLimit
+public import TauCeti.Analysis.Normed.Ring.Completion
 
 /-!
 # The Berkovich spectrum of a completed direct limit

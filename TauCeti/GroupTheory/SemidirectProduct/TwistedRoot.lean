@@ -8,13 +8,15 @@ module
 public import Mathlib.Algebra.Field.Defs
 public import Mathlib.Algebra.Group.Subgroup.Finite
 public import Mathlib.GroupTheory.OrderOfElement
-public import TauCeti.Algebra.Group.End
+import TauCeti.Algebra.Group.End
 public import TauCeti.GroupTheory.FixedSubgroup
-public import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.GroupTheory.SemidirectProduct
 import Mathlib.Dynamics.FixedPoints.Basic
 import Mathlib.GroupTheory.Coset.Card
 import Mathlib.GroupTheory.Subgroup.Centralizer
 import Mathlib.Tactic.Group
+public import Mathlib.GroupTheory.SemidirectProduct
+public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
 
 /-!
 # Twisted roots in a coset of a semidirect product

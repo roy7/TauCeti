@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Def
 public import TauCeti.Analysis.PositiveDefinite.Inner
-public import TauCeti.Probability.RandomField.Basic
+import TauCeti.Probability.RandomField.Basic
 public import TauCeti.Probability.RandomField.CanonicalDist
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import Mathlib.Probability.Process.FiniteDimensionalLaws

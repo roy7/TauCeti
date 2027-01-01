@@ -9,8 +9,10 @@ public import Mathlib.Topology.CWComplex.Classical.Finite
 public import TauCeti.Analysis.Normed.Lp.PiLp.HemispherePoint
 public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
 public import TauCeti.Topology.QuaternionicProjectiveSpace.Homogeneous
+public import TauCeti.Analysis.Quaternion.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The CW structure on quaternionic projective space

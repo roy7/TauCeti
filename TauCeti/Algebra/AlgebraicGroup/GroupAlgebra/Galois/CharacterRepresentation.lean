@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Functoriality
 public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.GeometricCharacter
+public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # The Galois module of characters of a descended group algebra

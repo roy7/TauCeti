@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.Conjugate.Basic
-public import TauCeti.Analysis.Convex.EpigraphOperations
+import TauCeti.Analysis.Convex.EpigraphOperations
 
 import TauCeti.Data.EReal.Operations
 import TauCeti.Data.EReal.Quantale

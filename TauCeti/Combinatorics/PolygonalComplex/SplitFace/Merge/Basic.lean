@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.PolygonalComplex.SplitFace.Basic
 import Mathlib.Logic.Equiv.Option
 import Mathlib.SetTheory.Cardinal.NatCard
 import Mathlib.Tactic.Ring
+import TauCeti.Logic.Equiv.Fin.Rotate
 
 /-!
 # Merging two faces of a polygonal complex

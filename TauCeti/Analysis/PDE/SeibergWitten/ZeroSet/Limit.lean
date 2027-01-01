@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Topology.MetricSpace.Closeds
 public import Mathlib.Topology.UniformSpace.UniformConvergence
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Localization
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Localization
 public import TauCeti.Topology.Sets.KuratowskiLimit
 
 import TauCeti.Topology.MetricSpace.Closeds
+public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
 
 /-!
 # Limits of the zero sets and the vacuum away from them

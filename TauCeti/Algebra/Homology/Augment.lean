@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Homology.Augment
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import TauCeti.Algebra.Homology.Embedding.Add
-public import TauCeti.Algebra.Homology.Embedding.Restriction.Homology
+import TauCeti.Algebra.Homology.Embedding.Restriction.Homology
+public import Mathlib.Algebra.Homology.Embedding.RestrictionHomology
 
 /-!
 # Truncation and augmentation of chain complexes

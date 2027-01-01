@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Gibbs.Dimer.Specification
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Equivariance of the dimer specification

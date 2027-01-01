@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Filtration
-public import TauCeti.NumberTheory.LocalField.UnitSquareClasses
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Filtration
+import TauCeti.NumberTheory.LocalField.UnitSquareClasses
 
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.DirectIndex
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Ramification.Dictionary
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Defect.Basic
+public import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.NumberTheory.LocalField.Henselian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The unit norms of a defect-one radicand and the deep units modulo squares

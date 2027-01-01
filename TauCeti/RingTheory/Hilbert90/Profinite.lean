@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Hilbert90.TameLevel
 public import TauCeti.RingTheory.ProfiniteRing
 import Mathlib.Algebra.BigOperators.Pi
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.Algebra.Ring.EqLocus
+import TauCeti.RingTheory.Ideal.Quotient.Operations
 
 /-!
 # Hilbert's Theorem 90 at a congruence level over profinite rings

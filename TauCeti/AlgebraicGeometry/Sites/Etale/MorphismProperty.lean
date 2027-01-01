@@ -7,8 +7,8 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 public import Mathlib.AlgebraicGeometry.Sites.Etale
-public import TauCeti.AlgebraicGeometry.Descent.Fppf
-public import TauCeti.AlgebraicGeometry.Sites.MorphismProperty
+import TauCeti.AlgebraicGeometry.Descent.Fppf
+import TauCeti.AlgebraicGeometry.Sites.MorphismProperty
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 import Mathlib.RingTheory.Unramified.LocalStructure
 import Mathlib.Tactic.Algebraize
@@ -19,6 +19,10 @@ import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.SourceDescent
 import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
 import TauCeti.AlgebraicGeometry.Sites.Etale.Covering
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
+public import Mathlib.CategoryTheory.MorphismProperty.Descent
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Properties of morphisms étale local on the source and the target

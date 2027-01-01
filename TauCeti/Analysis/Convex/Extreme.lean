@@ -9,9 +9,10 @@ public import Mathlib.Analysis.Convex.Combination
 public import Mathlib.Analysis.Convex.Extreme
 import Mathlib.Analysis.Convex.Join
 import Mathlib.Analysis.Convex.Strict.Extreme
-public import TauCeti.Analysis.Convex.Intrinsic
+import TauCeti.Analysis.Convex.Intrinsic
 import TauCeti.Geometry.Convex.Cone.FiniteDuality
 import TauCeti.LinearAlgebra.AffineSpace.Independent
+public import Mathlib.Analysis.Convex.Intrinsic
 
 /-!
 # Extreme subsets and convex combinations

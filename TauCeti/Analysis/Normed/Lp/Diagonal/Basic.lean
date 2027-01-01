@@ -10,9 +10,10 @@ public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.LinearAlgebra.Dimension.LinearMap
-public import TauCeti.Analysis.Normed.Lp.Basic
-public import TauCeti.Analysis.Normed.Lp.MapCLM
-public import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
+import TauCeti.Analysis.Normed.Lp.Basic
+import TauCeti.Analysis.Normed.Lp.MapCLM
+import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # Bounded diagonal operators on sequence spaces

@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.ModularCurve.Ell.InvariantDifferential
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Restrict
 public import TauCeti.CategoryTheory.Yoneda
+import TauCeti.AlgebraicGeometry.LineBundle.Power.Sections
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Weakly holomorphic forms on a moduli problem of elliptic curves

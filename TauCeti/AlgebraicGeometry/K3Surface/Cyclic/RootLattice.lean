@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.K3Surface.Cyclic.OrbitArithmetic
-public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Pi
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Pi
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.Scaling
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.NormNum.Prime
 import Mathlib.Tactic.Simproc.Divisors
 import Mathlib.Tactic.Simproc.Factors
+public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Pi
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The exceptional root lattice of a symplectic cyclic quotient of a K3 surface

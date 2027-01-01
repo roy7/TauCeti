@@ -8,6 +8,7 @@ module
 public import Mathlib.GroupTheory.GroupAction.Primitive
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Tits.PermutationModel
 import TauCeti.GroupTheory.GroupAction.Primitive.Basic
+import TauCeti.GroupTheory.GroupAction.Orbit.Closure
 
 /-!
 # Primitivity of the permutation model of the Tits group

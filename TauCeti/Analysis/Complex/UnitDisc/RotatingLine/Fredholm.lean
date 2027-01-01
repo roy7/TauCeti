@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
-public import TauCeti.Analysis.Complex.UnitDisc.Cokernel
-public import TauCeti.Analysis.Complex.UnitDisc.RotatingLine.Boundary
-public import TauCeti.Analysis.Complex.UnitDisc.RotatingLine.Isomorphism
+import TauCeti.Analysis.Complex.UnitDisc.Cokernel
+import TauCeti.Analysis.Complex.UnitDisc.RotatingLine.Boundary
+import TauCeti.Analysis.Complex.UnitDisc.RotatingLine.Isomorphism
 public import TauCeti.Analysis.Complex.UnitDisc.RotatingLine.Pi
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import Mathlib.MeasureTheory.Integral.Bochner.Set
@@ -18,6 +18,10 @@ import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
 import TauCeti.Analysis.Holder.MeanValue
 import TauCeti.Analysis.Holder.Normed
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Pi.Prod
+public import TauCeti.Analysis.Complex.UnitDisc.AdjointBoundary
+import Mathlib.Analysis.Complex.CauchyIntegral
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The Cauchy–Riemann operator with rotating-line boundary values is Fredholm

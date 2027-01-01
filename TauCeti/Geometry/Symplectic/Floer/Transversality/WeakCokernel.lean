@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
-public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Annihilator.Basic
+import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Annihilator.Basic
 public import TauCeti.Analysis.Distribution.TestFunction.LinearEquiv
-public import TauCeti.Analysis.Sobolev.Local.Morrey.Higher
-public import TauCeti.Geometry.Symplectic.Floer.Transversality.Cokernel
+import TauCeti.Analysis.Sobolev.Local.Morrey.Higher
+import TauCeti.Geometry.Symplectic.Floer.Transversality.Cokernel
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
+import TauCeti.Analysis.Sobolev.Local.Morrey
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regularity and vanishing of weak cokernel elements of the linearized Floer operator

@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Dynamics.Ergodic.Action.WeakMixing
-public import TauCeti.MeasureTheory.Measure.AddCircle
+import TauCeti.MeasureTheory.Measure.AddCircle
 public import Mathlib.Analysis.Fourier.AddCircle
 public import Mathlib.Dynamics.Ergodic.Action.Basic
 public import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Dynamics.Ergodic.Action.Eigenfunction
 import TauCeti.Dynamics.Ergodic.Action.Factor
 import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Product
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Checks: eigenfunctions of actions of `ℝ`

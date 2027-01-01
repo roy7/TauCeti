@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Triangulable.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Compact
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Homeomorph
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Compact
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Homeomorph
 import Mathlib.Data.Fintype.Card
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Vertex sets of compact triangulations

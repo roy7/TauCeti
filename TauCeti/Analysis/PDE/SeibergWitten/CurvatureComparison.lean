@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+import TauCeti.MeasureTheory.Measure.Haar.OfBasis
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
@@ -23,6 +23,7 @@ import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Rescaling
 import TauCeti.LinearAlgebra.Basis.Fin
 import TauCeti.MeasureTheory.Integral.Bochner.Affine
 import TauCeti.Topology.Algebra.Module.Determinant
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The cutoff current and the curvature current against test forms

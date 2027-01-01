@@ -8,8 +8,8 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Composition.Basic
 public import TauCeti.Analysis.Pseudodifferential.Composition.SharpTerm
 public import TauCeti.Analysis.Pseudodifferential.AsymptoticSum
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Basic
-public import TauCeti.Analysis.Pseudodifferential.Symbol.UniformFamily
+import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Basic
+import TauCeti.Analysis.Pseudodifferential.Symbol.UniformFamily
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Analysis.Fourier.Inversion
@@ -18,6 +18,7 @@ import TauCeti.Analysis.Pseudodifferential.Composition.Leibniz
 import TauCeti.Analysis.Pseudodifferential.Sobolev
 import TauCeti.Analysis.Real.Pi.Bounds
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Basic
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # The asymptotic expansion of the composition symbol

@@ -24,6 +24,7 @@ import TauCeti.Logic.Function.Extend
 import TauCeti.MeasureTheory.Integral.Circle.ContinuousMap
 import TauCeti.Topology.ContinuousOn.Extension
 import TauCeti.Topology.MetricSpace.Pseudo.Defs
+import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 
 /-!
 # The disc algebra

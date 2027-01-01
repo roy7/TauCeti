@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.QuotientRing
-public import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup
+import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup
 public import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.Arithmetic
 public import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.Components
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal.Units

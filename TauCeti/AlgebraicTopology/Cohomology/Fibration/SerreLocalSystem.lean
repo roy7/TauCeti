@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
-public import TauCeti.AlgebraicTopology.Cohomology.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Cohomology.WeakHomotopyEquivalence
 public import TauCeti.AlgebraicTopology.Singular.Fibration.LocalSystem
-public import TauCeti.Topology.Homotopy.Contractible
-public import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
-public import TauCeti.Topology.Homotopy.TopCat.Path
+import TauCeti.Topology.Homotopy.Contractible
+import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.TopCat.Path
+public import TauCeti.Topology.Category.TopCat.Interval
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+import TauCeti.Topology.UnitInterval.Contractible
+public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 
 /-!
 # The local system of fibre cohomology of a Serre fibration

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Inverse
+import TauCeti.Algebra.Coalgebra.Comodule.Inverse
 public import Mathlib.CategoryTheory.Iso
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Category
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Cohomology
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.CofreeHom
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.CofreeHom
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Isomorphisms of right A-infinity modules

@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Basic
-public import TauCeti.FieldTheory.Galois.Lift
+import TauCeti.FieldTheory.Galois.Lift
 public import TauCeti.GroupTheory.CrossedCocycle.SemidirectLift
-public import TauCeti.RepresentationTheory.Langlands.LGroup.RealPart
+import TauCeti.RepresentationTheory.Langlands.LGroup.RealPart
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RealPart.Isogeny
 import TauCeti.Algebra.AlgebraicGroup.Isogeny.PointTopology
+public import TauCeti.RepresentationTheory.Langlands.LGroup.Basic
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RealPart.Point
+import TauCeti.Topology.Algebra.PointTopology.Group
+public import Mathlib.FieldTheory.KrullTopology
 
 /-!
 # Isogenies of L-groups

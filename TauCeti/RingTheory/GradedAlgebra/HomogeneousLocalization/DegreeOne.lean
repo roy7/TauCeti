@@ -5,10 +5,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.HomogeneousLocalization
+import TauCeti.RingTheory.MvPolynomial.HomogeneousLocalization
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.Algebra.MvPolynomial.Eval
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Basic
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 
 /-!
 # Degree-one generators of homogeneous localization

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.Geometry.Lie.PowerMap
+import TauCeti.Geometry.Lie.PowerMap
 public import TauCeti.Topology.Algebra.Group.Profinite.PAdicAnalytic
 import Mathlib.Topology.InductiveDimension.Functions
 import Mathlib.Topology.MetricSpace.Ultra.Pi
@@ -18,6 +18,12 @@ import TauCeti.Geometry.Lie.TransContinuousLinearEquiv
 import TauCeti.Geometry.Manifold.ChartedSpace.ZeroDimensional
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.ModelWithCorners.Boundaryless
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteGeneration
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Open uniform subgroups of compact p-adic Lie groups

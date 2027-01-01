@@ -8,6 +8,11 @@ module
 public import Mathlib.CategoryTheory.Functor.OfSequence
 public import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Delayed
 public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Homotopy.CellAttachment
+import TauCeti.AlgebraicTopology.RelativeCellComplex.AttachCells
+import TauCeti.Topology.CWComplex.Abstract.Hausdorff
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Relative CW approximation

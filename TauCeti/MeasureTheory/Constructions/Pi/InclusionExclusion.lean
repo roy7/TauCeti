@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Dirac.Basic
-public import TauCeti.MeasureTheory.Constructions.Cylinder.FullShift
+import TauCeti.MeasureTheory.Constructions.Cylinder.FullShift
 import TauCeti.Combinatorics.Enumerative.Inversion
+public import Mathlib.Dynamics.SymbolicDynamics.Basic
 
 /-!
 # Laws on `α → Bool` by inclusion–exclusion

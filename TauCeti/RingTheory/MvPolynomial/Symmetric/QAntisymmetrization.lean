@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Ring.QPochhammer.Basic
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Symmetrizer
 import TauCeti.Algebra.BigOperators.Finset.Pairs
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Antisymmetrization and `t`-factorials

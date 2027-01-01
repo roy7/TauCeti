@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.MaxTensor.Product.Map
-public import TauCeti.Analysis.CStarAlgebra.MaxTensor.Unital
+import TauCeti.Analysis.CStarAlgebra.MaxTensor.Unital
 public import TauCeti.Analysis.CStarAlgebra.Quotient
+public import TauCeti.Analysis.CStarAlgebra.TensorProduct.Unital
 
 /-!
 # The maximal tensor product is exact

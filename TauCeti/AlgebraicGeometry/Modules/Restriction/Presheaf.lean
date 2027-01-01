@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Presheaf.OfCommRing
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Pushforward
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Pushforward
 public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 import TauCeti.Algebra.Module.LocalizedModule.Map
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Basic
 
 /-!
 # Restriction of presheaves of modules along an open immersion

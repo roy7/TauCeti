@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.GaloisModule
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.RelativeBrauerLocalization
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.GaloisModule
+import TauCeti.NumberTheory.ClassFieldTheory.Global.RelativeBrauerLocalization
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.InvariantSum
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.Formation
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SIdeles
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Idele-class `H¹` and the kernel of Brauer localization

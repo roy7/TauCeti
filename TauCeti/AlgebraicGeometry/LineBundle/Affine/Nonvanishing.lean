@@ -5,11 +5,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Affine.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Affine.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
 import TauCeti.Algebra.Module.LocalizedModule.Map
 import TauCeti.RingTheory.PicardGroup.Localization
 import TauCeti.Topology.Sheaves.Presheaf
+import TauCeti.AlgebraicGeometry.Modules.Localization
 
 /-!
 # Nonvanishing sections on affine opens

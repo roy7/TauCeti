@@ -8,12 +8,13 @@ module
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.LinearAlgebra.Matrix.DotProduct
 public import Mathlib.LinearAlgebra.Projectivization.Basic
-public import TauCeti.Data.Matrix.DotProduct
-public import TauCeti.LinearAlgebra.Matrix.Symmetric
+import TauCeti.Data.Matrix.DotProduct
+import TauCeti.LinearAlgebra.Matrix.Symmetric
 public import TauCeti.LinearAlgebra.Projectivization.AffineChart
-public import TauCeti.LinearAlgebra.Trace.Idempotent
+import TauCeti.LinearAlgebra.Trace.Idempotent
 
 import TauCeti.LinearAlgebra.Matrix.Rank
+public import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!
 # The rank-one projector of a line

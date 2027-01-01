@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Kernel.PMF
+import TauCeti.Probability.Kernel.PMF
 public import TauCeti.Probability.Kernel.Composition.Power
 public import Mathlib.LinearAlgebra.Matrix.Stochastic
+public import Mathlib.Probability.ProbabilityMassFunction.Constructions
 
 /-!
 # Finite transition matrices and Markov kernels

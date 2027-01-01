@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Topology.Path
 import TauCeti.Topology.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Separation by a path

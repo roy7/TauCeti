@@ -8,8 +8,11 @@ module
 public import Mathlib.RingTheory.TensorProduct.Pi
 public import Mathlib.RingTheory.TensorProduct.Quotient
 public import TauCeti.RingTheory.TensorProduct.Maps
-public import TauCeti.RingTheory.TensorProduct.MvPolynomial
+import TauCeti.RingTheory.TensorProduct.MvPolynomial
 import TauCeti.Algebra.Regular.SMul
+public import Mathlib.RingTheory.IsTensorProduct
+public import Mathlib.Algebra.MvPolynomial.Rename
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # Tensor products of quotient algebras

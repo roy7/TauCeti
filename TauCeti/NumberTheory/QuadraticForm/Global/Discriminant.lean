@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.BaseChange
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Real
-public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.BaseChange
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Real
+import TauCeti.NumberTheory.QuadraticForm.Global.Localization
 public import TauCeti.NumberTheory.QuadraticForm.Global.Signature
+import TauCeti.FieldTheory.SquareClassGroup.Real
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Signature
 
 /-!
 # Discriminants of localized quadratic forms

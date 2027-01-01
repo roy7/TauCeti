@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Crossover
-public import TauCeti.Analysis.PDE.Regularity.ReverseHolder
+import TauCeti.Analysis.PDE.Regularity.Crossover
+import TauCeti.Analysis.PDE.Regularity.ReverseHolder
 import TauCeti.Analysis.PDE.EnergyForm.Restriction
 import TauCeti.Analysis.PDE.Regularity.LocalBoundedness.LowerOrder
 import TauCeti.Analysis.PDE.Regularity.Supersolution.LowerOrder
@@ -17,6 +17,8 @@ import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.MeasureTheory.Measure.Restrict.Chain
 import TauCeti.MeasureTheory.OuterMeasure.AE
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Moser's weak Harnack inequality and the Harnack inequality

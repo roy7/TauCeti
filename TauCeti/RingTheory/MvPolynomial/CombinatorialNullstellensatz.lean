@@ -16,6 +16,9 @@ import TauCeti.Order.WellQuasiOrder
 import TauCeti.RingTheory.MvPolynomial.Ideal.Pow
 import TauCeti.RingTheory.MvPolynomial.RestrictSupport
 import TauCeti.RingTheory.MvPolynomial.TaylorJet
+import TauCeti.RingTheory.MvPolynomial.LocalOrder
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Weighted Combinatorial Nullstellensatz with multiplicity

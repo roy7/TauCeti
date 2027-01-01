@@ -15,6 +15,8 @@ import TauCeti.Algebra.Category.ModuleCat.AB
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.RingTheory.Flat.CategoryTheory
 import TauCeti.Algebra.Homology.Monoidal.KFlat.Total
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # K-flat complexes of flat modules

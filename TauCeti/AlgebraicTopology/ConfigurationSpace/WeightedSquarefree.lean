@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Polynomial.Monic.EulerProduct
 import TauCeti.RingTheory.PowerSeries.Binomial.Basic
 import TauCeti.RingTheory.PowerSeries.InvOneSubPow
 import TauCeti.RingTheory.PowerSeries.Rescale
+import TauCeti.RingTheory.PowerSeries.Expand
+public import TauCeti.Data.Finset.Finsupp
 
 /-!
 # The squarefree Euler product in terms of signed Euler exponents

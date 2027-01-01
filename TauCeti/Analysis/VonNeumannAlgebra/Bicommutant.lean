@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.WeakOperatorTopology
-public import TauCeti.Analysis.VonNeumannAlgebra.Density
-public import TauCeti.Analysis.LocallyConvex.WeakOperatorTopology
-public import TauCeti.Analysis.InnerProductSpace.WeakOperatorTopology.Compact
-public import TauCeti.Analysis.InnerProductSpace.WeakOperatorTopology
+import TauCeti.Analysis.VonNeumannAlgebra.Density
+import TauCeti.Analysis.LocallyConvex.WeakOperatorTopology
+import TauCeti.Analysis.InnerProductSpace.WeakOperatorTopology.Compact
+import TauCeti.Analysis.InnerProductSpace.WeakOperatorTopology
 public import TauCeti.Analysis.InnerProductSpace.StrongStarTopology
-public import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.VonNeumannAlgebra.NonUnital
+import TauCeti.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+public import TauCeti.Analysis.VonNeumannAlgebra.Adjoin
 
 /-!
 # The bicommutant theorem

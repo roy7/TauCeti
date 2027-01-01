@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Chordal.Elimination.Tree
-public import TauCeti.LinearAlgebra.Matrix.Fill
+import TauCeti.LinearAlgebra.Matrix.Fill
 public import TauCeti.LinearAlgebra.Matrix.LU
 import TauCeti.LinearAlgebra.Matrix.Triangular
+public import TauCeti.LinearAlgebra.Matrix.SparsityGraph
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Reordering a matrix along its elimination tree

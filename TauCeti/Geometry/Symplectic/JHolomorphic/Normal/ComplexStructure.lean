@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Linearization
 public import TauCeti.Geometry.Symplectic.Manifold.Nijenhuis
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The complex structure of the normal fibre and the normal Cauchy–Riemann operator

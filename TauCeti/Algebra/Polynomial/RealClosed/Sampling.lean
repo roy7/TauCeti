@@ -5,10 +5,16 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.RealClosed.Sign
-public import TauCeti.FieldTheory.RealClosure.AbstractRolle
+import TauCeti.Algebra.Polynomial.RealClosed.Sign
+import TauCeti.FieldTheory.RealClosure.AbstractRolle
 import Mathlib.Order.Interval.Set.UnorderedInterval
 import TauCeti.Algebra.Polynomial.Roots
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.Algebra.Polynomial.Derivative
+import Mathlib.Tactic.NormNum.GCD
 
 /-! # Finite samples of the real line
 

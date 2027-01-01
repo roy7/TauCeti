@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.Action.Invariant
+import TauCeti.Algebra.Ring.Action.Invariant
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.RamificationGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Ramification quotients for subgroups

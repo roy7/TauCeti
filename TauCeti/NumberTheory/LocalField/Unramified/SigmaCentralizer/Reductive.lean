@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.Reductive
+import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.Reductive
 public import TauCeti.NumberTheory.LocalField.Unramified.SigmaCentralizer.Basic
 import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Reductive.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Centralizer
 import TauCeti.NumberTheory.LocalField.Unramified.SigmaCentralizer.Newton
+public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.MorphismCentralizer
+public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.BasicClass
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The algebraic `σ`-centralizer is reductive

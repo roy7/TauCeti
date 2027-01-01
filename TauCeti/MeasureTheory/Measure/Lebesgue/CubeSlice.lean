@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Lebesgue.GaussianBall
+import TauCeti.MeasureTheory.Measure.Lebesgue.GaussianBall
 -- Proof-only: negation-invariant restrictions and densities, the product comparison on symmetric
 -- convex sets, Tonelli along an orthogonal decomposition, products of densities, the volume of
 -- `PiLp 2` as a product and the area of a disc.
@@ -14,6 +14,12 @@ import TauCeti.MeasureTheory.Integral.SymmetricConvexComparison
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
 import TauCeti.MeasureTheory.Measure.PiWithDensity
+import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # Vaaler's cube-slicing theorem

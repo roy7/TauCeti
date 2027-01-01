@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
+import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
 import TauCeti.ModelTheory.Semantics
 import TauCeti.SecondOrderArithmetic.Subsystems.Induction
+public import TauCeti.SecondOrderArithmetic.Subsystems.Basic
 
 /-!
 # `Π⁰₁` separation in models of `RCA₀`

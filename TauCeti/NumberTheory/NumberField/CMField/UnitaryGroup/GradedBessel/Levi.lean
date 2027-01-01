@@ -7,9 +7,11 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PlaceProduct
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PlaceProduct
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.ReducedLevi
 import TauCeti.Topology.Algebra.Star.Unitary
+public import TauCeti.Algebra.Star.Unitary.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The Levi factor of the adelic Bessel group

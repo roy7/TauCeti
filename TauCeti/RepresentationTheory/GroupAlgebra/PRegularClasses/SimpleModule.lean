@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GroupAlgebra.PRegularClasses
-public import TauCeti.RepresentationTheory.GroupAlgebra.Split
-public import TauCeti.RingTheory.Semisimple.Wedderburn.Jacobson
+import TauCeti.RepresentationTheory.GroupAlgebra.PRegularClasses
+import TauCeti.RepresentationTheory.GroupAlgebra.Split
+import TauCeti.RingTheory.Semisimple.Wedderburn.Jacobson
 import Mathlib.RingTheory.Artinian.Ring
 import Mathlib.RingTheory.SimpleRing.Matrix
+public import TauCeti.GroupTheory.OrderOfElement.PPart.Section
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import Mathlib.RepresentationTheory.FDRep
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The simple modules of a group algebra and the `p`-regular classes

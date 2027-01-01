@@ -9,6 +9,9 @@ public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Stab
 import TauCeti.Algebra.Ring.GeomSum
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.BaseChange
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Eigenvectors of Macdonald's operator on the ring of symmetric functions

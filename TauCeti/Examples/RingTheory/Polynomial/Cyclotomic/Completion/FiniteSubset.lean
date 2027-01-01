@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.FiniteSubset
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.FiniteSubset
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
 
 /-!
 # The finite-subset limit of integral cyclotomic completions

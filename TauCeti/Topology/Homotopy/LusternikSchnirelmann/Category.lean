@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Homotopy.LusternikSchnirelmann.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Normalized Lusternik–Schnirelmann category

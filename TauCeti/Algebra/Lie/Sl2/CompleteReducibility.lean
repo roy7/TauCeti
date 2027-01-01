@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.CompleteReducibility
-public import TauCeti.Algebra.Lie.Sl2.Casimir.Basic
+import TauCeti.Algebra.Lie.Sl2.Casimir.Basic
+import TauCeti.Algebra.Lie.Sl2.Basic
+public import Mathlib.Algebra.Lie.Sl2
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # Complete reducibility for `sl₂`

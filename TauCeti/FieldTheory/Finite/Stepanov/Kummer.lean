@@ -18,6 +18,7 @@ import TauCeti.Algebra.Polynomial.Roots
 import TauCeti.FieldTheory.Finite.Stepanov.AuxiliaryPolynomial
 import TauCeti.FieldTheory.Finite.Stepanov.Interpolation
 import TauCeti.RingTheory.Polynomial.PowerReduction
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Stepanov's bound for the equation `y ^ d = f(x)`

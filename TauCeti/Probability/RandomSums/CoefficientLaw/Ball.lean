@@ -9,6 +9,7 @@ public import TauCeti.Probability.RandomSums.CoefficientLaw
 import TauCeti.Analysis.RCLike.SphereCover
 import Mathlib.Analysis.Normed.Module.Ball.Pointwise
 import Mathlib.MeasureTheory.Integral.Bochner.Set
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Unit laws charge every arc

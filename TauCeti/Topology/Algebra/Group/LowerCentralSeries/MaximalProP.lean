@@ -9,6 +9,12 @@ public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Quotient
 public import TauCeti.Topology.Algebra.Group.Profinite.MaximalProP
 import TauCeti.GroupTheory.Nilpotent.LowerCentralSeries
 import Mathlib.Topology.Separation.Connected
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The maximal pro-`p` quotient of nilpotency class at most `n`

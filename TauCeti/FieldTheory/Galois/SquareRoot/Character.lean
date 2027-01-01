@@ -9,6 +9,9 @@ public import Mathlib.FieldTheory.KrullTopology
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 import TauCeti.FieldTheory.Galois.SquareRoot.Basic
 import TauCeti.FieldTheory.KrullTopology
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The sign character of a square root

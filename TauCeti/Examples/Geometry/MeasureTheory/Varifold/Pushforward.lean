@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.MeasureTheory.Varifold.Pushforward
 
 import TauCeti.MeasureTheory.Measure.WithDensity
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Examples of push-forwards of varifolds

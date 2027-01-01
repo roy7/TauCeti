@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.Matrix.Charpoly.LinearMap
 import TauCeti.RingTheory.Ideal.GoingUp
 import TauCeti.RingTheory.Ideal.Quotient.Defs
 import TauCeti.RingTheory.Idempotents.Jacobson
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 
 /-!
 # Idempotents and locality in Henselian rings

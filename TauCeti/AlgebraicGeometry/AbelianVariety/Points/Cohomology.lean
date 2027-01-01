@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Points.Galois
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 import TauCeti.FieldTheory.GaloisCohomology.EmbeddingIndependence
 import TauCeti.FieldTheory.GaloisCohomology.ResMapExplicit
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Torsion
+public import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
 
 /-!
 # Restriction maps on the first Galois cohomology of an abelian variety

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.BilinearForm.Complexification
-public import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
 public import TauCeti.LinearAlgebra.ExteriorPower.SesquilinearForm
+public import Mathlib.LinearAlgebra.ExteriorPower.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Complexification of exterior-power sesquilinear Gram forms

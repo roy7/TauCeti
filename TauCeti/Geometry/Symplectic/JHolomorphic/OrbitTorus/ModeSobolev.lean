@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.MapCLM
+import TauCeti.Analysis.Normed.Lp.MapCLM
 public import TauCeti.Analysis.Normed.Lp.ProdLp
-public import TauCeti.Analysis.Normed.Operator.MethodOfContinuity
-public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
+import TauCeti.Analysis.Normed.Operator.MethodOfContinuity
+import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Basic
 
 /-!
 # The orbit-torus operator on the nonconstant modes along the circle factor

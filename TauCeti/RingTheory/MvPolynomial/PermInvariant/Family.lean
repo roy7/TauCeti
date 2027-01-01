@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.Rename
-public import TauCeti.GroupTheory.Perm.Coxeter
+import TauCeti.GroupTheory.Perm.Coxeter
+public import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
 
 /-!
 # Equivariant polynomial families

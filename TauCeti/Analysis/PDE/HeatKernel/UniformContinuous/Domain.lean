@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.HeatKernel.UniformContinuous.Core
+import TauCeti.Analysis.PDE.HeatKernel.UniformContinuous.Core
 public import Mathlib.Analysis.Distribution.TestFunction
 import Mathlib.Analysis.Calculus.BumpFunction.Normed
 import TauCeti.Analysis.Calculus.BumpFunction.Convolution
@@ -14,6 +14,11 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Laplacian
 import TauCeti.MeasureTheory.Integral.BoundedContinuousFunction
 import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
 import TauCeti.Topology.ContinuousMap.Bounded.Mollification
+public import TauCeti.Analysis.PDE.HeatKernel.UniformContinuous.Semigroup
+import TauCeti.Analysis.Semigroups.Generator.Closed
+public import TauCeti.Analysis.Semigroups.Generator.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The domain of the heat generator on bounded uniformly continuous functions

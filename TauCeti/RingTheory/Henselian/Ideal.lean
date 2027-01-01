@@ -7,12 +7,13 @@ module
 
 public import Mathlib.RingTheory.KrullDimension.Basic
 public import Mathlib.RingTheory.Nilpotent.Lemmas
-public import TauCeti.RingTheory.Henselian.Radical
-public import TauCeti.RingTheory.Henselian.Quotient
+import TauCeti.RingTheory.Henselian.Radical
+import TauCeti.RingTheory.Henselian.Quotient
 import Mathlib.RingTheory.KrullDimension.Zero
 import TauCeti.RingTheory.Henselian.Basic
 import TauCeti.RingTheory.Ideal.Quotient.LocalHom
 import TauCeti.RingTheory.Jacobson.Polynomial
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # Henselian pairs and nested ideals

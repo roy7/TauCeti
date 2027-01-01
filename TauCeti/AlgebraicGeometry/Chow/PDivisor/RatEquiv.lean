@@ -5,16 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow.Basic
+import TauCeti.AlgebraicGeometry.Chow.Basic
 public import TauCeti.AlgebraicGeometry.Chow.DivisorClass
 public import TauCeti.AlgebraicGeometry.Chow.PDivisor.Basic
 public import TauCeti.AlgebraicGeometry.Chow.Tame.Divisor
 public import TauCeti.AlgebraicGeometry.Chow.TopDimension
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Noetherian
-public import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
-public import TauCeti.AlgebraicGeometry.Scheme.Normal
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Restriction
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
+import TauCeti.AlgebraicGeometry.IdealSheaf.Noetherian
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import TauCeti.AlgebraicGeometry.Scheme.Normal
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Restriction
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
 
 /-!
 # Intersection of `P`-divisors with rational equivalences on normal schemes

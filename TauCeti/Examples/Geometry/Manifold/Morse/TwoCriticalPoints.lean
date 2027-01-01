@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Geometry.Manifold.Morse.TwoCriticalPoints
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples: Reeb's theorem for degenerate critical points in dimension zero

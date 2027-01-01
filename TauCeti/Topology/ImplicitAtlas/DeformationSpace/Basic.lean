@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Data.Finset.Pi
 public import TauCeti.Topology.ImplicitAtlas.Basic
-public import TauCeti.Topology.Sets.Compacts
+import TauCeti.Topology.Sets.Compacts
 import TauCeti.Algebra.Group.Pi.Finset
 import TauCeti.Topology.Constructions.Pi
+public import Mathlib.Topology.Sets.Compacts
 
 /-!
 # Deformation spaces of implicit atlases

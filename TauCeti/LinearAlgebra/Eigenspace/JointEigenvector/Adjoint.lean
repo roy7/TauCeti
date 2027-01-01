@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 public import Mathlib.LinearAlgebra.SesquilinearForm.Basic
 import TauCeti.LinearAlgebra.Eigenspace.Semisimple
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.LinearAlgebra.Semisimple
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Joint eigenvectors of operators that commute with their adjoints

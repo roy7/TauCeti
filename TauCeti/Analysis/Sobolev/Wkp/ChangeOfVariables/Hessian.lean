@@ -18,6 +18,8 @@ import TauCeti.MeasureTheory.Function.Jacobian
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.AEScalarTests
 import TauCeti.Topology.EMetricSpace.Lipschitz
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # The weak Hessian under a change of variables with Lipschitz derivative

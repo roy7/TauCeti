@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 import TauCeti.LinearAlgebra.RootSystem.Flip
+public import TauCeti.LinearAlgebra.RootSystem.Basic
+public import Mathlib.LinearAlgebra.RootSystem.IsValuedIn
+public import Mathlib.LinearAlgebra.AffineSpace.AffineEquiv
 
 /-!
 # Affine reflections and the affine Weyl group

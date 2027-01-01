@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.A
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Ribet
 
 import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Ribet cocycles vanish on the augmentation ideal of the relations

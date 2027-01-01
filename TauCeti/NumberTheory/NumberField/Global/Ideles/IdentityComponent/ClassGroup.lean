@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.One
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.Subgroup
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.Group.Connected
 
 import Mathlib.Topology.Algebra.ClopenNhdofOne
 import TauCeti.NumberTheory.NumberField.Global.Ideles.IdentityComponent.Basic

@@ -11,6 +11,7 @@ import Mathlib.Algebra.Order.Floor.Extended
 import TauCeti.Analysis.Asymptotics.ExpGrowth
 import TauCeti.Data.EReal.Quantale
 import TauCeti.Dynamics.TopologicalEntropy.NetCover
+import TauCeti.Data.EReal.Operations
 
 /-!
 # The spanning-set form of topological pressure

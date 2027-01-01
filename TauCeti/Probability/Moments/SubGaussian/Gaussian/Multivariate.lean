@@ -10,6 +10,8 @@ public import TauCeti.Probability.Moments.SubGaussian.Vector
 import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
 import TauCeti.Probability.Distributions.Gaussian.Transforms
 import TauCeti.Probability.Moments.SubGaussian.Gaussian.Real
+import TauCeti.Probability.Moments.SubGaussian.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Centred Gaussian vectors are sub-Gaussian vectors

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Graded.TotalHom
+import TauCeti.CategoryTheory.Graded.TotalHom
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
-public import TauCeti.Algebra.Module.GradedModule.Trivial
+import TauCeti.Algebra.Module.GradedModule.Trivial
+public import TauCeti.CategoryTheory.Graded.Basic
+public import TauCeti.Algebra.Module.GradedModule.DirectSum
 
 /-!
 # Additive enlargement of a graded linear quiver

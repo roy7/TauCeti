@@ -7,10 +7,14 @@ module
 
 public import TauCeti.RepresentationTheory.Induction.Mackey.Basic
 public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
-public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import TauCeti.RepresentationTheory.LinearCharacter.Basic
 import TauCeti.GroupTheory.DoubleCoset.PointStabilizer
 import TauCeti.GroupTheory.Perm.FinThree.Basic
 import TauCeti.RepresentationTheory.CharacterTable.Determined
+import TauCeti.GroupTheory.DoubleCoset.Identity
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The two Mackey terms for the sign character of a point stabilizer in `S₃`

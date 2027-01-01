@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.InvariantProbabilities
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Coding
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Coding
 import TauCeti.MeasureTheory.Measure.Measurability
 
 /-!

@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.NumberTheory.HeckeRing.Defs
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DoubleCoset
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DoubleCoset
 
 import Mathlib.Algebra.Ring.Int.Units
 import TauCeti.Algebra.Group.Subgroup.Conjugates

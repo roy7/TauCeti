@@ -6,8 +6,8 @@ Authors: pi, The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.HopfAlgebra.Integral
-public import TauCeti.Algebra.HopfAlgebra.Cointegral.Existence
-public import TauCeti.Algebra.HopfAlgebra.HopfModule.Dual
+import TauCeti.Algebra.HopfAlgebra.Cointegral.Existence
+import TauCeti.Algebra.HopfAlgebra.HopfModule.Dual
 public import TauCeti.Algebra.Algebra.Frobenius.Basic
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.Algebra.Module.Injective.Frobenius

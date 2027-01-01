@@ -15,6 +15,8 @@ import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
 import TauCeti.LinearAlgebra.Trace.Basic
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Comp
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import TauCeti.Analysis.ODE.Caratheodory
+public import TauCeti.Topology.Algebra.Module.Trace
 
 /-!
 # Liouville's formula for the propagator

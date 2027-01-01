@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.RootSystem.Isogeny.Power
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.B.SpecialMap
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.SpecialMap
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.SpecialMap
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The special isogenies of the pinned `B₂`, `G₂` and `F₄` root data

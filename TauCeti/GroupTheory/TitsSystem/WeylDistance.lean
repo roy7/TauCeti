@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupAction.Quotient
-public import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.Algebra.Group.Subgroup.Map
 public import TauCeti.GroupTheory.DoubleCoset.RelPosition
 public import TauCeti.GroupTheory.TitsSystem.Isomorphism
 
 import TauCeti.GroupTheory.Coxeter.Length
 import TauCeti.GroupTheory.TitsSystem.Coxeter
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Length
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Subword
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Uniqueness
 
 /-!
 # The Weyl distance on the cosets of a Tits system

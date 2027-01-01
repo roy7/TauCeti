@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Discrete
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Exactness of discrete coinduction

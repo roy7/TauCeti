@@ -12,7 +12,8 @@ import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.LinearAlgebra.Exact
 import TauCeti.LinearAlgebra.ExteriorPower.ExtensionFiltration
 import TauCeti.LinearAlgebra.ExteriorPower.TensorProduct
-import TauCeti.RingTheory.Spectrum.Prime.Rank.Exact
+public import TauCeti.RingTheory.Spectrum.Prime.Rank.Exact
+import TauCeti.LinearAlgebra.ExteriorAlgebra.BaseChange
 
 /-!
 # Determinants of short exact sequences of finite projective modules

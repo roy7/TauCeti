@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Complexification.Basic
-public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.Analysis.Analytic.Complexification.Basic
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Complexification of analytic charts

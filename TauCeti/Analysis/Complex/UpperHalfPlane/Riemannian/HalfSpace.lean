@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Euclidean.Prod
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Riemannian.Distance
+import TauCeti.Analysis.Complex.Euclidean.Prod
+import TauCeti.Analysis.Complex.UpperHalfPlane.Riemannian.Distance
 public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic
-public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Curvature
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Congr
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Polarization
+public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Basic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Riemannian.Isometry
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
 
 /-!
 # The upper half-plane and half-space metrics

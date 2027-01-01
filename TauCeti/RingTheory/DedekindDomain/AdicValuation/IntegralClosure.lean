@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
-public import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegersExtension
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeExtension
 public import Mathlib.RingTheory.Norm.Defs
@@ -15,6 +15,8 @@ import Mathlib.RingTheory.IntegralClosure.IntegralRestrict
 import Mathlib.RingTheory.Norm.Transitivity
 import Mathlib.RingTheory.Valuation.Integral
 import TauCeti.RingTheory.Ideal.LiesOver
+import TauCeti.RingTheory.Henselian.Basic
+public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
 
 /-!
 # The completed integer rings are an integral closure

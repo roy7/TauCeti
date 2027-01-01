@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.CompactUnitary
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.CompactOpen
+import TauCeti.Geometry.Lie.CompactUnitary
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.CompactOpen
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
+public import TauCeti.Topology.MetricSpace.Isometry.Group
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
+public import TauCeti.Topology.Algebra.Group.NoSmallSubgroups
 
 /-!
 # The isometry group of a compact Riemannian manifold is a Lie group

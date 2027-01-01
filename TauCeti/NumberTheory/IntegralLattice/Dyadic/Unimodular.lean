@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Characteristic
-public import TauCeti.LinearAlgebra.BilinearForm.LocalRing
+import TauCeti.LinearAlgebra.BilinearForm.Characteristic
+import TauCeti.LinearAlgebra.BilinearForm.LocalRing
 public import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.Basic
-public import TauCeti.NumberTheory.IntegralLattice.Localization.Ideals
-public import TauCeti.NumberTheory.IntegralLattice.Localization.Unimodular
+import TauCeti.NumberTheory.IntegralLattice.Localization.Ideals
+import TauCeti.NumberTheory.IntegralLattice.Localization.Unimodular
 import TauCeti.LinearAlgebra.BilinearForm.Even.Basic
 import TauCeti.NumberTheory.IntegralLattice.Localization.Characteristic
 import TauCeti.NumberTheory.Padics.BilinearForm.Unimodular
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import TauCeti.NumberTheory.IntegralLattice.Localization.Basic
 
 /-!
 # Lattices unimodular at `2`

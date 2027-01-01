@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Group.Affine
-public import TauCeti.Algebra.AlgebraicGroup.KilledByRank
+import TauCeti.Algebra.AlgebraicGroup.KilledByRank
 public import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Rank
 import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat.Affine
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 import TauCeti.CategoryTheory.Monoidal.Mon
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite locally free commutative group schemes are killed by their rank

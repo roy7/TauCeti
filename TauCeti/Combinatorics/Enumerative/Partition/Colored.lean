@@ -6,9 +6,10 @@ Authors: jcguu95
 module
 
 public import TauCeti.Combinatorics.Enumerative.Partition.Multiplicity
-public import TauCeti.Data.Finsupp.Weight
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
-public import TauCeti.RingTheory.MvPolynomial.RestrictSupport
+import TauCeti.Data.Finsupp.Weight
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.RingTheory.MvPolynomial.RestrictSupport
+public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 
 /-!
 # Colored partitions and weighted monomial bases

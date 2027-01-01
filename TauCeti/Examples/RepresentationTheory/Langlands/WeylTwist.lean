@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Parity
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Parity
 public import TauCeti.RepresentationTheory.Langlands.WeylTwist
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Base
 
 /-!
 # Checks for the twisted Weyl action

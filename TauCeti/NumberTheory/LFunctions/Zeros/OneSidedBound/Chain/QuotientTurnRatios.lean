@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.RatioPairs
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.CriticalPair.Ratio
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The quotient and turn ratios of admissible data

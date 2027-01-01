@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
-public import TauCeti.Analysis.BoundedVariation.Real
-public import TauCeti.Analysis.BoundedVariation.Hyperplane
-public import TauCeti.Geometry.Euclidean.Volume.Measure
+import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+import TauCeti.Analysis.BoundedVariation.Real
+import TauCeti.Analysis.BoundedVariation.Hyperplane
+import TauCeti.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Checks for the weighted perimeter with weight zero

@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.Smooth.Averaging
 public import TauCeti.RepresentationTheory.Smooth.Dual.Basic
 import TauCeti.RepresentationTheory.Dual
+import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
 
 /-!
 # Fixed vectors of the smooth dual

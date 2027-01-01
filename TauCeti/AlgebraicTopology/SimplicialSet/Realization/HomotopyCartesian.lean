@@ -15,6 +15,7 @@ import TauCeti.AlgebraicTopology.SimplicialSet.Realization.CWComplex
 import TauCeti.AlgebraicTopology.SimplicialSet.Realization.PiZero
 import TauCeti.Topology.Homotopy.HomotopyPullback.OpenCover
 import TauCeti.Topology.Homotopy.HomotopyPullback.Pasting
+import Mathlib.CategoryTheory.Limits.Types.Pushouts
 
 /-!
 # Pullbacks of simplicial sets with homotopy-cartesian realization

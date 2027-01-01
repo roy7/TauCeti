@@ -10,6 +10,9 @@ public import TauCeti.RingTheory.TensorProduct.Complex
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Analysis.SpecialFunctions.Complex.ArchimedeanCharacter
 import TauCeti.RingTheory.NormTrace.Prod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.Norm.Basic
 
 /-!
 # The splitting of the Deligne torus over `ℂ`

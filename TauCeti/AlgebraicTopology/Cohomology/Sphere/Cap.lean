@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
-public import TauCeti.AlgebraicTopology.Cohomology.Sphere.Product
+import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
+import TauCeti.AlgebraicTopology.Cohomology.Sphere.Product
 import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
 import TauCeti.AlgebraicTopology.Cohomology.GradedCommutativity
+public import TauCeti.AlgebraicTopology.Cohomology.Slant
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.Basic
+public import TauCeti.AlgebraicTopology.Singular.Sphere
+import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Capping a cross product with the sphere by a class pulled back from the second factor

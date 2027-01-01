@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Descent.ModuleDatum.BaseChange
 public import TauCeti.AlgebraicGeometry.Descent.ModuleDatum.Effective
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.DescentDatum.PullbackAlong
+public import TauCeti.CategoryTheory.EffectiveEpi.Descent.Basic
 
 /-!
 # Pulled-back module data along quotient maps

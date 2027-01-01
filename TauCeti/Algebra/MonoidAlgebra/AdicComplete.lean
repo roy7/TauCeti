@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.Basic
-public import TauCeti.RingTheory.AdicCompletion.Finite
-public import TauCeti.RingTheory.AdicCompletion.PrimitiveIdempotent
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.RingTheory.AdicCompletion.Finite
+import TauCeti.RingTheory.AdicCompletion.PrimitiveIdempotent
+import TauCeti.RingTheory.AdicCompletion.Idempotent
+public import Mathlib.RingTheory.AdicCompletion.Basic
+public import TauCeti.RingTheory.Idempotents.Primitive.Basic
 
 /-!
 # Idempotents of monoid algebras over complete rings

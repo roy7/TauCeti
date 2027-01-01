@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.SpecialUnitary
-public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
-public import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.Topology.Algebra.UnitaryGroup
 import Mathlib.Topology.Maps.Strict.Group
+public import Mathlib.Topology.Algebra.Group.Matrix
+import TauCeti.Topology.Algebra.Group.Subgroup
 
 /-!
 # The projective special unitary group as a compact subgroup of `PSL(n, 𝕜)`

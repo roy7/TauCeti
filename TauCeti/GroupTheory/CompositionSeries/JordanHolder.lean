@@ -10,6 +10,7 @@ public import Mathlib.Order.JordanHolder
 public import TauCeti.Algebra.Category.Grp.FiniteGrp
 public import TauCeti.GroupTheory.CompositionSeries.Diamond
 import TauCeti.Data.Fintype.Fin
+import TauCeti.GroupTheory.QuotientGroup.Subquotient
 
 /-!
 # The Jordan–Hölder theorem for composition series of groups

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.LatticeVacuum
-public import TauCeti.NumberTheory.NumberField.CMField.HeisenbergDatum
+import TauCeti.Analysis.HeisenbergModel.LatticeVacuum
+import TauCeti.NumberTheory.NumberField.CMField.HeisenbergDatum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data
+public import TauCeti.Analysis.HeisenbergModel.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The finite Heisenberg datum of Weil data and its lattice vacuum

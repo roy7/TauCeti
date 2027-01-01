@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Basic
 public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra.Reversal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Reversing the loops acting on a classical local system

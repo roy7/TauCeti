@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Valued
+import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Valued
+public import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.Cont.Basic
+public import Mathlib.Topology.Algebra.Valued.WithVal
 
 /-!
 # Density of residue fields along a ring map

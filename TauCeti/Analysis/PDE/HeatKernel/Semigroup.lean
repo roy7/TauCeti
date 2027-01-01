@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.HeatKernel.ApproximateIdentity
+import TauCeti.Analysis.PDE.HeatKernel.ApproximateIdentity
 public import TauCeti.Analysis.Semigroups.Basic
 public import TauCeti.MeasureTheory.Function.Lp.Convolution.Basic
-public import TauCeti.MeasureTheory.Function.Lp.HilbertSchmidt
+import TauCeti.MeasureTheory.Function.Lp.HilbertSchmidt
 public import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.PDE.HeatKernel.Basic
+public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Inner
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The heat semigroup on `Lᵖ`

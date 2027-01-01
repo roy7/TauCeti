@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.TubularNeighborhood.VectorBundle
+import TauCeti.Geometry.Manifold.TubularNeighborhood.NormalFrame
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth maps in Euclidean normal-bundle coordinates

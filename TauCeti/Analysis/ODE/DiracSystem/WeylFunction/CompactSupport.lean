@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.ODE.DiracSystem.WeylFunction
 public import TauCeti.Analysis.ODE.DiracSystem.Scattering
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Weyl function of a compactly supported potential

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Squarefree.Basic
+import TauCeti.Algebra.Polynomial.Squarefree.Basic
 public import TauCeti.Algebra.Polynomial.Squarefree.Decomposition
 import Mathlib.RingTheory.Polynomial.Radical
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.Algebra.Polynomial.Derivative
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # The gcd of a polynomial with its derivative

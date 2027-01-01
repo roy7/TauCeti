@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Basic
 public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # First Chern classes along equivariant maps of charted total spaces

@@ -10,6 +10,13 @@ public import Mathlib.Topology.UnitInterval
 public import TauCeti.Geometry.Manifold.Morse.Bott.DiscBundle
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Topology.VectorBundle.Smul
+import TauCeti.Geometry.Manifold.Morse.Bott.Coordinates
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Radial normalization of a fibrewise linear map on the negative disc bundle

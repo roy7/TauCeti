@@ -15,6 +15,9 @@ import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Separation
 import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Uniformization
 import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Invariants
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The Fricke functions generate the function field of `X(N)`

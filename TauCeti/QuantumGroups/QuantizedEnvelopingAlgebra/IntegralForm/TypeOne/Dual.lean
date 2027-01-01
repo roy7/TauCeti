@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.HopfAlgebra.Module.Dual.Grading
+import TauCeti.Algebra.HopfAlgebra.Module.Dual.Grading
 public import TauCeti.Algebra.HopfAlgebra.Module.LeftDual
 public import TauCeti.Algebra.Module.GradedModule.Concentrated
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.TensorProduct
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.TensorProduct
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Torus
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TensorProduct
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Category
+public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Monoidal.Basic
+public import TauCeti.Algebra.Module.GradedModule.Dual.Basic
 
 /-!
 # The trivial module and duals of type-1 modules

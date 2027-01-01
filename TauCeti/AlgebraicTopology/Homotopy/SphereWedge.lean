@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.Incidence
-public import TauCeti.AlgebraicTopology.Homotopy.CellAttachment
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
+import TauCeti.AlgebraicTopology.Cellular.Incidence
+import TauCeti.AlgebraicTopology.Homotopy.CellAttachment
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
 import TauCeti.LinearAlgebra.Basis.Basic
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
+import TauCeti.Topology.CWComplex.Abstract.AttachCells
+public import TauCeti.Topology.CWComplex.Abstract.CellAttachment
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.CategoryTheory.Limits.Lattice
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # The homotopy group of a wedge of spheres in its dimension

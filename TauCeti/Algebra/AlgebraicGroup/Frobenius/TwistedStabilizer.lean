@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Frobenius.FiniteField
-public import TauCeti.GroupTheory.FixedSubgroup.InnerTwist
+import TauCeti.GroupTheory.FixedSubgroup.InnerTwist
+public import TauCeti.Algebra.Group.Action.TwistedConj
 
 /-!
 # Twisted stabilizers of the Frobenius are finite

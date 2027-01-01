@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Homology.Periodic.Shift
 public import TauCeti.CategoryTheory.Exact.HomologicalComplex
-public import TauCeti.Algebra.Homology.HomotopyCofiber
+import TauCeti.Algebra.Homology.HomotopyCofiber
+public import Mathlib.Algebra.Homology.HomotopyCofiber
 
 /-!
 # The mapping-cone conflation of periodic complexes

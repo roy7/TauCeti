@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing.Gluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing.Gluing
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Unique
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Family
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.W1p
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing
 
 /-!
 # Solutions on the plumbed spheres near two broken pairs of pants are glued solutions

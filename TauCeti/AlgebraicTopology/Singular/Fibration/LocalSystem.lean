@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.LocalCoefficient
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
 public import Mathlib.Topology.Homotopy.TopCat.Path
 public import TauCeti.Topology.Category.TopCat.Pullback
 public import TauCeti.Topology.Homotopy.HurewiczFibration.Transport
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
 
 /-!
 # The local system of fiber homology of a Hurewicz fibration

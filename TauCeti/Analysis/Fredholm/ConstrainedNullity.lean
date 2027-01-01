@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Constraint
+import TauCeti.Analysis.Fredholm.Constraint
 import TauCeti.Analysis.Fredholm.ConstantNullity
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The nullity of a constrained Fredholm operator along a line

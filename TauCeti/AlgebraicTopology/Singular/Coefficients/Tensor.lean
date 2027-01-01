@@ -8,6 +8,8 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Preadditive
 import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Pairing
 public import TauCeti.AlgebraicTopology.Singular.Coefficients.MapCoefficients
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.MapCoefficients
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
 
 /-!
 # Tensoring singular chains with a coefficient object

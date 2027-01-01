@@ -14,6 +14,7 @@ import TauCeti.Probability.Martingale.ContinuousStopping
 import TauCeti.Probability.Martingale.Local.SquareCompensator
 import TauCeti.Probability.Martingale.RightContinuousFiltration
 import TauCeti.Probability.Process.HittingTime.Crossing
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Good-`λ` estimates for continuous local martingales

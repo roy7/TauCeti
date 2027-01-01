@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TemperedDistribution.PlaneWave
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.One
+import TauCeti.Analysis.Distribution.TemperedDistribution.PlaneWave
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.One
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Paraproduct.Basic
 import TauCeti.Analysis.Normed.Lp.Reindex
 import TauCeti.MeasureTheory.Function.Holder
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.LowPass
+public import TauCeti.Analysis.Fourier.FourierCharDeriv
 
 /-!
 # Bony's decomposition for factors with a single Littlewood–Paley block

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Whiskering
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Faithful
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Faithful
 public import Mathlib.CategoryTheory.Functor.Currying
+import TauCeti.AlgebraicTopology.SimplexCategory.OrdinalSum
 
 /-!
 # Horizontal composition of positive walking-adjunction cells

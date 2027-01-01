@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.DoubleCover
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.DoubleCover
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
+import TauCeti.GroupTheory.GroupExtension.Of.Surjective
+public import Mathlib.GroupTheory.GroupExtension.Defs
 
 /-!
 # The Spin cover of the spinor-norm kernel

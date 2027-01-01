@@ -9,6 +9,7 @@ public import TauCeti.LowDimTopology.Bordered.Arced.Grading
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Opposite.RefinedGrading
 import TauCeti.Algebra.Group.Subgroup.Pointwise
 import TauCeti.GroupTheory.GroupAction.Quotient.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The gradings of the type `D` sides of arced bordered Heegaard diagrams

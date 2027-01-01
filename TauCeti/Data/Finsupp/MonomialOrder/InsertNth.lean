@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Finsupp.MonomialOrder.Basic
+import TauCeti.Data.Finsupp.MonomialOrder.Basic
 public import Mathlib.Algebra.Order.Monoid.Prod
 public import Mathlib.Algebra.Order.Group.Equiv
 public import Mathlib.Data.Fin.Tuple.Basic
 import TauCeti.Data.Finsupp.ComapDomain
+public import Mathlib.Data.Finsupp.MonomialOrder
 
 /-!
 # Extending a monomial order by one coordinate

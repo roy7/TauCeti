@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.CharPowerSeries.GaussContinuity
+import TauCeti.Analysis.Matrix.CharPowerSeries.GaussContinuity
 public import TauCeti.RingTheory.PowerSeries.Entire.Topology
 import TauCeti.Analysis.Matrix.Normed
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
 
 /-!
 # Principal-minor series of diagonal matrices

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.NumberTheory.NumberField.AlgEquiv
 public import TauCeti.NumberTheory.NumberField.FinitePlace.Transport
-public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension.Transport
+import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension.Transport
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
 
 /-!
 # Transport of local extensions of number fields

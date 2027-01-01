@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.Algebra.Field.ZMod
-public import TauCeti.KnotTheory.Grid.CrossingChange.Tau
-public import TauCeti.KnotTheory.Grid.TorusLink.UnknottingNumber
+import TauCeti.KnotTheory.Grid.CrossingChange.Tau
+import TauCeti.KnotTheory.Grid.TorusLink.UnknottingNumber
+public import TauCeti.KnotTheory.Grid.CrossingChange.UnknottingNumber
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Milnor conjecture for grid knots

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Conjugation
-public import TauCeti.Analysis.Polynomial.Puiseux.Extension
+import TauCeti.Analysis.Polynomial.Conjugation
+import TauCeti.Analysis.Polynomial.Puiseux.Extension
+public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Algebra.Module.PerfectSpace
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Conjugation of analytic branches across the distinguished hyperplane

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Data.Fintype.BigOperators
 public import Mathlib.GroupTheory.FreeGroup.Basic
-public import TauCeti.Analysis.SpecialFunctions.Log.Base
+import TauCeti.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Data.List.OfFn
 import TauCeti.GroupTheory.FreeGroup.Reduce
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-!
 # Growth from a free family of bounded height

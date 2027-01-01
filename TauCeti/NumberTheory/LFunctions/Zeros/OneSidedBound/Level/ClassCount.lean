@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Auxiliary.Level
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ClassCount
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.StandardClassCount
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Auxiliary.Level
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ClassCount
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.StandardClassCount
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.GenusBudget
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Auxiliary.ReductionOrder
 import TauCeti.NumberTheory.NumberField.CMField.AbsNorm
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Ramification
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AdmissibleData
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel
+public import Mathlib.RingTheory.DedekindDomain.Different
 
 /-!
 # The class count at the principal theta-lift level and at integer levels

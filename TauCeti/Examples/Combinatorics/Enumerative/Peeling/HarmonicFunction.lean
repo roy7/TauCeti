@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Peeling.HarmonicFunction
+import TauCeti.Combinatorics.Enumerative.Peeling.HarmonicFunction
 
 /-!
 # Values of the harmonic function of the peeling process and of Budzinski's constants

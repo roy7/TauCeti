@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Homology
-public import TauCeti.AlgebraicTopology.Cohomology.Cup.SquareModTwo
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Homology
+import TauCeti.AlgebraicTopology.Cohomology.Cup.SquareModTwo
+public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
 
 /-!
 # The mod `2` cup square of real projective space

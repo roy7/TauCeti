@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Norm.Residue
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Filtration
+import TauCeti.NumberTheory.LocalField.Norm.Residue
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Filtration
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Defect.Basic
+import TauCeti.RingTheory.Norm.Quadratic
+public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+public import Mathlib.RingTheory.Trace.Defs
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A finite norm test at the quadratic-defect threshold

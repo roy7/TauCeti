@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Analysis.SpecialFunctions.QuintupleProduct
+import TauCeti.Analysis.SpecialFunctions.QuintupleProduct
 
 /-!
 # Checks for the quintuple product identity

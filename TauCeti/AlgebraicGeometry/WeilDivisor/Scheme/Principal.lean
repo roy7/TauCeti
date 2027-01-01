@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Principal.Basic
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Basic
 
 /-!
 # Principal divisors on Noetherian integral schemes

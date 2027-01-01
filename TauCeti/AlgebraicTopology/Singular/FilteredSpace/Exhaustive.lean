@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Basic
-public import TauCeti.AlgebraicTopology.Singular.DirectedUnion
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Exhaustive
+import TauCeti.AlgebraicTopology.Singular.DirectedUnion
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Exhaustive
 import TauCeti.Algebra.Homology.Embedding.ExtendSubobject
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Exhaustive filtrations of a space

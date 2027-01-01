@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Henselization.Map
-public import TauCeti.RingTheory.Henselian.Quotient
+import TauCeti.RingTheory.Henselian.Quotient
+import TauCeti.RingTheory.Henselization.Henselian
+public import TauCeti.RingTheory.Henselization.Lift
+import TauCeti.RingTheory.Henselization.Jacobson
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Henselization and quotient base change

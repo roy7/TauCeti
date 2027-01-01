@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.SingularCartanMatrix
-public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.IntegralNullVector
-public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.AffineSubgraph
+import TauCeti.Combinatorics.SimpleGraph.SingularCartanMatrix
+import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.IntegralNullVector
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.AffineSubgraph
+public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Basic
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimpleGraph
+import TauCeti.Combinatorics.SimpleGraph.Finite
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Recognition of the affine simply-laced diagrams

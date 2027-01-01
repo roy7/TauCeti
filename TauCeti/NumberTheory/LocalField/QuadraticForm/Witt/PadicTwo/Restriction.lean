@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Witt.Exact
+import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Witt.Exact
 public import TauCeti.NumberTheory.LocalField.QuadraticForm.Witt.PadicTwo.Basic
 public import TauCeti.NumberTheory.LocalField.WorkedExamples.UnramifiedQuadratic
 import TauCeti.Algebra.Field.Basic
 import TauCeti.NumberTheory.LocalField.Padic
+public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Witt.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.QuadraticExtension
+public import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Restriction from `W(ℚ_2)` to `W(ℚ_2(√-3))`

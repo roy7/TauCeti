@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
-public import TauCeti.RingTheory.Norm.Quadratic
+import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
+import TauCeti.RingTheory.Norm.Quadratic
 import TauCeti.Algebra.Polynomial.Degree.Operations
 import TauCeti.RingTheory.Polynomial.Eisenstein.LocalRing
 import TauCeti.RingTheory.Polynomial.Eisenstein.Minpoly
+import TauCeti.RingTheory.Polynomial.Eisenstein.DiscreteValuationRing
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+public import Mathlib.RingTheory.Henselian
+public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+public import Mathlib.RingTheory.Trace.Defs
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+import Mathlib.Algebra.Order.Ring.Star
+public import Mathlib.RingTheory.Norm.Defs
 
 /-!
 # Integral bases of Eisenstein quadratic extensions

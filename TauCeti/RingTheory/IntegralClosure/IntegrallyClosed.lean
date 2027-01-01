@@ -8,7 +8,7 @@ module
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
-public import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.RingTheory.Localization.Away.Basic
 -- The statements only need the public imports above.
 import Mathlib.Algebra.CharP.Lemmas
 import Mathlib.RingTheory.Localization.AsSubring

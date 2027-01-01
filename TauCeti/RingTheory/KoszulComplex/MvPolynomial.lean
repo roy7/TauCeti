@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.Basic
-public import TauCeti.RingTheory.KoszulComplex.Regular
+import TauCeti.RingTheory.KoszulComplex.Regular
 import TauCeti.RingTheory.MvPolynomial.RegularSequence
+public import TauCeti.RingTheory.KoszulComplex.Basic
 
 /-!
 # The Koszul complex of the polynomial variables

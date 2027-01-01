@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Generation.Yosida.Basic
+import TauCeti.Analysis.Semigroups.Generation.Yosida.Basic
 import TauCeti.Analysis.Normed.Algebra.Exponential
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.Yosida
+public import TauCeti.Analysis.Semigroups.BoundedGenerator.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Bounded approximations for the Hille--Yosida theorem

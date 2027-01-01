@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Group.FundamentalDomain.Unfolding
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.MeasureTheory.Integral.Average
 import Mathlib.MeasureTheory.Constructions.Polish.StronglyMeasurable
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Averaging a translated Haar-shift generation

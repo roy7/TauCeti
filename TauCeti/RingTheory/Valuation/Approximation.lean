@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.AbsoluteValue.Equivalence
 public import Mathlib.Data.Int.WithZero
-public import TauCeti.RingTheory.Valuation.AbsoluteValue
+import TauCeti.RingTheory.Valuation.AbsoluteValue
 import TauCeti.Data.Int.WithZero
+public import Mathlib.RingTheory.Valuation.Basic
 
 /-!
 # Weak approximation for discrete valuations

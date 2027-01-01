@@ -9,6 +9,8 @@ public import Mathlib.Analysis.Meromorphic.TrailingCoefficient
 public import Mathlib.NumberTheory.ModularForms.OrderAtInfty
 public import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
 import TauCeti.Analysis.Complex.Periodic.Basic
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Order and leading coefficient at `i∞` of functions meromorphic at the cusp

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.LogIntegral.Basic
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.AbelSummation
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.AbelSummation
 import TauCeti.Analysis.SpecialFunctions.Log.Asymptotics
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Counting
 
 /-!
 # From the weighted prime count to the unweighted one

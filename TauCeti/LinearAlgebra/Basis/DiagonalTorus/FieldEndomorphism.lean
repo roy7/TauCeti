@@ -8,6 +8,8 @@ module
 import TauCeti.Algebra.Polynomial.Roots
 import TauCeti.RingTheory.Subring.Basic
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
+import TauCeti.Algebra.GroupWithZero.Units.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Field endomorphisms intertwined with characters of a split torus

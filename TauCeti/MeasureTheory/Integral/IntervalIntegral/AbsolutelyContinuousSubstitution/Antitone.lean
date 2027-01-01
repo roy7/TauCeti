@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousSubstitution.Basic
-public import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Reparam
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousSubstitution.Basic
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Reparam
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import TauCeti.Algebra.Order.Interval.Set.Group
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 
 /-!
 # Substitution by decreasing absolutely continuous parameters

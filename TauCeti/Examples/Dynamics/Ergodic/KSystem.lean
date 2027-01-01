@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.KSystem.Pinsker
-public import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Rotation
-public import TauCeti.Probability.Ergodic.Bernoulli.KSystem
+import TauCeti.Dynamics.Ergodic.KSystem.Pinsker
+import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Rotation
+import TauCeti.Probability.Ergodic.Bernoulli.KSystem
 import TauCeti.Probability.Ergodic.Bernoulli.TwoSided
+public import TauCeti.MeasureTheory.Constructions.FullShift.Shift
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Pinsker
+public import TauCeti.Dynamics.Ergodic.KSystem
+import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 
 /-!
 # Worked examples: K-systems and the Pinsker σ-algebra

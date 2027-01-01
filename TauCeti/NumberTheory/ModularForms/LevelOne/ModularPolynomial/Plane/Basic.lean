@@ -8,11 +8,17 @@ module
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
 public import TauCeti.Algebra.Polynomial.Bivariate.Evaluation
 public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
-public import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.BaseAlgebra
-public import TauCeti.NumberTheory.ModularForms.Degeneracy
-public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.FunctionField
+import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.BaseAlgebra
+import TauCeti.NumberTheory.ModularForms.Degeneracy
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.FunctionField
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 import TauCeti.RingTheory.Ideal.Quotient.KerEquiv
+public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Basic
+public import TauCeti.NumberTheory.ModularForms.LevelOne.FunctionField.UpperHalfPlane
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+public import Mathlib.AlgebraicGeometry.Group.Affine
 
 /-!
 # The plane model of the modular equation

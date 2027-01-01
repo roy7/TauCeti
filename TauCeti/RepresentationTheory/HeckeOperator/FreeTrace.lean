@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.DoubleCoset
-public import TauCeti.RepresentationTheory.HeckeOperator.WeightedTrace
+import TauCeti.RepresentationTheory.HeckeOperator.WeightedTrace
 import TauCeti.GroupTheory.DoubleCoset.Basic
+public import Mathlib.RepresentationTheory.Coinduced
+public import Mathlib.LinearAlgebra.Trace
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The trace of a Hecke operator on equivariant functions, for a free action

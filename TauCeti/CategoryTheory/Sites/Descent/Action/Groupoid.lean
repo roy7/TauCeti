@@ -9,7 +9,8 @@ public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Mod
 public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.LocallyDiscrete
 public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Map
-public import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
+import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
+public import Mathlib.CategoryTheory.Sites.Descent.IsPrestack
 
 /-!
 # The prestack of an internal group action

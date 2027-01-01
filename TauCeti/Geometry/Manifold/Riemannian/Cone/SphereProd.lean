@@ -11,6 +11,8 @@ import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Analysis.Normed.Lp.ProdLp.Sphere
 import TauCeti.Geometry.Manifold.Riemannian.Cone.JacobiForm.ConstantSecondFundamentalFormNormSq
 import TauCeti.Geometry.Manifold.Riemannian.Cone.Minimal
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Stability of the cones over products of spheres

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.Maslov
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.LoopFrame
+import TauCeti.Geometry.Symplectic.Complex.ImInner.Maslov
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.LoopFrame
 public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder
+public import TauCeti.Topology.VectorBundle.Complex.CylinderClutching
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Conley–Zehnder indices and the relative first Chern number of cylinders and pairs of pants

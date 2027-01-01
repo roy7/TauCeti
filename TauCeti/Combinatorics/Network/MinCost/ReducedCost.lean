@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.Cycle.Weights
-public import TauCeti.Combinatorics.Network.MinCost.NegativeCycle
+import TauCeti.Combinatorics.Network.Cycle.Weights
+import TauCeti.Combinatorics.Network.MinCost.NegativeCycle
+public import TauCeti.Combinatorics.Network.MinCost.Basic
 
 /-!
 # Reduced-cost optimality of minimum-cost flows

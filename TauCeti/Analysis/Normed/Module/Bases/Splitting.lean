@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Bases.ModelSpace
-public import TauCeti.Topology.Algebra.Module.Span
+import TauCeti.Analysis.Normed.Module.Bases.ModelSpace
+import TauCeti.Topology.Algebra.Module.Span
 public import Mathlib.Analysis.Normed.Module.ContinuousInverse
 public import Mathlib.Topology.Algebra.Module.Complement
+import TauCeti.Analysis.Normed.Group.Quotient
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuous splitting for Banach spaces of countable type

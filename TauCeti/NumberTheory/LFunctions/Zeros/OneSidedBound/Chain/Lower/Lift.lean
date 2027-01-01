@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Grid.Step
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Triangle.Equivariance
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Grid.Step
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Triangle.Equivariance
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Good.Forms
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.ToAlgebraicModularForm
 import TauCeti.Algebra.BigOperators.Intervals
@@ -14,6 +14,11 @@ import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.Minor
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.TameModulus
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Triangle.Lift
+import TauCeti.RepresentationTheory.Coinduced
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The lower chain of theta lifts: level, character and `G`-equivariance

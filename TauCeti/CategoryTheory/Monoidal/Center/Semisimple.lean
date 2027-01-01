@@ -10,11 +10,18 @@ public import TauCeti.CategoryTheory.Monoidal.Center.Abelian
 public import TauCeti.CategoryTheory.Monoidal.Center.Induction.LeftAdjunction
 public import TauCeti.CategoryTheory.Monoidal.Center.Pivotal
 public import TauCeti.CategoryTheory.Monoidal.Center.Simple
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Character
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.GlobalDim
-public import TauCeti.CategoryTheory.Semisimple.Finite
-public import TauCeti.CategoryTheory.Semisimple.Split
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Character
+import TauCeti.CategoryTheory.Monoidal.Pivotal.GlobalDim
+import TauCeti.CategoryTheory.Semisimple.Finite
+import TauCeti.CategoryTheory.Semisimple.Split
 import TauCeti.CategoryTheory.Adjunction.Linear
+import TauCeti.CategoryTheory.Semisimple.GrothendieckRing
+import TauCeti.CategoryTheory.Semisimple.Finrank
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Simple
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Biproduct
+public import TauCeti.CategoryTheory.Semisimple.Multiplicity
+import TauCeti.CategoryTheory.Monoidal.Scalar
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # Semisimplicity and global dimension of the Drinfeld centre

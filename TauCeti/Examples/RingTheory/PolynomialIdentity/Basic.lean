@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.FreeAlgebra.TotalDegree
 import TauCeti.RingTheory.PolynomialIdentity.Minimality
 import TauCeti.RingTheory.PolynomialIdentity.Multilinearization
 import TauCeti.RingTheory.PolynomialIdentity.StandardPolynomial
+import TauCeti.LinearAlgebra.FreeAlgebra
 
 /-!
 # Signs and coefficients in polynomial identities

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FormalGroup.Lie.LinearPart
-public import TauCeti.RingTheory.FormalGroup.Lie.ZSMul
+import TauCeti.RingTheory.FormalGroup.Lie.ZSMul
 import Mathlib.LinearAlgebra.Matrix.CharP
 
 /-!

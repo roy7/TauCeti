@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Arcosh
-public import TauCeti.Geometry.Euclidean.Volume.Polar
+import TauCeti.Geometry.Euclidean.Volume.Polar
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.MeasureTheory.Function.JacobianOneDim
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+public import TauCeti.Geometry.Euclidean.Volume.Sphere
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Abel transform of real hyperbolic space

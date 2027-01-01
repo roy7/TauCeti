@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.Thickening
-public import TauCeti.Topology.MapClusterPt
+import TauCeti.Topology.MapClusterPt
 import TauCeti.Topology.Connected.TotallyDisconnected
 
 /-!

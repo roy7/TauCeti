@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.KProjective
-public import TauCeti.Algebra.Homology.LinearHomComplex.Cohomology
+import TauCeti.Algebra.Homology.LinearHomComplex.Cohomology
 import TauCeti.Algebra.Homology.DerivedCategory.KInjective
+public import TauCeti.Algebra.Homology.LinearHomComplex.Basic
 
 /-!
 # The linear Hom complex out of a K-projective complex

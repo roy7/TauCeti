@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Noetherian.Basic
-public import TauCeti.Order.MaximalDisjoint
+import TauCeti.Order.MaximalDisjoint
 
 /-!
 # Splitting independent sums over left Noetherian rings

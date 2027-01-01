@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.Quartic.Trajectory
-public import TauCeti.Data.SignType.Basic
+import TauCeti.Data.SignType.Basic
 public import TauCeti.Data.SignType.Specializes
-public import TauCeti.Data.SignType.Sum
+import TauCeti.Data.SignType.Sum
 import TauCeti.Data.Finset.Update
 
 /-!

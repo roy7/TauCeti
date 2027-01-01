@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory
 public import TauCeti.AlgebraicTopology.SimplicialNerve.Basic
-public import TauCeti.CategoryTheory.Enriched.Basic
+import TauCeti.CategoryTheory.Enriched.Basic
 
 /-!
 # Full simplicial subcategories and their simplicial nerves

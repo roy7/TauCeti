@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.DerivedCategory.Compact
+import TauCeti.Algebra.Homology.ModuleCat.DerivedCategory.Compact
 
 import TauCeti.LinearAlgebra.End.LocallyNilpotent
+import TauCeti.Algebra.Homology.ModuleCat.DerivedCategory.Generator
+import TauCeti.Algebra.Homology.DerivedCategory.Grothendieck
+public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.Linear
+public import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Tactic.Continuity.Init
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Maps from compact objects to power torsion objects

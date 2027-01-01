@@ -8,11 +8,13 @@ module
 public import Mathlib.CategoryTheory.Sites.Subsheaf
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.AffineSubfunctor.Basic
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Zariski.Basic
-public import TauCeti.Algebra.Category.CommAlgCat.Away.Regular
+import TauCeti.Algebra.Category.CommAlgCat.Away.Regular
 import TauCeti.Algebra.MvPolynomial.Division
 import TauCeti.RingTheory.Regular.PrimePair
 import Mathlib.RingTheory.Int.Basic
 import Mathlib.RingTheory.Polynomial.Basic
+import TauCeti.CategoryTheory.Subfunctor.Representable
+public import Mathlib.RingTheory.Regular.RegularSequence
 
 /-!
 # The affine subfunctors `V(I)` and `D(I)` and the Zariski topology

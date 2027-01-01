@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary.Relative
-public import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.LinearAlgebra.Unimodular
 import TauCeti.Data.Matrix.Basis
 import TauCeti.LinearAlgebra.Matrix.OneSubVecMulVec
+public import Mathlib.LinearAlgebra.Unimodular
 
 /-!
 # Suslin's normality theorem

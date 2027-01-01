@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomWalk.Group.FreeGroup.Entropy
+import TauCeti.Probability.RandomWalk.Group.FreeGroup.Entropy
 import Mathlib.SetTheory.Cardinal.Free
 
 /-!

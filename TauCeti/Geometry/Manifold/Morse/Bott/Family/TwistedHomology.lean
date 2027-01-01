@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.Morse.Bott.Family
 import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.EulerCharacteristic
 import TauCeti.Geometry.Manifold.ModelTransport.Interior
 import TauCeti.Geometry.Manifold.Morse.CWModel
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Homology of a Morse–Bott piece with local coefficients

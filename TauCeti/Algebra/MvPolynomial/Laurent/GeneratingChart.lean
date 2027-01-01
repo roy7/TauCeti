@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.MvPolynomial.Laurent.Polynomial
-public import TauCeti.RingTheory.AlgebraicIndependent.FractionRing
+import TauCeti.RingTheory.AlgebraicIndependent.FractionRing
 
 import TauCeti.Algebra.MvPolynomial.Eval
 import TauCeti.RingTheory.AlgebraicIndependent.TranscendenceBasis
 import TauCeti.RingTheory.Localization.Defs
+import TauCeti.RingTheory.Localization.FractionRing
 
 /-!
 # Laurent charts in rational function fields

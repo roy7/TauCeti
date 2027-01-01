@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.CoeffAction
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.CoeffAction
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.GeneralLinear
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Degree
 import TauCeti.NumberTheory.ModularForms.LevelOne.FunctionField
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Modular functions of level `N` holomorphic on `Y(N)`

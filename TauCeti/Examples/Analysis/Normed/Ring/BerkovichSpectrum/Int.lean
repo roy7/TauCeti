@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.Int
+import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.Int
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Checks for the Berkovich spectrum of `ℤ`

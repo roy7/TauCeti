@@ -8,10 +8,12 @@ module
 public import Mathlib.MeasureTheory.Function.L2Space
 public import Mathlib.MeasureTheory.Function.LpSpace.Complete
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
-public import TauCeti.Analysis.Complex.HolomorphicFunctions.Lp.Convergence
+import TauCeti.Analysis.Complex.HolomorphicFunctions.Lp.Convergence
 public import TauCeti.MeasureTheory.Measure.Lebesgue.WeightedArea
 import Mathlib.MeasureTheory.Measure.OpenPos
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+import TauCeti.Analysis.Complex.HolomorphicFunctions.Lp.Estimates
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Bergman spaces on open subsets of the complex plane

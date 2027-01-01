@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coset.Basic
-public import TauCeti.GroupTheory.Subgroup.Centralizer
+import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.GroupTheory.Subgroup.Centralizer
+public import Mathlib.GroupTheory.Index
 
 /-!
 # The conjugacy orbit map on right cosets

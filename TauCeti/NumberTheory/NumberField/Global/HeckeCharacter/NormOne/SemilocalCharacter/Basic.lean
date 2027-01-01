@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.NumberTheory.MulChar.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.CM
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Decomposition
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Decomposition
 
 /-!
 # The semilocal character of a character of the norm-one ideles

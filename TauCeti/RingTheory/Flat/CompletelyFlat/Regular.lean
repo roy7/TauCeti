@@ -12,6 +12,7 @@ import TauCeti.Algebra.Category.ModuleCat.Quotient
 import TauCeti.Algebra.Module.Torsion.Ideal.Power
 import TauCeti.LinearAlgebra.TensorProduct.Torsion
 import TauCeti.RingTheory.Flat.CompletelyFlat.Torsion
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Tor.Basic
 
 /-!
 # Complete flatness and nonzerodivisors

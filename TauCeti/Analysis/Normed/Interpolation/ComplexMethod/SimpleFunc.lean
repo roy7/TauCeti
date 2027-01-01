@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Density
+import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Density
 import TauCeti.MeasureTheory.Function.Lp.DenseSpan
+public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Basic
 
 /-!
 # Simple intersection-valued functions in Bochner interpolation spaces

@@ -7,6 +7,22 @@ module
 
 import TauCeti.RingTheory.Almost.RootSetup
 import TauCeti.RingTheory.Perfect.FrobeniusRootIdeal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.RingTheory.Almost.FilteredPrincipal
+import TauCeti.RingTheory.Ideal.Flat
+import TauCeti.RingTheory.Ideal.CompatibleRoots
+import TauCeti.RingTheory.Perfect.Basic
+import TauCeti.RingTheory.Perfection
+import TauCeti.RingTheory.Ideal.TensorProduct
+import TauCeti.Algebra.Module.Submodule.LinearMap.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Torsion
+import TauCeti.LinearAlgebra.TensorProduct.Kernel
+import TauCeti.LinearAlgebra.Isomorphisms
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.Algebra.Group.Pow
+import TauCeti.Algebra.GroupWithZero.Basic
 
 /-!
 # Examples of root setups

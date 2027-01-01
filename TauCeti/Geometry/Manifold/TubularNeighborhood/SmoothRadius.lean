@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Radius
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Noncompact
+import TauCeti.Geometry.Manifold.ContMDiffMap.Radius
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Noncompact
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.Euclidean
 
 /-!
 # Smooth tubular radii

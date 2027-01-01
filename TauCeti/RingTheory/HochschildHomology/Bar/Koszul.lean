@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.HochschildHomology.Bar.Antisymmetrization
+import TauCeti.RingTheory.HochschildHomology.Bar.Antisymmetrization
 public import TauCeti.RingTheory.KoszulComplex.Diagonal
-import Mathlib.LinearAlgebra.PiTensorProduct.Basis
+public import Mathlib.LinearAlgebra.PiTensorProduct.Basis
+public import TauCeti.RingTheory.HochschildHomology.Bar.Tensor
+public import TauCeti.RingTheory.HochschildHomology.Antisymmetrization
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Comparison of the Koszul and bar resolutions of a polynomial algebra

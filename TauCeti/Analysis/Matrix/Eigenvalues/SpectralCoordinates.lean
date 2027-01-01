@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 public import Mathlib.LinearAlgebra.Vandermonde
 public import TauCeti.Analysis.Matrix.Exponential.SkewAdjoint
-public import TauCeti.Analysis.Matrix.SelfAdjoint
+import TauCeti.Analysis.Matrix.SelfAdjoint
 import TauCeti.Analysis.Calculus.FDeriv.Unitary
 import Mathlib.Topology.OpenPartialHomeomorph.Constructions
 import TauCeti.LinearAlgebra.Vandermonde

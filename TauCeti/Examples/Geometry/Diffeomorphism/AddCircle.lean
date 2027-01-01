@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.AddCircle
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.AddCircle
 public import TauCeti.Geometry.Diffeomorphism.Group
 public import TauCeti.Geometry.Diffeomorphism.Topology
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.AddCircle
 import TauCeti.Topology.MetricSpace.Pseudo.Basic
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+public import Mathlib.Topology.Instances.AddCircle.Real
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Examples: circle diffeomorphisms converging in `C¹` but not in `C^∞`

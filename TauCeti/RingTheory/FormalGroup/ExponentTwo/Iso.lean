@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.BaseChange
+import TauCeti.RingTheory.FormalGroup.BaseChange
 public import TauCeti.RingTheory.FormalGroup.ExponentTwo.Basic
-public import TauCeti.RingTheory.FormalGroup.Hom.Basic
+import TauCeti.RingTheory.FormalGroup.Hom.Basic
 public import TauCeti.RingTheory.FormalGroup.NSMul.BaseChange
 import TauCeti.RingTheory.PowerSeries.Subst.Inv
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The normalised strict isomorphism of a formal group law of exponent two

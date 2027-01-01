@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.Weyl.Integration
+import TauCeti.RepresentationTheory.SU2.Weyl.Integration
 import TauCeti.RepresentationTheory.Compact.Circle
 import TauCeti.Topology.Circle.AddCircle
 public import Mathlib.MeasureTheory.Group.Circle
 public import Mathlib.Analysis.Fourier.AddCircle
+public import TauCeti.RepresentationTheory.SU2.Borel
+import TauCeti.RepresentationTheory.SU2.Weyl.Basic
+import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Weyl integration over the full maximal torus of `SU(2)`

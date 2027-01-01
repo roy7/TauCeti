@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.GaloisSet.Relative
-public import TauCeti.NumberTheory.LocalField.EtaleMassFormula.Main
+import TauCeti.NumberTheory.LocalField.EtaleMassFormula.Main
+public import TauCeti.NumberTheory.LocalField.EtaleMassFormula.Mass
+import TauCeti.NumberTheory.LocalField.EtaleMassFormula.SubfieldCount
+public import TauCeti.NumberTheory.LocalField.Unramified.IntermediateField
 
 /-!
 # Bhargava's mass formula over a finite subextension

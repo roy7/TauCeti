@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.Basic
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Character
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Character
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.WeilRestriction.Basic
 public import TauCeti.RingTheory.Norm.Units
-public import TauCeti.RingTheory.NormTrace.BaseChange
+import TauCeti.RingTheory.NormTrace.BaseChange
 public import TauCeti.RingTheory.TensorProduct.BaseChange.Algebra
-public import TauCeti.RingTheory.TotallySplit
+import TauCeti.RingTheory.TotallySplit
 import TauCeti.RingTheory.Norm.Equiv
+public import Mathlib.RingTheory.TotallySplit
+import TauCeti.Algebra.Coalgebra.Convolution
 
 /-!
 # Norm maps and norm-one tori

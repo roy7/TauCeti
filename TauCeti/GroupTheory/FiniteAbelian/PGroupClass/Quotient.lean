@@ -7,12 +7,13 @@ module
 
 public import TauCeti.GroupTheory.FiniteAbelian.PGroupClass.Basic
 public import TauCeti.Combinatorics.Young.VerticalStrip
-public import TauCeti.Combinatorics.Young.Partitions
+import TauCeti.Combinatorics.Young.Partitions
 import TauCeti.Algebra.Group.PowMonoidHom
 import TauCeti.Algebra.Module.Torsion.Int
 import TauCeti.Algebra.Order.BigOperators.Sum.Min
 import TauCeti.GroupTheory.Index.Comap
 import TauCeti.Data.ZMod.MulCastHom
+import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!
 # Quotients of finite abelian `p`-groups

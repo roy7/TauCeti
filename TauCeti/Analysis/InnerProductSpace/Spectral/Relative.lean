@@ -5,16 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
+import TauCeti.Analysis.InnerProductSpace.PointSpectrum
 public import TauCeti.LinearAlgebra.BilinearForm.RelativeEigenspace
 public import Mathlib.LinearAlgebra.QuadraticForm.Signature
 public import Mathlib.LinearAlgebra.SesquilinearForm.Basic
 public import Mathlib.Analysis.Normed.Operator.Bilinear
-import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 import TauCeti.Analysis.InnerProductSpace.Nondegenerate
 import TauCeti.Analysis.Normed.Operator.Bilinear
 import TauCeti.LinearAlgebra.BilinearForm.NegativeIndex
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
 
 /-!
 # Spectral subspaces of a symmetric bilinear form relative to an inner product

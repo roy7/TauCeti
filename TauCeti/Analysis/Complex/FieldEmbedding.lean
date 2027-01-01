@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.IsAlgClosed.Embedding
+import TauCeti.FieldTheory.IsAlgClosed.Embedding
 public import Mathlib.Analysis.Complex.Cardinality
 public import Mathlib.Analysis.Complex.Polynomial.Basic
+import TauCeti.RingTheory.AlgebraicIndependent.TranscendenceBasis
 
 /-!
 # Field embeddings into `ℂ` extending a given embedding

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.SpectralIntegral
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SpectrumParts
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.SpectralIntegral
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SpectrumParts
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.PpSpectrum
-public import TauCeti.LinearAlgebra.LinearPMap.Shift
+import TauCeti.LinearAlgebra.LinearPMap.Shift
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Bounded
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Eigenbasis
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectrumParts
 
 /-!
 # Eigenvalues and atoms of the spectral measure

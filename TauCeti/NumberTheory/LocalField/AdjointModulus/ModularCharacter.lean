@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Group.ModularCharacter
 public import Mathlib.RingTheory.Smooth.Basic
 public import TauCeti.NumberTheory.LocalField.AdjointModulus.Basic
-public import TauCeti.NumberTheory.LocalField.Topology
+import TauCeti.NumberTheory.LocalField.Topology
 public import TauCeti.Topology.Algebra.PointTopology.Separation
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
 import TauCeti.AlgebraicGeometry.GroupScheme.Equidimensional
@@ -17,6 +17,9 @@ import TauCeti.MeasureTheory.Group.ModularCharacter
 import TauCeti.MeasureTheory.Measure.Haar.InnerAutomorphism
 import TauCeti.NumberTheory.LocalField.NormedField
 import TauCeti.Topology.Algebra.PointTopology.Scheme.Manifold.Haar
+public import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Topology.Algebra.PointTopology.Group
 
 /-!
 # The modular character of a smooth affine group over a local field

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
 public import Mathlib.AlgebraicGeometry.Morphisms.Affine
-public import TauCeti.RingTheory.FittingIdeal.Content
+import TauCeti.RingTheory.FittingIdeal.Content
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import TauCeti.AlgebraicGeometry.Morphisms.Affine.BaseChange
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Weil restriction of a closed subscheme along an affine morphism

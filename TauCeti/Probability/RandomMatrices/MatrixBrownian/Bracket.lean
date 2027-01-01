@@ -10,6 +10,7 @@ public import TauCeti.Probability.Process.QuadraticVariation
 public import TauCeti.Probability.RandomMatrices.MatrixBrownian.Basic
 import TauCeti.Probability.BrownianMotion.QuadraticVariation.Directional
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Covariance
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The bracket formula for matrix Brownian motion

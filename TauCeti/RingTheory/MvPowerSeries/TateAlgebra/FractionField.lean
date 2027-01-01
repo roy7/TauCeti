@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.AbsoluteValue.FractionRing
+import TauCeti.Algebra.Order.AbsoluteValue.FractionRing
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
 public import Mathlib.Analysis.Normed.Field.WithAbs
 

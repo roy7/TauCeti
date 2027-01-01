@@ -9,6 +9,13 @@ public import TauCeti.Computability.SingleOracle.Limit
 public import TauCeti.Computability.Enumeration.Code
 import TauCeti.Computability.Approximation.Limit
 import TauCeti.Computability.SingleOracle.Relative
+import TauCeti.Computability.Enumeration.Converges
+public import TauCeti.Computability.Approximation.Modulus
+public import TauCeti.Computability.TuringDegree
+import TauCeti.Computability.RecursiveIn
+public import TauCeti.Computability.Enumeration.Stage
+import TauCeti.Computability.Primrec.FiniteSet
+public import Mathlib.Combinatorics.Colex
 
 /-!
 # The Modulus Lemma for c.e. oracles

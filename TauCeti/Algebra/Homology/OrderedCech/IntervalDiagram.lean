@@ -8,12 +8,13 @@ module
 public import Mathlib.Data.Finset.Max
 public import Mathlib.Order.Interval.Basic
 public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
-public import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
-public import TauCeti.Algebra.Homology.OrderedCech.Cone
-public import TauCeti.Algebra.Homology.TotalComplex.Additive
+import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
+import TauCeti.Algebra.Homology.OrderedCech.Cone
+import TauCeti.Algebra.Homology.TotalComplex.Additive
 public import TauCeti.Algebra.Homology.TotalComplex.Basic
 public import TauCeti.Order.Extension.Linear
 import TauCeti.Data.Finset.Basic
+public import TauCeti.Algebra.Homology.OrderedCech
 
 /-!
 # Interval diagrams and their flag totals

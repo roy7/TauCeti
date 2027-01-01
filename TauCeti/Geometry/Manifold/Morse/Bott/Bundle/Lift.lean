@@ -10,7 +10,7 @@ public import Mathlib.Topology.FiberBundle.Trivialization
 public import TauCeti.Geometry.Manifold.IsManifold.Prod
 public import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
-public import TauCeti.Geometry.Manifold.VectorField.Prod
+import TauCeti.Geometry.Manifold.VectorField.Prod
 import TauCeti.Geometry.Manifold.FiberBundle.Trivialization
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
@@ -18,6 +18,8 @@ import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.Morse.Bott.Chart.Descent
 import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient.Prod
 import TauCeti.Geometry.Manifold.Morse.Submersion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Lifting a Morse–Bott pseudo-gradient to a fibre bundle

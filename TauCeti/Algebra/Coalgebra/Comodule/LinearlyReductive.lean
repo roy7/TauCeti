@@ -9,13 +9,17 @@ import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.Order.Bounds.OrderIso
 public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Module
 public import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Basic
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Basic
+import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Lattice
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Projection
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Transport
+import TauCeti.Algebra.Coalgebra.Subcomodule.Projection
+import TauCeti.Algebra.Coalgebra.Subcomodule.Transport
 import TauCeti.Algebra.Coalgebra.Subcomodule.Comap
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
+public import TauCeti.Algebra.Coalgebra.Comodule.Transport
+public import Mathlib.RingTheory.Coalgebra.MonoidAlgebra
+public import Mathlib.RingTheory.HopfAlgebra.Basic
 
 /-!
 # Complete reducibility and linear reductivity

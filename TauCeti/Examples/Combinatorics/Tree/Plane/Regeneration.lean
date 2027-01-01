@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.Regeneration
+import TauCeti.Combinatorics.Tree.Plane.Regeneration
 
 /-!
 # Examples: heights read from the start of a tree of a forest

@@ -12,6 +12,8 @@ import TauCeti.Logic.Equiv.BitFlip
 import TauCeti.NumberTheory.Harmonic.Basic
 import TauCeti.Probability.Distributions.Bernoulli.UniqueSuccess
 import TauCeti.Probability.MarkovChain.MeanHittingTime.Drift
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Time to optimize OneMax by elitist selection and standard bit mutation

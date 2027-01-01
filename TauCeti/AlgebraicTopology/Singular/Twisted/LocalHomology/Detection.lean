@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Compact
+import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Compact
 public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Restriction
 import TauCeti.Geometry.Manifold.ModelTransport.Finrank
 import TauCeti.Topology.Compactness.Compact
+import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.MayerVietoris
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+import TauCeti.Topology.MayerVietoris
 
 /-!
 # Top local homology of a compact set with local coefficients is detected at points

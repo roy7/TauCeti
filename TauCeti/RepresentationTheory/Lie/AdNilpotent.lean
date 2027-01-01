@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Derivation.Eigenvector
-public import TauCeti.Algebra.Lie.Derivation.Solvable
-public import TauCeti.Algebra.Lie.Killing.AdNilpotent
-public import TauCeti.Algebra.Lie.SemiDirect.AdNilpotent
-public import TauCeti.Algebra.Lie.Solvable.Basic
+import TauCeti.Algebra.Lie.Derivation.Eigenvector
+import TauCeti.Algebra.Lie.Derivation.Solvable
+import TauCeti.Algebra.Lie.Killing.AdNilpotent
+import TauCeti.Algebra.Lie.SemiDirect.AdNilpotent
+import TauCeti.Algebra.Lie.Solvable.Basic
 public import Mathlib.RingTheory.Algebraic.Integral
+import TauCeti.Algebra.Lie.NilpotentExtension
+public import TauCeti.Algebra.Lie.Nilradical
+import TauCeti.Algebra.Lie.Quotient
+public import Mathlib.Algebra.Lie.Killing
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Ad-nilpotent elements in finite-dimensional representations

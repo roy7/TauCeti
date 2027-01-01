@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.RelNorm
 import TauCeti.NumberTheory.NumberField.Ideal.CompositumArtinMap
 import TauCeti.FieldTheory.Galois.Compositum
 public import TauCeti.FieldTheory.Galois.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Algebra.Group.Subgroup.Ker
 
 /-!
 # Norms to the narrow class group

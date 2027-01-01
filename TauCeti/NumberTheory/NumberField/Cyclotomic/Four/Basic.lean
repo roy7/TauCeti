@@ -7,18 +7,20 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Quadratic
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
-public import TauCeti.NumberTheory.NumberField.Ideal.RootsOfUnity
-public import TauCeti.NumberTheory.NumberField.Quadratic.Norm
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Invariants
-public import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Quadratic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
+import TauCeti.NumberTheory.NumberField.Ideal.RootsOfUnity
+import TauCeti.NumberTheory.NumberField.Quadratic.Norm
+import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Invariants
+import TauCeti.RingTheory.RootsOfUnity.Basic
 import Mathlib.NumberTheory.SumTwoSquares
 import TauCeti.NumberTheory.NumberField.Cyclotomic.InfinitePlace.PrimitiveRoot
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.IntCast
 import TauCeti.NumberTheory.NumberField.TotallyPositive
 import TauCeti.RingTheory.Norm.Quadratic
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Expand
+import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Basic
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
 
 /-!
 # Basic facts about the Gaussian integers as a ring of integers

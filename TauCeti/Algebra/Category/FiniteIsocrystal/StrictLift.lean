@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FiniteIsocrystal.Classification.LocalField
+import TauCeti.Algebra.Category.FiniteIsocrystal.Classification.LocalField
 public import TauCeti.Algebra.Category.FiniteIsocrystal.FieldEquiv
 public import TauCeti.Algebra.Category.FiniteIsocrystal.Witt.Comparison
 public import TauCeti.NumberTheory.LocalField.Unramified.RamifiedWittVector

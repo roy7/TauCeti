@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.FrobeniusGeneration
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.AbsoluteGaloisGroup
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
+import TauCeti.NumberTheory.ClassFieldTheory.Global.FrobeniusGeneration
+import TauCeti.NumberTheory.NumberField.LocalGlobal.AbsoluteGaloisGroup
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Places of full local degree in extensions of prime degree

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Chebotarev
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Chebotarev
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Cosets
+public import Mathlib.NumberTheory.NumberField.DirichletDensity
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Basic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Finitely many places meeting a family of cosets

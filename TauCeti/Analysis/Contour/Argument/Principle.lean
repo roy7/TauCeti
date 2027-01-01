@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Analysis.Complex.CauchyIntegral
 public import Mathlib.Analysis.Meromorphic.Order
-public import TauCeti.Analysis.Contour.LogDerivFTC
+import TauCeti.Analysis.Contour.LogDerivFTC
 import Mathlib.Analysis.Meromorphic.NormalForm
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import TauCeti.Analysis.Contour.Cauchy.Goursat
 import TauCeti.Topology.MetricSpace.Pseudo.Defs
+import TauCeti.Analysis.Calculus.LogDeriv
 
 /-!
 # The argument principle

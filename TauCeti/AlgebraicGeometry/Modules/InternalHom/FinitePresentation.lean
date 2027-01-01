@@ -5,20 +5,27 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.FinitePresentation
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.FinitePresentation
 public import TauCeti.AlgebraicGeometry.Modules.DepthAtPoint
-public import TauCeti.AlgebraicGeometry.Modules.Dual
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
-public import TauCeti.AlgebraicGeometry.Modules.InternalHom.Quasicoherent
-public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Noetherian
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.Closed
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.FinitePresentation
-public import TauCeti.RingTheory.Depth.Basic
+import TauCeti.AlgebraicGeometry.Modules.Dual
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import TauCeti.AlgebraicGeometry.Modules.InternalHom.Quasicoherent
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Noetherian
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Closed
+import TauCeti.AlgebraicGeometry.Modules.Restriction.FinitePresentation
+import TauCeti.RingTheory.Depth.Basic
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Dual
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Stalk
-import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 import TauCeti.CategoryTheory.Monoidal.Closed.Kernels
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.Restriction.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+public import Mathlib.AlgebraicGeometry.Noetherian
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteType
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
 
 /-!
 # Coherence, stalks, and depth of internal Hom on locally Noetherian schemes

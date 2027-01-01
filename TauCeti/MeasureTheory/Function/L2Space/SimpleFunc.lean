@@ -8,6 +8,7 @@ module
 public import Mathlib.MeasureTheory.Function.L2Space
 public import Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Approximation
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Orthonormal approximation by simple functions

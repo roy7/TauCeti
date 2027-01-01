@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Places.PowerClasses
+import TauCeti.NumberTheory.NumberField.Global.Places.PowerClasses
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Units.LocalPowers
 import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 import TauCeti.Analysis.Normed.Field.Powers
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
 
 /-!
 # The index of the finite ideles that are `n`-th powers at finitely many places

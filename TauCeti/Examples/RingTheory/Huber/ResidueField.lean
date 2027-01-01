@@ -8,6 +8,22 @@ module
 import TauCeti.RingTheory.Huber.ResidueField
 import TauCeti.RingTheory.Huber.Padic.Field
 import TauCeti.RingTheory.Huber.LaurentSeries
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.RingTheory.Huber.Padic.Basic
+import TauCeti.RingTheory.Huber.Adic
+import TauCeti.RingTheory.AdicCompletion.Topology
+import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
+import TauCeti.Topology.Algebra.InfiniteSum.NeumannSeries
+import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.Ideal.Maps
 
 /-!
 # Checks for infinite residue fields of complete Tate rings

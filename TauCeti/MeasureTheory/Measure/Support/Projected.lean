@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Compactness.Lindelof
-public import TauCeti.MeasureTheory.Measure.LocallyNull
+import TauCeti.MeasureTheory.Measure.LocallyNull
+public import Mathlib.MeasureTheory.Measure.MeasureSpaceDef
 
 /-!
 # Support under projection

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
-public import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.SplittingType
+import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
+import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.SplittingType
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Basic
+public import Mathlib.NumberTheory.NumberField.DirichletDensity
+public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
+public import TauCeti.GroupTheory.Perm.Partition
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Chebotarev density for splitting types in nonnormal extensions

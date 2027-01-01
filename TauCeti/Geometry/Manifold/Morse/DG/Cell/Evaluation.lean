@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.CellChainSystem
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.CellChainSystem
 public import TauCeti.Geometry.Manifold.Morse.DG.BarraudCornea
 public import TauCeti.Geometry.Manifold.Morse.Stable.CellPath
 public import TauCeti.Topology.PathSpace.Moore.From
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The evaluation of the Latour cells into the based path space

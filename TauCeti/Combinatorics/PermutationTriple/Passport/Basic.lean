@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Combinatorics.PermutationTriple.CycleData
 public import TauCeti.Combinatorics.PermutationTriple.IsoClass
-public import TauCeti.Algebra.Group.Subgroup.Map
-public import TauCeti.GroupTheory.Perm.PermCongr
+import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.GroupTheory.Perm.PermCongr
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Passports of permutation triples

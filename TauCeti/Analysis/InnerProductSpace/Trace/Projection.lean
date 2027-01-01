@@ -9,6 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.Trace
 public import TauCeti.Analysis.InnerProductSpace.Projection.LinearMap
 import TauCeti.Analysis.InnerProductSpace.Projection.Inner
 import TauCeti.LinearAlgebra.Trace.Prod
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # Traces of compressions to subspaces

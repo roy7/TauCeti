@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Regular
 public import TauCeti.Geometry.Toric.Analytic.MixedMonomial
-public import TauCeti.Geometry.Toric.Analytic.RegularChart
+import TauCeti.Geometry.Toric.Analytic.RegularChart
+public import TauCeti.Geometry.Toric.Analytic.AffinePoint.Basic
 
 /-!
 # The affine analytic chart of a regular cone

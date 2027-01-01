@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Cech
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sigma
-public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
-public import TauCeti.Topology.Sheaves.Cech.DisjointUnion
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sigma
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Topology.Sheaves.Cech.DisjointUnion
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Opens
+public import TauCeti.Geometry.Manifold.Instances.Sigma
+public import TauCeti.Topology.VectorBundle.Pullback
 
 /-!
 # Holomorphic sections over a disjoint union of complex manifolds

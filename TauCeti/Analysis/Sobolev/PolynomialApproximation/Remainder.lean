@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.RieszPotential.Bounded
+import TauCeti.MeasureTheory.Integral.RieszPotential.Bounded
 public import TauCeti.Analysis.Sobolev.PolynomialApproximation.AveragedTaylor
 import TauCeti.Analysis.Convex.Star
 import TauCeti.Analysis.Sobolev.Poincare.Potential
 import TauCeti.MeasureTheory.Measure.OpenPos
+public import TauCeti.MeasureTheory.Integral.RieszPotential.Basic
+import TauCeti.Analysis.Calculus.BumpFunction.Normed
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Potential estimates for Taylor remainders

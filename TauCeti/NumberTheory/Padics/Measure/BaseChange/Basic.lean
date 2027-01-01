@@ -9,9 +9,10 @@ public import Mathlib.NumberTheory.Padics.Measure.AmiceTransform
 public import Mathlib.NumberTheory.Padics.ProperSpace
 public import Mathlib.RingTheory.TensorProduct.Basic
 public import TauCeti.NumberTheory.Padics.Measure.FiniteProjection
-public import TauCeti.Topology.ContinuousMap.AutomaticContinuity
+import TauCeti.Topology.ContinuousMap.AutomaticContinuity
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.RingTheory.TensorProduct.Maps
+public import TauCeti.Topology.Algebra.Module.AutomaticContinuity
 
 /-!
 # Finite free base change of abstract measures

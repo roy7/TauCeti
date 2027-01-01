@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.FormalGroup.Height.Basic
 public import TauCeti.RingTheory.FormalGroup.LubinTate.FormalModule
 import Mathlib.RingTheory.DedekindDomain.IntegralClosure
 import TauCeti.RingTheory.FormalGroup.Module.Height.RestrictScalars
+import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # The ordinary height of a Lubin–Tate formal group

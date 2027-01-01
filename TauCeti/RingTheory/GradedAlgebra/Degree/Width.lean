@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Order.Group.Defs
 public import Mathlib.Data.Finset.Max
 public import Mathlib.RingTheory.GradedAlgebra.Basic
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # Extremal homogeneous parts and degree width in graded rings

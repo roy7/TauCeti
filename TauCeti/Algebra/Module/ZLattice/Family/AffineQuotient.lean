@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.Family.Action
-public import TauCeti.Algebra.Module.ZLattice.Family.Topology
-public import TauCeti.Geometry.Manifold.Instances.Quotient
-public import TauCeti.Geometry.Manifold.Submersion.LocalDiffeomorph
+import TauCeti.Algebra.Module.ZLattice.Family.Topology
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.Submersion.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Quotients of families of tori by free affine actions

@@ -8,8 +8,12 @@ module
 public import Mathlib.AlgebraicGeometry.Pullbacks
 public import TauCeti.AlgebraicGeometry.Pullback.SpecMap
 public import TauCeti.CategoryTheory.CommSq
-public import TauCeti.Topology.Algebra.PointTopology.FiberProduct
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
+import TauCeti.Topology.Algebra.PointTopology.FiberProduct
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
+public import TauCeti.RingTheory.TensorProduct.Compatible
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+public import Mathlib.Topology.Algebra.IsOpenUnits
 
 /-!
 # Scheme-valued points of fibre products

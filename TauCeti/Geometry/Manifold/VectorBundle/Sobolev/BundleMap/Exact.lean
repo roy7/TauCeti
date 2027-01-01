@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Splitting
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Split exact sequences of Sobolev sections

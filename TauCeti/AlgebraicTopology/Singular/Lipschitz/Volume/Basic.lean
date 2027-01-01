@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Lipschitz.Basic
-public import TauCeti.MeasureTheory.Integral.Hausdorff.FiberCardinality
+import TauCeti.MeasureTheory.Integral.Hausdorff.FiberCardinality
 import Mathlib.Geometry.Convex.ConvexSpace.CompactSpaceStdSimplex
 import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
 public import TauCeti.Geometry.Convex.EuclideanWeightSimplex
+import TauCeti.MeasureTheory.Integral.FiberCardinality
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Volumes of Lipschitz singular simplices

@@ -6,15 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Group.Measure
-public import TauCeti.Analysis.Matrix.MeasurableSpace
-public import TauCeti.Geometry.Euclidean.Volume.Sphere
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.Geometry.Euclidean.Volume.Sphere
 public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.BlockSucc
 public import TauCeti.Analysis.Matrix.EuclideanLin
-public import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Algebra.UnitaryGroup
 import TauCeti.MeasureTheory.Function.SpecialFunctions.Reflection
-import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
 import TauCeti.MeasureTheory.Constructions.HaarToSphere
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The volume of the orthogonal group

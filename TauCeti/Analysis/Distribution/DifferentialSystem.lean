@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.DifferentialOperator
-public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Adjugate
+import TauCeti.Analysis.Distribution.WaveFrontSet.DifferentialOperator
+import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Adjugate
+public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Basic
+public import Mathlib.Analysis.Distribution.Distribution
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Elliptic regularity for square systems of differential operators from the scalar case

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.Perfect
 public import TauCeti.RingTheory.Huber.Basic
-public import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.Ring.Subring
 
 import TauCeti.RingTheory.Huber.RingOfDefinition
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed

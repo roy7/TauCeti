@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.WeakStar
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.SecondCountable
+import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.WeakStar
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.SecondCountable
 import Mathlib.Analysis.Normed.Module.WeakDual
+import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.ZeroAtInfty
+import TauCeti.MeasureTheory.VectorMeasure.WithDensity
+public import Mathlib.MeasureTheory.VectorMeasure.Integral
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Sequential weak-* limits of bounded scalar measures

@@ -17,6 +17,8 @@ import TauCeti.MeasureTheory.Group.Convolution.Integrable
 import TauCeti.Probability.Distributions.Gaussian.Continuity
 import TauCeti.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Probability.Distributions.Gaussian.Sum.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Differential entropy at the two ends of the heat flow

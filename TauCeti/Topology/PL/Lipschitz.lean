@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.MetricSpace.Lipschitz
-public import TauCeti.Analysis.Convex.Lipschitz
+import TauCeti.Analysis.Convex.Lipschitz
 public import TauCeti.Topology.PL.Map
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # Lipschitz regularity of piecewise-affine maps

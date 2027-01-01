@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.Limit.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.ULift
+import TauCeti.AlgebraicTopology.SimplicialSet.ULift
 
 /-!
 # Small limits and colimits in quasicategories

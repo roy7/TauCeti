@@ -12,8 +12,8 @@ public import Mathlib.RingTheory.Polynomial.Subring
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 public import Mathlib.RingTheory.TensorProduct.Free
 public import TauCeti.LinearAlgebra.Determinant.Projective.Basic
-public import TauCeti.LinearAlgebra.End.Aeval
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import TauCeti.LinearAlgebra.End.Aeval
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
 public import TauCeti.LinearAlgebra.Trace.Projective
 import Mathlib.LinearAlgebra.Matrix.Dual
 import Mathlib.RingTheory.LocalProperties.Basic
@@ -23,6 +23,7 @@ import Mathlib.RingTheory.Localization.BaseChange
 import TauCeti.Algebra.TensorProduct.BaseChange
 import TauCeti.Algebra.Polynomial.QDerivative
 import TauCeti.LinearAlgebra.Matrix.ToLin
+import TauCeti.LinearAlgebra.End.Split
 
 /-!
 # The reversed characteristic polynomial on a finite projective module

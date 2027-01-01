@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Intrinsic.Chart
+import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Intrinsic.Chart
 public import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic
 public import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Bordered
 import TauCeti.Geometry.Manifold.Complex.Analytic
+public import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Intrinsic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Analytic realizations of the intrinsic weak equation

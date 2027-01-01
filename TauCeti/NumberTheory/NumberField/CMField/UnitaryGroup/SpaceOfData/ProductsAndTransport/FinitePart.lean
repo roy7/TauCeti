@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.RingHomIsometric
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ProductsAndTransport
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Products and transport on the finite parts of the spaces of data

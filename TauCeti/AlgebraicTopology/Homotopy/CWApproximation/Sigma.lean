@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Basic
-public import TauCeti.AlgebraicTopology.Homotopy.Whitehead
+import TauCeti.AlgebraicTopology.Homotopy.Whitehead
 public import TauCeti.Topology.CWComplex.Classical.Sigma
-public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence.Sigma
+import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence.Sigma
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # CW approximation of an arbitrary space

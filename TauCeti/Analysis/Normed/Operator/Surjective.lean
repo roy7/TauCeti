@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Normed.Operator.Banach
 import Mathlib.Topology.MetricSpace.Contracting
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ApproximatesLinearOn
 import TauCeti.Analysis.Normed.Ring.Units
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Stability of surjectivity under small perturbations

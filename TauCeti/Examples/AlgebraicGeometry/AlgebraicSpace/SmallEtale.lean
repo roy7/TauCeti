@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.EvenComp
+import TauCeti.Algebra.Polynomial.EvenComp
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.EtaleEquivRel.Examples
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.QuotientSheaf.Space
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.SmallEtale.StructureSheaf
 import Mathlib.AlgebraicGeometry.Sites.EtalePoint
 import TauCeti.Algebra.Category.Ring.IsoToRingEquiv
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Examples for the small étale site of an algebraic space

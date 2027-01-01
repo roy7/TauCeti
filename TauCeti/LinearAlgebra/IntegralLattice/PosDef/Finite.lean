@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Data.Rat.Floor
 public import TauCeti.LinearAlgebra.IntegralLattice.Signature
-public import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+public import TauCeti.LinearAlgebra.IntegralLattice.Norm
+import TauCeti.LinearAlgebra.BilinearForm.PosSemidef
 
 /-!
 # Finiteness in a definite lattice: bounded-norm sets, shells and isometries

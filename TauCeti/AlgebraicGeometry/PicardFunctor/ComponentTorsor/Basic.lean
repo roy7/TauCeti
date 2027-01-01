@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Torsor
+import TauCeti.AlgebraicGeometry.GroupScheme.Torsor
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Component
-public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.Basic
+import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.Basic
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Scheme
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.RepresentableBy
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.GrpObj
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.GrpObj
 import TauCeti.CategoryTheory.Yoneda
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.ContractedProduct
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.GrpObj
+public import Mathlib.CategoryTheory.Sites.SubcanonicalOver
+import TauCeti.CategoryTheory.Sites.Over.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The components of the Picard scheme and their torsor structure

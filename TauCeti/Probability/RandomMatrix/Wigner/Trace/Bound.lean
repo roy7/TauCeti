@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMatrix.Wigner.Trace.Word
+import TauCeti.Probability.RandomMatrix.Wigner.Trace.Word
 public import TauCeti.Probability.Moments.CenteredTruncation
 import TauCeti.Algebra.Order.GroupWithZero.Pow
 import TauCeti.Combinatorics.TraceWord.Coding
 import TauCeti.Probability.Independence.Basic
+public import TauCeti.Probability.RandomMatrix.Wigner.Basic
+import TauCeti.Combinatorics.TraceWord.Counting
+import TauCeti.Data.Finset.Card
 
 /-!
 # Füredi–Komlós bound on growing Wigner traces

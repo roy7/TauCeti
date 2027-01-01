@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Friedrichs.UniformBounds
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Sobolev
 
 /-!
 # Time differences of Friedrichs' scheme

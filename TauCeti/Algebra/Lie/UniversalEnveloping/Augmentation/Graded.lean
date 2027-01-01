@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Augmentation.Abelian
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Cofinality
+import TauCeti.Algebra.Lie.UniversalEnveloping.Augmentation.Abelian
+import TauCeti.Algebra.Lie.UniversalEnveloping.Cofinality
+public import TauCeti.Algebra.Lie.UniversalEnveloping.DegreeFiltration
+import TauCeti.Algebra.Lie.UniversalEnveloping.Augmentation.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Abelian
 
 /-!
 # Augmentation powers for graded abelian Lie algebras

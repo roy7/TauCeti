@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.RootOfUnity.AffineWeyl.Basic
+import TauCeti.QuantumGroups.RootOfUnity.AffineWeyl.Basic
 public import TauCeti.QuantumGroups.RootOfUnity.ReductiveAlcove.Basic
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Alcove
 import TauCeti.QuantumGroups.RootOfUnity.AffineWeyl.Product
+import TauCeti.QuantumGroups.RootOfUnity.LevelAlcove
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
+public import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Regular dot orbits of the level-`ℓ` affine Weyl group meet the alcove once

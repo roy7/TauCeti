@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Brauer
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Kummer
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.FiniteModule
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Kummer
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.FiniteModule
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.RootsOfUnity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Algebra.Group.Hom.Instances
 
 /-!
 # Local Tate duality for elliptic torsion and isogeny kernels

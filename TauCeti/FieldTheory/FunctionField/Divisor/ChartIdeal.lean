@@ -6,6 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Divisor.AffineModel
+import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
+public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Chart ideals of divisors

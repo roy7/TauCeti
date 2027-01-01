@@ -8,6 +8,7 @@ module
 public import Mathlib.FieldTheory.Perfect
 import TauCeti.RingTheory.MvPolynomial.Localization.FractionRelations
 import TauCeti.RingTheory.Perfect.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Evaluating polynomials over a perfect ring at compatible `p`-power roots

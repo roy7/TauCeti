@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.RandomSums.FirstChaos.Basic
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # Diagonal maps between completed coefficient spaces

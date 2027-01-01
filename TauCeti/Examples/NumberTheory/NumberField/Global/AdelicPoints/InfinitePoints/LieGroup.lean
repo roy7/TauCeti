@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
 public import TauCeti.Geometry.Lie.SchwartzFunction.Basic
 public import TauCeti.Geometry.Lie.TestFunction.Adelic.Basic
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.InfinitePoints.LieGroup
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Examples of the real Lie group of infinite adelic points

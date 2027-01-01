@@ -12,6 +12,7 @@ import Mathlib.Algebra.Order.Group.CompleteLattice
 import Mathlib.Analysis.Normed.Order.Lattice
 import Mathlib.Topology.UnitInterval
 import TauCeti.Order.ConditionallyCompleteLattice.Indexed
+public import Mathlib.Data.Finset.Max
 
 /-!
 # Isotonic least squares

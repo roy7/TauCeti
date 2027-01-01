@@ -12,6 +12,15 @@ import Mathlib.RingTheory.PowerSeries.WellKnown
 import TauCeti.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.Localization.Away.FractionRing
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Injective
+import Mathlib.Algebra.Order.Floor.Semifield
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Topology
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Expand
+import TauCeti.Algebra.Polynomial.HasseDeriv
+import TauCeti.Algebra.Polynomial.Roots
+import TauCeti.Algebra.Order.Floor.Semifield
+import TauCeti.RingTheory.Localization.FractionRing
+import TauCeti.Algebra.Polynomial.Taylor
+import TauCeti.Algebra.Ring.Semireal
 
 /-!
 # Checks for the Habiro ring as an intersection in `ℤ⟦q - 1⟧`

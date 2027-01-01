@@ -5,10 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Isomorphism
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Isomorphism
 public import TauCeti.AlgebraicTopology.Singular.Coefficients.ULift
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
-public import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.AlgebraicTopology.Singular.Cubical.Based.Retraction
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The cubical Hurewicz equivalence in singular homology

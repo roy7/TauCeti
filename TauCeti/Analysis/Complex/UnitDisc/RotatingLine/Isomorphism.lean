@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.OpenSet.Closure
+import TauCeti.Analysis.Holder.OpenSet.Closure
 public import TauCeti.Analysis.Holder.OpenSet.ConjWirtinger
 public import Mathlib.Analysis.Normed.Operator.Banach
 public import TauCeti.Analysis.Normed.Module.Ball.Opens

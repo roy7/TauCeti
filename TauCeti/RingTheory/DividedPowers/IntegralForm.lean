@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.DividedPowers.Basis
 public import Mathlib.Algebra.Algebra.Operations
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
 public import Mathlib.RingTheory.TensorProduct.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Integral divided-power algebras and their specialization

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Projection.MetricProj
-public import TauCeti.Topology.MetricSpace.SetConvergence
+import TauCeti.Topology.MetricSpace.SetConvergence
+public import TauCeti.Topology.Sets.KuratowskiLimit
 
 /-!
 # Kuratowski convergence through nearest points

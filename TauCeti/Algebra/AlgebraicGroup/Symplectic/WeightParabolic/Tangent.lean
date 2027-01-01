@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Tangent
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Tangent.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Tangent equations of symplectic weight-parabolic intersections

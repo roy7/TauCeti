@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.CoaugmentedBar
+import TauCeti.Algebra.Homology.AInfinity.Algebra.CoaugmentedBar
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.MaurerCartan
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Insertion
 import TauCeti.Algebra.Module.LinearMap.BigOperators

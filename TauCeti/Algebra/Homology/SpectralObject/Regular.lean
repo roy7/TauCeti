@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.MittagLeffler.Basic
-public import TauCeti.Algebra.Homology.SpectralObject.Image
-public import TauCeti.Algebra.Homology.SpectralObject.ModuleCat
+import TauCeti.Algebra.Category.ModuleCat.Tower.MittagLeffler.Basic
+import TauCeti.Algebra.Homology.SpectralObject.Image
+import TauCeti.Algebra.Homology.SpectralObject.ModuleCat
+public import Mathlib.Algebra.Homology.SpectralObject.SpectralSequence
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Regular spectral sequences of spectral objects of modules indexed by `EInt`

@@ -10,6 +10,8 @@ public import Mathlib.RingTheory.Jacobson.Ideal
 import TauCeti.RingTheory.Flat.Pi
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.Ideal.TensorProduct
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Faithful flatness of the reduction of a module

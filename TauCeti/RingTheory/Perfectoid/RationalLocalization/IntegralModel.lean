@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Plus
 public import TauCeti.RingTheory.IntegralClosure.PRootClosure
 import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # An almost integral model inside a completed rational localization

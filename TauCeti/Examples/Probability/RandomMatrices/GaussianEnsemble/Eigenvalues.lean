@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
 
 /-!
 # Examples: eigenvalue laws of the GOE and GUE in small sizes

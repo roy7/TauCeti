@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Convex.ConvexSpace.Defs
 public import Mathlib.Topology.Order.Cadlag
-public import TauCeti.Probability.Martingale.ClassD
+import TauCeti.Probability.Martingale.ClassD
 public import TauCeti.Probability.Martingale.DoobMeyer.Grid.Basic
 
 import TauCeti.Data.Set.FiniteExhaustion

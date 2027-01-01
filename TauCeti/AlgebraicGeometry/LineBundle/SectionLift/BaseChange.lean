@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.LineBundle.SectionLift
 import TauCeti.AlgebraicGeometry.LineBundle.SectionLift.Trace
 import TauCeti.AlgebraicGeometry.Modules.Pullback.FlatBaseChange
 import TauCeti.LinearAlgebra.Span.ScalarTower
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Base change of lifts of morphisms to global sections

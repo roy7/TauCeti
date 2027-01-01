@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.CombinatorialMap.Component
 public import TauCeti.Examples.Combinatorics.CombinatorialMap.SmallMaps
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples of components of combinatorial maps

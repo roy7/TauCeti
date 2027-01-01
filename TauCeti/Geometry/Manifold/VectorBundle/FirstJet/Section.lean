@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 public import TauCeti.RingTheory.Derivation.DifferentialOperator
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # First-jet extension as a differential operator

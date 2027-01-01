@@ -14,6 +14,7 @@ import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 import Mathlib.RingTheory.GradedAlgebra.RingHom
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.RingTheory.GradedAlgebra.Basic
+import TauCeti.Data.Finsupp.MapDomain
 
 /-!
 # Weighted homogeneity under substitution and evaluation

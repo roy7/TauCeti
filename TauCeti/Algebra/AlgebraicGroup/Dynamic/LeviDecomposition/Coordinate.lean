@@ -7,11 +7,16 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Representability
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.LeviDecomposition.Naturality
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
-public import TauCeti.Algebra.AlgebraicGroup.Product
-public import TauCeti.RingTheory.Smooth.Retract
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.LeviDecomposition.Naturality
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
+import TauCeti.Algebra.AlgebraicGroup.Product
+import TauCeti.RingTheory.Smooth.Retract
 import TauCeti.Algebra.Coalgebra.Convolution
+public import Mathlib.RingTheory.Smooth.Basic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The coordinate algebra of the dynamic Levi decomposition

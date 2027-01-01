@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import Mathlib.Order.Grade
 public import TauCeti.RingTheory.Finiteness.FGSubmodule
-import TauCeti.LinearAlgebra.Dimension.CovBy
+public import TauCeti.LinearAlgebra.Dimension.CovBy
 
 /-!
 # The poset of finite-dimensional subspaces

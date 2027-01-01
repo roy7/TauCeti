@@ -10,6 +10,7 @@ public import Mathlib.Data.Nat.Log
 public import TauCeti.Analysis.Normed.Module.RademacherSum.Kahane
 import TauCeti.Probability.Martingale.PaleyWalsh.SupNorm
 import Mathlib.Analysis.Normed.Lp.PiLp
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Growth of randomized bounds on finite supremum-norm spaces

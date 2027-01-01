@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Neighborhood
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Union
-public import TauCeti.Topology.OpenPartialHomeomorph.ClosedBall
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Neighborhood
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Union
+import TauCeti.Topology.OpenPartialHomeomorph.ClosedBall
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
 import TauCeti.Topology.Compactness.Compact
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.MayerVietoris
+import TauCeti.Topology.MayerVietoris
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
+import TauCeti.AlgebraicTopology.Singular.Empty
 
 /-!
 # Local homology of a compact subset of a manifold

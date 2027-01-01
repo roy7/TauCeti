@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.GradientFlow
+import TauCeti.Analysis.Calculus.Morse.GradientFlow
 public import TauCeti.Analysis.Calculus.Morse.Linearization
 -- Private: Grönwall's inequality, the uniform convergence rate near a compact critical set,
 -- eventual differentiability of `C^n` functions and the rate of descent along `-∇ f` are used only
@@ -14,6 +14,7 @@ import TauCeti.Analysis.Calculus.ContDiff.Differentiable
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Calculus.Morse.Lojasiewicz.UniformDecay
 import TauCeti.Analysis.ODE.Gronwall
+public import Mathlib.Analysis.ODE.Basic
 
 /-!
 # Exponential convergence of a negative gradient trajectory

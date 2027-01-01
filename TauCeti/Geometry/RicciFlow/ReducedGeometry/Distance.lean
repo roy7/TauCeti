@@ -5,8 +5,8 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.ReducedAction.Coercivity
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family
+import TauCeti.Geometry.RicciFlow.ReducedAction.Coercivity
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family
 public import Mathlib.Data.EReal.Basic
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Analysis.Real.Sqrt
@@ -17,6 +17,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scal
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.Topology.Connected.EMetricSpace
 import TauCeti.Topology.Order.Interval.Basic
+public import TauCeti.Geometry.RicciFlow.ReducedAction.Basic
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 
 /-!
 # Reduced distance as an endpoint action infimum

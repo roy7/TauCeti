@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.CartierDivisor.IdealSheaf
+import TauCeti.AlgebraicGeometry.CartierDivisor.IdealSheaf
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
 public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyClosed
 import TauCeti.AlgebraicGeometry.Morphisms.Proper
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Basic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Representation
 
 /-!
 # Positive powers of ample classes are effective

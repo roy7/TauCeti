@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Irreducible
-public import TauCeti.Combinatorics.Young.Partitions
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Irreducible
+import TauCeti.Combinatorics.Young.Partitions
 public import Mathlib.LinearAlgebra.Matrix.IsDiag
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.RingTheory.Idempotents
@@ -17,6 +17,10 @@ import Mathlib.RingTheory.SimpleModule.WedderburnArtin
 import TauCeti.Algebra.Algebra.Subalgebra.Pi
 import TauCeti.Combinatorics.Young.RSK
 import TauCeti.Combinatorics.Young.StandardTableau.Separation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Data.Nat.Totient
+public import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # The split seminormal decomposition of the type-A Hecke algebra

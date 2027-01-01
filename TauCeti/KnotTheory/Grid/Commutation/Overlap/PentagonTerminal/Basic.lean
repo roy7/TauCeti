@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Basic
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Basic
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
+public import TauCeti.KnotTheory.Grid.Commutation.Decomposition
+public import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Pairing
+import TauCeti.KnotTheory.Grid.Differential.Square.OverlapOrder
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Terminal-side recuts of a pentagon followed by a rectangle

@@ -14,6 +14,7 @@ import TauCeti.Data.ENNReal.InterpolatedExponent
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Chart
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
 
 /-!
 # The Rellich–Kondrachov theorem on a closed Riemannian manifold

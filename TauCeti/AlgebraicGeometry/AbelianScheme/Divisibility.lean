@@ -5,9 +5,10 @@ Authors: Claude Code
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Quotient
+import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Quotient
 public import TauCeti.AlgebraicGeometry.AbelianScheme.MulBy
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
 
 /-!
 # Torsion detects divisibility of homomorphisms of abelian schemes

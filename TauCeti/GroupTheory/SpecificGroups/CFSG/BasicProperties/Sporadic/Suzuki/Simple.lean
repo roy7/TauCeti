@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Simple.Basic
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Suzuki.Recognition
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Suzuki.NormalGeneration
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Suzuki.Primitive
+import TauCeti.GroupTheory.GroupAction.Simple.Basic
+import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Suzuki.Recognition
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Suzuki.NormalGeneration
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Suzuki.Primitive
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Suzuki.Basic
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Presentation
 
 /-!
 # Simplicity of the sporadic Suzuki group

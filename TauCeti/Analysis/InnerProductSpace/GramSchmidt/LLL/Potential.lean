@@ -15,6 +15,7 @@ import TauCeti.Analysis.InnerProductSpace.GramSchmidt.GramDet
 import TauCeti.Analysis.InnerProductSpace.GramSchmidt.LLL.Swap
 import TauCeti.Analysis.InnerProductSpace.GramSchmidt.Swap
 import TauCeti.Data.Fin.Basic
+import TauCeti.Analysis.InnerProductSpace.GramSchmidt.Ortho
 
 /-!
 # The potential of the LLL algorithm

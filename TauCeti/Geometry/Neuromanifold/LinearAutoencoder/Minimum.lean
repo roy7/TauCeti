@@ -12,6 +12,7 @@ public import TauCeti.Geometry.Neuromanifold.LinearAutoencoder.Loss
 import TauCeti.Analysis.Matrix.EckartYoung
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.Order.Filter.Extr
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The least value of the square loss of a linear autoencoder

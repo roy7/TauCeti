@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Set.Prod
-public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Face.Basic
+import TauCeti.Data.Set.Prod
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Face.Basic
 public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Basic
-public import TauCeti.Topology.Maps.IsEmbedding
+import TauCeti.Topology.Maps.IsEmbedding
 import Mathlib.Analysis.Convex.Contractible
 import TauCeti.Geometry.Manifold.ModelTransport.Finrank
 import TauCeti.Geometry.Manifold.Morse.Stable.Tangent
 import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Boundary.Basic
+import TauCeti.Geometry.Manifold.Morse.Stable.Stratum
+import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The faces of the Latour cells

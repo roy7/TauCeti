@@ -7,11 +7,11 @@ module
 
 public import Mathlib.NumberTheory.Harmonic.EulerMascheroni
 public import TauCeti.Analysis.LaplaceTransform.Basic
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Basic
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Basic
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.RemainderMellin
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.VonMangoldt
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.Mellin
-public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Bundle
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.VonMangoldt
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.Mellin
+import TauCeti.NumberTheory.DirichletCharacter.Primitive.Bundle
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.RayClass
 public import TauCeti.NumberTheory.LFunctions.Hecke.RieszRemainder
 import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
@@ -25,6 +25,8 @@ import TauCeti.NumberTheory.DirichletCharacter.LFunction.Conjugate
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.Basic
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.NearOne
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Riesz.Mellin
+public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
 
 /-!
 # First Riesz remainders for primitive Dirichlet characters

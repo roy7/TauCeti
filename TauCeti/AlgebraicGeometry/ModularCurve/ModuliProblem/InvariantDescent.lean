@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
-public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Sheaf
-public import TauCeti.AlgebraicGeometry.ModularCurve.Simultaneous.Basic
+import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Sheaf
+import TauCeti.AlgebraicGeometry.ModularCurve.Simultaneous.Basic
 public import Mathlib.CategoryTheory.Comma.Over.Pullback
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 import TauCeti.AlgebraicGeometry.Sites.FppfAlgClosed
+public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Descent of morphisms and invariants of a moduli problem

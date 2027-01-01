@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Basic
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.ClassGroup
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.ClassGroup
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.AlgebraicGeometry.Chow.DivisorClass
 import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Bilinear
@@ -17,6 +17,10 @@ import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Factorial
 import TauCeti.AlgebraicGeometry.IdealSheaf.Over
 import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Trivial
+import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Numerical equivalence on a surface is tested on curves

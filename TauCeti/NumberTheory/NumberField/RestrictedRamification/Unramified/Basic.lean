@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.LocalField.Unramified.Cohomology
 public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Inertia
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Classes of `G_{K,S}` are unramified outside `S`

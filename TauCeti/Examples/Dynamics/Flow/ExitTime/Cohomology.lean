@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Flow.ConstantVelocity
-public import TauCeti.Dynamics.Flow.ExitTime.Cohomology
-public import TauCeti.Dynamics.Flow.ExitTime.Level
+import TauCeti.Dynamics.Flow.ExitTime.Cohomology
+import TauCeti.Dynamics.Flow.ExitTime.Level
 public import Mathlib.Topology.Instances.AddCircle.Real
+public import TauCeti.Dynamics.Flow.ExitTime
+public import TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Relative
+import TauCeti.Dynamics.Flow.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks: the injectivity lemma needs its cup-product hypothesis

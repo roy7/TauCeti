@@ -6,8 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisCohomology.EquivariantKummer
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.PowerClasses
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.TensorInvariants
+import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.PowerClasses
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.TensorInvariants
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.ZMod
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+public import TauCeti.RingTheory.Huber.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The first cohomology of a finite Galois layer through equivariant Kummer theory

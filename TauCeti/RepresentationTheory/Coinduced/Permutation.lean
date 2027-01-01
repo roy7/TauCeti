@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Coinduced
 public import TauCeti.RepresentationTheory.Rep.OfMulAction
+public import Mathlib.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.OfMulAction
 
 /-!
 # The maps out of a transitive permutation representation are coinduced

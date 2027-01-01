@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Coordinates
-public import TauCeti.Analysis.Sobolev.Local.Wkp
-public import TauCeti.Analysis.Sobolev.Local.Wkp.HalfDisc
-public import TauCeti.Analysis.Sobolev.Wkp.Local.Compactness
-public import TauCeti.MeasureTheory.Function.Gluing
-public import TauCeti.Topology.Compactness.SigmaCompact
+import TauCeti.Analysis.Sobolev.Local.Coordinates
+import TauCeti.Analysis.Sobolev.Local.Wkp
+import TauCeti.Analysis.Sobolev.Local.Wkp.HalfDisc
+import TauCeti.Analysis.Sobolev.Wkp.Local.Compactness
+import TauCeti.MeasureTheory.Function.Gluing
+import TauCeti.Topology.Compactness.SigmaCompact
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.Planar
 import TauCeti.Analysis.Sobolev.Wkp.FiniteCover
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+public import TauCeti.Analysis.Sobolev.Wkp.Restriction
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Analysis.Complex.ReImTopology
+import TauCeti.Topology.Sets.Opens
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Local Rellich compactness for local Sobolev classes

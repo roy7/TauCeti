@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
 public import TauCeti.NumberTheory.Chebotarev.RamifiedPrimes
+public import Mathlib.NumberTheory.NumberField.DirichletDensity
+import Mathlib.Tactic.ArithMult.Init
 
 /-!
 # The unramified primes carry all of the density

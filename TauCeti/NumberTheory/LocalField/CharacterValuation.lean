@@ -11,6 +11,10 @@ import TauCeti.NumberTheory.LocalField.RingHom.Basic
 import TauCeti.NumberTheory.LocalField.Units.ContinuousHom
 import TauCeti.Topology.Algebra.ValuativeRel.ContinuousRingHom
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Valuations of algebraic characters on local points

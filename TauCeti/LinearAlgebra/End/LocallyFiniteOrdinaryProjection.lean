@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Quotient.Index
-public import TauCeti.Dynamics.PeriodicPts.Finite
+import TauCeti.Dynamics.PeriodicPts.Finite
 public import TauCeti.LinearAlgebra.End.AdicLocallyFinite
 public import TauCeti.LinearAlgebra.End.Profinite.OrdinaryProjection
-public import TauCeti.RingTheory.AdicCompletion.Basic
+import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.LinearAlgebra.LinearMap.Ker
 import TauCeti.LinearAlgebra.LinearMap.Range
+import TauCeti.LinearAlgebra.End.Idempotent
+import TauCeti.LinearAlgebra.End.Basic
 
 /-!
 # The ordinary projector of a locally finite endomorphism

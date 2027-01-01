@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Alcove
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Alcove
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Alcove
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The stabilizer of the fundamental alcove in the extended affine Weyl group

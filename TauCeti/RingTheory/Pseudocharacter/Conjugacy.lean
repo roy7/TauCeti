@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Trace.RankTwoConjugacy
+import TauCeti.LinearAlgebra.Matrix.Trace.RankTwoConjugacy
 public import TauCeti.RingTheory.GeneralizedMatrixAlgebra.Pseudocharacter
-public import TauCeti.RingTheory.Pseudocharacter.Realization
+import TauCeti.RingTheory.Pseudocharacter.Realization
 import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
+public import Mathlib.RingTheory.LocalRing.Defs
 
 /-!
 # Realizations of a rank-two pseudocharacter over a local ring

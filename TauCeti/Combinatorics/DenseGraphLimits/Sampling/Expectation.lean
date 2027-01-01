@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Unbiased
-public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Closeness
+import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Unbiased
+import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Closeness
+public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Finite
+public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Finite
 
 /-!
 # Expected homomorphism densities in graphon samples

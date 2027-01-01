@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Fricke.OldSpace
+import TauCeti.NumberTheory.ModularForms.Fricke.OldSpace
 public import TauCeti.NumberTheory.ModularForms.Newforms.Conjugate
-public import TauCeti.NumberTheory.ModularForms.Newforms.MultiplicityOne
-public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
+import TauCeti.NumberTheory.ModularForms.Newforms.MultiplicityOne
+import TauCeti.NumberTheory.ModularForms.Newforms.Newform
 import TauCeti.NumberTheory.ModularForms.AtkinLehner.Hecke
 import TauCeti.NumberTheory.ModularForms.Fricke.Hecke
 import TauCeti.NumberTheory.ModularForms.Newforms.PeterssonAdjoint
@@ -17,6 +17,8 @@ import TauCeti.NumberTheory.ModularForms.Parity
 import TauCeti.NumberTheory.ModularForms.Petersson.Conjugate
 import TauCeti.NumberTheory.ModularForms.Petersson.AtkinLehner
 import TauCeti.NumberTheory.ModularForms.TrivialNebentypus
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Eigenvector
+public import TauCeti.NumberTheory.ModularForms.Fricke.Normalized
 
 /-!
 # The Fricke sign and the Fricke pseudo-eigenvalue of a newform

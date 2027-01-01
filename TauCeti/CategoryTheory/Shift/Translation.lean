@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Order.Monoid.Unbundled.Basic
 public import Mathlib.CategoryTheory.Category.Preorder
 public import Mathlib.CategoryTheory.Shift.Basic
-import TauCeti.CategoryTheory.EqToHom
+public import TauCeti.CategoryTheory.EqToHom
 
 /-!
 # Translation of functors on a preordered additive monoid

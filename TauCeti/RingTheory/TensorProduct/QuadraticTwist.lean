@@ -11,6 +11,7 @@ import TauCeti.Algebra.Algebra.Equiv
 import TauCeti.RingTheory.Etale.Torsor.Basic
 import TauCeti.RingTheory.Invariant.ModuleDescent
 import TauCeti.RingTheory.TensorProduct.Maps
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Quadratic twists of an algebra with an involution

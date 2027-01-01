@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.FundamentalDomain
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
+import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
 public import Mathlib.GroupTheory.Perm.Basic
 public import Mathlib.Data.Fintype.Perm
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks for lattices and Weil's formula

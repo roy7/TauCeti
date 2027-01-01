@@ -14,6 +14,8 @@ import TauCeti.FieldTheory.RealClosure.Basic
 import TauCeti.LinearAlgebra.HermiteInterpolation
 import TauCeti.Order.Interval.Set.Subdivision
 import TauCeti.RingTheory.Polynomial.DegreeLT
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Polynomial majorants and minorants of a step function

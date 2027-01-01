@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Data.Nat.Dist
 public import TauCeti.QuantumGroups.QuantumInteger.Chebyshev
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
 
 /-!
 # Clebsch–Gordan products of quantum integers

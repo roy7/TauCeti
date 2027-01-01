@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.GradedPieceDifferential
-public import TauCeti.Algebra.Homology.DG.Twisted.FirstPage
+import TauCeti.Algebra.Homology.DG.Twisted.FirstPage
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.ShortExact
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ModuleCat.ShortExact
 import TauCeti.Algebra.Homology.SpectralSequence.Filtered.FirstPage
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # The first differential of the index spectral sequence

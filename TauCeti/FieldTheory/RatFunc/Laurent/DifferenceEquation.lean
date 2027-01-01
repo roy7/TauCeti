@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.DualNumber.DifferenceEquation
-public import TauCeti.RingTheory.LaurentSeries.RatFunc
+import TauCeti.Algebra.DualNumber.DifferenceEquation
+import TauCeti.RingTheory.LaurentSeries.RatFunc
+public import TauCeti.FieldTheory.RatFunc.Mobius
+public import Mathlib.RingTheory.LaurentSeries
+public import TauCeti.Algebra.DualNumber.Map
+public import TauCeti.Algebra.DualNumber.Basic
 
 /-!
 # Constant Laurent coefficients of infinitesimal rational difference systems

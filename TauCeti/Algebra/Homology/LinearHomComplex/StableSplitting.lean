@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.LinearHomComplex.Sewing
+import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
 
 /-!
 # The stable complex `U∨ ⊗ V` and the stable/unstable splitting

@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 public import Mathlib.Algebra.Category.ModuleCat.Ulift
 public import Mathlib.CategoryTheory.Limits.FunctorCategory.BinaryBiproducts
-public import TauCeti.CategoryTheory.Preadditive.Indecomposable
-public import TauCeti.CategoryTheory.Skeletal
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.Skeletal
 public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
 
 /-!

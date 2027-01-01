@@ -8,8 +8,9 @@ module
 public import Mathlib.Data.Nat.Dist
 public import Mathlib.LinearAlgebra.Matrix.Symmetric
 public import TauCeti.Analysis.Matrix.TridiagonalToeplitz
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.SineProgressionSum
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.SineProgressionSum
 public import TauCeti.RepresentationTheory.ModularData.Verlinde
+import TauCeti.LinearAlgebra.Matrix.RowOrthogonal
 
 /-!
 # The finite modular data of type `A₁` at level `k`

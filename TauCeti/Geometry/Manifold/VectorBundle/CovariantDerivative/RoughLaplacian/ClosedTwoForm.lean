@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.ContinuousAlternatingMap
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ExteriorDerivative
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.ContinuousAlternatingMap
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ExteriorDerivative
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SecondCovariantDerivative.ContinuousAlternatingMap
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SecondCovariantDerivative.ContinuousAlternatingMap
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ContinuousAlternatingMap
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Trivial
+public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
 
 /-!
 # The rough Laplacian of a closed two-form

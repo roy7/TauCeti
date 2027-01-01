@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Acyclic.Forest
+import TauCeti.RepresentationTheory.Quiver.Acyclic.Forest
 public import TauCeti.RepresentationTheory.Quiver.Reflection.Admissible
+import TauCeti.RepresentationTheory.Quiver.Acyclic.TopologicalSort
+public import TauCeti.Combinatorics.Quiver.UnderlyingGraph
 
 /-!
 # Orientations of a forest and reflections at sinks

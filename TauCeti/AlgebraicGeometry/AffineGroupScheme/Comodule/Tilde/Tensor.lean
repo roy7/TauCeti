@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Comodule.Tilde.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Pullback.Tensor
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Pullback.Tensor
+public import TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal
 
 /-!
 # The action of a bialgebra point on the pullback of a tensor product

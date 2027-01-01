@@ -7,9 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Content.Grading
 public import TauCeti.RepresentationTheory.KLR.Content.Restrict.Basic
-public import TauCeti.RepresentationTheory.KLR.Symmetries.Grading
-public import TauCeti.RepresentationTheory.KLR.Symmetries.Restrict
-public import TauCeti.RingTheory.Idempotents.Corner.Opposite
+import TauCeti.RepresentationTheory.KLR.Symmetries.Grading
+import TauCeti.RepresentationTheory.KLR.Symmetries.Restrict
+import TauCeti.RingTheory.Idempotents.Corner.Opposite
+public import TauCeti.RepresentationTheory.KLR.Symmetries.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Diagram reflections of fixed-content quiver Hecke algebras

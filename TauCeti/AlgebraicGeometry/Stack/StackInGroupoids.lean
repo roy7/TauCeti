@@ -10,10 +10,12 @@ public import Mathlib.CategoryTheory.Bicategory.FunctorBicategory.Pseudo
 public import Mathlib.CategoryTheory.Groupoid.Discrete
 public import Mathlib.CategoryTheory.Sites.Descent.IsStack
 public import TauCeti.AlgebraicGeometry.Stack.Basic
-public import TauCeti.CategoryTheory.FiberedCategory.Grothendieck
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
+import TauCeti.CategoryTheory.FiberedCategory.Grothendieck
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
 public import TauCeti.CategoryTheory.Sites.Descent.Discrete
 import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+public import Mathlib.CategoryTheory.Bicategory.Grothendieck
+public import TauCeti.CategoryTheory.FiberedCategory.Fibered.InGroupoids
 
 /-!
 # Stacks in groupoids over schemes

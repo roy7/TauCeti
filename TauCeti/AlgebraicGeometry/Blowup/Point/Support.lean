@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.Point.Transform
-public import TauCeti.AlgebraicGeometry.Blowup.Point.ExceptionalCurve
-public import TauCeti.AlgebraicGeometry.IdealSheaf.FiniteLength
+import TauCeti.AlgebraicGeometry.Blowup.Point.Transform
+import TauCeti.AlgebraicGeometry.Blowup.Point.ExceptionalCurve
+import TauCeti.AlgebraicGeometry.IdealSheaf.FiniteLength
 import TauCeti.AlgebraicGeometry.IdealSheaf.Noetherian
 import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
+public import TauCeti.AlgebraicGeometry.Blowup.Colon
+import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
+public import Mathlib.AlgebraicGeometry.Artinian
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.Length
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The support of an ideal transform at a regular surface point

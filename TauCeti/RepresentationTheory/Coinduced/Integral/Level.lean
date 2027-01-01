@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Coinduced.Integral.At
-public import TauCeti.GroupTheory.DoubleCoset.Basic
+import TauCeti.GroupTheory.DoubleCoset.Basic
+import TauCeti.RepresentationTheory.Coinduced
+public import TauCeti.RepresentationTheory.WeightSpace
+public import Mathlib.GroupTheory.DoubleCoset
 
 /-!
 # Integrality tests on double coset representatives

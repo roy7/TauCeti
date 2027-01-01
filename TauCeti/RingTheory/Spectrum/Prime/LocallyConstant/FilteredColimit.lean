@@ -12,7 +12,7 @@ public import Mathlib.Topology.LocallyConstant.Basic
 import Mathlib.Algebra.Category.Ring.FilteredColimits
 import Mathlib.CategoryTheory.Limits.Types.Filtered
 import TauCeti.CategoryTheory.Limits.ConcreteCategory.Basic
-import TauCeti.RingTheory.Spectrum.Prime.LocallyConstant.Basic
+public import TauCeti.RingTheory.Spectrum.Prime.LocallyConstant.Basic
 
 /-!
 # Locally constant functions on `PrimeSpectrum` preserve filtered colimits

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.Cartan
+import TauCeti.Algebra.Lie.Orthogonal.Cartan
 public import TauCeti.Algebra.Lie.Orthogonal.SlTwo
 import TauCeti.Algebra.Lie.Orthogonal.Killing
+public import TauCeti.Algebra.Lie.CartanInvolution.Basic
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Cartan decomposition of `𝔰𝔬(2, 1)`

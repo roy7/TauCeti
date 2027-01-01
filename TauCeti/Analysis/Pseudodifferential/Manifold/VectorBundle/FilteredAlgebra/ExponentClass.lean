@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Filtered
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.RingTheory.GradedAlgebra.Basic
 import TauCeti.Topology.Circle.AddCircle
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The grading of classical pseudodifferential operators by exponent class

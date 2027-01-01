@@ -7,14 +7,16 @@ module
 
 public import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
 public import Mathlib.RingTheory.Valuation.ValuationRing
-public import TauCeti.RingTheory.Perfectoid.PreTilt.Pi
+import TauCeti.RingTheory.Perfectoid.PreTilt.Pi
 public import TauCeti.RingTheory.Perfectoid.Untilt
-public import TauCeti.RingTheory.Valuation.ValuationRing.Basic
+import TauCeti.RingTheory.Valuation.ValuationRing.Basic
 public import Mathlib.Topology.Algebra.Valued.NormedValued
 public import Mathlib.Topology.Algebra.Valued.ValuedField
 
 import Mathlib.Topology.Algebra.Valued.LocallyCompact
 import TauCeti.RingTheory.AdicCompletion.Perfection
+public import TauCeti.RingTheory.AdicCompletion.Pi
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The tilt of a `p`-adically complete valuation ring

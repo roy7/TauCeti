@@ -6,8 +6,8 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.Equation
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.ScalarVariation
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.ScalarVariation
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.ContractedBianchi
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci.Family
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Family
@@ -15,6 +15,15 @@ import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family.Local
 import TauCeti.Topology.Algebra.Module.BilinearForm
 import TauCeti.Geometry.RicciFlow.ConnectionVariation
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.BilinearTensor.SMul
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Trace
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import TauCeti.Analysis.InnerProductSpace.Trace.Inverse
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Family
+import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Musical
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Basic
+public import TauCeti.Topology.Algebra.Module.Trace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Scalar curvature evolution under Ricci flow

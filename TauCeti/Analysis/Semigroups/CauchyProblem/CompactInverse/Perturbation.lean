@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.CauchyProblem.CompactInverse.Basic
+import TauCeti.Analysis.Semigroups.CauchyProblem.CompactInverse.Basic
 import Mathlib.Analysis.InnerProductSpace.Calculus
+import TauCeti.Analysis.Semigroups.CauchyProblem.InverseEvolution
+public import Mathlib.Analysis.InnerProductSpace.Positive
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Comparing homogeneous evolutions through their elliptic inverses

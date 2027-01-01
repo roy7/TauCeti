@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Moments.Sample.Variance
+import TauCeti.Probability.Moments.Sample.Variance
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Algebra.BigOperators.Finset.SquaredDeviation
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.Analysis.SpecificLimits.Cesaro.Basic
 import TauCeti.Topology.Order.PartialSups
 import TauCeti.Topology.Order.Squeeze
+import TauCeti.Probability.StrongLaw
+public import TauCeti.Analysis.Convex.FiniteMean
+public import TauCeti.Probability.Independence.IdenticallyDistributed
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # The delete-one jackknife variance

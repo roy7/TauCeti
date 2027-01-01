@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.PowerSeries.Binomial.Basic
 public import Mathlib.Algebra.Ring.Subring.Basic
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.SubringCoeff
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Integrality of binomial roots of principal units

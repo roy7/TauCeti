@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Mon
+import TauCeti.CategoryTheory.Monoidal.Mon
+public import Mathlib.CategoryTheory.Monoidal.Grp
 
 /-!
 # Monomorphisms and isomorphisms of group objects

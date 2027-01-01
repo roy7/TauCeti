@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Lie.SkewAdjoint
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Hyperbolic
-public import TauCeti.Geometry.Symplectic.SymplecticTransport
+import TauCeti.Geometry.Symplectic.SymplecticTransport
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Geometry.Symplectic.Plane
 import TauCeti.LinearAlgebra.End.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Williamson normal forms on a symplectic plane

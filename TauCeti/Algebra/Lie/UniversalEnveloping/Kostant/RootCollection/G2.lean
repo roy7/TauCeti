@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootCollection.Basic
-public import TauCeti.RingTheory.DividedPowers.RootString.G2.Signed
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootCollection.Basic
+import TauCeti.RingTheory.DividedPowers.RootString.G2.Signed
 public import TauCeti.RingTheory.DividedPowers.RootString.G2.ShortPair
 import TauCeti.Algebra.Ring.Opposite
 import TauCeti.LinearAlgebra.RootSystem.Finite.G2.RootString
 import TauCeti.LinearAlgebra.RootSystem.Finite.G2.StructureConstants
+public import TauCeti.Algebra.Lie.Chevalley.Basic
+public import TauCeti.RingTheory.DividedPowers.RootString.G2.Basic
+public import Mathlib.Algebra.Lie.UniversalEnveloping
+public import Mathlib.Algebra.Lie.BaseChange
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Collection of Chevalley root divided powers in G₂ configurations

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.CyclesOver
-public import TauCeti.AlgebraicTopology.Singular.AddCircle.PositiveArc
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.CyclesOver
+import TauCeti.AlgebraicTopology.Singular.AddCircle.PositiveArc
 public import TauCeti.LowDimTopology.Heegaard.CurveSystem
 import TauCeti.GroupTheory.Perm.SummationByParts
+public import TauCeti.Topology.Instances.AddCircle.PositiveArc
+public import TauCeti.AlgebraicTopology.Singular.AddCircle
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
 
 /-!
 # Singular chains carried by a marked system of circles

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.FiberCast
-public import TauCeti.Topology.VectorBundle.Thom.FiberwiseEquiv
-public import TauCeti.Topology.VectorBundle.Thom.Orientation.TwistedLift
+import TauCeti.Topology.VectorBundle.Thom.FiberwiseEquiv
+import TauCeti.Topology.VectorBundle.Thom.Orientation.TwistedLift
+import TauCeti.Topology.VectorBundle.Thom.EquivariantCap
+public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Basic
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Cap
+public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Basic
 
 /-!
 # The Thom isomorphism of a cover lifting to the orientation cover

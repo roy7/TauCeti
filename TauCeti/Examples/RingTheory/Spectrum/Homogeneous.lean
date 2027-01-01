@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.Grading
+import TauCeti.Algebra.MonoidAlgebra.Grading
 public import TauCeti.RingTheory.Spectrum.Homogeneous.DegreeZero
 import Mathlib.Topology.Homeomorph.Lemmas
 import TauCeti.Algebra.MonoidAlgebra.Units
 import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Ideal
+public import Mathlib.Algebra.MonoidAlgebra.Grading
 
 /-!
 # Homogeneous spectra of polynomial and Laurent polynomial rings

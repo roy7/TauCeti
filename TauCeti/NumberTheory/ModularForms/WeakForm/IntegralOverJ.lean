@@ -14,6 +14,11 @@ import TauCeti.Analysis.Meromorphic.BivariatePolynomial
 import TauCeti.Analysis.Polynomial.Monic.RootBound
 import TauCeti.NumberTheory.ModularForms.LevelOne.WeaklyHolomorphic
 import TauCeti.Topology.ContinuousOn.PuncturedNhds
+import TauCeti.NumberTheory.ModularForms.Basic
+import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
+import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
+import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # Weak forms of weight zero are integral over `ℂ[j]`

@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Polynomial.HasseDeriv
 public import Mathlib.Analysis.Normed.Ring.Basic
 public import Mathlib.Order.Interval.Finset.Nat
-public import TauCeti.Data.Nat.Choose.Bounds
+import TauCeti.Data.Nat.Choose.Bounds
 import Mathlib.Algebra.Polynomial.Eval.SMul
 import TauCeti.Analysis.Normed.Ring.Basic
 

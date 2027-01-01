@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Splitting.Family
+import TauCeti.Analysis.Normed.Operator.Splitting.Family
 -- Private: used only inside proofs.
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Analysis.Normed.Operator.Bilinear
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Bordered operators and kernel vectors near a corank-one operator

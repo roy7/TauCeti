@@ -16,6 +16,7 @@ import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arctan
 import TauCeti.Topology.Order.OrderClosed
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The truncated Perron kernel

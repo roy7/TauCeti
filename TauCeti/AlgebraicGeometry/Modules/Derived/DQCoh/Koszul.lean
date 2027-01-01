@@ -5,17 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Derived.Affine.BasicOpen
-public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.DirectImage
+import TauCeti.AlgebraicGeometry.Modules.Derived.Affine.BasicOpen
+import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.DirectImage
 public import TauCeti.AlgebraicGeometry.Modules.Perfect.Basic
 import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Affine
 import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Generator
 import TauCeti.AlgebraicGeometry.Modules.Derived.Locality
 import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Monoidal
 import TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal
-public import TauCeti.RingTheory.KoszulComplex.SupportedGenerator
+import TauCeti.RingTheory.KoszulComplex.SupportedGenerator
 import TauCeti.Algebra.Homology.DerivedCategory.Linear
 import TauCeti.Algebra.Homology.DerivedCategory.Grothendieck
+public import TauCeti.RingTheory.KoszulComplex.Derived
+public import TauCeti.AlgebraicGeometry.Modules.Derived.OpenImmersion
+import Mathlib.Algebra.Category.ModuleCat.AB
 
 /-!
 # The Koszul criterion for the unit of open restriction

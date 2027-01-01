@@ -13,6 +13,8 @@ public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Frame.Transport
 import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.Determinant.FrameGram
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Instances.Matrix
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The measurable Gram section on the open cell

@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Complex.FontaineTheta
+import TauCeti.NumberTheory.Padics.Complex.FontaineTheta
 
 import TauCeti.Analysis.Normed.Field.IsAlgClosed
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
 import TauCeti.NumberTheory.Padics.Complex.PreTilt.Basic
 import TauCeti.RingTheory.Perfectoid.PreTilt.FrobeniusResidue
 import TauCeti.RingTheory.WittVector.ArtinSchreier.Lang
+public import TauCeti.RingTheory.WittVector.Tensor.Map
+public import TauCeti.NumberTheory.Padics.AlgebraicClosure.CoeffRing
+public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+import TauCeti.RingTheory.Perfectoid.Padic
+public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
+public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
+import TauCeti.RingTheory.Perfectoid.Untilt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Unramified period units for continuous `PadicAlgCl p`-valued characters

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Submersion.Curvature
-public import TauCeti.Geometry.Manifold.Riemannian.Submersion.Curvature.Sectional
+import TauCeti.Geometry.Manifold.Riemannian.Submersion.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Submersion.Curvature.Sectional
 public import TauCeti.Geometry.Manifold.Riemannian.Submersion.ONeill.NormSq
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Riemann
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # O'Neill's scalar-curvature formula for totally geodesic fibres

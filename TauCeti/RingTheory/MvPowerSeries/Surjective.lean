@@ -14,6 +14,7 @@ import TauCeti.RingTheory.AdicCompletion.Surjective
 import TauCeti.RingTheory.LocalRing.RingHom.Basic
 import TauCeti.RingTheory.MvPowerSeries.Evaluation.Basic
 import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Power series presentations of Noetherian local rings

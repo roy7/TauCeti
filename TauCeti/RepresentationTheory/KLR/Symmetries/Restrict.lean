@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.KLR.Restrict.Basic
 public import TauCeti.RepresentationTheory.KLR.Symmetries.Basic
 import TauCeti.Data.Set.Pi
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Colour restriction and diagram reflections of quiver Hecke algebras

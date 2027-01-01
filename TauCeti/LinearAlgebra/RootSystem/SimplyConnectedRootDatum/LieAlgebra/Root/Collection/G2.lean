@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Subgroup
-public import TauCeti.Algebra.Group.Subgroup.OrderedProduct
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.Rational
+import TauCeti.Algebra.Group.Subgroup.OrderedProduct
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.Rational
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Commutator.Basic
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Commutator.G2.ShortLong
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Commutator.G2.ShortPair
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Collecting the positive root subgroups in type G₂

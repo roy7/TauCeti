@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.BigOperators.Expect
-public import TauCeti.LinearAlgebra.End.Invariant
+import TauCeti.LinearAlgebra.End.Invariant
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Basic
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Algebra.Module.Projective
@@ -14,6 +14,8 @@ import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.LinearAlgebra.Quotient.Card
 import TauCeti.GroupTheory.Coset.Fiber
 import TauCeti.LinearAlgebra.Quotient.Lift
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Block averages in the Hall algebra and Mackey's formula

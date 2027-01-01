@@ -8,6 +8,22 @@ module
 public import TauCeti.Combinatorics.SimpleGraph.Matching.Forest
 public import TauCeti.Combinatorics.SimpleGraph.Spectrum.Petersen
 public import TauCeti.Examples.Combinatorics.SimpleGraph.Matching.Polynomial
+public import TauCeti.Combinatorics.SimpleGraph.Matching.Polynomial
+public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Signed
+public import TauCeti.Combinatorics.SimpleGraph.Kneser
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
+public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Moore
+import TauCeti.Combinatorics.SimpleGraph.Matching.Charpoly
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Forest
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Multiplicity
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.RestrictedEigenvalues
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
+import TauCeti.Combinatorics.SimpleGraph.LapMatrix.QuadraticForm
+import TauCeti.Combinatorics.SimpleGraph.Dart.Basic
+import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
+import TauCeti.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # Characteristic polynomials against matching polynomials of small graphs

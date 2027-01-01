@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Lie.Killing
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
-public import TauCeti.Algebra.Lie.Orthogonal.Basic
+import TauCeti.Algebra.Lie.Orthogonal.Basic
 public import TauCeti.Algebra.Lie.Unitary.Form
 import Mathlib.LinearAlgebra.Matrix.PosDef
 import Mathlib.RingTheory.Complex
@@ -17,6 +17,8 @@ import TauCeti.Algebra.Lie.GeneralLinear.Killing
 import TauCeti.Algebra.Lie.Killing.Subalgebra
 import TauCeti.LinearAlgebra.Trace.Complex
 import TauCeti.LinearAlgebra.Trace.RestrictScalars
+public import Mathlib.Algebra.Lie.Classical
+public import Mathlib.LinearAlgebra.Matrix.Hermitian
 
 /-!
 # The indefinite unitary Lie algebras `𝔲(p, q)` and `𝔰𝔲(p, q)`

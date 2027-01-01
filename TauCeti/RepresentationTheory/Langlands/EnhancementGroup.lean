@@ -15,6 +15,11 @@ import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.GroupTheory.Subgroup.Centralizer
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.Group.Connected
+public import TauCeti.Algebra.Group.End
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Enhancement groups of parameters

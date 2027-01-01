@@ -8,6 +8,7 @@ module
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Weight
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Torus.Basic
 import TauCeti.LinearAlgebra.Span.GroupAction
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The integral form on weight vectors

@@ -12,6 +12,7 @@ import Mathlib.Algebra.Order.Group.PosPart
 import TauCeti.MeasureTheory.Function.EssSup.Basic
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.ChebyshevMarkov
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Weak gradients on level sets

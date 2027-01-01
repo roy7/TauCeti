@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Bialgebra.Module.TensorProduct.Grading
+import TauCeti.Algebra.Bialgebra.Module.TensorProduct.Grading
 public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Monoidal.Basic
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TensorProduct
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Category
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.ToralBinomial.TensorProduct
+public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 
 /-!
 # Tensor products of type-1 modules

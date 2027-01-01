@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.FiniteType
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classical
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Irreducible
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Center
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Dimension
+import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.FiniteType
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classical
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Irreducible
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Center
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Dimension
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Basic
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
 
 /-!
 # Named ADE graphs and their zigzag algebras

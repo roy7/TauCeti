@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.EntrywiseOpNorm
+import TauCeti.Analysis.Matrix.EntrywiseOpNorm
 public import Mathlib.Analysis.Matrix.MeasurableSpace
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Entrywise hard thresholding of matrices

@@ -8,6 +8,8 @@ module
 public import Mathlib.NumberTheory.ModularForms.SlashActions
 public import Mathlib.RepresentationTheory.Continuous.Basic
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.WeightedSubst
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Automorphy factors on Tate algebras and their slash actions

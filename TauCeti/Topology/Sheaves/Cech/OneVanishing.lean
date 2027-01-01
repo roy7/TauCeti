@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.AB
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.LongExactSequence
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.LongExactSequence
 public import TauCeti.Topology.Sheaves.Cech.Colimit
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
+import Mathlib.Topology.Sheaves.Abelian
 
 /-!
 # Vanishing of degree one Čech cohomology from a left exact sequence

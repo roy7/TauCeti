@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Seamed.Isotopy
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.Seamed.Isotopy
 public import TauCeti.Geometry.Symplectic.Floer.Seamed.Cover
+public import TauCeti.Topology.MappingTorus.Isotopy
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Reference-cylinder covers along an ambient isotopy

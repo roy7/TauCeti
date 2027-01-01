@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.Composition.Tilted
-public import TauCeti.Statistics.ExponentialFamily.Joint
+import TauCeti.Probability.Kernel.Composition.Tilted
+import TauCeti.Statistics.ExponentialFamily.Joint
 
 import Mathlib.Probability.Kernel.Disintegration.StandardBorel
+public import TauCeti.Probability.Kernel.Tilted
+public import TauCeti.Statistics.ExponentialFamily.Basic
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 /-!
 # Conditional exponential families

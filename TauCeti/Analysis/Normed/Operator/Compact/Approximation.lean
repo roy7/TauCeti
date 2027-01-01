@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import TauCeti.Analysis.Normed.Operator.RangeClosure
 import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
 import TauCeti.Analysis.Normed.Operator.Compact.OrthogonalProjection
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Compact operators on reflexive spaces as limits of prescribed rank-one operators

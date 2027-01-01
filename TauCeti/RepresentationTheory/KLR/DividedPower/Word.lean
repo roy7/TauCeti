@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Finsupp.DividedPowerWord
-public import TauCeti.RepresentationTheory.KLR.DividedPower.Grading
-public import TauCeti.RepresentationTheory.KLR.Concatenation.Grading
+import TauCeti.RepresentationTheory.KLR.DividedPower.Grading
+import TauCeti.RepresentationTheory.KLR.Concatenation.Grading
 public import TauCeti.RepresentationTheory.KLR.Content.Induction
+public import TauCeti.RepresentationTheory.KLR.DividedPower.Basic
+public import TauCeti.RepresentationTheory.KLR.Grading
+import TauCeti.RingTheory.Idempotents.DirectPower
+import TauCeti.RingTheory.Idempotents.TensorProduct
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Idempotents of words with divided powers

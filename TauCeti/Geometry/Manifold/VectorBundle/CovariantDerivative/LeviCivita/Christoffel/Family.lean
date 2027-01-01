@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Christoffel.Basic
-public import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
+import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
 import TauCeti.Topology.Algebra.Module.BilinearForm
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
 
 /-!
 # Joint regularity of Christoffel symbols in metric families

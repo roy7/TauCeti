@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
-public import TauCeti.AlgebraicGeometry.Scheme.SectionValue
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.XOne.FunctionField.Basic
+import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+import TauCeti.AlgebraicGeometry.Scheme.SectionValue
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.XOne.FunctionField.Basic
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.YOne.BaseChange
 import TauCeti.AlgebraicGeometry.Limits.Affine.Product
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Defs
@@ -15,6 +15,8 @@ import TauCeti.AlgebraicGeometry.Scheme.Opens
 import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 import TauCeti.NumberTheory.ModularForms.LevelOne.FunctionField
 import TauCeti.RingTheory.Localization.FractionRing
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.XOne.TateCoordinates
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
 
 /-!
 # The function field of the scheme `Y₁(N)` over `ℂ`

@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Complex.UnitDisc.Basic
 public import TauCeti.Topology.Circle.Degree.Square
 import Mathlib.Topology.Algebra.Module.Equiv.Pi
+public import TauCeti.Topology.Circle.Normalize
 
 /-!
 # The boundary of the square as a circle

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Contour.Residue.Germ
 public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
-import Mathlib.LinearAlgebra.Quotient.Bilinear
+public import Mathlib.LinearAlgebra.Quotient.Bilinear
 
 /-!
 # Residue duality for the order filtration of meromorphic germs

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ProjectiveCover.Detection
-public import TauCeti.Algebra.Module.ProjectiveCover.Ext
+import TauCeti.Algebra.Module.ProjectiveCover.Detection
+import TauCeti.Algebra.Module.ProjectiveCover.Ext
 public import TauCeti.RingTheory.GlobalDimension
 import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
 import TauCeti.Algebra.Module.Projective.Jacobson
 import TauCeti.Algebra.Module.Projective.Range
 import TauCeti.CategoryTheory.Preadditive.LeftPerfect
+public import TauCeti.Algebra.Module.ProjectiveCover.LabelledCovers
+import TauCeti.Algebra.Module.ProjectiveCover.Simple
+import TauCeti.Algebra.Module.LinearMap.EndQuotient
 
 /-!
 # Global dimension and projective covers of simple modules

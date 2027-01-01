@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Geometrically.Integral
+import TauCeti.AlgebraicGeometry.Geometrically.Integral
 public import TauCeti.Geometry.Toric.Algebraic.BaseChange.Fan
-public import TauCeti.Geometry.Toric.Algebraic.Normal
+import TauCeti.Geometry.Toric.Algebraic.Normal
 import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+import TauCeti.Algebra.Group.UniqueProds.Submonoid
+import TauCeti.Algebra.Group.UniqueProds.TorsionFree
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
+import TauCeti.Algebra.Module.Torsion.Hom
+public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 
 /-!
 # Field fibres of toric schemes

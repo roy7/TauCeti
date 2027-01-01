@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebyshev.CharacterExpansion
+import TauCeti.NumberTheory.Chebyshev.CharacterExpansion
 import TauCeti.NumberTheory.Chebyshev.LinnikError
 import TauCeti.NumberTheory.LFunctions.Zeros.Counting.Linnik
 import TauCeti.NumberTheory.LSeries.Quadratic.RealZero
 import TauCeti.NumberTheory.PrimeFactors.Bounds
+public import TauCeti.NumberTheory.Chebyshev.ResidueClass
 
 /-!
 # From primitive explicit formulas to relative Chebyshev errors

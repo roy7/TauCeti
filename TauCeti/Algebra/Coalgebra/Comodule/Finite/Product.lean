@@ -11,7 +11,7 @@ public import Mathlib.CategoryTheory.Limits.Shapes.BinaryProducts.BinaryProducts
 public import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Dual
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
 public import TauCeti.Algebra.Coalgebra.Comodule.Product
 import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 

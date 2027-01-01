@@ -6,10 +6,12 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.StudentT.Basic
-public import TauCeti.Probability.Distributions.Affine
+import TauCeti.Probability.Distributions.Affine
 public import TauCeti.Probability.Distributions.BetaPrime.Basic
 import TauCeti.Probability.Distributions.Cauchy.Affine
 import TauCeti.Probability.Distributions.StudentT.ChiSquared
+import TauCeti.MeasureTheory.Measure.WithDensity
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Half-Student t and half-Cauchy distributions

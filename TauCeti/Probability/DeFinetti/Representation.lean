@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.DeFinetti.Mixture
-public import TauCeti.Probability.DeFinetti.Theorem
+import TauCeti.Probability.DeFinetti.Mixture
+import TauCeti.Probability.DeFinetti.Theorem
+import TauCeti.Probability.Exchangeability.MixedIID.Mixture
+public import TauCeti.Probability.Exchangeability.Basic
+public import Mathlib.Probability.ProductMeasure
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # The unique de Finetti mixture representation

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.GeneralizedExtremeValue.Quantile
+import TauCeti.Probability.Distributions.GeneralizedExtremeValue.Quantile
 import TauCeti.Probability.Distributions.Affine
 import TauCeti.Probability.Distributions.GeneralizedExtremeValue.PDF
 import TauCeti.Probability.Quantile.Map
+import TauCeti.Probability.Distributions.GeneralizedExtremeValue.Cdf
+public import TauCeti.Probability.Distributions.GeneralizedExtremeValue.Basic
+import TauCeti.Probability.Cdf
 
 /-!
 # Minimum-convention generalized extreme-value laws by reflection

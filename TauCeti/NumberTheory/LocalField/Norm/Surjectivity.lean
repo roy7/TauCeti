@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Norm.Index
+import TauCeti.NumberTheory.LocalField.Norm.Index
 import TauCeti.NumberTheory.LocalField.FiniteExtension.GaloisInduction
 import TauCeti.NumberTheory.LocalField.Herbrand.Unramified
 import TauCeti.NumberTheory.LocalField.Herbrand.UpperQuotient
 import TauCeti.NumberTheory.LocalField.Norm.Unramified.Basic
+import TauCeti.NumberTheory.LocalField.Norm.AfterBreak
+public import TauCeti.NumberTheory.LocalField.Norm.Graded
+import TauCeti.NumberTheory.LocalField.Herbrand.Tower
+import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
 
 /-!
 # Norm surjectivity above a ramification break

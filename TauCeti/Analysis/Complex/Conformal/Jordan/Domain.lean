@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
-public import TauCeti.Analysis.Complex.Conformal.BoundaryCorrespondence
+import TauCeti.Analysis.Complex.Conformal.BoundaryCorrespondence
 public import TauCeti.Topology.FilledHull
 public import TauCeti.Topology.JordanCurve.Basic
 public import TauCeti.Topology.UniformlyLocallyConnected
@@ -15,6 +15,9 @@ import TauCeti.Analysis.Complex.Conformal.Biholomorph
 import TauCeti.Analysis.Complex.Conformal.SimplyConnected
 import TauCeti.Analysis.Complex.PlaneSeparation.Inside
 import TauCeti.Analysis.Normed.Field.Inversion
+import TauCeti.Analysis.Normed.Module.FilledHull
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Jordan domains, and the domains a conformal map takes onto a disc

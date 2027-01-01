@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Place.Completion.LocalDegree
-public import TauCeti.FieldTheory.FunctionField.Place.Completion.ResidueExtension
+import TauCeti.FieldTheory.FunctionField.Place.Completion.ResidueExtension
 import Mathlib.FieldTheory.SeparableClosure
 import TauCeti.FieldTheory.Separable.AlgHom
 

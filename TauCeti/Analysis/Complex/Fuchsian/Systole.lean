@@ -16,6 +16,8 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.Displacement
 import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Endpoint
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
 import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Hyperbolic elements of a cofinite Fuchsian group move every point far

@@ -10,6 +10,7 @@ public import Mathlib.Algebra.Homology.HomologySequenceLemmas
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Pullback
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Relative
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
 
 /-!
 # Relative singular cochains with values in a local system

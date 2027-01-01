@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Dynamics.Ergodic.NaturalExtension.HistoryLaw
 public import TauCeti.Dynamics.SymbolicDynamics.Basic
-public import TauCeti.MeasureTheory.Constructions.FullShift.Shift
-public import TauCeti.Probability.Process.PathLaw.Basic
+import TauCeti.MeasureTheory.Constructions.FullShift.Shift
+import TauCeti.Probability.Process.PathLaw.Basic
 public import TauCeti.Probability.Ergodic.Bernoulli.Shift
 import TauCeti.Probability.ProductMeasure
+import TauCeti.Probability.Process.PathLaw.Shift
 
 /-!
 # Histories of the one-sided shift are two-sided paths

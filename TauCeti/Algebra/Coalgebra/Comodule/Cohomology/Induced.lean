@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Fixed
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Exact
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Injective
 public import TauCeti.CategoryTheory.Abelian.RightDerived
+public import TauCeti.Algebra.Coalgebra.Comodule.Abelian
 
 /-!
 # Shapiro's lemma for rational cohomology

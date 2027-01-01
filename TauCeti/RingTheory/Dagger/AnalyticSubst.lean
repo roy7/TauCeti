@@ -7,6 +7,11 @@ module
 
 public import TauCeti.RingTheory.Dagger.Eval
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.AnalyticSubst
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Data.Finsupp.Weight
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Analytic substitution of overconvergent power series

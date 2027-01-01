@@ -7,7 +7,9 @@ module
 
 public import TauCeti.ModelTheory.ModelExistence.ConsistencyProperty
 public import TauCeti.ModelTheory.SequentCalculus.Henkin
-public import TauCeti.ModelTheory.SequentCalculus.Structural
+import TauCeti.ModelTheory.SequentCalculus.Structural
+public import TauCeti.ModelTheory.SequentCalculus.Derivation
+import TauCeti.ModelTheory.Substitution
 
 /-!
 # The consistency property of unrefutable sets

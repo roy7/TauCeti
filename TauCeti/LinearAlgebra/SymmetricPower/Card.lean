@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SymmetricPower.Basis
+import TauCeti.LinearAlgebra.SymmetricPower.Basis
 import Mathlib.Data.Fintype.BigOperators
 import TauCeti.Data.Nat.Choose.Bounds
+public import Mathlib.LinearAlgebra.TensorPower.Symmetric
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.LinearAlgebra.InvariantBasisNumber
 
 /-!
 # Counting coordinates of products of symmetric powers

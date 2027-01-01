@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Basic
 public import TauCeti.Geometry.RealAlgebraic.Stack.Root.Point
+import TauCeti.Geometry.RealAlgebraic.Stack.Root.Cells
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The cells of a Lazard delineation by the roots of individual members

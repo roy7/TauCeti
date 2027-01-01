@@ -14,6 +14,7 @@ import TauCeti.RingTheory.FittingIdeal.BaseChange
 import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.Perfect.PerfectClosure
 import TauCeti.RingTheory.WittVector.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Inclusions of Witt vector lattices are closed conditions

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.ExchangeableAtMonotone
+import TauCeti.Probability.Exchangeability.ExchangeableAtMonotone
 public import TauCeti.Probability.PopulationSampling.Finite
+public import TauCeti.Probability.Exchangeability.Basic
 
 /-!
 # Finite exchangeability as sampling without replacement

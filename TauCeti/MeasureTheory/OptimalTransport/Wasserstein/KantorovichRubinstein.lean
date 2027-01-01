@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Cost.Mixture
-public import TauCeti.MeasureTheory.OptimalTransport.Duality.Attainment
-public import TauCeti.MeasureTheory.OptimalTransport.Duality.Compact
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.FiniteSupport
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Pushforward
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Mixture
+import TauCeti.MeasureTheory.OptimalTransport.Duality.Attainment
+import TauCeti.MeasureTheory.OptimalTransport.Duality.Compact
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.FiniteSupport
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Pushforward
 import TauCeti.Algebra.Order.Group.Bounds
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
 
 /-!
 # Kantorovich–Rubinstein duality

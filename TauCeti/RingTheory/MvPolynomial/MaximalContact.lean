@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.MvPolynomial.OrderAt
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.RingTheory.Derivation.Basic
 import TauCeti.RingTheory.Ideal.AffineBlowup.PDeriv
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Maximal contact under coordinate blowup charts

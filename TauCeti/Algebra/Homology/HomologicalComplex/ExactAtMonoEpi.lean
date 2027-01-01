@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Group.Nat.Even
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
-public import TauCeti.Algebra.Homology.ShortComplex.Exact
+import TauCeti.Algebra.Homology.ShortComplex.Exact
 
 /-!
 # Exactness at a monomorphic or epimorphic differential

@@ -9,7 +9,7 @@ public import Mathlib.GroupTheory.Commutator.Basic
 public import Mathlib.GroupTheory.Exponent
 public import Mathlib.GroupTheory.Subgroup.Center
 public import TauCeti.Algebra.Group.CommuteOrNeg
-public import TauCeti.LinearAlgebra.CliffordAlgebra.OrthogonalBasis
+import TauCeti.LinearAlgebra.CliffordAlgebra.OrthogonalBasis
 public import Mathlib.Data.ZMod.IntUnitsPower
 import Mathlib.Algebra.GroupWithZero.Units.Fintype
 import TauCeti.Algebra.Group.ConjFinite
@@ -23,6 +23,7 @@ import Mathlib.GroupTheory.Coset.Card
 import Mathlib.LinearAlgebra.CliffordAlgebra.Inversion
 -- Non-public: `CliffordAlgebra.neZeroTwo` gives `2 ≠ 0`, which shows `ε = -1` is not `1`.
 import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 
 /-!
 # The finite group of signed monomials of a Clifford algebra

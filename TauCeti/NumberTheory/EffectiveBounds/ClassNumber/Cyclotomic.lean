@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
-public import TauCeti.NumberTheory.EffectiveBounds.ClassNumber.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalPowers
+import TauCeti.NumberTheory.EffectiveBounds.ClassNumber.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalPowers
 import TauCeti.NumberTheory.NumberField.PrimeIdeal
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Units.LocalPowers
+public import Mathlib.NumberTheory.NumberField.ClassNumber
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Class numbers of cyclotomic fields times indices of local powers

@@ -14,7 +14,7 @@ public import Mathlib.CategoryTheory.Limits.Shapes.Products
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
 public import TauCeti.Algebra.Category.Grp.Adjunctions
 public import TauCeti.Algebra.Category.ModuleCat.Basic
-public import TauCeti.Algebra.Exact.LongSequence
+import TauCeti.Algebra.Exact.LongSequence
 public import TauCeti.Algebra.Homology.DerivedCategory.Ext.WithAction
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughProjectives
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.MapAdjunction

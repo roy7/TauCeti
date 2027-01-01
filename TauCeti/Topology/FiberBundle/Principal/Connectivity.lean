@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.FiberBundle.Associated.Lift
-public import TauCeti.Topology.FiberBundle.Associated.Section
-public import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
+import TauCeti.Topology.FiberBundle.Associated.Lift
+import TauCeti.Topology.FiberBundle.Associated.Section
+import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
+public import TauCeti.Topology.FiberBundle.Principal.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
 
 /-!
 # The connectivity of a classifying map

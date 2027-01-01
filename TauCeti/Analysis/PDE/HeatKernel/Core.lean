@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.HeatKernel.Generator
-public import TauCeti.Analysis.Distribution.TestFunction.Lp
+import TauCeti.Analysis.PDE.HeatKernel.Generator
+import TauCeti.Analysis.Distribution.TestFunction.Lp
 public import Mathlib.Topology.Algebra.Module.LinearPMap
 public import TauCeti.Analysis.Fourier.Laplacian.Symbol
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
@@ -15,6 +15,10 @@ import TauCeti.Analysis.Semigroups.Generator.Closed
 import TauCeti.Analysis.Semigroups.Generator.Invariance
 import TauCeti.Analysis.Sobolev.SmoothCutoff
 import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
+public import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakLaplacianLp
+public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
+public import TauCeti.Analysis.Semigroups.Generator.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Test functions form a core for the heat generator on `Lᵖ`

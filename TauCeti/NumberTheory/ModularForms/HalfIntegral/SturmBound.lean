@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.ModularForms.HalfIntegral.QExpansion
 import TauCeti.NumberTheory.ModularForms.HalfIntegral.MulModularForm
 import TauCeti.NumberTheory.ModularForms.HalfIntegral.Product
+import TauCeti.NumberTheory.ModularForms.SturmBound
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The Sturm bound in half-integral weight

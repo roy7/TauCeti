@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MilnorK.RatFunc
-public import TauCeti.RingTheory.MilnorK.Transfer.Residue.Place
+import TauCeti.RingTheory.MilnorK.RatFunc
+import TauCeti.RingTheory.MilnorK.Transfer.Residue.Place
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.RatFunc
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Fundamental
@@ -14,6 +14,15 @@ import TauCeti.FieldTheory.FunctionField.Place.RatFunc.CoefficientMap
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.FieldTheory.RatFunc.Map
+import TauCeti.RingTheory.MilnorK.Transfer.Residue.Fibre
+public import TauCeti.RingTheory.MilnorK.Transfer.Tower
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.ResidueField
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+public import TauCeti.RingTheory.Valuation.Ramification.FundamentalInequality
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The residue formula for a constant extension of `F(t)`

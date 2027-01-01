@@ -9,6 +9,8 @@ public import TauCeti.InformationTheory.Coding.Equivalence
 public import TauCeti.InformationTheory.Coding.EuclideanDual
 public import Mathlib.LinearAlgebra.Dual.Defs
 import Mathlib.LinearAlgebra.Dual.Lemmas
+import TauCeti.LinearAlgebra.Matrix.Dual.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Linear forms on a linear code given by dot products

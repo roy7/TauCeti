@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Translations and rotation of lozenge Gibbs measures

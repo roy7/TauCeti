@@ -9,6 +9,7 @@ public import TauCeti.Analysis.InnerProductSpace.Polar.Bounded
 import Mathlib.Analysis.Normed.Affine.MazurUlam
 import TauCeti.Analysis.Normed.Operator.ComplexSmulI
 import TauCeti.Analysis.Normed.Operator.LinearIsometryEquiv.OfMapSMul
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # The real polar factor of an antilinear operator

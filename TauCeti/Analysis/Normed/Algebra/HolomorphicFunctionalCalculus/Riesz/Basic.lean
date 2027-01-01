@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Germ.Idempotent
-public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Spectrum
+import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Spectrum
 public import Mathlib.Algebra.Module.Submodule.Invariant
-public import TauCeti.RingTheory.Idempotents.Corner.Jacobson
+import TauCeti.RingTheory.Idempotents.Corner.Jacobson
 public import Mathlib.Topology.Algebra.Module.Complement
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Idempotent
 import TauCeti.Analysis.Normed.Algebra.GelfandRadius
 import TauCeti.Analysis.Normed.Algebra.Spectrum
+public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Basic
+public import Mathlib.Analysis.Normed.Algebra.Spectrum
+public import TauCeti.RingTheory.Idempotents.Corner.Basic
 
 /-!
 # Riesz idempotents

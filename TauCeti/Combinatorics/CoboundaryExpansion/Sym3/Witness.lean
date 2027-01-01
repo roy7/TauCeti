@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CoboundaryExpansion.Sym3.Complete
+import TauCeti.Combinatorics.CoboundaryExpansion.Sym3.Complete
 import TauCeti.Combinatorics.CoboundaryExpansion.Cochain.MovedNorm
 import TauCeti.GroupTheory.Perm.FinThree.Basic
 import Mathlib.Data.List.GetD
 import TauCeti.Algebra.BigOperators.Finset.Filter
+public import TauCeti.Combinatorics.CoboundaryExpansion.CheegerConstant
+public import Mathlib.Logic.Equiv.Fin.Rotate
 
 /-!
 # Explicit `Sym(3)` witnesses on five to eight vertices

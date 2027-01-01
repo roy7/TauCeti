@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Wishart.Bartlett
-public import TauCeti.Probability.Distributions.Wishart.Congruence
+import TauCeti.Probability.Distributions.Wishart.Bartlett
+import TauCeti.Probability.Distributions.Wishart.Congruence
 
 import TauCeti.Analysis.Matrix.OrthogonalRows
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.LinearAlgebra.Matrix.Triangular
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.Order.Fin.Basic
+public import TauCeti.Probability.Distributions.Wishart.Nonsingular
+public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Congruence
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.Analysis.Matrix.Sqrt
+import TauCeti.LinearAlgebra.Matrix.Congruence
 
 /-!
 # Congruence images and marginals of the nonsingular Wishart law

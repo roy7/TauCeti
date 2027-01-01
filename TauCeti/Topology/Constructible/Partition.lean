@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Constructible.Basic
+import TauCeti.Topology.Constructible.Basic
 import Mathlib.Order.Disjointed
+public import Mathlib.Topology.Constructible
 
 /-!
 # Finite partitions of quasi-compact constructible sets

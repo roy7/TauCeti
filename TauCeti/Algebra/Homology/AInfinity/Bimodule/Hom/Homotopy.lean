@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Hom.Cohomology
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Hom.Complex
+import TauCeti.Algebra.Homology.AInfinity.Bimodule.Suspension
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homotopies of A-infinity bimodule morphisms

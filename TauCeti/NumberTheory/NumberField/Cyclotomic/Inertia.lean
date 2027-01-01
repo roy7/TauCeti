@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
-public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Subfield
 import TauCeti.NumberTheory.NumberField.Frobenius.Restriction
 import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic

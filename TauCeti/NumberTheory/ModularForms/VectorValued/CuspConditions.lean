@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.FunctionsBoundedAtInfty
+import TauCeti.Analysis.Complex.UpperHalfPlane.FunctionsBoundedAtInfty
 public import TauCeti.Geometry.Shimura.AutomorphicBundles.ClassicalForms.Slash
+public import Mathlib.Analysis.Complex.UpperHalfPlane.FunctionsBoundedAtInfty
 
 /-!
 # All-cusp conditions for vector-valued functions

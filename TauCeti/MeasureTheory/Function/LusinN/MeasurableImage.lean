@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.LusinN.Basic
-public import TauCeti.MeasureTheory.MeasurableSpace.Graph
-public import TauCeti.MeasureTheory.MeasurableSpace.Projection
-public import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+import TauCeti.MeasureTheory.MeasurableSpace.Graph
+import TauCeti.MeasureTheory.MeasurableSpace.Projection
+import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Measurable images and Lusin's property (N)

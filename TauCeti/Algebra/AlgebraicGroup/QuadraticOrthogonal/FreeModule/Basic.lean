@@ -15,6 +15,8 @@ import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.QuotientIso
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Coordinate
 import TauCeti.LinearAlgebra.QuadraticForm.ScalarExtension.Basis
+import TauCeti.LinearAlgebra.FreeModule.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The orthogonal group scheme of a quadratic form on a finite free module

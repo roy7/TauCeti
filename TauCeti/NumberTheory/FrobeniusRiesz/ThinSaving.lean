@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+import TauCeti.Analysis.Asymptotics.Lemmas
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Transferring Riesz savings to the thin cutoff

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Ample
-public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import TauCeti.AlgebraicGeometry.Cohomology.Ample
+import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 
 import Mathlib.Algebra.Category.Grp.Zero
 import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Tensor
 import TauCeti.AlgebraicGeometry.LineBundle.Finite.Pullback
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Ample
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Algebra.Order.Archimedean.Basic
 
 /-!
 # Stable splitting and Serre vanishing

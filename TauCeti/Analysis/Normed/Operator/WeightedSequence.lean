@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Basic
-public import TauCeti.Analysis.SpecificLimits.Normed
+import TauCeti.Analysis.SpecificLimits.Normed
 import TauCeti.Order.Filter.AtTopBot.Group
 
 /-!

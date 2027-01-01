@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.ExceptionalDivisor
+import TauCeti.AlgebraicGeometry.Blowup.ExceptionalDivisor
 public import TauCeti.RingTheory.ReesAlgebra.BaseChange
 import TauCeti.AlgebraicGeometry.Blowup.BaseChange
 import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
 import TauCeti.AlgebraicGeometry.Restrict
+public import TauCeti.AlgebraicGeometry.Blowup.UniversalProperty
 
 /-!
 # Blowing up the inverse image of the centre

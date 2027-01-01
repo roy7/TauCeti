@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Liouville.Homogeneous.Basic
-public import TauCeti.Geometry.Symplectic.Liouville.IdealBoundary.Basic
+import TauCeti.Geometry.Symplectic.Liouville.IdealBoundary.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
 import TauCeti.Geometry.Symplectic.Liouville.LinearAtInfinity
 import TauCeti.Topology.LimUnder
+public import TauCeti.Geometry.Symplectic.Liouville.Flow.Section
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary profile of a function homogeneous at infinity

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Analytic.Fan.Affine.Basic
-public import TauCeti.Geometry.Toric.Analytic.Fan.Character
-public import TauCeti.Geometry.Toric.Analytic.Fan.TorusAction.Holomorphic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+import TauCeti.Geometry.Toric.Analytic.Fan.Character
+import TauCeti.Geometry.Toric.Analytic.Fan.TorusAction.Holomorphic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+public import TauCeti.Geometry.Toric.Analytic.Torus.Manifold
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Separation
 
 /-!
 # The analytic zero-cone fan and the dense torus are the complex torus

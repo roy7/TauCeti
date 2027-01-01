@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.Circle.Basic
-public import TauCeti.Dynamics.Billiard.SpherePolygon
+import TauCeti.Dynamics.Billiard.Circle.Basic
+import TauCeti.Dynamics.Billiard.SpherePolygon
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arccos
 import TauCeti.Data.ZMod.Periodic
+public import TauCeti.Dynamics.Billiard.PeriodicPolygon
+public import TauCeti.Geometry.Euclidean.Circle
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Inscribed perimeter maximizers and reflection-law checks on a circle

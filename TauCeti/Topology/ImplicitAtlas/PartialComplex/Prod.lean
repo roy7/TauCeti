@@ -11,6 +11,7 @@ public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.
 public import TauCeti.LinearAlgebra.Pi.Sum
 public import TauCeti.Topology.ImplicitAtlas.DeformationSpace.Prod
 public import TauCeti.Topology.ImplicitAtlas.PartialComplex.Basic
+import TauCeti.Algebra.Homology.Monoidal.Basic
 
 /-!
 # The shuffle product of the invariant chains of the deformation pairs of a product atlas

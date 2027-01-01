@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Limits.Coproduct.IsoLocus
-public import TauCeti.AlgebraicGeometry.Limits.Coproduct.Proper
-public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Centre
+import TauCeti.AlgebraicGeometry.Limits.Coproduct.IsoLocus
+import TauCeti.AlgebraicGeometry.Limits.Coproduct.Proper
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.Centre
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
 import TauCeti.AlgebraicGeometry.Scheme.Opens
 import TauCeti.Topology.LocallyFinite.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
 
 /-!
 # Modifications by components

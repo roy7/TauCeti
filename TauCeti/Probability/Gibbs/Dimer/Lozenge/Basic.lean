@@ -7,12 +7,15 @@ module
 
 public import TauCeti.Combinatorics.Tiling.Lozenge.HexGraph
 public import TauCeti.Combinatorics.Tiling.Lozenge.Tiling
-public import TauCeti.Probability.Gibbs.Dimer.Invariant
+import TauCeti.Probability.Gibbs.Dimer.Invariant
 import TauCeti.Algebra.Group.TypeTags.Countable
 import TauCeti.Dynamics.Ergodic.Action.Map
 import TauCeti.MeasureTheory.Group.Arithmetic
 import TauCeti.MeasureTheory.Group.TypeTags
 import TauCeti.Probability.Process.Tail.ProperAction
+public import TauCeti.Probability.Gibbs.Dimer.Basic
+public import TauCeti.MeasureTheory.Group.ErgodicExtreme
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Lozenge Gibbs measures

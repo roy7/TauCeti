@@ -5,13 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.Nerve
+import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.Nerve
 public import TauCeti.AlgebraicTopology.Quasicategory.InfinityOperad.Basic
 import Mathlib.CategoryTheory.Limits.FunctorCategory.Shapes.Products
 import TauCeti.AlgebraicTopology.Quasicategory.MappingSpace.Nerve
 import TauCeti.AlgebraicTopology.SimplicialSet.Discrete
 import TauCeti.CategoryTheory.ComposableArrows.Basic
 import TauCeti.CategoryTheory.FiberedCategory.HomLift
+import TauCeti.AlgebraicTopology.SimplicialSet.StrictSegal
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+public import Mathlib.CategoryTheory.FiberedCategory.Cocartesian
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Nerves of categories of operators are `∞`-operads

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.DiscreteSeries.GL2.Irreducible
-public import TauCeti.RepresentationTheory.GKModule.Irreducible.Basic
+import TauCeti.RepresentationTheory.DiscreteSeries.GL2.Irreducible
+import TauCeti.RepresentationTheory.GKModule.Irreducible.Basic
 public import TauCeti.RepresentationTheory.GL2.CompactWeight.Orthogonal
+public import TauCeti.RepresentationTheory.DiscreteSeries.GL2
 
 /-!
 # The discrete series of `GL₂(ℝ)` as a `(𝔤𝔩₂(ℂ), O(2))`-module

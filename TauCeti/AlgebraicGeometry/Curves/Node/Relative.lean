@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Node.Locality
+import TauCeti.AlgebraicGeometry.Curves.Node.Locality
 import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Base
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
+public import TauCeti.AlgebraicGeometry.Curves.Node.Nodal
 
 /-!
 # Nodal relative curves over an arbitrary base

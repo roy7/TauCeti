@@ -8,6 +8,12 @@ module
 public import TauCeti.NumberTheory.CuspTruncationSet.Basic
 public import TauCeti.RingTheory.WittVector.Big.TruncationSet.PTypicalLength
 import Mathlib.Data.Nat.Factorization.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Tactic.Ring.RingNF
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # The `p`-typical index function of a cusp

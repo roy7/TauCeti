@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel.Allocation
+import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel.Allocation
 public import TauCeti.MeasureTheory.OptimalTransport.Monge
-public import TauCeti.MeasureTheory.OptimalTransport.Realization
+import TauCeti.MeasureTheory.OptimalTransport.Realization
+import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel.Transport
 
 /-!
 # Monge's infimum equals Kantorovich's minimum for continuous costs

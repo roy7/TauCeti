@@ -7,16 +7,20 @@ module
 
 public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
-public import TauCeti.Algebra.Category.FGModuleCat.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Artinian
-public import TauCeti.Algebra.Category.ModuleCat.Lcomp
-public import TauCeti.CategoryTheory.ObjectProperty.Kernels
-public import TauCeti.RingTheory.MatlisDuality.Completion.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.Algebra.Category.ModuleCat.Artinian
+import TauCeti.Algebra.Category.ModuleCat.Lcomp
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.RingTheory.MatlisDuality.Completion.Basic
 import Mathlib.CategoryTheory.Abelian.ShortExact
 import Mathlib.CategoryTheory.Abelian.Subcategory
 import TauCeti.CategoryTheory.ObjectProperty.Equivalence
 import TauCeti.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.AdicCompletion.Small
+import TauCeti.RingTheory.MatlisDuality.Artinian
+import TauCeti.RingTheory.MatlisDuality.Completion.Envelope
+public import TauCeti.RingTheory.MatlisDuality.Endomorphism
+public import Mathlib.CategoryTheory.Subobject.ArtinianObject
 
 /-!
 # Categorical Matlis duality over the completion

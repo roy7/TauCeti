@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Sequence.SlopeData.Basic
+import TauCeti.Analysis.Convex.Sequence.SlopeData.Basic
 public import TauCeti.Analysis.Convex.Sequence.Envelope
 public import TauCeti.Data.EReal.Operations
 public import Mathlib.Analysis.Asymptotics.LinearGrowth

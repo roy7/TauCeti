@@ -10,7 +10,7 @@ public import Mathlib.AlgebraicTopology.SingularHomology.HomologyZero
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 public import Mathlib.LinearAlgebra.InvariantBasisNumber
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 public import TauCeti.AlgebraicTopology.Singular.Relative
 public import TauCeti.Topology.ConnectedComponents
 import Mathlib.Algebra.Category.ModuleCat.AB
@@ -21,6 +21,9 @@ import TauCeti.AlgebraicTopology.Singular.Additivity
 import TauCeti.AlgebraicTopology.Singular.Coefficients.ULift
 import TauCeti.AlgebraicTopology.Singular.Contractible
 import TauCeti.AlgebraicTopology.Singular.Empty
+public import Mathlib.Topology.Homotopy.Contractible
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Betti numbers

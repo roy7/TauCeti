@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.Existence
-public import TauCeti.Analysis.PDE.Vortex.Flux.Basic
+import TauCeti.Analysis.PDE.Vortex.Flux.Basic
 public import TauCeti.RingTheory.Polynomial.PrescribedPowerSums
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
@@ -14,6 +14,8 @@ import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Analysis.Polynomial.AtInfinity
+import TauCeti.Analysis.PDE.Vortex.Decay
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The flux moments of a plane vortex

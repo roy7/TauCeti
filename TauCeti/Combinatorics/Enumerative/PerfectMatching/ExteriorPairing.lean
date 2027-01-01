@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.PerfectMatching
-public import TauCeti.GroupTheory.Perm.SumCongr
+import TauCeti.GroupTheory.Perm.SumCongr
 
 /-!
 # The exterior pairing of a set of endpoints

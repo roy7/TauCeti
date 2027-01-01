@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
 public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
-public import TauCeti.MeasureTheory.Function.Lp.Holder
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.MeasureTheory.Function.Lp.Holder
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 import TauCeti.Analysis.Sobolev.WeakDeriv.OperatorFactor
 import TauCeti.MeasureTheory.Function.LpSeminorm.FDeriv
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Changes of trivialization along `s` of the trajectory operator over a common domain

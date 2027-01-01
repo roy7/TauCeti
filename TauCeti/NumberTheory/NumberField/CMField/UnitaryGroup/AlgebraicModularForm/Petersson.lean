@@ -8,12 +8,17 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.InvariantForm
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.Petersson
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DefiniteQuotient.ClassSum
-public import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DefiniteQuotient.ClassSum
+import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
 public import TauCeti.RepresentationTheory.Continuous.Unitary.InvariantForm
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.Reconstruction
 import TauCeti.RepresentationTheory.Continuous.Basic
 import TauCeti.RepresentationTheory.Continuous.Intertwining
+import TauCeti.RepresentationTheory.Coinduced.Pairing
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar.Product
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+public import TauCeti.RepresentationTheory.Compact.Haar
+import TauCeti.RepresentationTheory.Irreducible
 
 /-!
 # The Petersson product of algebraic modular forms

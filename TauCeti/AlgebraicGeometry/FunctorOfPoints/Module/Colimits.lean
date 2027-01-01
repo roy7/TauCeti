@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
 public import Mathlib.CategoryTheory.Adjunction.Limits
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Module.Preadditive
-public import TauCeti.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.Algebra.Category.ModuleCat.Biproducts
 
 /-!
 # Colimits of modules over a functor

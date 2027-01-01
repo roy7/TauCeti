@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.RungeLenz
+import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.RungeLenz
 public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Torus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.FDeriv.Pow
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Superintegrability of the planar Kepler problem

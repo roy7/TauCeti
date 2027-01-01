@@ -7,9 +7,9 @@ module
 
 public import Mathlib.AlgebraicGeometry.FunctionField
 public import Mathlib.AlgebraicGeometry.Noetherian
-public import TauCeti.AlgebraicGeometry.AbelianScheme.AbelianVariety
+import TauCeti.AlgebraicGeometry.AbelianScheme.AbelianVariety
 public import TauCeti.AlgebraicGeometry.GoodReduction.AbelianVariety
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
 public import Mathlib.RingTheory.AlgebraicIndependent.Basic
@@ -27,6 +27,8 @@ import Mathlib.FieldTheory.FinTrdeg
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
 import TauCeti.FieldTheory.IntermediateField.FG
 import TauCeti.FieldTheory.IsAlgClosed.Embedding
+import Mathlib.AlgebraicGeometry.AffineTransitionLimit
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 
 /-!
 # Spreading out abelian schemes

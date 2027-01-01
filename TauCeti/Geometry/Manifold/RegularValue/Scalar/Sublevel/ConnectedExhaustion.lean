@@ -5,12 +5,15 @@ Authors: Riccardo Brasca, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Components
+import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Components
 import TauCeti.Geometry.Manifold.Morse.Exhaustion
 import TauCeti.Geometry.Manifold.Morse.Generic.Strong
 import TauCeti.Geometry.Manifold.Topology
 import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Topology
 import TauCeti.Topology.Connected.CompactExhaustion
+public import TauCeti.Geometry.Manifold.RegularValue
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Exhaustion by connected regular sublevels

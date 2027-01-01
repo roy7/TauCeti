@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Category.TopPair
+import TauCeti.Topology.Category.TopPair
+public import Mathlib.Topology.Category.TopPair
 
 /-!
 # Based topological pairs

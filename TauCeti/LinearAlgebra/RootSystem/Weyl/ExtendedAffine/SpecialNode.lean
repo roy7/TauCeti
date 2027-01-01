@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.CoweightLattice.Basis
+import TauCeti.LinearAlgebra.RootSystem.CoweightLattice.Basis
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Wall
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Alcove
 
 /-!
 # `Ω` acts simply transitively on the special nodes

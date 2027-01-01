@@ -12,6 +12,10 @@ import TauCeti.Geometry.Manifold.SmoothEmbedding.Countable
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.GenericPoints
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Isolation
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.SphereCount
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.CanonicalClass
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Regular embedded curves are countable, and generic points avoid those of index zero

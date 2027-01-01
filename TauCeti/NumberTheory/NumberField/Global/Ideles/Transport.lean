@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.GaloisAction
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Basic
 
 /-!
 # Transport of ideles along a field isomorphism, place by place

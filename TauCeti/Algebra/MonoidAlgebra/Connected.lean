@@ -11,7 +11,8 @@ public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
 import Mathlib.RingTheory.Idempotents
 import TauCeti.Algebra.MonoidAlgebra.Frobenius
 import TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum
-public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Connected spectra of group algebras in positive characteristic

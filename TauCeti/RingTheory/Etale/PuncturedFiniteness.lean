@@ -7,10 +7,11 @@ module
 
 public import Mathlib.RingTheory.Etale.Basic
 public import Mathlib.RingTheory.Localization.AtPrime.Basic
-public import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Depth.Basic
 import Mathlib.RingTheory.Smooth.Flat
 import TauCeti.RingTheory.Etale.Discriminant
 import TauCeti.RingTheory.NormTrace.BaseChange
+public import Mathlib.RingTheory.Depth.Basic
 
 /-!
 # Finiteness of algebras étale away from the closed point

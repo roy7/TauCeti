@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Density
-public import TauCeti.Analysis.Sobolev.BesselPotential.AnalyticFamily
-public import TauCeti.Analysis.Sobolev.BesselPotential.ExponentInterpolation
+import TauCeti.Analysis.Sobolev.BesselPotential.AnalyticFamily
+import TauCeti.Analysis.Sobolev.BesselPotential.ExponentInterpolation
 public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
 import TauCeti.Algebra.Order.Floor.Abs
 import TauCeti.Analysis.Complex.VerticalStrip.Basic
@@ -15,6 +15,9 @@ import TauCeti.Analysis.Complex.VerticalStrip.Gaussian
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
 import TauCeti.Analysis.SpecialFunctions.Gaussian.Basic
 import TauCeti.Data.ENNReal.InterpolatedExponent
+import TauCeti.Analysis.Sobolev.BesselPotential.ImaginaryOrder
+public import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
 
 /-!
 # Complex interpolation of Bessel-potential spaces of different orders

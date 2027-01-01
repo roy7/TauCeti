@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Conformal.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.Conformal.Basic
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Convexity of the boundary under a conformal change of metric

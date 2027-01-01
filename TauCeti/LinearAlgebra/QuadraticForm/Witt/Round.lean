@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Quaternion.NormForm
+import TauCeti.Algebra.Quaternion.NormForm
 public import TauCeti.LinearAlgebra.QuadraticForm.Binary.Basic
 public import Mathlib.Algebra.QuadraticAlgebra.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.Dual
+import TauCeti.LinearAlgebra.QuadraticForm.Dual
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Basic
 import Mathlib.NumberTheory.SumFourSquares
 import TauCeti.Algebra.Field.Basic
 import TauCeti.Algebra.Quaternion.SplittingCriterion
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Prod
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 
 /-!
 # Round quadratic forms

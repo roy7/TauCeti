@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Zeeman
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Certificate
+import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Certificate
+import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Sequence
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Bing's house

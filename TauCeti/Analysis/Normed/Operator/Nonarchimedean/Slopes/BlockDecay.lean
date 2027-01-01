@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Slopes
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Slopes
 import TauCeti.Algebra.Order.Floor.Semifield
 import TauCeti.Analysis.Matrix.CharPowerSeries.RowHodge
 import TauCeti.RingTheory.Valuation.NormNormalization
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
+public import TauCeti.NumberTheory.NewtonPolygon.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Slope counts from block row decay

@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Semigroups.CauchyProblem.Basic
 import TauCeti.Analysis.Semigroups.Generator.Uniqueness
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import TauCeti.Analysis.Semigroups.Generator.OrbitDerivative
+import TauCeti.Analysis.Semigroups.GrowthBound
 
 /-!
 # Uniqueness for the abstract Cauchy problem

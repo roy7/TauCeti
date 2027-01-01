@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.Analysis.Matrix.GramFactorization
+import TauCeti.Analysis.Matrix.GramFactorization
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
+public import Mathlib.Analysis.InnerProductSpace.GramMatrix
 
 /-!
 # The elliptope

@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Reindex
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Reindex
 import TauCeti.Analysis.Matrix.SkewAdjoint
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Gram.Fiber
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Gram.Fiber
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.TotalMass
 import TauCeti.Data.ENNReal.NatCastDiv
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
 import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+public import TauCeti.MeasureTheory.Measure.HermitianMatrix.SkewHermitian
+public import TauCeti.MeasureTheory.Measure.FiberMeasure
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Basic
+public import TauCeti.Analysis.Matrix.Hermitian.Gram
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Measures below the Gram fiber on bases, for any index type

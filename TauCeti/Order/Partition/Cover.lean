@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Partition.Finpartition
+import TauCeti.Order.Partition.Finpartition
 public import TauCeti.Order.Partition.Lattice
 import Mathlib.Data.Fintype.Pigeonhole
 

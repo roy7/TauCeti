@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.Syntomic.StandardSyntomic
 import TauCeti.RingTheory.Extension.Presentation.LocalizationAway
 import TauCeti.RingTheory.Finiteness.Nakayama.Basic
 import TauCeti.RingTheory.KrullDimension.Localization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A local presentation criterion for standard syntomic algebras over a field

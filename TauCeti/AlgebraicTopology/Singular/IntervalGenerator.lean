@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.DiskSphere
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.Class
+import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.Topology.Homotopy.Cube.Basic
 
 /-!
 # The generator of the relative homology of the interval modulo its endpoints

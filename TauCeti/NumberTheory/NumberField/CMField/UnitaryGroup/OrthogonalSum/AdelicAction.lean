@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The action of block-diagonal elements on adelic vectors

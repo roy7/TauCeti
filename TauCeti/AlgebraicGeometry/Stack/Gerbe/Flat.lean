@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Stack.Gerbe.Over
-public import TauCeti.AlgebraicGeometry.Stack.LocallyEssSurj
+import TauCeti.AlgebraicGeometry.Stack.LocallyEssSurj
+public import TauCeti.AlgebraicGeometry.Stack.Representable.Property
+public import TauCeti.AlgebraicGeometry.Stack.PointSet
+public import TauCeti.AlgebraicGeometry.AlgebraicSpace.EtaleLocal
 
 /-!
 # Descent of gerbes along flat surjections of stacks

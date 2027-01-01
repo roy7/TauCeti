@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gårding's inequality and coercivity lower bounds for the `H¹` energy form

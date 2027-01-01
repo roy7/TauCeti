@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.PhaseSpa
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.LinearAlgebra.Dual.Annihilator
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Critical points and critical values of the spherical pendulum

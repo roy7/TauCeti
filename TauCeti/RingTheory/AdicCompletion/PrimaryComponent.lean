@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
-public import TauCeti.RingTheory.AdicCompletion.Exactness
-public import TauCeti.RingTheory.AdicCompletion.Nilpotent
-public import TauCeti.RingTheory.AdicCompletion.Regular.Basic
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+import TauCeti.RingTheory.AdicCompletion.Exactness
+import TauCeti.RingTheory.AdicCompletion.Nilpotent
+import TauCeti.RingTheory.AdicCompletion.Regular.Basic
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # Parameter-power torsion and principal-adic completion

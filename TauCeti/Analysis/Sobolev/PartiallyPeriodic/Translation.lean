@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.PartiallyPeriodic.Localization
-public import TauCeti.Analysis.Sobolev.PartiallyPeriodic.OfWeakDeriv
+import TauCeti.Analysis.Sobolev.PartiallyPeriodic.Localization
+import TauCeti.Analysis.Sobolev.PartiallyPeriodic.OfWeakDeriv
 import TauCeti.Analysis.Normed.Group.ENorm
 import TauCeti.Analysis.Sobolev.Translation
 import TauCeti.Analysis.Sobolev.W1p.Density
@@ -16,6 +16,11 @@ import TauCeti.MeasureTheory.Group.FundamentalDomain.Discrete
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Trivial
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Unfolding
 import TauCeti.Topology.Algebra.InfiniteSum.Subgroup.Translate
+import TauCeti.Analysis.Sobolev.PartiallyPeriodic.WholeSpace
+import TauCeti.Analysis.Sobolev.PartiallyPeriodic.Restrict
+public import TauCeti.Analysis.Sobolev.PartiallyPeriodic.Operators
+import TauCeti.Analysis.Calculus.BumpFunction.DiscreteSubgroupPartition
+public import TauCeti.Analysis.Sobolev.W1p.Zero
 
 /-!
 # Continuity of translations in partially periodic Sobolev spaces

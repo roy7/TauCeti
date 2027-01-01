@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
-public import TauCeti.Analysis.Calculus.ParametricIntegral.CompactSupport
+import TauCeti.Analysis.Calculus.ParametricIntegral.CompactSupport
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Differentiating moments with a varying exponent

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.SubspaceCompl
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Acyclic
+import TauCeti.AlgebraicTopology.Singular.Twisted.Acyclic
+import TauCeti.LinearAlgebra.Submodule.LineExtension
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Relative
 
 /-!
 # Twisted homology modulo the preimage of the complement of a subspace

@@ -9,7 +9,7 @@ public import Mathlib.NumberTheory.LocalField.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.UnipotentRadical
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Comodule
 public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.PointTopology.Group
 import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.LocalField
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Topology
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.GeometricPoints
@@ -19,6 +19,10 @@ import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.UpperUnitriangular
 import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 import TauCeti.Topology.Algebra.ValuativeRel.AdicTopology
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import TauCeti.Topology.Instances.Matrix
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Unipotent groups over local fields are unions of compact subgroups

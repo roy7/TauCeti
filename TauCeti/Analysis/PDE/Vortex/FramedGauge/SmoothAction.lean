@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.LieGroup
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.LieGroup
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Quotient
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.RealChart
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Chart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The smooth action of the Sobolev gauge group on the framed vortex fields

@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.CommAlgCat.Basic
 public import Mathlib.Algebra.Order.Monoid.Submonoid
 public import TauCeti.Algebra.Category.Grp.Adjunctions
-public import TauCeti.Algebra.MonoidAlgebra.CharacterTwist
+import TauCeti.Algebra.MonoidAlgebra.CharacterTwist
 public import TauCeti.Algebra.MonoidAlgebra.LaurentGluing
 import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
 

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.IdentDistrib.Borel
+import TauCeti.Probability.IdentDistrib.Borel
+public import TauCeti.Probability.IdentDistrib.Conditional
 
 /-!
 # Conditional symmetry of exchangeable differences

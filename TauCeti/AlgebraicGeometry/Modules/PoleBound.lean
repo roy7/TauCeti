@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Pullback
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Pullback
 import TauCeti.AlgebraicGeometry.IdealSheaf.Power
 import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.HasZeroIdeal.Pullback
 import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Vanishing
 import TauCeti.CategoryTheory.Limits.Preserves.Shapes.Kernels
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Pullback
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Product
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
+import Mathlib.CategoryTheory.ExtremalEpi
+import TauCeti.CategoryTheory.Monoidal.Epi
+import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
 
 /-!
 # Morphisms with bounded poles

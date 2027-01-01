@@ -14,6 +14,9 @@ import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Localization
 import TauCeti.RingTheory.PowerSeries.Dvd
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
+import Mathlib.Algebra.Order.Floor.Semifield
+import TauCeti.Algebra.Polynomial.Taylor
 
 /-!
 # The completion at a single order as a power series ring

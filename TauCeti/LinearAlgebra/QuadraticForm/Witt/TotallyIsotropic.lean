@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.TotallyIsotropic
+import TauCeti.LinearAlgebra.QuadraticForm.TotallyIsotropic
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Decomposition
 import TauCeti.LinearAlgebra.Dimension.Submodule
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Totally isotropic subspaces and the Witt index

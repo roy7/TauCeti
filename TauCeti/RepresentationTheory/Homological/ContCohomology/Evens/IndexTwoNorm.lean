@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Class
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2.Character
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The index-two Evens norm on degree-one classes

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.Basic
 import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.MetricComparison
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Filling area under a change of metric

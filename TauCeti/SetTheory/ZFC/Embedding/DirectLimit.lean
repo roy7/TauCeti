@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.DirectLimit
-public import TauCeti.ModelTheory.ModelExistence.ElementaryEmbedding
-public import TauCeti.ModelTheory.SetTheory.Class.Collapse
-public import TauCeti.ModelTheory.SetTheory.DirectLimit
-public import TauCeti.ModelTheory.SetTheory.Ordinal
+import TauCeti.ModelTheory.ModelExistence.ElementaryEmbedding
+import TauCeti.ModelTheory.SetTheory.Class.Collapse
+import TauCeti.ModelTheory.SetTheory.DirectLimit
+import TauCeti.ModelTheory.SetTheory.Ordinal
 import TauCeti.SetTheory.ZFC.Ordinal
+public import TauCeti.SetTheory.ZFC.Class.Collapse
+public import TauCeti.ModelTheory.SetTheory.Class
 
 /-!
 # Direct limits of elementary embeddings between transitive classes

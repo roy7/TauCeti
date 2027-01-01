@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.PairAlg
 import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.HodgeTateMap
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Maps of pairs out of `(S, T ^ n)` and the basis points of `B_{S, T ^ n}`

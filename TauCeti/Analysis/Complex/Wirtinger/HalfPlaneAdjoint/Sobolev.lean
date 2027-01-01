@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Complex.Basic
-public import TauCeti.Analysis.Sobolev.Trace.Green
+import TauCeti.Analysis.Sobolev.Trace.Green
 import TauCeti.MeasureTheory.Function.Holder
+public import TauCeti.Analysis.Sobolev.Trace.Extension
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev Green pairing for the half-plane Cauchy–Riemann operator

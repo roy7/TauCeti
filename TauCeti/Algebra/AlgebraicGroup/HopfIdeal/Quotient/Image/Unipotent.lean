@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.FaithfullyFlat
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Reduced
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.FaithfullyFlat
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Reduced
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Unipotence of affine group images

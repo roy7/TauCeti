@@ -12,12 +12,15 @@ public import Mathlib.LinearAlgebra.Projection
 public import TauCeti.Algebra.Module.Submodule.Pointwise
 public import TauCeti.Algebra.Module.Submodule.Pointwise.SMulTop
 public import TauCeti.Algebra.Star.Projection.Family
-public import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.LinearAlgebra.Dimension.DirectSum
 public import TauCeti.LinearAlgebra.Pi.Decomposition
 public import TauCeti.RingTheory.Idempotents.Corner.Basic
-public import TauCeti.RingTheory.Idempotents.Primitive.Basic
+import TauCeti.RingTheory.Idempotents.Primitive.Basic
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import TauCeti.Algebra.Ring.Idempotent.Basic
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
+import TauCeti.RingTheory.LocalRing.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # A complete family of orthogonal idempotents decomposes every module

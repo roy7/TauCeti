@@ -10,8 +10,8 @@ public import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
 public import Mathlib.CategoryTheory.Presentable.Dense
 public import Mathlib.CategoryTheory.RestrictedYoneda
-public import TauCeti.CategoryTheory.Presentable.Ind
-public import TauCeti.CategoryTheory.Presentable.RestrictedYoneda
+import TauCeti.CategoryTheory.Presentable.Ind
+import TauCeti.CategoryTheory.Presentable.RestrictedYoneda
 import Mathlib.CategoryTheory.Functor.KanExtension.DenseIff
 import Mathlib.CategoryTheory.Presentable.Adjunction
 import Mathlib.CategoryTheory.Presentable.Limits

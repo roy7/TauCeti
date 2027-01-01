@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Inserter.Accessible.Basic
-public import TauCeti.CategoryTheory.Inserter.Small
+import TauCeti.CategoryTheory.Inserter.Accessible.Basic
+import TauCeti.CategoryTheory.Inserter.Small
 
 import Mathlib.CategoryTheory.Inserter.Limits
 import Mathlib.CategoryTheory.Presentable.StrongGenerator
 import Mathlib.CategoryTheory.Presentable.Uniformization
+public import Mathlib.CategoryTheory.Inserter.Basic
+public import Mathlib.CategoryTheory.Presentable.PreservesCardinalPresentable
+public import Mathlib.CategoryTheory.Presentable.LocallyPresentable
 
 /-!
 # Inserters of accessible functors are accessible

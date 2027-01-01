@@ -8,6 +8,12 @@ module
 public import Mathlib.Algebra.Field.ZMod
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Monomial
 public import TauCeti.NumberTheory.ModularForms.ArithmeticSubgroups
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
+import TauCeti.Algebra.Group.Action.End
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.Algebra.Group.Hom.Lift
+import TauCeti.Algebra.Group.Prod
 
 /-!
 # Split Cartan levels: examples

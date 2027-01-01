@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Complex.CauchyIntegral
 public import Mathlib.Topology.DiscreteSubset
-public import TauCeti.Analysis.Analytic.Order
-public import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.Analysis.Analytic.Order
+import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import Mathlib.Analysis.Analytic.Order
 
 /-!
 # Unique continuation from a similarity factorization

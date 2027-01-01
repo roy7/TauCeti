@@ -7,8 +7,8 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Similitude
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.LocalUnits
-public import TauCeti.RingTheory.Norm.Quadratic
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegralClosure
+import TauCeti.RingTheory.Norm.Quadratic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegralClosure
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.QuadraticNorm
 import TauCeti.NumberTheory.NumberField.Global.Adeles.ZhatUnits
 

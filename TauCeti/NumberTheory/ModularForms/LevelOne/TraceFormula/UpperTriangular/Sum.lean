@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.UpperTriangular.Basic
-public import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.Coinvariants
+public import Mathlib.RepresentationTheory.Coinvariants
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 
 /-!
 # The element `Tₙ^∞` of the group ring `ℛₙ`

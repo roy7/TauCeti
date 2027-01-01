@@ -21,6 +21,7 @@ import TauCeti.LinearAlgebra.Complex.Coprod
 import TauCeti.LinearAlgebra.Complex.Module
 import TauCeti.LinearAlgebra.LinearMap.Coprod
 import TauCeti.Topology.UniformSpace.HeineCantor
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Positivity of local intersections of pseudoholomorphic discs, critical branches included

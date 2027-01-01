@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SelmerStructure.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Descent sequences of Selmer groups

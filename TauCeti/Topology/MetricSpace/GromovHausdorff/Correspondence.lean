@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Rel
-public import TauCeti.Topology.MetricSpace.GromovHausdorff.Basic
+import TauCeti.Topology.MetricSpace.GromovHausdorff.Basic
 import TauCeti.Topology.MetricSpace.Gluing.Approximate
 import TauCeti.Topology.MetricSpace.Isometry.CompactLimit
 import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Topology.MetricSpace.GromovHausdorff
 
 /-!
 # Correspondences and the Gromov–Hausdorff distance

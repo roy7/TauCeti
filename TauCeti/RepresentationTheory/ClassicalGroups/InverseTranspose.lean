@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
-public import TauCeti.RepresentationTheory.Semisimple
+import TauCeti.RepresentationTheory.Semisimple
 
 import TauCeti.LinearAlgebra.Matrix.SimilarityClass
 import TauCeti.RepresentationTheory.BrauerNesbitt
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Charpoly
+public import Mathlib.RepresentationTheory.Semisimple
+import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
+public import Mathlib.RepresentationTheory.Intertwining
 
 /-!
 # Inverse transpose and the dual representation of a general linear group

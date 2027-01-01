@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
-public import TauCeti.Analysis.Calculus.Morse.Generic
+import TauCeti.Analysis.Calculus.Morse.Generic
 -- Private: used only inside proofs.
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
 import TauCeti.Analysis.Calculus.TangentGraphChart
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+public import TauCeti.Analysis.Calculus.Morse.Basic
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Squared distance from almost every point is Morse along an immersion

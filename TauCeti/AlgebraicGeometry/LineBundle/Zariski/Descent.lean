@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Zariski.Frame.Torsor
 import TauCeti.AlgebraicGeometry.Sites.Big.Sheafify
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Restrict
 
 /-!
 # Zariski descent of line bundles

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
+import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
 import TauCeti.Algebra.Group.Conj
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.FieldTheory.IntermediateField.Adjoin.AddInv
@@ -16,6 +16,11 @@ import TauCeti.NumberTheory.Cyclotomic.Aut
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+public import Mathlib.NumberTheory.NumberField.DirichletDensity
+public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
+public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # Frobenius fibres with a prescribed norm residue

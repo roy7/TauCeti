@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.PFilter.Generic
+import TauCeti.Order.PFilter.Generic
 public import TauCeti.SetTheory.Forcing.CodedPreorder.RegularCompletion
-public import TauCeti.SetTheory.Forcing.RegularCompletion.Filter
+import TauCeti.SetTheory.Forcing.RegularCompletion.Filter
+import TauCeti.Order.PrimeIdeal
+public import Mathlib.Order.PrimeIdeal
+import TauCeti.Order.UpperLower
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Filters generic over a ground

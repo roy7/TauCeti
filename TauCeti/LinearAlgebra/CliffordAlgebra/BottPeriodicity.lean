@@ -7,9 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Prod
 public import Mathlib.RingTheory.MatrixAlgebra
-public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.OneOne
-public import TauCeti.LinearAlgebra.CliffordAlgebra.SignSwitch
+import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.OneOne
+import TauCeti.LinearAlgebra.CliffordAlgebra.SignSwitch
 public import TauCeti.LinearAlgebra.Matrix.TensorProduct
+public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Basic
 
 /-!
 # Hyperbolic Bott periodicity for real Clifford algebras

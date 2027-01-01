@@ -12,6 +12,8 @@ import TauCeti.RepresentationTheory.KLR.Polynomial.Factors
 import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 import Mathlib.RingTheory.Polynomial.Tower
 import Mathlib.Tactic.FinCases
+import TauCeti.RepresentationTheory.KLR.Parameters.Specialization
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Integrality of dots in cyclotomic quiver Hecke algebras

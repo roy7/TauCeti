@@ -18,6 +18,7 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.Normed.Operator.ContinuousLinearEquiv
 import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
 import TauCeti.Analysis.Real.Sqrt
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 
 /-!
 # Constant-coefficient elliptic operators as the Laplacian in linear coordinates

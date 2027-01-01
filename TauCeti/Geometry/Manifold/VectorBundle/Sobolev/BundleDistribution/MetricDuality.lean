@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.DualDensity
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Duality
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Lp
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Duality
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Lp
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Metric duality of the bundle Bessel-potential spaces

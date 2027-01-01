@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Free.TensorSignature.Substitution
+import TauCeti.CategoryTheory.Monoidal.Free.Basic
 
 /-!
 # Renamings of tensor signatures

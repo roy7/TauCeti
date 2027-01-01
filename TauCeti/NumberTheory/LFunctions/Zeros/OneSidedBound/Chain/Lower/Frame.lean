@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Lower.Gram
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedFrame
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedFrame
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 
 /-!
 # Archimedean frames of the lower theta chain

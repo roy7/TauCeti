@@ -9,9 +9,10 @@ public import Mathlib.Algebra.Algebra.Shrink
 public import Mathlib.Algebra.Category.CommAlgCat.Basic
 public import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
 public import Mathlib.RingTheory.FinitePresentation
-public import TauCeti.RingTheory.PiTensorProduct.Map
+import TauCeti.RingTheory.PiTensorProduct.Map
 import Mathlib.RingTheory.FiniteStability
 import TauCeti.Algebra.Category.CommAlgCat.HasColimits
+public import Mathlib.RingTheory.PiTensorProduct
 
 /-!
 # Finite coproducts of commutative algebras

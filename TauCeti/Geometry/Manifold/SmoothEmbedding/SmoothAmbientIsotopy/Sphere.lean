@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Rotation
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.SphereBoost
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Rotation
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.SphereBoost
 public import TauCeti.Geometry.Diffeomorphism.Sphere
-public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.SmoothAmbientIsotopy.Diffeomorph
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Geometry.Manifold.SmoothEmbedding.SmoothAmbientIsotopy.Diffeomorph
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.SmoothAmbientIsotopy.Basic
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 
 /-!
 # Matching two circles in a sphere to first order by an ambient isotopy

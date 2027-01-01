@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Equivariant.Monoidal
 public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Restriction of equivariant vector bundles along a homomorphism

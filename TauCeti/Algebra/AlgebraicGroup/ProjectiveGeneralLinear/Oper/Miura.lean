@@ -9,6 +9,11 @@ public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Basic
 public import TauCeti.RingTheory.DifferentialPolynomial.Screening
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Ring.Invertible
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Gauge.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Miura transformation for `PGL₂`-opers and its screening derivation

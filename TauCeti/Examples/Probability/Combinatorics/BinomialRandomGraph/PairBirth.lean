@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.PairBirth
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.PairBirth
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
+public import Mathlib.Topology.UnitInterval
+public import Mathlib.Data.Sym.Sym2
 
 /-!
 # Regression examples: births of isolated pairs

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.Isomorphism.Residual
+import TauCeti.Combinatorics.Network.Isomorphism.Residual
 import TauCeti.Data.Sum.Basic
 import Mathlib.Logic.Equiv.Bool
 import Mathlib.Algebra.Order.Group.Int
+public import TauCeti.Combinatorics.Network.Basic
+public import Mathlib.Tactic.Attr.Core
+public import Mathlib.Data.Int.Notation
 
 /-!
 # Relabelling a signed residual network

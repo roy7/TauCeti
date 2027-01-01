@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Green.BoundaryChain.Subdivision
 import Mathlib.Analysis.Calculus.Deriv.Abs
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # An unsplit folded boundary and its graph-piece subdivision

@@ -13,6 +13,10 @@ import Mathlib.Probability.Kernel.Composition.WithDensity
 import TauCeti.Probability.Distributions.Gamma.Basic
 import TauCeti.Probability.Distributions.Gamma.Measurability
 import TauCeti.Probability.Distributions.MultivariateT.Marginal
+import TauCeti.Probability.Distributions.Gamma.PDF
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The normal–gamma distribution

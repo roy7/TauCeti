@@ -6,12 +6,12 @@ Authors: Chris Birkbeck
 module
 
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Completion
-public import TauCeti.RingTheory.Huber.WeightedEval.Completion
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Completion
+import TauCeti.RingTheory.Huber.WeightedEval.Completion
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Completion
 public import TauCeti.RingTheory.Huber.LocalizationTopology.PolynomialEvaluation
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.FirstCountable
-public import TauCeti.Topology.Algebra.Nonarchimedean.Basic
-public import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Surjective
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.FirstCountable
+import TauCeti.Topology.Algebra.Nonarchimedean.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Surjective
 public import TauCeti.Topology.Algebra.IsUniformGroup.Subring
 import TauCeti.Topology.Algebra.Group.Basic
 public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Basic

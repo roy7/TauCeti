@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.OperatorIdeal.Family.HilbertSchmidt
 public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.L2
 import TauCeti.Analysis.InnerProductSpace.L2.Star
+import TauCeti.Analysis.InnerProductSpace.L2.Product
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Hilbert–Schmidt integral operators of square-integrable kernels

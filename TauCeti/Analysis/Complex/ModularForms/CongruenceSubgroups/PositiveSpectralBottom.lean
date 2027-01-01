@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.MeanZero
+import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.MeanZero
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.RayleighBottom
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SemiboundedForm.Representation
+public import TauCeti.MeasureTheory.Function.L2Space.MeanZero
+public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.FriedrichsLaplacian
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The positive spectral bottom of `Γ \ ℍ`

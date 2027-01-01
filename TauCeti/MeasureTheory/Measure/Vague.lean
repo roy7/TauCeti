@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Portmanteau
+import TauCeti.MeasureTheory.Measure.Portmanteau
 public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 public import Mathlib.MeasureTheory.Function.LocallyIntegrable
 public import Mathlib.Topology.UrysohnsLemma
@@ -13,6 +13,7 @@ public import Mathlib.Topology.ContinuousMap.CompactlySupported
 import TauCeti.MeasureTheory.Integral.CompactlySupported
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
+public import Mathlib.MeasureTheory.Measure.FiniteMeasure
 
 /-!
 # Continuity sets and compact sets under vague convergence

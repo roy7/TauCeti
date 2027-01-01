@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.Measure.AddCircle
 import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
 import Mathlib.Algebra.Polynomial.OfFn
 import Mathlib.Algebra.Polynomial.Roots
+import TauCeti.MeasureTheory.Function.Lp.Norm
 
 /-!
 # Separating circle frequencies by powers of an integer

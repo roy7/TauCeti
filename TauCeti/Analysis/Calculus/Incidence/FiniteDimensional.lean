@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Incidence.Basic
-public import TauCeti.Analysis.Fredholm.LevelSet.FiniteDimensional
+import TauCeti.Analysis.Fredholm.LevelSet.FiniteDimensional
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 import Mathlib.MeasureTheory.Measure.OpenPos
 import Mathlib.Tactic.Linarith
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+public import Mathlib.MeasureTheory.Group.Measure
+import Mathlib.Analysis.Calculus.Deriv.Add
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Parametric incidence transversality in finite dimensions

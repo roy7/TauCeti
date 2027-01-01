@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Basic
-public import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.AlgebraicTopology.Singular.Reduced
 public import TauCeti.Topology.PathSpace.Moore.Comparison.FundamentalGroup
 public import Mathlib.Algebra.Ring.TransferInstance
 public import Mathlib.Algebra.MonoidAlgebra.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
 
 /-!
 # Zeroth homology of the Moore loop algebra

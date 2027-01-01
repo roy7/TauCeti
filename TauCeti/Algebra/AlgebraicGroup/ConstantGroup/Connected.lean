@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Basic
-public import TauCeti.RingTheory.Idempotents.Connected.Pi
+import TauCeti.RingTheory.Idempotents.Connected.Pi
 import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+public import Mathlib.RingTheory.TotallySplit
 
 /-!
 # Morphisms from connected affine groups to finite constant groups

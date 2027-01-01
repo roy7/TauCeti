@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.Module.TensorProduct
-public import TauCeti.Algebra.HopfAlgebra.Cancellation
+import TauCeti.Algebra.HopfAlgebra.Cancellation
+public import TauCeti.Algebra.HopfAlgebra.InverseAntipode
 
 /-!
 # Untwisting coproduct tensor products with the regular module

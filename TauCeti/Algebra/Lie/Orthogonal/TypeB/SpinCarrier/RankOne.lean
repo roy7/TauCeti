@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.IntegralMatrix
-public import TauCeti.Algebra.Lie.Sl2.Integration
+import TauCeti.Algebra.Lie.Sl2.Integration
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.RankOne
 import Mathlib.LinearAlgebra.Matrix.Integer
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
 
 /-!
 # Rank-one maps in the type-B spin carrier

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.EscapeProbability
+import TauCeti.Combinatorics.ElectricalNetwork.EscapeProbability
 public import TauCeti.Combinatorics.ElectricalNetwork.Infinite.Basic
 import TauCeti.Probability.MarkovChain.ClosedClass
+public import TauCeti.Combinatorics.ElectricalNetwork.HitBefore
+import TauCeti.Probability.MarkovChain.HitBefore
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Escaping from a finite set of vertices

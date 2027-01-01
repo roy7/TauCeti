@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Finance.SimpleStrategy.Approximation
+import TauCeti.Probability.Finance.SimpleStrategy.Approximation
 import Mathlib.Topology.MetricSpace.Lipschitz
+public import TauCeti.Probability.Finance.SimpleStrategy.Basic
+public import TauCeti.Probability.Process.TimeMeasure
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Bound-preserving predictable grid approximation

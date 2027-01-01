@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Sign
-public import TauCeti.Topology.VectorBundle.Orientation.Cover.Character.Basic
+import TauCeti.Topology.VectorBundle.Orientation.Cover.Character.Basic
+public import TauCeti.Topology.VectorBundle.Orientation.Cover
 
 /-!
 # The orientation twist on the free loop space

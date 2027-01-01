@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Morphism
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Stalk
-public import TauCeti.RingTheory.AdicRing.CompletedAway.Quotient
+import TauCeti.RingTheory.AdicRing.CompletedAway.Quotient
+public import TauCeti.RingTheory.AdicRing.CompletedAway.Map
+public import TauCeti.RingTheory.AdicRing.Quotient
 
 /-!
 # Sections and stalks of morphisms of formal spectra

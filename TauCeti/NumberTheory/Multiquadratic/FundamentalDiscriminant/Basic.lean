@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.FundamentalDiscriminant
+import TauCeti.NumberTheory.FundamentalDiscriminant
 public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
+public import Mathlib.NumberTheory.FundamentalDiscriminant
+import TauCeti.Algebra.Squarefree
 
 /-!
 # Fundamental discriminants

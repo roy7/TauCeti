@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.EvolutionSpace.PositivePart
+import TauCeti.Analysis.Sobolev.EvolutionSpace.PositivePart
 import TauCeti.Analysis.ODE.Gronwall.Integrable
 import TauCeti.Analysis.Sobolev.WeakDeriv.Bilinear.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
-import TauCeti.MeasureTheory.Function.Lp.Order
+public import TauCeti.MeasureTheory.Function.Lp.Order
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+public import Mathlib.MeasureTheory.Function.L2Space
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The weak maximum principle for evolution equations in a Gelfand triple over `L²`

@@ -5,10 +5,13 @@ Authors: Riccardo Brasca, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.LocalCompactness
+import TauCeti.Analysis.Sobolev.W1p.LocalCompactness
 import TauCeti.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 /-!
 # Strong local compactness of Lipschitz functions

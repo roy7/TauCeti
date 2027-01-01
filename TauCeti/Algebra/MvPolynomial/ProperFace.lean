@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Degrees
 public import TauCeti.Algebra.BigOperators.ProperFace
-public import TauCeti.Data.Finsupp.Multiset
+import TauCeti.Data.Finsupp.Multiset
 
 /-!
 # Proper-face polynomials

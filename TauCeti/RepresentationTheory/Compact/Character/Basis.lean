@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.Inversion
-public import TauCeti.RepresentationTheory.Compact.ClassFunctionLp
+import TauCeti.RepresentationTheory.Compact.ClassFunctionLp
 public import TauCeti.RepresentationTheory.Compact.PeterWeyl
+import TauCeti.RepresentationTheory.Compact.Orthonormal
+public import TauCeti.RepresentationTheory.Compact.Character.Basic
+import TauCeti.RepresentationTheory.Continuous.Schur
+import TauCeti.RepresentationTheory.Continuous.Intertwining
+import TauCeti.RepresentationTheory.Irreducible
 
 /-!
 # The irreducible characters are a Hilbert basis of the class functions

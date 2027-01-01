@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.CenterMap
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.CenterMap
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Defect.Basic
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Defect.Class
-public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.ScalarExtension
+import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.ScalarExtension
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Defects and defect classes under scalar extension

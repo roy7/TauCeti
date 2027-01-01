@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.LeftTranslation
-public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
-public import TauCeti.Algebra.HopfAlgebra.Antipode
+import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
+import TauCeti.Algebra.HopfAlgebra.Antipode
 
 /-!
 # The left regular comodule of a Hopf algebra

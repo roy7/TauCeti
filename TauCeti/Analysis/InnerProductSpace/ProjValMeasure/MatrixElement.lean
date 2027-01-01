@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Integral
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Variation
-public import TauCeti.MeasureTheory.VectorMeasure.WithDensity
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Variation
+import TauCeti.MeasureTheory.VectorMeasure.WithDensity
 import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Polarization
+public import Mathlib.MeasureTheory.VectorMeasure.WithDensityVec
+import TauCeti.MeasureTheory.VectorMeasure.Integral
 
 /-!
 # Matrix elements of the integral against a projection-valued measure

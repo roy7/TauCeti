@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.Submodule
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Opposite
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # One-sided ideals of a preadditive category

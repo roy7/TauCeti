@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Basic
-public import TauCeti.RingTheory.Invariant.Profinite.Cocycle
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Basic
+import TauCeti.RingTheory.Invariant.Profinite.Cocycle
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Transitivity
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # Cocycles of the absolute Galois group vanishing on inertia and at a Frobenius

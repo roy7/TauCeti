@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.Binary.Operations
-public import TauCeti.InformationTheory.Coding.Binary.WeightEnumerator
-public import TauCeti.InformationTheory.Coding.Duality
+import TauCeti.InformationTheory.Coding.Binary.Operations
+import TauCeti.InformationTheory.Coding.Binary.WeightEnumerator
+import TauCeti.InformationTheory.Coding.Duality
 public import TauCeti.InformationTheory.Coding.TwoPowTypeII
 
 import Mathlib.RingTheory.RootsOfUnity.Complex
+public import TauCeti.InformationTheory.Coding.Semilinear.Basic
+public import TauCeti.InformationTheory.Coding.DirectSum
+public import TauCeti.InformationTheory.Coding.Binary.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Type II binary codes

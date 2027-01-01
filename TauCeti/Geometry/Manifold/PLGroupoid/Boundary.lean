@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.Boundary.Charts
 public import TauCeti.Geometry.Manifold.Boundary.ProductHalfSpace.Basic
-public import TauCeti.Geometry.Manifold.PLGroupoid.Inverse
+import TauCeti.Geometry.Manifold.PLGroupoid.Inverse
 public import TauCeti.Geometry.Manifold.PLGroupoid.Map
+import TauCeti.Geometry.Manifold.ModelWithCorners.Polyhedron
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary of a PL manifold is a PL manifold

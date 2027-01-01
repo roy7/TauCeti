@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.PeriodicOrientation
+import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.PeriodicOrientation
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Trivialization
+public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.PeriodicSobolev
+public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Antiperiodic
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Complex
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The determinant signs of the orbit-torus operators of a surface map

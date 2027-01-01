@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors, Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Rigidity
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Rigidity
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Trivial
 public import TauCeti.CategoryTheory.Monoidal.Grp.Difference
 

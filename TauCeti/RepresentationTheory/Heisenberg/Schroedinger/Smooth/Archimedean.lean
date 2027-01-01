@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Comparison
+import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Comparison
 import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 import TauCeti.Analysis.Distribution.SchwartzSpace.Cutoff
 import TauCeti.Analysis.Distribution.SchwartzSpace.Prod
 import TauCeti.Analysis.Distribution.SchwartzSpace.Slice.Smooth
 import TauCeti.Analysis.SpecialFunctions.Complex.UnitaryAddChar
+public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Schwartz
+public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Lp
+public import Mathlib.Analysis.Distribution.DerivNotation
 
 /-!
 # Schwartz functions are smooth vectors of the archimedean Schrödinger model

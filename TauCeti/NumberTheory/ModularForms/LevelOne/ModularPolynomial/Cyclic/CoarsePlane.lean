@@ -7,6 +7,10 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Cyclic.QuotientPlane
 public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Cyclic.Forgetful
+import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Cyclic.Coarse.Data
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The finite morphism from the coarse cyclic curve to the modular plane

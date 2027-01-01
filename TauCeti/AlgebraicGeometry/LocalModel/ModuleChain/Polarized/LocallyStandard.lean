@@ -18,6 +18,9 @@ import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Polarized.Comparison
 import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.StandardHom
 import TauCeti.RingTheory.Etale.NthRoot
 import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Polarized chains of modules are étale-locally isomorphic to the standard chain

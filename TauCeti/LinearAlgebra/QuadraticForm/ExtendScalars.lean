@@ -28,6 +28,9 @@ import TauCeti.LinearAlgebra.QuadraticForm.ScalarExtension
 import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 import TauCeti.Logic.Function.Extend
 import TauCeti.RingTheory.MvPolynomial.TrivSqZeroExt
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coordinate scalar extension of quadratic forms

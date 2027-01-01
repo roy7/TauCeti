@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.SchurM
 import Mathlib.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Weight
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Eigenvalues of Schur matrices

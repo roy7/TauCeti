@@ -9,9 +9,10 @@ public import Mathlib.RingTheory.ClassGroup.Basic
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Basic
 public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.OfSquarefree
-public import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
 import TauCeti.NumberTheory.NumberField.Quadratic.Norm
 import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # The coefficient ideal of a binary quadratic form

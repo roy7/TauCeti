@@ -13,6 +13,7 @@ import TauCeti.Analysis.Distribution.TemperateGrowth
 import TauCeti.Analysis.InnerProductSpace.OrthogonalFamily
 import TauCeti.MeasureTheory.Function.Lp.Integral.L2NormSq
 import TauCeti.Probability.Malliavin.Decomposition
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The chaos description of `𝔻^{1,2}` and the Gaussian Poincaré inequality

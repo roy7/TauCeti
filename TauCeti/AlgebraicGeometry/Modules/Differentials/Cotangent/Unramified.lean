@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Ramification
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Ramification
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.OpensBasis
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Pullback
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The cotangent map of a formally unramified morphism is surjective

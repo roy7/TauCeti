@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.Sturm.Infinity
-public import TauCeti.RingTheory.AdjoinRoot.Signature
+import TauCeti.RingTheory.AdjoinRoot.Signature
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.Trace.Defs
+import Mathlib.Algebra.Ring.IsFormallyReal
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # The trace form and the Sturm sequence of `x² (x − 1)`

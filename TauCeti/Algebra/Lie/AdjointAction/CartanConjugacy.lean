@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.AdjointAction.RootExponential
+import TauCeti.Algebra.Lie.AdjointAction.RootExponential
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 import TauCeti.Algebra.Lie.CartanExists
+import TauCeti.RingTheory.MvPolynomial.Dominant
+public import TauCeti.Algebra.Lie.AdjointAction.InnerAutomorphismGroup
+public import Mathlib.Algebra.Lie.Killing
+import Mathlib.Algebra.MvPolynomial.Funext
 
 /-!
 # Conjugacy of Cartan subalgebras

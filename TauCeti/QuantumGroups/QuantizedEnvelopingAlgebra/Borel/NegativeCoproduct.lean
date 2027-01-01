@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.HalfAlgebra.InverseBraiding
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Borel.Coproduct
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Generator
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Borel.Coproduct
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Generator
 
 import TauCeti.Algebra.Group.AddChar.Nat
+public import TauCeti.QuantumGroups.HalfAlgebra.Hopf
+import TauCeti.QuantumGroups.HalfAlgebra.Braiding
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Grading
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Hopf
 
 /-!
 # The negative Borel coproduct from the braided coproduct of `f`

@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Algebra.DirectSum.Module
 public import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Leray–Hirsch map

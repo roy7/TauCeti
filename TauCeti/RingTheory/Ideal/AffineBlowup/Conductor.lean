@@ -8,6 +8,10 @@ module
 public import TauCeti.RingTheory.Ideal.AffineBlowup.Basic
 public import TauCeti.RingTheory.Conductor
 import TauCeti.RingTheory.Ideal.Colon
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The conductor of an affine blowup chart

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.ForkTopPower
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.ForkTopPower
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Corner
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.ForkCorner
 
 /-!
 # The top surviving degree of the type-`D` preprojective algebra

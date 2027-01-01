@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.PolyhedralCochain.Subdivision.Boundary
+import TauCeti.Geometry.Convex.PolyhedralCochain.Subdivision.Boundary
 import TauCeti.Geometry.Convex.PolyhedralCochain.Ridge
+public import TauCeti.Geometry.Convex.PolyhedralCochain.Boundary
 
 /-!
 # The coboundary of polyhedral cochains

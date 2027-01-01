@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Nat.Log
-public import TauCeti.Combinatorics.ComparisonTree.Selection
+import TauCeti.Combinatorics.ComparisonTree.Selection
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import TauCeti.Data.Fin.Tuple.Sort
+public import TauCeti.Combinatorics.ComparisonTree.Complexity
 
 /-!
 # Finding the second smallest item

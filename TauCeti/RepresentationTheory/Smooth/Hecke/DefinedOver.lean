@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.BaseChange.FiniteExtension
+import TauCeti.RepresentationTheory.BaseChange.FiniteExtension
 public import TauCeti.RepresentationTheory.OfMulAction.Hecke.BaseChange
-public import TauCeti.RepresentationTheory.Smooth.Hecke.Corner
+import TauCeti.RepresentationTheory.Smooth.Hecke.Corner
 public import TauCeti.RepresentationTheory.Subrepresentation.GeneratedByInvariants
 import TauCeti.RepresentationTheory.Smooth.Averaging.BaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Basis
 import TauCeti.RepresentationTheory.Subrepresentation.Core
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import TauCeti.RepresentationTheory.BaseChange.DefinedOver
+public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
+public import TauCeti.RepresentationTheory.Smooth.Basic
 
 /-!
 # Rationality of smooth representations and of their Hecke modules

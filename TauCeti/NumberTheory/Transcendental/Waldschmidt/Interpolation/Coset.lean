@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Dual.Defs
-public import TauCeti.Algebra.MvPolynomial.AffineMap
+import TauCeti.Algebra.MvPolynomial.AffineMap
 public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.DifferentialIdeal
-public import TauCeti.RingTheory.MvPolynomial.Ideal.Wustholz
+import TauCeti.RingTheory.MvPolynomial.Ideal.Wustholz
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.RingTheory.Derivation.DualFamily
 import TauCeti.RingTheory.MvPolynomial.LinearSubst
+public import TauCeti.RingTheory.MvPolynomial.Ideal.HilbertFunction
+import TauCeti.RingTheory.Derivation.Ideal
+import Mathlib.Algebra.MvPolynomial.CommRing
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.Complex.Trigonometric
 
 /-!
 # Cosets of algebraic subgroups of the additive group times the torus

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Lp.PiLp
-public import TauCeti.Analysis.Normed.Operator.LinearIsometry
+import TauCeti.Analysis.Normed.Operator.LinearIsometry
 public import TauCeti.Data.Bool.Sign
 
 /-!

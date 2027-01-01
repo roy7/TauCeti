@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Basic
 public import TauCeti.Geometry.Manifold.Morse.Stable.Pair.Prod
-public import TauCeti.LinearAlgebra.DirectSum.Finsupp
+import TauCeti.LinearAlgebra.DirectSum.Finsupp
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The mod-two Morse complex of a product manifold

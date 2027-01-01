@@ -20,6 +20,12 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Natural
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.KernelCard
 -- Proof-only: an isogeny factors through `F^n` exactly when `p ^ n` divides its inseparable degree.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Factorisation
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Kernel
+import TauCeti.FieldTheory.IntermediateField.ScalarTower
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Analysis.Normed.Ring.Lemmas
 
 /-!
 # Supersingularity and the Verschiebung

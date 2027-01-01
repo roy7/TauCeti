@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Generation.HilleYosida.Approximation
+import TauCeti.Analysis.Semigroups.Generation.HilleYosida.Approximation
+import TauCeti.Analysis.Semigroups.Generation.Yosida.Basic
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.Yosida
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Compact-time convergence of the Hille--Yosida approximations

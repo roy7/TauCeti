@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.PrimeCounting.FrobeniusPrimeCount
-public import TauCeti.NumberTheory.Chebotarev.Primes.Congruent
+import TauCeti.NumberTheory.Chebotarev.PrimeCounting.FrobeniusPrimeCount
+import TauCeti.NumberTheory.Chebotarev.Primes.Congruent
 import TauCeti.NumberTheory.Chebotarev.Density.PrimesCongruent
 import TauCeti.NumberTheory.Cyclotomic.Aut
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.NaturalDensity
+public import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
+public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
 
 /-!
 # Prime counting and natural density in arithmetic progressions

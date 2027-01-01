@@ -5,10 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Reduced
-public import TauCeti.Geometry.Lie.Subgroup.Weyl.StabilizerType
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Face
+import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Reduced
+import TauCeti.Geometry.Lie.Subgroup.Weyl.StabilizerType
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Face
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import TauCeti.Geometry.Lie.Subgroup.Weyl.Chamber
+import TauCeti.Geometry.Lie.Subgroup.Torus.OrbitType
+public import TauCeti.RepresentationTheory.OrbitSpace
+public import TauCeti.Algebra.Lie.InvariantForm.RootPlane.RootPairing
+public import TauCeti.Geometry.Convex.Cone.ClosedChamber
+public import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Center
+public import TauCeti.Geometry.Lie.Subgroup.Torus
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+import TauCeti.Algebra.Group.Pointwise.Set.Finite
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.ParabolicQuotient
+public import TauCeti.RepresentationTheory.InvariantForm
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The dominant chamber of a compact Lie group

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.ZMod
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.QuadraticExtension
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.QuadraticExtension
+public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
 
 /-!
 # An elliptic curve whose point group over `𝔽₄` is a `2`-group

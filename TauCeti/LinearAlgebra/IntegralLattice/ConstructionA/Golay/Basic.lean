@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors, Wentao Li
 module
 
 public import TauCeti.InformationTheory.Coding.Binary.Golay.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Even
+import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Even
+public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Construction A lattice of the extended binary Golay code

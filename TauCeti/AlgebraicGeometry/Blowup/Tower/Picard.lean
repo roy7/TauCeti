@@ -7,16 +7,21 @@ module
 
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.LinearAlgebra.FreeModule.Basic
-public import TauCeti.AlgebraicGeometry.Blowup.Tower.Projective
-public import TauCeti.AlgebraicGeometry.Blowup.Tower.RegularPoint
+import TauCeti.AlgebraicGeometry.Blowup.Tower.Projective
+import TauCeti.AlgebraicGeometry.Blowup.Tower.RegularPoint
 public import TauCeti.AlgebraicGeometry.Blowup.Tower.Smooth
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Blowup
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Blowup
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Basic
 import TauCeti.AlgebraicGeometry.Blowup.Canonical
 import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal.Regular
 import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
 import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 import TauCeti.LinearAlgebra.Dimension.Prod
+public import TauCeti.AlgebraicGeometry.Blowup.EffectiveCartier
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Picard groups and intersection forms of regular point blowup towers

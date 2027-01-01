@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Order.PFilter.Prod
-public import TauCeti.SetTheory.Forcing.CodedPreorder.Axioms
-public import TauCeti.SetTheory.Forcing.CodedPreorder.Definable
+import TauCeti.SetTheory.Forcing.CodedPreorder.Axioms
+import TauCeti.SetTheory.Forcing.CodedPreorder.Definable
 public import TauCeti.SetTheory.Forcing.CodedPreorder.Generic
 public import TauCeti.SetTheory.Forcing.CodedPreorder.Name
-public import TauCeti.SetTheory.Forcing.CodedPreorder.Truth
+import TauCeti.SetTheory.Forcing.CodedPreorder.Truth
 public import TauCeti.SetTheory.Forcing.PName.Extension
+import TauCeti.SetTheory.Forcing.CodedPreorder.Atomic
+import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.Definability.Basic
+import TauCeti.SetTheory.ZFC.Basic
+import TauCeti.Order.Cofinal
 
 /-!
 # Products of preorders coded in a ground model

@@ -7,8 +7,12 @@ module
 
 public import TauCeti.Analysis.PDE.CompressibleEuler.Acoustical.Function.Basic
 public import TauCeti.Analysis.PDE.CompressibleEuler.Acoustical.WaveNormal
-public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.SoundCone
+import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.SoundCone
 import TauCeti.Algebra.GroupWithZero.Action.Basic
+public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Acoustical
+public import TauCeti.Analysis.InnerProductSpace.Nondegenerate
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Future null covectors of a sound cone

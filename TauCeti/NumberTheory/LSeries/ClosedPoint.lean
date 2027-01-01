@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LSeries.MonicPolynomial
-public import TauCeti.RingTheory.PowerSeries.Log.Basic
+import TauCeti.RingTheory.PowerSeries.Log.Basic
+public import Mathlib.RingTheory.PowerSeries.Log
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Closed point weights and formal logarithms of polynomial L-series

@@ -12,6 +12,7 @@ import TauCeti.Analysis.InnerProductSpace.Gram.Factor
 import TauCeti.Analysis.InnerProductSpace.PartialIsometry
 import TauCeti.Analysis.VonNeumannAlgebra.Bicommutant
 import TauCeti.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+import TauCeti.Algebra.Star.PartialIsometry
 
 /-!
 # Strong operator convergence of monotone and antitone nets of projections

@@ -8,7 +8,10 @@ module
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.SingleObj.Basic
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.Tensor
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Actions
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.SingleObj
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.SingleObj
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Tensor products of bimodules over one-object categories

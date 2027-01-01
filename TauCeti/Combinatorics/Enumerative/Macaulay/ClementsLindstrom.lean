@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Finsupp.StronglyStable
+import TauCeti.Data.Finsupp.StronglyStable
 import Mathlib.Combinatorics.Colex
+public import TauCeti.Data.Finsupp.LexSegment
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The Clements–Lindström theorem

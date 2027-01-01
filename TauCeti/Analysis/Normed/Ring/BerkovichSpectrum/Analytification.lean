@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum
-public import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.BaseChange
+import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.BaseChange
 public import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.GaussNorm
-public import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.Ker
+import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.Ker
 public import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.Localization
 public import Mathlib.RingTheory.FiniteType
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 import TauCeti.Analysis.Normed.Unbundled.RingSeminorm
+public import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.ResidueField
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Berkovich analytification of an affine scheme over a seminormed ring

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
 import TauCeti.Analysis.Complex.Taylor.InfiniteProd
+public import Mathlib.NumberTheory.ModularForms.QExpansion
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # `q`-expansions of infinite products of monomial factors

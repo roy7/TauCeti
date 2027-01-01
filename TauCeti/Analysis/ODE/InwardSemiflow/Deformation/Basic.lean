@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.InwardSemiflow.Basic
+import TauCeti.Analysis.ODE.InwardSemiflow.Basic
+public import TauCeti.Analysis.ODE.ForwardSemiflow.Basic
+public import TauCeti.Analysis.Convex.Cone.StrictInward
 
 /-!
 # Interior entry and persistence of quadratic inward semiflow deformations

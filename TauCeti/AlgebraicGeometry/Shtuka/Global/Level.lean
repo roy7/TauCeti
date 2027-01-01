@@ -11,6 +11,8 @@ public import TauCeti.CategoryTheory.Aut.Torsor
 public import TauCeti.CategoryTheory.Comma.Over.Pullback
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Semilocal
+import TauCeti.AlgebraicGeometry.VectorBundle.DenseOpen
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 
 /-!
 # Level structures on global shtukas

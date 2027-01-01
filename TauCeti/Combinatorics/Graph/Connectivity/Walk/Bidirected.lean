@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Maps
+import TauCeti.Combinatorics.Graph.Connectivity.Walk.Maps
 public import TauCeti.Combinatorics.Network.Walk
 public import Mathlib.Data.Fintype.EquivFin
+public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Basic
+public import Mathlib.Combinatorics.Graph.Delete
+public import Mathlib.Combinatorics.Quiver.Cast
 
 /-!
 # Multigraph walks as directed walks of the bidirected arrow family

@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Perturbation
 import TauCeti.RingTheory.Huber.LocalizationTopology.Valuation
 import TauCeti.RingTheory.Localization.IntegerMultiple
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Surjective
+import TauCeti.RingTheory.Huber.OpenIdeal
 
 /-!
 # Rational subsets under a localization homeomorphism

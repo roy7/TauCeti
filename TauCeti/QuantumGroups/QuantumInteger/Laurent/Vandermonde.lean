@@ -8,6 +8,9 @@ module
 public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Binomial
 public import Mathlib.Algebra.BigOperators.NatAntidiagonal
 import TauCeti.Algebra.BigOperators.NatAntidiagonal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Signed Laurent quantum Vandermonde convolution

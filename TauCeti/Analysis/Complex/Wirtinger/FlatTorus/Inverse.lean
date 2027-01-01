@@ -14,6 +14,8 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.InnerProductSpace.Gram.Factor
+import TauCeti.Analysis.Normed.Operator.Extend
 
 /-!
 # The inverse of the Cauchy–Riemann operator on a nontrivial flat line over a torus

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.DehnFilling.FirstHomology
 public import TauCeti.LowDimTopology.Heegaard.StraightDiagram
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
 
 /-!
 # Genus-one diagrams drawn on the Heegaard torus of a filling of the unknot

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.GaloisCharacter
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.AutomorphicOfTame
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.InfinityType
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.InfinityType
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The `p`-adic avatar of the inverse of a norm-one tame character

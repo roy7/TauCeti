@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction.TopPower
+import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction.TopPower
 public import TauCeti.Geometry.Manifold.Complex.HessianEquation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The complex Monge–Ampère equation as a complex Hessian equation

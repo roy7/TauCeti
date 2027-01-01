@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Matrix.Basic
-public import TauCeti.RingTheory.Derivation.TwistedLeibniz
+import TauCeti.RingTheory.Derivation.TwistedLeibniz
 public import TauCeti.RingTheory.GradedAlgebra.FreeGradedCommutative
 import Mathlib.Tactic.FinCases
 import TauCeti.LinearAlgebra.Matrix.Triangular

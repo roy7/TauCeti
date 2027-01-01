@@ -8,8 +8,8 @@ module
 public import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
 public import TauCeti.Analysis.PDE.Vortex.Divisor.Velocity.Basic
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.RealChart
-public import TauCeti.Analysis.PDE.Vortex.Index
-public import TauCeti.Analysis.PDE.Vortex.Sobolev.Adjoint.Inverse
+import TauCeti.Analysis.PDE.Vortex.Index
+import TauCeti.Analysis.PDE.Vortex.Sobolev.Adjoint.Inverse
 public import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 import TauCeti.Analysis.PDE.Vortex.Divisor.RealCoordinates
@@ -17,6 +17,11 @@ import TauCeti.Analysis.Calculus.ContDiff.ContinuousLinearMap
 import TauCeti.MeasureTheory.Function.Lp.CastMeasure
 import TauCeti.MeasureTheory.Function.Lp.Operator.LpMultiplication
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Analysis.PDE.Vortex.Gauge.Cohomology
+public import TauCeti.Analysis.PDE.Vortex.Sobolev.Adjoint.Basic
+public import TauCeti.Analysis.PDE.Vortex.WeakKernel
+public import Mathlib.Analysis.Normed.Module.ContinuousInverse
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The kernel frame of the plane vortices over the divisor space

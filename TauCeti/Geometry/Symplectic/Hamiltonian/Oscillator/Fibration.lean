@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.GlobalActionAngle
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Regular
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Oscillator.Chart
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.GlobalActionAngle
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Regular
+import TauCeti.Geometry.Symplectic.Hamiltonian.Oscillator.Chart
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Oscillator.PeriodLattice
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lattice
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Topology.LocalAtTarget
 
 /-!
 # Global action–angle coordinates of uncoupled harmonic oscillators

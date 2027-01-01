@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Exact
-public import TauCeti.Algebra.Coalgebra.Comodule.Descent
+import TauCeti.Algebra.Coalgebra.Comodule.Descent
 public import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Basic
 import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Kernel
 import TauCeti.LinearAlgebra.TensorProduct.Intersection
+public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
 
 /-!
 # Invariants of the kernel of a short exact sequence

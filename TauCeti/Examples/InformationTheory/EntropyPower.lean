@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Calculus.ACL.Basic
 public import TauCeti.InformationTheory.DifferentialEntropy.EntropyPower
 import TauCeti.Probability.Distributions.Gaussian.Sum.Multivariate
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Worked examples: the entropy power inequality

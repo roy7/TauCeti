@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Shimura.AnalyticPoints.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Right translation on the analytic points of a Shimura variety

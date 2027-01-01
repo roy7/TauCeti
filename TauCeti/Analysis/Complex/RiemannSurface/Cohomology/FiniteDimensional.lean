@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Cech
 import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.CechDolbeault.Isomorphism
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Holomorphic
 import TauCeti.Topology.Sheaves.Cech.Cocycle.Class
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite dimensionality of `H¹(X, 𝒪(V))` on a compact Riemann surface

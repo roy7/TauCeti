@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.Limit
+import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.Limit
 public import TauCeti.Analysis.PDE.CompressibleEuler.CausalPast
 public import Mathlib.Topology.Semicontinuity.Hemicontinuity
 import Mathlib.Analysis.Normed.Module.HahnBanach
+import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.Integral
+import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.Basic
 
 /-!
 # Causal pasts of a sound-cone field: transitivity and compactness

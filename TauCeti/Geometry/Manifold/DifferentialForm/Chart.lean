@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
-public import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
-public import TauCeti.Analysis.Calculus.DifferentialForm.Pullback.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Analysis.Calculus.DifferentialForm.Pullback.Basic
 public import Mathlib.Geometry.Manifold.MFDeriv.UniqueDifferential
 public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import Mathlib.Analysis.Calculus.FDeriv.ContinuousAlternatingMap
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 
 /-!
 # Change of chart for rough differential forms

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Compression
-public import TauCeti.Topology.CWComplex.Classical.Compression
-public import TauCeti.Topology.Homotopy.Extension.Cube
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Compression
+import TauCeti.Topology.CWComplex.Classical.Compression
+import TauCeti.Topology.Homotopy.Extension.Cube
 import TauCeti.AlgebraicTopology.Homotopy.Relative.Exact
 import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.Basic
+public import TauCeti.Topology.Homotopy.Cube.Radius
+public import Mathlib.Topology.CWComplex.Classical.Basic
+import TauCeti.Topology.Homotopy.Extension.Ball
+import TauCeti.Topology.Category.TopPair
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Maps of disk pairs and relative homotopy groups

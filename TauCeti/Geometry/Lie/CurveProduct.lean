@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.GroupLieAlgebra
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.Algebra.Monoid
 import TauCeti.LinearAlgebra.Basis.Span.Extend
 import TauCeti.Topology.Algebra.Group.Connected
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Ordered products of curves in a Lie group

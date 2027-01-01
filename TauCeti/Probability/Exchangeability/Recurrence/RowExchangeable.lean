@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.DiaconisFreedman
-public import TauCeti.Probability.Recurrent.SuccessorArray
+import TauCeti.Probability.Exchangeability.DiaconisFreedman
+import TauCeti.Probability.Recurrent.SuccessorArray
 -- Non-public: finite-dimensional determinacy of a law is used only inside the proofs below.
 import Mathlib.Probability.Process.FiniteDimensionalLaws
 -- Non-public: the convergence of masses of eventually coinciding events is used only in a proof.
 import Mathlib.MeasureTheory.Integral.Indicator
 -- Non-public: recurrence from returns to the initial state is used only in a proof.
 import TauCeti.Probability.Exchangeability.Recurrence.Excursion
+public import TauCeti.Probability.Recurrent.Basic
+public import TauCeti.Probability.Exchangeability.RowExchangeable
+public import TauCeti.Probability.Exchangeability.MarkovExchangeable
+public import TauCeti.Probability.Process.MixedMarkovChain
+public import TauCeti.Combinatorics.Enumerative.LastExit
+public import TauCeti.Probability.Process.SuccessorArray
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The visited successor array of a recurrent Markov exchangeable process is row exchangeable

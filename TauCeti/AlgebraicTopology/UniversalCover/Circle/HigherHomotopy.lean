@@ -8,11 +8,13 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import Mathlib.Topology.Covering.AddCircle
 public import Mathlib.Topology.Instances.ZMultiples
-public import TauCeti.Geometry.Sphere.Circle
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Covering
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
-public import TauCeti.Topology.Homotopy.HomotopyGroup.TopologicalVectorSpace
+import TauCeti.Geometry.Sphere.Circle
+import TauCeti.Topology.Homotopy.HomotopyGroup.Covering
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+import TauCeti.Topology.Homotopy.HomotopyGroup.TopologicalVectorSpace
 import TauCeti.Analysis.Complex.Circle.Basic
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Higher homotopy groups of the circle

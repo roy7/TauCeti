@@ -8,13 +8,16 @@ module
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
 public import Mathlib.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup
 public import TauCeti.GroupTheory.Subgroup.IsSubnormal
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ZMod.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ZMod.Basic
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.GroupTheory.SpecificGroups.Alternating.Simple
 import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.Alternating
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Solvable
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ZMod.CongruenceKernel
 import TauCeti.LinearAlgebra.Projectivization.PSL.Simple
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Composition factors of `SL₂(ℤ/Nℤ)` and non-isomorphism with alternating groups

@@ -5,7 +5,7 @@ Authors: Chris Birkbeck, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.Derivation
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.Derivation
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Basic
 
 /-!

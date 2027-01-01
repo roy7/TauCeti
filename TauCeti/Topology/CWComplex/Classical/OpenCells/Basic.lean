@@ -9,7 +9,7 @@ public import Mathlib.Topology.CWComplex.Classical.Basic
 public import Mathlib.Topology.OpenPartialHomeomorph.Basic
 public import Mathlib.Topology.PartialHomeomorph.Basic
 public import TauCeti.Analysis.Normed.Module.Ball.Retraction
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
 
 /-!
 # The open cells lying between two consecutive skeleta

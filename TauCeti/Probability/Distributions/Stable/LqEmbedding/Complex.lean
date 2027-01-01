@@ -7,13 +7,16 @@ module
 
 public import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 public import Mathlib.MeasureTheory.Measure.SeparableMeasure
-public import TauCeti.Probability.Distributions.Stable.RandomMeasure.Complex
+import TauCeti.Probability.Distributions.Stable.RandomMeasure.Complex
 import Mathlib.Analysis.Normed.Operator.Extend
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.DenseSpan
 import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel.Transport
 import TauCeti.Probability.Distributions.Gaussian.HilbertEmbedding
 import TauCeti.Probability.HasLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Complex Lebesgue spaces embedded isometrically into lower exponents

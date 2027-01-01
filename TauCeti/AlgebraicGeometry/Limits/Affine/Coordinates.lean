@@ -5,8 +5,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Pullback.AffineCoordinates
-public import TauCeti.AlgebraicGeometry.Limits.Affine.Basic
+import TauCeti.AlgebraicGeometry.Pullback.AffineCoordinates
+import TauCeti.AlgebraicGeometry.Limits.Affine.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
+public import Mathlib.AlgebraicGeometry.Morphisms.Affine
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Tensor coordinates on affine-transition inverse limits

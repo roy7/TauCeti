@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.MeasureTheory.Varifold.Euclidean
 public import TauCeti.MeasureTheory.OptimalTransport.GraphPlan.Basic
+import TauCeti.MeasureTheory.Measure.Subtype
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Euclidean varifolds from measurable plane fields

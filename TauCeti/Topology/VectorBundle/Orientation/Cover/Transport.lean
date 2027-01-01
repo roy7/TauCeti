@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Topology.VectorBundle.FiberCast
 public import TauCeti.Topology.VectorBundle.Orientation.Cover
-public import TauCeti.Topology.VectorBundle.Orientation.Cover.Fiberwise
-public import TauCeti.Topology.Homotopy.Monodromy.Basic
-public import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+import TauCeti.Topology.VectorBundle.Orientation.Cover.Fiberwise
+import TauCeti.Topology.Homotopy.Monodromy.Basic
+import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+public import Mathlib.Topology.Homotopy.Lifting
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Transport of orientations along paths

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Tutte
+import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Tutte
 public import TauCeti.Combinatorics.Matroid.Graphic
 public import TauCeti.Combinatorics.SimpleGraph.Coloring.ChromaticPolynomial.Basic
 import TauCeti.Combinatorics.Matroid.Rank.ENat
+public import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Basic
+public import TauCeti.Combinatorics.Matroid.TuttePolynomial
 
 /-!
 # The chromatic polynomial as a Tutte evaluation

@@ -8,8 +8,8 @@ module
 public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Fredholm
 public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Adjoint
 public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Orientation
-public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Section
-public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Section
+import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
 import TauCeti.Geometry.Manifold.DeRham.Wedge
 
 /-!

@@ -5,9 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Bounds
+import TauCeti.Geometry.Manifold.Riemannian.Curvature.Bounds
 public import TauCeti.Geometry.RicciFlow.Noncollapsing.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Curvature.PointPicking
+public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator
+public import TauCeti.Geometry.Manifold.Riemannian.Distance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Curvature selection for backward parabolic rescaling

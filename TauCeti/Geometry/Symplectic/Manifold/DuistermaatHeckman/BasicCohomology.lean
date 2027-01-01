@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.GroupAction.BasicCohomology
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Level.Flow
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Level.Flow
 import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Coadjoint
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
 import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.BasicForm
 import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.GaussManin
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Gauss–Manin transport and the variation of reduced classes for locally free reduction

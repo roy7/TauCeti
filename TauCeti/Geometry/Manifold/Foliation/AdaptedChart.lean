@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Foliation.Chart
+import TauCeti.Geometry.Manifold.Foliation.Chart
 public import TauCeti.Geometry.Manifold.Foliation.Transversal
 import Mathlib.Analysis.Normed.Operator.Banach
 import TauCeti.Analysis.Calculus.ContDiff.Shear
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Shear
 
 /-!
 # Foliation charts adapted to a transversal

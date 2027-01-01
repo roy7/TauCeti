@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.Coding.Binary.TypeII
-public import TauCeti.InformationTheory.Coding.Discriminant
+import TauCeti.InformationTheory.Coding.Discriminant
 public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.Even
+import TauCeti.LinearAlgebra.IntegralLattice.Even
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.CoordinatePower
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.ZMod.Standard
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Evenness of Construction A lattices

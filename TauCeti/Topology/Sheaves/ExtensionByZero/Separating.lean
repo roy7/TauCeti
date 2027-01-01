@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Topology.Spectral.Prespectral
 public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
-public import TauCeti.Algebra.Homology.DerivedCategory.Separating
+import TauCeti.Algebra.Homology.DerivedCategory.Separating
 public import TauCeti.Topology.Sheaves.ExtensionByZero
 import TauCeti.Algebra.Category.ModuleCat.Generator
 import TauCeti.CategoryTheory.ObjectProperty.Orthogonal
+public import Mathlib.Algebra.Homology.DerivedCategory.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Detecting zero complexes on a basis of opens

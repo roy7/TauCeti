@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Basic
-public import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
+import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
+public import Mathlib.RingTheory.Nilpotent.Lemmas
 
 /-!
 # Reduction of commutative Hopf algebras

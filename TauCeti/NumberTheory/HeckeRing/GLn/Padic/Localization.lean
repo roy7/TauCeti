@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.HeckeRing.GLn.Padic.Commutativity
 
 import TauCeti.NumberTheory.Padics.Matrix
 import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.NumberTheory.HeckeRing.Normalizer
 
 /-!
 # The rational local Hecke ring of `GL_n` as a central localization

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.HomologyIsoOfScMap
+import TauCeti.Algebra.Homology.HomologicalComplex.HomologyIsoOfScMap
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Homology
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Convergence
-public import TauCeti.AlgebraicTopology.Singular.Fibration.FiberComponents.Cells
+import TauCeti.AlgebraicTopology.Singular.Fibration.FiberComponents.Cells
+public import TauCeti.AlgebraicTopology.Singular.Fibration.FiberComponents
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The row `q = 0` of the second page of the Serre spectral sequence

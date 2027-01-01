@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.Deformation.Twist
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.RingTheory.Henselian.PrincipalUnits
 import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Splitting off the determinant of an Artinian lift

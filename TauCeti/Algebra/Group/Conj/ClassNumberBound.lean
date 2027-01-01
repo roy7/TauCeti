@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Group.Conj.CentralizerOrders
 import TauCeti.GroupTheory.ClassEquation
 import TauCeti.NumberTheory.EgyptianFraction.LargestDenominator
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Data.Nat.Totient
+public import Mathlib.Algebra.Ring.Rat
 
 /-!
 # The order of a finite group is bounded by its number of conjugacy classes

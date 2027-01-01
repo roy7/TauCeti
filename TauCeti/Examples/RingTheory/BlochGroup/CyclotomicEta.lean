@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.BlochGroup.ModifiedBloch.CyclotomicEta
-public import TauCeti.RingTheory.BlochGroup.ModifiedBloch.SmallField
+import TauCeti.RingTheory.BlochGroup.ModifiedBloch.SmallField
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Eta elements of orders three and five

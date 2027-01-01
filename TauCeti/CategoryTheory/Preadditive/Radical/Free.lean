@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Linear.Free
+import TauCeti.CategoryTheory.Linear.Free
 public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
-public import TauCeti.CategoryTheory.Preadditive.VonNeumannRegular
+import TauCeti.CategoryTheory.Preadditive.VonNeumannRegular
+public import TauCeti.CategoryTheory.VonNeumannRegular
+public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 
 /-!
 # The radical of the linearization of a preorder

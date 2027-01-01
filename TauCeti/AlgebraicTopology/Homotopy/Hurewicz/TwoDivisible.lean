@@ -5,10 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Comparison
-public import TauCeti.AlgebraicTopology.Singular.Coefficients.TwoDivisible
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Comparison
+import TauCeti.AlgebraicTopology.Singular.Coefficients.TwoDivisible
 public import Mathlib.Algebra.Module.ULift
 import TauCeti.AlgebraicTopology.Singular.Coefficients.PrimeField
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import TauCeti.Algebra.Module.LocalizedModule.TwoDivisible
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Mod-two vanishing and the first possible homotopy group

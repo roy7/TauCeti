@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.ObjectProperty.EpiMono
 public import TauCeti.CategoryTheory.Exact.ExtensionClosed
 public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Basic
-public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 
 /-!
 # The finite flag of a chain of subobjects

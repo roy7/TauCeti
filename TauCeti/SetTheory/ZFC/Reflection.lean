@@ -8,10 +8,11 @@ module
 public import Mathlib.SetTheory.Cardinal.Regular
 public import Mathlib.SetTheory.ZFC.VonNeumann
 public import TauCeti.ModelTheory.SetTheory.Class
-public import TauCeti.ModelTheory.Substructures.Reflection
+import TauCeti.ModelTheory.Substructures.Reflection
 import Mathlib.Order.Interval.Set.InitialSeg
 import TauCeti.ModelTheory.ElementaryMaps
 import TauCeti.SetTheory.ZFC.VonNeumann
+public import Mathlib.SetTheory.Cardinal.Cofinality.Club
 
 /-!
 # The reflection theorem for cumulative hierarchies of sets

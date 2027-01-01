@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Perfection
-public import TauCeti.FieldTheory.Perfect
+import TauCeti.FieldTheory.Perfect
 
 /-!
 # Mathlib's tilt of a valued field is a perfect fraction field

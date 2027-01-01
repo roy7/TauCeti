@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.LinearAlgebra.Basis.Defs
 public import Mathlib.RingTheory.AdicCompletion.Functoriality
-public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Endomorphism
+import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Endomorphism
 public import TauCeti.RingTheory.DividedPowers.FactorialDvdPowIdeal
 
 import Mathlib.Algebra.Polynomial.Derivative
@@ -17,6 +17,9 @@ import Mathlib.Tactic.LinearCombination
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.AdicCompletion.Bijective
 import TauCeti.RingTheory.DividedPowers.RegularFactorial
+public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Module.Basic
+import Mathlib.RingTheory.WittVector.IsPoly
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Koszul exactness on the divided power line

@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Closure.Finiteness
-public import TauCeti.NumberTheory.LawrenceVenkatesh.PeriodDimension
+import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Closure.Finiteness
+import TauCeti.NumberTheory.LawrenceVenkatesh.PeriodDimension
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Mod
+public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Finiteness on a residue disc with field twists

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.MeasureTheory.Measure.Restrict
 public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
 public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator

@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Lp.LeftTranslation
-public import TauCeti.GroupTheory.Amenable.Average
-public import TauCeti.GroupTheory.Amenable.Reiter
-public import TauCeti.GroupTheory.Amenable.Sequence
+import TauCeti.GroupTheory.Amenable.Average
+import TauCeti.GroupTheory.Amenable.Reiter
+import TauCeti.GroupTheory.Amenable.Sequence
 import Mathlib.Analysis.LocallyConvex.Separation
 import TauCeti.Analysis.Normed.Lp.PiLp.Dual
 import TauCeti.Geometry.Convex.ConvexSpace.Topology
 import TauCeti.Topology.Algebra.Group.UCB.Discrete
+public import TauCeti.GroupTheory.Amenable.Foelner
+public import TauCeti.GroupTheory.Amenable.Basic
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # Amenable discrete groups have Følner sets

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.Decomposition
+import TauCeti.Dynamics.Ergodic.Action.Decomposition
 import TauCeti.MeasureTheory.Group.ErgodicExtreme
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Coding
 import TauCeti.Probability.Kernel.ConditionalExpectation
+public import TauCeti.Dynamics.Ergodic.Action.ComponentKernel
 
 /-!
 # A common domain for the ergodic component map

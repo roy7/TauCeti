@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Martingale.Basic
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Collapse
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.Collapse
 public import TauCeti.MeasureTheory.Function.Lorentz
 public import TauCeti.Probability.Process.Filtration.HalfLineAtom
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic

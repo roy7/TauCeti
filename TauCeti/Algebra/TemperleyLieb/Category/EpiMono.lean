@@ -10,6 +10,8 @@ public import TauCeti.Combinatorics.PlanarMatching.Through
 import TauCeti.Algebra.TemperleyLieb.Category.Dagger
 import TauCeti.Algebra.TemperleyLieb.Category.Factorization
 import TauCeti.Combinatorics.PlanarMatching.Strand
+import TauCeti.Combinatorics.PlanarMatching.Factorization
+import TauCeti.Combinatorics.PlanarMatching.Cut
 
 /-!
 # Monomorphisms and epimorphisms among Temperley–Lieb diagrams

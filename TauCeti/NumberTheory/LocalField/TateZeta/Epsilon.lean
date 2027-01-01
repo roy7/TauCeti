@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.TateZeta.Uniqueness
+import TauCeti.NumberTheory.LocalField.TateZeta.Uniqueness
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.NumberTheory.LocalField.TateZeta.Fourier
+public import TauCeti.NumberTheory.LocalField.TateZeta.Normalized
+import TauCeti.NumberTheory.LocalField.TateZeta.Nonarchimedean
+public import TauCeti.NumberTheory.LocalField.AddChar.SelfDualMeasure
+public import TauCeti.Topology.Algebra.AddChar
+import Mathlib.Analysis.Calculus.Deriv.Mul
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The local epsilon factor at a nonarchimedean place

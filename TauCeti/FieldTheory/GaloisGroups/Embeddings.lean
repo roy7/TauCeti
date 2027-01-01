@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.Algebra.Group.Subgroup.Map
 public import TauCeti.Algebra.GroupAction.AlgHom
 public import TauCeti.FieldTheory.GaloisGroups.NormalClosure
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.Embeddings
+import TauCeti.FieldTheory.IntermediateField.Adjoin.Embeddings
+import TauCeti.FieldTheory.GaloisGroups.Stabilizer
+import TauCeti.FieldTheory.GaloisGroups.Orbits
+import TauCeti.FieldTheory.Normal.Closure
+import TauCeti.FieldTheory.Galois.FixedField
 
 /-!
 # Embeddings of a simple field indexed by root-stabilizer cosets

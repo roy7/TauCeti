@@ -5,14 +5,18 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.GenericCorestriction
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.GenericCorestriction
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Nakayama.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Theorem
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.TrivialCorestrictionTrans
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.TrivialRestrictionTrans
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Corestriction
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Functoriality
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Restriction.AllDegrees
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.TrivialCorestrictionTrans
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.TrivialRestrictionTrans
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Corestriction
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Functoriality
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Restriction.AllDegrees
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Restriction
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Corestriction.Naturality
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Restriction and corestriction of the Tate isomorphism of a class formation

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.QExpansion.PrincipalPart
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
-public import TauCeti.LinearAlgebra.LinearMap.Fiber
+import TauCeti.LinearAlgebra.LinearMap.Fiber
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Inclusive principal maps on scalar weak forms

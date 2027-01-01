@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Over
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Reductive
-public import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Torus.Reductive
+import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.FiniteType
+public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # A split torus is reductive over a ring

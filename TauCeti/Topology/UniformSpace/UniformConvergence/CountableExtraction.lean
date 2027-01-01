@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.UniformSpace.UniformConvergence
-public import TauCeti.Order.Filter.CountableExtraction
+import TauCeti.Order.Filter.CountableExtraction
 
 /-!
 # Subsequences realizing countably many uniform limits

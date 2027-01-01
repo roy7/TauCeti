@@ -8,11 +8,12 @@ module
 public import Mathlib.LinearAlgebra.Contraction
 public import Mathlib.LinearAlgebra.Dimension.Free
 public import Mathlib.LinearAlgebra.FreeModule.PID
-public import TauCeti.Algebra.Module.Torsion.Basic
-public import TauCeti.Algebra.Module.Torsion.Finite
+import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.Algebra.Module.Torsion.Finite
 import Mathlib.LinearAlgebra.Dimension.Torsion.Basic
 import TauCeti.LinearAlgebra.Dual.Basis
 import TauCeti.LinearAlgebra.Dual.DoubleDual
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # The free quotient of a module

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.TranspositionGenerated
+import TauCeti.GroupTheory.Perm.TranspositionGenerated
 public import TauCeti.RingTheory.MvPolynomial.PermInvariant.LeadingExponents
 import Mathlib.Data.Finsupp.SMul
 import TauCeti.Data.Finsupp.RatEmbed
@@ -15,6 +15,9 @@ import TauCeti.LinearAlgebra.AffineSpace.Ordered
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
 import TauCeti.LinearAlgebra.Pi
+import TauCeti.GroupTheory.SpecificGroups.Alternating.Basic
+public import TauCeti.GroupTheory.Perm.FiberSubgroup
+public import Mathlib.GroupTheory.SpecificGroups.Alternating
 
 /-!
 # Finite SAGBI bases of permutation-invariant polynomial algebras

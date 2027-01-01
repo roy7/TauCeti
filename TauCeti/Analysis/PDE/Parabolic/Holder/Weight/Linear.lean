@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Weight.Solvability
+import TauCeti.Analysis.PDE.Parabolic.Holder.Weight.Solvability
 import TauCeti.Analysis.InnerProductSpace.Calculus
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Weight.Basic
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Solvability
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential weights with a linear exponent, and the excluded quadratic exponent

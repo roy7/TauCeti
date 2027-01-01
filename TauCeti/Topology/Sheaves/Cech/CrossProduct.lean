@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Sheaves.Cech.Cup
+import TauCeti.Topology.Sheaves.Cech.Cup
 public import Mathlib.Topology.Category.TopCat.Limits.Products
+public import TauCeti.Topology.Sheaves.LocallyConstant.Algebra
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Cup.Colimit
+public import TauCeti.Topology.Sheaves.Cech.Functoriality
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Čech cohomology with constant coefficients: pullback and the cross product

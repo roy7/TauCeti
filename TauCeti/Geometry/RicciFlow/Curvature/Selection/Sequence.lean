@@ -5,7 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Curvature.Selection.Basic
+import TauCeti.Geometry.RicciFlow.Curvature.Selection.Basic
+public import TauCeti.Geometry.RicciFlow.Noncollapsing.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator
+public import TauCeti.Geometry.Manifold.Riemannian.Distance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Expanding curvature-controlled regions in normalized ancient families

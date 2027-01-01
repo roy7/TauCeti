@@ -8,8 +8,10 @@ module
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Frobenius
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.IntegralMatrix
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Frobenius
-public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.IntegralMatrix
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Conjugation
+import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.IntegralMatrix
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Conjugation
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 
 /-!
 # The rank-two spin carrier is the rank-two symplectic carrier

@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.SquareClass.Independence
+import TauCeti.NumberTheory.Multiquadratic.SquareClass.Independence
 import Mathlib.Algebra.Field.ZMod
 import TauCeti.LinearAlgebra.LinearIndependent.Extend
+public import TauCeti.FieldTheory.SquareClassGroup.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+import Mathlib.LinearAlgebra.Dimension.Constructions
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The degree of a multiquadratic field with arbitrary unit radicands

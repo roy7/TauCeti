@@ -7,10 +7,14 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.ElementaryRowOperations
 public import TauCeti.Geometry.Sphere.HemisphereGraph
-public import TauCeti.LowDimTopology.DehnSurgery.Uniqueness
+import TauCeti.LowDimTopology.DehnSurgery.Uniqueness
 public import TauCeti.LowDimTopology.DehnSurgery.SeifertFraming
 public import TauCeti.LowDimTopology.SolidTorusNeighborhood.Unknot
 import TauCeti.Analysis.Convex.Contractible
+public import TauCeti.LowDimTopology.DehnSurgery.Filling
+public import TauCeti.Topology.Circle.MatrixAction
+public import TauCeti.Topology.Homotopy.Isotopy.Basic
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Surgery on the unknot

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Biproduct
-public import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Semilocal
+import TauCeti.AlgebraicGeometry.Cohomology.Biproduct
+import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Semilocal
 import TauCeti.AlgebraicGeometry.Modules.Biprod
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.Modules.SchemeTheoreticSupport
@@ -19,10 +19,20 @@ import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Images
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import TauCeti.AlgebraicGeometry.Modules.Stalk
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
-import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Basic
+public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Basic
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Stalk
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
+public import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic
+public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Twisting a sheaf supported on a semilocal scheme by a vector bundle

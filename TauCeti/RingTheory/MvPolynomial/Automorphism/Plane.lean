@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Coeff.ToMvPolynomial
+import TauCeti.Algebra.Polynomial.Coeff.ToMvPolynomial
 public import TauCeti.GroupTheory.SpecificGroups.Affine.Basic
 public import TauCeti.RingTheory.MvPolynomial.Automorphism.Degree
 public import TauCeti.RingTheory.MvPolynomial.Automorphism.Tame
@@ -15,6 +15,8 @@ import TauCeti.Algebra.MvPolynomial.Degrees
 import TauCeti.Algebra.MvPolynomial.Units
 import TauCeti.Algebra.MvPolynomial.Variables
 import TauCeti.RingTheory.MvPolynomial.Automorphism.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The affine and triangular subgroups of the automorphism group of the plane

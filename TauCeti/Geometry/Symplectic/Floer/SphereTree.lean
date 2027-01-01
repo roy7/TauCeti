@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.MultipleCover
+import TauCeti.Geometry.Symplectic.JHolomorphic.MultipleCover
 public import Mathlib.Data.Finset.Option
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Tactic.Linarith
 import TauCeti.Algebra.BigOperators.Fin
+public import TauCeti.Geometry.Symplectic.JHolomorphic.VirtualDimension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Data.Fintype.Option
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 
 /-!
 # The expected dimension of sphere-tree strata of Floer moduli spaces

@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Cone.JacobiForm
-public import TauCeti.Geometry.Manifold.Riemannian.Cone.JacobiForm.Mass
+import TauCeti.Geometry.Manifold.Riemannian.Cone.JacobiForm
+import TauCeti.Geometry.Manifold.Riemannian.Cone.JacobiForm.Mass
 import TauCeti.Geometry.Manifold.Riemannian.Cone.JacobiForm.Integrability
 import TauCeti.Analysis.PDE.ConePolarStability
 import TauCeti.Geometry.Manifold.Cone.AmbientTest
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.Topology.Algebra.Support
-import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.Cone
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Norm
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Geometric Hardy–Rayleigh bound for the cone Jacobi form

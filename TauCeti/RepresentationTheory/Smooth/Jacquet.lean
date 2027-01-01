@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Jacquet
 public import TauCeti.RepresentationTheory.Smooth.Basic
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Diagonal
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Diagonal
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Smoothness of the Jacquet module

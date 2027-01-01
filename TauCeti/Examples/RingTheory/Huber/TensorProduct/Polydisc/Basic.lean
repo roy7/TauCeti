@@ -7,9 +7,13 @@ module
 
 public import TauCeti.RingTheory.Huber.TensorProduct.Restricted.Polydisc
 public import TauCeti.RingTheory.Huber.TensorProduct.Associator
-public import TauCeti.RingTheory.Huber.TensorProduct.Map.Basic
+import TauCeti.RingTheory.Huber.TensorProduct.Map.Basic
 public import TauCeti.RingTheory.Huber.TensorProduct.Symmetry
-public import TauCeti.RingTheory.Huber.Padic.Field
+import TauCeti.RingTheory.Huber.Padic.Field
+import TauCeti.RingTheory.Huber.WeightedEval.Completion
+import TauCeti.RingTheory.Huber.Normed
+public import TauCeti.Analysis.Normed.Ring.Ultra
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # Checks for completed tensor products of closed discs

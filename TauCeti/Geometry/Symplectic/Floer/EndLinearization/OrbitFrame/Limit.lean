@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.FrameCoeff
 public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
 import TauCeti.Geometry.Symplectic.Floer.EndLinearization.Frame
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The linearized Floer operator at an end, in a unitary frame near the orbit

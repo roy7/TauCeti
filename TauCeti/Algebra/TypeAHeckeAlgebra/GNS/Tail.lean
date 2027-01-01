@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.RepresentedTail
-public import TauCeti.Analysis.VonNeumannAlgebra.Lattice
+import TauCeti.Analysis.VonNeumannAlgebra.Lattice
+public import TauCeti.Analysis.VonNeumannAlgebra.Adjoin
 
 /-!
 # Von Neumann tail inclusions of the infinite Hecke algebra

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Basic
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.MorseBott.Family
+import TauCeti.Analysis.CStarAlgebra.Basic
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.MorseBott.Family
 public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.EulerCharacteristic
 import TauCeti.Analysis.Matrix.UnitaryGroup.Connected
 import TauCeti.GroupTheory.DoubleCoset.Finite
+public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Degenerate
+import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.Stabilizer
+public import TauCeti.Analysis.Matrix.UnitaryGroup.MaximalTorus
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Critical orbits of heights on the full flag manifold of `U(n)`

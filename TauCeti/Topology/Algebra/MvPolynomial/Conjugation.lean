@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Topology.Algebra.Group.BackwardLimits
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.ContractingSubgroup
-public import TauCeti.Topology.Algebra.Group.MatrixCoordinates
+import TauCeti.Topology.Algebra.Group.MatrixCoordinates
 import TauCeti.Dynamics.OrbitLimits
 import TauCeti.Topology.Algebra.MvPolynomial.Convergence
 import Mathlib.Topology.Algebra.MvPolynomial
+public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Polynomial tests on conjugation orbits

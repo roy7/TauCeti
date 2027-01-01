@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Action.Limits
 public import Mathlib.LinearAlgebra.Dimension.Finrank
-public import TauCeti.CategoryTheory.Linear.FullyFaithful
+import TauCeti.CategoryTheory.Linear.FullyFaithful
 
 /-!
 # Restriction of actions

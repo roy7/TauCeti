@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.InverseFunctionTheorem.Family
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem.Family
 public import Mathlib.Topology.OpenPartialHomeomorph.IsImage
 import TauCeti.Analysis.Calculus.FDeriv.Hyperplane
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Normed.Operator.Banach
+public import TauCeti.Analysis.Calculus.ContDiff.TendstoAt
+import Mathlib.Topology.OpenPartialHomeomorph.Constructions
+import Mathlib.Analysis.Calculus.ContDiff.Operations
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Common inverse charts at a flat seam

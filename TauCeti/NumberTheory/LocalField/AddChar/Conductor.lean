@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Trace
-public import TauCeti.NumberTheory.LocalField.Uniformizer
-public import TauCeti.Topology.Algebra.AddChar
+import TauCeti.NumberTheory.LocalField.Uniformizer
+import TauCeti.Topology.Algebra.AddChar
 
 import Mathlib.LinearAlgebra.Matrix.Vec
 import Mathlib.Order.Int.ConditionallyCompleteOrder
 import TauCeti.Algebra.Group.AddChar.Basic
+public import TauCeti.NumberTheory.LocalField.NormalizedValuation
 
 /-!
 # The conductor exponent of an additive character of a nonarchimedean local field

@@ -13,6 +13,9 @@ import TauCeti.Analysis.Complex.HorizontalStrip
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.Basic
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.CriticalLine
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.Window
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Littlewood's theorem on gaps between ordinates of zeta zeros

@@ -13,6 +13,10 @@ public import TauCeti.RingTheory.MvPolynomial.Ideal.FieldOfDefinition
 import TauCeti.LinearAlgebra.TensorProduct.Basis
 import TauCeti.RingTheory.TensorProduct.Maps
 import TauCeti.RingTheory.TensorProduct.MvPolynomial
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Ideals of a scalar extension that descend to an intermediate field

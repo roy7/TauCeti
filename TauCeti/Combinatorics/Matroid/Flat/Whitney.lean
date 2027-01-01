@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 public import Mathlib.Data.Set.Card
-public import TauCeti.Combinatorics.Matroid.Flat.Interval
+import TauCeti.Combinatorics.Matroid.Flat.Interval
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Data.Fintype.Prod
 import TauCeti.Combinatorics.Matroid.Rank.ENat
+public import Mathlib.Combinatorics.Matroid.Minor.Contract
+public import TauCeti.Combinatorics.Matroid.Flat.Lattice
 
 /-!
 # Doubly indexed Whitney numbers of a matroid

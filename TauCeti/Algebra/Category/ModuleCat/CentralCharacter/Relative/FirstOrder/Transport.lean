@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.Family
-public import TauCeti.Algebra.Category.ModuleCat.FirstOrderFamily.CentralCharacter
-public import TauCeti.Algebra.Category.ModuleCat.FirstOrderFamily.DerivationClass
+import TauCeti.Algebra.Category.ModuleCat.FirstOrderFamily.CentralCharacter
+import TauCeti.Algebra.Category.ModuleCat.FirstOrderFamily.DerivationClass
 import TauCeti.CategoryTheory.Category.Basic
+public import TauCeti.Algebra.Category.ModuleCat.FirstOrderFamily.Basic
+public import TauCeti.Algebra.Category.ModuleCat.FirstOrderFamily.Restriction
+public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Ext
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
+public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Extension classes of families transported by a relative lift

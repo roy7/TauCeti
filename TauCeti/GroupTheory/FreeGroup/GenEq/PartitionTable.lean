@@ -21,6 +21,7 @@ import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.List.NodupEquivFin
 import Mathlib.Data.Set.Card
 import Mathlib.Data.Set.Finite.List
+import TauCeti.GroupTheory.FreeGroup.Reduce
 
 /-!
 # Partition tables and the cancellation family of a system of equations

@@ -5,17 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Exponential.Basic
-public import TauCeti.Probability.Distributions.Gamma.Pi
+import TauCeti.Probability.Distributions.Exponential.Basic
+import TauCeti.Probability.Distributions.Gamma.Pi
 public import TauCeti.Probability.Distributions.DiscreteLaplace.Basic
-public import TauCeti.Probability.Distributions.Gamma.Sum
-public import TauCeti.Probability.Distributions.Geometric.Basic
+import TauCeti.Probability.Distributions.Gamma.Sum
+import TauCeti.Probability.Distributions.Geometric.Basic
 public import TauCeti.Probability.Distributions.Laplace.Basic
 public import TauCeti.Probability.Distributions.NegativeBinomial.Basic
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 import TauCeti.MeasureTheory.Measure.Prod
 import TauCeti.Probability.Distributions.AsymmetricLaplace.Basic
+public import Mathlib.Probability.Distributions.Exponential
 
 /-!
 # Sums and differences of classical distributions

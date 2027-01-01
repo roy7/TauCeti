@@ -6,9 +6,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.ReducedAction.Basic
-public import TauCeti.Geometry.Manifold.MFDeriv.Chart.Variation
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Variation
 import TauCeti.Analysis.Calculus.BumpFunction.IntervalIntegral
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.SmoothVariation
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
 
 /-!
 # Stationary reduced actions and the intrinsic Euler equation

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Circle.Basic
-public import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
+import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
 public import Mathlib.Analysis.Normed.Operator.Mul
 import TauCeti.Analysis.Normed.Lp.DiscreteConvolution
+public import Mathlib.Topology.Algebra.InfiniteSum.DiscreteConvolution
 
 /-!
 # Products on the circle Sobolev spaces `H^s` for `s > 1/2`

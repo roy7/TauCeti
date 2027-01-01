@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.CyclicCohomology.Cohomology
-public import TauCeti.RingTheory.CyclicCohomology.OperatorTopology
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.RingTheory.CyclicCohomology.OperatorTopology
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Quotient
 public import Mathlib.Topology.Algebra.Module.Equiv.Basic
 import Mathlib.LinearAlgebra.Isomorphisms
+public import TauCeti.RingTheory.CyclicCohomology.Continuous.Basic
+public import Mathlib.Topology.Algebra.Module.Multilinear.Topology
 
 /-!
 # Continuous cyclic cohomology with its quotient topology

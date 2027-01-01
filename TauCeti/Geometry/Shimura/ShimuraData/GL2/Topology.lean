@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Shimura.ShimuraData.GL2.Basic
 public import TauCeti.Geometry.Shimura.ShimuraData.PointTopology
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Topology
 import TauCeti.Topology.Algebra.PointTopology.Group
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The topology of the points of the `GL₂` datum

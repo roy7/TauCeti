@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Comma.Groupoid
+import TauCeti.CategoryTheory.Comma.Groupoid
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Over
 
 import TauCeti.CategoryTheory.Category.Basic
 import TauCeti.GroupTheory.GroupAction.Free
+import TauCeti.CategoryTheory.Sites.PseudofunctorSheafOver
+import TauCeti.CategoryTheory.Sites.Over.Basic
 
 /-!
 # Torsors with an equivariant map

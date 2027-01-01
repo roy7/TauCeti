@@ -11,6 +11,9 @@ public import TauCeti.Geometry.Manifold.RegularValue.Rank
 import TauCeti.Geometry.Manifold.Distribution.Flow
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The anchor distribution of a Lie algebroid and its invariance under flows

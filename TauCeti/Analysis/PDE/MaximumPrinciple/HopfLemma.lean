@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.Basic
+import TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.Basic
 import Mathlib.Analysis.InnerProductSpace.Convex
 import Mathlib.Analysis.Normed.Affine.AddTorsor
 import TauCeti.Analysis.Convex.StrictConvexBetween
@@ -14,6 +14,14 @@ import TauCeti.Analysis.Normed.Module.Ball.Touching
 import TauCeti.Analysis.SpecialFunctions.Gaussian.Basic
 import TauCeti.Topology.Connected.Basic
 import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
+import TauCeti.Analysis.InnerProductSpace.SquaredDistance
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.Analysis.Calculus.LocalExtr.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Hopf's boundary-point lemma and the strong maximum principle in non-divergence form

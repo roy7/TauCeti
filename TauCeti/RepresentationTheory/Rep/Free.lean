@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Preadditive.Projective.Basic
 public import Mathlib.CategoryTheory.Retract
 public import Mathlib.RepresentationTheory.Rep.Iso
-public import TauCeti.RepresentationTheory.AsModule.Free
+import TauCeti.RepresentationTheory.AsModule.Free
 import TauCeti.RepresentationTheory.OfMulAction
 
 /-!

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.CStarAlgebra.AF.Basic
 public import TauCeti.Analysis.CStarAlgebra.InductiveLimit.Sequential
 import TauCeti.Topology.Algebra.NonUnitalStarAlgebra.FiniteDimensional
+import TauCeti.Algebra.Star.NonUnitalSubalgebra.Finite
 
 /-!
 # AF algebras as inductive limits

@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Sard.Transversality.Relative.Homotopy
+import TauCeti.Geometry.Manifold.Sard.Transversality.Relative.Homotopy
 import TauCeti.Geometry.Manifold.Gluing.Boundary.Double.Envelope
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Transversality
 import TauCeti.Geometry.Manifold.SmoothApprox.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Dual
+public import TauCeti.Geometry.Manifold.Corners.Stratum
+import TauCeti.Geometry.Manifold.Boundary.SmoothMap
+public import TauCeti.Geometry.Manifold.Boundary.Charts
+public import TauCeti.Geometry.Manifold.Boundary.Interior
+import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Homotopy.Basic
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Relative transversality into non-compact targets

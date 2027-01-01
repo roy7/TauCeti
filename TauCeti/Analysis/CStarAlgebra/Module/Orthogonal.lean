@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.Module.Constructions
 public import Mathlib.LinearAlgebra.SesquilinearForm.Orthogonal
-public import TauCeti.Analysis.CStarAlgebra.Module.Basic
+import TauCeti.Analysis.CStarAlgebra.Module.Basic
 public import TauCeti.Analysis.CStarAlgebra.Module.Submodule
-public import TauCeti.Topology.Algebra.Module.Orthogonal
+import TauCeti.Topology.Algebra.Module.Orthogonal
 
 import TauCeti.Analysis.CStarAlgebra.Module.Action
 

@@ -6,16 +6,24 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
-public import TauCeti.Algebra.Module.ProjectiveCover.CompositionFactor
+import TauCeti.Algebra.Module.ProjectiveCover.CompositionFactor
 public import TauCeti.Algebra.Module.ProjectiveCover.LabelledCovers
-public import TauCeti.CategoryTheory.Abelian.SerreClass.Orthogonal
+import TauCeti.CategoryTheory.Abelian.SerreClass.Orthogonal
 public import TauCeti.CategoryTheory.Injective.Envelope
-public import TauCeti.CategoryTheory.ObjectProperty.Extensions
+import TauCeti.CategoryTheory.ObjectProperty.Extensions
 import Mathlib.Algebra.Category.ModuleCat.Images
 import Mathlib.Order.Preorder.Finite
 import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
 import TauCeti.CategoryTheory.Abelian.Injective.Envelope
 import TauCeti.CategoryTheory.Abelian.SimpleDetection
+import TauCeti.CategoryTheory.ObjectProperty.Orthogonal
+import TauCeti.Algebra.Module.ProjectiveCover.ModuleCat
+public import Mathlib.CategoryTheory.ObjectProperty.Orthogonal
+import TauCeti.RingTheory.CompositionSeries.Additivity
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
+public import Mathlib.CategoryTheory.ObjectProperty.Extensions
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Support on a set of simple labels

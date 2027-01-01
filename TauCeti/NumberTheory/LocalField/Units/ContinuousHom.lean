@@ -8,6 +8,11 @@ module
 public import TauCeti.NumberTheory.LocalField.Unramified.Character
 
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.NumberTheory.LocalField.Units.Decomposition
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Valuations of continuous homomorphisms into the units of a local field

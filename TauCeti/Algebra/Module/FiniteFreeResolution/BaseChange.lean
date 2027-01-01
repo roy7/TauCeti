@@ -8,6 +8,8 @@ module
 public import Mathlib.RingTheory.Flat.Basic
 public import TauCeti.Algebra.Module.FiniteFreeResolution.Basic
 import TauCeti.LinearAlgebra.Exact
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Flat base change of finite free resolutions

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.DenoisingDiffusion.VariationalBound
 public import TauCeti.Probability.ScoreBasedDiffusion.TwoTimeLaw
+public import TauCeti.Probability.ScoreBasedDiffusion.NoisingPath
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The reversed discrete chain

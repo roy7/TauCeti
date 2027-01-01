@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.ProjectionError
-public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Error
+import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.ProjectionError
+import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Error
 import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Divergence.Stability
+public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.MixedPoisson
+public import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.Field
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Basic
+public import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
+public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pressure error from flux error in the mixed Poisson method

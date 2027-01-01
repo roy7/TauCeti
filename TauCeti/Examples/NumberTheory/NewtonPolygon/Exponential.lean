@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.Convergence
-public import TauCeti.NumberTheory.Padics.Exp.Disc
-public import TauCeti.NumberTheory.Padics.Factorial
+import TauCeti.NumberTheory.NewtonPolygon.Convergence
+import TauCeti.NumberTheory.Padics.Exp.Disc
+import TauCeti.NumberTheory.Padics.Factorial
 public import TauCeti.NumberTheory.Padics.LogGauge
 public import TauCeti.RingTheory.PowerSeries.Weierstrass.ZeroCount
 import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.RingTheory.PowerSeries.Exp.Padic.Basic
+import TauCeti.NumberTheory.NewtonPolygon.Radius
+public import TauCeti.RingTheory.PowerSeries.Convergence
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
+public import TauCeti.NumberTheory.NewtonPolygon.Basic
+import TauCeti.Analysis.Convex.Sequence.Asymptotic
+public import Mathlib.Analysis.Asymptotics.LinearGrowth
+import TauCeti.RingTheory.PowerSeries.Exp.Basic
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Newton polygon and radius of the `p`-adic exponential

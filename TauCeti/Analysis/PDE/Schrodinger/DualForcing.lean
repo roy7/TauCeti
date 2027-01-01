@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Extend
 public import Mathlib.Topology.ContinuousMap.Bounded.Normed
-public import TauCeti.Analysis.PDE.Schrodinger.MixedNorm
+import TauCeti.Analysis.PDE.Schrodinger.MixedNorm
 import TauCeti.Analysis.PDE.Schrodinger.EnergyPair
 import TauCeti.Analysis.PDE.Schrodinger.Endpoint
 import TauCeti.Analysis.PDE.Schrodinger.WeakSolution
@@ -17,6 +17,9 @@ import TauCeti.MeasureTheory.Function.Lp.Integral.Functional
 import TauCeti.MeasureTheory.Function.Lp.LpValuedRepresentative
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm.Bounded
+import TauCeti.Analysis.PDE.Schrodinger.Strichartz
+public import TauCeti.Analysis.PDE.Schrodinger.Duhamel
+import TauCeti.MeasureTheory.Function.Lp.Duality
 
 /-!
 # The Schrödinger equation with forcing in a dual Strichartz space

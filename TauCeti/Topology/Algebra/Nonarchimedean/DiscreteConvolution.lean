@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.InfiniteSum.DiscreteConvolution
-public import TauCeti.Topology.Algebra.Nonarchimedean.ZeroAtFilter
+import TauCeti.Topology.Algebra.Nonarchimedean.ZeroAtFilter
 import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
 import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
+public import Mathlib.Order.Filter.ZeroAndBoundedAtFilter
+public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
 
 /-!
 # Discrete convolution of cofinite-zero families

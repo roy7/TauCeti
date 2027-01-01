@@ -5,9 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.GradedTensorSum
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.ExternalTensor.L2
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.GradedTensorSum
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.ExternalTensor.L2
 import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion.Prod
+public import TauCeti.Geometry.Manifold.VectorBundle.EuclideanProd
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Complex
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.CutoffFrame
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HermitianDilation
+public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Basic
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HermitianDilation
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The graph norm of `D_P ⊗ 1 + Γ ⊗ D_Q` and the Sobolev norm of `H¹(M × N)`

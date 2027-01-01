@@ -11,8 +11,8 @@ public import Mathlib.RingTheory.Localization.FractionRing
 public import Mathlib.RingTheory.PrincipalIdealDomain
 public import Mathlib.Topology.Algebra.Valued.NormedValued
 public import TauCeti.Analysis.AbsoluteValue.Action
-public import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
-public import TauCeti.RingTheory.Valuation.AbsoluteValue
+import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
+import TauCeti.RingTheory.Valuation.AbsoluteValue
 public import TauCeti.Topology.Algebra.Valued.NormedValued
 import Mathlib.RingTheory.Localization.NumDen
 import TauCeti.RingTheory.LocalRing.ResidueField.Quotient

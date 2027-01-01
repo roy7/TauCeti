@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.MinCost.Integrality
-public import TauCeti.Combinatorics.Network.MinCost.ReducedCost
+import TauCeti.Combinatorics.Network.MinCost.Integrality
+import TauCeti.Combinatorics.Network.MinCost.ReducedCost
+public import TauCeti.Combinatorics.Network.MinCost.Basic
 
 /-!
 # Duality for minimum-cost flows in potential form

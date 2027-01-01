@@ -13,6 +13,7 @@ import Mathlib.NumberTheory.Padics.PadicIntegers
 import TauCeti.NumberTheory.Padics.PowerSeries.Ideal
 import TauCeti.RingTheory.Polynomial.Distinguished
 import TauCeti.RingTheory.RegularLocalRing.PowerSeries
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The characteristic polynomial and the `λ`-invariant of an Iwasawa module

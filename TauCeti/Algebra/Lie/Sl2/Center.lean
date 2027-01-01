@@ -7,11 +7,15 @@ module
 
 public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Linear
 public import TauCeti.Algebra.Lie.Sl2.DiagonalCartan
-public import TauCeti.Algebra.Lie.Sl2.Killing
+import TauCeti.Algebra.Lie.Sl2.Killing
 import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.Algebra.Lie.Sl2.Associative
-public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Injective
-public import TauCeti.Algebra.Polynomial.EvenComp
+import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Injective
+import TauCeti.Algebra.Polynomial.EvenComp
+import Mathlib.Algebra.Order.Star.Int
+public import TauCeti.Algebra.Lie.Sl2.Basic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The centre of `U(sl₂)` and linkage

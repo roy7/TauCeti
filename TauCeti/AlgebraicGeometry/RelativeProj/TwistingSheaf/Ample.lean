@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Ample
-public import TauCeti.AlgebraicGeometry.RelativeProj.Proper
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Ample
+import TauCeti.AlgebraicGeometry.RelativeProj.Proper
 public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf
 import TauCeti.AlgebraicGeometry.Morphisms.Affine.TargetLocal
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Relative ampleness of the twisting sheaves of a relative `Proj`

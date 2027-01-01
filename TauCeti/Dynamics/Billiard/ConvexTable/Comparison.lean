@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Dynamics.Billiard.ConvexTable.BilliardMap
 public import TauCeti.Dynamics.Billiard.Homeomorph
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard ball map in the coordinates `(s, δ)` and `(s, cos δ)`

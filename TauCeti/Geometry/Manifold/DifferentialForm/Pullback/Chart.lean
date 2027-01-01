@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
 
 import TauCeti.Geometry.Manifold.DifferentialForm.Chart
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Coordinate expressions of actual manifold pullback

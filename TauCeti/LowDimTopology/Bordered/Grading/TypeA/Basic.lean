@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.BigOperators.Group.List
 public import TauCeti.LowDimTopology.Bordered.Grading.Basic
 public import TauCeti.LowDimTopology.Bordered.TypeA.Homotopy
 public import TauCeti.LowDimTopology.Bordered.TypeA.Morphism
 import Mathlib.Tactic.Group
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Gradings of type `A` modules and of their box tensor products

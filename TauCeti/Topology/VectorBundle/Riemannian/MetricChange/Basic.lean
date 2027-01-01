@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Basic
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Basic
-public import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 public import TauCeti.Topology.VectorBundle.Riemannian.WithFiberMetric
 
 /-!

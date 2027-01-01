@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Irreducible
 public import Mathlib.Algebra.Module.Projective
 import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Module
+public import Mathlib.RepresentationTheory.Irreducible
 
 /-!
 # Simple comodules and the convolution action

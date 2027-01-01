@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Lorentzian.Null.Minkowski
 public import TauCeti.Geometry.Manifold.Lorentzian.Null.SecondFundamentalForm.Basic
 import TauCeti.Analysis.InnerProductSpace.NormPow
 import TauCeti.Geometry.Manifold.Lorentzian.Model.Minkowski.LeviCivita
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The expansion of light cones and null planes in Minkowski space

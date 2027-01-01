@@ -9,7 +9,7 @@ public import Mathlib.Algebra.BigOperators.Intervals
 public import Mathlib.Algebra.Order.Antidiag.Pi
 public import Mathlib.Data.Fintype.Pi
 public import Mathlib.Data.Fintype.Prod
-public import TauCeti.Logic.Equiv.Fin.Basic
+import TauCeti.Logic.Equiv.Fin.Basic
 public import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.BigOperators.GroupWithZero.Action
 import Mathlib.Algebra.Module.NatInt
@@ -24,6 +24,8 @@ import TauCeti.Data.Fin.PartialProd
 import TauCeti.Data.Fin.PrefixCount
 import TauCeti.Logic.Equiv.Fin.Rotate
 import TauCeti.Data.Fin.SuccAbove
+public import Mathlib.Logic.Equiv.Fin.Rotate
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Sums and products over `Fin n`

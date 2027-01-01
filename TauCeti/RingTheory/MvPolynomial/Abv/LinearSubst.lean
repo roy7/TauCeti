@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Abv.Coeff
+import TauCeti.RingTheory.MvPolynomial.Abv.Coeff
 public import TauCeti.RingTheory.MvPolynomial.Block.Subst
 import TauCeti.Algebra.MvPolynomial.Support
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 
 /-!
 # Coefficient bounds for linear and block-linear substitutions

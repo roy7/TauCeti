@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SetFamily.FourFunctions
+import TauCeti.Combinatorics.SetFamily.FourFunctions
 public import TauCeti.Order.Lattice.Submodular
-public import TauCeti.Probability.Gibbs.Potential.Integral
+import TauCeti.Probability.Gibbs.Potential.Integral
+public import TauCeti.Probability.Gibbs.Potential.Specification
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The FKG and Holley inequalities for the Gibbs distributions of a submodular potential

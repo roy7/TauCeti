@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.QuantifierElimination.Models
+import TauCeti.ModelTheory.QuantifierElimination.Models
 public import TauCeti.ModelTheory.Saturation.Basic
 public import Mathlib.ModelTheory.FinitelyGenerated
 import Mathlib.Data.Set.Finite.Range
@@ -14,6 +14,7 @@ import TauCeti.ModelTheory.QuantifierElimination.Embeddings
 import TauCeti.ModelTheory.Saturation.Existence
 import TauCeti.ModelTheory.Saturation.FiniteTypes
 import TauCeti.ModelTheory.Semantics
+public import TauCeti.ModelTheory.QuantifierElimination
 
 /-!
 # The saturated extension test for quantifier elimination

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
+import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
 public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
 public import TauCeti.Analysis.Semigroups.Generator.Basic
 public import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakLaplacianLp
@@ -16,6 +16,11 @@ import TauCeti.Analysis.Semigroups.Resolvent.Identity
 import TauCeti.LinearAlgebra.LinearPMap.Basic
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
+import TauCeti.Analysis.PDE.HeatKernel.Bounds
+import TauCeti.Analysis.PDE.HeatKernel.ApproximateIdentity
+import TauCeti.Analysis.Convolution.Basic
+import TauCeti.Analysis.Semigroups.Generator.OrbitDerivative
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The generator of the heat semigroup is the Laplacian

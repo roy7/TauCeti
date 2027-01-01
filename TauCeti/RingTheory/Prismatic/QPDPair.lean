@@ -19,6 +19,7 @@ import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Endomorphism
 import TauCeti.RingTheory.Jacobson.Basic
 import TauCeti.RingTheory.PowerSeries.Ideal
 import TauCeti.RingTheory.PowerSeries.QInteger
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # `q`-PD pairs

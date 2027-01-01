@@ -13,6 +13,8 @@ public import Mathlib.Topology.Algebra.InfiniteSum.Defs
 import TauCeti.Analysis.Convex.Differentiability
 import TauCeti.Analysis.Convex.Function.Topology
 import TauCeti.Analysis.Convex.Subgradient.Image
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Subgradients of series of convex functions

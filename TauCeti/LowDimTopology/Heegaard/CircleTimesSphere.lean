@@ -8,11 +8,13 @@ module
 public import TauCeti.LowDimTopology.Heegaard.BasepointChange
 public import TauCeti.LowDimTopology.Heegaard.CurveHomology
 public import TauCeti.LowDimTopology.Heegaard.Grading
-public import TauCeti.LowDimTopology.Heegaard.HatDifferential
-public import TauCeti.LowDimTopology.Heegaard.RelativeGrading
-public import TauCeti.LowDimTopology.Heegaard.StrongAdmissibility
+import TauCeti.LowDimTopology.Heegaard.HatDifferential
+import TauCeti.LowDimTopology.Heegaard.RelativeGrading
+import TauCeti.LowDimTopology.Heegaard.StrongAdmissibility
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.FinCases
+import TauCeti.GroupTheory.Perm.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The genus-one Heegaard diagram of `S¹ × S²`

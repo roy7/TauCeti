@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BoundedPointLattices
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PointLattice.Witt
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BoundedPointLattices
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PointLattice.Witt
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PointLattice.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
 
 /-!
 # Finitely many representatives of the points under the lattice bounds

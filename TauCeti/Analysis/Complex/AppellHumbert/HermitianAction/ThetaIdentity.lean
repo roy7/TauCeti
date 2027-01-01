@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.AppellHumbert.HermitianAction.Poincare.Mean
+import TauCeti.Analysis.Complex.AppellHumbert.HermitianAction.Poincare.Mean
 import TauCeti.Algebra.Module.ZLattice.ComapIndex
 import TauCeti.Algebra.Module.ZLattice.Quotient
 import TauCeti.GroupTheory.QuotientGroup.LiftPeriodic
+public import TauCeti.Analysis.Complex.AppellHumbert.HermitianAction.AveragedPullback
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The theta identity for a Hermitian action

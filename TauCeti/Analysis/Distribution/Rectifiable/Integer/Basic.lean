@@ -8,11 +8,12 @@ module
 public import TauCeti.Analysis.Distribution.Rectifiable.Basic
 public import TauCeti.Analysis.Distribution.TestFunction.IntegrationCurrent
 public import TauCeti.Geometry.MeasureTheory.Rectifiable.Basic
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Local
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Local
 import TauCeti.Geometry.MeasureTheory.Rectifiable.Subspace
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Alternating
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.SpecialFunctions.FrameSign
+public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Cone
 
 /-!
 # Integer-rectifiable currents

@@ -8,11 +8,13 @@ module
 public import Mathlib.Basic.Real.Basic
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 public import TauCeti.Algebra.Lie.Coadjoint.RootPlane
-public import TauCeti.Algebra.Lie.Orthogonal.CrossProduct.LieHom
+import TauCeti.Algebra.Lie.Orthogonal.CrossProduct.LieHom
 import Mathlib.Analysis.Real.Sqrt
 import TauCeti.Algebra.Lie.MaximalCommuting
 import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.NormalForm
 import TauCeti.Analysis.InnerProductSpace.Spectral.Relative
+public import TauCeti.Algebra.Lie.Orthogonal.CrossProduct
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The rank-one subalgebras of a compact Lie algebra

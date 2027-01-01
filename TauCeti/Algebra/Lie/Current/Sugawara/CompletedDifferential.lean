@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.MaurerCartan.CompletedDifferential
-public import TauCeti.Algebra.Lie.Current.Sugawara.InnerCorrection
+import TauCeti.Algebra.Lie.Current.Sugawara.InnerCorrection
 public import TauCeti.Algebra.Lie.Current.Sugawara.Poisson
 
 import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Perfect
+import TauCeti.Algebra.Lie.Derivation.DividedCommutator.LieRinehart
+public import TauCeti.Algebra.Lie.Current.MaurerCartan.VectorField
+public import TauCeti.Algebra.Lie.Current.AdjointLift.SpecialLinear
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.LinearlyReductive.Basic
 
 /-!
 # Continuous differentials on opers: derivations and their inner corrections

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.NatAntidiagonal
+import TauCeti.Algebra.BigOperators.NatAntidiagonal
 public import TauCeti.RingTheory.Kaehler.DeRham.Cartier.Lift
 public import TauCeti.RingTheory.Kaehler.DeRham.LieDerivative.Basic
 

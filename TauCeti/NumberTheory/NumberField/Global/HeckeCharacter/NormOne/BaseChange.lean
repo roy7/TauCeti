@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Complex.Circle
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Basic
 public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Galois.Invariance
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Galois.Invariance
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Descent
 

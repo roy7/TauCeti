@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Antipode
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.LeadingTerm
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.LeadingTerm
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basic
 
 /-!
 # The antipode and PBW order

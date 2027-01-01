@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.GraphStep.Basic
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 import TauCeti.Analysis.Calculus.ContDiff.LinearIsometry
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth maps into a weak-derivative graph space

@@ -13,6 +13,8 @@ public import Mathlib.Topology.Maps.OpenQuotient
 public import Mathlib.Topology.Algebra.Group.Matrix
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The discrete ideal quotients of the finite ideles

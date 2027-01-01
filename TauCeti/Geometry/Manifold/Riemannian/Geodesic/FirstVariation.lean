@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.Length.Basic
+import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.Length.Basic
 import TauCeti.Analysis.Calculus.DerivativeTest
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Variation
 

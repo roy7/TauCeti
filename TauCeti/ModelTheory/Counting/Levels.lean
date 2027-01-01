@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Setoid.Basic
-public import TauCeti.ModelTheory.Counting.Classes
+import TauCeti.Data.Setoid.Basic
+import TauCeti.ModelTheory.Counting.Classes
 public import TauCeti.ModelTheory.RelationalConfiguration.BackAndForth
 import TauCeti.SetTheory.Descriptive.Silver
+public import TauCeti.SetTheory.Descriptive.Antichain
+public import TauCeti.ModelTheory.RelationalConfiguration.ModelsOf
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Back-and-forth levels on model classes

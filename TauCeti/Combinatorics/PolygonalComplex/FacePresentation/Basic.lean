@@ -10,6 +10,8 @@ public import TauCeti.GroupTheory.GraphOfGroups.GraphPresentation
 public import TauCeti.GroupTheory.SurfaceGroup.Basic
 import Mathlib.Tactic.FinCases
 import TauCeti.GroupTheory.Presentation.Tietze
+import TauCeti.GroupTheory.PresentedGroup
+import TauCeti.GroupTheory.FreeGroup.Basic
 
 /-!
 # Face presentations of polygonal complexes

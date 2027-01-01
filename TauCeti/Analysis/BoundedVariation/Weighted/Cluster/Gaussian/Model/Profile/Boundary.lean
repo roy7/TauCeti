@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.Profile.Moment
+import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.Profile.Moment
 public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Profile
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.MeasureMap.Diffeomorph
@@ -14,6 +14,8 @@ import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.Probability.Distributions.Gaussian.NullSets
 import TauCeti.Probability.Distributions.Gaussian.Projection
+public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.Profile
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Boundary behaviour of the Gaussian model profile

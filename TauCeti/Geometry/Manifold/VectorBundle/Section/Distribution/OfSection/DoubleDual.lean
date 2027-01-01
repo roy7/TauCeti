@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.DualDensityTest
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Cutoff
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SmulLeft
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SmulLeft
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 
 /-!

@@ -7,12 +7,12 @@ module
 
 -- `TauCeti.GL2Linear`, `TauCeti.GL2SteinbergTwist`, their values, their irreducibility and their
 -- membership in `TauCeti.irreducibleCharacters`.
-public import TauCeti.RepresentationTheory.CharacterTable.GL2.Boundary
+import TauCeti.RepresentationTheory.CharacterTable.GL2.Boundary
 -- `TauCeti.GL2PrincipalSeries`: irreducibility, membership in `TauCeti.irreducibleCharacters`, and
 -- the parametrisation by unordered pairs.
-public import TauCeti.RepresentationTheory.CharacterTable.GL2.PrincipalSeries.Parameters
+import TauCeti.RepresentationTheory.CharacterTable.GL2.PrincipalSeries.Parameters
 -- `TauCeti.GL2CuspidalVirtualCharacter`, its values and its irreducibility.
-public import TauCeti.RepresentationTheory.CharacterTable.GL2.Cuspidal.Irreducible
+import TauCeti.RepresentationTheory.CharacterTable.GL2.Cuspidal.Irreducible
 -- Non-public: `TauCeti.card_conjClasses_GL2` counts the conjugacy classes of `GL₂(𝔽_q)`.
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugacy.Classes
 -- Non-public: `FDRep.nonempty_iso_of_character_eq` recovers an isomorphism from a character
@@ -32,6 +32,10 @@ import Mathlib.FieldTheory.Finiteness
 -- Non-public: at most `n - 1` characters of a finite cyclic group are fixed by the `n`-th power
 -- map.
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Dual
+public import TauCeti.RepresentationTheory.CharacterTable.GL2.Linear
+import TauCeti.RepresentationTheory.CharacterTable.GL2.PrincipalSeries.Irreducible
+public import TauCeti.RepresentationTheory.CharacterTable.GL2.Cuspidal.Basic
+import Mathlib.RepresentationTheory.Maschke
 
 /-!
 # The irreducible characters of `GL₂(𝔽_q)`

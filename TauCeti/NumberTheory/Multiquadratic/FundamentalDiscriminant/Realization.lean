@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Character
-public import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import TauCeti.NumberTheory.FundamentalDiscriminant
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Scalar realizations of fundamental-discriminant characters

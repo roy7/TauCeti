@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Tensor
 
 import Mathlib.Data.Matrix.PEquiv
 import TauCeti.Algebra.Ring.Int.Units
+import Mathlib.Tactic.LinearCombination
 
 /-!
 # Complementary column tensors

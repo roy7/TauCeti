@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.QuadraticAlgebra
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
 public import TauCeti.NumberTheory.LocalField.Padic
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Cup.PadicTwo
-public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Transfer
-public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Evens.Kummer.Value
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Cup.PadicTwo
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Transfer
+import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Evens.Kummer.Value
 -- Proof-only: `ω` is not in the range of the base ring.
 import TauCeti.Algebra.QuadraticAlgebra.Basic
+public import TauCeti.FieldTheory.GaloisCohomology.EvensNorm
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.CupNorm
+public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Basic
+public import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
+public import TauCeti.NumberTheory.Padics.Basic
 
 /-!
 # The dyadic field `ℚ_2(i)` and a nonzero Evens norm

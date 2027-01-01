@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPowerSeries.Equiv
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Sum
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Sum
 
 import TauCeti.RingTheory.MvPowerSeries.Rename
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
 
 /-!
 # Restricted series in two families of variables

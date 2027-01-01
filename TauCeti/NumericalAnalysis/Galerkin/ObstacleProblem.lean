@@ -9,6 +9,8 @@ public import TauCeti.Analysis.PDE.ObstacleProblem
 public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
 import TauCeti.Analysis.PDE.WeakLaplacian
 import TauCeti.NumericalAnalysis.Galerkin.Falk
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Falk's estimate for the obstacle problem

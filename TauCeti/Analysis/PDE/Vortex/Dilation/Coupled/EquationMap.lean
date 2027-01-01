@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.Dilation.Coupled.GaugeFixedOperator
+import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The coupled vortex equation on the Sobolev scale and its dilation

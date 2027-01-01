@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Rep.Permutation.Coproduct
-public import TauCeti.RepresentationTheory.Rep.Ihom
-public import TauCeti.CategoryTheory.Monoidal.Closed.Products
+import TauCeti.RepresentationTheory.Rep.Permutation.Coproduct
+import TauCeti.RepresentationTheory.Rep.Ihom
+import TauCeti.CategoryTheory.Monoidal.Closed.Products
+public import Mathlib.RepresentationTheory.Rep.Basic
 
 /-!
 # The internal hom of a permutation representation

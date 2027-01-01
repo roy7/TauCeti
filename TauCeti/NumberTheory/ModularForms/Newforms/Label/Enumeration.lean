@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ModularForms.Newforms.Label.Orbit
 import Mathlib.Order.Fin.Basic
 import Mathlib.Order.Preorder.Finite
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Certifying a sorted enumeration of newform orbits

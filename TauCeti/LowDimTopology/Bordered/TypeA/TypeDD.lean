@@ -10,6 +10,8 @@ public import TauCeti.Algebra.Homology.AInfinity.Module.Right.LTensor
 public import TauCeti.LowDimTopology.Bordered.InducedModule
 public import TauCeti.LowDimTopology.Bordered.TypeA.Basic
 public import TauCeti.LowDimTopology.Bordered.TypeDD
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The box tensor product of a type `A` module with a type `DD` structure

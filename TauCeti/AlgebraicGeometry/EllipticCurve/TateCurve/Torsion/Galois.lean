@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Torsion.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Galois
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Analysis.RCLike.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Galois action on Tate-curve torsion

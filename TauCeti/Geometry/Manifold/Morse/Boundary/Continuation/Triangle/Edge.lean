@@ -8,6 +8,11 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Line
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Triangle.Basic
 public import TauCeti.Geometry.Manifold.Morse.Boundary.TriangleHomotopy
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The edge continuations of a triangle field

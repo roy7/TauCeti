@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.NumberTheory.Padics.Complex.Basic
 public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
-public import TauCeti.NumberTheory.Padics.Complex.Tilt
+import TauCeti.NumberTheory.Padics.Complex.Tilt
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.RingPair
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.RootSystem
-public import TauCeti.RingTheory.Perfectoid.Padic
+import TauCeti.RingTheory.Perfectoid.Padic
 
 import TauCeti.NumberTheory.Padics.Complex.Huber
 import TauCeti.RingTheory.Valuation.AdicSeparated
+public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+import TauCeti.RingTheory.Perfectoid.IsAlgClosed
+public import TauCeti.RingTheory.WittVector.PadicInt
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # `(𝓞_ℂ_[p], ℂ_[p])` as a period ring pair

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.CrossedHom
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Cocycle
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Rank
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.CompatibleSystem
+import TauCeti.Topology.Algebra.Group.CrossedHom
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Cocycle
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.CompatibleSystem
 import TauCeti.Topology.Algebra.Group.Profinite.Free.PadicUnits
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Basic
+public import TauCeti.Algebra.Group.CrossedHom
+import Mathlib.Topology.MetricSpace.Polish
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.NoetherianSpace
 
 /-!
 # The prescription property for free pro-`p` groups

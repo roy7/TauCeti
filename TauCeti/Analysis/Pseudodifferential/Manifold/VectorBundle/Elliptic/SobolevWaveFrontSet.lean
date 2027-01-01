@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.MicrolocalEllipticRegularity
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.MicrolocalEllipticRegularity
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Microlocality
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Distribution
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet.SingularSupport
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elliptic operators between bundles shift Sobolev wave front sets exactly

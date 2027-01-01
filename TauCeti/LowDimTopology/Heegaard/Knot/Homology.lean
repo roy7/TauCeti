@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Finsupp
-public import TauCeti.Algebra.Module.GradedModule.Homology
+import TauCeti.Algebra.Module.GradedModule.Finsupp
+import TauCeti.Algebra.Module.GradedModule.Homology
 public import TauCeti.LowDimTopology.Heegaard.Knot.EulerCharacteristic
 public import TauCeti.LowDimTopology.Heegaard.StableInvariant
 
 import TauCeti.Algebra.Module.GradedModule.EulerCharacteristic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bigrading of hat knot Floer homology and its graded Euler characteristic

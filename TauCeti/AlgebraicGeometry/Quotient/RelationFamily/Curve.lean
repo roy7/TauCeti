@@ -7,11 +7,18 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-public import TauCeti.AlgebraicGeometry.Quotient.RelationFamily.Hilbert
+import TauCeti.AlgebraicGeometry.Quotient.RelationFamily.Hilbert
 import TauCeti.AlgebraicGeometry.Hilbert.Curve.Geometry
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.FiberProduct
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.SourceDescent
 import TauCeti.CategoryTheory.EquivalenceRelation
+public import TauCeti.AlgebraicGeometry.Hilbert.UniversalFamily
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+public import Mathlib.CategoryTheory.EquivalenceRelation
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Finite locally free quotients of smooth proper curves

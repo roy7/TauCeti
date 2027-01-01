@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.NearestPoint
+import TauCeti.Geometry.Manifold.TubularNeighborhood.NearestPoint
 import TauCeti.Analysis.Calculus.DifferentialForm.Gradient
 import TauCeti.Analysis.Calculus.DifferentialForm.Taming
 import TauCeti.Geometry.Manifold.TubularNeighborhood.NormalFrame
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.Euclidean
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The tube primitive of a totally real submanifold

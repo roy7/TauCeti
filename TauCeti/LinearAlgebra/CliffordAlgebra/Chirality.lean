@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.CliffordAlgebra.BaseChange
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Basic
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Basic
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Bivector.Basic
 public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Complex
 -- Private: the orthogonal-basis computations are used only inside proofs.

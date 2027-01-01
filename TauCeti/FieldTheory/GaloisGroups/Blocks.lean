@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisGroups.Orbits
-public import TauCeti.FieldTheory.Galois.Blocks
-public import TauCeti.GroupTheory.Perm.Blocks
+import TauCeti.FieldTheory.Galois.Blocks
+import TauCeti.GroupTheory.Perm.Blocks
 import Mathlib.GroupTheory.GroupAction.Pointwise
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
+public import Mathlib.GroupTheory.GroupAction.Primitive
+import Mathlib.Algebra.Torsor.Defs
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Blocks of a polynomial Galois action

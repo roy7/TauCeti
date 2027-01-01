@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
-public import TauCeti.Geometry.Symplectic.Prod.Hamiltonian
+import TauCeti.Geometry.Symplectic.Prod.Hamiltonian
 import Mathlib.Analysis.Normed.Operator.Prod
+public import TauCeti.Geometry.Symplectic.Prod.Metric
+public import TauCeti.Analysis.Normed.Lp.ProdLp
 
 /-!
 # The linearized Floer operator of split Floer data

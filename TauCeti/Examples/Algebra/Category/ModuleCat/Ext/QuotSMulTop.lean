@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.QuotientRing
-public import TauCeti.Algebra.Category.ModuleCat.Ext.QuotSMulTop
+import TauCeti.Algebra.Category.ModuleCat.Ext.QuotSMulTop
+public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # Checks for `Ext` of cyclic groups

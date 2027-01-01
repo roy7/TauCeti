@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Character
-public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Projection
+import TauCeti.RepresentationTheory.Induction.Character
+import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Projection
 public import TauCeti.RepresentationTheory.RepresentationRing.Finrank
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.Induction.TrivialSubgroup
+public import TauCeti.RepresentationTheory.Induction.ClassFunction
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Basic
 
 /-!
 # Induction is a homomorphism of modules over the representation ring

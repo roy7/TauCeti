@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.FixedField.FiberCount
+import TauCeti.NumberTheory.Chebotarev.FixedField.FiberCount
+public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
+public import TauCeti.FieldTheory.Galois.FixedField
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The fixed-field fibre of a cyclic generator

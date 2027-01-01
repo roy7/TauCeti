@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Hermite.Parseval
+import TauCeti.Probability.Distributions.Gaussian.Hermite.Parseval
 public import TauCeti.Probability.Distributions.Gaussian.Hermite.Pi.Basis
 
 /-!

@@ -12,6 +12,7 @@ import TauCeti.Analysis.Fourier.Decay
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Peetre
 import TauCeti.MeasureTheory.Group.Integral
 import TauCeti.MeasureTheory.Integral.SchurTest
+import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 
 /-!
 # The weighted Fourier–Schur estimate for coefficients with position regularity

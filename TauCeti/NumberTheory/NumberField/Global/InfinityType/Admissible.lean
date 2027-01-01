@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.InfinityType.Critical
-public import TauCeti.NumberTheory.NumberField.Global.InfinityType.Units
+import TauCeti.NumberTheory.NumberField.Global.InfinityType.Units
 
 import TauCeti.NumberTheory.NumberField.Embeddings
 import TauCeti.NumberTheory.NumberField.TotallyPositive
+public import TauCeti.NumberTheory.NumberField.ComplexConjugation.MaximalRealOrCMSubfield
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Critical infinity types trivial on a group of units

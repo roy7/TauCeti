@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.WeightTorus
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Basic
 import TauCeti.Algebra.Lie.E6.DoubledMinuscule.MaximalTorus
 import TauCeti.Algebra.Lie.E6.DoubledMinuscule.StandardComodule
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Separation
 
 /-!
 # The maximal torus of the generated doubled E₆ group

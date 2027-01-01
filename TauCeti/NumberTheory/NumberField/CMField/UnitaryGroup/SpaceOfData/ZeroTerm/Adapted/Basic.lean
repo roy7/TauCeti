@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdaptedPoint.FrameVector.WeilData
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdaptedPoint.FrameVector.WeilData
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.AdaptedPoint
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.AdaptedPoint
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ProjectPlaces
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdaptedPoint.FrameVector.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdaptedPoint.CoreVec
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Projection
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The mixed law at adapted points

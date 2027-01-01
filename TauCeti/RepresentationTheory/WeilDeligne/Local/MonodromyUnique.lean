@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
-public import TauCeti.NumberTheory.WeilNumber.Weight.IotaDecomposition
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import TauCeti.NumberTheory.WeilNumber.Weight.IotaDecomposition
 public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Adjoint
 public import TauCeti.RepresentationTheory.WeilDeligne.Local.Basic
-public import TauCeti.RepresentationTheory.WeilDeligne.Pure
+import TauCeti.RepresentationTheory.WeilDeligne.Pure
 import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.MonodromyUnique
 import TauCeti.RepresentationTheory.WeilDeligne.MonodromyUnique
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Pure Weil–Deligne parameters of a local field are determined by their Weil action

@@ -9,9 +9,10 @@ public import TauCeti.RingTheory.IntegralOrder.Maximal
 -- `Matrix.GeneralLinearGroup.innerAut` is the conjugation in the statements below.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
 -- `Matrix.GeneralLinearGroup.coefficientLattice g` is the column lattice `g Rⁿ`.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.CoefficientLattice
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.CoefficientLattice
 -- Non-public: a full lattice over a principal ideal domain is free.
 import Mathlib.Algebra.Module.Lattice.Full
+import TauCeti.Algebra.Module.Lattice
 
 /-!
 # Maximal orders in matrix algebras

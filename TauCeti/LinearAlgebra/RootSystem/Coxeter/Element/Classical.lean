@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.Complex
-public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Every
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Every
 import TauCeti.LinearAlgebra.Matrix.Cartan.Coxeter.Classical
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
 import TauCeti.RingTheory.RootsOfUnity.Complex.Exp
+public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.ActsBy
+public import TauCeti.LinearAlgebra.RootSystem.DynkinType
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Coxeter elements, characteristic polynomials, and eigenvalues of classical bases

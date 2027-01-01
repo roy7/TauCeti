@@ -15,6 +15,8 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Redu
 import TauCeti.FieldTheory.IsAlgClosed.Automorphism
 import TauCeti.RingTheory.Valuation.Dominates
 import TauCeti.RingTheory.Valuation.InfiniteGalois
+import TauCeti.RingTheory.LocalRing.ResidueField.Instances
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Symplectic isomorphisms survive specialization

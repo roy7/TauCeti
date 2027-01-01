@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.SheafH.Basic
 public import Mathlib.Algebra.Homology.ShortComplex.Pullback
+import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+public import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Abelian torsors as fibres over one

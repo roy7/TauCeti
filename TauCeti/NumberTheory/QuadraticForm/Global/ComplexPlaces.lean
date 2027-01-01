@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Complex
-public import TauCeti.LinearAlgebra.QuadraticForm.SepClosed
+import TauCeti.LinearAlgebra.QuadraticForm.Complex
+import TauCeti.LinearAlgebra.QuadraticForm.SepClosed
 public import TauCeti.NumberTheory.QuadraticForm.Global.Predicates
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 
 /-!
 # Complex places in local-to-global statements for quadratic forms

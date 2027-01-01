@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.Strip.Jet
 import TauCeti.MeasureTheory.Function.Lp.Translation
 import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Translation increments of maps on the strip in `W^{1,p}`

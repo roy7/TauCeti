@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Group.Matrix
-public import TauCeti.NumberTheory.Padics.GeneralLinearGroup.Iwahori.Character
+import TauCeti.NumberTheory.Padics.GeneralLinearGroup.Iwahori.Character
 public import TauCeti.NumberTheory.Padics.GeneralLinearGroup.Iwahori.Representation
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 public import TauCeti.RepresentationTheory.Smooth.Basic
@@ -23,6 +23,9 @@ import TauCeti.Topology.Algebra.Group.Profinite.ProP.Iwahori
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Iwahori
 import TauCeti.Topology.Algebra.Ring.Compact
+import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Irreducible smooth representations of `U₀(ℓ)` and its normaliser in characteristic `ℓ`

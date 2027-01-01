@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.Basic
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Regular.Matrix
+import TauCeti.Algebra.TypeAHeckeAlgebra.Regular.Matrix
 public import TauCeti.GroupTheory.Perm.Coxeter
+public import TauCeti.GroupTheory.Coxeter.Hecke.Matrix
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Reverse
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # PBW coordinates and generator matrices for the regular shuffle module

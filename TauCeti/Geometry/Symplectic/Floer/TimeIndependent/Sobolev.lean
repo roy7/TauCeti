@@ -8,10 +8,14 @@ module
 public import TauCeti.Analysis.ODE.TrajectoryOperator
 public import TauCeti.Analysis.Sobolev.Cylinder.Slice.ZeroMode
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
-public import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.NonzeroModes
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.NonzeroModes
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Integral.Rectangle
+import TauCeti.Analysis.Sobolev.Strip.Operator
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Sobolev realization of the linearized operator along a time-independent cylinder

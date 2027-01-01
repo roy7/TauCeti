@@ -14,6 +14,7 @@ import TauCeti.Algebra.Lie.InvariantForm.Positive
 import TauCeti.Algebra.Lie.Killing.Perfect
 import TauCeti.Algebra.Lie.Solvable.Basic
 import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.Algebra.Lie.Orthogonal.Basic
 
 /-!
 # The Killing form, centre and derived algebra of `𝔲(n)`

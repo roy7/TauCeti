@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.DegreeZero
-public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedCochainComplex
+import TauCeti.Geometry.Manifold.Morse.Boundary.DegreeZero
+import TauCeti.Geometry.Manifold.Morse.Boundary.SignedCochainComplex
 public import TauCeti.Geometry.Manifold.Morse.Boundary.WittenIntegral
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Witten integration map in degree zero

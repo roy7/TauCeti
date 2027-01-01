@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Kernel.Composition.WithDensity
-public import TauCeti.Probability.Distributions.Gaussian.Pi
+import TauCeti.Probability.Distributions.Gaussian.Pi
 public import TauCeti.Probability.Hopfield.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Gaussian representation of the Hopfield partition function

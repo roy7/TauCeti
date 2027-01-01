@@ -11,6 +11,12 @@ import TauCeti.Analysis.InnerProductSpace.Euclidean.VerticalRotation
 import TauCeti.Analysis.ODE.ScalarLinear
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.SpecialFunctions.Sqrt
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The first return of the spherical pendulum

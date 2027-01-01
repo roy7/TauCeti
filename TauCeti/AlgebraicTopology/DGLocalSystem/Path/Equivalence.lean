@@ -10,6 +10,7 @@ public import Mathlib.CategoryTheory.Localization.LocalizerMorphism
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.CompositeChange
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Unit
 public import TauCeti.CategoryTheory.Localization.LocalizerMorphism
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Changing the basepoint is an equivalence of derived categories

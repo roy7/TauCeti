@@ -9,8 +9,12 @@ import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
-public import TauCeti.KnotTheory.Grid.Grading.Change
-public import TauCeti.KnotTheory.Grid.Rectangle.Squares
+import TauCeti.KnotTheory.Grid.Grading.Change
+import TauCeti.KnotTheory.Grid.Rectangle.Squares
+import TauCeti.KnotTheory.Grid.Rectangle.Swap
+public import TauCeti.KnotTheory.Grid.Rectangle.Basic
+public import TauCeti.KnotTheory.Grid.Gradings
+import TauCeti.KnotTheory.Grid.JFunction.Count
 
 /-!
 # The grading changes across a rectangle are marking counts

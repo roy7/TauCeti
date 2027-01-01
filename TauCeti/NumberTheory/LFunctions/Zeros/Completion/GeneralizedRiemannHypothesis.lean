@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Meromorphic.ZeroFree
+import TauCeti.Analysis.Meromorphic.ZeroFree
 public import TauCeti.NumberTheory.LFunctions.Continued.Basic
-public import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
+import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
 public import TauCeti.NumberTheory.LFunctions.Zeros.CriticalLine
 import TauCeti.Analysis.Meromorphic.Divisor
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.ZeroReflection
 import TauCeti.NumberTheory.LFunctions.Continued.Dirichlet
+import TauCeti.NumberTheory.LFunctions.GammaFactor.Order
+import TauCeti.NumberTheory.LSeries.CompletedRiemannZeta
+import TauCeti.Analysis.Meromorphic.Conj
 
 /-!
 # The generalized Riemann hypothesis for analytic L-function records

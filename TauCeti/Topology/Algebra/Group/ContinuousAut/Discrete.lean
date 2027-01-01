@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
+public import TauCeti.GroupTheory.Automorphism.Outer.Basic
 
 /-!
 # Continuous automorphisms of a discrete group

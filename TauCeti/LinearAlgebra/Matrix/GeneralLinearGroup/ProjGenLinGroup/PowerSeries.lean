@@ -5,9 +5,11 @@ Authors: jcguu95
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Transvection.Generation
-public import TauCeti.RingTheory.PowerSeries.Hensel
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Transvection.Generation
+import TauCeti.RingTheory.PowerSeries.Hensel
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Elementary
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
+public import Mathlib.RingTheory.PowerSeries.Basic
 
 /-!
 # Projective transvections over formal power series

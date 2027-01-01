@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Iwasawa.Delta
-public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
+import TauCeti.RingTheory.Polynomial.Distinguished
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # The cyclotomic-primary submodule

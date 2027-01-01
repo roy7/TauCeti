@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.DG.Twisted.Complex
 public import Mathlib.LinearAlgebra.Finsupp.Pi
 public import Mathlib.LinearAlgebra.Finsupp.LSum
+public import TauCeti.Algebra.Homology.DG.Module.Defs
 
 /-!
 # Row-finite twisted free differential graded left modules

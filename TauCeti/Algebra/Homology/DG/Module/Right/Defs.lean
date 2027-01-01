@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Module.Defs
+import TauCeti.Algebra.Homology.DG.Module.Defs
 public import TauCeti.Algebra.Module.GradedModule.Opposite
+public import TauCeti.Algebra.Homology.DG.Algebra.Defs
+import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # Differential graded right modules

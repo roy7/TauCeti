@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
-public import TauCeti.FieldTheory.Galois.Restriction
-public import TauCeti.FieldTheory.IsSepClosed
+import TauCeti.FieldTheory.Galois.Restriction
+import TauCeti.FieldTheory.IsSepClosed
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 
 /-!

@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.Extraction
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Extraction
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.FusionBasis.Comap
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.Gauge.Basic
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Gauge.Basic
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Gauge.Relabeling
 import TauCeti.LinearAlgebra.Matrix.Kronecker.BlockDiagonal
-import TauCeti.LinearAlgebra.Matrix.Module
+public import TauCeti.LinearAlgebra.Matrix.Module
 
 /-!
 # Gauge transformations of fusion bases

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Gluing
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Gluing
 public import TauCeti.RingTheory.IntegralOrder.Basic
-public import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.RingTheory.TensorProduct.Maps
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Completion of the integral closure

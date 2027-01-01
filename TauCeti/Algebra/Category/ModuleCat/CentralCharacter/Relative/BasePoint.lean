@@ -9,9 +9,9 @@ public import Mathlib.CategoryTheory.ObjectProperty.Equivalence
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Action
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.Action
 public import TauCeti.Algebra.Subalgebra.Center.BaseChange
-public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.Linear
-public import TauCeti.CategoryTheory.Monoidal.Action.StrongTrans
-public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.Linear
+import TauCeti.CategoryTheory.Monoidal.Action.StrongTrans
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 public import TauCeti.RingTheory.TensorProduct.Basic
 
 /-!

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.ChartLocally
 public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Pair.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.OpenImmersion
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Morphisms of pre-adic spaces locally of finite type

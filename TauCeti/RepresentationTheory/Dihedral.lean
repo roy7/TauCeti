@@ -9,14 +9,16 @@ public import Mathlib.GroupTheory.SpecificGroups.Dihedral
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
-public import TauCeti.RepresentationTheory.Irreducible.ConjugatePow
-public import TauCeti.RepresentationTheory.Irreducible.Spanning
+import TauCeti.RepresentationTheory.Irreducible.ConjugatePow
+import TauCeti.RepresentationTheory.Irreducible.Spanning
 public import TauCeti.RepresentationTheory.OfGL
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Group.AddChar.Basic
 import TauCeti.Data.ZMod.Basic
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Basic
+public import Mathlib.RepresentationTheory.Irreducible
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 
 /-!
 # The two-dimensional representation of a dihedral group induced from a rotation character

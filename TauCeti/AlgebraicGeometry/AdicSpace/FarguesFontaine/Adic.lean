@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.IntervalChart
+import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.IntervalChart
 public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.PreAdicSpace
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyTate
-public import TauCeti.Analysis.SpecialFunctions.Pow.NNRat
+import TauCeti.Analysis.SpecialFunctions.Pow.NNRat
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.RationalOpen
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Frobenius orbit space as an adic space

@@ -10,7 +10,7 @@ public import Mathlib.CategoryTheory.Preadditive.Opposite
 public import Mathlib.RingTheory.Finiteness.Small
 public import Mathlib.RepresentationTheory.Character
 public import Mathlib.RepresentationTheory.Rep.Res
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 import TauCeti.LinearAlgebra.Trace.Basic
 
 /-!

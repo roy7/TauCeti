@@ -13,6 +13,7 @@ import TauCeti.Analysis.Normed.Field.Basic
 import TauCeti.Analysis.Normed.Ring.Basic
 import TauCeti.RingTheory.PowerSeries.Entire.Eval
 import TauCeti.RingTheory.PowerSeries.Restricted
+import TauCeti.RingTheory.PowerSeries.GaussNorm
 
 /-!
 # Pointwise convergence of power series in normed extensions

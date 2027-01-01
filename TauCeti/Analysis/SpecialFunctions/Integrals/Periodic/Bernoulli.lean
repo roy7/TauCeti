@@ -9,7 +9,7 @@ public import Mathlib.MeasureTheory.Integral.Bochner.Set
 public import Mathlib.MeasureTheory.Integral.IntegrableOn
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import Mathlib.NumberTheory.ZetaValues
-public import TauCeti.Analysis.Complex.SlitPlane
+import TauCeti.Analysis.Complex.SlitPlane
 import Mathlib.MeasureTheory.Function.Floor
 import TauCeti.Analysis.Complex.Sector.Bounds
 import TauCeti.Analysis.SpecialFunctions.Integrals.HalfLineRational

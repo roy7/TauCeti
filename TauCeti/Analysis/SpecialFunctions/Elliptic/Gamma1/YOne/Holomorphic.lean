@@ -10,6 +10,9 @@ public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateNormalForm.Analytic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
 import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Subscheme
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The uniformisation of `Y₁(N)` is holomorphic

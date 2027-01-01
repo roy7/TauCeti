@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.AddSubgroup.CharacterAnnihilator
-public import TauCeti.LinearAlgebra.BilinearForm.Basic
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
+import TauCeti.LinearAlgebra.BilinearForm.Basic
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
 public import TauCeti.NumberTheory.LocalField.AddChar.Conductor
+public import Mathlib.LinearAlgebra.BilinearForm.DualLattice
+public import Mathlib.Algebra.Module.Lattice.Full
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Dual lattices for a character pairing over a nonarchimedean local field

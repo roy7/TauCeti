@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundleMap
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundleMap
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Density
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundleMap.Ext
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundleMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bundle-valued distribution densities with wave front set in a cone, and their normal topology

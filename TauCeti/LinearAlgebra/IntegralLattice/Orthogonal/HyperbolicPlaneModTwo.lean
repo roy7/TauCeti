@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.AntipodalPairs.ModTwo
-public import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.Unimodular
-public import TauCeti.LinearAlgebra.IntegralLattice.Examples
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.ModTwo
+import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.Unimodular
+import TauCeti.LinearAlgebra.IntegralLattice.Examples
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.ModTwo
+public import TauCeti.LinearAlgebra.IntegralLattice.Quadratic
+public import TauCeti.LinearAlgebra.QuadraticForm.ModTwo
+public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Norms in the classes modulo two of `U ⊕ N`

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.Hyperexponential.Basic
 import TauCeti.Geometry.Convex.ConvexSpace.Defs
+import TauCeti.Probability.Distributions.Exponential.Basic
 
 /-!
 # Operations on hyperexponential laws

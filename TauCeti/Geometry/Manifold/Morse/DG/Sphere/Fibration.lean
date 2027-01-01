@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.Fibration
-public import TauCeti.Geometry.Manifold.Morse.DG.Sphere.AttachingCoefficient
+import TauCeti.Geometry.Manifold.Morse.DG.Sphere.AttachingCoefficient
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Boundary
+import TauCeti.Geometry.Manifold.Morse.DG.Sphere.PathLoop
+public import TauCeti.AlgebraicTopology.DGLocalSystem.SphereResolution
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The fibration theorem for the height function of the sphere

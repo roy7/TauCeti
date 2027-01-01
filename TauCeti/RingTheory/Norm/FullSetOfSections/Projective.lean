@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 public import TauCeti.RingTheory.Norm.FullSetOfSections.Basic
 public import TauCeti.RingTheory.Norm.Projective
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Full sets of sections of finite locally free algebras

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Family
+import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Family
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Jet
+public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
 
 /-!
 # Stability of positive scalar curvature in metric families

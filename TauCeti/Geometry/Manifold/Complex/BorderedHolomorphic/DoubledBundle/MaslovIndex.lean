@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
 public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
 public import TauCeti.Topology.VectorBundle.FiniteRank.DoubleAlong.WhitneySum
 public import TauCeti.Topology.VectorBundle.FiniteRank.FirstChernClass
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Maslov index of a bundle pair

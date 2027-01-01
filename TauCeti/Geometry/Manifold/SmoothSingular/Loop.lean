@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.AddCircle
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
 public import TauCeti.Geometry.Manifold.SmoothSingular.Period
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+import TauCeti.Topology.Instances.AddCircle.Loops
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Periods on loops

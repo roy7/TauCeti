@@ -8,9 +8,10 @@ module
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.Topology.ContinuousMap.Star
 public import Mathlib.Topology.UniformSpace.ProdApproximation
-public import TauCeti.Algebra.Star.TensorProductLift
+import TauCeti.Algebra.Star.TensorProductLift
 import Mathlib.Topology.ContinuousMap.StoneWeierstrass
 import Mathlib.Topology.Separation.CompletelyRegular
+public import Mathlib.RingTheory.TensorProduct.Basic
 
 /-!
 # The star homomorphism `C(X) ⊗ C(Y) → C(X × Y)`

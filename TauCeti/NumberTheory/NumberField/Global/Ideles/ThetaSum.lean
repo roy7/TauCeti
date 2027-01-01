@@ -17,6 +17,10 @@ import TauCeti.NumberTheory.NumberField.Global.Adeles.GeneralizedIndex
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.FractionalIdeal
 import TauCeti.Topology.Algebra.Module.Submodule
 import TauCeti.Topology.MetricSpace.DiscreteAddSubgroup
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.NumberTheory.NumberField.Countable
+import TauCeti.RingTheory.DedekindDomain.Countable
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
 
 /-!
 # Idelic theta sums as Riemann sums

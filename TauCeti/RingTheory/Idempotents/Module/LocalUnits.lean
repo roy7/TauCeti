@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.DirectSum.Decomposition
-public import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.RingTheory.Idempotents.Module
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # Orthogonal idempotents whose finite sums are local units on a module

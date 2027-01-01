@@ -13,6 +13,8 @@ import TauCeti.LinearAlgebra.Charpoly.Semiconj
 import TauCeti.LinearAlgebra.End.FiniteOrder
 import TauCeti.RepresentationTheory.Dual
 import TauCeti.RepresentationTheory.Invariants.FiniteImage
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Local polynomials of direct sums and contragredients

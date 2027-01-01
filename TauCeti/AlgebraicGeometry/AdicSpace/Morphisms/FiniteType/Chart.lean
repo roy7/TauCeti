@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.PlusWeaklyFiniteType
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Open
-public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Pair.Discrete
+import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.PlusWeaklyFiniteType
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Open
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Pair.Discrete
 
 import Mathlib.RingTheory.RingHom.FiniteType
 import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Chart
 import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyOfFiniteType.Local
 import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Cancel
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Discrete
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Comp
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Morphisms of adic spaces locally of finite type

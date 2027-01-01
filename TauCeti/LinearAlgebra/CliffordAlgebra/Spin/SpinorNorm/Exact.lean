@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Exact.Basic
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.DoubleCover
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The exact Spin comparison sequence

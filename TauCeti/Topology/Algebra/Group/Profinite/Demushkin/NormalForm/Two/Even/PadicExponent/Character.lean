@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Character
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Prescription
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Character
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Prescription
 import TauCeti.Algebra.Group.Subgroup.ZPowers
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.PadicExponent.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Equiv
+import TauCeti.NumberTheory.Padics.GeneratedClosedSubgroups
+public import TauCeti.NumberTheory.Padics.DyadicUnits
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The canonical character of the even-rank dyadic normal form with a `2`-adic exponent

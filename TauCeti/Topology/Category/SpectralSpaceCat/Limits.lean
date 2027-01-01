@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Category.SpectralSpaceCat
-public import TauCeti.Topology.Spectral.Limits.Maps
+import TauCeti.Topology.Spectral.Limits.Maps
+public import TauCeti.Topology.Spectral.Limits.Basic
 
 /-!
 # Limits of spectral spaces

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Complex.TateTwist
-public import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Action
-public import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Basic
+import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Action
+import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Basic
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Graded
 public import TauCeti.RingTheory.Perfectoid.BDeRham.PadicComplex
+public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+import TauCeti.RingTheory.Perfectoid.Padic
 
 /-!
 # The graded pieces of `B_dR` of `ℂ_p` are Tate twists

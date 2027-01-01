@@ -11,7 +11,7 @@ public import Mathlib.LinearAlgebra.Quotient.Basic
 public import Mathlib.RingTheory.GradedAlgebra.AlgHom
 public import Mathlib.RingTheory.GradedAlgebra.Basic
 import TauCeti.Algebra.DirectSum.HomogeneousExtend
-import TauCeti.Algebra.Module.GradedModule.Quotient
+public import TauCeti.Algebra.Module.GradedModule.Quotient
 import TauCeti.RingTheory.Ideal.IsAugmentation
 
 /-!

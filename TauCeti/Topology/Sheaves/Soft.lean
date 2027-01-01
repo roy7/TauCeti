@@ -16,6 +16,11 @@ import TauCeti.Topology.Sheaves.Exact
 import TauCeti.Topology.Sheaves.Flasque.Basic
 import TauCeti.Topology.Sheaves.Gluing
 import TauCeti.Topology.Sheaves.Presheaf
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Soft sheaves are acyclic

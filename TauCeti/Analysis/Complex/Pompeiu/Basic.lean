@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Convolution
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
-public import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
+import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
 public import TauCeti.Analysis.Complex.CauchyKernel
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Analysis.Complex.CauchyIntegral
@@ -21,6 +21,7 @@ import TauCeti.LinearAlgebra.Complex.Module
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.Analysis.Convolution.Holder
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
 
 /-!
 # The Cauchy–Pompeiu formula

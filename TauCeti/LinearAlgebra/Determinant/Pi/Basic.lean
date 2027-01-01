@@ -12,6 +12,7 @@ import Mathlib.LinearAlgebra.PiTensorProduct.Basis
 import Mathlib.RingTheory.SimpleModule.Rank
 import TauCeti.LinearAlgebra.ExteriorPower.Pi
 import TauCeti.RingTheory.GradedAlgebra.Supercommutativity.Permutation
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # Determinant lines of finite products

@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.TStructure
 public import Mathlib.CategoryTheory.ObjectProperty.Retract
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.HomologicalFunctor
+import TauCeti.Algebra.Homology.Monoidal.KFlat.HomologicalFunctor
 import TauCeti.Algebra.Homology.Monoidal.KFlat.Total
 import TauCeti.Algebra.Homology.Monoidal.Tensor.Bounded
+import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Linear
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Basic
+import TauCeti.Algebra.Homology.Bifunctor.Single
 
 /-!
 # Tor amplitude

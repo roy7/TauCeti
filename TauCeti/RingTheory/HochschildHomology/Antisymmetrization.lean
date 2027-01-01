@@ -7,11 +7,17 @@ module
 
 public import Mathlib.LinearAlgebra.Alternating.Basic
 public import TauCeti.RingTheory.HochschildHomology.Commutative
-public import TauCeti.RingTheory.HochschildHomology.Functoriality
+import TauCeti.RingTheory.HochschildHomology.Functoriality
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.GroupTheory.Perm.Basic
 import TauCeti.LinearAlgebra.PiTensorProduct.Fin
 import TauCeti.RingTheory.CyclicCohomology.Cochain
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.Tactic.Continuity
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Antisymmetrized Hochschild chains

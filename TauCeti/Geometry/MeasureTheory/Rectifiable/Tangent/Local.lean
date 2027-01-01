@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Approximate
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Uniqueness
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Approximate
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Uniqueness
+public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Cone
+public import TauCeti.Geometry.MeasureTheory.Rectifiable.Basic
 
 /-!
 # Approximate tangent planes in an open set

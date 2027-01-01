@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Affine.Cycle.Type
+import TauCeti.GroupTheory.SpecificGroups.Affine.Cycle.Type
 import TauCeti.FieldTheory.Finite.FrobeniusFixed
 import Mathlib.Tactic.Ring
+public import TauCeti.GroupTheory.SpecificGroups.Affine.Basic
+public import TauCeti.GroupTheory.Perm.Partition
 
 /-!
 # Separating affine monodromies by a power of a translation

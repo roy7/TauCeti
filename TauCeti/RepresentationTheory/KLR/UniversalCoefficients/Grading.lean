@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.Module.GradedModule.Trivial
 public import TauCeti.RepresentationTheory.KLR.UniversalCoefficients.PolynomialExtension
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 public import TauCeti.LinearAlgebra.Graded.ExtendByZero
+public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Missing-degree grading of universal filtered coefficients

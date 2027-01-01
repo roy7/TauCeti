@@ -8,6 +8,7 @@ module
 public import Mathlib.FieldTheory.Perfect
 public import Mathlib.RingTheory.Localization.Defs
 import TauCeti.RingTheory.Perfect.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Localizations of perfect rings

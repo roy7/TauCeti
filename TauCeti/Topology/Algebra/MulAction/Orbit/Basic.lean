@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Topology.Constructible.Jacobson
+import TauCeti.Topology.Constructible.Jacobson
 public import Mathlib.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Constructible.Basic
+public import Mathlib.Topology.JacobsonSpace
+public import Mathlib.Topology.Constructible
 
 /-!
 # Constructible orbits are locally closed

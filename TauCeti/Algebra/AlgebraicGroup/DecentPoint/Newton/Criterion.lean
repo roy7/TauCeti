@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DecentPoint.Newton.Morphism
+import TauCeti.Algebra.AlgebraicGroup.DecentPoint.Newton.Morphism
 import TauCeti.Algebra.AlgebraicGroup.BaseChange.ScalarConjugation
 import TauCeti.Algebra.AlgebraicGroup.DecentPoint.Newton.Slopes
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.SlopeSpace.Centralizer
 import TauCeti.Algebra.DirectSum.Internal
+public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.SlopeSpace.Basic
+public import TauCeti.Algebra.AlgebraicGroup.DecentPoint.Basic
+public import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.ScalarConjugation
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
 
 /-!
 # A criterion for a point to be decent

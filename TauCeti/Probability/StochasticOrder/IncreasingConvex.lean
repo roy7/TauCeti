@@ -17,6 +17,7 @@ import TauCeti.MeasureTheory.Integral.LayerCake
 import TauCeti.MeasureTheory.Integral.StopLoss
 import TauCeti.Probability.Quantile.StopLoss
 import TauCeti.Probability.StochasticOrder.Integral
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The increasing convex order

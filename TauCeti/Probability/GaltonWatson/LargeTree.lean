@@ -16,6 +16,7 @@ import TauCeti.Probability.GaltonWatson.PrefixDomination
 import TauCeti.Probability.GaltonWatson.Regeneration
 import TauCeti.Probability.GaltonWatson.TailBounds
 import TauCeti.Probability.ProductMeasure
+import TauCeti.Probability.GaltonWatson.VertexCount
 
 /-!
 # A tree with at least `n` vertices inside a forest

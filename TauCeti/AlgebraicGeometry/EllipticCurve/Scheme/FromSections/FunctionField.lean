@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FromSections.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.BaseChange
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FunctionField
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Defs
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Generic first coordinate of a plane cubic defined by sections

@@ -7,13 +7,15 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Galois
 public import TauCeti.Topology.Algebra.Group.Semidirect.Product
-public import TauCeti.Topology.Connected.TotallyDisconnected
+import TauCeti.Topology.Connected.TotallyDisconnected
 import Mathlib.Analysis.Complex.Convex
 import Mathlib.Data.Set.Card
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.GroupTheory.SemidirectProduct.CyclicTwo
 import TauCeti.GroupTheory.SemidirectProduct
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.FieldTheory.Galois.Complex
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The complex L-group of the real norm-one torus

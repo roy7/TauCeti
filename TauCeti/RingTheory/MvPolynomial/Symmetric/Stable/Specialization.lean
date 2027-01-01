@@ -8,11 +8,14 @@ module
 public import Mathlib.RingTheory.PowerSeries.Basic
 public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.HopfAlgebra
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Omega
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.PowerSum
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Omega
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.PowerSum
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Specializations of the symmetric functions and their convolution

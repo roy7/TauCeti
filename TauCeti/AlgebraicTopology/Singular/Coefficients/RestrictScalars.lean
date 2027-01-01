@@ -7,11 +7,15 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
-public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Pairing
-public import TauCeti.AlgebraicTopology.Singular.Coefficients.MapCoefficients
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Pairing
+import TauCeti.AlgebraicTopology.Singular.Coefficients.MapCoefficients
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.MapCoefficients
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # Singular chains and homology under a change of coefficient ring

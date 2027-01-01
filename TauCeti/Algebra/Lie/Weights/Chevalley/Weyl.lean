@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Weights.Chevalley.Automorphism
+import TauCeti.Algebra.Lie.Weights.Chevalley.Automorphism
+public import TauCeti.Algebra.Lie.Weights.Chevalley.System
+public import TauCeti.Algebra.Lie.Sl2.Weyl.Automorphism
+public import Mathlib.Algebra.Lie.Weights.RootSystem
 
 /-!
 # The Weyl automorphisms of a Chevalley system

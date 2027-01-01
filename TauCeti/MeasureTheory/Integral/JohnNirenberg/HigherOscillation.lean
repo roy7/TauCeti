@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.JohnNirenberg
+import TauCeti.MeasureTheory.Integral.JohnNirenberg
 public import TauCeti.MeasureTheory.Integral.MaximalFunction
 import TauCeti.MeasureTheory.Integral.Lebesgue.Rpow.LeExp
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
 
 /-!
 # Higher mean oscillations of functions of bounded mean oscillation

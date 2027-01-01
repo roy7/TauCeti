@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
 public import TauCeti.Geometry.Symplectic.SymplecticTransport
 import Mathlib.Tactic.FinCases
 import TauCeti.LinearAlgebra.BilinearForm.Isometry.WittExtension
+import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 
 /-!
 # Witt's extension theorem for symplectic vector spaces

@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
-public import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
-public import TauCeti.Geometry.Lie.Basic
-public import TauCeti.Topology.Algebra.ProperAction.Basic
-public import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Geometry.Lie.Basic
+import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Topology.FiberBundle.Separation
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Cotangent lifts of diffeomorphisms

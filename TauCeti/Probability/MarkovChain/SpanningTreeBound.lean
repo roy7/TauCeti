@@ -8,6 +8,8 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 public import TauCeti.Probability.MarkovChain.CoverTime
 import TauCeti.Combinatorics.SimpleGraph.Walk.DoubleTracing
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The spanning tree bound on the mean cover time

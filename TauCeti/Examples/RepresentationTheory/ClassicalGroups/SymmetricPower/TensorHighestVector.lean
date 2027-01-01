@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.TensorHighestVector
+import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.TensorHighestVector
 
 /-!
 # Highest weight vectors of tensor products of binary forms in small degree

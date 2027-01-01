@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.XPow.SubC
-public import TauCeti.Analysis.Complex.Minpoly
+import TauCeti.Algebra.Polynomial.XPow.SubC
+import TauCeti.Analysis.Complex.Minpoly
 public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # The place of `X ^ 2 + 1` on a rational function field

@@ -12,6 +12,8 @@ import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.PDE.WeakLaplacian
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Green
 import TauCeti.Geometry.Euclidean.Volume.Measure
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Consistency of the symmetric interior penalty method

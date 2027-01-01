@@ -7,11 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
 public import TauCeti.AlgebraicGeometry.Sites.Fppf.SheafLift
-public import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
+import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.Pushforward
 import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.ExactSequences
 
 /-!
 # Fppf cohomology on the big site

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.Moment
+import TauCeti.Analysis.HeisenbergModel.Fock.Moment
 public import TauCeti.RingTheory.MvPolynomial.JetPairing.Basic
 public import TauCeti.RingTheory.MvPolynomial.LinearSubst
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Star
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.RingTheory.MvPolynomial.JetPairing.LinearSubstitution
+public import TauCeti.Analysis.HeisenbergModel.Fock.PolynomialVector
 
 /-!
 # The Fischer pairing of polynomial vectors in the Fock model

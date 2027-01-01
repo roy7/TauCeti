@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Units
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Units
 
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Expand
 import TauCeti.RingTheory.Localization.Int
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Laurent
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Units of integral cyclotomic completions

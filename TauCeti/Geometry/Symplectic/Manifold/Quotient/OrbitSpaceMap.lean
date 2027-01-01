@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.SliceChart
+import TauCeti.Geometry.Symplectic.Manifold.SliceChart
 public import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
 
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
@@ -13,6 +13,10 @@ import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Manifold.GroupAction.InvariantForm
 import TauCeti.Geometry.Manifold.GroupAction.Slice.Chart
 import TauCeti.Topology.Algebra.GroupAction.SliceChart
+import TauCeti.Geometry.Manifold.GroupAction.Slice.FiniteIsotropy
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Symplectic maps between orbit spaces

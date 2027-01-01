@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
-public import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
+import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
 public import TauCeti.Topology.ContinuousMap.UnparametrizedMap
 import TauCeti.Geometry.Symplectic.Manifold.Sphere.ProductCurve
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+public import TauCeti.Geometry.Manifold.TwoForm.Basic
+public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Moduli spaces of pseudoholomorphic spheres of a given area

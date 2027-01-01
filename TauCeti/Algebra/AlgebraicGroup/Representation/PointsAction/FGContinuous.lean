@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
-public import TauCeti.RepresentationTheory.Smooth.UnitProOrder
+import TauCeti.RepresentationTheory.Smooth.UnitProOrder
 import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
+public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
+public import TauCeti.RepresentationTheory.Smooth.Basic
+public import TauCeti.Topology.Algebra.Module.FGContinuous.Basic
 
 /-!
 # FG-continuous homomorphisms to the points of an affine group

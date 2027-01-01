@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
 public import Mathlib.Data.ZMod.Defs
 public import Mathlib.Algebra.Ring.Parity
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Matrices modulo four with a fixed point of order two

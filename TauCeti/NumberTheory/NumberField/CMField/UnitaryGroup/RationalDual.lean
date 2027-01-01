@@ -16,6 +16,8 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PointLattice.Basic
 import TauCeti.NumberTheory.NumberField.Discriminant.TraceDual.Bound
 import TauCeti.NumberTheory.NumberField.Discriminant.TraceDual.Pairing
 import TauCeti.RingTheory.DedekindDomain.Different.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Length bounds for the trace dual of a rational Hermitian frame lattice

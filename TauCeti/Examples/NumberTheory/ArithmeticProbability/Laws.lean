@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticProbability.Laws
+import TauCeti.NumberTheory.ArithmeticProbability.Laws
 
 /-!
 # Examples of laws of arithmetic observations

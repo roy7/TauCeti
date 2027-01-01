@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.Sl2.Weyl.Automorphism
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
 import TauCeti.Algebra.Lie.AdjointAction.AssociativeDividedPower
 import TauCeti.Algebra.Lie.UniversalEnveloping.InnerAutomorphism
+public import TauCeti.RingTheory.DividedPowers.Associative
 
 /-!
 # Subrings of the enveloping algebra stable under inner automorphisms of the Lie algebra

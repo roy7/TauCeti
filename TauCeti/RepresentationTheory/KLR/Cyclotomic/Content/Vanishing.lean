@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Restrict
 import TauCeti.RepresentationTheory.KLR.Cyclotomic.Vanishing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Cyclotomic vanishing for arbitrary colour sets

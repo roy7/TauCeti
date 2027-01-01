@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.Algebra.Valued.WithVal
 public import Mathlib.Topology.UniformSpace.CompleteSeparated
 public import TauCeti.RingTheory.NovikovSeries.Valuation
+import TauCeti.Algebra.Order.Hom.Basic
 
 /-!
 # The period topology on fraction fields of Novikov rings

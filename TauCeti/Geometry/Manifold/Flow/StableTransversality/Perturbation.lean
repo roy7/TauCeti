@@ -17,6 +17,10 @@ import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow.Locality
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.Sard.Transversality.Basic
 import TauCeti.Topology.Order.Compact
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Making an unstable and a stable set transverse

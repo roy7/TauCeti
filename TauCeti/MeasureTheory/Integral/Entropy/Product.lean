@@ -7,7 +7,9 @@ module
 
 public import TauCeti.MeasureTheory.Integral.Entropy.Basic
 import TauCeti.InformationTheory.KullbackLeibler.Convex
-public import TauCeti.MeasureTheory.Integral.Prod.MulLog
+import TauCeti.MeasureTheory.Integral.Prod.MulLog
+import TauCeti.MeasureTheory.Integral.Prod.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Functional entropy and product measures

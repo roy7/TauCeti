@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Index
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.CanonicalClass
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Index
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.CanonicalClass
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.IncidenceSign
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CanonicalClass
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal index of an embedded pseudoholomorphic curve is `A · A - κ · A`

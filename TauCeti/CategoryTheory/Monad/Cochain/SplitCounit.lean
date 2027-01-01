@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.CosimplicialObject.Op
-public import TauCeti.AlgebraicTopology.ExtraCodegeneracy
+import TauCeti.AlgebraicTopology.CosimplicialObject.Op
+import TauCeti.AlgebraicTopology.ExtraCodegeneracy
 public import TauCeti.CategoryTheory.Monad.Cochain.Basic
-public import TauCeti.CategoryTheory.Monad.SimplicialResolution.SplitCounit
+import TauCeti.CategoryTheory.Monad.SimplicialResolution.SplitCounit
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.Algebra.Homology.SingleHomology

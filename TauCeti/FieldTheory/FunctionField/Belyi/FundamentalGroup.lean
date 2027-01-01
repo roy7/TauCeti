@@ -9,6 +9,9 @@ public import TauCeti.FieldTheory.FunctionField.Belyi.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.MaximalUnramified
 import TauCeti.FieldTheory.FunctionField.Belyi.Radical
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Galois group of the maximal extension of `k(t)` unramified outside `0`, `1`, `∞`

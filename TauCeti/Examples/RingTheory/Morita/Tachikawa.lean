@@ -12,6 +12,44 @@ import TauCeti.Algebra.Category.FGModuleCat.Injective
 import TauCeti.Algebra.Category.FGModuleCat.Zero
 import TauCeti.Algebra.Category.ModuleCat.CartanMap.Morita
 import TauCeti.Algebra.Category.ModuleCat.End
+public import Mathlib.Algebra.Quotient
+public import Mathlib.Algebra.Module.LinearMap.Defs
+import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.AdditiveClosure
+import TauCeti.Algebra.Category.FGModuleCat.KrullSchmidt
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import TauCeti.Algebra.Module.Injective.Envelope.Existence
+import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Projective
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.Algebra.Module.Submodule.Essential
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts.Retract
+import TauCeti.CategoryTheory.Preadditive.Endomorphism
+import TauCeti.Algebra.Category.ModuleCat.Quotient
+import TauCeti.CategoryTheory.GrothendieckGroup.ProjectiveResolution
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Sum
+import TauCeti.Algebra.Homology.ShortComplex.Opposite
+import TauCeti.CategoryTheory.Preadditive.Mono
+import TauCeti.Algebra.Category.ModuleCat.Equivalence
+import TauCeti.Algebra.Category.ModuleCat.Subobject
+import TauCeti.CategoryTheory.Subobject.Equivalence
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.Adjunction.Additive
+import TauCeti.CategoryTheory.Limits.Shapes.Kernels
+import TauCeti.RingTheory.LocalRing.Residue
+import TauCeti.RingTheory.Jacobson.MulOpposite
+import TauCeti.Algebra.Module.SpanRank
+import TauCeti.RingTheory.Length
+import TauCeti.Algebra.Module.Torsion.QuotientLinearMap
+import TauCeti.Algebra.Module.LinearMap.End
+import TauCeti.Order.CompactlyGenerated
+import TauCeti.Algebra.Module.Injective.SelfInjective
+import TauCeti.Algebra.Module.Injective.Hom
+import TauCeti.Algebra.Ring.Units
+import TauCeti.Algebra.Module.Submodule.Pointwise
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Tests: generator-cogenerators and the Morita-Tachikawa correspondence

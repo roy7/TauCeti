@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
-public import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.LinearAlgebra.End.Basic
 -- Baer's criterion for divisible groups, used only in `torusPointMap_surjective_of_injective`.
 import Mathlib.Algebra.Category.Grp.Injective
+import TauCeti.Algebra.GroupWithZero.Units.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
+import Mathlib.Algebra.EuclideanDomain.Int
+import Mathlib.RingTheory.Noetherian.Basic
 
 /-!
 # Character maps of endomorphisms of a split torus

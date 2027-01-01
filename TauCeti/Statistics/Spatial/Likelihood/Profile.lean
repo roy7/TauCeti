@@ -9,6 +9,7 @@ public import TauCeti.Probability.Distributions.Gaussian.Density
 public import TauCeti.Statistics.Spatial.Kriging.ClosedForm
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.SpecialFunctions.Log.SubMulLog
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The profile likelihood of a Gaussian linear model with correlated errors

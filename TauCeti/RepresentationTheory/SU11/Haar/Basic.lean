@@ -15,6 +15,11 @@ import TauCeti.MeasureTheory.Group.Circle
 import TauCeti.MeasureTheory.Measure.ChangeOfVariables
 import TauCeti.MeasureTheory.Measure.Prod
 import TauCeti.RepresentationTheory.SU11.Haar.Radial
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Topology.Metrizable.Urysohn
 
 /-!
 # The Haar measure of `SU(1,1)` in Euler angles

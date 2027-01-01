@@ -7,6 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Multilinear.Curry
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Real
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Mixed intersection numbers of classes pulled back along two morphisms

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.RootDiscr
+import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.RootDiscr
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.NumberTheory.Chebyshev.Basic
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.NumberTheory.PrimeFactors.Bounds
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+public import Mathlib.RingTheory.Unramified.Locus
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Discriminant bounds under restricted ramification

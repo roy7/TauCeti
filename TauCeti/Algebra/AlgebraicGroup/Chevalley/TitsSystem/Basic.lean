@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Quotient
-public import TauCeti.GroupTheory.TitsSystem.Comap
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Quotient
+import TauCeti.GroupTheory.TitsSystem.Comap
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Multiplication
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.RankOne
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Word
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.GroupTheory.DoubleCoset.Map
 import TauCeti.LinearAlgebra.RootSystem.SimpleReflections
+public import TauCeti.GroupTheory.TitsSystem.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Borel
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Elementary
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Borel
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The Tits system of a Chevalley datum

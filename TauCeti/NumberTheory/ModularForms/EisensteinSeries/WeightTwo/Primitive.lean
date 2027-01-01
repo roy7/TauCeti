@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.ConstantTerm
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.ConstantTerm
 import TauCeti.NumberTheory.ModularForms.Cusps.Residue
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.GammaSet
 import TauCeti.Analysis.PSeries.RowSums
+public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Weighted
+public import Mathlib.NumberTheory.ModularForms.CuspFormSubmodule
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weight-two cusp–Eisenstein decomposition at level `Γ(N)`

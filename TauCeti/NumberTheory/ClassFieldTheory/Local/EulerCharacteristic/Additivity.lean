@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Index.Exact
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.RightExact
+import TauCeti.GroupTheory.Index.Exact
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.RightExact
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
 import TauCeti.RepresentationTheory.Homological.ContCohomology.NatCardComparison
+import TauCeti.NumberTheory.ClassFieldTheory.FiniteCohomology.DegreeTwo
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Additivity of the local Euler characteristic

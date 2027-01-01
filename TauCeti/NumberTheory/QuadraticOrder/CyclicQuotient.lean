@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.ZMod.Quotient.Ring
+import TauCeti.Data.ZMod.Quotient.Ring
 public import TauCeti.NumberTheory.QuadraticOrder.Basic
 public import Mathlib.Algebra.QuadraticAlgebra.Discriminant
 public import Mathlib.RingTheory.Ideal.Operations

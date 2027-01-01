@@ -14,6 +14,8 @@ public import TauCeti.Probability.Distributions.Gibbs.Basic
 import TauCeti.Analysis.SpecialFunctions.BinaryEntropy
 import TauCeti.Data.Fintype.BoolFun
 import TauCeti.Data.Set.Pi
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The Curie–Weiss law

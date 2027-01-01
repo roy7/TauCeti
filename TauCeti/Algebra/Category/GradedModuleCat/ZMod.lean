@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Algebra.RestrictScalars
 public import Mathlib.Algebra.Module.ZMod
 public import TauCeti.Algebra.Category.GradedModuleCat.Basic
+public import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # Graded modules over algebras over `ℤ/n`

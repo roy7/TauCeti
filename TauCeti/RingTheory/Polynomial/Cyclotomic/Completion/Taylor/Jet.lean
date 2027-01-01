@@ -12,6 +12,7 @@ import TauCeti.Algebra.Polynomial.AlgebraMap
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Singleton
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Separable
 import TauCeti.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Leading coefficients and first-order jets of Taylor expansions

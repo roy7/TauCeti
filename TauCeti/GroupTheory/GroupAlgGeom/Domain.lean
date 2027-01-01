@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.CSA
+import TauCeti.GroupTheory.FreeGroup.CSA
 public import TauCeti.GroupTheory.GroupAlgGeom.Discrimination
+import Mathlib.GroupTheory.FreeGroup.Reduce
+public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Zero divisors and domains over a group of coefficients

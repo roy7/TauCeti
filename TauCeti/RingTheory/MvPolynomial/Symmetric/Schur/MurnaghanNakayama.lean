@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Partitions
+import TauCeti.Combinatorics.Young.Partitions
 public import TauCeti.Combinatorics.Young.RimHook
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+import TauCeti.Combinatorics.Young.Diagram
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Murnaghan–Nakayama rule for Schur polynomials

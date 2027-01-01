@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Bidirected
+import TauCeti.Combinatorics.Graph.Connectivity.Walk.Bidirected
 public import TauCeti.Combinatorics.Graph.Connectivity.Separator
-public import TauCeti.Combinatorics.Network.Menger.SetToSet
+import TauCeti.Combinatorics.Network.Menger.SetToSet
+import TauCeti.Combinatorics.Graph.Connectivity.Walk.Maps
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Fintype.Card
+import Mathlib.Tactic.NormNum.Basic
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 
 /-!
 # Menger's theorem between vertex sets in multigraphs

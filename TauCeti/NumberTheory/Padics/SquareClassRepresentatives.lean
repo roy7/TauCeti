@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
+import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
 import TauCeti.Algebra.Group.Even
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import TauCeti.NumberTheory.Padics.SerreSigns
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Rational representatives of the square classes of `ℚ_2`

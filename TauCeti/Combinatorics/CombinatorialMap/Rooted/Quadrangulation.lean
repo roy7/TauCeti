@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.CombinatorialMap.Quadrangulation
 public import TauCeti.Combinatorics.CombinatorialMap.Rooted.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Tutte's bijection between rooted planar maps and rooted planar quadrangulations

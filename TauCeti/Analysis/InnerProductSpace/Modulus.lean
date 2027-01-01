@@ -8,11 +8,12 @@ module
 public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs
 public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
-public import TauCeti.Analysis.InnerProductSpace.Gram.Factor
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.RealAlgebra
+import TauCeti.Analysis.InnerProductSpace.Gram.Factor
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.RealAlgebra
 import Mathlib.Analysis.InnerProductSpace.Completion
 
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Isometric
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # The modulus of a bounded operator

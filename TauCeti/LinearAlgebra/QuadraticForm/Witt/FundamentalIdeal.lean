@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Group.Subgroup.Lattice
 public import Mathlib.RingTheory.Ideal.Span
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Ring
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The fundamental ideal of the Witt ring

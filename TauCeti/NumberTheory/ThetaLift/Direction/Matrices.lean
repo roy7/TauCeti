@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ThetaLift.Direction.Congruences
-public import TauCeti.RingTheory.Valuation.AddValuation
+import TauCeti.RingTheory.Valuation.AddValuation
 public import Mathlib.Basic.ENNReal.Inv
 import TauCeti.Algebra.BigOperators.Group.Finset.Piecewise
 

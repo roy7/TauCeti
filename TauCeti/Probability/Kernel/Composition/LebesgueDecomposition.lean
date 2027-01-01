@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.Kernel.RadonNikodym
 public import Mathlib.Probability.Kernel.Composition.MeasureCompProd
-public import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 import Mathlib.Probability.Kernel.Composition.AbsolutelyContinuous
 import Mathlib.Probability.Kernel.Composition.WithDensity
 import TauCeti.MeasureTheory.Measure.Decomposition.SingularPart

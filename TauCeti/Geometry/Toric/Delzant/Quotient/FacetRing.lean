@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
 public import TauCeti.Geometry.Toric.Delzant.FacetRing.Graded
-public import TauCeti.Geometry.Toric.Delzant.Quotient.Betti
+import TauCeti.Geometry.Toric.Delzant.Quotient.Betti
 import TauCeti.Geometry.Toric.Delzant.Quotient.Integral
+public import TauCeti.Geometry.Toric.Delzant.Quotient.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+public import TauCeti.AlgebraicTopology.Singular.BettiNumber
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The graded pieces of the facet ring and the Betti numbers of a toric manifold

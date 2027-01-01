@@ -14,6 +14,7 @@ import TauCeti.Analysis.Contour.Cycle.Winding
 import TauCeti.Analysis.Contour.Winding.Number.Segment.Bounds
 import TauCeti.Analysis.Green.Polygonal.Fan
 import TauCeti.GroupTheory.Perm.Cycle.Enumeration
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Polygons and balanced families of segments as contour cycles

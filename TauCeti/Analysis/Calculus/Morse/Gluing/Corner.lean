@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Gluing.TransverseDisc
+import TauCeti.Analysis.Calculus.Morse.Gluing.TransverseDisc
 import TauCeti.Analysis.Calculus.FDeriv.Smul
+public import TauCeti.Analysis.Calculus.Morse.Gluing.Compactification
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 
 /-!
 # Gluing a twice-broken trajectory through two split hyperbolic boxes

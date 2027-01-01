@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.NormLimitation
+import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.NormLimitation
 
 import TauCeti.NumberTheory.ClassFieldTheory.Formation.Reciprocity
+import TauCeti.NumberTheory.ClassFieldTheory.Global.ClassFormation
+public import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.NormSubgroup
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Upward closure and descent of global norm subgroups

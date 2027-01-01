@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Algebra.Unitization
-public import TauCeti.Analysis.Normed.Algebra.Character.Basic
-public import TauCeti.Topology.Compactification.OnePoint.ComplSingleton
+import TauCeti.Analysis.Normed.Algebra.Character.Basic
+import TauCeti.Topology.Compactification.OnePoint.ComplSingleton
 
 import TauCeti.Algebra.Algebra.Unitization
 import TauCeti.Topology.Algebra.Module.Spaces.CharacterSpace
 import TauCeti.Topology.Compactness.Compact
+public import Mathlib.Topology.Algebra.Module.Spaces.CharacterSpace
+public import Mathlib.Topology.Compactification.OnePoint.Basic
 
 /-!
 # Character space of a unitization

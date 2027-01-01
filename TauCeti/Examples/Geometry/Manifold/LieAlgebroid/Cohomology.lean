@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.LieAlgebroid.ChevalleyEilenberg
 public import TauCeti.Geometry.Manifold.LieAlgebroid.Tangent
-public import TauCeti.Geometry.Manifold.VectorField.Real
+import TauCeti.Geometry.Manifold.VectorField.Real
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.Geometry.Manifold.VectorField.Derivation

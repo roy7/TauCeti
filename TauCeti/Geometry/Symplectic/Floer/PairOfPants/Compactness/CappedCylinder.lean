@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Action
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Basic
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Basic
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder.Action
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Compactness of the capping family over compact windows of neck lengths

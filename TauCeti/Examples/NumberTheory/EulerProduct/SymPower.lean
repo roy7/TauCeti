@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.EulerProduct.SymPower
+import TauCeti.NumberTheory.EulerProduct.SymPower
 import Mathlib.Tactic.ComputeDegree
 
 /-!

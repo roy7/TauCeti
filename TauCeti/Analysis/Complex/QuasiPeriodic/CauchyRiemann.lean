@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.QuasiPeriodic.Basic
+import TauCeti.Analysis.Complex.QuasiPeriodic.Basic
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 import TauCeti.Algebra.Module.ZLattice.Basic
 import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
+public import Mathlib.Algebra.Module.ZLattice.Basic
+public import Mathlib.NumberTheory.Real.Irrational
 
 /-!
 # Periodic solutions of `∂bar + c` on a torus

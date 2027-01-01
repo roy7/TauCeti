@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Projection
-public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Diagonal
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Projection
+import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Diagonal
 public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace
 
 import Mathlib.Analysis.PSeries
+public import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
+public import TauCeti.Analysis.OperatorIdeal.Family.HilbertSchmidt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Diagonal operators and finite-rank projections in the trace class

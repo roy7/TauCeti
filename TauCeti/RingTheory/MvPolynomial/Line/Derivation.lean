@@ -13,6 +13,9 @@ import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.RingTheory.Derivation.LocallyNilpotent
 import TauCeti.RingTheory.MvPolynomial.Derivation
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.PDeriv
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Line derivations of multivariate polynomials

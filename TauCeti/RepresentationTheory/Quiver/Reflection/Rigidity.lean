@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Brick
-public import TauCeti.RepresentationTheory.Quiver.Representation.ArrowExtension.Classification
+import TauCeti.RepresentationTheory.Quiver.Reflection.Brick
+import TauCeti.RepresentationTheory.Quiver.Representation.ArrowExtension.Classification
+public import TauCeti.RepresentationTheory.Quiver.Representation.HomDifferential
+import TauCeti.RepresentationTheory.Quiver.Reflection.Root
 
 /-!
 # Rigidity of indecomposables for positive definite quivers

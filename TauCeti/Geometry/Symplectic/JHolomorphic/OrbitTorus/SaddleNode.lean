@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.Dynamics.FixedPoints.Fold
+import TauCeti.Dynamics.FixedPoints.Fold
 public import TauCeti.Dynamics.PeriodicPts.SaddleNode
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Bifurcation.TwistSign
+import TauCeti.Geometry.Symplectic.JHolomorphic.Bifurcation.TwistSign
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Weight
 import TauCeti.Topology.Algebra.Module.Determinant.LinearMap
+public import TauCeti.Geometry.Symplectic.JHolomorphic.PointConfigurationCount
 
 /-!
 # Saddle-node bifurcations of orbit tori

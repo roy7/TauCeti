@@ -19,6 +19,9 @@ import TauCeti.NumberTheory.LocalField.Logarithm
 import TauCeti.NumberTheory.LocalField.UnitFiltration.GaloisAction
 import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Finite
 import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.FreeQuotient
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The rationalization of the completed multiplicative module

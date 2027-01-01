@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
 
 /-!
 # Lowering the regularity of an unbundled covariant derivative

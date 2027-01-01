@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Extension
+import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Extension
 public import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Frobenius.Basic
-public import TauCeti.CategoryTheory.Exact.Resolution.Complete.Basic
+import TauCeti.CategoryTheory.Exact.Resolution.Complete.Basic
 public import TauCeti.CategoryTheory.Exact.Stable.Functor.Equivalence
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughInjectives
 

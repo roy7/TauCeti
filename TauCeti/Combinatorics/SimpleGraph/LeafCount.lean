@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.BigOperators.Group.Finset.Indicator
 public import Mathlib.Algebra.BigOperators.Ring.Finset
 public import Mathlib.Combinatorics.SimpleGraph.Finite
-public import TauCeti.Combinatorics.SimpleGraph.Degree
+import TauCeti.Combinatorics.SimpleGraph.Degree
 public import TauCeti.Combinatorics.SimpleGraph.IsolatedCount
+import TauCeti.Combinatorics.SimpleGraph.Basic
 
 /-!
 # Counting the vertices of degree one

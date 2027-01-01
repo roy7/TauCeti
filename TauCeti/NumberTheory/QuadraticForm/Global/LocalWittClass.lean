@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsRealClosed.Real
-public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Signature
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Witt.Basic
-public import TauCeti.NumberTheory.QuadraticForm.Global.Classification
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.Signature
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Witt.Basic
+import TauCeti.NumberTheory.QuadraticForm.Global.Classification
+public import TauCeti.NumberTheory.QuadraticForm.Global.Signature
+public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Clifford.Basic
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Ring
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 
 /-!
 # Witt classes of the localizations of a quadratic form

@@ -17,6 +17,7 @@ import TauCeti.NumberTheory.UnitEquation.CoordinateValues
 import TauCeti.NumberTheory.UnitEquation.Homogeneous
 import TauCeti.NumberTheory.UnitEquation.Induction
 import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.FiniteSupport
+public import Mathlib.Analysis.Normed.Ring.WithAbs
 
 /-!
 # The S-unit equation in several variables

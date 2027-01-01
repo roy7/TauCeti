@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.ModularForms.WeakForm.PrincipalPart
 public import TauCeti.RepresentationTheory.RightCoset
 import Mathlib.Data.Fintype.Order
+import TauCeti.NumberTheory.ModularForms.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Inducing scalar weak forms to the right-coset representation

@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Rees
 public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Symbols of a linearly independent family adapted to an integer filtration

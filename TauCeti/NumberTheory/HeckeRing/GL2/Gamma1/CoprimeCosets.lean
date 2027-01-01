@@ -11,6 +11,9 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Adjugate
 import Mathlib.Algebra.CharP.Invertible
 import TauCeti.Data.ZMod.Divisibility
 import TauCeti.Data.ZMod.Units
+import TauCeti.GroupTheory.DoubleCoset.RightCoset
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The double coset `Γ₁(N) · diag(1, p) · Γ₁(N)` at a prime `p ∤ N`

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.ZMod
-public import TauCeti.FieldTheory.FunctionField.Place.ArtinSchreier
+import TauCeti.FieldTheory.FunctionField.Place.ArtinSchreier
 public import TauCeti.FieldTheory.FunctionField.Place.Completion.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
 import TauCeti.FieldTheory.RatFunc.Valuation
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 
 /-!
 # Artin–Schreier reduction fails over `𝔽_p(a)`

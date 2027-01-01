@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution
 import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Continuous
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The embedding of `W^{k,p}(V)` in `H^{k,p}(V)`

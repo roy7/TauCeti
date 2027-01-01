@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Extension
-public import TauCeti.Analysis.Normed.Module.UMD.Hilbert.Basic
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Extension
+import TauCeti.Analysis.Normed.Module.UMD.Hilbert.Basic
 import TauCeti.Analysis.Fourier.AddCircle.Rescaling
 import TauCeti.Analysis.Fourier.Haar.UMDBound
 import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Transference
 import TauCeti.Analysis.Normed.Module.UMD.FiniteRepresentability
 import TauCeti.Analysis.Normed.Module.UMD.Randomized.Comparison
 import TauCeti.Analysis.Normed.Module.UMD.ScalarField
+public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Basic
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+public import TauCeti.Analysis.Fourier.PartialSum
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # M. Riesz's theorem on the circle and norm convergence of Fourier series

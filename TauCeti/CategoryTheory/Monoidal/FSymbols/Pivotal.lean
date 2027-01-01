@@ -8,14 +8,15 @@ module
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.DoubleDual
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.MonoidalAut
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.Rigid
-public import TauCeti.CategoryTheory.Linear.NatIsoSplitSimple
-public import TauCeti.CategoryTheory.Monoidal.NatIsoSplitSimple
+import TauCeti.CategoryTheory.Linear.NatIsoSplitSimple
+import TauCeti.CategoryTheory.Monoidal.NatIsoSplitSimple
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Torsor
 public import TauCeti.CategoryTheory.Monoidal.Rigid.BidualMate
 import TauCeti.CategoryTheory.Linear.Automorphism
 import TauCeti.CategoryTheory.Monoidal.FSymbols.FusionBasis.Functor.Basic
 import TauCeti.CategoryTheory.Monoidal.Linear
 import TauCeti.CategoryTheory.Monoidal.Rigid.Linear
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Pivotal structures in terms of F-symbols

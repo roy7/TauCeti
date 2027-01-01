@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Pullback.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Pullback.Basic
+public import TauCeti.Topology.FiberBundle.Pullback
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
 
 /-!
 # Identity and composition comparisons for pullback bundles

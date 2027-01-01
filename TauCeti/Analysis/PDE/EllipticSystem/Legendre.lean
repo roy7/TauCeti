@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Data.Matrix.PEquiv
 public import TauCeti.Analysis.PDE.Ellipticity.SymmetricPart
-import Mathlib.LinearAlgebra.Matrix.Permutation
+public import Mathlib.LinearAlgebra.Matrix.Permutation
 import TauCeti.Analysis.Matrix.ConditionNumber
 import TauCeti.Analysis.Matrix.EuclideanLin.QuadraticForm
 import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AffineGrassmannian.Lattice.JetAction
+import TauCeti.RingTheory.AffineGrassmannian.Lattice.JetAction
 import TauCeti.RingTheory.AffineGrassmannian.Lattice.Stabilizer
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Cartan
+public import Mathlib.RingTheory.LaurentSeries
 
 /-!
 # A lattice interval on which first-jet factorization fails

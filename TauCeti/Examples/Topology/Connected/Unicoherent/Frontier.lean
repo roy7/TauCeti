@@ -12,6 +12,11 @@ import TauCeti.Topology.Circle.Arc
 import TauCeti.Topology.Connected.Unicoherent.Frontier
 import TauCeti.Topology.Connected.Unicoherent.SimplyConnected
 import TauCeti.Topology.Path.Arc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.Topology.Connected.Basic
 
 /-!
 # Examples: frontiers of components of complements in the plane and on the circle

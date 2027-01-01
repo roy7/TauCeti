@@ -9,7 +9,7 @@ public import Mathlib.Algebra.MvPolynomial.Expand
 public import Mathlib.Data.Matrix.Block
 public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Triangular
-public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Parahoric
+import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Parahoric
 public import TauCeti.RingTheory.MvPolynomial.LinearSubst
 import Mathlib.Algebra.CharP.Lemmas
 import Mathlib.Data.Finsupp.Multiset
@@ -17,6 +17,8 @@ import Mathlib.Data.Sym.NatCard
 import TauCeti.Algebra.MvPolynomial.Degrees
 import TauCeti.RingTheory.MvPolynomial.GaussFiltration
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
 
 /-!
 # The twisted action of a Frobenius cycle on forms, and conditions on translates

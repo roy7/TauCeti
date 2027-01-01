@@ -12,6 +12,8 @@ import TauCeti.Geometry.Manifold.LocallyContractible
 import TauCeti.LowDimTopology.Heegaard.Periodic.Lattice
 import TauCeti.LowDimTopology.Heegaard.Swap.Basic
 import TauCeti.Topology.Algebra.Module.LocallyContractible
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Boundaries of domains in a closed Heegaard surface

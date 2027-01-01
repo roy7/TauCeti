@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Hypergeometric.Dictionary
+import TauCeti.NumberTheory.Hypergeometric.Dictionary
 import Mathlib.Tactic.NormNum
+public import TauCeti.NumberTheory.Hypergeometric.Parameters
+public import TauCeti.NumberTheory.Hypergeometric.CyclotomicData
 
 /-!
 # Examples of the dictionary between cyclotomic data and parameter pairs

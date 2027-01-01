@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.StarSqrt
-public import TauCeti.QuantumGroups.UqSl2.ClassicalSpecialization.Basic
+import TauCeti.Analysis.Complex.StarSqrt
+import TauCeti.QuantumGroups.UqSl2.ClassicalSpecialization.Basic
 public import TauCeti.QuantumGroups.UqSl2.LadderModule.NormalizedBasis
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 import TauCeti.Algebra.HopfAlgebra.Antipode

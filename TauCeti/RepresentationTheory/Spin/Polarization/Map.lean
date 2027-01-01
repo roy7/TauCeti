@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Spin.Polarization.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Transport of polarization data along isometries

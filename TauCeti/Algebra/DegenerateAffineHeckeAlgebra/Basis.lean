@@ -9,6 +9,9 @@ public import TauCeti.Algebra.DegenerateAffineHeckeAlgebra.Polynomial
 public import Mathlib.RingTheory.AlgebraTower
 
 import TauCeti.RingTheory.MvPolynomial.Demazure.Swap
+import TauCeti.GroupTheory.Perm.Basic
+public import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The PBW basis of the degenerate affine Hecke algebra

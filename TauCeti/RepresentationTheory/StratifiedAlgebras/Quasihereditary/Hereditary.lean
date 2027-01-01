@@ -13,6 +13,7 @@ import TauCeti.Algebra.Module.ProjectiveCover.Radical
 import TauCeti.Order.Extension.Refine
 import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperStandard.Comparison
 import TauCeti.RepresentationTheory.StratifiedAlgebras.Quasihereditary.Dimension
+import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
 
 /-!
 # Heredity from quasiheredity for every order

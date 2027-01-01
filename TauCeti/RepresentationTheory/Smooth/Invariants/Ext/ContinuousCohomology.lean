@@ -7,12 +7,13 @@ module
 
 public import Mathlib.RepresentationTheory.Homological.ContCohomology.LowDegree
 public import TauCeti.Algebra.Homology.Ext.AcyclicResolution
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
 public import TauCeti.RepresentationTheory.Smooth.CompactInduction.Ext
 public import TauCeti.RepresentationTheory.Smooth.Invariants.HomogeneousResolution
 import TauCeti.Algebra.Homology.Ext.TopModuleResolution
 import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeZero
 import TauCeti.RepresentationTheory.Smooth.Induction.Ext
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Derived invariants of smooth representations are continuous cohomology

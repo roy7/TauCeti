@@ -9,12 +9,13 @@ public import Mathlib.Analysis.Normed.Field.Instances
 public import Mathlib.Analysis.Normed.Module.Completion
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.Topology.Algebra.Field
-public import TauCeti.Topology.MetricSpace.Ultra.Completion
+import TauCeti.Topology.MetricSpace.Ultra.Completion
 
 import Mathlib.Analysis.Normed.Unbundled.SpectralNorm
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.Topology.UniformSpace.CompleteSeparated
 import TauCeti.Analysis.Normed.Field.Approximation
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
 
 /-!
 # Complete nonarchimedean fields with a dense algebraically closed subfield

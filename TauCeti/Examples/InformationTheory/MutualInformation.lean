@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.MutualInformation.Finite
-public import TauCeti.Examples.InformationTheory.CondExpPartitionEntropy
-public import TauCeti.Examples.InformationTheory.LabelEntropy
+import TauCeti.InformationTheory.MutualInformation.Finite
+import TauCeti.Examples.InformationTheory.CondExpPartitionEntropy
+import TauCeti.Examples.InformationTheory.LabelEntropy
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.MeasureTheory.Constructions.UnitInterval
 

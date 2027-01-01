@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.Coding.Additive.Equivalence
-public import TauCeti.InformationTheory.Coding.Binary.Basic
+import TauCeti.InformationTheory.Coding.Binary.Basic
+import TauCeti.InformationTheory.Hamming
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Support rigidity for coordinate permutation automorphisms of binary codes

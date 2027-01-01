@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.PicardGroup
 public import TauCeti.RingTheory.Perfectoid.Integral.Basic
-public import TauCeti.RingTheory.Perfectoid.PreTilt.Twisted.PTypical
+import TauCeti.RingTheory.Perfectoid.PreTilt.Twisted.PTypical
 public import TauCeti.RingTheory.WittVector.Ramified.Distinguished
 
 import TauCeti.Algebra.CharP.Quotient
@@ -18,6 +18,13 @@ import TauCeti.RingTheory.Ideal.Quotient.KerEquiv
 import TauCeti.RingTheory.Perfectoid.Integral.Torsion.Basic
 import TauCeti.RingTheory.Perfectoid.PreTilt.Twisted.Uniqueness
 import TauCeti.RingTheory.WittVector.Ramified.StrictLift.Basic
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+public import TauCeti.RingTheory.Perfectoid.PreTilt.Twisted.FontaineTheta
+import TauCeti.RingTheory.Jacobson.Associated
+import TauCeti.RingTheory.Perfect.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The kernel of the ramified Fontaine map of an integral perfectoid ring

@@ -17,6 +17,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Non
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Musical
+import Mathlib.Geometry.Manifold.Algebra.Structures
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The first variation of the Levi-Civita connection

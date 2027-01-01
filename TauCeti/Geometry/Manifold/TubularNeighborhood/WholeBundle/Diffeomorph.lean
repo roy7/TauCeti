@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.LocalInverse
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.WholeBundle.GlobalInverse
+import TauCeti.Geometry.Manifold.TubularNeighborhood.LocalInverse
+import TauCeti.Geometry.Manifold.TubularNeighborhood.WholeBundle.GlobalInverse
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.VectorBundle
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Smooth tubular neighbourhoods of Euclidean embeddings

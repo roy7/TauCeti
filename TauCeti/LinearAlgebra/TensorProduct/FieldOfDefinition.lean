@@ -11,6 +11,11 @@ import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.RingTheory.MvPolynomial.IrreducibleQuadratic
 import TauCeti.LinearAlgebra.TensorProduct.Basis
 import TauCeti.RingTheory.MvPolynomial.Ideal.FieldOfDefinition
+import TauCeti.Algebra.Module.Submodule.Lattice
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Subspaces of a scalar extension that descend to an intermediate field

@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Combinatorics.Graph.Serre.OfParent
 public import TauCeti.GroupTheory.GTree.Basic
-public import TauCeti.Data.Rat.ZMultiples
+import TauCeti.Data.Rat.ZMultiples
 public import Mathlib.Algebra.Group.Action.Sigma
 public import Mathlib.Data.Nat.Factorial.Basic
 public import Mathlib.GroupTheory.GroupAction.Quotient
+public import Mathlib.Data.Rat.Defs
 
 /-!
 # The coset tree of an increasing union of subgroups

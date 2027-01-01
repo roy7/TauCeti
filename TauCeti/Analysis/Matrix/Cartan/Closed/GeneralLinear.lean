@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Matrix.Cartan.Closed.FiniteModel
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Components
+public import TauCeti.Topology.Algebra.Group.Subgroup
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The general linear group as a global matrix-cover model

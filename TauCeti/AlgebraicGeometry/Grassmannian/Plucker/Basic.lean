@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.Proper
+import TauCeti.AlgebraicGeometry.Grassmannian.Proper
 public import TauCeti.RingTheory.Grassmannian.Chart.Plucker
-public import TauCeti.RingTheory.Grassmannian.Plucker
+import TauCeti.RingTheory.Grassmannian.Plucker
 public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
+public import TauCeti.AlgebraicGeometry.Grassmannian.Points
 
 /-!
 # The Plücker morphism of the Grassmannian scheme

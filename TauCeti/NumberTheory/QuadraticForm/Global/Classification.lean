@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Classification
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Classification
 public import TauCeti.NumberTheory.QuadraticForm.Global.FormInvariants
 public import TauCeti.NumberTheory.QuadraticForm.Global.LocalRealization
 public import TauCeti.NumberTheory.QuadraticForm.Global.Predicates
 import TauCeti.NumberTheory.QuadraticForm.Global.Squares
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 
 /-!
 # Local classification of quadratic forms over a number field

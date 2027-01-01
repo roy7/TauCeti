@@ -9,6 +9,10 @@ public import TauCeti.AlgebraicGeometry.Curves.Node.Ordinary
 import TauCeti.Algebra.Algebra.Hom.Interpolation
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
 import TauCeti.RingTheory.Node.Pinching
+import TauCeti.Algebra.Category.Ring.Pullback
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The node of a pinched scheme

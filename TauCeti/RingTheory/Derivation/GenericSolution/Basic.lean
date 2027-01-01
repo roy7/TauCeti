@@ -7,8 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import TauCeti.RingTheory.Derivation.CyclicVector
-public import TauCeti.RingTheory.Derivation.FormalFlow
+import TauCeti.RingTheory.Derivation.FormalFlow
 import TauCeti.RingTheory.PowerSeries.Derivative
+public import Mathlib.RingTheory.PowerSeries.Derivative
 
 /-!
 # Generic solutions of differential modules

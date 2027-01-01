@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.MarchenkoPastur.ResolventTransform
+import TauCeti.Probability.Distributions.MarchenkoPastur.ResolventTransform
 import Mathlib.Algebra.Polynomial.Degree.SmallDegree
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.Complex.NormSq
 import TauCeti.Analysis.Polynomial.CauchyBound
 import TauCeti.Basic.Complex.OfRealSub
+public import TauCeti.Probability.Distributions.MarchenkoPastur.Basic
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Boundary values of the Marchenko–Pastur transform on the bulk

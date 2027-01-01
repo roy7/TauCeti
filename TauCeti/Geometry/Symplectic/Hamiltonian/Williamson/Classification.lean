@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Mixed
 import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Regular
 import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Type
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Williamson type of a nondegenerate family of quadratic forms

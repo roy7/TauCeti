@@ -7,8 +7,9 @@ module
 
 public import Mathlib.RingTheory.Valuation.ExtendToLocalization
 public import Mathlib.RingTheory.Localization.FractionRing
-public import TauCeti.RingTheory.NovikovSeries.LeadingTerm
+import TauCeti.RingTheory.NovikovSeries.LeadingTerm
 public import TauCeti.RingTheory.NovikovSeries.Topology
+public import TauCeti.RingTheory.NovikovSeries.Multiplication
 
 /-!
 # The period valuation and its extension to fractions

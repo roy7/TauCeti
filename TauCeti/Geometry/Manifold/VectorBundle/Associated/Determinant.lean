@@ -10,6 +10,7 @@ public import TauCeti.Topology.VectorBundle.Associated.Determinant
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.LinearAlgebra.Alternating.TopDegree
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smoothness of the determinant line isomorphism of an associated bundle

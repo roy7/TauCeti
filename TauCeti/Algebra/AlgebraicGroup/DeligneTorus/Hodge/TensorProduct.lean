@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge
-public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
+import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
 import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.LinearAlgebra.TensorProduct.Tower
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hodge components of a tensor product of representations of the Deligne torus

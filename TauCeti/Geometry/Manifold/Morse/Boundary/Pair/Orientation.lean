@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Sign
 public import TauCeti.LinearAlgebra.Orientation.ShortExact
 import TauCeti.Analysis.Normed.Module.Orientation
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # Orientations of the intersections of a Morse–Smale pair

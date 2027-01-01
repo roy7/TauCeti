@@ -15,6 +15,11 @@ import TauCeti.RingTheory.Isocrystal.DecentBasis.Companion
 import TauCeti.RingTheory.Isocrystal.MazurInequality
 import TauCeti.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.WittVector.ResidueField
+import TauCeti.RingTheory.WittVector.FractionRing
+import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
+import TauCeti.NumberTheory.LocalField.Unramified.ResidueField
+import Mathlib.Analysis.Normed.Field.Instances
+import Mathlib.Analysis.Normed.Module.Completion
 
 /-!
 # Nonemptiness of affine Deligne–Lusztig sets for `GL_n` at hyperspecial level

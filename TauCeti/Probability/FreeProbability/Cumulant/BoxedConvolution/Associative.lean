@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.Eval
-public import TauCeti.Probability.FreeProbability.Cumulant.BoxedConvolution.Basic
-public import TauCeti.Probability.FreeProbability.Cumulant.Realization
+import TauCeti.Probability.FreeProbability.Cumulant.BoxedConvolution.Basic
+import TauCeti.Probability.FreeProbability.Cumulant.Realization
+public import TauCeti.Combinatorics.NoncrossingPartition.BoxedConvolution
 
 /-!
 # Associativity of scalar boxed convolution

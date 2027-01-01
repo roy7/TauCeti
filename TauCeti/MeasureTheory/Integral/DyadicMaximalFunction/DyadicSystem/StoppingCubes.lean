@@ -8,6 +8,8 @@ module
 public import TauCeti.MeasureTheory.Integral.DyadicMaximalFunction.DyadicSystem
 import TauCeti.MeasureTheory.Covering.DyadicCubes.Average
 import Mathlib.Order.Int.LeastGreatest
+import TauCeti.MeasureTheory.Covering.DyadicCubes.Doubling
+import TauCeti.MeasureTheory.Integral.Average
 
 /-!
 # Stopping cubes for the dyadic maximal function

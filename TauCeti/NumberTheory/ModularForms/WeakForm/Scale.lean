@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.ConjGL
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.ConjGL
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
 import TauCeti.NumberTheory.ModularForms.BoundedAtCusp
 import TauCeti.NumberTheory.ModularForms.Cusps.LevelRaise
+public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Scaling weak forms

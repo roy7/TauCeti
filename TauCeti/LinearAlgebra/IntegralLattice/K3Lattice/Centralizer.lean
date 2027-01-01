@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.K3Lattice.Basic
 import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Surjectivity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Isometries of the K3 lattice commuting with the Enriques involution

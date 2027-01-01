@@ -9,7 +9,7 @@ public import TauCeti.LinearAlgebra.Multilinear.BaseChange
 public import TauCeti.LinearAlgebra.TensorAlgebra.Projection
 public import TauCeti.RingTheory.PolynomialLaw.Power
 public import TauCeti.RingTheory.PolynomialLaw.TensorProduct
-public import TauCeti.RingTheory.TensorProduct.Basic
+import TauCeti.RingTheory.TensorProduct.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Finiteness
 import TauCeti.Data.Fin.Tuple.Basic
 

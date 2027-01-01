@@ -7,7 +7,8 @@ module
 
 public import Mathlib.FieldTheory.Finite.Extension
 public import TauCeti.NumberTheory.LocalField.Unramified.Existence
-public import TauCeti.NumberTheory.LocalField.Unramified.Rigidity
+import TauCeti.NumberTheory.LocalField.Unramified.Rigidity
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Finite unramified extensions and residue fields

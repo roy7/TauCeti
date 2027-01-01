@@ -14,6 +14,7 @@ import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Exact
 import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Exact
 import TauCeti.Analysis.CStarAlgebra.Projection.KZero.IndexMap.Unital
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Exact
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The `K`-theory of the Toeplitz algebra

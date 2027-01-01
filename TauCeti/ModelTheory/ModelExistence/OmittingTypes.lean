@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Infinitary.FiniteInstances
+import TauCeti.ModelTheory.Infinitary.FiniteInstances
 public import TauCeti.ModelTheory.ModelExistence.Isolation
-public import TauCeti.ModelTheory.ModelExistence.ModelExistence
+import TauCeti.ModelTheory.ModelExistence.ModelExistence
+public import TauCeti.ModelTheory.ModelExistence.ConsistencyProperty
 
 /-!
 # Omitting types in countable fragments

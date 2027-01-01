@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BaseChange
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BaseChange
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Homology
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.HomotopyInvariance
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
 
 /-!
 # Brown's theorem over a path component of an arbitrary base

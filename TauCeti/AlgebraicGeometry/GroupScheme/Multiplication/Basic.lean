@@ -5,8 +5,9 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Proper
+import TauCeti.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-!
 # Power maps on group schemes

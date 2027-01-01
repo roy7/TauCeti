@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homeomorph.Lemmas
-public import TauCeti.Data.Sym.Disjoint
+import TauCeti.Data.Sym.Disjoint
 public import TauCeti.Topology.Sym.Basic
 
 /-!

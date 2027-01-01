@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.Seed.Classical
-public import TauCeti.Algebra.Cluster.Seed.Expansion
+import TauCeti.Algebra.Cluster.Seed.Classical
+import TauCeti.Algebra.Cluster.Seed.Expansion
 public import TauCeti.Algebra.MvPolynomial.Laurent.Denominator
 
 import TauCeti.Algebra.Order.Ring.PosPart.Int
+public import TauCeti.Algebra.Cluster.Seed.Laurent.Classical
+public import TauCeti.Algebra.Cluster.Seed.Laurent.Common
 
 /-!
 # Denominator vectors of classical cluster seeds

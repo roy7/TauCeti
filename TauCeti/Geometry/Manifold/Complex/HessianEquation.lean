@@ -8,6 +8,11 @@ module
 public import TauCeti.Analysis.PDE.FullyNonlinear.AdmissiblePair
 public import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction
 public import TauCeti.Geometry.Manifold.Complex.FormPowIntegral
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Data.Fin.Tuple.Sort
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Admissible potentials and the complex Hessian equation

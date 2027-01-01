@@ -11,6 +11,7 @@ import Mathlib.Analysis.Normed.Module.Completion
 import TauCeti.Analysis.Calculus.ContDiff.Lift
 import TauCeti.Analysis.Calculus.Hadamard.Basic
 import TauCeti.Topology.Algebra.Module.Baire
+import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 /-!
 # Smooth division by hyperplanes

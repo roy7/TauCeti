@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Colimit.Ring.Iterate
-public import TauCeti.RingTheory.DeltaRing.Free
+import TauCeti.RingTheory.DeltaRing.Free
+public import TauCeti.RingTheory.DeltaRing.Basic
 
 /-!
 # The direct perfection of a `δ`-ring

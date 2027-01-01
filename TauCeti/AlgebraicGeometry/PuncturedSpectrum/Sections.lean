@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Hartogs
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Hartogs
 public import TauCeti.AlgebraicGeometry.PuncturedSpectrum
 public import Mathlib.AlgebraicGeometry.Morphisms.Affine
 public import Mathlib.AlgebraicGeometry.QuasiAffine
@@ -18,6 +18,7 @@ import TauCeti.RingTheory.Depth.WeaklyRegular
 import TauCeti.RingTheory.IntegralClosure.GoingDown
 import TauCeti.RingTheory.Localization.Module
 import TauCeti.RingTheory.QuasiFinite.Height
+public import Mathlib.RingTheory.Depth.Basic
 
 /-!
 # Sections of `Spec B` over the preimage of a punctured spectrum

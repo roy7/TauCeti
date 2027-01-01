@@ -11,6 +11,9 @@ public import TauCeti.RingTheory.MvPolynomial.OrderAt
 import Mathlib.RingTheory.MvPolynomial.EulerIdentity
 import TauCeti.RingTheory.MvPolynomial.DirectionalOrder
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.PDeriv
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Hasse derivatives as Taylor coefficients

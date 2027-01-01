@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Abelian
 public import TauCeti.Algebra.Coalgebra.Comodule.Hochschild.Complex
-public import TauCeti.Algebra.Homology.Single.Kernel
+import TauCeti.Algebra.Homology.Single.Kernel
 import Mathlib.Tactic.Module
+public import Mathlib.Algebra.Homology.SingleHomology
+public import Mathlib.Algebra.Homology.QuasiIso
+public import TauCeti.Algebra.Coalgebra.Comodule.Zero
 
 /-!
 # The cobar resolution of a comodule

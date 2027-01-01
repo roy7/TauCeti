@@ -8,9 +8,11 @@ module
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Basic
 public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.Complex
 public import TauCeti.Geometry.Manifold.Morse.DG.Coefficients
-public import TauCeti.Geometry.Manifold.Morse.DG.DegreeZero
-public import TauCeti.Geometry.Manifold.Morse.DG.TwistedComplex
+import TauCeti.Geometry.Manifold.Morse.DG.DegreeZero
+import TauCeti.Geometry.Manifold.Morse.DG.TwistedComplex
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The DG Morse complex with coefficients in a classical local system

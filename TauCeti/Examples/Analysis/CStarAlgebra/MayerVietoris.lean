@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Cone.KTheory
 public import TauCeti.Analysis.CStarAlgebra.Pullback.MayerVietoris.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks for the Mayer–Vietoris sequence of a pullback of C⋆-algebras

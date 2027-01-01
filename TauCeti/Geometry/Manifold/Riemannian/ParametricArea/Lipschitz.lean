@@ -6,13 +6,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.AreaFormula
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.AreaFormula
 import TauCeti.Geometry.Manifold.Riemannian.MetricBridge.Derivative
 import TauCeti.Geometry.Manifold.Riemannian.Rademacher
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Topology.EMetricSpace.Lipschitz
 import Mathlib.Analysis.Convex.Measure
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Area of Lipschitz parametrizations

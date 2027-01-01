@@ -4,6 +4,14 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: The Tau Ceti contributors
 -/
 module
+import TauCeti.QuantumGroups.RootOfUnity.QuantumDimension.Trace
+public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.TwoRho
+public import TauCeti.QuantumGroups.RootOfUnity.QuantumDimension
+public import TauCeti.Algebra.Module.GradedModule.FormalCharacter
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 public import
   TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.WeylModule.FiniteType

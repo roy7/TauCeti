@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Quaternion.NormForm
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The diagonal presentation of the norm form of a quaternion algebra

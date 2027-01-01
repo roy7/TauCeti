@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Holder.ContMDiffSection
-public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Sobolev
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Pairing.Complement
+import TauCeti.Geometry.Manifold.VectorBundle.Holder.Sobolev
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Pairing.Complement
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+import TauCeti.Analysis.Fredholm.Compatibility
+public import TauCeti.Geometry.Manifold.Measure.PositiveDensity
+public import Mathlib.Topology.VectorBundle.Riemannian
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `L²` pairing on the Hölder spaces of sections

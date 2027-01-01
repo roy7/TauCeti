@@ -8,8 +8,13 @@ module
 public import Mathlib.LinearAlgebra.Multilinear.Basis
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.IntrinsicFormality.Criterion
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Loop.Basic
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Idempotents
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Isomorphism
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Idempotents
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Isomorphism
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Grading
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Comap
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Minimal `A∞` deformations and intrinsic formality of zigzag algebras

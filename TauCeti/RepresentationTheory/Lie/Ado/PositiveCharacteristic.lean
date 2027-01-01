@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Domain
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Embedding
-public import TauCeti.RepresentationTheory.Lie.Ado.CharP
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Domain
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Embedding
+import TauCeti.RepresentationTheory.Lie.Ado.CharP
+public import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.Algebra.CharP.Defs
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Faithful Lie representations in positive characteristic

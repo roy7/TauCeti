@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.GradedAlgebra.AlgHom
 public import Mathlib.RingTheory.GradedAlgebra.HomogeneousLocalization
-public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Units
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Units
 
 /-!
 # The grading of a localization away from a homogeneous element

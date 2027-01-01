@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.LinearIndependent.Defs
-public import TauCeti.RepresentationTheory.LSPath.StraightString
+import TauCeti.RepresentationTheory.LSPath.StraightString
 public import TauCeti.RepresentationTheory.LSPath.Word
 
 import Mathlib.Data.List.Permutation

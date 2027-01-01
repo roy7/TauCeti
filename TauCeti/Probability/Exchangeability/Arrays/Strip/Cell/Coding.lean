@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.Strip.VisibleCells
-public import TauCeti.Probability.Kernel.ConditionalRandomization
+import TauCeti.Probability.Exchangeability.Arrays.Strip.VisibleCells
+import TauCeti.Probability.Kernel.ConditionalRandomization
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!
 # Coding finite families of visible array cells

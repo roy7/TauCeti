@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.SupNorm.Basic
+import TauCeti.Analysis.Polynomial.SupNorm.Basic
 public import Mathlib.Analysis.RCLike.Basic
 import Mathlib.Analysis.Polynomial.CauchyBound
+public import Mathlib.Analysis.Polynomial.Norm
 
 /-!
 # Root bounds in terms of the coefficient sup norm

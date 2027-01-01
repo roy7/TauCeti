@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Lie.Killing
 public import TauCeti.Algebra.Lie.AdjointAction.AdjointGroup
 public import TauCeti.Geometry.Lie.Adjoint.Derivation
-public import TauCeti.Topology.Algebra.Lie.Automorphism
+import TauCeti.Topology.Algebra.Lie.Automorphism
 import TauCeti.Algebra.Lie.CartanInvolution.AdjointGroup
 import TauCeti.Algebra.Lie.Killing.Perfect
 import TauCeti.Geometry.Lie.Adjoint.Compact
@@ -22,6 +22,7 @@ import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
 import TauCeti.Topology.Algebra.Group.Basic
 import TauCeti.Topology.Algebra.Group.Strict
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.SigmaCompact
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The adjoint group as the image of `Ad`

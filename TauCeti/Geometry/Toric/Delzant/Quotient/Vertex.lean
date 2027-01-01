@@ -9,11 +9,12 @@ public import Mathlib.Topology.OpenPartialHomeomorph.Defs
 public import TauCeti.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Geometry.Toric.Delzant.Quotient.Basic
 public import TauCeti.Geometry.Toric.Delzant.TangentCone
-public import TauCeti.Geometry.Toric.Delzant.Torus
+import TauCeti.Geometry.Toric.Delzant.Torus
 import Mathlib.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Algebra.AddCircle
 import TauCeti.Geometry.Toric.Delzant.Stabilizer
 import TauCeti.Topology.Constructions.Pi
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Vertices of the Delzant quotient: fixed points and local models

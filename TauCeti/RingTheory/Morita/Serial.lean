@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Morita.Opposite
+import TauCeti.RingTheory.Morita.Opposite
 public import TauCeti.RingTheory.Serial.Basic
 import Mathlib.RingTheory.Finiteness.Small
 import TauCeti.Algebra.Category.ModuleCat.Equivalence
 import TauCeti.Algebra.Category.ModuleCat.Indecomposable
+public import Mathlib.RingTheory.Morita.Basic
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
 
 /-!
 # Morita invariance of seriality

@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.Basic
 public import Mathlib.CategoryTheory.Sites.Subsheaf
 import TauCeti.CategoryTheory.Sites.Subsheaf
 import TauCeti.RingTheory.Ideal.TensorProduct
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Closed subfunctors and the fpqc topology

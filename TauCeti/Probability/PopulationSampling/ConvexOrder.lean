@@ -9,8 +9,10 @@ public import Mathlib.Algebra.Order.BigOperators.Expect
 public import Mathlib.Analysis.Convex.Jensen
 public import Mathlib.Analysis.Convex.SpecificFunctions.Basic
 public import Mathlib.Probability.Moments.Basic
-public import TauCeti.Probability.PopulationSampling.Reindex
+import TauCeti.Probability.PopulationSampling.Reindex
 import TauCeti.Algebra.BigOperators.Perm
+public import TauCeti.Probability.PopulationSampling.Finite
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 
 /-!
 # Hoeffding's comparison of sampling without and with replacement

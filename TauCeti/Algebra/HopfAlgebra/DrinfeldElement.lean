@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.HopfAlgebra.Antipode
-public import TauCeti.Algebra.HopfAlgebra.RMatrix
+import TauCeti.Algebra.HopfAlgebra.RMatrix
 
 import TauCeti.Algebra.HopfAlgebra.Basic
 import TauCeti.Algebra.HopfAlgebra.InverseAntipode
+public import TauCeti.Algebra.Bialgebra.RMatrix
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # The Drinfeld element of an R-matrix

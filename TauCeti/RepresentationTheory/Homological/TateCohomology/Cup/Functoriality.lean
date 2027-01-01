@@ -5,7 +5,11 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Functoriality
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Tate cup product along an isomorphism of finite groups

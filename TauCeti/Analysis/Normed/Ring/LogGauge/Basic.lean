@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 public import Mathlib.Analysis.SpecialFunctions.Log.Base
 public import Mathlib.RingTheory.Valuation.Basic
 public import TauCeti.RingTheory.Valuation.NormNormalization
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The logarithmic gauge of a multiplicative pseudo-uniformiser

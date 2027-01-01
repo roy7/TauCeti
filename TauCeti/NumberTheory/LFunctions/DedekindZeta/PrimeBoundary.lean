@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
+import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
 public import TauCeti.NumberTheory.LFunctions.PrimeIdealBoundary
+public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Prime ideal boundary series for the continued Dedekind zeta function

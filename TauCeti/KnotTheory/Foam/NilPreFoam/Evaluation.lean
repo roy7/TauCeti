@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Multilinear.Basic
-public import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Graded
+import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Graded
 public import TauCeti.KnotTheory.Foam.NilPreFoam.Basic
 public import TauCeti.KnotTheory.Khovanov.Frobenius
+public import TauCeti.Algebra.Module.GradedModule.Trivial
+public import Mathlib.RingTheory.GradedAlgebra.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The unoriented Bar-Natan evaluation of nilvalent prefoams

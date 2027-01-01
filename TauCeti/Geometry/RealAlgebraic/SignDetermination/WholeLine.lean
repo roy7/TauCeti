@@ -6,9 +6,14 @@ Authors: Kim Morrison
 module
 
 public import TauCeti.Algebra.Polynomial.RealClosed.Sampling
-public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Polynomial
+import TauCeti.Geometry.RealAlgebraic.SignDetermination.Polynomial
 import TauCeti.Algebra.Polynomial.Roots
 import TauCeti.Geometry.RealAlgebraic.SignDetermination.Roots
+public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Moments
+public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Defs
+import TauCeti.Algebra.Polynomial.RealClosed.Sign
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-! # Sign determination on the whole real line
 

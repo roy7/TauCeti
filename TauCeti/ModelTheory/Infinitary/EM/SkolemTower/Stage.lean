@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Basic
+import TauCeti.ModelTheory.Basic
 public import TauCeti.ModelTheory.Infinitary.EM.SkolemTower.Basic
 
 /-!

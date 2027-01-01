@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Transport
-public import TauCeti.MeasureTheory.Function.Lp.DisjointIndicator
+import TauCeti.Analysis.Normed.Module.TypeCotype.Transport
+import TauCeti.MeasureTheory.Function.Lp.DisjointIndicator
 import TauCeti.Analysis.Normed.Module.TypeCotype.PiLp
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm.FiniteSum
 import TauCeti.MeasureTheory.Function.Lp.PiLp
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+import TauCeti.MeasureTheory.Function.Lp.Indicator
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Optimal type and cotype constants of Bochner spaces

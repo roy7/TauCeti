@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.OpensModelSpace
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The Christoffel map on the model space

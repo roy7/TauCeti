@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.WellKnown
-public import TauCeti.NumberTheory.NewtonPolygon.Mul
+import TauCeti.NumberTheory.NewtonPolygon.Mul
 public import TauCeti.NumberTheory.Padics.LogGauge
 import TauCeti.Algebra.Polynomial.LinearFactor.Basic
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
+public import TauCeti.Analysis.Convex.Sequence.Minkowski.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Newton polygons of products, sums and polynomials vanishing at zero

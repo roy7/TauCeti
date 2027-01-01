@@ -14,6 +14,8 @@ import TauCeti.Probability.Independence.Process.HasIndepIncrements
 import TauCeti.Probability.PointProcess.Poisson.Count
 import TauCeti.Probability.PointProcess.Poisson.Construction
 import TauCeti.Probability.PointProcess.Poisson.Simplicity
+import TauCeti.Probability.PointProcess.Poisson.IntegerValued
+import Mathlib.Algebra.Order.Floor.Extended
 
 /-!
 # Existence of homogeneous Poisson processes

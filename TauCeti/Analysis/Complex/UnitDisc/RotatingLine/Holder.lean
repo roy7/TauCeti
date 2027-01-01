@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Topology.MetricSpace.Holder
-public import TauCeti.Analysis.Complex.UnitDisc.Cokernel
+import TauCeti.Analysis.Complex.UnitDisc.Cokernel
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
 import Mathlib.Analysis.Calculus.Deriv.Star
 import Mathlib.Analysis.Calculus.Deriv.ZPow
@@ -22,6 +22,10 @@ import TauCeti.Analysis.Holder.MeanValue
 import TauCeti.Analysis.Normed.Module.Ball.HolderExtension
 import TauCeti.Analysis.Normed.Operator.Holder
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.Complex.UnitDisc.AdjointBoundary
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The disc problem with rotating-line boundary values and Hölder forcing

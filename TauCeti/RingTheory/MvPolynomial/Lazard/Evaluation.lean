@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Polynomial
 public import Mathlib.Algebra.Polynomial.Reverse
-public import TauCeti.Algebra.MvPolynomial.Equiv
-public import TauCeti.Algebra.Polynomial.Taylor
+import TauCeti.Algebra.MvPolynomial.Equiv
+import TauCeti.Algebra.Polynomial.Taylor
 public import TauCeti.RingTheory.MvPolynomial.Lazard.Valuation
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Lazard evaluation

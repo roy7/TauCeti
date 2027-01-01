@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace.FunctorOfPoints
+import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace.FunctorOfPoints
 public import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace.Group
 public import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace.InternalHom
-public import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace.Module
+import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace.Module
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.HomExt
+public import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Module
 
 /-!
 # The evaluation pairing between a vector bundle and its dual

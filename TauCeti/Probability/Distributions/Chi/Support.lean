@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.Chi.Basic
-public import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.MeasureTheory.Measure.WithDensity
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Support of chi distributions

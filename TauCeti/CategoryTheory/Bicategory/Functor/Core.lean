@@ -6,7 +6,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.CategoryTheory.Bicategory.LocallyGroupoid
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+public import TauCeti.CategoryTheory.Category.Cat
+public import Mathlib.CategoryTheory.HomCongr
+import Mathlib.Tactic.SetLike
 
 /-!
 # The fibrewise core of a pseudofunctor

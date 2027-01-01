@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Dynamics.Ergodic.NaturalExtension.TwoSidedShift
 public import TauCeti.Probability.MarkovChain.Stationary
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The two-sided stationary Markov shift

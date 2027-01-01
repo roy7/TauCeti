@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
+import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 import TauCeti.Geometry.Manifold.ChartedSpace
+public import TauCeti.Geometry.Manifold.SymmetricPower
+import TauCeti.Topology.Sym.Disjoint
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
+public import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # Holomorphic sheets of the incidence correspondence

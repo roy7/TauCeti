@@ -10,6 +10,11 @@ public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple.AmpleLocus
 import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Ample
 import TauCeti.AlgebraicGeometry.Fibers.Composition
+import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Components
+import TauCeti.AlgebraicGeometry.ResidueDegree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Line bundles with the log-canonical degrees on a prestable curve

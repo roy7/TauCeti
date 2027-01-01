@@ -5,7 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.Graphon.StandardBorelModel.Basic
+import TauCeti.Combinatorics.DenseGraphLimits.Graphon.StandardBorelModel.Basic
+public import Mathlib.MeasureTheory.MeasurableSpace.Defs
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Regression for the carrier-free graphon representation

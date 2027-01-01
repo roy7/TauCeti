@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.ConnectedMap
-public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Loop
-public import TauCeti.Topology.Homotopy.HomotopyGroup.PathComponent
-public import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
+import TauCeti.AlgebraicTopology.Singular.Homotopy.ConnectedMap
+import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Loop
+import TauCeti.Topology.Homotopy.HomotopyGroup.PathComponent
+import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
+public import TauCeti.Topology.PathSpace.Moore
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Moore loop maps of `n`-connected maps and the homology of double loop spaces

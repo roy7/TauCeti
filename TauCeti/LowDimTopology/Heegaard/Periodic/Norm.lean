@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Group.LatticeBound
+import TauCeti.Analysis.Normed.Group.LatticeBound
 public import TauCeti.LowDimTopology.Heegaard.StrongAdmissibility
+import TauCeti.Analysis.Normed.Group.Int
+public import Mathlib.Analysis.Normed.Ring.Lemmas
 
 /-!
 # Admissibility from norms on periodic domains

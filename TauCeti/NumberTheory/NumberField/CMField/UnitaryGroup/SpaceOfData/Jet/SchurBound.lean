@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.Jet.ConjugateBound
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.Jet.ConjugateBound
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.ConjugateGrowth
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.Jet.Series
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Combination
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Archimedean bounds for the conjugates of Schur jet matrices

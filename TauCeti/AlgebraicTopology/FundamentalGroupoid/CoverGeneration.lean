@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
-public import TauCeti.Topology.Homotopy.Path
+import TauCeti.Topology.Homotopy.Path
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Covers generate the fundamental groupoid

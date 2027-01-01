@@ -18,6 +18,8 @@ import TauCeti.Geometry.Symplectic.Duality
 import TauCeti.Geometry.Symplectic.Hamiltonian.CommutingFlow
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.GraphFrame
 import TauCeti.Geometry.Symplectic.QuasiPeriodicFrame
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Existence of unitary frames near a periodic orbit

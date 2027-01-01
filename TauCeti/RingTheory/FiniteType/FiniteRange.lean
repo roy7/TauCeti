@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RingTheory.FiniteType.PointSeparation
-public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import TauCeti.RingTheory.FiniteType.PointSeparation
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 import Mathlib.LinearAlgebra.Lagrange
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Regular functions with finite image

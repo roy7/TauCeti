@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Complex.Clutching
-public import TauCeti.Topology.VectorBundle.Complex.Structure
+import TauCeti.Topology.VectorBundle.Complex.Clutching
+import TauCeti.Topology.VectorBundle.Complex.Structure
 public import TauCeti.Topology.VectorBundle.Complex.TorusClutching
 import TauCeti.Topology.VectorBundle.Hom
 import TauCeti.Topology.VectorBundle.Section.Basic
 import TauCeti.Topology.VectorBundle.Smul
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Changing the complex structure of a real vector bundle

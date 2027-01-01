@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.ExponentialDichotomy
-public import TauCeti.Geometry.Manifold.VectorField.HyperbolicZero.Embedded
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.ExponentialDichotomy
+import TauCeti.Geometry.Manifold.VectorField.HyperbolicZero.Embedded
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Descent
+public import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.Basic
+public import TauCeti.Dynamics.Flow.Stable
+public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
+import TauCeti.Geometry.Manifold.Morse.Hessian
+public import TauCeti.Geometry.Manifold.Morse.Index
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Embedded stable and unstable manifolds of a negative gradient

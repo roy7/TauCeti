@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Coprime
-public import TauCeti.GroupTheory.GraphOfGroups.OneEdge
-public import TauCeti.GroupTheory.PresentedGroup
+import TauCeti.Algebra.Group.Coprime
+import TauCeti.GroupTheory.GraphOfGroups.OneEdge
+import TauCeti.GroupTheory.PresentedGroup
 public import Mathlib.Algebra.Group.Torsion
 public import Mathlib.Data.Int.Cast.Lemmas
 public import Mathlib.GroupTheory.Abelianization.Defs
@@ -15,6 +15,10 @@ public import Mathlib.GroupTheory.Index
 public import Mathlib.GroupTheory.OrderOfElement
 public import Mathlib.RingTheory.Coprime.Basic
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Index
+import TauCeti.GroupTheory.GraphOfGroups.SpanningTree
+public import TauCeti.GroupTheory.GraphOfGroups.Path
+public import TauCeti.Combinatorics.Graph.Serre.SpanningTree
+public import Mathlib.GroupTheory.PresentedGroup
 
 /-!
 # One-edge graphs of infinite cyclic groups

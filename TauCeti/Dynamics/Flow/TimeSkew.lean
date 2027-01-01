@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
-public import TauCeti.Dynamics.Flow.Basic
+import TauCeti.Dynamics.Flow.Basic
+public import Mathlib.Dynamics.Flow
 
 /-!
 # The time-skew equivalence of a real flow

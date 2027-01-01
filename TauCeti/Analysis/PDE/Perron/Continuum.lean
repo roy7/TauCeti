@@ -15,6 +15,11 @@ import TauCeti.Analysis.Convex.Topology
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry
 import TauCeti.Analysis.InnerProductSpace.LinearIsometry.ApplyEq
 import TauCeti.Analysis.PDE.PoissonIntegral.Ball
+import TauCeti.Analysis.PDE.Perron.Regular
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Regularity at the points of a continuum in the plane

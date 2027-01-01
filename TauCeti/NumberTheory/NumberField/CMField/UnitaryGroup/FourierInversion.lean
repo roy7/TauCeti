@@ -13,6 +13,7 @@ import TauCeti.Algebra.Module.Lattice
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 import TauCeti.NumberTheory.NumberField.CMField.ThetaLatticeIndex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Fourier inversion for theta functions of a sublattice

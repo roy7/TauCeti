@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Finiteness.Defs
 import Mathlib.RingTheory.Finiteness.Cardinality
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+public import Mathlib.GroupTheory.QuotientGroup.Basic
 
 /-!
 # Exact pairs for group homomorphisms and semilinear equivalences

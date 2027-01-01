@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
 public import TauCeti.Analysis.Complex.RiemannSurface.BelyiPair.Iso
 public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Euler characteristic and genus of analytic Belyi pairs

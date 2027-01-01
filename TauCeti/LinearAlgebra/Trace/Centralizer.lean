@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Trace.Nondegenerate
+import TauCeti.LinearAlgebra.Trace.Nondegenerate
 public import Mathlib.Algebra.Group.Center
 import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # Centralizers and commutators under the trace pairing

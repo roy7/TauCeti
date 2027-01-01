@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.MixingOfOrder
+import TauCeti.Dynamics.Ergodic.MixingOfOrder
 import TauCeti.MeasureTheory.MeasurableSpace.Iterate
 import TauCeti.Probability.Martingale.Convergence
+public import Mathlib.Dynamics.Ergodic.MeasurePreserving
+public import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # Mixing of all orders from a trivial tail

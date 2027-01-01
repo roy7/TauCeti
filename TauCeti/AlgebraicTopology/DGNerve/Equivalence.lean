@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGNerve.HomotopyCategory
+import TauCeti.AlgebraicTopology.DGNerve.HomotopyCategory
 public import TauCeti.CategoryTheory.DG.CochainComplex.HomotopyCategory
-public import TauCeti.AlgebraicTopology.DGNerve.Quasicategory
-public import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+import TauCeti.AlgebraicTopology.DGNerve.Quasicategory
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+public import TauCeti.AlgebraicTopology.DGNerve.Basic
+public import TauCeti.AlgebraicTopology.Quasicategory.Core
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
 
 /-!
 # Equivalences in the differential graded nerve

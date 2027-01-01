@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.Function.Lp.Norm
 import Mathlib.Algebra.Order.Group.Pointwise.CompleteLattice
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Algebra.BigOperators.Expect
+import TauCeti.Probability.Martingale.PaleyWalsh.Cube
 
 /-!
 # The finite-tree Burkholder envelope

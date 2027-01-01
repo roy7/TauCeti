@@ -7,11 +7,15 @@ module
 
 public import TauCeti.Dynamics.TorusAutomorphism
 public import TauCeti.Dynamics.TorusAutomorphism.Torsion.Basic
-public import TauCeti.RingTheory.NovikovSeries.ExpLog
-public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.FixedPoint
+import TauCeti.RingTheory.NovikovSeries.ExpLog
+import TauCeti.RingTheory.NovikovSeries.OrbitZeta.FixedPoint
 import TauCeti.Dynamics.PeriodicPts.Finite
 import TauCeti.LinearAlgebra.FreeModule.Int
 import TauCeti.RingTheory.NovikovSeries.Averaging
+public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic
+public import TauCeti.RingTheory.NovikovSeries.PowerSeries
+import TauCeti.Dynamics.PeriodicPts.PeriodicPair
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The orbit zeta function of a linear torus automorphism, refined by torsion labels

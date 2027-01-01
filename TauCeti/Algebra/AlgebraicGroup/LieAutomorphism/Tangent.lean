@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Tangent
+import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.LieAutomorphism.Basic
 public import Mathlib.Algebra.Lie.Killing
 import Mathlib.Algebra.Lie.Derivation.Killing
 import Mathlib.Algebra.Lie.NonUnitalNonAssocAlgebra
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The Lie algebra of the automorphism group scheme of a Lie algebra

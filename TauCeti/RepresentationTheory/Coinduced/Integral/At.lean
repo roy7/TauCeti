@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Coinduced
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # Integral coinduced functions at a base point

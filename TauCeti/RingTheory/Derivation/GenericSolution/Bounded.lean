@@ -8,7 +8,9 @@ module
 public import TauCeti.RingTheory.Derivation.GenericSolution.Basic
 public import TauCeti.RingTheory.Derivation.Quotient.Module
 public import TauCeti.RingTheory.Derivation.TensorHom
-public import TauCeti.RingTheory.PowerSeries.OpenDisc.Bounded
+import TauCeti.RingTheory.PowerSeries.OpenDisc.Bounded
+public import TauCeti.RingTheory.PowerSeries.Bounded
+public import TauCeti.RingTheory.PowerSeries.OpenDisc.Basic
 
 /-!
 # Bounded generic solutions and the maximally bounded quotient

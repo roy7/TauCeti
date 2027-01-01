@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Indexed
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The countable join model for a universal group space

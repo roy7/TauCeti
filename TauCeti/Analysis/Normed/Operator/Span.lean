@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Extend
-public import TauCeti.LinearAlgebra.Finsupp.LinearCombination
-public import TauCeti.Topology.Algebra.Module.Span
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.Topology.Algebra.Module.Span
 
 /-!
 # Equivalence of generating families

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CoordinateHom
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Basic
 public import TauCeti.Topology.VectorBundle.FiniteRank.Biproduct
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # `C^n` and holomorphic Whitney sums of finite-rank bundle cores

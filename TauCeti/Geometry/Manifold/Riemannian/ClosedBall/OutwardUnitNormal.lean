@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.OutwardUnitNormal
-public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Outward
-public import TauCeti.Geometry.Manifold.MFDeriv.Inner
+import TauCeti.Geometry.Manifold.Instances.ClosedBall.Outward
+import TauCeti.Geometry.Manifold.MFDeriv.Inner
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The outward unit normal of the closed unit ball

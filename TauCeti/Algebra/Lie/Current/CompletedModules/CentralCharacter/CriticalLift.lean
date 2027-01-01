@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Isomonodromy
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Lift
 public import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.SlTwo
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # The critical categorical-lift conjecture for `SL₂`

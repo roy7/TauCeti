@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Fin2
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Fin2
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Universal
 public import Mathlib.RingTheory.FormalGroup.Basic
 public import TauCeti.RingTheory.FormalGroup.NSMul.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Assoc
 import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Inverse
 import TauCeti.RingTheory.MvPowerSeries.Rename
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Series
+import TauCeti.RingTheory.PowerSeries.Substitution
+public import TauCeti.Data.Fin.Sum
 
 /-!
 # The formal group law of a Weierstrass curve

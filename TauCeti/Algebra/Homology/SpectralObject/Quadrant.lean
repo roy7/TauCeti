@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralObject.StrongConvergence
+import TauCeti.Algebra.Homology.SpectralObject.StrongConvergence
 import TauCeti.Algebra.Homology.SpectralSequence.FiniteConvergence
+public import TauCeti.Algebra.Homology.SpectralObject.FilteredAbutment
+public import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Basic
 
 /-!
 # Mathlib's quadrant spectral sequences converge strongly

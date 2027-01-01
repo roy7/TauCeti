@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Basic
-public import TauCeti.Algebra.Torsor.Basic
+import TauCeti.Algebra.Torsor.Basic
 public import Mathlib.Algebra.Torsor.Basic
 public import Mathlib.Topology.LocallyConstant.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Continuous nonabelian first cohomology classifies smooth torsors

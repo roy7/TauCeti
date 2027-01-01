@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.ClosedSubmodule
-public import TauCeti.Topology.Algebra.Module.Finite
+import TauCeti.RingTheory.Huber.ClosedSubmodule
+import TauCeti.Topology.Algebra.Module.Finite
 import Mathlib.RingTheory.Finiteness.Projective
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.RingTheory.Huber.DenseSubmodule
+public import TauCeti.RingTheory.Huber.Basic
+import Mathlib.Topology.Baire.CompleteMetrizable
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Naturally complete modules

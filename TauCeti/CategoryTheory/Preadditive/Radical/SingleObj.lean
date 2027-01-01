@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.SingleObj
 public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
-public import TauCeti.CategoryTheory.Preadditive.SingleObj
+import TauCeti.CategoryTheory.Preadditive.SingleObj
 import TauCeti.RingTheory.Jacobson.MulOpposite
 import TauCeti.RingTheory.Jacobson.Quotient
 

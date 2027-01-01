@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.PL.FiniteInf
+import TauCeti.Topology.PL.FiniteInf
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.PiProd
+public import TauCeti.Topology.PL.Map
 
 /-!
 # Flattening the boundary of an orthant

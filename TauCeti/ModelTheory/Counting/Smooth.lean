@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Counting.Morley
-public import TauCeti.ModelTheory.RelationalConfiguration.Smooth
+import TauCeti.ModelTheory.RelationalConfiguration.Smooth
+public import TauCeti.SetTheory.Descriptive.BorelReducibility
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Countable model classes from thinness and smoothness

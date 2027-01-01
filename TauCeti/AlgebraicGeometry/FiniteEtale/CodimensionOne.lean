@@ -21,6 +21,14 @@ import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
 import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
 import TauCeti.RingTheory.RegularLocalRing.Normal
+import TauCeti.AlgebraicGeometry.Scheme.IntegrallyClosed
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.CategoryTheory.Comma.Over.Pullback
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Extending finite étale covers unramified in codimension one

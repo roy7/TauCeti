@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Cyclotomic.ValuationFrobenius
+import TauCeti.NumberTheory.Cyclotomic.ValuationFrobenius
 public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
+public import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
 
 /-!
 # Frobenius elements at a place and roots of unity

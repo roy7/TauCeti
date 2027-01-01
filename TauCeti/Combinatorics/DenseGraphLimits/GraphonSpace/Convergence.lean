@@ -5,10 +5,13 @@ Authors: Codex, Claude
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Compact
-public import TauCeti.Combinatorics.DenseGraphLimits.Separation.Inverse
+import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Compact
+import TauCeti.Combinatorics.DenseGraphLimits.Separation.Inverse
 public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.FiniteGraph.Basic
 import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Coordinates
+import TauCeti.Combinatorics.DenseGraphLimits.Graphon.Complete
+public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.HomDensity
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Convergence of graphons through homomorphism densities

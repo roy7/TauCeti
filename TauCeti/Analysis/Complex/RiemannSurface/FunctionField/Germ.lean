@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
 public import TauCeti.Analysis.Meromorphic.OrderFiltration
 import TauCeti.Geometry.Manifold.ChartedSpace
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Coordinate germs of meromorphic functions on a Riemann surface

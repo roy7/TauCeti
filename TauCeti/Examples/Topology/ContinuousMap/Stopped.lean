@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.Stopped
+import TauCeti.Topology.ContinuousMap.Stopped
 import Mathlib.Tactic.IntervalCases
 import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
 

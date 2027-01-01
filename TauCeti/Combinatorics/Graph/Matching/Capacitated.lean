@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Bipartition
-public import TauCeti.Combinatorics.Graph.Incidence.Isomorphism
+import TauCeti.Combinatorics.Graph.Incidence.Isomorphism
 public import TauCeti.Combinatorics.Graph.Matching.Basic
-public import TauCeti.Combinatorics.Network.Menger.SetToSet
+import TauCeti.Combinatorics.Network.Menger.SetToSet
 import Mathlib.Algebra.GroupWithZero.Indicator
+public import TauCeti.Combinatorics.Network.Walk
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Multiset capacitated matchings and Kőnig's theorem

@@ -13,6 +13,9 @@ import TauCeti.Analysis.Complex.RiemannSurface.LocalNormalForm
 import TauCeti.Analysis.Polynomial.RootSum
 import Mathlib.RingTheory.RootsOfUnity.Complex
 import TauCeti.Data.Multiset.FinsumImage
+import TauCeti.Analysis.Analytic.Multiset
+import TauCeti.Geometry.Manifold.Complex.Chart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fibres counted with multiplicity, and symmetric functions of fibre values

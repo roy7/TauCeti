@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.End.Levelt
+import TauCeti.LinearAlgebra.End.Levelt
 public import TauCeti.RepresentationTheory.Irreducible.Absolute
 public import TauCeti.RepresentationTheory.OfGL
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Subrepresentation
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # Absolute irreducibility of hypergeometric groups

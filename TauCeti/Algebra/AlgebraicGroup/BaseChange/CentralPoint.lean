@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.CentralPoint
 public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.BaseChange
 import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
 
 /-!
 # Central points under base change

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.AffineSpace.Basic
-public import TauCeti.AlgebraicGeometry.Grassmannian.Basic
-public import TauCeti.RingTheory.Grassmannian.Chart.Polynomial
+import TauCeti.AlgebraicGeometry.Grassmannian.Basic
+import TauCeti.RingTheory.Grassmannian.Chart.Polynomial
+public import TauCeti.RingTheory.Grassmannian.Chart.Basic
 
 /-!
 # Affine spaces in the Grassmannian

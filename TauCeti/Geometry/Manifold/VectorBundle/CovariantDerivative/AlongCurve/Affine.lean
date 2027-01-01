@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Covariant derivatives of affine fields along constant curves

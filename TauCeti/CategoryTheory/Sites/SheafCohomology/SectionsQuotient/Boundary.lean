@@ -7,7 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.SectionsQuotient.Basic
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+import TauCeti.CategoryTheory.Sites.SheafCohomology.MayerVietoris
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.ExactSequences
 
 /-!
 # Mayer–Vietoris classes of local lifts

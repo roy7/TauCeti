@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.SingleOracle.Agreement
-public import TauCeti.Computability.SingleOracle.Limit
+import TauCeti.Computability.SingleOracle.Limit
 import TauCeti.Data.PFun.Basic
+public import TauCeti.Computability.Approximation.Modulus
 
 /-!
 # Diagonal probes for agreement-length tests

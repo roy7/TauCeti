@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Generator.Basic
-public import TauCeti.Analysis.Complex.RealIdentity
+import TauCeti.Analysis.Complex.RealIdentity
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Positive
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Entire analytic elements of C⋆-algebra actions

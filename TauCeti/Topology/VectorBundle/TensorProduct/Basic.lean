@@ -8,9 +8,11 @@ module
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 public import Mathlib.Topology.VectorBundle.Constructions
 public import TauCeti.Analysis.Normed.Module.TensorProduct.FiniteDimension
-public import TauCeti.Analysis.Normed.Module.TensorProduct.Map
+import TauCeti.Analysis.Normed.Module.TensorProduct.Map
 public import TauCeti.Topology.Algebra.Module.ModuleTopology
-public import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Hom
+public import Mathlib.Topology.VectorBundle.Hom
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Tensor products of finite-rank topological vector bundles

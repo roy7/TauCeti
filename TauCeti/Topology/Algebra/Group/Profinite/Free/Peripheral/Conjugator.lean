@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Heisenberg
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Heisenberg
 
 /-!
 # The peripheral conjugators cannot all coincide

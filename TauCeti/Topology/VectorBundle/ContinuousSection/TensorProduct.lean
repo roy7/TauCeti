@@ -11,6 +11,8 @@ import TauCeti.Topology.FiberBundle.Trivial
 import TauCeti.Topology.VectorBundle.ContinuousSection.Span
 import TauCeti.Topology.VectorBundle.Smul
 import TauCeti.Topology.VectorBundle.Trivial
+import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Trivialization
 
 /-!
 # Continuous sections of a tensor product of vector bundles

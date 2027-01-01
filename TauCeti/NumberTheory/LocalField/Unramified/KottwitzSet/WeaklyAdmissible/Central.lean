@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.Rational
 public import TauCeti.Algebra.AlgebraicGroup.WeaklyAdmissible.Basic
 import TauCeti.Algebra.AlgebraicGroup.WeaklyAdmissible.Central
+import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
 
 /-!
 # Weakly admissible pairs with a central cocharacter over a local field

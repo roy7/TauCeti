@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Order.Lattice.Basic
+import TauCeti.Analysis.Normed.Order.Lattice.Basic
 public import Mathlib.Analysis.Normed.Operator.Basic
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Positive
 public import TauCeti.Algebra.Order.Group.DimensionGroup.OrderIdeal
@@ -13,6 +13,7 @@ public import TauCeti.Algebra.Order.Group.PositivePartHom
 import TauCeti.Algebra.Order.Group.Lattice
 import Mathlib.Topology.Instances.RealVectorSpace
 import Mathlib.Tactic.Linarith
+public import Mathlib.Analysis.Normed.Order.Lattice
 
 /-!
 # Positive parts of functionals relative to hereditary additive submonoids

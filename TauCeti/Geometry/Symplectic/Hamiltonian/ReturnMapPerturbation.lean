@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.RadialTwist
+import TauCeti.Geometry.Symplectic.Hamiltonian.RadialTwist
 public import Mathlib.Topology.Algebra.Module.Determinant
 import Mathlib.Topology.Algebra.Module.Cardinality
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.MatrixFinTwo.Nondegenerate
 import TauCeti.Dynamics.PeriodicPts.LocalPerturbation
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Flow
+public import TauCeti.Geometry.Symplectic.Complex.Line
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Making periodic orbits nondegenerate by Hamiltonian twists

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.RamificationIndex
+import TauCeti.NumberTheory.LocalField.RamificationIndex
 public import TauCeti.NumberTheory.LocalField.Unramified.Basic
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeExtension
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeExtension
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The local ramification index of a completion is the global one

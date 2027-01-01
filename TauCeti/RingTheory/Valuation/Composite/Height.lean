@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Valuation.Abhyankar
+import TauCeti.RingTheory.Valuation.Abhyankar
 public import TauCeti.RingTheory.Valuation.Composite.Basic
+public import Mathlib.RingTheory.AlgebraicIndependent.Basic
 
 /-!
 # Length of chains of valuation refinements

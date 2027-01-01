@@ -15,6 +15,10 @@ import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.MeasureTheory.Function.AreaFormula.Lipschitz
 import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Bilipschitz
+import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rademacher's theorem and measurability for tangential derivatives on rectifiable sets

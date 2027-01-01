@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.LinearCombination
+import TauCeti.Probability.Distributions.Stable.LinearCombination
 import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel.Transport
 import TauCeti.MeasureTheory.Measure.BooleanPartition
 import TauCeti.MeasureTheory.Measure.ProjectiveLimit.StandardBorel
+public import TauCeti.Probability.Distributions.Stable.Basic
 
 /-!
 # Symmetric stable random measures on countably many sets

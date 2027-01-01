@@ -9,6 +9,8 @@ public import TauCeti.Dynamics.Annulus.Sides
 import Mathlib.Analysis.Convex.Contractible
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 import Mathlib.Order.Interval.Set.OrdConnected
+import Mathlib.Analysis.LocallyConvex.WithSeminorms
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Examples for the sides of a rotational invariant curve

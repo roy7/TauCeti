@@ -13,6 +13,7 @@ import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Basic
 import TauCeti.NumberTheory.NumberField.Cyclotomic.RelativeSplitting
 import TauCeti.RingTheory.Ideal.LiesOver
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+import TauCeti.NumberTheory.NumberField.Frobenius
 
 /-!
 # Decomposed genericity in the trace-identity case

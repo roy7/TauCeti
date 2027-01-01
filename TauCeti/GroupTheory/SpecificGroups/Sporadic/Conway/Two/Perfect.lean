@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Conway.Two.Perfect
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Presentation
+import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Conway.Two.Perfect
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Presentation
 import TauCeti.Algebra.Group.Subgroup.Closure
 import TauCeti.GroupTheory.Subgroup.NormalGeneration
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Basic
+public import Mathlib.GroupTheory.IsPerfect
 
 /-!
 # Perfectness and normal generation of the permutation model of `Co₂`

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Coordinate
-public import TauCeti.Analysis.Complex.Periodic.Basic
+import TauCeti.Analysis.Complex.Periodic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Cusp widths under subgroup inclusion

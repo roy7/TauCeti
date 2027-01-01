@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.SplitPrimeSum
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Hadamard
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.SplitPrimeSum
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Hadamard
 import TauCeti.NumberTheory.Chebyshev.Mertens.Basic
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.DerivBound
 import TauCeti.NumberTheory.PrimeFactors.Bounds
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # A real zero of a Dirichlet `L`-function forces a prime bias

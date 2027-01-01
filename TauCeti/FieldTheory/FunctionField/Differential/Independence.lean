@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Differential.Residue
+import TauCeti.FieldTheory.FunctionField.Differential.Residue
 public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Derivative
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.ResidueField
 import TauCeti.FieldTheory.FunctionField.Differential.ConstantExtension
@@ -15,6 +15,18 @@ import TauCeti.FieldTheory.FunctionField.Different.Separating
 import TauCeti.FieldTheory.FunctionField.Place.ConstantField
 import TauCeti.FieldTheory.FunctionField.Place.Existence
 import TauCeti.FieldTheory.FunctionField.Place.Extension.PrimeElement
+public import TauCeti.FieldTheory.FunctionField.Differential.Comparison
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Unramified
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+import TauCeti.FieldTheory.FunctionField.Frobenius
+import TauCeti.FieldTheory.FunctionField.Place.Zeros
+import TauCeti.FieldTheory.FunctionField.Place.Approximation
+public import TauCeti.FieldTheory.FunctionField.Place.Degree
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The chain rule, independence of the Kähler–Weil comparison, and the residue theorem

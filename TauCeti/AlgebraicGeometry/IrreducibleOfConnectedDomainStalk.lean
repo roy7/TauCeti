@@ -8,12 +8,13 @@ module
 
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import Mathlib.AlgebraicGeometry.Properties
-public import TauCeti.RingTheory.Ideal.MinimalPrime.Basic
-public import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.Ideal.MinimalPrime.Basic
+import TauCeti.RingTheory.RegularLocalRing.Basic
 public import TauCeti.Topology.Irreducible
 
 import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.MinimalPrimes
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Irreducibility of connected schemes with domain stalks

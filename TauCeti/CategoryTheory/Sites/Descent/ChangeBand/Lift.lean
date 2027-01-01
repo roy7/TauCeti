@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Basic
+import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Basic
 public import TauCeti.CategoryTheory.Sites.Descent.ChangeBand.Prestack
+public import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
 
 /-!
 # Extension of compatible transformations to the change-of-band prestack

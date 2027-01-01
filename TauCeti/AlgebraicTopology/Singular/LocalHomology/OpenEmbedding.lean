@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Excision
+import TauCeti.AlgebraicTopology.Singular.Excision
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
 import TauCeti.CategoryTheory.Preadditive.NSMul
+import TauCeti.AlgebraicTopology.Singular.Empty
 
 /-!
 # Local homology along open embeddings

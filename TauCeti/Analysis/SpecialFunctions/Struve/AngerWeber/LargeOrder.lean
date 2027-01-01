@@ -17,6 +17,7 @@ import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.LargeParamete
 import TauCeti.Analysis.SpecialFunctions.Struve.AngerWeber.Series
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.TwoMulIntMulPi
+import TauCeti.Analysis.SpecialFunctions.Gamma.Reciprocal.Reflection
 
 /-!
 # Growth of the Anger and Weber functions in the order

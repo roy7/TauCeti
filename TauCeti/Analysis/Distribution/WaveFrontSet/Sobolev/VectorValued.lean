@@ -10,6 +10,9 @@ public import TauCeti.Analysis.Distribution.WaveFrontSet.VectorValued
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Closure
 import Mathlib.Analysis.Normed.Module.HahnBanach
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Localization
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Sobolev wave front set of a vector-valued distribution

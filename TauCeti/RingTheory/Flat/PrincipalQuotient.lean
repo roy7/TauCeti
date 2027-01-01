@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Nakayama
-public import TauCeti.RingTheory.Flat.QuotientRegular
-public import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Basic
+import TauCeti.RingTheory.Flat.QuotientRegular
+import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Basic
 import Mathlib.RingTheory.Smooth.Quotient
 import TauCeti.Algebra.Regular.SMul
 import TauCeti.RingTheory.Flat.Extensions
 import TauCeti.RingTheory.Flat.TensorProduct
 import TauCeti.RingTheory.TensorProduct.Quotient
+public import Mathlib.RingTheory.LocalRing.ResidueField.Fiber
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Principal ideals with flat quotient, detected on a fibre

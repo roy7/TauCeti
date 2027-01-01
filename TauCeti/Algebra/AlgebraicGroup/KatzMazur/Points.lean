@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.Spectrum.Prime.Topology
 public import TauCeti.Algebra.AlgebraicGroup.KatzMazur.Basic
 import TauCeti.Algebra.AlgebraicGroup.KatzMazur.Extension
 import TauCeti.RingTheory.Idempotents.Connected.Pi
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # Points of the Katz–Mazur group schemes

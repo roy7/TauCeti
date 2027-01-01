@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.LocallyConvex.WithSeminorms
-public import TauCeti.Analysis.Distribution.WaveFrontSet.LineDeriv
+import TauCeti.Analysis.Distribution.WaveFrontSet.LineDeriv
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Distribution.Gluing
 import TauCeti.Analysis.Distribution.TestFunction.Compact
@@ -14,6 +14,9 @@ import TauCeti.Analysis.Distribution.TestFunction.Montel
 import TauCeti.Analysis.LocallyConvex.Bounded
 import TauCeti.Analysis.Normed.Module.Seminorm.WeightedSup
 import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
+import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Distributions with wave front set in a cone and their normal topology

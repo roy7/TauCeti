@@ -6,9 +6,11 @@ Authors: Claude
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Defs
-public import TauCeti.Combinatorics.SimpleGraph.Sum
+import TauCeti.Combinatorics.SimpleGraph.Sum
 public import Mathlib.MeasureTheory.Measure.Prod
 import TauCeti.MeasureTheory.Measure.WellFoundedOrder
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Sum
 
 /-!
 # Dissociated exchangeable graph laws

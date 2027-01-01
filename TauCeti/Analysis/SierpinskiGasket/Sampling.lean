@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SierpinskiGasket.Harmonic
-public import TauCeti.Analysis.SierpinskiGasket.Poisson
+import TauCeti.Analysis.SierpinskiGasket.Poisson
 import TauCeti.Analysis.SierpinskiGasket.Dirichlet
 import TauCeti.Analysis.SierpinskiGasket.PoissonEquation
 import TauCeti.Analysis.SierpinskiGasket.ProductIntegral
+public import TauCeti.Analysis.SierpinskiGasket.TentFunction
+public import TauCeti.Analysis.SierpinskiGasket.Laplacian
 
 /-!
 # Sampling the right-hand side of Poisson's equation on the Sierpiński gasket

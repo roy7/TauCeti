@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Operator.Banach
 public import Mathlib.Topology.Maps.Proper.Basic
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
 import Mathlib.Topology.Instances.Int
 
 /-!

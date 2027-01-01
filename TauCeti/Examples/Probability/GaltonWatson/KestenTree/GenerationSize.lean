@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Geometric.Basic
-public import TauCeti.Probability.GaltonWatson.KestenTree.GenerationSize
+import TauCeti.Probability.Distributions.Geometric.Basic
+import TauCeti.Probability.GaltonWatson.KestenTree.GenerationSize
 import Mathlib.Analysis.PSeries
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
 import TauCeti.Probability.GaltonWatson.CriticalPGF
 import TauCeti.Probability.GaltonWatson.GeometricOffspring
 import TauCeti.Topology.UnitInterval.Half
+public import TauCeti.Probability.GaltonWatson.Kernel
 
 /-!
 # Examples: the generation sizes of Kesten's tree

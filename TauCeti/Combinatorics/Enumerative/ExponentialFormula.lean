@@ -12,7 +12,7 @@ public import Mathlib.RingTheory.PowerSeries.Log
 public import Mathlib.RingTheory.PowerSeries.Substitution
 public import Mathlib.RingTheory.PowerSeries.WellKnown
 public import TauCeti.RingTheory.PowerSeries.Borel
-public import TauCeti.RingTheory.PowerSeries.CoeffProd
+import TauCeti.RingTheory.PowerSeries.CoeffProd
 import Mathlib.Data.Nat.Choose.Sum
 import TauCeti.Data.Nat.Factorial.Field
 import TauCeti.Order.Partition.Equiv

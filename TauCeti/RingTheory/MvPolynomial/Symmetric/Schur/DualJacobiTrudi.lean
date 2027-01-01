@@ -6,11 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.JacobiTrudi
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.JacobiTrudi
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.Combinatorics.Young.BoxShuffle
 import TauCeti.Combinatorics.Young.Diagram
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.ToeplitzMinor
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
+import TauCeti.Combinatorics.Young.Partitions
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The dual Jacobi--Trudi identity

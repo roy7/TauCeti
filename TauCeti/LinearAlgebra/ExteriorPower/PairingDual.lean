@@ -9,12 +9,14 @@ public import Mathlib.LinearAlgebra.ExteriorPower.Basis
 public import Mathlib.LinearAlgebra.ExteriorPower.Pairing
 public import Mathlib.LinearAlgebra.BilinearForm.Hom
 public import Mathlib.RingTheory.Finiteness.Projective
-public import TauCeti.LinearAlgebra.ExteriorPower.Localization
+import TauCeti.LinearAlgebra.ExteriorPower.Localization
 public import TauCeti.LinearAlgebra.TensorProduct.Basic
-public import TauCeti.Logic.Function.Basic
+import TauCeti.Logic.Function.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Squares
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
+public import Mathlib.RingTheory.IsTensorProduct
 
 /-!
 # Exterior powers of the dual of a projective module

@@ -7,13 +7,13 @@ module
 
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.RegularContraction
 public import TauCeti.AlgebraicGeometry.Noetherian
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Blowup
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.NumericallyTrivial
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Castelnuovo
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Numerical.Projective
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Ramification
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Section
-public import TauCeti.AlgebraicGeometry.RationalPoint.Fiber
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Blowup
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.NumericallyTrivial
+import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Castelnuovo
+import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Numerical.Projective
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Ramification
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Section
+import TauCeti.AlgebraicGeometry.RationalPoint.Fiber
 
 import TauCeti.AlgebraicGeometry.Blowup.Ample
 import TauCeti.AlgebraicGeometry.IntersectionNumber.Nef.Pullback
@@ -24,6 +24,22 @@ import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Over
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.LocalContraction
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Restriction
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Basic
+public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Basic
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Trivial
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Ample
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
+import TauCeti.AlgebraicGeometry.Morphisms.Thickening
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.Group.Prod
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Contraction of exceptional curves on smooth projective surfaces

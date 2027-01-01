@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Yamabe.TotalScalarCurvature
+import TauCeti.Analysis.PDE.Yamabe.TotalScalarCurvature
+public import TauCeti.Analysis.PDE.Yamabe.ConformalLaplacian
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Conformal covariance of the Green function equation for the conformal Laplacian

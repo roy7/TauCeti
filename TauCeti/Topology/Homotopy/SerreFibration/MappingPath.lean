@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Homotopy.MappingPath.Fiber
-public import TauCeti.Topology.Homotopy.MappingPath.LiftingFunction
-public import TauCeti.Topology.Homotopy.MappingPath.WeakHomotopyEquivalence
-public import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.MappingPath.LiftingFunction
+import TauCeti.Topology.Homotopy.MappingPath.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 
 /-!
 # Strict fibres and mapping-path fibres of Serre fibrations

@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.LinearDisjoint
-public import TauCeti.NumberTheory.NumberField.SplitsCompletely.GaloisClosure
+import TauCeti.NumberTheory.NumberField.SplitsCompletely.GaloisClosure
 import TauCeti.NumberTheory.RamificationInertia.Splitting
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.RingTheory.Frobenius
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Complete splitting at Frobenius-generating primes forces linear disjointness

@@ -7,6 +7,7 @@ module
 
 import TauCeti.GroupTheory.SpecificGroups.MotionGroup.Complex
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Quarter turns and translations in the plane

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Decomposition
 public import TauCeti.GroupTheory.TitsSystem.FixedPoints.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Bruhat decomposition of the fixed points of a field endomorphism on a Chevalley datum

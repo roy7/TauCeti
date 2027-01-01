@@ -7,7 +7,8 @@ module
 
 public import Mathlib.RingTheory.DedekindDomain.Basic
 public import Mathlib.RingTheory.KrullDimension.Zero
-public import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Depth.Basic
+public import Mathlib.RingTheory.Depth.Basic
 
 /-!
 # The closed point of a local spectrum

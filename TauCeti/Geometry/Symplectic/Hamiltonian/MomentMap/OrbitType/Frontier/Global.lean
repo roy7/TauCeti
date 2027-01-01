@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.NormalForm.SymplecticSlice
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Frontier
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.NormalForm.SymplecticSlice
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Frontier
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.LocallyClosed
 import TauCeti.Geometry.Lie.Subgroup.Embedded
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Topology.Algebra.GroupAction.OrbitTypeFrontier
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LinearNormalForm
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.Topology.Algebra.ProperAction.Orbit
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The frontier condition for the orbit-type pieces of a level

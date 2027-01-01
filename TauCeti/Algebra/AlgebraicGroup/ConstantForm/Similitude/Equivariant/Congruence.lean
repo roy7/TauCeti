@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.Equivariant
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
-import TauCeti.Algebra.Group.Subgroup.Map
+public import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.Algebra.Ring.Action.ConjAct
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Similitude
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Change of basis for equivariant similitude group schemes

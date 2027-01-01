@@ -10,6 +10,9 @@ public import TauCeti.Geometry.MeasureTheory.Varifold.LineVarifold
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.Geometry.MeasureTheory.Rectifiable.Subspace
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.MeasureTheory.Varifold.PlaneField
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Bilipschitz
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Checks for rectifiable and integral varifolds

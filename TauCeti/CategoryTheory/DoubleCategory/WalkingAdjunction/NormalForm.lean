@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Generation
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Simplex.Bot
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Simplex.Top
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex.Interval
-public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Factorization
-public import TauCeti.CategoryTheory.Functor.EpiMono
-public import TauCeti.CategoryTheory.Limits.Shapes.Images
-public import TauCeti.CategoryTheory.EqToHom
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Simplex.Bot
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Simplex.Top
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex.Interval
+import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Factorization
+import TauCeti.CategoryTheory.Functor.EpiMono
+import TauCeti.CategoryTheory.Limits.Shapes.Images
+import TauCeti.CategoryTheory.EqToHom
+import TauCeti.Data.Fin.Cast
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Faithful
+import TauCeti.CategoryTheory.Skeletal
 
 /-!
 # Normal-form factorization in the walking adjunction

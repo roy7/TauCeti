@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors, Codex
 -/
 module
 
-public import TauCeti.Probability.Moments.SubGaussian.ExponentialMoments
+import TauCeti.Probability.Moments.SubGaussian.ExponentialMoments
 import TauCeti.Probability.Moments.SubGaussian.LinearForms
 import TauCeti.Probability.Moments.SubGaussian.SquaredSum
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 import TauCeti.Probability.Independence.Matrix
+import TauCeti.Probability.Moments.SubGaussian.Basic
+public import Mathlib.Probability.Moments.SubGaussian
 
 /-!
 # Lower tails in a fixed matrix direction

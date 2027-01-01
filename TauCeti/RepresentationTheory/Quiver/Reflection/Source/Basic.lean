@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Representation
+import TauCeti.RepresentationTheory.Quiver.Reflection.Representation
 import Mathlib.CategoryTheory.PathCategory.MorphismProperty
+public import TauCeti.RepresentationTheory.Quiver.Reflection.DimensionVector
+public import TauCeti.RepresentationTheory.Quiver.Reflection.Basic
+public import TauCeti.RepresentationTheory.Quiver.Representation.DimensionVector
+import TauCeti.CategoryTheory.EqToHom
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Reflecting a representation at a source

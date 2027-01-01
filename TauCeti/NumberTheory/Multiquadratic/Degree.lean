@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Multiquadratic.SquareClass.Basic
+import TauCeti.FieldTheory.IntermediateField.Quadratic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The degree of a multiquadratic field

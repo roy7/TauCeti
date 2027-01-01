@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Branch.Socle
+import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Branch.Socle
 import TauCeti.RepresentationTheory.Quiver.FirstArrow
+public import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Branch.Basis
 
 /-!
 # Binomial relations between surviving paths

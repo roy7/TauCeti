@@ -8,6 +8,10 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.CuspKernel
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.PlaceKernel
 import TauCeti.Topology.Algebra.Support
+import TauCeti.MeasureTheory.Group.Convolution.IdempotentKernel.Pi
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Products over the infinite places of kernels are cusp kernels

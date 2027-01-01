@@ -10,8 +10,8 @@ public import Mathlib.Algebra.Polynomial.Reverse
 public import Mathlib.RingTheory.AdjoinRoot
 public import Mathlib.RingTheory.PowerSeries.Inverse
 public import Mathlib.RingTheory.PowerSeries.Trunc
-public import TauCeti.RingTheory.PowerSeries.Entire.Eval
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Division
+import TauCeti.RingTheory.PowerSeries.Entire.Eval
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Division
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Polynomial.Div
@@ -20,6 +20,11 @@ import TauCeti.RingTheory.Ideal.Quotient.Coprime
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Inverse
 import TauCeti.RingTheory.PowerSeries.Trunc
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+public import TauCeti.RingTheory.PowerSeries.MulDistinguished
+public import TauCeti.RingTheory.PowerSeries.Entire.Basic
+import TauCeti.RingTheory.MvPowerSeries.Inverse
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Division of entire power series by polynomials with invertible leading coefficient

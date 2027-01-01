@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Section
-public import TauCeti.Geometry.Manifold.VectorBundle.RealForm
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Hermitian
+import TauCeti.Geometry.Manifold.Riemannian.Section
+import TauCeti.Geometry.Manifold.VectorBundle.RealForm
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Hermitian
 public import TauCeti.Geometry.Manifold.VectorBundle.Subbundle
 public import TauCeti.LinearAlgebra.TotallyReal.CompatibleForm
-public import TauCeti.LinearAlgebra.TotallyReal.Complex
+import TauCeti.LinearAlgebra.TotallyReal.Complex
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+public import TauCeti.Topology.VectorBundle.RealForm
+import TauCeti.Geometry.Manifold.VectorBundle.Complexification
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+public import TauCeti.Topology.Algebra.Module.ComplexSmulI
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import TauCeti.Topology.Algebra.Module.BilinearForm
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hermitian metrics compatible with a totally real subbundle

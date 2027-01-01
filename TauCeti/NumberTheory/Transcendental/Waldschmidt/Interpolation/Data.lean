@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Taylor
-public import TauCeti.Analysis.MvPolynomial.Deriv
-public import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
+import TauCeti.Analysis.MvPolynomial.Deriv
+import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
 import Mathlib.Algebra.Polynomial.Eval.SMul
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.Algebra.MvPolynomial.Polynomial
+public import Mathlib.Algebra.Polynomial.Sequence
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Analysis.Complex.Exponential
+public import Mathlib.Data.Finsupp.Weight
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # The interpolation data of Waldschmidt's linear forms estimate

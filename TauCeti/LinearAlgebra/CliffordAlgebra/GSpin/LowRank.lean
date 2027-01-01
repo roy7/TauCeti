@@ -6,15 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.GSpin.Scalar
-public import TauCeti.LinearAlgebra.CliffordAlgebra.GSpin.Torus
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Zero
-public import TauCeti.LinearAlgebra.CliffordAlgebra.VectorNormalizer.Zero
+import TauCeti.LinearAlgebra.CliffordAlgebra.GSpin.Torus
+import TauCeti.LinearAlgebra.CliffordAlgebra.Zero
+import TauCeti.LinearAlgebra.CliffordAlgebra.VectorNormalizer.Zero
 import Mathlib.LinearAlgebra.Dimension.FreeAndStrongRankCondition
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.LowRank.One
 import TauCeti.LinearAlgebra.CliffordAlgebra.LowRank.Two
 import TauCeti.LinearAlgebra.QuadraticForm.Hyperbolic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.HyperbolicPair
 
 /-!
 # The general spin group in ranks zero, one and two

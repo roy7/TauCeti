@@ -7,8 +7,11 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.ACris.Constants
 public import TauCeti.RingTheory.Perfectoid.ACris.TateModule
-public import TauCeti.RingTheory.Perfectoid.AMax.CyclotomicLogarithm
+import TauCeti.RingTheory.Perfectoid.AMax.CyclotomicLogarithm
 import TauCeti.RingTheory.Perfectoid.Cyclotomic.Regular
+public import TauCeti.RingTheory.Perfectoid.AMax.ACris
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Unramified constants after inverting crystalline Tate periods

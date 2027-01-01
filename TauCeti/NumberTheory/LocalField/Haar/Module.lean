@@ -8,12 +8,15 @@ module
 public import Mathlib.MeasureTheory.Constructions.Pi
 public import Mathlib.MeasureTheory.Measure.Haar.MulEquivHaarChar
 public import TauCeti.NumberTheory.LocalField.Haar.Basic
-public import TauCeti.NumberTheory.LocalField.Lattice
+import TauCeti.NumberTheory.LocalField.Lattice
 public import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.MeasureTheory.Group.BoundedLineSections
 import TauCeti.MeasureTheory.Measure.AEMeasurable
 import TauCeti.MeasureTheory.Measure.Haar.MulEquivHaarChar
-import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.MeasureTheory.Group.LocalFieldScaling
+public import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+public import TauCeti.Algebra.Module.Lattice
 
 /-!
 # Linear Haar change of variables and lattice normalizations over local fields

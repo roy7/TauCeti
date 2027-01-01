@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.DoldKan.Retract
 public import TauCeti.AlgebraicTopology.SimplicialObject.AlexanderWhitney
-public import TauCeti.CategoryTheory.Monoidal.Functor
+import TauCeti.CategoryTheory.Monoidal.Functor
+import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
+import TauCeti.Algebra.Homology.Monoidal.Summand
 
 /-!
 # The monoidal structure of the Dold–Kan correspondence

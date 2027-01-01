@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.RingTheory.Flat.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Basic
 public import TauCeti.LinearAlgebra.Pi.Telescope
-public import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.RingTheory.AdicCompletion.Principal
 import Mathlib.Algebra.FiveLemma
 import Mathlib.LinearAlgebra.Finsupp.Span
 import Mathlib.LinearAlgebra.Quotient.Basic
@@ -20,6 +20,11 @@ import TauCeti.Algebra.Exact.Pi
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.AdicCompletion.Nilpotent
 import TauCeti.RingTheory.Ideal.TensorProduct
+import TauCeti.RingTheory.AdicCompletion.Pow
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.AdicCompletion.Basic
+import TauCeti.RingTheory.Ideal.Maps
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Derived completeness of modules

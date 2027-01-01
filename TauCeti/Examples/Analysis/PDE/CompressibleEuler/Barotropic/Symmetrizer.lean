@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.CompressibleEuler.Barotropic.SymbolCone
+import TauCeti.Analysis.PDE.CompressibleEuler.Barotropic.SymbolCone
 import TauCeti.Analysis.InnerProductSpace.Dual.InnerSL
+public import TauCeti.Analysis.PDE.CompressibleEuler.Barotropic.Symmetrizer
 
 /-!
 # Examples for the symmetric hyperbolic barotropic Euler system

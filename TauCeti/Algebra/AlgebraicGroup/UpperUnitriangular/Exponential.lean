@@ -6,7 +6,11 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.Coordinate.Bialgebra
-public import TauCeti.LinearAlgebra.Matrix.Exponential.UpperTriangular
+import TauCeti.LinearAlgebra.Matrix.Exponential.UpperTriangular
+public import TauCeti.RingTheory.Nilpotent.Log
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Polynomial exponential coordinates on the upper-unitriangular group

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Finite.Minpoly.BaseChange
+import TauCeti.FieldTheory.Finite.Minpoly.BaseChange
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Basic
 import TauCeti.Data.Nat.GCD
 import TauCeti.FieldTheory.Finite.Minpoly.Orbit
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Cuspidal.Basic
+import TauCeti.FieldTheory.Minpoly.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Base change of Green's label characters along finite field extensions

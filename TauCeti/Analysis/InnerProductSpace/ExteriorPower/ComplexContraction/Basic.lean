@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Contraction
-public import TauCeti.Geometry.Symplectic.Complex.HermitianForm
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Contraction
+import TauCeti.Geometry.Symplectic.Complex.HermitianForm
+public import TauCeti.LinearAlgebra.BilinearForm.Complexification
+public import TauCeti.Geometry.Symplectic.Complex.Complexification
+public import Mathlib.Analysis.InnerProductSpace.ExteriorPower
+public import TauCeti.RingTheory.KoszulComplex.Basic
 
 /-!
 # Wedge and contraction by complex vectors

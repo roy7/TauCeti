@@ -16,6 +16,8 @@ import TauCeti.Analysis.Sobolev.PartiallyPeriodic.Localization
 import TauCeti.Analysis.Sobolev.PartiallyPeriodic.Translation
 import TauCeti.Analysis.Sobolev.WeakDeriv.Classical
 import Mathlib.Analysis.Calculus.ContDiff.Operations
+import TauCeti.Analysis.Sobolev.PartiallyPeriodic.WholeSpace
+import TauCeti.Analysis.Calculus.BumpFunction.DiscreteSubgroupPartition
 
 /-!
 # The Sobolev embedding for partially periodic functions

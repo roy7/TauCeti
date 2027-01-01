@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 public import Mathlib.Combinatorics.Quiver.ConnectedComponent
-public import TauCeti.Algebra.Category.ModuleCat.Algebra
+import TauCeti.Algebra.Category.ModuleCat.Algebra
 public import TauCeti.CategoryTheory.Preadditive.Radical.IrreducibleMorphismQuiver.Valued
 import Mathlib.Algebra.Category.ModuleCat.Simple
 import Mathlib.CategoryTheory.Preadditive.Schur
 import TauCeti.Algebra.Category.ModuleCat.Indecomposable
 import TauCeti.Algebra.Category.ModuleCat.RepresentationFinite
+import TauCeti.RingTheory.Jacobson.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Weak components of the valued Auslander–Reiten quiver of a semisimple ring

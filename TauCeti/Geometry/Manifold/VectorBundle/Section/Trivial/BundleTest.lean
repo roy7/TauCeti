@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial.Topology
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
 
 /-!
 # Smooth maps as bundle tests of the trivial bundle

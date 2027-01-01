@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.Intertwiner.Basic
-public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
+import TauCeti.RepresentationTheory.Compact.Intertwiner.Basic
+import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
 import Mathlib.Analysis.InnerProductSpace.Trace
+public import TauCeti.RepresentationTheory.Compact.MatrixCoefficient
 
 /-!
 # Schur averaging for a multiplicity-one summand

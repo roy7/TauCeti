@@ -18,6 +18,7 @@ import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.SpecialValues
 import TauCeti.RingTheory.Polynomial.Pochhammer
+import Mathlib.Analysis.Analytic.Uniqueness
 
 /-!
 # Legendre's continued fraction for the upper incomplete Gamma function

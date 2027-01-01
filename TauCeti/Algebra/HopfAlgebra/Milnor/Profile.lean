@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Basic
 public import TauCeti.Algebra.HopfAlgebra.Milnor.Basic
-public import TauCeti.RingTheory.MvPolynomial.Groebner.PurePower
+import TauCeti.RingTheory.MvPolynomial.Groebner.PurePower
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.RingTheory.MvPolynomial.Ideal
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.LinearAlgebra.FreeModule.Basic
 
 /-!
 # Quotients of the Milnor Hopf algebra by profile functions

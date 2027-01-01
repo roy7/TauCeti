@@ -8,6 +8,7 @@ module
 public import TauCeti.FieldTheory.GaloisGroups.Discriminant.Field
 import TauCeti.Algebra.Field.Subfield.Basic
 import TauCeti.Algebra.Polynomial.XPow.SubC
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Discriminant fields under base-field isomorphisms

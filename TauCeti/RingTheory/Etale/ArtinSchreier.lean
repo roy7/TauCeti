@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Basic
-public import TauCeti.RingTheory.Etale.SimultaneousRoots
+import TauCeti.RingTheory.Etale.SimultaneousRoots
 import TauCeti.Algebra.Polynomial.Monic
 import TauCeti.FieldTheory.Separable.Comp
 

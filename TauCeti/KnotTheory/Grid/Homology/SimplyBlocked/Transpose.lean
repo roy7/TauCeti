@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Intertwining
+import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Intertwining
 public import TauCeti.KnotTheory.Grid.SimplyBlocked.Transpose
+public import TauCeti.KnotTheory.Grid.Homology.Series.SimplyBlocked
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Diagonal reflection on simply blocked grid homology

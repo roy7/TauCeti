@@ -8,6 +8,7 @@ module
 public import TauCeti.Dynamics.Billiard.ConvexTable.BilliardMap
 import TauCeti.Dynamics.Billiard.ConvexTable.RotationNumber
 import TauCeti.Examples.Dynamics.Billiard.ConvexTable.RotationalInvariantCurve
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rotation numbers of the rotational invariant curves of the circular billiard

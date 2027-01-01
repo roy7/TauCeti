@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.CircleMeasure
 public import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.SpectralMeasure
 import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.Holomorphic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The circle measures of the spectral measures of a Dirac system

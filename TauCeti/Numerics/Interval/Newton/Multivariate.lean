@@ -13,6 +13,8 @@ import TauCeti.Analysis.Convex.KakutaniFixedPoint
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.Numerics.Interval.MeanValue.Matrix
 import TauCeti.Topology.Instances.Matrix
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Interval Newton test for systems

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Existence
-public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Restrict
+import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Existence
+import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Restrict
 public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
 import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.SmoothDensity
+public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Basic
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Restrict.Section
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 
 /-!
 # Formal adjoints for a smooth positive density

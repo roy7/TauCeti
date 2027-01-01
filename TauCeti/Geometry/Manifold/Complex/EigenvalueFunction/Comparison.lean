@@ -8,6 +8,11 @@ module
 public import TauCeti.Analysis.PDE.FullyNonlinear.AdmissiblePair
 public import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction
 import TauCeti.Analysis.Convex.SpectralFunction.Monotone
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Pointwise comparison for complex Hessian operators

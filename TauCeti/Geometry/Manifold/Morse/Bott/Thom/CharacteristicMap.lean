@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.Adjunction
+import TauCeti.Geometry.Manifold.Morse.Bott.Adjunction
 public import TauCeti.Topology.Order.Sublevel
 public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
 public import TauCeti.Topology.VectorBundle.Subbundle
 import TauCeti.Topology.VectorBundle.Thom.FiberwiseEquiv
+public import TauCeti.Geometry.Manifold.Morse.Bott.DiscBundle
+import TauCeti.Geometry.Manifold.Morse.Bott.Coordinates
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The characteristic map of the negative disc bundle

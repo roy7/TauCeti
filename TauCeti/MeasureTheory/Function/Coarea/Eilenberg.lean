@@ -7,11 +7,13 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Hausdorff
 public import Mathlib.Topology.MetricSpace.HausdorffDimension
-public import TauCeti.Geometry.Euclidean.Volume.Measure
-public import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+import TauCeti.Geometry.Euclidean.Volume.Measure
+import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.MeasureTheory.Measure.PowerBound
 import TauCeti.MeasureTheory.Measure.Regular
 import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.MeasureTheory.Measure.Hausdorff
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Eilenberg's inequality

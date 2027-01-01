@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.OrthogonalSum
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.OrthogonalSum
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Pi
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.Pi
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Cyclic factors of glue alphabets

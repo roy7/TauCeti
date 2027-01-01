@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Action.KMS.Basic
 public import TauCeti.Analysis.CStarAlgebra.GNS.VonNeumannAlgebra
 import TauCeti.Analysis.CStarAlgebra.Action.KMS.Separating
+import Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The vector trace of a tracial state

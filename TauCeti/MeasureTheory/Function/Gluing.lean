@@ -8,8 +8,10 @@ module
 public import Mathlib.MeasureTheory.Measure.Restrict
 public import Mathlib.Topology.Compactness.Lindelof
 public import Mathlib.Topology.Sets.Opens
-public import TauCeti.MeasureTheory.Measure.OpenPos
-public import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Topology.MetricSpace.Holder
+public import Mathlib.MeasureTheory.Measure.OpenPos
 
 /-!
 # Gluing functions from local pieces

@@ -9,18 +9,19 @@ public import Mathlib.Data.Matrix.Block
 public import Mathlib.Data.Matrix.ColumnRowPartitioned
 public import Mathlib.LinearAlgebra.Projection
 public import Mathlib.RingTheory.Finiteness.Projective
-public import TauCeti.Algebra.Module.Projective.Complement
-public import TauCeti.Data.Matrix.Block
-public import TauCeti.Data.Matrix.Mul
+import TauCeti.Algebra.Module.Projective.Complement
+import TauCeti.Data.Matrix.Block
+import TauCeti.Data.Matrix.Mul
 public import TauCeti.LinearAlgebra.End.Idempotent
 public import TauCeti.LinearAlgebra.Matrix.Block.DiagonalPart
 public import TauCeti.LinearAlgebra.Matrix.Range
-public import TauCeti.LinearAlgebra.Matrix.ToLin
-public import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.LinearAlgebra.Matrix.ToLin
+import TauCeti.LinearAlgebra.Matrix.Triangular
 import TauCeti.Algebra.Ring.Pi
 import TauCeti.Data.Matrix.Composition
 import TauCeti.Data.Matrix.Basic
 import TauCeti.LinearAlgebra.Matrix.Block.DiagonalPart.Triangular
+public import Mathlib.LinearAlgebra.Matrix.Block
 
 /-!
 # Finitely generated projective modules from idempotent matrices

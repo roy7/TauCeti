@@ -12,6 +12,9 @@ import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Analysis.Holder.Jet.Bounds
 import TauCeti.Topology.Compactness.SigmaCompact
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The local Hölder spaces `C^{k,α}_loc(Ω)`

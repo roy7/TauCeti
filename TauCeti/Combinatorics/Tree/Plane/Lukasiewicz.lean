@@ -15,6 +15,7 @@ import Mathlib.Data.List.GetD
 import TauCeti.Combinatorics.Enumerative.CycleLemma
 import TauCeti.Combinatorics.Enumerative.FirstHit
 import TauCeti.Data.List.Rotate
+import Mathlib.Algebra.CharP.Defs
 
 /-!
 # The Łukasiewicz coding of plane forests

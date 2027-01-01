@@ -8,6 +8,10 @@ module
 public import Mathlib.Analysis.Analytic.Order
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.PrimeDensity
 import TauCeti.NumberTheory.LSeries.ThreeFourOne
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Density and nonvanishing at the boundary of an Euler product

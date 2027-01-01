@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.Support
 public import Mathlib.Dynamics.Ergodic.MeasurePreserving
 public import Mathlib.Topology.MetricSpace.GromovHausdorff
 
 import TauCeti.Topology.MetricSpace.Isometry.Factor
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Measured isometries of the whole carrier

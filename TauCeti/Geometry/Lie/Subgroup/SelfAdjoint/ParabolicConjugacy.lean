@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.Chamber
-public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.Conjugacy
+import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.Chamber
+import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.Conjugacy
 import TauCeti.Algebra.Module.Submodule.Pointwise
 import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.MinimalParabolic
+public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.RestrictedRoot
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conjugacy of minimal parabolic subgroups

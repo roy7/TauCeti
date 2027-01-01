@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Biproducts
 public import TauCeti.Algebra.Category.FGModuleCat.Exact
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
 
 /-!
 # The native exact structure of finite-dimensional algebra modules

@@ -5,11 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Exp.PiLp
+import TauCeti.Analysis.SpecialFunctions.Exp.PiLp
 public import TauCeti.Probability.Distributions.Gaussian.Density
 public import TauCeti.Probability.Distributions.MultivariateLogNormal.Basic
 
 import Mathlib.MeasureTheory.Function.Jacobian
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Analysis.InnerProductSpace.PiL2
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Densities of multivariate log-normal laws

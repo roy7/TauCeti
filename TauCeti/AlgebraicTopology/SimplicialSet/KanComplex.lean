@@ -7,7 +7,8 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.KanComplex
 public import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj
-public import TauCeti.Geometry.Convex.ConvexSpace.SimplexHorn
+import TauCeti.Geometry.Convex.ConvexSpace.SimplexHorn
+public import TauCeti.Geometry.Convex.ConvexSpace.Topology
 
 /-!
 # The singular simplicial set of a space is a Kan complex

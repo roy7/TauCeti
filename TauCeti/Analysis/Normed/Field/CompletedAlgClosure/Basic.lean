@@ -13,10 +13,11 @@ public import Mathlib.FieldTheory.IsSepClosed
 public import Mathlib.FieldTheory.KrullTopology
 public import Mathlib.FieldTheory.SeparableClosure
 public import TauCeti.Analysis.Normed.Field.Completion
-public import TauCeti.Topology.MetricSpace.Ultra.Completion
+import TauCeti.Topology.MetricSpace.Ultra.Completion
 
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.Analysis.Normed.Field.Approximation
+public import TauCeti.Topology.Algebra.UniformRing
 
 /-!
 # The completed algebraic closure of a complete non-archimedean field

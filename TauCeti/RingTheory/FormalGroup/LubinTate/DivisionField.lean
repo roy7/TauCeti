@@ -18,6 +18,8 @@ import Mathlib.RingTheory.Polynomial.GaussLemma
 import TauCeti.Algebra.Polynomial.Degree.Map
 import TauCeti.Algebra.Polynomial.IterateComp
 import TauCeti.NumberTheory.LocalField.Henselian
+public import TauCeti.RingTheory.FormalGroup.LubinTate.Polynomial
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Lubin–Tate division fields

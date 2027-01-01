@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.NumberTheory.ModularForms.Newforms.Hecke.Charpoly
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks for the Hecke characteristic polynomials of newspaces

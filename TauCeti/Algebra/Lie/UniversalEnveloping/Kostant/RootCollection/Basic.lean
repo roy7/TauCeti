@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Chevalley.BaseChange
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
-public import TauCeti.RingTheory.DividedPowers.RootString.Signed
-public import TauCeti.LinearAlgebra.RootSystem.Finite.DoubleChain
+import TauCeti.Algebra.Lie.Chevalley.BaseChange
+import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+import TauCeti.RingTheory.DividedPowers.RootString.Signed
+import TauCeti.LinearAlgebra.RootSystem.Finite.DoubleChain
 import TauCeti.Algebra.Ring.Opposite
 import TauCeti.LinearAlgebra.RootSystem.Reduced
+public import TauCeti.Algebra.Lie.Chevalley.Basic
+public import TauCeti.RingTheory.DividedPowers.RootString.Basic
+import TauCeti.RingTheory.DividedPowers.NormalOrdering
+public import Mathlib.Algebra.Lie.UniversalEnveloping
+public import Mathlib.Algebra.Lie.BaseChange
 
 /-!
 # Collection of independent Chevalley root divided powers

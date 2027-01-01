@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Group.SmoothVectors
+import TauCeti.Analysis.Semigroups.Group.SmoothVectors
 public import TauCeti.Geometry.Manifold.Algebra.TypeTags
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector
 public import TauCeti.RepresentationTheory.Continuous.OneParameter.Basic
+public import TauCeti.Analysis.Semigroups.Generator.SmoothVectors
 
 /-!
 # Smooth vectors of a representation of the real line

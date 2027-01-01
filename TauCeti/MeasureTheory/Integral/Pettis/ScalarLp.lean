@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.DoubleDual
+import TauCeti.Analysis.Normed.Module.DoubleDual
 public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-public import TauCeti.MeasureTheory.Integral.Pettis.Basic
+import TauCeti.MeasureTheory.Integral.Pettis.Basic
 public import TauCeti.MeasureTheory.Integral.Pettis.DunfordLp
 import TauCeti.MeasureTheory.Function.Lp.DenseSpan
 import TauCeti.MeasureTheory.Function.Lp.Indicator
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Pettis integrals of scalarly `Lᵖ` functions against `L^q` multipliers

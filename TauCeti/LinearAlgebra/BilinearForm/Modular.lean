@@ -27,6 +27,7 @@ import TauCeti.LinearAlgebra.Matrix.Symmetric
 import TauCeti.LinearAlgebra.Submodule.Compl
 import TauCeti.Order.SupIndep
 import TauCeti.RingTheory.Valuation.FinsetDvd
+import TauCeti.LinearAlgebra.BilinearForm.Basic
 
 /-!
 # Modular bilinear forms

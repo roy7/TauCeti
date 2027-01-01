@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.CentralSimple.Bimodule
 public import TauCeti.Algebra.Homology.DG.Bimodule.Category
 public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Basic
-public import TauCeti.Algebra.TensorProduct.Module
+import TauCeti.Algebra.TensorProduct.Module
 
 /-!
 # The differential graded bimodule of a DG algebra morphism

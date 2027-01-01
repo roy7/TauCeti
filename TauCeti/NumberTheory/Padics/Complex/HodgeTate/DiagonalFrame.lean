@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Frame
 
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Basic
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 
 /-!
 # Hodge–Tate frames and kernel elimination from diagonal-power period matrices

@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
-public import TauCeti.RingTheory.RegularLocalRing.MiracleFlatness
+import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
+import TauCeti.RingTheory.RegularLocalRing.MiracleFlatness
 import TauCeti.RingTheory.CohenMacaulay.Normal
 import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Basic
 import TauCeti.RingTheory.RegularLocalRing.Normal
 import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 import TauCeti.Topology.KrullDimension.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
+public import TauCeti.RingTheory.CohenMacaulay.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
+public import Mathlib.AlgebraicGeometry.Morphisms.Flat
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.AlgebraicGeometry.FunctionField
 
 /-!
 # Flatness of quasi-finite morphisms from normal surfaces

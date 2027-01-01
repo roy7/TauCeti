@@ -6,8 +6,9 @@ Authors: OpenAI Codex
 module
 
 public import TauCeti.Analysis.Complex.GrowthOrder
-public import TauCeti.Analysis.Meromorphic.Divisor
-public import TauCeti.Analysis.Complex.JensenFormula
+import TauCeti.Analysis.Meromorphic.Divisor
+import TauCeti.Analysis.Complex.JensenFormula
+public import Mathlib.Analysis.Meromorphic.Divisor
 
 /-!
 # Zero counts from the order of growth

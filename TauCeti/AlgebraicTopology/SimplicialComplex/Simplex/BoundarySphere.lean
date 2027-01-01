@@ -7,14 +7,16 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.Normed.Module.Normalize
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LinearExtension.Basic
 import TauCeti.Analysis.Convex.Radial.Projection
 import TauCeti.Analysis.Normed.Affine.Simplex
 import TauCeti.Analysis.Normed.Module.Normalize
 import TauCeti.Geometry.Convex.ConvexSpace.Defs
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Basic
 
 /-!
 # The realization of a simplex boundary

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Modular.Generators
+import TauCeti.NumberTheory.Modular.Generators
 public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Manin
 import TauCeti.Algebra.MonoidAlgebra.Exactness
 import TauCeti.Algebra.MonoidAlgebra.FreeProduct
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
 import TauCeti.Analysis.Complex.Fuchsian.LevelOne.FreeProduct
+public import TauCeti.NumberTheory.ModularForms.Cusps.ModularGroup
+import TauCeti.NumberTheory.Modular.Relations
 
 /-!
 # Manin's presentation of the degree-zero divisors

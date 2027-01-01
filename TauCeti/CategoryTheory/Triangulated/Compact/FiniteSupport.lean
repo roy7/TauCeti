@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Triangulated.FiniteSupport
-public import TauCeti.CategoryTheory.Triangulated.Compact.Factorization
+import TauCeti.CategoryTheory.Triangulated.FiniteSupport
+import TauCeti.CategoryTheory.Triangulated.Compact.Factorization
+public import TauCeti.CategoryTheory.ObjectProperty.FiniteSupport
+public import TauCeti.CategoryTheory.Triangulated.LocalizingClosure
+public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
+import Mathlib.Tactic.NormNum.Ineq
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Finite support of compact objects

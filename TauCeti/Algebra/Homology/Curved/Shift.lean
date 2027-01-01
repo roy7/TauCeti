@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.Curved.Frobenius
 public import TauCeti.CategoryTheory.Exact.Stable.Shift
+import TauCeti.CategoryTheory.Exact.Stable.Presentation
 
 /-!
 # The shift on the homotopy category of curved duplexes

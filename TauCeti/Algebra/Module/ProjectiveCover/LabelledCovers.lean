@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Simple
-public import TauCeti.Algebra.Module.ProjectiveCover.ModuleCat
-public import TauCeti.Algebra.Module.ProjectiveCover.Semiperfect
+import TauCeti.Algebra.Module.ProjectiveCover.ModuleCat
+import TauCeti.Algebra.Module.ProjectiveCover.Semiperfect
 public import TauCeti.CategoryTheory.Simple.Classes
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.RingTheory.Finiteness.Small
@@ -16,6 +16,11 @@ import Mathlib.RingTheory.SimpleRing.Matrix
 import TauCeti.Algebra.Category.ModuleCat.Simple
 import TauCeti.CategoryTheory.Abelian.Projective.Cover
 import TauCeti.RingTheory.Semisimple.Wedderburn.Jacobson
+import TauCeti.Algebra.Module.ProjectiveCover.Simple
+public import TauCeti.RingTheory.Jacobson.Semiperfect
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Labelled projective covers of simple modules

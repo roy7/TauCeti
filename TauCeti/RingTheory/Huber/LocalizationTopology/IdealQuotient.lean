@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.LocalizationTopology.Completion
+import TauCeti.RingTheory.Huber.LocalizationTopology.Completion
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Pair
 public import TauCeti.RingTheory.Huber.QuotientMapping
-public import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Surjective
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Surjective
+import TauCeti.Topology.Algebra.Ring.Subring
 
 /-!
 # Rational localisation of a quotient ring

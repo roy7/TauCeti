@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.Basic
-public import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
 public import Mathlib.CategoryTheory.Functor.OfSequence
 public import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
 import Mathlib.CategoryTheory.Abelian.Refinements
@@ -14,6 +14,8 @@ import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.Colim
 import TauCeti.CategoryTheory.ObjectProperty.FunctorCategory.PreservesLimits
 import TauCeti.CategoryTheory.Monoidal.Limits
 import Mathlib.Algebra.Homology.HomotopyCategory.Pretriangulated
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+public import Mathlib.Algebra.Homology.Embedding.CochainComplex
 
 /-!
 # K-flat resolutions of unbounded complexes

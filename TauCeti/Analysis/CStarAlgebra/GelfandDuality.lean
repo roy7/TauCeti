@@ -8,16 +8,19 @@ module
 public import Mathlib.Analysis.CStarAlgebra.GelfandDuality
 public import Mathlib.Analysis.CStarAlgebra.Unitization
 public import Mathlib.Topology.ContinuousMap.ZeroAtInftyUnitization
-public import TauCeti.Analysis.Normed.Algebra.Character.Unitization
+import TauCeti.Analysis.Normed.Algebra.Character.Unitization
 public import TauCeti.Analysis.Normed.Algebra.Character.ZeroAtInfty
 public import TauCeti.Topology.Compactification.OnePoint.ComplSingleton
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Star
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Star
 
 import Mathlib.Algebra.Order.Star.Unitization
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import Mathlib.Topology.ContinuousMap.StarOrdered
 import TauCeti.Algebra.Algebra.Unitization
 import TauCeti.Topology.Compactness.Compact
+public import TauCeti.Topology.ContinuousMap.Ideals
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.ExtendByZero
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
 
 /-!
 # Nonunital Gelfand Duality

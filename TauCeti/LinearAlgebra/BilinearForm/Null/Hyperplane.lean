@@ -11,6 +11,8 @@ public import Mathlib.LinearAlgebra.QuadraticForm.Signature
 public import TauCeti.LinearAlgebra.BilinearForm.CausalCharacter
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Orthogonal subspaces and null hyperplanes

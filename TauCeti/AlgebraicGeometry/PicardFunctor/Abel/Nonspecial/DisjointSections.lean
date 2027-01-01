@@ -9,6 +9,10 @@ public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Nonspecial.Translate
 import TauCeti.AlgebraicGeometry.Curves.Nonspecial.DistinctPoints
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Section.Ample
 import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Sheaf
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Picard scheme of a family of curves with disjoint sections

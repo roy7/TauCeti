@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Grading.Map
+import TauCeti.KnotTheory.Grid.Commutation.Grading.Map
 public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.FullyBlocked
 public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Bigraded
 import TauCeti.Algebra.CharP.Two
+public import TauCeti.KnotTheory.Grid.Commutation.Grading.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Commutation invariance of fully blocked grid homology

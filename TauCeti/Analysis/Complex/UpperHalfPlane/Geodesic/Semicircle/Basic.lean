@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Endpoint
+import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Endpoint
 
 import TauCeti.Analysis.Complex.NormSq
 import TauCeti.Topology.Circle.Metric
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic
 
 /-!
 # Real-centered semicircles in the upper half-plane

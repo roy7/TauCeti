@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.LinearAlgebra.Matrix.BilinearForm
-public import TauCeti.LinearAlgebra.Matrix.ColumnRowPartitioned
+import TauCeti.LinearAlgebra.Matrix.BilinearForm
+import TauCeti.LinearAlgebra.Matrix.ColumnRowPartitioned
 public import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.Basic
 import Mathlib.Algebra.Group.Submonoid.Units
 import TauCeti.Data.Matrix.Block
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 
 /-!
 # The stabilizer of an isotropic subspace in a symplectic group

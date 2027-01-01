@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors, Fedor K. Popov, Jin-Cheng Guu
 module
 
 public import TauCeti.Algebra.Vertex.Derivative
-public import TauCeti.Algebra.Vertex.FormalDistribution
+import TauCeti.Algebra.Vertex.FormalDistribution
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Hasse derivatives of vertex operators

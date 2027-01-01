@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.CharP.Invertible
-public import TauCeti.Algebra.MonoidAlgebra.Trace
-public import TauCeti.RingTheory.IntegralOrder.Overorder
-public import TauCeti.RepresentationTheory.GroupAlgebra.Average
+import TauCeti.Algebra.MonoidAlgebra.Trace
+import TauCeti.RingTheory.IntegralOrder.Overorder
+import TauCeti.RepresentationTheory.GroupAlgebra.Average
 import TauCeti.Algebra.Module.Lattice.Endomorphism
 import TauCeti.SetTheory.Cardinal.Finite
+public import Mathlib.RepresentationTheory.Invariants
+public import TauCeti.RingTheory.IntegralOrder.Basic
 
 /-!
 # Maximal orders

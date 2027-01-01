@@ -20,6 +20,8 @@ import TauCeti.MeasureTheory.Measure.Haar.Matrix.Unitary
 import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.SpectralIntegration
 import TauCeti.Probability.Distributions.OrderStatistic.Joint
 import TauCeti.Topology.MetricSpace.Polish.Matrix
+import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weyl's integration formula on `U(n)`

@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Probability.Process.LocalProperty
 public import Mathlib.MeasureTheory.Function.UniformIntegrable
-public import TauCeti.Probability.Martingale.Basic
+import TauCeti.Probability.Martingale.Basic
 public import TauCeti.Probability.Process.StopIndicator
-public import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.Probability.Process.StoppedValue.Basic
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.UniformIntegrable
+import TauCeti.Data.Set.Countable
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Countable-range stopping on raw filtrations

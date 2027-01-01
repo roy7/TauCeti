@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.CompositionSeries.Quasisimple
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Simple
+import TauCeti.GroupTheory.CompositionSeries.Quasisimple
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Simple
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Center
+public import TauCeti.GroupTheory.CompositionSeries.JordanHolder
+public import TauCeti.GroupTheory.Quasisimple
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Perfect
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
 
 /-!
 # The symplectic group is quasisimple

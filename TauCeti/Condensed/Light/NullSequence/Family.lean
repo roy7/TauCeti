@@ -11,6 +11,7 @@ public import TauCeti.Condensed.Light.NullSequence.Basic
 import TauCeti.CategoryTheory.Monoidal.Preadditive
 import TauCeti.Condensed.Light.Monoidal
 import TauCeti.Topology.Category.LightProfinite.Cartesian
+import TauCeti.CategoryTheory.Sites.Monoidal.Exact
 
 /-!
 # Families of pointed maps acting on the null-sequence module

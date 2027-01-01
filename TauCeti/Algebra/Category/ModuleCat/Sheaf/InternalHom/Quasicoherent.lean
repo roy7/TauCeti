@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Dualizable
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Dualizable
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Closed
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.LocallyFree
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Quasicoherence of internal Hom from a finite locally free sheaf

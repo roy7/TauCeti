@@ -5,11 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.GeneratorParityCheck
+import TauCeti.InformationTheory.Coding.GeneratorParityCheck
 public import TauCeti.InformationTheory.Coding.Weight.Enumerator
 public import Mathlib.Algebra.Field.ZMod
 
 import Mathlib.LinearAlgebra.Matrix.Notation
+public import TauCeti.InformationTheory.Coding.EuclideanDual
+public import TauCeti.InformationTheory.Coding.Matrix
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The ternary tetracode

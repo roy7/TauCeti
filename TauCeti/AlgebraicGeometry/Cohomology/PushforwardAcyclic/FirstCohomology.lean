@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Derived.GlobalSections
 public import TauCeti.AlgebraicGeometry.Modules.Pushforward.Trivial
 public import TauCeti.CategoryTheory.Abelian.RightDerived.CompVanishing
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The first cohomology along a composite

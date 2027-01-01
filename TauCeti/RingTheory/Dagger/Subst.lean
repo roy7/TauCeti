@@ -7,6 +7,12 @@ module
 
 public import TauCeti.RingTheory.Dagger.GaussNorm
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Subst
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Radius
+import TauCeti.RingTheory.MvPowerSeries.Substitution
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Substitutions in the Monsky–Washnitzer algebra

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Exponential.StochasticSemigroup
+import TauCeti.Analysis.Matrix.Exponential.StochasticSemigroup
 public import TauCeti.LinearAlgebra.Matrix.TwoStateGenerator
 import TauCeti.Analysis.Matrix.Exponential.Metzler
 import TauCeti.Analysis.Matrix.Exponential.TwoStateGenerator
 import TauCeti.LinearAlgebra.Matrix.BirthDeath
 import Mathlib.Tactic.FinCases
+public import TauCeti.LinearAlgebra.Matrix.Metzler
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Semigroups of stochastic matrices: checks

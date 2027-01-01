@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Basic
 public import TauCeti.CategoryTheory.Functor.CoveringPoints
 public import TauCeti.RingTheory.TestRing.SolutionClosed
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Covering points for `p`-adic tests

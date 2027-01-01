@@ -19,6 +19,7 @@ import TauCeti.Analysis.Normed.Operator.RBounded.Algebra
 import TauCeti.Analysis.Normed.Operator.RBounded.BoundedWeight
 import TauCeti.Analysis.Normed.Operator.RBounded.Hull
 import TauCeti.MeasureTheory.Integral.Circle.Haar
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Family bounds of holomorphic operator ranges

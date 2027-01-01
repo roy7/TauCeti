@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.CompactOperatorKTheory
+import TauCeti.Analysis.CStarAlgebra.CompactOperatorKTheory
 import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Sum
+public import TauCeti.Analysis.Normed.Operator.Compact.RankOne
+public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.ProjectionClass
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Corner embeddings of rank two do not induce the stability isomorphism

@@ -7,14 +7,16 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 public import Mathlib.Combinatorics.SimpleGraph.Matching
-public import TauCeti.Combinatorics.SimpleGraph.Matching.Charpoly
-public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Forest
+import TauCeti.Combinatorics.SimpleGraph.Matching.Charpoly
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Forest
 public import TauCeti.Combinatorics.SimpleGraph.Spectrum
 public import TauCeti.Analysis.Polynomial.Interlacing.Basic
 
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.Analysis.Matrix.Eigenvalues.Interlacing
+public import TauCeti.Combinatorics.SimpleGraph.Matching.Polynomial
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Matchings in forests

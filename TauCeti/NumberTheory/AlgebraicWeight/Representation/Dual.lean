@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.AlgebraicWeight.Representation
 import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Dual
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Contragredients of labelled coefficient representations

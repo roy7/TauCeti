@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.GeneralLinearHilbert90
+import TauCeti.FieldTheory.GaloisCohomology.GeneralLinearHilbert90
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
+public import Mathlib.FieldTheory.KrullTopology
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # Hilbert 90 for the special linear group

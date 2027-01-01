@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.UMD.Basic
-public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Martingale
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Martingale
 import TauCeti.Analysis.Normed.Module.UMD.Predictable.TwoSided
+public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Basic
 
 /-!
 # UMD multiplier bounds for Haar projections on the line

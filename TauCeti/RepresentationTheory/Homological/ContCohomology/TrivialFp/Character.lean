@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialFp.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The homogeneous cocycle of a character and its cup products

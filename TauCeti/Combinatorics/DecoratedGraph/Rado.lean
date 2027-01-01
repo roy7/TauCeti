@@ -8,7 +8,10 @@ module
 public import TauCeti.Combinatorics.DecoratedGraph.Basic
 import Mathlib.Data.ZMod.Units
 import TauCeti.Data.ZMod.Cast
-import TauCeti.Data.ZMod.Two
+public import TauCeti.Data.ZMod.Two
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rado decorated graphs

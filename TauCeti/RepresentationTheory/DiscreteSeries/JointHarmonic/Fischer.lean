@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Fischer
-public import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Polarization
-public import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.RelativeWeight
+import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Fischer
+import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Polarization
+import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.RelativeWeight
 import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Highest
+public import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.Basic
+public import TauCeti.RingTheory.MvPolynomial.JetPairing.Fischer.Complement
+public import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.DualPair
+public import TauCeti.Algebra.Lie.GeneralLinear.KHighest
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Laplacians of the rows in Howe's argument

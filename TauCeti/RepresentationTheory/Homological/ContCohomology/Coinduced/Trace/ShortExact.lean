@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Torsion
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Torsion
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
-public import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Discrete
+import Mathlib.Data.EReal.Inv
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # The trace short exact sequence of an open subgroup

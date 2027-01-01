@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Corners.CornerBall
+import TauCeti.Geometry.Manifold.Corners.CornerBall
+import TauCeti.Topology.Compactness.InjOnChart
+import TauCeti.Topology.Instances.Real.NonnegBall
+public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Half-ball charts and local collars

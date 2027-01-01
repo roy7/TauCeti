@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.FunctorCategory.Shapes.Products
-public import TauCeti.Algebra.Homology.ShortComplex.Limit
-public import TauCeti.CategoryTheory.Limits.Shapes.BinaryProducts
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.MayerVietoris
+import TauCeti.Algebra.Homology.ShortComplex.Limit
+import TauCeti.CategoryTheory.Limits.Shapes.BinaryProducts
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.MayerVietoris
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # Comparing the Čech acyclicity of two families

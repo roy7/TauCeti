@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.DirectionDegree
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.DirectionDegree
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Basic
 import TauCeti.Analysis.Normed.Module.Ball.Retraction
+public import Mathlib.Geometry.Manifold.Instances.Sphere
 
 /-!
 # The fixed-point index as the degree of the direction of the displacement on a sphere

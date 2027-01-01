@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Covering.CartanHadamard
+import TauCeti.Geometry.Manifold.Riemannian.Covering.CartanHadamard
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Group.Defs
 public import Mathlib.Topology.MetricSpace.IsometricSMul
@@ -13,6 +13,10 @@ import TauCeti.Geometry.Manifold.Riemannian.Distance
 import TauCeti.Geometry.Manifold.Riemannian.Hadamard.Basic
 import TauCeti.MeasureTheory.Measure.FrechetMean.CenterOfMass
 import TauCeti.Topology.MetricSpace.CATZero.Circumcenter
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Cartan's fixed point theorem on Hadamard manifolds

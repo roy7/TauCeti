@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
-public import TauCeti.Geometry.Manifold.DeRham.Euclidean
+import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
+import TauCeti.Geometry.Manifold.DeRham.Euclidean
 public import TauCeti.Geometry.Manifold.DeRham.ExtendByZero
-public import TauCeti.Geometry.Manifold.DifferentialForm.HomotopyOperator
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.OpensModelSpace
+import TauCeti.Geometry.Manifold.DifferentialForm.HomotopyOperator
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.OpensModelSpace
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # De Rham cohomology of star-shaped open subsets of `ℝⁿ`

@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Colimit
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Colimit
 public import TauCeti.Topology.MetricSpace.DiscreteEnergy.Cyclic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Coherence
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Homology
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.VertexSlide
+import TauCeti.AlgebraicTopology.Singular.CompactApproximation
+import TauCeti.Topology.Homotopy.HomotopyGroup.CompactApproximation
+public import TauCeti.Topology.Homotopy.CompactApproximation
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The colimit of energy sublevels of broken geodesics is weakly equivalent to the free loop space

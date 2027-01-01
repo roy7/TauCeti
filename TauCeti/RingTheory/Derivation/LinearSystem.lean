@@ -8,13 +8,14 @@ module
 public import Mathlib.Data.Matrix.ColumnRowPartitioned
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
 public import TauCeti.LinearAlgebra.Matrix.Companion.Basic
-public import TauCeti.RingTheory.Derivation.Basic
+import TauCeti.RingTheory.Derivation.Basic
 import Mathlib.LinearAlgebra.LinearIndependent.BaseChange
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.LinearIndependent.FiniteSpan
 import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
 import TauCeti.RingTheory.Derivation.Matrix.Connection
+public import Mathlib.RingTheory.Derivation.Basic
 
 /-!
 # Linear differential systems and the scalar equations of their linear forms

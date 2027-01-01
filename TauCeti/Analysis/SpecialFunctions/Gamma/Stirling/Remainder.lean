@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Asymptotics.AsymptoticEquivalent
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Sector
+import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Sector
 import Mathlib.Analysis.SpecificLimits.RCLike
 import TauCeti.Analysis.Asymptotics.Lemmas
 import TauCeti.Analysis.Complex.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.Complex.Log.Bounds
+import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Envelope
+public import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Basic
+import TauCeti.Analysis.Complex.Sector.Bounds
 
 /-!
 # Sector bounds, asymptotics, and positive-axis sign alternation for the Stirling remainder

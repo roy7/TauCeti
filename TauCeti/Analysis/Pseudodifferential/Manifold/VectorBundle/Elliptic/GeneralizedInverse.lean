@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FiniteRank.Projection
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Inverse
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FiniteRank.Projection
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Inverse
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Rellich
 import TauCeti.LinearAlgebra.LinearMap.PseudoInverse
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Distribution
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.DensityTranspose
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.DualDensity
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Parametrix
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Generalized inverses of elliptic operators between bundles

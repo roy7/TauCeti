@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Henselian
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.SingularReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.SingularReduction
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Terminal
 -- Proof-only: the chord through two points with singular reduction.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Two
@@ -20,6 +20,11 @@ import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
 import TauCeti.RingTheory.LocalRing.QuadraticDoubleRoot
 -- Proof-only: lifting roots of a quadratic with unit discriminant.
 import TauCeti.RingTheory.Henselian.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.NonsingularReduction
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Points with singular reduction at the symbol `IV`

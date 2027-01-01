@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.HardSphere.Configurations.CollisionNull
+import TauCeti.Dynamics.HardSphere.Configurations.CollisionNull
 public import TauCeti.Dynamics.HardSphere.Configurations.Contact.Scatter
-public import TauCeti.Dynamics.HardSphere.Configurations.Measure
-public import TauCeti.Dynamics.HardSphere.PositionSpace.Measure
+import TauCeti.Dynamics.HardSphere.Configurations.Measure
+import TauCeti.Dynamics.HardSphere.PositionSpace.Measure
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.MeasureTheory.Constructions.Pi
 

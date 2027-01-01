@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.Range
-public import TauCeti.Combinatorics.Young.BenderKnuth
+import TauCeti.Algebra.BigOperators.Finset.Range
+import TauCeti.Combinatorics.Young.BenderKnuth
 public import TauCeti.Combinatorics.Young.SkewTableau.Basic
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Yamanouchi tableaux and Stembridge's involution

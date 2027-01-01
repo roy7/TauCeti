@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Map
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import all Mathlib.Geometry.Manifold.LocalDiffeomorph
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Cotangent maps of local diffeomorphisms

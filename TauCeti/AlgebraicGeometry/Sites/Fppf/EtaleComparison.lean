@@ -8,12 +8,13 @@ module
 public import Mathlib.AlgebraicGeometry.Sites.Etale
 public import Mathlib.CategoryTheory.Sites.Pullback
 public import TauCeti.AlgebraicGeometry.Sites.Etale.BigComparison
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Subcanonical
+import TauCeti.AlgebraicGeometry.Sites.Etale.Subcanonical
 public import TauCeti.AlgebraicGeometry.Sites.Fpqc
 public import TauCeti.CategoryTheory.Sites.ComparableTopologies
-public import TauCeti.CategoryTheory.Sites.ConstantSheaf
+import TauCeti.CategoryTheory.Sites.ConstantSheaf
 
 import TauCeti.CategoryTheory.EssentialImage
+import TauCeti.CategoryTheory.Sites.Pullback.RepresentablyFlat
 
 /-!
 # The comparison morphisms from fppf sheaves to étale sheaves

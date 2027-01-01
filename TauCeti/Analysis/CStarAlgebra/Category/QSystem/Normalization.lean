@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Category.QSystem.Connected
+import TauCeti.Analysis.CStarAlgebra.Category.QSystem.Connected
 public import TauCeti.CategoryTheory.Dagger.Frobenius.Category
+import TauCeti.CategoryTheory.Dagger.Frobenius.Connected
+public import TauCeti.Analysis.Complex.Sqrt.OfReal
+public import TauCeti.Analysis.CStarAlgebra.Category.Dimension
 
 /-!
 # The unit-isometric and the separable normalization of standard Q-systems

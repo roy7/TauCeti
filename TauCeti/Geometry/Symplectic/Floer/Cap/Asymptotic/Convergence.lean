@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Cap.CloseHomotopy
+import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.Basic
+import TauCeti.Geometry.Symplectic.Floer.Cap.CloseHomotopy
 import TauCeti.Analysis.SpecialFunctions.Sigmoid
 import Mathlib.Topology.UniformSpace.HeineCantor
 import Mathlib.Topology.UniformSpace.OfCompactT2
+public import TauCeti.Topology.Homotopy.CylinderLoops
+public import TauCeti.Geometry.Symplectic.Floer.Cap.PantsGlue
+public import TauCeti.Topology.Homotopy.LocallyEquiconnected.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Cap classes of converging and breaking cylinders

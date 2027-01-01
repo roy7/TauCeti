@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Root.Block
+import TauCeti.Algebra.Lie.Orthogonal.TypeB.Root.Block
 import TauCeti.Algebra.Lie.Orthogonal.TypeB.CartanBasis
 import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Coordinates
+public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Root.Generators
+import TauCeti.Algebra.Ring.Invertible
 
 /-!
 # Generation of the split odd orthogonal Lie algebra

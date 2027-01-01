@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Local.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Local.Basic
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Linear.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Local cohomology dual to an orientation

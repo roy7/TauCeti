@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
+import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 public import TauCeti.NumberTheory.HeckeRing.GL2.PairCoset
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.CuspRing
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Ring
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Invariance
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Independence
 
 /-!
 # Composing the slash sums of two double cosets

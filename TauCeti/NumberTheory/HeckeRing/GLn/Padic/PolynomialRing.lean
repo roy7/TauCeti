@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GLn.Padic.Generator
-public import TauCeti.NumberTheory.HeckeRing.GLn.Padic.Localization
+import TauCeti.NumberTheory.HeckeRing.GLn.Padic.Generator
+import TauCeti.NumberTheory.HeckeRing.GLn.Padic.Localization
 public import TauCeti.NumberTheory.HeckeRing.GLn.PolynomialRing.Localization
+public import TauCeti.NumberTheory.HeckeRing.GLn.Padic.Comparison
+import TauCeti.NumberTheory.HeckeRing.GLn.PolynomialRing.Presentation
 
 /-!
 # Polynomial and Laurent presentations of the local Hecke rings of `GL_n`

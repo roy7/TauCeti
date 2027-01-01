@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ParallelogramLaw.AnalyticFamily
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.HomogeneousCoordinates
-public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Trivialization
-public import TauCeti.Analysis.Complex.AppellHumbert.Doubling
+import TauCeti.AlgebraicGeometry.LineBundle.ParallelogramLaw.AnalyticFamily
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.HomogeneousCoordinates
+import TauCeti.AlgebraicGeometry.LineBundle.Theta.Trivialization
+import TauCeti.Analysis.Complex.AppellHumbert.Doubling
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Uniformization
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.HomogeneousCoordinates
+import TauCeti.Topology.Algebra.PointTopology.Scheme.HomogeneousCoordinates
+public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Coordinates
+import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.HomogeneousCoordinates
+public import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Projective embeddings of a uniformised group scheme are given by theta functions

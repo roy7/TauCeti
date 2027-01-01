@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.Groupoid
 public import Mathlib.Topology.Homeomorph.Lemmas
 public import Mathlib.Topology.IsLocalHomeomorph
 public import TauCeti.CategoryTheory.Category.QuiverTotal
-public import TauCeti.Topology.Maps.LocalSections
+import TauCeti.Topology.Maps.LocalSections
 
 /-!
 # Topological groupoids on total arrows

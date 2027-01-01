@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.ClebschGordan
-public import TauCeti.Algebra.Lie.Sl2.HighestWeight
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Multiplicity
+import TauCeti.Algebra.Lie.Sl2.ClebschGordan
+import TauCeti.Algebra.Lie.Sl2.HighestWeight
+import TauCeti.Algebra.Lie.UniversalEnveloping.Multiplicity
 import TauCeti.Algebra.Lie.Sl2.Character
+import TauCeti.Algebra.Lie.HighestWeight.Weyl.Inversion
+public import TauCeti.Algebra.Lie.Sl2.DiagonalCartan
+public import TauCeti.Algebra.Lie.Multiplicity
+public import TauCeti.Algebra.Lie.Isotypic
+public import TauCeti.Algebra.Lie.HighestWeight.Verma
+public import TauCeti.Algebra.Lie.Weights.FormalCharacter
+public import TauCeti.Algebra.Lie.Sl2.Standard
+public import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Isotypic multiplicities of `sl₂`-modules against their characters

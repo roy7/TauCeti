@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Contour.Crossing.FiniteExcision
-public import TauCeti.Analysis.Contour.Winding.Number.Concat
+import TauCeti.Analysis.Contour.Winding.Number.Concat
 import TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On.AbsolutelyContinuous
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Basic
 

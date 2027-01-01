@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Logarithm.Equivariance
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.TateModule
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The crystalline logarithm on the Tate module

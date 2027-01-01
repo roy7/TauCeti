@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Weights.InvariantForm
-public import TauCeti.Algebra.Lie.Weights.Killing
+import TauCeti.Algebra.Lie.Weights.InvariantForm
+import TauCeti.Algebra.Lie.Weights.Killing
 public import TauCeti.Algebra.Lie.Weights.Sl2System
-public import TauCeti.LinearAlgebra.RootSystem.InvariantForm.RootString
+import TauCeti.LinearAlgebra.RootSystem.InvariantForm.RootString
+public import Mathlib.LinearAlgebra.RootSystem.Chain
+public import Mathlib.Algebra.Lie.Weights.RootSystem
 
 /-!
 # Structure constants along a root string

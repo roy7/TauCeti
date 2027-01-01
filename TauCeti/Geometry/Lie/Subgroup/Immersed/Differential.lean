@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Immersed.Basic
-public import TauCeti.Geometry.Lie.Subgroup.Differential
+import TauCeti.Geometry.Lie.Subgroup.Differential
+public import TauCeti.Geometry.Lie.Functor
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
 
 /-!
 # The differential of an immersed Lie subgroup presentation

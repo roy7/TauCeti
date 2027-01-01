@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.Matrix.EuclideanLin
 public import TauCeti.LinearAlgebra.Projectivization.HermitianProjector
 public import TauCeti.Topology.ComplexProjectiveSpace.Grassmannian
 public import TauCeti.Topology.ComplexProjectiveSpace.Homogeneous
 public import TauCeti.Topology.Grassmannian.StarProjection.Action
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The orthogonal projector of a line in complex projective space

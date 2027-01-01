@@ -8,7 +8,9 @@ module
 public import Mathlib.LinearAlgebra.Dual.Basis
 public import TauCeti.Algebra.Coalgebra.Comodule.Dual
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Product
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Product
+public import TauCeti.Algebra.Coalgebra.Comodule.Product
+public import Mathlib.RingTheory.HopfAlgebra.Convolution
 
 /-!
 # Matrix coefficients of dual comodules

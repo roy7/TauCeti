@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import TauCeti.Analysis.InnerProductSpace.Nondegenerate
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.Form
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Form
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Acoustical
 import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Subspace
 import TauCeti.LinearAlgebra.BilinearForm.Null.Hyperplane
 import TauCeti.LinearAlgebra.Prod
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sound cones and characteristic covectors of an acoustical form

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.DivergenceForm
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.DivergenceForm
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
 import TauCeti.Analysis.Holder.C2HolderBoundary.Chart
 import TauCeti.Analysis.Holder.LipschitzDomain
@@ -16,6 +16,14 @@ import TauCeti.Analysis.Sobolev.LipschitzDomain.GraphPatch
 import TauCeti.Analysis.Sobolev.W1p.Lipschitz.Representative
 import TauCeti.MeasureTheory.Function.LpSeminorm.HolderOnWith
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.PDE.Quasilinear.GlobalHolder
+import TauCeti.Analysis.PDE.Quasilinear.Existence
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Basic
+public import TauCeti.Analysis.Holder.OpenSet.Frontier
+public import TauCeti.Analysis.Holder.C2HolderBoundary.Basic
+import TauCeti.Analysis.PDE.DirichletProblem
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Global `C^{2,α}` regularity for quasilinear divergence-form equations

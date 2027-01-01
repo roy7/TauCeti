@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.Counting.Basic
-public import TauCeti.Analysis.Complex.Rectangle
+import TauCeti.Analysis.Complex.Rectangle
+import TauCeti.Analysis.Meromorphic.Divisor
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Certified lists of zeros in a rectangle

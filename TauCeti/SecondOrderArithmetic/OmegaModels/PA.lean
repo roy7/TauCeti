@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.SingleOracle.Code
+import TauCeti.Computability.SingleOracle.Code
 public import TauCeti.SecondOrderArithmetic.OmegaModels.DNC
 public import TauCeti.SecondOrderArithmetic.OmegaModels.ScottSet
 import Mathlib.Computability.Primrec.List
@@ -19,6 +19,7 @@ import TauCeti.Computability.SingleOracle.Relative
 import TauCeti.Computability.SingleOracle.Stage.Relative
 import TauCeti.Computability.Staged.Race.Relative
 import TauCeti.SecondOrderArithmetic.OmegaModels.KleeneTree
+import TauCeti.Computability.RecursiveIn
 
 /-!
 # PA degrees, 2-valued DNC functions, and Scott set characterizations

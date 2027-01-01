@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.Torus.KnotComplement.Pairing
 import TauCeti.LinearAlgebra.Matrix.Rank
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Staircase knot complexes and their surgeries

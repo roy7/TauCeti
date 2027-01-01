@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.AdicCompletion.CompletedGenericField.Basic
-public import TauCeti.RingTheory.Derivation.AdicCompletion
+import TauCeti.RingTheory.Derivation.AdicCompletion
 import Mathlib.Topology.Algebra.Valued.WithZeroMulInt
 import TauCeti.RingTheory.Derivation.Localization
 import TauCeti.RingTheory.Derivation.ValuationIntegers
 import TauCeti.RingTheory.Valuation.Discrete.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Derivation.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Derivations of the completed generic field

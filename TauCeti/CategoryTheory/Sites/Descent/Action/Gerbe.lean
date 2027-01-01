@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Bicategory.Functor.Pi
+import TauCeti.CategoryTheory.Bicategory.Functor.Pi
 public import TauCeti.CategoryTheory.Sites.Descent.Action.Quotient.Basic
 public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
 

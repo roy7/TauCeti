@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FiniteAbelian.Hall.Column
+import TauCeti.GroupTheory.FiniteAbelian.Hall.Column
 import TauCeti.Algebra.Polynomial.Eval.Prime
 import TauCeti.GroupTheory.FiniteAbelian.Hall.Algebra
+public import TauCeti.GroupTheory.FiniteAbelian.Hall.Number
+public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
+public import TauCeti.Combinatorics.Young.VerticalStrip
 
 /-!
 # Hall polynomials

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FilteredAlgebra.Action.Algebra
+import TauCeti.RingTheory.FilteredAlgebra.Action.Algebra
 public import TauCeti.Geometry.ScatteringDiagram.FunctionWall.Exp
+public import TauCeti.RingTheory.FilteredAlgebra.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Function walls on completed coefficient algebras

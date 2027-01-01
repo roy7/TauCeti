@@ -7,8 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.Symmetric.Standard
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Projection
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Projection
 import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Permutation.PrimePower
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Induction
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Inducing the two-dimensional simple A₃-module over 𝔽₂

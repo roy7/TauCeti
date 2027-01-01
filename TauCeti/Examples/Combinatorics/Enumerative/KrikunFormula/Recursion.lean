@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.KrikunFormula.Recursion
+import TauCeti.Combinatorics.Enumerative.KrikunFormula.Recursion
 
 /-!
 # First values of the solution of Krikun's recursion

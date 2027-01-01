@@ -7,7 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.BaseChange.WeylGroup
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction.Lattice
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.BaseChange
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.BaseChange
+public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Base
 
 /-!
 # The dot action under extension of scalars

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.DirectedLandscape.Basic
 import TauCeti.Analysis.Bochner.CharFun.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Uniqueness of the skew correction

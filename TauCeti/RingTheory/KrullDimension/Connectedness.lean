@@ -17,6 +17,7 @@ import TauCeti.RingTheory.KrullDimension.Localization
 import TauCeti.RingTheory.KrullDimension.Quotient
 import TauCeti.RingTheory.Spectrum.Prime.Basic
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The connectedness dimension of a ring

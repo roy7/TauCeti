@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Prod
-public import TauCeti.Algebra.Lie.Schur
-public import TauCeti.Algebra.Lie.Submodule.DirectSum
+import TauCeti.Algebra.Lie.Schur
+import TauCeti.Algebra.Lie.Submodule.DirectSum
 -- Non-public: the decomposition of a completely reducible module enters only the proofs of the
 -- morphism counts.
 import TauCeti.Algebra.Lie.Submodule.Decomposition
+import TauCeti.Algebra.Lie.DirectSum
+public import Mathlib.Algebra.Lie.DirectSum
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # The multiplicity of an irreducible Lie module

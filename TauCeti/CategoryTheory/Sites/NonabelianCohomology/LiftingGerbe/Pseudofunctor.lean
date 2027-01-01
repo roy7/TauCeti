@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.Pi
-public import TauCeti.CategoryTheory.Sites.Descent.TwoFiberProduct
+import TauCeti.CategoryTheory.Sites.Descent.Pi
+import TauCeti.CategoryTheory.Sites.Descent.TwoFiberProduct
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.LiftingGerbe.Restrict
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.PseudofunctorMap
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Stack
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Stack
+public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct
 
 /-!
 # The pseudofunctor of lifts of a torsor

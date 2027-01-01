@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Anharmonic
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Anharmonic
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Basic
 
 /-!
 # Standard punctured neighborhoods of the three punctures

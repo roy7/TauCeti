@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors, Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Big.FullyFaithful
-public import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
+import TauCeti.AlgebraicGeometry.Sites.Big.FullyFaithful
+import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
+public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Basic
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Descent of morphisms of quasi-coherent modules along fpqc coverings

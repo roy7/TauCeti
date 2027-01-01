@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Dynamics.TopologicalEntropy.CoverEntropy
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.ShannonMcMillanBreiman
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.ShannonMcMillanBreiman
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.FinitePartition
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.SmallPartitions
 import TauCeti.MeasureTheory.Measure.Continuity
 import TauCeti.MeasureTheory.Measure.SmallPartition
 import TauCeti.Probability.Ergodic.PointwiseErgodic
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
+public import Mathlib.Dynamics.Ergodic.Ergodic
 
 /-!
 # Measure entropy is bounded by the covering growth of any set of positive measure

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Basic
 public import TauCeti.Algebra.Lie.G2.ShortRoot.SpecialIsogeny
+import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
 
 /-!
 # Multiplicativity of the type-G2 special isogeny

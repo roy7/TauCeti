@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.Derivation.Action
 public import TauCeti.Algebra.Lie.TropicalVertex.Basic
 public import Mathlib.Algebra.MonoidAlgebra.Grading
+public import TauCeti.Algebra.MonoidAlgebra.MonomialDerivation
 
 /-!
 # The tropical vertex action on monoid algebras

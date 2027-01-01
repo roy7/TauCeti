@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Laurent.MeromorphicGerm
+import TauCeti.Analysis.Complex.Laurent.MeromorphicGerm
 public import TauCeti.Analysis.Meromorphic.Conj
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
+public import TauCeti.Analysis.Meromorphic.LaurentSeries
+public import TauCeti.Analysis.Complex.Laurent.Basic
 
 /-!
 # Laurent coefficients under reflection

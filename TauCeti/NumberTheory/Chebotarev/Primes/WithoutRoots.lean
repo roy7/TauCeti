@@ -16,6 +16,7 @@ import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 import TauCeti.RingTheory.Frobenius
 import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 import TauCeti.RingTheory.Polynomial.ScaleRoots
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Irreducible polynomials without roots modulo infinitely many primes

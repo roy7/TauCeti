@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.VectorBundle.Saturated.Degree
 public import TauCeti.Order.HarderNarasimhan.Shift
 import TauCeti.Order.Monotone.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Shifted Harder–Narasimhan filtrations of vector bundles on curves

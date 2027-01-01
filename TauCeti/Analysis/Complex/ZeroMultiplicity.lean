@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.ContinuousLog.ArgumentPrinciple
+import TauCeti.Analysis.Complex.ContinuousLog.ArgumentPrinciple
 public import Mathlib.Algebra.Polynomial.Roots
 public import Mathlib.Analysis.Analytic.Order
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
@@ -14,6 +14,13 @@ import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import TauCeti.Analysis.Analytic.Order
 import Mathlib.Data.Finsupp.Multiset
 import Mathlib.Topology.Algebra.Polynomial
+import TauCeti.Topology.Algebra.Module.LocalFactorization
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Analysis.Complex.Exponential
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Zero multiplicities of functions with local power factorizations

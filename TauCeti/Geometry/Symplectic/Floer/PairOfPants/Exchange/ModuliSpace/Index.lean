@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere.Index
+import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere.Index
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.ModuliSpace.Energy
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Index
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of a recentred Floer pair of pants

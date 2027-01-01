@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Generator
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Triangulation.CoordinateClass
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Cube
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Generator
+import TauCeti.AlgebraicTopology.Singular.Cubical.Triangulation.CoordinateClass
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Cube
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Real
 public import Mathlib.Data.Matrix.Basic
 public import Mathlib.Data.ZMod.Basic
 import Mathlib.Tactic.NormNum
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Pair
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Native identity-cube calibration examples

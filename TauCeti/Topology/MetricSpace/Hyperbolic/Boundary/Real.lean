@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.Hyperbolic.Boundary.Isometry
+import TauCeti.Topology.MetricSpace.Hyperbolic.Boundary.Isometry
 public import Mathlib.SetTheory.Cardinal.Finite
+public import TauCeti.Topology.MetricSpace.Hyperbolic.Boundary.Basic
+import TauCeti.Topology.MetricSpace.GromovProduct
 
 /-!
 # The Gromov boundary of the real line

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Periodic.Compression.Derived
-public import TauCeti.Algebra.Homology.Periodic.Compression.ZeroDifferential
-public import TauCeti.CategoryTheory.ObjectProperty.Biproducts
-public import TauCeti.CategoryTheory.ObjectProperty.Shift
+import TauCeti.Algebra.Homology.Periodic.Compression.ZeroDifferential
+import TauCeti.CategoryTheory.ObjectProperty.Biproducts
+import TauCeti.CategoryTheory.ObjectProperty.Shift
+import TauCeti.Algebra.Homology.Periodic.Compression.Triangulated
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # Gradable periodic objects

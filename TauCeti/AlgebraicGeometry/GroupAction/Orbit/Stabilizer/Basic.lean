@@ -6,12 +6,14 @@ Authors: Codex
 module
 
 public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Action
-public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Flat
-public import TauCeti.AlgebraicGeometry.GroupAction.Stabilizer
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Stabilizer.KernelPair
+import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Flat
+import TauCeti.AlgebraicGeometry.GroupAction.Stabilizer
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Stabilizer.KernelPair
 public import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
+import TauCeti.AlgebraicGeometry.Group.Cartier
+public import TauCeti.CategoryTheory.Monoidal.Cartesian.Stabilizer.Basic
 
 /-!
 # Smooth orbit maps and scheme-theoretic stabilizers

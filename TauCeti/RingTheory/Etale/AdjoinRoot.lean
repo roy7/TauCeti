@@ -7,8 +7,8 @@ module
 
 public import Mathlib.RingTheory.AdjoinRoot
 public import Mathlib.RingTheory.Etale.StandardEtale
-public import TauCeti.RingTheory.AdjoinRoot.Separable
-public import TauCeti.RingTheory.Unramified.AdjoinRoot
+import TauCeti.RingTheory.AdjoinRoot.Separable
+import TauCeti.RingTheory.Unramified.AdjoinRoot
 
 import TauCeti.Algebra.Polynomial.Monic
 import TauCeti.FieldTheory.Separable.Comp

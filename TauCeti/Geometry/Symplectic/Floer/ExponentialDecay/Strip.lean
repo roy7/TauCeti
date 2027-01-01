@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay
-public import TauCeti.Geometry.Symplectic.Floer.StripAction.Isotropic
+import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay
+import TauCeti.Geometry.Symplectic.Floer.StripAction.Isotropic
 import TauCeti.Analysis.ODE.BoundaryValue
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+public import TauCeti.Geometry.Symplectic.Floer.Action
+public import TauCeti.Analysis.ODE.DysonSeries
+public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential decay of Floer half-strips at a nondegenerate chord

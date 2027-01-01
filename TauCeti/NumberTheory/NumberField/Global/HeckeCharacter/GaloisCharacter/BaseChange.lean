@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Tower.Absolute
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.PadicEmbedding
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Tower.Absolute
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.PadicEmbedding
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.BaseChange
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.GaloisCharacter
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Base change of the `p`-adic Galois character of an algebraic Hecke character

@@ -9,6 +9,8 @@ public import Mathlib.CategoryTheory.Monoidal.Discrete
 public import TauCeti.CategoryTheory.GradedObject.FiniteSupport.Monoidal
 import TauCeti.CategoryTheory.Limits.Preserves.Finite
 import TauCeti.CategoryTheory.Monoidal.Cofan
+import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.CategoryTheory.Monoidal.Limits
 
 /-!
 # The sum of a finitely supported graded object is a monoidal functor

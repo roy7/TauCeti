@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
-public import TauCeti.Topology.Algebra.ProperAction.Orbit
-public import TauCeti.Topology.Covering.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.ProperAction.Orbit
+import TauCeti.Topology.Covering.Quotient
 import TauCeti.GroupTheory.DoubleCoset.Fiber
+public import TauCeti.Topology.Covering.IsFiniteCover
+public import Mathlib.Topology.Covering.Quotient
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Subgroup
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Coverings between the orbit spaces of a proper action

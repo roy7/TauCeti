@@ -5,9 +5,18 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GL2.Degree
+import TauCeti.NumberTheory.HeckeRing.GL2.Degree
 -- `Matrix.invariant_factor_zero_dvd_entries`, used only inside a proof below, so private.
 import TauCeti.LinearAlgebra.Matrix.SmithNormalForm.Int
+public import TauCeti.NumberTheory.HeckeRing.GL2.Basic
+import TauCeti.NumberTheory.HeckeRing.GLn.ScalarMul
+import TauCeti.NumberTheory.HeckeRing.GLn.Degree
+import TauCeti.NumberTheory.HeckeRing.GLn.TransposeAntiInvolution
+import TauCeti.NumberTheory.HeckeRing.Multiplicity.Support
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The `GL₂` multiplication table: telescoping identities

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.InfinitelyDivisible.LaplaceExponent
-public import TauCeti.Probability.LevyProcesses.Triplet
+import TauCeti.Probability.LevyProcesses.Triplet
 import TauCeti.Probability.InfinitelyDivisible.HalfLine
 import TauCeti.Probability.Process.MonotoneAE
+public import TauCeti.Probability.LevyProcesses.Basic
+public import TauCeti.Probability.InfinitelyDivisible.Exponent
 
 /-!
 # Lévy processes with nondecreasing paths

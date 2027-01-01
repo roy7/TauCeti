@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Analytic.Examples.AffinePlane.BlowUp.Incidence.Basic
-public import TauCeti.Geometry.Toric.Analytic.Examples.AffinePlane.BlowUp.Holomorphic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Toric.Analytic.Examples.AffinePlane.BlowUp.Holomorphic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Toric.Analytic.Examples.AffinePlane.BlowUp.Transition
+import TauCeti.Geometry.Manifold.Gluing.Basic
 
 /-!
 # The complex incidence model of the plane blow-up

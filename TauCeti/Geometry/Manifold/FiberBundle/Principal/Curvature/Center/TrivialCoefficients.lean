@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.DeRham.Components
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Cohomology
 import TauCeti.Geometry.Manifold.DeRham.DegreeZero
 import TauCeti.LinearAlgebra.Dimension.Pi
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The cohomology `H^k(B; 𝔷_P)` when the adjoint action fixes the centre

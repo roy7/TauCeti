@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Category.Grp.EquivalenceGroupAddGroup
 public import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Glue
 public import TauCeti.CategoryTheory.Sites.Descent.BandFixtures.Component.Center
 public import TauCeti.CategoryTheory.Sites.Descent.IsGerbe
-public import TauCeti.CategoryTheory.Sites.Descent.IsStack
+import TauCeti.CategoryTheory.Sites.Descent.IsStack
 
 /-!
 # Central sections of the one-object diagram of a presheaf of commutative groups

@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.RealTheta
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaDictionary
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.FinImageApprox
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The theta dictionary on the standard space of data

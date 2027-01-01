@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Quasilinear.Existence
+import TauCeti.Analysis.PDE.Quasilinear.Existence
 import TauCeti.Analysis.Sobolev.RellichKondrachov
 import TauCeti.Topology.Instances.Matrix
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Stability and compactness of quasilinear solution sets

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Descent.Pair
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The doubled target row as the parameter of the descent spaces

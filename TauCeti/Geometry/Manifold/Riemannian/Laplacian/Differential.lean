@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Laplacian.Sobolev
+import TauCeti.Geometry.Manifold.Riemannian.Laplacian.Sobolev
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Integral.RiemannianVolume
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.Trivial
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The differential on Sobolev functions and the functions of mean zero

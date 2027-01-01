@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Green.WindingWeight.Basic
 import Mathlib.Basic.Complex.BigOperators
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Finite weighted winding supports

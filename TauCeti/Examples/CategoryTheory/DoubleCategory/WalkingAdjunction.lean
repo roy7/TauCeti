@@ -10,9 +10,11 @@ public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Simplex.To
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex.Interval
 public import TauCeti.CategoryTheory.DoubleCategory.Globular.Path.Basic
 public import TauCeti.CategoryTheory.Bicategory.Path.Adjunction.Basic
-public import TauCeti.CategoryTheory.Bicategory.Adjunction.FullyFaithful
-public import TauCeti.CategoryTheory.Bicategory.Functor.Prelax
+import TauCeti.CategoryTheory.Bicategory.Adjunction.FullyFaithful
+import TauCeti.CategoryTheory.Bicategory.Functor.Prelax
 public import Mathlib.CategoryTheory.Limits.Shapes.FunctorToTypes
+import TauCeti.CategoryTheory.Category.Cat
+import TauCeti.CategoryTheory.Bicategory.Functor.Cat
 
 /-!
 # Worked example of the Schanuel–Street walking adjunction

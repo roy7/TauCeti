@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.Huber.StandardEtale.Basic
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.TateSeries.Split
 
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.GaussValuation
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
+import TauCeti.Topology.Algebra.Ring.Ideal
 
 /-!
 # Composites of standard étale presentations

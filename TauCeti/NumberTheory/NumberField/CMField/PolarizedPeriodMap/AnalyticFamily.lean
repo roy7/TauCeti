@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.SignedFrame
+import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.SignedFrame
 public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.Theta.Coordinates
 import TauCeti.Algebra.Module.ZLattice.Summable
 import TauCeti.Analysis.Complex.AppellHumbert.PoincareSeries
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 import TauCeti.Analysis.Complex.UniformLimit
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ModuliPoint
 
 /-!
 # Analytic families of theta tori

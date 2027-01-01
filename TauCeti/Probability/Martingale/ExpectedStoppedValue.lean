@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.CountableStopping
+import TauCeti.Probability.Martingale.CountableStopping
 import TauCeti.Data.Set.Finite
+import TauCeti.Probability.Martingale.Basic
+import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.Data.Set.Countable
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Martingales are characterized by their expected stopped values

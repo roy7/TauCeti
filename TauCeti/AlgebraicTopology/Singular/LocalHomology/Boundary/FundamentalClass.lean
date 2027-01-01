@@ -11,6 +11,7 @@ public import TauCeti.AlgebraicTopology.Singular.LocalHomology.RelativeFundament
 public import TauCeti.Topology.ContinuousMap.Basic
 import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 
 /-!
 # The boundary of the relative fundamental class

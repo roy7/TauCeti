@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Congruence
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Neg
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Transport
+import TauCeti.Geometry.Symplectic.JHolomorphic.Congruence
+import TauCeti.Geometry.Symplectic.JHolomorphic.Neg
+import TauCeti.Geometry.Symplectic.JHolomorphic.Transport
 
 /-!
 # Operations preserving constant-structure `J`-holomorphic maps

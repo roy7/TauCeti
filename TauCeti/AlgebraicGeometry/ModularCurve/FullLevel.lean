@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.DrinfeldBasis.Basic
-public import TauCeti.AlgebraicGeometry.ModularCurve.HomLevel
+import TauCeti.AlgebraicGeometry.ModularCurve.HomLevel
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Adjugate
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ZModProdAut
 import TauCeti.Data.ZMod.MonoidHomEquiv
+public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem
 
 /-!
 # The moduli problem `[Γ(N)]`

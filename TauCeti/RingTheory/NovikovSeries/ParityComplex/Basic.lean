@@ -10,7 +10,7 @@ public import TauCeti.Algebra.Homology.ModuleCat.GradedMatrix
 public import TauCeti.Data.Matrix.OrientationChange
 public import TauCeti.RingTheory.NovikovSeries.Functoriality
 public import TauCeti.RingTheory.NovikovSeries.Grading
-public import TauCeti.RingTheory.NovikovSeries.Matrix
+import TauCeti.RingTheory.NovikovSeries.Matrix
 
 /-!
 # The finite parity complex of an index-graded Novikov matrix

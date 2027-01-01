@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.SimpleGraph.ConnectionEnergy.Basic
 public import TauCeti.Combinatorics.SimpleGraph.ParallelSections
 import TauCeti.LinearAlgebra.Matrix.Hermitian.Basic
 import TauCeti.Logic.Function.Basic
+import TauCeti.Analysis.Matrix.SelfAdjoint
 
 /-!
 # Holonomy of links and extension of parallel and anti-parallel fields

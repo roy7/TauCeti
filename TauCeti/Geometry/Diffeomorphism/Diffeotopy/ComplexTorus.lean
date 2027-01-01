@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Torus.Complex
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Quotient
+import TauCeti.AlgebraicTopology.Singular.Torus.Complex
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Quotient
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import Mathlib.Algebra.Module.ZLattice.Basic
+public import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
 
 /-!
 # The identity-isotopy kernel on a complex torus

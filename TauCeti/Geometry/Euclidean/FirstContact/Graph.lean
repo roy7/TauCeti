@@ -5,8 +5,12 @@ Authors: Giada Franz, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearIsometry
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Analysis.InnerProductSpace.LinearIsometry
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # Translated graphs and tangency at one-sided contact

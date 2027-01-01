@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.HomologySequence
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.TrivialityCriterion
+import TauCeti.RepresentationTheory.Homological.TateCohomology.HomologySequence
+import TauCeti.RepresentationTheory.Homological.TateCohomology.TrivialityCriterion
 public import TauCeti.RepresentationTheory.Pi.Basic
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.RepresentationTheory.Induction.DimensionShift
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Tate cohomology of a product of representations

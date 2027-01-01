@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Discriminant.Height
-public import TauCeti.NumberTheory.LocalField.Eisenstein.RamificationPolygon.Basic
+import TauCeti.NumberTheory.LocalField.Eisenstein.RamificationPolygon.Basic
 public import TauCeti.NumberTheory.LocalField.Eisenstein.RamificationPolygon.Rams
 public import TauCeti.RingTheory.Polynomial.Eisenstein.IndexOfInseparability
 import TauCeti.Algebra.CharP.Lemmas
@@ -15,6 +15,10 @@ import TauCeti.Data.ENat.Map
 import TauCeti.Data.Nat.Choose.Factorization
 import TauCeti.Data.Nat.Factorization.Basic
 import TauCeti.RingTheory.Polynomial.Eisenstein.LocalRing
+import TauCeti.NumberTheory.LocalField.RealAddValuation
+import TauCeti.RingTheory.Polynomial.Eisenstein.DiscreteValuationRing
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Indices of inseparability and the ramification polygon

@@ -9,6 +9,8 @@ public import Mathlib.Analysis.SpecialFunctions.Gamma.Digamma
 public import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
 
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.LogDeriv
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Logarithmic derivatives of conductor-normalized Dirichlet completions

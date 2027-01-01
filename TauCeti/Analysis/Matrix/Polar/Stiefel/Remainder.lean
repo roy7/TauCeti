@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.Normed
-public import TauCeti.Analysis.Matrix.Polar.Stiefel.Basic
+import TauCeti.Analysis.Matrix.Polar.Stiefel.Basic
 import TauCeti.Analysis.InnerProductSpace.Polar.FunctionOfModulus
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.Matrix.SingularValues
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.LinearAlgebra.Matrix.Gram.Stiefel
+public import TauCeti.Analysis.Matrix.Polar.Rectangular
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Quadratic remainder of the Stiefel polar retraction

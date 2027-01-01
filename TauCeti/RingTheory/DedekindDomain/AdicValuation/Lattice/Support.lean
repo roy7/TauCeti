@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 public import Mathlib.RingTheory.Ideal.Colon
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.RingTheory.Support.BaseChange
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # The primes at which two lattices differ

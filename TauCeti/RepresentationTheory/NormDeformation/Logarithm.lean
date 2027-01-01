@@ -10,8 +10,10 @@ public import Mathlib.GroupTheory.Transfer
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 public import Mathlib.RingTheory.Ideal.Quotient.Defs
 public import Mathlib.RingTheory.Ideal.Span
-public import TauCeti.RepresentationTheory.NormDeformation.Basic
-public import TauCeti.GroupTheory.Transfer.Basic
+import TauCeti.RepresentationTheory.NormDeformation.Basic
+import TauCeti.GroupTheory.Transfer.Basic
+public import TauCeti.GroupTheory.Coset.Basic
+public import Mathlib.Algebra.Algebra.Defs
 
 /-!
 # Logarithms and the coset derivative

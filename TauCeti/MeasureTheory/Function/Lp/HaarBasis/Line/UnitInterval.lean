@@ -10,6 +10,7 @@ public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Basic
 import TauCeti.MeasureTheory.Constructions.UnitInterval.Dyadic.RealLine
 import TauCeti.MeasureTheory.Constructions.UnitInterval.Affine
 import TauCeti.Data.Nat.Log
+import TauCeti.MeasureTheory.Integral.ComapSubtype
 
 /-!
 # Identifying line and unit-interval Haar projections

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Shift
-public import TauCeti.Algebra.Homology.DG.Algebra.KoszulTwist
+import TauCeti.Algebra.Homology.DG.Algebra.KoszulTwist
 public import TauCeti.Algebra.Homology.DG.Module.Right.Category
 public import TauCeti.Algebra.Module.GradedModule.KoszulTwist.Algebra
 import TauCeti.Algebra.Ring.Int.Units

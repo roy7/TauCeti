@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.LogIntegral.Basic
-public import TauCeti.NumberTheory.Chebyshev.AbelSummation
+import TauCeti.NumberTheory.Chebyshev.AbelSummation
 public import TauCeti.NumberTheory.Chebyshev.ResidueClass
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.NumberTheory.Chebyshev.ExceptionalMainTerm

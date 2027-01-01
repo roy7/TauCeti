@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.Distributions.Dirichlet.Basic
 import TauCeti.Probability.Distributions.Dirichlet.Support
+public import TauCeti.Analysis.Convex.StdSimplex.ProbabilitySimplex
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Constant rebalanced portfolios and Cover's universal portfolio

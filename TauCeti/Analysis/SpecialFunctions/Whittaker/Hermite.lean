@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.Polynomial.Hermite.Basic
 public import TauCeti.Analysis.SpecialFunctions.Whittaker.W
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Tricomi.Hermite
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+public import TauCeti.Analysis.SpecialFunctions.Whittaker.M
 
 /-!
 # The Hermite polynomials as Whittaker functions

@@ -13,6 +13,9 @@ import TauCeti.MeasureTheory.Function.MeasurableSelection
 import TauCeti.Probability.Distributions.Gaussian.Density
 import TauCeti.Probability.Distributions.Gaussian.Projection
 import TauCeti.Statistics.LinearModel.ResidualVariance
+import TauCeti.MeasureTheory.Measure.WithDensity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Akaike's and Schwarz's information criteria

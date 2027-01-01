@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.IsOpenUnits
-public import TauCeti.Algebra.Module.Lattice
-public import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import TauCeti.Algebra.Module.Lattice
+import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 public import TauCeti.RepresentationTheory.Continuous.IntegralModel.Basic
-public import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Topology.Algebra.Group.Units
 import TauCeti.Algebra.Module.Lattice.ValuationRing
 import TauCeti.Topology.Algebra.ValuativeRel.Integer
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.NumberTheory.LocalField.Lattice
 
 /-!
 # The matrix form of an integral model

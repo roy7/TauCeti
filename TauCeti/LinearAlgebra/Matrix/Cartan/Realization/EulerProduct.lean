@@ -9,6 +9,8 @@ public import Mathlib.Data.Finsupp.Weight
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.CharacterRing
 
 import Mathlib.Data.Finset.Finsupp
+import TauCeti.RingTheory.HahnSeries.Multiplication
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Partition functions and Euler products in the character ring

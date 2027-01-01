@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Presheaf.Sheafification
-public import TauCeti.Algebra.Category.ModuleCat.Differentials.Presheaf
-public import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.Algebra.Category.ModuleCat.Differentials.Presheaf
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.Algebra.Category.ModuleCat.Differentials.Presheaf
+public import Mathlib.AlgebraicGeometry.Group.Affine
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
+public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 
 /-!
 # The sheaf of relative differentials

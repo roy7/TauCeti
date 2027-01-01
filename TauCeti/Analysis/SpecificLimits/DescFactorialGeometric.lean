@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecificLimits.Normed
-public import TauCeti.Data.Nat.Factorial.Vandermonde
+import TauCeti.Data.Nat.Factorial.Vandermonde
 
 /-!
 # Zero-safe descending-factorial geometric tails

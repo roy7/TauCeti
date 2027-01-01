@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 public import TauCeti.FieldTheory.RatFunc.Specialization
 import TauCeti.FieldTheory.RatFunc.LatticeApproximation
 import TauCeti.FieldTheory.RatFunc.Laurent.Regular

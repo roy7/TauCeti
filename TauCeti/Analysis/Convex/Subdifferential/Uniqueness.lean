@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.Subdifferential.Eps
-public import TauCeti.Analysis.Convex.Subdifferential.InnerProduct
+import TauCeti.Analysis.Convex.Subdifferential.InnerProduct
 import TauCeti.Analysis.Convex.EffectiveDomain.Basic
 import TauCeti.Analysis.Convex.Subdifferential.BrondstedRockafellar
 import TauCeti.Topology.Semicontinuity.Increment

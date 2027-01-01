@@ -7,15 +7,20 @@ module
 
 public import Mathlib.NumberTheory.Padics.PadicNumbers
 public import TauCeti.Analysis.Normed.Algebra.Sympathetic.Basic
-public import TauCeti.RingTheory.Huber.Normed
-public import TauCeti.RingTheory.Huber.OpenIdeal
-public import TauCeti.RingTheory.Huber.Padic.Field
-public import TauCeti.RingTheory.Perfectoid.Pair
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.OpenIdeal
+import TauCeti.RingTheory.Huber.Padic.Field
+import TauCeti.RingTheory.Perfectoid.Pair
 
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.Analysis.Normed.Unbundled.RingSeminorm
 import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.RingTheory.Perfectoid.PrincipalUnits
+public import TauCeti.RingTheory.Perfectoid.Basic
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Sympathetic algebras are perfectoid

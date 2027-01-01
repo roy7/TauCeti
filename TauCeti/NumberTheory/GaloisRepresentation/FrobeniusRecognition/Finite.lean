@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Cosets
-public import TauCeti.NumberTheory.GaloisRepresentation.FrobeniusRecognition.Trace
-public import TauCeti.RepresentationTheory.Semisimple
-public import TauCeti.RepresentationTheory.Character.Padic
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Cosets
+import TauCeti.NumberTheory.GaloisRepresentation.FrobeniusRecognition.Trace
+import TauCeti.RepresentationTheory.Semisimple
+import TauCeti.RepresentationTheory.Character.Padic
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.BoundedIndex
 import TauCeti.Topology.Algebra.Module.ModuleTopology
 import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification.RestrictedRamification
@@ -16,6 +16,13 @@ import TauCeti.NumberTheory.NumberField.RestrictedRamification.Cohomology
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
 import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
 import Mathlib.LinearAlgebra.FreeModule.IdealQuotient
+public import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+public import Mathlib.RepresentationTheory.Semisimple
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A uniform finite test for p-adic characters

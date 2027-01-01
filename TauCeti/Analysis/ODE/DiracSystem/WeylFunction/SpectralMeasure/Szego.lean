@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Entropy
-public import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.SpectralMeasure.Truncation
+import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Entropy
+import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.SpectralMeasure.Truncation
 public import TauCeti.MeasureTheory.Function.Lp.Restriction
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Bounds
 import TauCeti.Analysis.ODE.DiracSystem.RealAxis
 import TauCeti.Analysis.ODE.DiracSystem.Scattering.Plancherel.Basic
 import TauCeti.InformationTheory.KullbackLeibler.Variational
+public import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.SpectralMeasure.CompactSupport
+import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.SpectralMeasure.CircleMeasure
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
+public import Mathlib.InformationTheory.KullbackLeibler.Basic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.CircleMeasure
+public import TauCeti.MeasureTheory.Group.Circle
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Szegő condition for a square-integrable Dirac potential

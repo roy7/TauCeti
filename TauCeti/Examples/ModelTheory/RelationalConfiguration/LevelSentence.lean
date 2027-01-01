@@ -7,6 +7,12 @@ module
 
 public import TauCeti.Examples.ModelTheory.RelationalConfiguration.AnalyticPC
 public import TauCeti.ModelTheory.RelationalConfiguration.BackAndForth
+import TauCeti.ModelTheory.RelationalConfiguration.AnalyticPC
+public import TauCeti.ModelTheory.RelationalConfiguration.ModelsOf
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Examples: a back-and-forth class that is not a sentence cut

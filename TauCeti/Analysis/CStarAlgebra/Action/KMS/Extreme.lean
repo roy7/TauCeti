@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Action.KMS.StateSpace
+import TauCeti.Analysis.CStarAlgebra.Action.KMS.StateSpace
 public import TauCeti.Analysis.CStarAlgebra.GNS.RadonNikodym
 public import TauCeti.Analysis.CStarAlgebra.GNS.VonNeumannAlgebra
 public import TauCeti.Analysis.CStarAlgebra.State.Tracial
@@ -19,6 +19,8 @@ import TauCeti.Analysis.CStarAlgebra.GNS.Extreme
 import TauCeti.Analysis.CStarAlgebra.OrderUnit
 import TauCeti.Analysis.InnerProductSpace.Positive.Basic
 import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Extreme KMS states and factor states

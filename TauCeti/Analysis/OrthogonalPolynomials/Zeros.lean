@@ -14,6 +14,8 @@ import TauCeti.LinearAlgebra.Lagrange
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Measure.Support
 import TauCeti.RingTheory.Polynomial.Roots
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # The zeros of the monic orthogonal polynomials

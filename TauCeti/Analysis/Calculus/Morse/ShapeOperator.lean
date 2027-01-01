@@ -9,6 +9,13 @@ public import TauCeti.Analysis.Calculus.Morse.Index
 public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
 public import TauCeti.Analysis.InnerProductSpace.ShapeOperator
 import TauCeti.LinearAlgebra.Eigenspace.Smul
+import TauCeti.Analysis.Calculus.FDeriv.RestrictScalars
+import TauCeti.Analysis.InnerProductSpace.SquaredDistance
+import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Morse index and focal points of squared distance via the shape operator

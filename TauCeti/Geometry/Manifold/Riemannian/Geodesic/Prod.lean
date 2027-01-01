@@ -6,7 +6,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Prod
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Geodesics of product Riemannian manifolds

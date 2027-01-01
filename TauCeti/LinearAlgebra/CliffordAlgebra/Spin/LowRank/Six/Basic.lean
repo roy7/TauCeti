@@ -11,6 +11,8 @@ import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalBasis
 import TauCeti.Algebra.Field.Conic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Reverse
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Spin group is strictly smaller than the even unitary group in dimension six

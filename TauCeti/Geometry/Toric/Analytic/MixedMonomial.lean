@@ -10,9 +10,10 @@ public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.Calculus.Deriv.ZPow
 public import Mathlib.Data.Matrix.Block
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-public import TauCeti.Algebra.BigOperators.ZPow
-public import TauCeti.Analysis.Calculus.ContDiffZPow
+import TauCeti.Algebra.BigOperators.ZPow
+import TauCeti.Analysis.Calculus.ContDiffZPow
 import Mathlib.Analysis.Calculus.Deriv.Pow
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Mixed monomial maps between mixed charts

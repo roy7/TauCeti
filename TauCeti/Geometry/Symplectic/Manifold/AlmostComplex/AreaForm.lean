@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Basic
 import TauCeti.Geometry.Symplectic.Complex.TwoDim
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The area form of a surface with an almost complex structure

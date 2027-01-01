@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Chevalley.OppositeRoot
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.MixedBasis.Straightening
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Chevalley.OppositeRoot
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.MixedBasis.Straightening
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
 import TauCeti.Algebra.Lie.UniversalEnveloping.Commutation
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootCollection.G2
 import TauCeti.Algebra.Module.Submodule.Lattice
 import TauCeti.LinearAlgebra.RootSystem.Finite.G2.RootString
 import TauCeti.RingTheory.Binomial.FilteredSpan
+public import TauCeti.Algebra.WordFiltration.Ordered
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootCollection.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.MixedBasis.Basic
+import TauCeti.Algebra.Lie.Chevalley.BaseChange
+public import TauCeti.Algebra.Lie.Chevalley.Basic
+import TauCeti.RingTheory.Binomial
+import TauCeti.RingTheory.DividedPowers.NormalOrdering
+public import Mathlib.Algebra.Lie.BaseChange
 
 /-!
 # The integral PBW theorem for the Kostant form over the full cocharacter lattice

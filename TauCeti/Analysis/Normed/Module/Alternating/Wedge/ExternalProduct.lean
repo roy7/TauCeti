@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Lp.ProdLp
 public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
 import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Append
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # External products of forms

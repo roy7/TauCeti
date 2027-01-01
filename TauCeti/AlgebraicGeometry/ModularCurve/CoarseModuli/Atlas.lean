@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.Basic
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.InvariantDescent
 import Mathlib.CategoryTheory.Sites.Hypercover.Subcanonical
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Coarse moduli schemes from an atlas

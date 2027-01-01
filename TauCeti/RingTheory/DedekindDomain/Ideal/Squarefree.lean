@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finset.Grade
-public import TauCeti.RingTheory.DedekindDomain.Factorization
+import TauCeti.RingTheory.DedekindDomain.Factorization
 public import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 
 /-!

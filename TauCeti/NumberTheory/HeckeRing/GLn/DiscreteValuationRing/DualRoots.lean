@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Commutativity
-public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Inversion
+import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Inversion
 public import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.Basic
 
 import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.Reciprocal
+public import TauCeti.NumberTheory.HeckeRing.AntiInvolution
+public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Minuscule
 
 /-!
 # Roots of the Hecke polynomial at a character and at its dual

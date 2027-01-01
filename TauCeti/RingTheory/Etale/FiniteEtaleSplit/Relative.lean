@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Basic
-public import TauCeti.RingTheory.TotallySplit
+import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Basic
+import TauCeti.RingTheory.TotallySplit
 import Mathlib.RingTheory.SimpleModule.InjectiveProjective
+public import Mathlib.RingTheory.TotallySplit
 
 /-!
 # Totally split algebras over a totally split algebra

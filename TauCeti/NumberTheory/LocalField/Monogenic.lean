@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
-public import TauCeti.NumberTheory.LocalField.RealAddValuation
+import TauCeti.NumberTheory.LocalField.RealAddValuation
 import TauCeti.Algebra.Algebra.Subalgebra.Adjoin
 import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
 import TauCeti.NumberTheory.LocalField.InertiaDegree
 import TauCeti.RingTheory.DiscreteValuationRing.Monogenic
 import TauCeti.RingTheory.LocalRing.Monogenic
+public import Mathlib.Algebra.Order.WithTop.Untop0
 
 /-!
 # Integral generators of finite local-field extensions

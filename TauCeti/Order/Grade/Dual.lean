@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Grade
+import TauCeti.Order.Grade
+public import Mathlib.Order.Grade
+public import Mathlib.Algebra.Group.End
 
 /-!
 # The dual of an order graded by the natural numbers

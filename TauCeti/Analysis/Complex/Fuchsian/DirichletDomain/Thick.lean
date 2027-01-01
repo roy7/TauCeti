@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Basic
-public import TauCeti.MeasureTheory.Group.DirichletDomain.Thick
+import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Basic
+import TauCeti.MeasureTheory.Group.DirichletDomain.Thick
 import TauCeti.MeasureTheory.Group.Action
+public import TauCeti.MeasureTheory.Group.DirichletDomain.Basic
+public import TauCeti.Topology.MetricSpace.ThickPart
+public import TauCeti.Analysis.Complex.Fuchsian.Covolume
+import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
+import TauCeti.Analysis.Complex.Fuchsian.ProperAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Topology.MetricSpace.IsometricSMul
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The thick part of a cofinite Fuchsian group

@@ -9,6 +9,11 @@ public import TauCeti.AlgebraicTopology.Singular.Kunneth.Relative
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
 public import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Separation
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Noncompact
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.Algebra.Homology.Semisimple
+import TauCeti.Algebra.Homology.PrincipalIdealRing
 
 /-!
 # Classes living over the fundamental class

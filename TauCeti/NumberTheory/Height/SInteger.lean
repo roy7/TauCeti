@@ -12,6 +12,13 @@ public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
 
 import Mathlib.Algebra.FiniteSupport.Basic
 import TauCeti.NumberTheory.Height.NumberField
+public import Mathlib.RingTheory.DedekindDomain.SInteger
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
+import TauCeti.RingTheory.DedekindDomain.SelmerGroup
+import TauCeti.RingTheory.DedekindDomain.ValuationOfNeZero
+import TauCeti.GroupTheory.Finiteness
 
 /-!
 # Heights of S-integers

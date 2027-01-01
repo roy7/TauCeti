@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
 public import TauCeti.RingTheory.TensorProduct.Maps
 import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Continuous
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 
 /-!
 # The reflex norm on finite ideles

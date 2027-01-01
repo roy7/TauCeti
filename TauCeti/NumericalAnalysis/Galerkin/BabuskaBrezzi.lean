@@ -11,6 +11,7 @@ import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
 import TauCeti.Analysis.Normed.Module.Dual.Reflexive.OfCoercive
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.NumericalAnalysis.Galerkin.WellPosedness
+import TauCeti.Analysis.Normed.Module.Dual.Adjoint
 
 /-!
 # The Babuška–Brezzi theorem

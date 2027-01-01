@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Comp
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Comp
 
 import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Cancel
+public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Pair.Basic
 
 /-!
 # Morphisms of Huber pairs of +weakly finite type

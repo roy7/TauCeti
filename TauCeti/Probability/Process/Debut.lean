@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.MeasurableSpace.PavingAnalytic.Basic
-public import TauCeti.MeasureTheory.MeasurableSpace.Projection
+import TauCeti.MeasureTheory.MeasurableSpace.Projection
 public import TauCeti.Probability.Process.Filtration.Progressive
 public import TauCeti.Probability.Process.StochasticInterval
 public import Mathlib.Order.WellFoundedSet

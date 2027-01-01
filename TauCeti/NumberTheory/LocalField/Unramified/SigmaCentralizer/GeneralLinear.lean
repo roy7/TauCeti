@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.SigmaCentralizer.GeneralLinear
 public import TauCeti.Algebra.Category.FiniteIsocrystal.Matrix
 public import TauCeti.CategoryTheory.Preadditive.BiproductEnd
 public import TauCeti.NumberTheory.LocalField.Unramified.SigmaCentralizer.Basic
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The algebraic `σ`-centralizer for `GL_n`

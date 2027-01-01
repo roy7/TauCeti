@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.QuantumInteger.Order
+import TauCeti.QuantumGroups.QuantumInteger.Order
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import Mathlib.Algebra.Order.Floor.Semiring
 
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Basic
+public import TauCeti.QuantumGroups.QuantumInteger.Chebyshev
 
 /-!
 # Signs of quantum integers at real loop parameters

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.LinearIsometry
 public import Mathlib.Analysis.Normed.MulAction
-public import TauCeti.LinearAlgebra.Eigenspace.ContinuousLinearMap
+import TauCeti.LinearAlgebra.Eigenspace.ContinuousLinearMap
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Eigenspaces of linear isometries

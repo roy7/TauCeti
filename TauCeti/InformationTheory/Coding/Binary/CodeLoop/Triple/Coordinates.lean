@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.FinThree.Dihedral
+import TauCeti.GroupTheory.Perm.FinThree.Dihedral
 import TauCeti.GroupTheory.Perm.FinThree.Basic
 public import TauCeti.InformationTheory.Coding.Binary.CodeLoop.Triple.Group
+import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
+import TauCeti.Algebra.Group.Subgroup.ZPowers
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The action of the triple maps of a code loop on the three coordinates

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.Profile.Boundary
+import TauCeti.Probability.Distributions.Gaussian.Basic
 
 /-!
 # Checks for the Gaussian model profile on the boundary of the simplex

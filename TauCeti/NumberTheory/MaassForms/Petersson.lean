@@ -7,16 +7,20 @@ module
 
 public import Mathlib.MeasureTheory.Function.L2Space
 public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.DirichletDomain
-public import TauCeti.NumberTheory.MaassForms.Automorphic
+import TauCeti.NumberTheory.MaassForms.Automorphic
 public import TauCeti.NumberTheory.MaassForms.CuspIntegral
-public import TauCeti.NumberTheory.Modular.Orbits
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Character
+import TauCeti.NumberTheory.Modular.Orbits
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Character
 public import TauCeti.NumberTheory.ModularForms.Petersson.Basic
 import TauCeti.Analysis.Complex.Fuchsian.Cusp.Finite
 import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
 import TauCeti.MeasureTheory.Group.FundamentalDomain
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Invariant
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Fuchsian
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Rho
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Square-integrability and the Petersson inner product at weight `0`

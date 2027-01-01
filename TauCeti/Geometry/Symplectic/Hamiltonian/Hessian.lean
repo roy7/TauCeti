@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.Linearization
-public import TauCeti.Analysis.Calculus.Morse.SpectralSplitting
+import TauCeti.Analysis.Calculus.Morse.SpectralSplitting
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Basic
 import Mathlib.Analysis.InnerProductSpace.Calculus
+public import TauCeti.Analysis.Calculus.Morse.Index
+public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The derivative of a Hamiltonian vector field is the Hessian

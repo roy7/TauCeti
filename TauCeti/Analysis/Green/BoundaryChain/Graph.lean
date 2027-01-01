@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.BoundaryChain.Basic
-public import TauCeti.Analysis.Green.GraphIntegral
+import TauCeti.Analysis.Green.GraphIntegral
 public import Mathlib.Analysis.Convex.PathConnected
 import Mathlib.Analysis.Calculus.Deriv.AffineMap
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import TauCeti.Topology.Path.Extend.Basic
+public import TauCeti.Analysis.Green.Cell
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Graph certificates for path integrals

@@ -11,6 +11,9 @@ import Mathlib.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
 import TauCeti.Algebra.BigOperators.Multiset.PowSum
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.PowerSum
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Waring's formula

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Lie.Subgroup.Torus
 import TauCeti.Geometry.Lie.Subgroup.Torus.Exhaustion
+import TauCeti.Geometry.Lie.Subgroup.Torus.Conjugacy
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Centralizers of tori

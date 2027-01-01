@@ -10,6 +10,7 @@ import TauCeti.NumberTheory.NumberField.NormResidueSymbol.PowerReciprocity
 import TauCeti.NumberTheory.NumberField.NormResidueSymbol.Rational
 import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Rational
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Quadratic reciprocity from the general power reciprocity law

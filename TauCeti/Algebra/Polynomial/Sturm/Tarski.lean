@@ -6,7 +6,14 @@ Authors: Kim Morrison
 module
 
 public import TauCeti.Algebra.Polynomial.Sturm.SignedRemainders
-public import TauCeti.Algebra.Polynomial.Sturm.Sum
+import TauCeti.Algebra.Polynomial.Sturm.Sum
+import TauCeti.Algebra.Polynomial.Sturm.Sequence
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-! # Sturm–Tarski over an arbitrary real closed ordered field
 

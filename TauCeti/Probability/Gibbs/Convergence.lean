@@ -13,6 +13,8 @@ import TauCeti.MeasureTheory.Function.ConditionalExpectation
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cylinder
 import TauCeti.Probability.Gibbs.Tail
 import TauCeti.Probability.Martingale.Convergence
+import TauCeti.MeasureTheory.Constructions.Cylinder.FullShift
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Almost-sure limits of finite-volume Gibbs kernels

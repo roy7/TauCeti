@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Examples.Probability.StationaryProcess.Noise
 public import TauCeti.Examples.Probability.StationaryProcess.Periodogram
-public import TauCeti.Probability.StationaryProcess.Atoms
+import TauCeti.Probability.StationaryProcess.Atoms
 
 /-!
 # Time averages at and off a spectral line

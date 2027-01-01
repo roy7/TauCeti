@@ -8,7 +8,9 @@ module
 public import Mathlib.Algebra.Order.Group.Basic
 public import Mathlib.Algebra.Order.Ring.Rat
 public import TauCeti.Combinatorics.Network.AugmentingPath
-public import TauCeti.Data.Rat.ZMultiples
+import TauCeti.Data.Rat.ZMultiples
+import TauCeti.Algebra.Order.Monoid.Unbundled.Pow
+public import Mathlib.Algebra.Order.Group.Int
 
 /-!
 # Termination of augmentation for capacities in a cyclic subgroup

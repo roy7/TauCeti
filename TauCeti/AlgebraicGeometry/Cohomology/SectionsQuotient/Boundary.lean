@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Linear
 public import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.SectionsQuotient.Boundary
+import TauCeti.CategoryTheory.Sites.SheafCohomology.SectionsQuotient.Boundary
 import TauCeti.CategoryTheory.Thin
 
 /-!

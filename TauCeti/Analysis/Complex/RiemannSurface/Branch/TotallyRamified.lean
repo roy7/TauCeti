@@ -10,6 +10,9 @@ import Mathlib.Data.Set.Card.Arithmetic
 import TauCeti.Data.Set.Restrict
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import TauCeti.Analysis.Complex.RiemannSurface.LocalDegree
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The degree of a proper map near a totally ramified point

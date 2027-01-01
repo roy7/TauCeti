@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Cohomology.ChevalleyEilenberg
+import TauCeti.Algebra.Lie.Cohomology.ChevalleyEilenberg
 public import TauCeti.Algebra.Lie.Cohomology.Map
-public import TauCeti.LinearAlgebra.Alternating.PairedWedge
+import TauCeti.LinearAlgebra.Alternating.PairedWedge
 import TauCeti.LinearAlgebra.Alternating.Basic
 
 /-!

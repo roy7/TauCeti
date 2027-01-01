@@ -9,6 +9,7 @@ public import TauCeti.Probability.MarkovChain.DirichletForm
 public import TauCeti.Probability.MarkovChain.FundamentalMatrix
 public import Mathlib.Probability.Moments.Variance
 import TauCeti.Probability.Moments.Variance
+import TauCeti.Probability.Kernel.Reachability
 
 /-!
 # The asymptotic variance of a finite Markov chain

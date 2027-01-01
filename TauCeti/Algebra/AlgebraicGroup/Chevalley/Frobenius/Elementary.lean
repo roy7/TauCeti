@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Borel
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Bruhat
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Root
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Weyl
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Borel
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Bruhat
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Root
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Weyl
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Torus
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.FixedPoints
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Elementary
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.CharP.Frobenius.Fixed
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Frobenius-fixed points of the extended elementary subgroup of a Chevalley datum

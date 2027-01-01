@@ -5,13 +5,15 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Condensed.Light.LocallyConstant
-public import TauCeti.Condensed.Light.NullSequence.Discrete.Families
+import TauCeti.Condensed.Light.LocallyConstant
+import TauCeti.Condensed.Light.NullSequence.Discrete.Families
 public import TauCeti.Condensed.Light.Solid.Basic
 
 import TauCeti.Condensed.Light.Basic
 import TauCeti.Condensed.Light.Solid.Discrete
 import TauCeti.Condensed.Light.Solid.Summation
+public import TauCeti.Condensed.Light.NullSequence.Discrete.Basic
+import TauCeti.Condensed.Light.NullSequence.Sections
 
 /-!
 # Maps from the countable product of discrete coefficients into solid modules

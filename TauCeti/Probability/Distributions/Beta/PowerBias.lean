@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.PowerBias
-public import TauCeti.Probability.Distributions.Beta.Basic
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+import TauCeti.Probability.Distributions.Beta.Basic
+import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # Power-biased beta laws

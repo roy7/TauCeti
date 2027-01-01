@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Coefficients.ULift
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Section
-public import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Section
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
-public import TauCeti.Geometry.Manifold.ModelTransport.Finrank
+import TauCeti.Geometry.Manifold.ModelTransport.Finrank
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
+import TauCeti.AlgebraicTopology.Singular.Empty
 
 /-!
 # The top homology of a compact manifold

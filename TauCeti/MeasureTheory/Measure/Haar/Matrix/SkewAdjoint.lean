@@ -9,9 +9,10 @@ public import Mathlib.Analysis.Matrix.MeasurableSpace
 public import Mathlib.Analysis.Matrix.Normed
 public import Mathlib.MeasureTheory.Function.Jacobian
 public import Mathlib.MeasureTheory.Measure.Haar.Unique
-public import TauCeti.Analysis.Matrix.SkewAdjoint
+import TauCeti.Analysis.Matrix.SkewAdjoint
 import TauCeti.MeasureTheory.Measure.Haar.Iterate
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import TauCeti.LinearAlgebra.Matrix.SkewHermitian
 
 /-!
 # Haar measures on skew-Hermitian matrices

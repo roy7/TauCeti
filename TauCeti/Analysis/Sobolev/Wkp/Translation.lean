@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
 public import TauCeti.Analysis.Sobolev.W1p.Translation
-public import TauCeti.MeasureTheory.Function.Lp.Translation
+import TauCeti.MeasureTheory.Function.Lp.Translation
 import TauCeti.Analysis.Sobolev.Translation
 import TauCeti.Analysis.Sobolev.WeakDeriv.Translation.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Translation of arbitrary-order Sobolev functions

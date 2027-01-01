@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Center
+import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Center
 public import TauCeti.Geometry.Convex.Cone.ClosedChamber
+public import TauCeti.Algebra.Lie.Coadjoint.Height
 
 /-!
 # Lines in the closed chambers of a root-plane decomposition

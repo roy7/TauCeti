@@ -7,8 +7,9 @@ module
 
 public import TauCeti.SetTheory.Forcing.ChainCondition
 public import TauCeti.SetTheory.Forcing.Distributive
-public import TauCeti.SetTheory.Forcing.RegularCompletion.Atoms
+import TauCeti.SetTheory.Forcing.RegularCompletion.Atoms
 public import TauCeti.SetTheory.Forcing.RegularCompletion.Equivalence
+public import TauCeti.SetTheory.Forcing.Atomless
 
 /-!
 # Chain conditions, distributivity and atomlessness under forcing equivalence

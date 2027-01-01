@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.Curve.Arithmetic
+import TauCeti.RingTheory.FormalGroup.Curve.Arithmetic
 public import TauCeti.RingTheory.FormalGroup.Curve.Homothety
 public import Mathlib.Algebra.Group.Hom.End
 public import Mathlib.Algebra.Group.Idempotent

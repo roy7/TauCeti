@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
 
@@ -19,6 +19,8 @@ import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.LinearAlgebra.Complex.LinearPart
 import TauCeti.Topology.Algebra.Module.ComplexSmulI
 import TauCeti.Topology.VectorBundle.Tendsto
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Unitary frames of the tangent bundle near the graph of a map

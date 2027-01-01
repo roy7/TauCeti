@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Action
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.HomologyZero
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.ConnectedMap
+import TauCeti.AlgebraicTopology.Singular.Homotopy.ConnectedMap
 public import TauCeti.Topology.PathSpace.Moore.Replacement.Orbit
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The action of the loop chains on a point of the fibre of a fibration

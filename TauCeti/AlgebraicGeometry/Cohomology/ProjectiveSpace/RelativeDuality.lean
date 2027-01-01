@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Transpose
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.TensorProduct
 import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.Duality
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.GlobalSections
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
 
 /-!
 # Relative Serre duality for projective space over an affine base

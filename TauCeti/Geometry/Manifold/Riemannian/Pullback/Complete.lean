@@ -5,8 +5,8 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Distance
-public import TauCeti.Topology.UniformSpace.Complete
+import TauCeti.Geometry.Manifold.Riemannian.Distance
+import TauCeti.Topology.UniformSpace.Complete
 public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 
 /-!

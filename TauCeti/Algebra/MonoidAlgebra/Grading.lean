@@ -9,7 +9,7 @@ public import Mathlib.Algebra.MonoidAlgebra.Degree
 public import Mathlib.Algebra.MonoidAlgebra.Grading
 public import Mathlib.Algebra.MonoidAlgebra.Module
 public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
-public import TauCeti.Algebra.MonoidAlgebra.Supported
+import TauCeti.Algebra.MonoidAlgebra.Supported
 public import TauCeti.RingTheory.GradedAlgebra.Degree.Width
 public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Units
 import TauCeti.Algebra.MonoidAlgebra.Basic

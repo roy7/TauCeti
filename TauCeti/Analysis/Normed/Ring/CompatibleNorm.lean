@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
-public import TauCeti.Analysis.Normed.Group.CompatibleNorm
+import TauCeti.Analysis.Normed.Group.CompatibleNorm
 
 /-!
 # Compatible ring norms

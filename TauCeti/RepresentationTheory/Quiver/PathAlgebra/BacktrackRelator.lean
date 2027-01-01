@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Combinatorics.Quiver.Covering
 public import Mathlib.RingTheory.TwoSidedIdeal.Kernel
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.RelationIdeal
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.RelationIdeal
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Basic
+public import Mathlib.RingTheory.TwoSidedIdeal.Operations
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Arrows acting injectively modulo weighted backtrack relators

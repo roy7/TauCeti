@@ -8,13 +8,14 @@ module
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.WithTop
 public import Mathlib.Probability.Independence.Process.HasIndepIncrements.Basic
 public import Mathlib.Probability.Process.Stopping
-public import TauCeti.Probability.Process.Filtration.Measurable
+import TauCeti.Probability.Process.Filtration.Measurable
 public import TauCeti.Probability.Process.SkorokhodSpace.Concat
 public import TauCeti.Topology.Order.Cadlag.OscillationExit
 import TauCeti.Probability.Independence.Process.HasIndepIncrements
 import TauCeti.Probability.Process.OscillationExit
 import TauCeti.Probability.Process.Progressive
 import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 
 /-!
 # The canonical filtration of the Skorokhod space

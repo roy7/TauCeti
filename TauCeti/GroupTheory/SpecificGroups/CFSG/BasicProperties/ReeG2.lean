@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Assembly.LieType
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.Simple
+import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.Simple
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Simplicity of the Ree groups `²G₂(q)` on the classification list

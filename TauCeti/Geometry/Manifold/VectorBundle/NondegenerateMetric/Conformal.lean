@@ -10,8 +10,9 @@ public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Musical
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Signature
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
 public import TauCeti.LinearAlgebra.BilinearForm.Dual.Form
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conformal change of a nondegenerate metric

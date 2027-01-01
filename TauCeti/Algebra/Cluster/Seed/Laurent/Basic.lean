@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.BasedChart.Laurent
+import TauCeti.Algebra.Cluster.BasedChart.Laurent
 public import TauCeti.Algebra.Cluster.Seed.Expansion
-public import TauCeti.Algebra.Cluster.Seed.Exchange
+import TauCeti.Algebra.Cluster.Seed.Exchange
 
 import TauCeti.Algebra.Ring.Subsemiring.Basic
+public import TauCeti.Algebra.Cluster.Seed.Mutation
+public import TauCeti.Algebra.Ring.Subsemiring.LaurentAdjoin
 
 /-!
 # Laurent membership for local seed exchanges

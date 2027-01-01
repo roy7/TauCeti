@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SierpinskiGasket.RandomWalk.Crossing.Time
+import TauCeti.Analysis.SierpinskiGasket.RandomWalk.Crossing.Time
 
 import TauCeti.Probability.GaltonWatson.Process
+public import TauCeti.Analysis.SierpinskiGasket.RandomWalk.Crossing.Law
+public import TauCeti.Analysis.SierpinskiGasket.RandomWalk.Basic
 
 /-!
 # The crossing times of the level graphs of the Sierpiński gasket: worked values

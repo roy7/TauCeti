@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.ArithmeticFormula
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.ArithmeticFormula
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.Coefficients
 import TauCeti.Analysis.Calculus.LogDeriv
 import TauCeti.Analysis.Complex.Hadamard.OrderOne
 import TauCeti.Analysis.Complex.IteratedDeriv
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Growth
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Hadamard
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.TestFunction
+public import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.Coefficients
+public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannXi
+import TauCeti.Analysis.Meromorphic.Divisor
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Li's derivative formula and the arithmetic formula for Li's coefficients

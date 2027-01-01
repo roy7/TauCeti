@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Hasse
+import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Hasse
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Clifford.Basic
+public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Class
+import TauCeti.Algebra.CrossedProduct.CupProduct
+public import TauCeti.Algebra.CrossedProduct.TwoTorsion
 
 /-!
 # The second Stiefel–Whitney class and the Clifford invariant

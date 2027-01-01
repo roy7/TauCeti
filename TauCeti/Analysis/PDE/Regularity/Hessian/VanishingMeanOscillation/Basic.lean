@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Ellipticity.AlmostEverywhere
-public import TauCeti.Analysis.PDE.Regularity.Hessian.SmallMeanOscillation
+import TauCeti.Analysis.PDE.Ellipticity.AlmostEverywhere
+import TauCeti.Analysis.PDE.Regularity.Hessian.SmallMeanOscillation
 public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
 import TauCeti.Analysis.PDE.Ellipticity.MeanOscillation
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
@@ -23,6 +23,12 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.MeasureTheory.Function.LpSeminorm.Ball.Basic
+import TauCeti.Analysis.PDE.Regularity.Hessian.Localization
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Interior and whole-space `W^{2,p}` estimates for coefficients of vanishing mean oscillation

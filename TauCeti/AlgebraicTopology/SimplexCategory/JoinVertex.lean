@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplexCategory.Basic
-public import TauCeti.AlgebraicTopology.SimplexCategory.OrdinalSum
+import TauCeti.AlgebraicTopology.SimplexCategory.Basic
+import TauCeti.AlgebraicTopology.SimplexCategory.OrdinalSum
 public import Mathlib.AlgebraicTopology.SimplicialObject.Basic
+public import Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal
+public import Mathlib.AlgebraicTopology.SimplexCategory.Rev
 
 /-!
 # The join with a final vertex in the simplex category

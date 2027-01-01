@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.FinitelyGenerated
+import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.FinitelyGenerated
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.SelmerGroup
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.SemilocalComparison
+import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.SemilocalComparison
 import TauCeti.Algebra.Group.PowMonoidHom
+public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.SelmerGroupA
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Finiteness of the 2-Selmer group over a number field, and the rank bound

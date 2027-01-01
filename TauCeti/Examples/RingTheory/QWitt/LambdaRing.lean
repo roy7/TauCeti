@@ -8,6 +8,11 @@ module
 import TauCeti.RingTheory.LambdaRing.Arithmetic.MvPolynomial
 import TauCeti.RingTheory.LambdaRing.Arithmetic.Perfection
 import TauCeti.RingTheory.QWitt.LambdaRing
+import Mathlib.Data.Rat.Floor
+import TauCeti.Data.PNat.PrimesLift
+import TauCeti.Algebra.Ring.Action.End
+import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.Data.Nat.Factorial.Basic
 
 /-!
 # Checks for q-Witt vectors of `Λ`-rings

@@ -19,6 +19,10 @@ import TauCeti.Topology.Homeomorph.SetCongr
 import TauCeti.Topology.MetricSpace.ProperSpace
 import TauCeti.Topology.Path.Basic
 import TauCeti.Topology.UnitInterval.HalfOpen
+import TauCeti.Topology.JordanCurve.Path
+import TauCeti.Analysis.Complex.PlaneSeparation.Inside
+import TauCeti.Analysis.Complex.PlaneSeparation.JordanCurve
+import TauCeti.Analysis.Normed.Module.FilledHull
 
 /-!
 # The planar annulus theorem

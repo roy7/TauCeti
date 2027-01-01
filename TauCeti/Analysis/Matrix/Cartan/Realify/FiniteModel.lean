@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Cartan.Closed.Reindex
+import TauCeti.Analysis.Matrix.Cartan.Closed.Reindex
 public import TauCeti.Analysis.Matrix.Cartan.Closed.Symplectic
 public import TauCeti.Analysis.Matrix.Cartan.Realify.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Cartan
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 
 /-!
 # The Cartan decompositions of the matrix models of `Sp(2n, ℝ)` and `GL(n, ℂ)`

@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.Basis
+import TauCeti.Analysis.Normed.Lp.Basis
 public import TauCeti.Analysis.Normed.Module.Bases.Basic
 public import TauCeti.Analysis.Normed.Module.Bases.Reflexive
-public import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basis
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Bidual
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Bidual
 
 /-!
 # `c₀` is not reflexive

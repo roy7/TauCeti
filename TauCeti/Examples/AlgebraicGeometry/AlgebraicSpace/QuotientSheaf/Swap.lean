@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.QuotientSheaf
-public import TauCeti.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.AlgebraicGeometry.Sites.Fpqc
 public import TauCeti.CategoryTheory.Sites.QuotientSheaf.Generated
+import TauCeti.CategoryTheory.Sites.Canonical
 
 /-!
 # The quotient sheaf of the swap relation on `S ⊔ S`

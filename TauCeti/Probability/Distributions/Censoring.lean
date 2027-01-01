@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Order.ProjIcc
-public import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
-public import TauCeti.Probability.Moments.Basic
-public import TauCeti.Probability.Quantile.Map
+import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+import TauCeti.Probability.Moments.Basic
+import TauCeti.Probability.Quantile.Map
+public import Mathlib.Probability.Moments.IntegrableExpMul
+public import TauCeti.Probability.Quantile
+import TauCeti.Probability.Cdf
 
 /-!
 # Censoring real probability laws

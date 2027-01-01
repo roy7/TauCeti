@@ -11,6 +11,9 @@ import TauCeti.Algebra.GroupWithZero.Units.Finite
 import TauCeti.Algebra.Ring.Frobenius.Lift
 import TauCeti.Data.ZMod.Two
 import TauCeti.Dynamics.PeriodicPts.Chain
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Frobenius cycles from a lift over a local ring

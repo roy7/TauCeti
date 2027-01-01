@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import TauCeti.Geometry.Manifold.Sobolev.Map.WeakDifferential
-public import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Analysis.Sobolev.Local.FirstOrder.Submersion
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.Sobolev.Map.Atlas
+public import Mathlib.Geometry.Manifold.Submersion
+import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
+import Mathlib.Analysis.Calculus.ContDiff.RCLike
 
 /-!
 # Precomposition of Sobolev maps between manifolds with submersions

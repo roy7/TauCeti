@@ -10,6 +10,7 @@ public import TauCeti.CategoryTheory.Monoidal.Pivotal.Symmetric
 public import TauCeti.LinearAlgebra.Trace.Projective
 import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Trace
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiberFunctor
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
 
 /-!
 # The categorical trace of finite comodules

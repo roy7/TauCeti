@@ -16,6 +16,9 @@ import TauCeti.RingTheory.MvPolynomial.Automorphism.Basic
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous.TopForm
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous.TwoVariables
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.Data.Finsupp.MapDomain
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The theorem of Jung and van der Kulk

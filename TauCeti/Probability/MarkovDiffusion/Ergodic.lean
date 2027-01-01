@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Orbit.LongTime
+import TauCeti.Analysis.Semigroups.Orbit.LongTime
 public import TauCeti.Probability.MarkovDiffusion.Conservative
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SemiboundedForm.Kernel
 import TauCeti.LinearAlgebra.LinearPMap.Basic
 import TauCeti.MeasureTheory.Function.L2Space
+public import TauCeti.Analysis.Semigroups.Generator.FixedSubmodule
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Ergodic diffusion triples and the long-time behaviour of the semigroup

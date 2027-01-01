@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.LocallyConvex.GFiniteDensity
+import TauCeti.RepresentationTheory.Compact.LocallyConvex.GFiniteDensity
+public import Mathlib.RepresentationTheory.Continuous.Basic
+public import TauCeti.RepresentationTheory.GFinite
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.RCLike.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Density of the `G`-finite vectors in a Banach representation of a compact group

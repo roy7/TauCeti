@@ -16,6 +16,7 @@ import TauCeti.Algebra.Algebra.Basic
 import TauCeti.Algebra.FreeAlgebra
 import TauCeti.Algebra.OreExtension.Nilpotent
 import TauCeti.LinearAlgebra.FreeAlgebra
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The half quantum algebra

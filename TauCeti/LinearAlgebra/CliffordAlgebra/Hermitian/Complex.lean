@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Complexification
-public import TauCeti.Analysis.InnerProductSpace.SesquilinearForm
+import TauCeti.Analysis.InnerProductSpace.SesquilinearForm
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Compatible Hermitian forms on complexified Clifford modules

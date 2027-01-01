@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralSequence.LimitPage
-public import TauCeti.CategoryTheory.Abelian.Length
+import TauCeti.CategoryTheory.Abelian.Length
 import TauCeti.Algebra.Homology.HomologicalComplex.Length
+public import TauCeti.CategoryTheory.Subobject.Length
 
 /-!
 # The length of the pages of a spectral sequence

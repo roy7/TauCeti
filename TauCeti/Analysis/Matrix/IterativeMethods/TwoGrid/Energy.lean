@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Matrix.EnergyNorm
 public import TauCeti.Analysis.Matrix.IterativeMethods.Galerkin
-public import TauCeti.Analysis.Matrix.IterativeMethods.Richardson
+import TauCeti.Analysis.Matrix.IterativeMethods.Richardson
 
 /-!
 # Energy estimates for a Galerkin two-grid step

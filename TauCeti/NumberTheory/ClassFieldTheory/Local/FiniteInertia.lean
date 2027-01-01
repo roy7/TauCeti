@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.ExplicitCyclotomicSymbol.ArtinMap
-public import TauCeti.NumberTheory.LocalField.Norm.LogDeriv
-public import TauCeti.NumberTheory.Padics.UnitsCharacter
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Unramified
+import TauCeti.NumberTheory.ClassFieldTheory.Local.ExplicitCyclotomicSymbol.ArtinMap
+import TauCeti.NumberTheory.LocalField.Norm.LogDeriv
+import TauCeti.NumberTheory.Padics.UnitsCharacter
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Unramified
+public import TauCeti.NumberTheory.LocalField.CharacterWeight
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.ArtinMap
+public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
+public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+public import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Finite inertia and powers of the local norm

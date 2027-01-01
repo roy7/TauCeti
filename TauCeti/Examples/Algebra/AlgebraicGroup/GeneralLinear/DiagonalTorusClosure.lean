@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.OffDiagonal
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.SchematicClosure
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.SchematicClosure
+public import TauCeti.RingTheory.Ideal.SchematicClosure
 
 /-!
 # The schematic closure of the diagonal torus of `GL_n`

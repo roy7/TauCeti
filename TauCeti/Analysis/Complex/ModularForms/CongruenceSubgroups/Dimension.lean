@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.ModularForms.CuspFormSubmodule
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.AutomorphySheaf.CuspDivisor
-public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.AutomorphyDivisor
+import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.AutomorphyDivisor
 import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
 import TauCeti.Analysis.Complex.Fuchsian.Cusp.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.Existence
@@ -15,6 +15,14 @@ import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.MapGL
 import TauCeti.NumberTheory.ModularForms.Basic
+public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Genus
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.LevelOne
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Dimension formulas for modular forms of even weight

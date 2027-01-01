@@ -9,6 +9,9 @@ import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 
 public import Mathlib.Order.DirectedInverseSystem
 public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Level
+import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Solutions
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Transition maps between finite solutions

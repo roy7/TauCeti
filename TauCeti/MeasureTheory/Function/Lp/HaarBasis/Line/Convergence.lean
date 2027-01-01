@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Projection
-public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.UMD
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.UMD
 public import TauCeti.Analysis.Normed.Module.ProjectionFamily.Multiplier
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+import TauCeti.Analysis.Normed.Module.BoundedCoefficients
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Unconditional Haar expansions on shifted grids of the line

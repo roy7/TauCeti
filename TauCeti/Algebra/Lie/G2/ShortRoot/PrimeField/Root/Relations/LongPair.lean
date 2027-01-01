@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Root.Relations.LongPair
+import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Root.Relations.LongPair
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Weyl
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The long-root A₂ commutator in the characteristic-three G₂ carrier

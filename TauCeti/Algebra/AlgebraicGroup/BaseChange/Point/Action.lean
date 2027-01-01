@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
-public import TauCeti.RingTheory.TensorProduct.AlgEquiv
+import TauCeti.RingTheory.TensorProduct.AlgEquiv
 import TauCeti.Algebra.Group.End
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Scalar automorphisms on points of a form after base change

@@ -8,7 +8,7 @@ module
 public import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.Level.Space
 public import Mathlib.GroupTheory.Index
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
-import TauCeti.Algebra.Group.Subgroup.Map
+public import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 
 /-!

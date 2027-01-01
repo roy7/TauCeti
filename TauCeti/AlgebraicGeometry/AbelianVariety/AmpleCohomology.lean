@@ -16,6 +16,10 @@ import TauCeti.AlgebraicGeometry.AbelianVariety.TateModule.Rank
 import TauCeti.AlgebraicGeometry.Cohomology.SplitVanishing
 import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 import TauCeti.AlgebraicGeometry.VectorBundle.Trace
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Vanishing of the higher cohomology of a symmetric ample line bundle on an abelian variety

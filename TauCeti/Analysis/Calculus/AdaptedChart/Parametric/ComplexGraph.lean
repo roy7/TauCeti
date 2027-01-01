@@ -9,6 +9,8 @@ public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.Analysis.Calculus.ContDiff.TendstoAt
 public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 import TauCeti.Analysis.Complex.EquivRealProd
+import Mathlib.Analysis.Calculus.ContDiff.Comp
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Complex-source graph charts from real-parametric charts

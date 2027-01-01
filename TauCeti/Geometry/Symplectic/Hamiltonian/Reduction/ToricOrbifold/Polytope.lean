@@ -15,6 +15,7 @@ import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.Convexity
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Corner
 import TauCeti.Geometry.Toric.Delzant.VertexCone
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The moment polytope of a toric orbifold presentation

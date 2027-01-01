@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Determinant
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.BaseChange
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Compatibility
 
 /-!
 # Characters at determinants of unitary points

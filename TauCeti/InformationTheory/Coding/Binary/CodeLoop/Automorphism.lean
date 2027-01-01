@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.Dual.Basis
 import Mathlib.Algebra.CharP.Two
 import Mathlib.Algebra.Module.ZMod
 import Mathlib.GroupTheory.Index
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Automorphisms of code loops

@@ -10,6 +10,10 @@ public import TauCeti.NumberTheory.ModularForms.ThetaLift.LastLevel.Index
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.GroupTheory.Index.Pi
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.FrameIndex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Gram, chosen, and twist factors of a descent pair

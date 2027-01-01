@@ -13,6 +13,10 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sum
 import TauCeti.Geometry.Manifold.Orientation.Glue
 import TauCeti.Geometry.Manifold.Orientation.OpenSubset
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Extension.Basic
+import TauCeti.Geometry.Manifold.Orientation.Pullback
+import TauCeti.Geometry.Manifold.ContMDiff.Defs
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Composing knot cobordisms

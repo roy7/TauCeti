@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.Root.Space
+import TauCeti.Algebra.Lie.GeneralLinear.Root.Space
 public import Mathlib.Algebra.Lie.Nilpotent
 public import Mathlib.Algebra.Lie.Solvable
 -- Private: `fin_cases` is used only inside proofs.
 import Mathlib.Tactic.FinCases
 -- Private: used only for the private coordinates on `𝔫⁺`.
 import TauCeti.LinearAlgebra.Matrix.Block.StrictlyTriangular
+public import TauCeti.Algebra.Lie.GeneralLinear.DiagonalCartan
 
 /-!
 # The standard Borel subalgebra of `gl n R`, and the two nilpotent triangles

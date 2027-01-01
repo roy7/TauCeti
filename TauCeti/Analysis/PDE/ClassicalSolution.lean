@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.DirichletProblem.Poincare
+import TauCeti.Analysis.PDE.DirichletProblem.Poincare
 public import Mathlib.Analysis.InnerProductSpace.Laplacian
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
 import TauCeti.Analysis.Calculus.Gradient
@@ -15,6 +15,11 @@ import TauCeti.Analysis.Sobolev.W1p.VanishingBoundary
 import TauCeti.Analysis.Sobolev.WeakDeriv.Laplacian
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+public import TauCeti.Analysis.PDE.DirichletProblem
+import TauCeti.Analysis.Sobolev.W1p.LevelSet
+import TauCeti.Analysis.Sobolev.W1p.CompactSupport
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Classical solutions of the Dirichlet problem are weak solutions

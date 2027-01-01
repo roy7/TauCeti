@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMatrices.Ginibre.UpperTail
+import TauCeti.Probability.RandomMatrices.Ginibre.UpperTail
 import TauCeti.Analysis.Matrix.RowMajor.MinimalStretch
 import TauCeti.Probability.Concentration.Poincare.Gaussian.LogSobolev.Multivariate
 import TauCeti.Probability.Concentration.Poincare.Herbst
 import TauCeti.Probability.RandomMatrices.Ginibre.LeastSingularValue
+public import TauCeti.Analysis.Matrix.RowMajor
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Lower tail of the smallest singular value of a Gaussian matrix

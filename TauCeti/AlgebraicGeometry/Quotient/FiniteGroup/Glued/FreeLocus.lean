@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.GroupAction.Inertia
-public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Fppf
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Fppf
 import Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup
 import TauCeti.AlgebraicGeometry.Descent.Galois
 import TauCeti.RingTheory.Invariant.Etale
+public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # The free locus of a finite group acting on a scheme

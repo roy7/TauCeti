@@ -15,6 +15,8 @@ import TauCeti.NumberTheory.ArtinRepresentation.Semisimple
 import TauCeti.RepresentationTheory.Continuous.Determinant.Operations
 import TauCeti.RepresentationTheory.FDRep.Basic
 import TauCeti.RepresentationTheory.Quotient
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Operations on Artin representations

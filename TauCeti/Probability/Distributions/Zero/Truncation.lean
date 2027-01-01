@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Probability.Moments.IntegrableExpMul
 public import Mathlib.Probability.Moments.Variance
-public import TauCeti.Probability.Cdf
-public import TauCeti.Probability.ConditionalProbability
-public import TauCeti.Probability.Distributions.Truncation
+import TauCeti.Probability.Cdf
+import TauCeti.Probability.ConditionalProbability
+import TauCeti.Probability.Distributions.Truncation
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.Probability.Distributions.Dirac
 import TauCeti.Probability.Quantile.Discrete
+public import TauCeti.Probability.Quantile
 
 /-!
 # Zero truncation of laws on the natural numbers

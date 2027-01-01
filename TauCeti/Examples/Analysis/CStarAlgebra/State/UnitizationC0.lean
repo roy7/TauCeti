@@ -9,6 +9,7 @@ public import TauCeti.Analysis.CStarAlgebra.State.Unitization
 public import Mathlib.Analysis.CStarAlgebra.ContinuousMap
 import TauCeti.Analysis.SpecificLimits.HalfPowSucc
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Dual
+import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 
 /-!
 # The unitization extension of a faithful trace on `c₀`

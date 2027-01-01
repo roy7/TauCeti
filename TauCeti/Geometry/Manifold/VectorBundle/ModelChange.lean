@@ -8,7 +8,8 @@ module
 public import Mathlib.Geometry.Manifold.Diffeomorph
 public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
-public import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
+import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
+public import TauCeti.Geometry.Manifold.ModelTransport.Homeomorph
 
 /-!
 # Smooth vector bundles under a change of model

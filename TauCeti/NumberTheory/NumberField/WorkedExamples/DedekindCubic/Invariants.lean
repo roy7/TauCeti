@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Index.Basic
-public import TauCeti.NumberTheory.NumberField.Index.DedekindCubic.RingOfIntegers
+import TauCeti.NumberTheory.NumberField.Index.DedekindCubic.RingOfIntegers
 public import TauCeti.NumberTheory.NumberField.IntrinsicLabel
 public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 import TauCeti.NumberTheory.NumberField.Index.Discriminant
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Invariants of Dedekind's cubic field

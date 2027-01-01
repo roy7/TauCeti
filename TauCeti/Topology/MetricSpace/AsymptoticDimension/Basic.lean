@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.ENat.Lattice
 public import Mathlib.Topology.Instances.Int
 public import Mathlib.Topology.MetricSpace.MetricSeparated
-public import TauCeti.Logic.ChainConnected
+import TauCeti.Logic.ChainConnected
 
 /-!
 # Asymptotic dimension

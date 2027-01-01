@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.ReducedFree
 public import TauCeti.AlgebraicTopology.Spectra.SymmetricSpectrum
 public import TauCeti.CategoryTheory.Monoidal.Mod.Algebra
+public import TauCeti.CategoryTheory.Monoidal.DayConvolution.Module
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The Eilenberg–MacLane symmetric spectra `HR` and `HM`

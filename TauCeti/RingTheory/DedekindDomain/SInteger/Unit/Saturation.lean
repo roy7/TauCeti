@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Power
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.FiniteSupport
+import TauCeti.RingTheory.DedekindDomain.SInteger.Power
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.FiniteSupport
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+import TauCeti.GroupTheory.Finiteness
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Roots of a finitely generated subgroup of `Kˣ`

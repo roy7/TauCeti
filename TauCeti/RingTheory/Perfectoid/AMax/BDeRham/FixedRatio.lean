@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.AMax.BDeRham.Galois
+import TauCeti.RingTheory.Perfectoid.AMax.BDeRham.Galois
 
 import TauCeti.NumberTheory.Padics.Complex.KummerChart.Existence
 import TauCeti.RingTheory.Perfectoid.Chart.Period.Ratio
+public import TauCeti.RingTheory.Perfectoid.AMax.AwayPeriod.Action
+public import TauCeti.RingTheory.Perfectoid.AMax.Galois
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Ratios of elements of `B_max` fixed near `1`

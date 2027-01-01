@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Differential
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.OperatorParametrix
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Differential
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.OperatorParametrix
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.TruncatedParametrix
+public import TauCeti.Analysis.Pseudodifferential.DifferentialSymbol
+public import TauCeti.Analysis.Pseudodifferential.Sobolev
 
 /-!
 # The local right parametrix of an operator of Laplace type minus a spectral parameter

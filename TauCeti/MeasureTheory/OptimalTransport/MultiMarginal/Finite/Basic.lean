@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.ProbabilityMassFunction.Integrals
 public import TauCeti.MeasureTheory.OptimalTransport.MultiMarginal.Basic
-public import TauCeti.Probability.ProbabilityMassFunction.Finite
+import TauCeti.Probability.ProbabilityMassFunction.Finite
 
 /-!
 # Finite multi-marginal couplings

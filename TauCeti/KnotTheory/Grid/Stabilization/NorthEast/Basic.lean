@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Homology.HalfTurn
+import TauCeti.KnotTheory.Grid.Homology.HalfTurn
 public import TauCeti.KnotTheory.Grid.Stabilization.Homology
+public import TauCeti.KnotTheory.Grid.Differential.HalfTurn
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Stabilization invariance of `GH⁻` for the north-east corner

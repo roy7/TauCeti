@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.Coinvariants
 public import TauCeti.RepresentationTheory.Homological.Augmentation.Basic
 import TauCeti.GroupTheory.FiniteAbelian.Generators
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RingTheory.Finiteness.Nakayama.Basic
+public import Mathlib.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.Intertwining
 
 /-!
 # The norm of an extension of the augmentation ideal

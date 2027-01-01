@@ -10,10 +10,11 @@ public import Mathlib.LinearAlgebra.Basis.Prod
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
 public import Mathlib.RingTheory.IsTensorProduct
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
+import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basis
-public import TauCeti.Data.Finsupp.Sum
-public import TauCeti.Data.Multiset.Sort
+import TauCeti.Data.Finsupp.Sum
+import TauCeti.Data.Multiset.Sort
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # PBW decomposition relative to a Lie subalgebra

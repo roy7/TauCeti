@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Adjoint
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Adjoint
 public import TauCeti.Geometry.Symplectic.Floer.Pregluing.EndChart
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
 
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.ContDiff.Prod
@@ -18,6 +18,10 @@ import TauCeti.Geometry.Symplectic.JHolomorphic.Line
 import TauCeti.MeasureTheory.Function.Jacobian.Plane
 import TauCeti.MeasureTheory.Integral.Rectangle
 import TauCeti.Topology.MetricSpace.Pseudo.Basic
+import TauCeti.Geometry.Symplectic.Floer.Splicing
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The formal adjoint along a map pre-glued to a Floer cylinder at a holomorphic end

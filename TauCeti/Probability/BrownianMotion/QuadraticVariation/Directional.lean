@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.QuadraticVariation.Basic
+import TauCeti.Probability.BrownianMotion.QuadraticVariation.Basic
 public import TauCeti.Probability.BrownianMotion.Vector.InnerProduct
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
+public import TauCeti.Probability.Process.QuadraticVariation
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Quadratic and cross-increment sums of Brownian projections

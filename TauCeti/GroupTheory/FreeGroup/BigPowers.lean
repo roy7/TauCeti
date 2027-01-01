@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.BigPowers
-public import TauCeti.GroupTheory.FreeGroup.Centralizer
-public import TauCeti.GroupTheory.FreeGroup.CyclicallyReduced
-public import TauCeti.GroupTheory.FreeGroup.Reduce
+import TauCeti.GroupTheory.FreeGroup.Centralizer
+import TauCeti.GroupTheory.FreeGroup.CyclicallyReduced
+import TauCeti.GroupTheory.FreeGroup.Reduce
+public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Free groups have the big powers property

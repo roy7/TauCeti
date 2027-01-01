@@ -18,6 +18,9 @@ import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
 import TauCeti.Order.Filter.Basic
 import TauCeti.Topology.MetricSpace.Holder
 import TauCeti.Topology.Order.IntermediateValue
+public import Mathlib.Topology.MetricSpace.Holder
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 /-!
 # Global Hölder estimate for divergence-form equations on an interval

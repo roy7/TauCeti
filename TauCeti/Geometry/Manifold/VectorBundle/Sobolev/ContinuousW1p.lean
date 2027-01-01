@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.ContinuousW1p.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Chart.Deriv
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Morrey
 import TauCeti.Analysis.Calculus.ContDiff.LinearIsometry
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Chart readings of continuous `W^{1,p}` sections

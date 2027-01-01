@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.Factorization
+import TauCeti.RingTheory.DedekindDomain.Factorization
 public import TauCeti.RingTheory.DedekindDomain.SInteger.Spectrum
+public import Mathlib.RingTheory.DedekindDomain.Factorization
 
 /-!
 # Multiplicities transfer to the `S`-integers

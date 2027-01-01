@@ -12,7 +12,7 @@ module
 -- whole file rests on -- as well as `Mathlib.RingTheory.TensorProduct.Basic` (the `⊗[K]` notation
 -- and the algebra structure on `A ⊗[K] Aᵐᵒᵖ`, both of which occur in the statements below) and
 -- `Mathlib.Algebra.Central.Basic`, which is why none of those is imported again here.
-public import TauCeti.Algebra.CentralSimple.Degree
+import TauCeti.Algebra.CentralSimple.Degree
 -- `AlgHom.mulLeftRight` and `IsAzumaya` appear in the statements below.
 public import Mathlib.Algebra.Azumaya.Defs
 -- `TauCeti.LinearAlgebra.Matrix.ToLin` is imported publicly for the matrix half of the opposite
@@ -25,6 +25,10 @@ public import TauCeti.LinearAlgebra.Matrix.ToLin
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import Mathlib.RingTheory.TensorProduct.Finite
+import TauCeti.Algebra.CentralSimple.TensorProduct
+import Mathlib.Algebra.Central.Basic
+public import Mathlib.Algebra.Central.Defs
+public import Mathlib.RingTheory.LocalRing.Basic
 
 /-!
 # The opposite isomorphism `A ⊗[K] Aᵐᵒᵖ ≃ₐ[K] Mₙ(K)`

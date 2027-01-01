@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Exact
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Exact
 public import Mathlib.RingTheory.HopfAlgebra.GroupLike
-public import TauCeti.Algebra.Bialgebra.GroupLike.Lift
+import TauCeti.Algebra.Bialgebra.GroupLike.Lift
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Exact
+import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
+public import TauCeti.Algebra.Bialgebra.GroupLike.Map
 
 /-!
 # Exactness in intrinsic character coordinates

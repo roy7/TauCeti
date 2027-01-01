@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Determinant.Line
-public import TauCeti.LinearAlgebra.Prod.Ker
+import TauCeti.LinearAlgebra.Prod.Ker
 
 /-!
 # Gauge-fixed operators of a complex and their determinant lines

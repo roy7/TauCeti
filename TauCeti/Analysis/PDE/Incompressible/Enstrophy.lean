@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.Convective.Strong
+import TauCeti.Analysis.PDE.Incompressible.Convective.Strong
 public import TauCeti.Analysis.PDE.Incompressible.StrongSolution
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import Mathlib.MeasureTheory.Function.L2Space
@@ -17,6 +17,9 @@ import TauCeti.Analysis.PDE.Incompressible.StokesSemigroup
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.HessianEnergy
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.RestrictIoo
+import TauCeti.Analysis.Sobolev.Ladyzhenskaya.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The enstrophy of strong solutions

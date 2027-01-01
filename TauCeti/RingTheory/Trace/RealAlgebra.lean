@@ -18,6 +18,7 @@ import TauCeti.FieldTheory.RealClosure.AlgebraicClosed
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
 import TauCeti.RingTheory.Trace.Form
 import TauCeti.RingTheory.Trace.Idempotent
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Twisted trace forms of finite-dimensional algebras over a real closed field

@@ -8,13 +8,17 @@ module
 public import Mathlib.RingTheory.Localization.Basic
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
 public import TauCeti.Algebra.MvPolynomial.Laurent.Polynomial
-public import TauCeti.RingTheory.Invariant.Localization
-public import TauCeti.RingTheory.MvPolynomial.Localization.AwayProdX.Basic
+import TauCeti.RingTheory.Invariant.Localization
+import TauCeti.RingTheory.MvPolynomial.Localization.AwayProdX.Basic
 public import TauCeti.RingTheory.MvPolynomial.Localization.Rename
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
+import TauCeti.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
 
 import TauCeti.GroupTheory.Perm.AdjacentSwap.Closure
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Symmetric Laurent polynomials

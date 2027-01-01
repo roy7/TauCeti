@@ -5,14 +5,28 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Belyi.BaseChange
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Fibre
+import TauCeti.FieldTheory.FunctionField.Belyi.BaseChange
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Fibre
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.LocalData
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Place
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Ramification
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Regular
 import TauCeti.FieldTheory.RatFunc.Transcendental
 import TauCeti.RingTheory.TensorProduct.Reduced
+public import TauCeti.FieldTheory.FunctionField.Belyi.Basic
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Degree
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import TauCeti.FieldTheory.FunctionField.Place.OfValuationSubring
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.FieldTheory.Minpoly.IsIntegrallyClosedIn
+import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Geometric ramification partitions

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.End.LocallyNilpotent.SMul
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Basic
+import TauCeti.LinearAlgebra.End.LocallyNilpotent.SMul
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Basic
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Basic
 
 /-!
 # Locally nilpotent actions of the generators

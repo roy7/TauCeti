@@ -8,12 +8,13 @@ module
 public import TauCeti.Analysis.Sobolev.Local.Norm
 public import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic
 public import TauCeti.Geometry.Manifold.Sobolev.LocalMap.WeakDeriv.Basic
-public import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Compactness.Uniform
 import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Atlas
 import TauCeti.Geometry.Manifold.Sobolev.LocalMap.WeakDeriv.Calculus
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Uniform estimates for weak pseudoholomorphic maps with manifold target

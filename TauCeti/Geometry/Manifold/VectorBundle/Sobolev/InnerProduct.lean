@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Section
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Algebra
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Algebra
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.ComplexStructure
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Surjective
+public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Inner products of Sobolev sections

@@ -9,7 +9,9 @@ public import Mathlib.Algebra.DualNumber
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Frobenius
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Map
-public import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Augmentation
+import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Augmentation
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 
 /-!
 # The Frobenius kernel group scheme `αₚ`

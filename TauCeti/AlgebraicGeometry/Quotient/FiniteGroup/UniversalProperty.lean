@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Affine
-public import TauCeti.RingTheory.Invariant.BaseChange
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Affine
+import TauCeti.RingTheory.Invariant.BaseChange
 public import TauCeti.RingTheory.Invariant.Localization
 import Mathlib.Algebra.Category.Ring.Constructions
 import Mathlib.AlgebraicGeometry.Pullbacks
 import TauCeti.AlgebraicGeometry.Morphisms.Epi
+public import TauCeti.AlgebraicGeometry.Quotient.Affine
+import TauCeti.RingTheory.Invariant.Basic
+public import Mathlib.RingTheory.Invariant.Defs
+public import TauCeti.Algebra.TensorProduct.BaseChange
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # The universal property of the affine invariant quotient by a finite group

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.MeasureMap.Derivative
+import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.MeasureMap.Derivative
 import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.CellTail
 import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.Perimeter
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.InterfaceOperator
+public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.MeasureMap.Basic
+public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.Area
 
 /-!
 # The measure map of the canonical Gaussian model clusters is a diffeomorphism

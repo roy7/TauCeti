@@ -12,6 +12,7 @@ import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 import TauCeti.Algebra.HopfAlgebra.Integral.ModularAutomorphism
 import TauCeti.Analysis.CStarAlgebra.Representation.VectorFunctional
 import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
+public import TauCeti.Algebra.HopfAlgebra.Integral.GNS
 
 /-!
 # The reduced C*-completion of a compact-type Hopf star algebra

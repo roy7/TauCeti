@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.FiniteSubset
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Injective
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Localization
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Comaximal
+import TauCeti.NumberTheory.Divisors
 
 /-!
 # The full cyclotomic completion as an intersection of divisor completions

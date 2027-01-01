@@ -7,16 +7,16 @@ module
 
 public import Mathlib.LinearAlgebra.ExteriorPower.Basis
 public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.HalfSpin
-public import TauCeti.Geometry.Lie.FundamentalVectorField.Character
-public import TauCeti.Geometry.Lie.FundamentalVectorField.Linear
-public import TauCeti.LinearAlgebra.BilinearMap.Multilinear
-public import TauCeti.LinearAlgebra.Determinant.Basic
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+import TauCeti.Geometry.Lie.FundamentalVectorField.Character
+import TauCeti.Geometry.Lie.FundamentalVectorField.Linear
+import TauCeti.LinearAlgebra.BilinearMap.Multilinear
+import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
 public import TauCeti.Topology.VectorBundle.Associated.Bilinear
 public import TauCeti.Topology.VectorBundle.Associated.Equiv
-public import TauCeti.Topology.VectorBundle.Associated.Metric
+import TauCeti.Topology.VectorBundle.Associated.Metric
 public import TauCeti.Topology.VectorBundle.Associated.Pullback
-public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.VectorBilinearMap
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.VectorBilinearMap
 public import TauCeti.Topology.VectorBundle.SpinStructure.Basic
 import Mathlib.Analysis.InnerProductSpace.Spectrum
 import Mathlib.Analysis.Normed.Affine.MazurUlam
@@ -24,6 +24,11 @@ import Mathlib.Topology.Algebra.Module.Star
 import TauCeti.Algebra.Lie.ExteriorPower
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.LinearAlgebra.Eigenspace.Separation
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Pullback
+public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.VectorFrame
+import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Spinor bundles and the determinant line of a `Spinᶜ` structure

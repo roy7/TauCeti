@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
 import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet.SingularSupport
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.OfSection
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BesselPotential
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Density of smooth sections in the distributional Sobolev spaces

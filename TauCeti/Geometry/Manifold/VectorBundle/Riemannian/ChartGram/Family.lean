@@ -6,7 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartGram
-public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Basic
 import Mathlib.Topology.Instances.Matrix
 import Mathlib.Tactic
 import TauCeti.Analysis.Calculus.ContDiff.Matrix

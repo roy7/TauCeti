@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Variety
 public import TauCeti.Algebra.DualNumber.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.GroupLike
+import TauCeti.Algebra.Coalgebra.Comodule.GroupLike
 import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Character
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
+public import TauCeti.Algebra.Polynomial.Laurent.Basic
 
 /-!
 # The reduced unipotent variety of the multiplicative group

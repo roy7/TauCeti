@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.DivergenceTheorem.HalfSpace
-public import TauCeti.Analysis.Calculus.DifferentialForm.Coordinates
+import TauCeti.MeasureTheory.Integral.DivergenceTheorem.HalfSpace
+import TauCeti.Analysis.Calculus.DifferentialForm.Coordinates
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
+import TauCeti.Analysis.Calculus.TangentCone.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Stokes' theorem on a coordinate half-space

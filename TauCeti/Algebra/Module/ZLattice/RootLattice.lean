@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.SignedDiscriminant
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Level
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Level
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Level
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Level
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
+import TauCeti.Algebra.Module.ZLattice.FrickePartner
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Basic
 
 /-!
 # Real models of the root lattices `A₂`, `D₄` and `E₈`

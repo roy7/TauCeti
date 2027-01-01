@@ -7,6 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.ComponentTorsor.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
+import TauCeti.CategoryTheory.Adjunction.Representable
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Base change of represented Picard degree components

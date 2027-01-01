@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.TwoTorsionClosure
-public import TauCeti.NumberTheory.DirichletCharacter.Conductor
-public import TauCeti.NumberTheory.DirichletCharacter.Quadratic
+import TauCeti.Algebra.Group.Subgroup.TwoTorsionClosure
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import TauCeti.NumberTheory.DirichletCharacter.Quadratic
 public import TauCeti.NumberTheory.DirichletCharacter.Subgroup
 public import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Dirichlet.Character
 public import Mathlib.Data.Fintype.Sets
 public import Mathlib.NumberTheory.MulChar.Duality
 import TauCeti.NumberTheory.MulChar.Basic
 import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Dirichlet.Basic
+import TauCeti.Algebra.BigOperators.Finset.SymmDiff
 
 /-!
 # The character group of a prime-discriminant family

@@ -16,6 +16,8 @@ import TauCeti.Analysis.SpecificLimits.Basic
 import TauCeti.NumberTheory.LocalField.Haar.Character
 import TauCeti.NumberTheory.LocalField.Unramified.Character
 import TauCeti.NumberTheory.LocalField.Units.Shell
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The local Tate zeta integral over a nonarchimedean local field

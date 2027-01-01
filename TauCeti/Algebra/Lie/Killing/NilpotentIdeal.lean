@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Killing
-public import TauCeti.Algebra.Lie.Nilradical
+import TauCeti.Algebra.Lie.Nilradical
 
 /-!
 # Nilpotent ideals of a subalgebra and the Killing form

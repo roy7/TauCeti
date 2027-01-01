@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Asymptotics.Theta
-public import TauCeti.Analysis.Fredholm.FiniteRank
+import TauCeti.Analysis.Fredholm.FiniteRank
 public import TauCeti.Analysis.Sobolev.Circle.Laurent
 import TauCeti.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 
 /-!
 # Fourier multipliers on the circle Sobolev spaces and their elliptic theory

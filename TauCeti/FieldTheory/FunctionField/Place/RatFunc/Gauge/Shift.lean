@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.LinearFactor.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Cartan.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+import TauCeti.FieldTheory.FunctionField.Place.Cartan.Basic
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
 public import TauCeti.LinearAlgebra.Matrix.Polynomial.GaugeShift.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Scalar
 import TauCeti.RingTheory.Polynomial.Roots
+import TauCeti.LinearAlgebra.Matrix.Charpoly.RatFunc
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.Exponents
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Local Smith types of the right-factor gauge

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.Coordinate
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.Coordinate
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
 public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Collar
 import TauCeti.Data.SignType.Basic
 import TauCeti.Geometry.Manifold.Morse.Stable.OneDimensional
 import TauCeti.Topology.Order.OrderClosed
+public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Face
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.Orientation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Integral orientations of the Latour cells of index one

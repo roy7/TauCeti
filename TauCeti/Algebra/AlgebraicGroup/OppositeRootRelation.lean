@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Map
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Map
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Points
 import TauCeti.Algebra.Group.OneParameterGauss
+public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The relation of `SL₂` on points

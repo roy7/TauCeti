@@ -14,6 +14,7 @@ import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
 import TauCeti.Analysis.InnerProductSpace.Positive.SquareRoot
 import TauCeti.Analysis.InnerProductSpace.Reflection
 import TauCeti.Analysis.Normed.Operator.ContinuousLinearEquiv
+public import Mathlib.Analysis.InnerProductSpace.Spectrum
 
 /-!
 # A positive-definite form is the standard one in suitable coordinates

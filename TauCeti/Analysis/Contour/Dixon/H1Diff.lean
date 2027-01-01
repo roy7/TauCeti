@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Contour.Dixon.Def
 import TauCeti.Analysis.Calculus.DSlope.Continuous
 import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
 import TauCeti.Analysis.Calculus.FDeriv.Measurable
+import TauCeti.Analysis.Calculus.DSlope.Basic
 
 /-!
 # Holomorphy of Dixon's `h₁` on the region

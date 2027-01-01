@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMatrices.Ginibre.Eigenvalues
-public import TauCeti.Probability.RandomMatrices.Ginibre.PointProcess
+import TauCeti.Probability.RandomMatrices.Ginibre.Eigenvalues
+import TauCeti.Probability.RandomMatrices.Ginibre.PointProcess
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Examples: complex Ginibre eigenvalues for matrices of size one and two

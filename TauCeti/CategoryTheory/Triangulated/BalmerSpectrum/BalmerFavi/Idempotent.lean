@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Thomason
-public import TauCeti.Topology.LocallyClosed
+import TauCeti.Topology.LocallyClosed
 
 import TauCeti.CategoryTheory.Triangulated.Triangle.Tensor
+public import Mathlib.Order.CompletePartialOrder
+import Mathlib.Tactic.NormNum.Ineq
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Balmer–Favi idempotents

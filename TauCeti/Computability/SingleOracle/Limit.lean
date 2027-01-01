@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.SingleOracle.Evaln
-public import TauCeti.Computability.Enumeration.Converges
-public import TauCeti.Computability.TuringDegree
+import TauCeti.Computability.Enumeration.Converges
+import TauCeti.Computability.TuringDegree
+public import TauCeti.Computability.Approximation.Modulus
+public import TauCeti.Computability.Enumeration.Stage
 
 /-!
 # Oracle computations along approximations of the oracle

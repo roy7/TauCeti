@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.WordPairing
+import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.WordPairing
+import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.HochschildClass
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Loop.Basic
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+public import TauCeti.Algebra.Homology.AInfinity.Algebra.Obstruction
+import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Loop operations of zigzag algebras which are Hochschild coboundaries

@@ -9,8 +9,8 @@ public import Mathlib.Algebra.FreeMonoid.Basic
 public import Mathlib.Combinatorics.Quiver.Path.Weight
 public import TauCeti.Combinatorics.Graph.Connectivity.Component
 public import TauCeti.Combinatorics.Graph.Serre.Basic
-public import TauCeti.Combinatorics.Graph.EdgeEnds
-public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Basic
+import TauCeti.Combinatorics.Graph.EdgeEnds
+import TauCeti.Combinatorics.Graph.Connectivity.Walk.Basic
 
 /-!
 # Darts of a multigraph

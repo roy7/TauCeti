@@ -7,7 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Exact.DerivedCategory.Basic
 public import TauCeti.Algebra.Homology.CochainComplex.Double
-public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Double
+import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Double
+public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Mk
 
 /-!
 # The distinguished triangle of a conflation

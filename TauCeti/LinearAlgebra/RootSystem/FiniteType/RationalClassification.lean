@@ -11,6 +11,7 @@ public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational
 -- base are used in proofs only.
 import Mathlib.LinearAlgebra.RootSystem.BaseExists
 import TauCeti.LinearAlgebra.RootSystem.Weyl.CartanType
+import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Basic
 
 /-!
 # The Cartan-Killing classification of rational root systems

@@ -7,8 +7,8 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Demazure.Basic
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.ArtinBasis
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
 public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import Mathlib.RingTheory.Polynomial.Vieta
@@ -18,6 +18,11 @@ public import Mathlib.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.Jacobson.Module.Largest
 import TauCeti.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Generators
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # The symmetric coinvariant algebra

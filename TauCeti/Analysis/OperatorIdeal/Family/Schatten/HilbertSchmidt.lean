@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.OfNorm
 public import TauCeti.Analysis.OperatorIdeal.Family.HilbertSchmidt
 public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The extended Schatten gauge at `p = 2`

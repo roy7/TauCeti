@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GraphicalModel.ChainRule
+import TauCeti.Probability.GraphicalModel.ChainRule
+public import TauCeti.Probability.GraphicalModel.CondIndep
 
 /-!
 # The intersection property of conditional independence

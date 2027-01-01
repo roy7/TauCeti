@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.TensorProduct
 import TauCeti.LinearAlgebra.QuadraticForm.Binary.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.TensorProduct
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The semiring of regular-form classes

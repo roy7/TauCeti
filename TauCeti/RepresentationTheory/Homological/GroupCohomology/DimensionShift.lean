@@ -6,8 +6,9 @@ Authors: Claude
 module
 
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Coinduced
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Coinduced
 public import TauCeti.RepresentationTheory.Induction.DimensionShift
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Dimension shifting in ordinary group cohomology

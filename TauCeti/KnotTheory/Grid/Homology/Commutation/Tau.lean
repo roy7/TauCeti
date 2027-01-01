@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Homology.Commutation.Basic
+import TauCeti.KnotTheory.Grid.Homology.Commutation.Basic
 public import TauCeti.KnotTheory.Grid.Homology.Tau
+public import TauCeti.KnotTheory.Grid.Commutation.Grading.Basic
+import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!
 # Commutation maps with a homotopy inverse up to `U ^ k`, and the invariant `τ`

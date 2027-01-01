@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.FullyFaithful
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.FullyFaithful
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Triangulated
 public import TauCeti.Algebra.Homology.GorensteinProjective.FGModuleCat
-public import TauCeti.Algebra.Homology.TotallyAcyclic.FGModuleCat
-public import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Singularity
+import TauCeti.Algebra.Homology.TotallyAcyclic.FGModuleCat
+import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Singularity
 
 import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Stable
+import TauCeti.CommutativeAlgebra.MatrixFactorization.BaseChange.Homotopy
+import TauCeti.CategoryTheory.Quotient.Basic
 
 /-!
 # The singularity-category cokernel of a matrix factorization

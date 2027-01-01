@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Garnir.Basic
-public import TauCeti.GroupTheory.Perm.WeakOrder
+import TauCeti.GroupTheory.Perm.WeakOrder
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Length cancellation along Garnir shuffles

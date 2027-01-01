@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.InvariantsAction
-public import TauCeti.RepresentationTheory.FunLeft
+import TauCeti.NumberTheory.HeckeRing.InvariantsAction
+import TauCeti.RepresentationTheory.FunLeft
 public import TauCeti.RepresentationTheory.LevelForms.Basic
 import TauCeti.Algebra.Group.Submonoid.Units
 import TauCeti.NumberTheory.HeckeRing.LinearExtension
+public import TauCeti.NumberTheory.HeckeRing.Algebra
 
 /-!
 # Hecke operators on level forms

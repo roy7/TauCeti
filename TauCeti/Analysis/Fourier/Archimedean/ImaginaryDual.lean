@@ -12,6 +12,9 @@ import Mathlib.Analysis.InnerProductSpace.Dual
 import TauCeti.Analysis.InnerProductSpace.Nondegenerate
 import TauCeti.LinearAlgebra.Complex.ImaginaryAxis
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fourier analysis on the imaginary dual

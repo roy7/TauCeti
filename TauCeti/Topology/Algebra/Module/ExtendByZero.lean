@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.PiProd
-public import TauCeti.Topology.Constructions.Pi
+import TauCeti.Topology.Constructions.Pi
+public import TauCeti.Data.Finset.Pi
 
 /-!
 # Continuous linear extension of coordinate functions by zero

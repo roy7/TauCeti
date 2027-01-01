@@ -7,9 +7,14 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
 public import TauCeti.NumberTheory.ModularForms.LevelOne.Discriminant.Ratio
-public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Integral
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.Integral
 import TauCeti.LinearAlgebra.Matrix.SmithNormalForm.Int
 import TauCeti.NumberTheory.ModularForms.SiegelFunction.Eta
+import TauCeti.NumberTheory.ModularForms.LevelOne.SingularModuli
+public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Basic
+public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Discriminant ratios as Siegel products, and their integrality

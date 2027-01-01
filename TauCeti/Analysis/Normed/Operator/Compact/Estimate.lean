@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Compact.Basic
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.Analysis.Normed.Group.Quotient
 public import Mathlib.Analysis.RCLike.Basic
 import Mathlib.Analysis.LocallyConvex.HahnBanach
 import Mathlib.Analysis.RCLike.Lemmas
 import TauCeti.Analysis.Normed.Operator.ClosedRange
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import TauCeti.Topology.Algebra.Module.Complement
 
 /-!
 # Peetre's compact-error estimate

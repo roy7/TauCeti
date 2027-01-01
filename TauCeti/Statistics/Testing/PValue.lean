@@ -8,6 +8,7 @@ module
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import TauCeti.MeasureTheory.Measure.Lebesgue.IntervalEstimates
 import TauCeti.Probability.StochasticOrder.UpperSets
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # P-variables and their calibration

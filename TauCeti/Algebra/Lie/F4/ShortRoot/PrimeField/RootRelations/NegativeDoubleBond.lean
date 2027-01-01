@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.RootRelations.NegativeDoubleBond
+import TauCeti.Algebra.Lie.F4.ShortRoot.RootRelations.NegativeDoubleBond
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Root.Subgroup
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The negative double-bond relation in the short-root F₄ carrier over 𝔽₂

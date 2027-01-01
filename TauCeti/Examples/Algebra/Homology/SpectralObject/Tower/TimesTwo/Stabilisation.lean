@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralObject.Tower.Terminal
+import TauCeti.Algebra.Homology.SpectralObject.Tower.Terminal
 public import TauCeti.Examples.Algebra.Homology.SpectralObject.Tower.TimesTwo.Basic
 import TauCeti.Algebra.Homology.Embedding.StupidTrunc
 import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
 import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Stabilization
 import TauCeti.CategoryTheory.Subobject.Limits
+import TauCeti.Algebra.Homology.SpectralObject.Tower.FirstPage
+import TauCeti.Algebra.Homology.SpectralObject.Basic
 
 /-!
 # The stabilisation page of the complex `ℤ →(×2) ℤ`

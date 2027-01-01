@@ -5,7 +5,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Variational.QuadraticAction.FirstVariation
+import TauCeti.Analysis.Calculus.Variational.QuadraticAction.FirstVariation
 public import TauCeti.Analysis.Calculus.Variational.QuadraticAction.Force
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import Mathlib.Analysis.Calculus.Deriv.Prod
@@ -18,6 +18,10 @@ import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.Topology.Compactness.Normed
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.InnerProduct
+public import TauCeti.Analysis.Calculus.Variational.QuadraticAction.Basic
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+import TauCeti.Analysis.InnerProductSpace.Dual
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Smoothness of weak minimizers of quadratic actions

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.QuasilinearSection
-public import TauCeti.Analysis.Calculus.FDeriv.BoundedContinuousFunction.Family
+import TauCeti.Analysis.Calculus.FDeriv.BoundedContinuousFunction.Family
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
 import TauCeti.MeasureTheory.Function.Lp.Operator.LpMultiplication
+public import TauCeti.Analysis.Calculus.ContDiff.UniformOn
 
 /-!
 # Higher regularity of quasilinear sections

@@ -16,6 +16,10 @@ import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Geometry.Manifold.Instances.OnePoint.Degree
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Regularity
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Genus
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Automatic regularity of the ruling spheres of `S² × S²`

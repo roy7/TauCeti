@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.TestFunction.ApproximateIdentity
-public import TauCeti.Geometry.Lie.TestFunction.Convolution.Deriv
-public import TauCeti.Geometry.Lie.TestFunction.RightDeriv.Continuity
+import TauCeti.Geometry.Lie.TestFunction.Convolution.Deriv
+import TauCeti.Geometry.Lie.TestFunction.RightDeriv.Continuity
 import TauCeti.Topology.Algebra.Group.UCB.Basic
+public import TauCeti.Geometry.Lie.TestFunction.Topology
+public import TauCeti.Geometry.Lie.TestFunction.Convolution.Basic
 
 /-!
 # Convolution with a smooth approximate identity

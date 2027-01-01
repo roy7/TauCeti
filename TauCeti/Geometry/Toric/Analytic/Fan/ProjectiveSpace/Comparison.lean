@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Analytic.Fan.ProjectiveSpace.Transition
+import TauCeti.Geometry.Toric.Analytic.Fan.ProjectiveSpace.Transition
 public import TauCeti.Topology.ComplexProjectiveSpace.Charts
 import TauCeti.Geometry.Toric.Analytic.Fan.Topology
 public import Mathlib.Analysis.Normed.Module.Normalize
+public import TauCeti.Geometry.Toric.Analytic.Fan.ProjectiveSpace.Charts
+public import TauCeti.Geometry.Toric.Analytic.Fan.GlueData
 
 /-!
 # Toric projective space and the sphere quotient

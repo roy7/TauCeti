@@ -10,6 +10,7 @@ public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 public import Mathlib.CategoryTheory.ObjectProperty.ContainsZero
 
 import TauCeti.CategoryTheory.Exact.KernelCokernelPair
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Additive functions on object properties

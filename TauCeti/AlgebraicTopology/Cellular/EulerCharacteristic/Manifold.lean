@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Noncompact
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Noncompact
 import TauCeti.Algebra.Category.ModuleCat.Finrank
 import TauCeti.AlgebraicTopology.Singular.Reduced
+public import Mathlib.Geometry.Manifold.ChartedSpace
 
 /-!
 # Euler characteristic of a manifold as a sum of Betti numbers

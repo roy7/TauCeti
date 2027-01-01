@@ -9,6 +9,30 @@ public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdor
 import TauCeti.MeasureTheory.Constructions.UnitInterval
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.TotallyBounded
 import TauCeti.Topology.MetricSpace.GromovHausdorff.Compactness
+public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Distance
+import Mathlib.Probability.Moments.Variance
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Separation
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Realization
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov
+import TauCeti.Topology.EMetricSpace.MetricCoupling.Infimum
+import TauCeti.Topology.MetricSpace.GromovHausdorff.Basic
+import TauCeti.MeasureTheory.Function.LpSeminorm.EDist
+import TauCeti.MeasureTheory.OptimalTransport.Existence.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Compactness
+import TauCeti.MeasureTheory.OptimalTransport.Gluing
+import TauCeti.Topology.EMetricSpace.Rpow
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
+import TauCeti.MeasureTheory.Function.Lusin
+import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
+import TauCeti.Topology.MetricSpace.Thickening
+import TauCeti.MeasureTheory.MeasurableSpace.Embedding
+import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
+import TauCeti.Topology.MetricSpace.Kuratowski
+import TauCeti.MeasureTheory.Measure.Prod
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.Topology.MetricSpace.HausdorffDistance
 
 /-!
 # Examples: parametrizations, finite nets and total boundedness

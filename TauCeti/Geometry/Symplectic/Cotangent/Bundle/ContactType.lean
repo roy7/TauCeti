@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Distribution
-public import TauCeti.Geometry.Manifold.VectorField.Transverse
+import TauCeti.Geometry.Manifold.VectorField.Transverse
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Codisc
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.EulerField
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.EulerField
 public import TauCeti.Geometry.Symplectic.Liouville.ContactType
 import TauCeti.Geometry.Contact.Pullback
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The unit cosphere bundle is of restricted contact type

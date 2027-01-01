@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cross.Assoc
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cross.Assoc
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Slice.Basic
 public import TauCeti.Topology.Homeomorph.SetCongr
-public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 import TauCeti.Topology.Homeomorph.Prod
+public import TauCeti.Topology.Homeomorph.Action
 
 /-!
 # Iterated cross products with normal classes

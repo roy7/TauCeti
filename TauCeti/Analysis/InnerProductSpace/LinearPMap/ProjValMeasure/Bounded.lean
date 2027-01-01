@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Reducing
 import TauCeti.Analysis.Normed.Operator.LinearPMap.ClosedGraph
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 
 /-!
 # Bounded spectral multipliers of a self-adjoint partial operator

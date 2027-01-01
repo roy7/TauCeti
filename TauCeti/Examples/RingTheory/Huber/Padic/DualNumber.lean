@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.DualNumber
-public import TauCeti.RingTheory.Huber.Padic.Field
+import TauCeti.RingTheory.Huber.DualNumber
+import TauCeti.RingTheory.Huber.Padic.Field
+public import Mathlib.Topology.Instances.TrivSqZeroExt
+public import TauCeti.RingTheory.Huber.Uniform
+public import Mathlib.Algebra.DualNumber
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Nonuniformity of the dual numbers over the p-adic field

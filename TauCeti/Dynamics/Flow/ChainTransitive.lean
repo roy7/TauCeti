@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.Basic
+import TauCeti.Dynamics.Flow.Basic
 public import TauCeti.Dynamics.PseudoOrbit.Chain.Transitive
 import TauCeti.Algebra.Order.Group.DimensionGroup.OrderUnit
 import TauCeti.Dynamics.OmegaLimit
+public import Mathlib.Topology.Order.Compact
 
 /-!
 # Internally chain transitive sets of flows

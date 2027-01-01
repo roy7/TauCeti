@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Algebra.Bilinear
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
 import Mathlib.Algebra.Group.Subgroup.Even
 import TauCeti.Algebra.BigOperators.Finset.Involution
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Basis
 
 /-!
 # The symmetric Frobenius trace of a zigzag algebra

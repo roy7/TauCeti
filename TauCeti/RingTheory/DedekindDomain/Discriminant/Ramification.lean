@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DedekindDomain.RelNorm
-public import TauCeti.RingTheory.DedekindDomain.Discriminant.Separable
+import TauCeti.NumberTheory.DedekindDomain.RelNorm
+import TauCeti.RingTheory.DedekindDomain.Discriminant.Separable
+public import TauCeti.RingTheory.DedekindDomain.Discriminant.Basic
 
 /-!
 # Ramification and the relative discriminant

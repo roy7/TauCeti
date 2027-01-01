@@ -8,7 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 public import Mathlib.RingTheory.KrullDimension.Basic
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.AlgebraicGeometry.GoodReduction.Subscheme
+import TauCeti.AlgebraicGeometry.GoodReduction.Subscheme
 import Mathlib.RingTheory.KrullDimension.Regular
 import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
 import TauCeti.RingTheory.Localization.Ideal

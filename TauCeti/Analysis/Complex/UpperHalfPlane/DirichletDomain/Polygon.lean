@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Finite
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Finite
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Basic
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex
 public import TauCeti.MeasureTheory.Group.DirichletDomain.Faces
 public import TauCeti.Topology.Algebra.GroupAction.FreeLocus
 import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Faces
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Sides
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.HalfPlaneIntersection
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Geometry
+import TauCeti.MeasureTheory.Group.DirichletDomain.Compact
 
 /-!
 # Compact Dirichlet polygons

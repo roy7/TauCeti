@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-public import TauCeti.Probability.Distributions.IrwinHall.Cdf
+import TauCeti.Probability.Distributions.IrwinHall.Cdf
 -- Proof-only: the Irwin–Hall mgf, the bound on `(1 - exp (-l)) / l`, and the cdf of the
 -- order-zero Irwin–Hall law.
 import TauCeti.Probability.Distributions.Dirac
 import TauCeti.Probability.Distributions.IrwinHall.Transforms
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+public import TauCeti.Probability.Distributions.IrwinHall.Basic
 
 /-!
 # The volume of a simplex cut from the unit cube

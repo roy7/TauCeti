@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.Measure.AmiceTransform
-public import TauCeti.NumberTheory.Padics.Measure.Clopen.Topology
+import TauCeti.NumberTheory.Padics.Measure.Clopen.Topology
 public import TauCeti.NumberTheory.Padics.Measure.FiniteProjection
 public import TauCeti.NumberTheory.Padics.Measure.Multiples
+public import TauCeti.NumberTheory.Padics.Measure.Clopen.Basic
+import TauCeti.NumberTheory.Padics.Measure.Pushforward
+public import TauCeti.NumberTheory.Padics.RingHoms
 
 /-!
 # Restricting p-adic measures to residue classes

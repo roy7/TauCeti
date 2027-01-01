@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Basic
-public import TauCeti.AlgebraicTopology.Cellular.Comparison
-public import TauCeti.AlgebraicTopology.Cohomology.ConnectedMap
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Skeleton
+import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Basic
+import TauCeti.AlgebraicTopology.Cellular.Comparison
+import TauCeti.AlgebraicTopology.Cohomology.ConnectedMap
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Skeleton
 public import TauCeti.Topology.ComplexProjectiveSpace.Inclusion
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The inclusion `CPⁿ ⊆ CPⁿ⁺¹` on singular homology

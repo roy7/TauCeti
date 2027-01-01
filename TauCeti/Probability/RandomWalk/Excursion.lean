@@ -17,6 +17,7 @@ import TauCeti.Probability.RandomWalk.Ballot
 import TauCeti.Probability.RandomWalk.MarkovProperty
 import TauCeti.Probability.RandomWalk.Reflection
 import TauCeti.Topology.Algebra.Order.Field
+import TauCeti.Probability.RandomWalk.Endpoints
 
 /-!
 # The marginals of the simple random walk excursion

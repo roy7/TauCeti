@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.Infinite
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Descent
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Descent
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.BaseChange
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InvariantDifferential
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InvariantDifferential
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Differential.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The field of definition of a morphism of elliptic curves in characteristic zero

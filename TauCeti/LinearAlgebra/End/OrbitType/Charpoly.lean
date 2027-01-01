@@ -15,6 +15,8 @@ import TauCeti.LinearAlgebra.Charpoly.CyclicDecomposition
 import TauCeti.LinearAlgebra.Eigenspace.Minpoly
 import TauCeti.LinearAlgebra.Eigenspace.Semisimple
 import TauCeti.LinearAlgebra.Eigenspace.Split
+import TauCeti.Algebra.Polynomial.Module.Torsion
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Invariants of an endomorphism read off from its orbit type

@@ -12,6 +12,53 @@ import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Orbit
 import TauCeti.LinearAlgebra.RootSystem.Coxeter.Number
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classification
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.Basic
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.GroupTheory.Coxeter.AlternatingWord
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Every
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Charpoly
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Reorder
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Cyclotomic
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.NumberOfRoots
+import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.FixedPoints
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.DoubleEdge.Classification
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.DoubleEdge.NoBranch
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.DoubleEdge.Branchless
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.Reindex
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.Classification
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.Components
+import TauCeti.Combinatorics.SimpleGraph.BranchComponents
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.UniqueBranch
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.TypeA
+import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.TripleEdge
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classical
+import TauCeti.LinearAlgebra.RootSystem.BraidRelation
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.Classification
+import TauCeti.Combinatorics.SimpleGraph.Acyclic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.GroupTheory.Coxeter.Length
+import TauCeti.LinearAlgebra.Reflection
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+import TauCeti.RingTheory.Polynomial.Chebyshev.Growth
+import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Bipartite factorisation of the longest element of a finite Weyl group

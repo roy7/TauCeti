@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Fourier
+import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Fourier
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import Mathlib.RingTheory.RootsOfUnity.Complex
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.Analysis.Complex.RootsOfUnity.TwistedRoot
 
 /-!
 # Checks: Fourier diagonalisation of the twisted Kasteleyn matrices

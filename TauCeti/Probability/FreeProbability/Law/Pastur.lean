@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Semicircle.Pastur
-public import TauCeti.Probability.FreeProbability.Law.RTransform
+import TauCeti.Probability.FreeProbability.Law.RTransform
 import Mathlib.Analysis.Analytic.Uniqueness
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.CompactSupport
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Inversion
 import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
 import TauCeti.MeasureTheory.Measure.Support.Bounded
+public import TauCeti.Probability.FreeProbability.Law.AdditiveConvolution
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Expansion
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
 
 /-!
 # Free convolution with a semicircle law and the Pastur equation

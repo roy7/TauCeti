@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Normalize
-public import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
+import TauCeti.Analysis.InnerProductSpace.Normalize
+import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Normed.Module.Cone
 import TauCeti.Analysis.Normed.Module.Normalize
 import TauCeti.Topology.Constructions.SumProd
+public import TauCeti.Analysis.Pseudodifferential.Composition.Basic
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Basic
+public import Mathlib.Analysis.Normed.Module.Normalize
 
 /-!
 # Microlocal cutoffs

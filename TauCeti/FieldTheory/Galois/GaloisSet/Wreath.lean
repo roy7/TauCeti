@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.GaloisSet.Basic
+import TauCeti.FieldTheory.Galois.GaloisSet.Basic
 public import TauCeti.FieldTheory.Galois.GaloisSet.Relative
 public import TauCeti.FieldTheory.Galois.GaloisSet.Sum
-import TauCeti.Algebra.Group.End
+public import TauCeti.Algebra.Group.End
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Wreath Galois sets

@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Complement
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule
+import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Eigenspace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Complement symmetry of parabolic symmetrizer ideals

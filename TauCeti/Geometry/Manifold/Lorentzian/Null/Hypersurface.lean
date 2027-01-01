@@ -11,6 +11,9 @@ public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Normal
 import TauCeti.Geometry.Manifold.Immersion.Basic
 import TauCeti.Geometry.Manifold.RegularValue.Rank
 import TauCeti.LinearAlgebra.BilinearForm.Null.Hyperplane
+import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Null hypersurfaces

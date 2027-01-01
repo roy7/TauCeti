@@ -7,8 +7,9 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.DiamondOperators
 public import TauCeti.NumberTheory.ModularForms.HalfIntegral.DiamondOperators
-public import TauCeti.NumberTheory.ModularForms.HalfIntegral.QExpansion
+import TauCeti.NumberTheory.ModularForms.HalfIntegral.QExpansion
 import TauCeti.NumberTheory.DirichletCharacter.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # Products of half-integral-weight forms with integral-weight forms

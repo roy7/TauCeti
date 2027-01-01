@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 public import Mathlib.MeasureTheory.Function.LpSpace.Indicator
-public import TauCeti.Analysis.Calculus.BumpFunction.Normed
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.IntegrationByParts
+import TauCeti.Analysis.Calculus.BumpFunction.Normed
+import TauCeti.Analysis.Calculus.IteratedFDeriv.IntegrationByParts
 public import TauCeti.Analysis.Calculus.Taylor.Pairing.Basic
 public import TauCeti.Analysis.Calculus.Taylor.Polynomial
 public import TauCeti.MeasureTheory.Function.LocallyIntegrable
@@ -19,6 +19,9 @@ import Mathlib.MeasureTheory.Function.Holder
 import TauCeti.LinearAlgebra.Multilinear.Basis
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.OddSymmetric
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+public import TauCeti.Analysis.Calculus.BumpFunction.Basic
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-!
 # The averaged Taylor polynomial on `L¹` and `Lᵖ`

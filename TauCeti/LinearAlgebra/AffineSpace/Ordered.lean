@@ -9,13 +9,15 @@ public import Mathlib.Algebra.Order.Field.Basic
 public import Mathlib.Basic.Sign.Basic
 public import Mathlib.Data.Finset.Max
 public import Mathlib.Order.Interval.Set.Defs
-public import TauCeti.LinearAlgebra.AffineSpace.AffineMap
+import TauCeti.LinearAlgebra.AffineSpace.AffineMap
 import Mathlib.Analysis.Convex.Segment
 import Mathlib.Data.Finset.Sort
 import Mathlib.LinearAlgebra.Projection
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+public import Mathlib.LinearAlgebra.AffineSpace.AffineMap
+public import Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs
 
 /-!
 # Signs of affine functions on intervals and half-spaces

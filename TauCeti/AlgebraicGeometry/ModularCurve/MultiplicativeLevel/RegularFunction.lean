@@ -8,8 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.TateNormalForm
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.WeakArithmeticForm
 public import TauCeti.AlgebraicGeometry.Scheme.SectionValue
-import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+import TauCeti.AlgebraicGeometry.Limits.Affine.Product
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Weak arithmetic modular forms are regular functions on `Y₁(N)`

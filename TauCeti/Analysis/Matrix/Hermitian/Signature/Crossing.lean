@@ -8,12 +8,15 @@ module
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
-public import TauCeti.Topology.Algebra.Module.BilinearForm
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
 public import Mathlib.Algebra.BigOperators.Finprod
 import TauCeti.Analysis.Matrix.Hermitian.Signature.Continuity
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import Mathlib.Topology.Order.IntermediateValue
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The negative index of a path of symmetric forms at its regular crossings

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Crossing
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Loop
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Crossing
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Loop
 import TauCeti.LinearAlgebra.Matrix.OfReal
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Localization
+public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov
+public import TauCeti.Analysis.Matrix.Hermitian.Signature.Matrix
+public import TauCeti.Analysis.Matrix.Cayley
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The graph chart of the Lagrangian Grassmannian

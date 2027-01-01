@@ -14,6 +14,7 @@ import Mathlib.Topology.MetricSpace.Thickening
 public import TauCeti.Analysis.Convex.InfimalConvolution
 public import TauCeti.Analysis.Convex.Subdifferential.Basic
 import TauCeti.Analysis.Convex.Subgradient.Image
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
 
 /-!
 # Subgradients and Lipschitz bounds

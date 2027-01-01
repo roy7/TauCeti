@@ -13,6 +13,9 @@ import TauCeti.Dynamics.Ergodic.Action.Koopman
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.FinitePartition
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Iterate
 import TauCeti.InformationTheory.PartitionEntropy.Mismatch
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Abramov's formula for the entropy of a flow

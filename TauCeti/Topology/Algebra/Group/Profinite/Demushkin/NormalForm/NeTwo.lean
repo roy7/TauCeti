@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.OddPrime
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.QInvariant
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.BracketSpan
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.ElementaryAutomorphism
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.OddPrime
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.QInvariant
+import TauCeti.Topology.Algebra.Group.Profinite.Free.BracketSpan
+import TauCeti.Topology.Algebra.Group.Profinite.Free.ElementaryAutomorphism
+import TauCeti.Topology.Algebra.Group.Profinite.Free.SuccessiveApproximation.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.DegreeOneForm
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Criterion
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.QInvariant
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.DegreeOneForm
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Empty
+import TauCeti.LinearAlgebra.Quotient.Pi.SpanSingleton
 
 /-!
 # Labute's normal form for `q ≠ 2`

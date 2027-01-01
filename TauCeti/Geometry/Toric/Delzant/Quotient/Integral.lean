@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Basic
-public import TauCeti.Geometry.Toric.Delzant.Quotient.Betti
+import TauCeti.Geometry.Toric.Delzant.Quotient.Betti
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.IntegralHomology
 import TauCeti.Geometry.Toric.Delzant.Quotient.Topology
 import TauCeti.Topology.Connected.TypeTags
+public import TauCeti.Geometry.Toric.Delzant.Quotient.Basic
+public import TauCeti.Geometry.Toric.Delzant.TangentCone
+public import TauCeti.AlgebraicTopology.Singular.BettiNumber
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Algebra.Field.ULift
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The integral homology and cohomology of a Delzant toric manifold

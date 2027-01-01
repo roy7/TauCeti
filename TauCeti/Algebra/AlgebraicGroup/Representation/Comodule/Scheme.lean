@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Coordinate
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
 
 /-!
 # Comodules and morphisms of group schemes into general linear groups

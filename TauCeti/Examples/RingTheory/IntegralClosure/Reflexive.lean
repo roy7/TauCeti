@@ -8,6 +8,21 @@ module
 import TauCeti.RingTheory.IntegralClosure.Reflexive
 import TauCeti.LinearAlgebra.Dual.DoubleDual
 import Mathlib.Data.ZMod.Basic
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.RingTheory.Depth.Dual
+import TauCeti.RingTheory.Depth.Bijectivity
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Injectivity
+import TauCeti.RingTheory.CohenMacaulay.Normal
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
+import TauCeti.RingTheory.DiscreteValuationRing.IntegrallyClosed
+import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Localization
+import TauCeti.RingTheory.Regular.LinearMap
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Basic
+import TauCeti.RingTheory.Localization.Module
+import TauCeti.RingTheory.KrullDimension.Quotient
+import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.RingTheory.Ideal.Colon
 
 /-!
 # Reflexive-hull examples

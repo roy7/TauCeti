@@ -7,9 +7,11 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
-public import TauCeti.AlgebraicGeometry.LineBundle.ParallelogramLaw
+import TauCeti.AlgebraicGeometry.LineBundle.ParallelogramLaw
 import TauCeti.AlgebraicGeometry.GroupScheme.Multiplication.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.Finite.GroupScheme
+public import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Integer multiplication is finite on a proper group scheme with an ample parallelogram class

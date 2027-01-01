@@ -8,7 +8,7 @@ module
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.FieldTheory.IsSepClosed
 public import TauCeti.FieldTheory.FunctionField.GeometricDegree
-public import TauCeti.FieldTheory.FunctionField.Radical.Genus
+import TauCeti.FieldTheory.FunctionField.Radical.Genus
 import TauCeti.Algebra.Polynomial.Degree.Operations
 import TauCeti.Algebra.Polynomial.Squarefree.Basic
 import TauCeti.FieldTheory.FunctionField.Consequences.GenusZero
@@ -19,6 +19,13 @@ import TauCeti.FieldTheory.IsSepClosed
 import TauCeti.FieldTheory.Kummer.Dihedral
 import TauCeti.FieldTheory.PurelyInseparable.PerfectClosure
 import TauCeti.FieldTheory.RatFunc.Valuation
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import TauCeti.FieldTheory.RatFunc.Transcendental
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Rosenlicht's exceptional function fields

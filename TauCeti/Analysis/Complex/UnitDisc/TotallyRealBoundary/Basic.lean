@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.Calculus.DiffContOnCl
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
-public import TauCeti.LinearAlgebra.TotallyReal.Complex
+import TauCeti.LinearAlgebra.TotallyReal.Complex
 import TauCeti.Analysis.Complex.UnitDisc.Cokernel
 import TauCeti.Analysis.Complex.UnitDisc.DiagonalBoundary
 import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
+public import TauCeti.LinearAlgebra.TotallyReal.Basic
 
 /-!
 # The disc with a constant maximal totally real boundary condition

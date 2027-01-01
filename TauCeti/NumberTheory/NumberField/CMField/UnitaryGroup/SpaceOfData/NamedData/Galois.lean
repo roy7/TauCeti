@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Galois
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Galois
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.GaloisScaling
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction.WeilRep
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction.Cocycle
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Galois scaling of named data

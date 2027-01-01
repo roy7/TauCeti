@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Chain.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Chain.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Binary.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.SquareClass
-public import TauCeti.RingTheory.Henselian.BinaryForm
+import TauCeti.RingTheory.Henselian.BinaryForm
+public import Mathlib.RingTheory.Henselian
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+public import Mathlib.LinearAlgebra.QuadraticForm.IsometryEquiv
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Unimodular diagonal forms over Henselian local rings

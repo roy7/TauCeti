@@ -7,10 +7,13 @@ module
 
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Nef.Basic
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Space
-public import TauCeti.AlgebraicGeometry.Curves.Basic
+import TauCeti.AlgebraicGeometry.Curves.Basic
 import TauCeti.AlgebraicGeometry.Curves.Lift
 import TauCeti.AlgebraicGeometry.IntersectionNumber.Nef.Real
 import TauCeti.AlgebraicGeometry.IntersectionNumber.ProjectionFormula
+import TauCeti.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Pullback of nef and numerically trivial line-bundle classes

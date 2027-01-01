@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Contraction.TensorTrick
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration
+import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration
 
 /-!
 # Tensor length and the tensor-trick homotopy

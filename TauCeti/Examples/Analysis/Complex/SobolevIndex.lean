@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Complex.UnitDisc.SobolevIndex
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Sobolev.W1p.VanishingBoundary
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # An inhomogeneous real-trace Sobolev disc solution

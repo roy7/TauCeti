@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Basic
-public import TauCeti.Algebra.Homology.SquareZero.SurgeryCone
+import TauCeti.Algebra.Homology.SquareZero.SurgeryCone
 public import TauCeti.LowDimTopology.Heegaard.Knot.LinkSurgery
 public import TauCeti.LowDimTopology.Heegaard.Knot.Surgery
 public import TauCeti.LowDimTopology.Heegaard.Unknot
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The maps `v_s` and `h_s` of the unknot

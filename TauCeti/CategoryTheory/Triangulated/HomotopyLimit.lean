@@ -8,6 +8,8 @@ module
 public import Mathlib.CategoryTheory.Triangulated.Pretriangulated
 public import TauCeti.CategoryTheory.Preadditive.Tower.Difference
 import TauCeti.CategoryTheory.Triangulated.HomExact
+import Mathlib.Tactic.NormNum.Inv
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Morphisms into the homotopy limit of a tower

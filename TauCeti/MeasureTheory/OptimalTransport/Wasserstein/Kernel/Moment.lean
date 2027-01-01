@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Kernel.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Kernel.Basic
+import TauCeti.MeasureTheory.Function.Lp.Kernel
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
 
 /-!
 # Finite moments of Markov-kernel mixtures

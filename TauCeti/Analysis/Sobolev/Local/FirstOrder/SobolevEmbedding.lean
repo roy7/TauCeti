@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Sobolev.W1p.Basic
 import TauCeti.Analysis.Sobolev.W1p.SobolevEmbedding
 import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
 import TauCeti.Topology.Sets.Opens
+import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 
 /-!
 # The Sobolev embedding for the local class `W^{1,p}_loc` in every dimension

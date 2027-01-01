@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.HomotopyCategory
-public import TauCeti.CategoryTheory.Exact.HomologicalComplex.Frobenius
+import TauCeti.CategoryTheory.Exact.HomologicalComplex.Frobenius
 public import TauCeti.CategoryTheory.Exact.Stable.Basic
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+public import TauCeti.CategoryTheory.Exact.HomologicalComplex
 
 /-!
 # The split stable category of complexes is the homotopy category

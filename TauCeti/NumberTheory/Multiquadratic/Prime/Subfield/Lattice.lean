@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Prime.Radicands
-public import TauCeti.NumberTheory.Multiquadratic.Subfield.Lattice
+import TauCeti.NumberTheory.Multiquadratic.Prime.Radicands
+import TauCeti.NumberTheory.Multiquadratic.Subfield.Lattice
+public import TauCeti.NumberTheory.Multiquadratic.Galois.Group
+public import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # Prime-radicand subfield lattices

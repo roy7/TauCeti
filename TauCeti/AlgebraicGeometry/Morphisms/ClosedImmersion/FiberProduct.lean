@@ -11,6 +11,7 @@ public import Mathlib.CategoryTheory.EquivalenceRelation
 public import Mathlib.RingTheory.TensorProduct.Maps
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import TauCeti.Algebra.Category.Ring.Pushout
+import TauCeti.Algebra.Algebra.Tower
 
 /-!
 # Closed immersions into fibre products

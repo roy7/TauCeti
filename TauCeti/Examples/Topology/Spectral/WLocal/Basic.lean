@@ -12,6 +12,10 @@ import TauCeti.Topology.Order.Sierpinski
 import TauCeti.Topology.Spectral.Limits.Basic
 import Mathlib.Topology.Separation.Regular
 import Mathlib.Topology.UnitInterval
+import Mathlib.Topology.Connected.Separation
+import TauCeti.Topology.Spectral.PatchCriterion
+import TauCeti.Topology.Spectral.SpectralMap
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Worked examples and counterexamples for split open covers and w-local spaces

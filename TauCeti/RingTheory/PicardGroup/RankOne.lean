@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PicardGroup
-public import TauCeti.LinearAlgebra.Determinant.ConstantRank
-public import TauCeti.RingTheory.Flat.Rank.Basic
+import TauCeti.LinearAlgebra.Determinant.ConstantRank
+import TauCeti.RingTheory.Flat.Rank.Basic
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+public import TauCeti.LinearAlgebra.Determinant.Projective.Basic
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-!
 # Invertible modules are the finite projective modules of rank one

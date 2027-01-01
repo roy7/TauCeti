@@ -8,9 +8,13 @@ module
 public import TauCeti.Algebra.Lie.GeneralLinear.TwoRho
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.KDominant
-public import TauCeti.LinearAlgebra.Matrix.PrincipalMinorProd
+import TauCeti.LinearAlgebra.Matrix.PrincipalMinorProd
 import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.Triangular
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Densities on flags

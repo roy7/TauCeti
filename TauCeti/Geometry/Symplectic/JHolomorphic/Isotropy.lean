@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.MFDeriv.Constancy
+import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 public import TauCeti.Geometry.Symplectic.AlmostComplex
 import TauCeti.LinearAlgebra.Complex.Module
 public import Mathlib.Analysis.SpecialFunctions.Complex.Arg
@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.MFDeriv.Curve
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
 
 /-!
 # Finite isotropy of nonconstant pseudoholomorphic spheres with a special point

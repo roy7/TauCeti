@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.Ear.OfSimpleGraph
+import TauCeti.Combinatorics.Graph.Connectivity.Ear.OfSimpleGraph
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Connectivity
 
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Ear.Open
+public import TauCeti.Combinatorics.Graph.Connectivity.Ear.Basic
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Open ear decompositions of `Graph.ofSimpleGraph`

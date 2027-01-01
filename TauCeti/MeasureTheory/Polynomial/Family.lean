@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Polynomial.Sublevel
+import TauCeti.MeasureTheory.Polynomial.Sublevel
 import Mathlib.MeasureTheory.Measure.Regular
 import Mathlib.Topology.MetricSpace.Pseudo.Real
+public import TauCeti.Analysis.Polynomial.Path
+import TauCeti.MeasureTheory.Measure.Lebesgue.IntervalEstimates
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # A uniform estimate for families of polynomial paths

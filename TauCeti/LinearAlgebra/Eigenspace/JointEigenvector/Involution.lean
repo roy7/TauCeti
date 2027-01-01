@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
 
 import TauCeti.LinearAlgebra.Eigenspace.Separation
+import Mathlib.Data.Rat.Floor
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Joint eigenvectors of commuting involutions

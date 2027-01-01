@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.EulerClass
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Iterate
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.EulerClass
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Iterate
+public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Basic
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+public import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The affine coordinate as a section of a point twist on the Riemann sphere

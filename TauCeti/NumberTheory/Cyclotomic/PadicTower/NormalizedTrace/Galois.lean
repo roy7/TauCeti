@@ -6,7 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.NumberTheory.Cyclotomic.PadicTower.NormalizedTrace.Basic
-public import TauCeti.Analysis.Normed.Field.NormalizedTrace.Galois
+import TauCeti.Analysis.Normed.Field.NormalizedTrace.Galois
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.NormalizedTrace
+public import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Completion
 
 /-!
 # Galois invariance of the completed cyclotomic normalized trace

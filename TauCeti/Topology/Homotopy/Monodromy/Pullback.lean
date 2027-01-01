@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Covering.Pullback
-public import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+import TauCeti.Topology.Constructions.Basic
+public import TauCeti.Data.Set.Prod
 
 /-!
 # Monodromy of a pulled-back covering map

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Pairing
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # External products of class functions

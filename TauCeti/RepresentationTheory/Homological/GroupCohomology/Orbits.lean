@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Augmentation.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Permutation.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Products
-public import TauCeti.RepresentationTheory.Rep.Permutation.Product
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Permutation.Basic
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Products
+import TauCeti.RepresentationTheory.Rep.Permutation.Product
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+public import Mathlib.RepresentationTheory.Coinduced
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Cohomology with coefficients in the maps out of a permutation representation

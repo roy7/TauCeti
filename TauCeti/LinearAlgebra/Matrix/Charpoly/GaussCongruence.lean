@@ -9,6 +9,9 @@ public import Mathlib.LinearAlgebra.Matrix.Trace
 public import Mathlib.NumberTheory.ArithmeticFunction.Moebius
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Zeta
 import TauCeti.RingTheory.PowerSeries.EulerTransform
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The Gauss congruence for traces of powers of integer matrices

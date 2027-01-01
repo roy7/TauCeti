@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Normal
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Product.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Unipotent.Basic
 
 /-!
 # The represented conjugation action in a weight parabolic

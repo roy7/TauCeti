@@ -11,9 +11,9 @@ public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 public import Mathlib.Topology.Algebra.Star.Unitary
 public import Mathlib.Topology.Subpath
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
-public import TauCeti.Analysis.SpecialFunctions.Complex.Arg
-public import TauCeti.Basic.Real.Sign
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Sum
+import TauCeti.Analysis.SpecialFunctions.Complex.Arg
+import TauCeti.Basic.Real.Sign
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Sum
 public import TauCeti.LinearAlgebra.TotallyReal.Euclidean
 public import TauCeti.Topology.Circle.Degree
 
@@ -26,6 +26,7 @@ import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Basic
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.LinearAlgebra.Matrix.OfReal
 
 /-!
 # The Maslov index of a path of Lagrangian frames

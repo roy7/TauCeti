@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Cone
 public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.ODE
-public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Sharp
+import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Sharp
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Reaction invariance of the nonnegative curvature operator cone

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Fin.PartialProd
-public import TauCeti.Logic.Equiv.Fin.Rotate
+import TauCeti.Data.Fin.PartialProd
+import TauCeti.Logic.Equiv.Fin.Rotate
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.LinearAlgebra.FixedSubmodule
 

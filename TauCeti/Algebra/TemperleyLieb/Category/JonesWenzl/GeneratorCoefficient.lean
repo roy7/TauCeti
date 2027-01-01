@@ -9,6 +9,7 @@ public import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Hom
 public import TauCeti.Combinatorics.PlanarMatching.InsertArc
 import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Coefficients
 import TauCeti.QuantumGroups.QuantumInteger.Exchange
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # The coefficient of a generator in the Jones–Wenzl projection

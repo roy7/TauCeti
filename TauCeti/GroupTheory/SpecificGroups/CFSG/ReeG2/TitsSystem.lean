@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.Bruhat
-public import TauCeti.GroupTheory.TitsSystem.RankOne
+import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.Bruhat
+import TauCeti.GroupTheory.TitsSystem.RankOne
 public import TauCeti.GroupTheory.TitsSystem.Split
 import TauCeti.GroupTheory.Subgroup.CyclicExtension
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.Borel
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The split Tits system of the Ree G₂ fixed-point group

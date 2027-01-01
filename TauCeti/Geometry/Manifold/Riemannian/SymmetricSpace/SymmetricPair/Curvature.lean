@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.Trace
+import TauCeti.Algebra.Lie.CartanInvolution.Trace
 public import TauCeti.Geometry.Lie.SymmetricPair
-public import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.SymmetricPair.Geodesic
+import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.SymmetricPair.Geodesic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
 import TauCeti.Geometry.Manifold.Riemannian.Killing.Action
 import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.SymmetricPair
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Curvature of the homogeneous space of a symmetric pair

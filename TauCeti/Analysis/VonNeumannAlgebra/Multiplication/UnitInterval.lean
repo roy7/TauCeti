@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.VonNeumannAlgebra.Multiplication.Basic
-public import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel
+import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!
 # Multiplication von Neumann algebras of standard Borel probability spaces

@@ -7,10 +7,18 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Center.Reduced
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.IdentityComponent
-public import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.RingTheory.TensorProduct.Reduced
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.RationalPoint
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Comap
 import TauCeti.Algebra.Coalgebra.Cocommutative
+import TauCeti.Algebra.AlgebraicGroup.Connected.Characteristic
+import TauCeti.Algebra.AlgebraicGroup.Smooth.PerfectField
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The reduced connected center of an affine group

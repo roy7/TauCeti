@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Amenable.Convolution
+import TauCeti.GroupTheory.Amenable.Convolution
 public import TauCeti.GroupTheory.Amenable.Linfty
-public import TauCeti.MeasureTheory.Integral.PeakFunction
+import TauCeti.MeasureTheory.Integral.PeakFunction
 import TauCeti.MeasureTheory.Group.Convolution.ApproximateIdentity
+public import TauCeti.MeasureTheory.Group.Convolution.UCB
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Amenable locally compact groups and invariant means on Haar `L∞`

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Basic
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.LevelDilation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Change of coordinates for the Bessel simple-root sum

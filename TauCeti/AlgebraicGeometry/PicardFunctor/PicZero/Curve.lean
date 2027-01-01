@@ -5,10 +5,15 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Geometry
+import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Geometry
 import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
 import TauCeti.AlgebraicGeometry.GroupScheme.Separated
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.RepresentableBy
+public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.Basic
+public import Mathlib.AlgebraicGeometry.Geometrically.Irreducible
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Geometry of degree-zero Picard schemes over a field

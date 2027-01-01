@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicTopology.Cohomology.Relative
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Deformation
 import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
 import TauCeti.AlgebraicTopology.Cohomology.Triple
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Relative cohomology modulo a collar of positive depth

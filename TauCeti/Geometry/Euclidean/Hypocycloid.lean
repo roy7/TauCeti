@@ -19,6 +19,9 @@ import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.LinearAlgebra.Complex.Finrank
 import TauCeti.Topology.MetricSpace.CoboundedImage
 import TauCeti.Topology.MetricSpace.ProperSpace
+import TauCeti.Analysis.Normed.Module.FilledHull
+import TauCeti.Analysis.Normed.Module.Ball.Exterior
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Hypocycloids

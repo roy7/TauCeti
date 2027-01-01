@@ -9,6 +9,7 @@ public import TauCeti.Topology.VectorBundle.FiniteRank.Tensor
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
 public import Mathlib.CategoryTheory.Monoidal.Braided.Basic
 public import Mathlib.CategoryTheory.Monoidal.Preadditive
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The symmetric monoidal category of finite-rank bundle cores

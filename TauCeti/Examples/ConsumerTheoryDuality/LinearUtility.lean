@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ConsumerTheoryDuality.Marshallian
-public import TauCeti.ConsumerTheoryDuality.Shephard
+import TauCeti.ConsumerTheoryDuality.Shephard
 import TauCeti.Data.Matrix.DotProduct
+public import TauCeti.ConsumerTheoryDuality.Expenditure
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Worked example: linear utility

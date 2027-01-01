@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Spectral
-public import TauCeti.Topology.Spectral.SpectralMap
+import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Spectral
+import TauCeti.Topology.Spectral.SpectralMap
+public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Basic
+public import Mathlib.Topology.Spectral.Hom
 
 /-!
 # Functoriality of the Balmer spectrum

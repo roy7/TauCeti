@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Basic
-public import TauCeti.Probability.Process.LocalProperty
+import TauCeti.Probability.Martingale.Basic
+import TauCeti.Probability.Process.LocalProperty
 import TauCeti.Probability.Process.StopIndicator
 import TauCeti.Probability.Process.Stopping
+public import Mathlib.Probability.Process.LocalProperty
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Initial-measurable multipliers of local martingales

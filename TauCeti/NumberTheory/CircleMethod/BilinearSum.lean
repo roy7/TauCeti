@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.CircleMethod.TypeISum
+import TauCeti.NumberTheory.CircleMethod.TypeISum
 import Mathlib.Data.Nat.Dist
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Algebra.BigOperators.Finset.WeightedCauchySchwarz
+public import TauCeti.NumberTheory.CircleMethod.AdditiveCharacter
 
 /-!
 # Type II sums for additive twists

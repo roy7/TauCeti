@@ -7,6 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.D4Six.CodeAutomorphism
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Glue.IdentifiedRows
+public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Niemeier
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Roots
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The table row `D₄⁶` is the hexacode overlattice of `(D₄)⁶`

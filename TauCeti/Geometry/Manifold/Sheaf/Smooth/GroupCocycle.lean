@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Category.Grp.EquivalenceGroupAddGroup
 public import Mathlib.Geometry.Manifold.Sheaf.Smooth
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
+import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
 public import TauCeti.Geometry.Manifold.NonabelianCechH1
 public import TauCeti.Geometry.Manifold.Sheaf.Smooth.Pullback
 public import TauCeti.Topology.Sheaves.Cech.Cocycle.Basic

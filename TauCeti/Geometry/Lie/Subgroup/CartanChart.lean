@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Exponential.Product.Chart
-public import TauCeti.Geometry.Lie.Subgroup.LocalSeparation
+import TauCeti.Geometry.Lie.Subgroup.LocalSeparation
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
 
 /-!
 # The local Cartan chart of a closed subgroup

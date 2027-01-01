@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Polynomial.Basic
 public import TauCeti.AlgebraicGeometry.Stack.Substack.Support
 import TauCeti.AlgebraicGeometry.Stack.Substack.Subscheme
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Examples of substacks

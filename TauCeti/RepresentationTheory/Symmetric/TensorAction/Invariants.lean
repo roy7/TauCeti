@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Multilinear.Polarization
+import TauCeti.LinearAlgebra.Multilinear.Polarization
 public import TauCeti.LinearAlgebra.SymmetricPower.Basic
-public import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Invariants
 public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
+public import Mathlib.RepresentationTheory.Invariants
 
 /-!
 # The symmetric tensors are spanned by the pure powers

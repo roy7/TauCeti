@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.ImportanceSampling.OptimalProposal
+import TauCeti.Probability.ImportanceSampling.OptimalProposal
 import TauCeti.MeasureTheory.Measure.Decomposition.RNDeriv
 import TauCeti.MeasureTheory.Measure.Decomposition.SingularPart
+public import TauCeti.Probability.ImportanceSampling.Basic
 
 /-!
 # Self-normalized importance sampling: the asymptotic variance

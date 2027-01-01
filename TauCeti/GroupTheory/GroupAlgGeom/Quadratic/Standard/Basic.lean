@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Basic
 public import Mathlib.Data.Set.Card
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Data.Set.Finite.Range
+public import TauCeti.GroupTheory.GroupAlgGeom.AlgebraicSet
 
 /-!
 # Standard quadratic equations

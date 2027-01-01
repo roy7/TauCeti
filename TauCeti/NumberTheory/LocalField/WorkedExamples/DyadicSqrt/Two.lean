@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Different.Hilbert
+import TauCeti.NumberTheory.LocalField.Different.Hilbert
 public import TauCeti.NumberTheory.LocalField.Discriminant.Basic
-public import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
+import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
 public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
 public import TauCeti.NumberTheory.LocalField.Squares
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.FieldTheory.Galois.SquareRoot.Basic
 import TauCeti.FieldTheory.Kummer.Extension
+import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.Eisenstein.PowerBasis
+import TauCeti.RingTheory.Polynomial.Eisenstein.DiscreteValuationRing
+public import TauCeti.NumberTheory.LocalField.RamificationGroup
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
 
 /-!
 # Ramification of `ℚ₂(√2)`

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.Kronecker
 public import TauCeti.Algebra.Homology.Monoidal.Cap.Basic
 public import TauCeti.Algebra.Homology.Monoidal.Cup
+import TauCeti.Algebra.Homology.Bifunctor.Basic
 
 /-!
 # The Kronecker pairing of cap and cup products

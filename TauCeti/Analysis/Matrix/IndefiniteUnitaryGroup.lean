@@ -8,14 +8,14 @@ module
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Topology.Algebra.Constructions
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.Analysis.Matrix.DotProduct
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Analysis.Matrix.DotProduct
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Form
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.OrthogonalSum
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
-public import TauCeti.Topology.Algebra.UnitaryGroup
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Instances.Matrix
 import Mathlib.Topology.Algebra.Group.Matrix
 import Mathlib.Topology.Algebra.Group.Units
 import TauCeti.Analysis.Matrix.L2OpNorm
@@ -27,6 +27,10 @@ import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Diagonal
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Algebra.Lie.Orthogonal.Basic
+import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The indefinite unitary group `U(p, q)` over `ℝ` and `ℂ`

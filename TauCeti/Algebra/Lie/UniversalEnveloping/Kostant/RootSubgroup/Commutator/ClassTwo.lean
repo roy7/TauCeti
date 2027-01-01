@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.ClassTwo
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Commutator.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.ClassTwo
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Commutator.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Elementary.Basic
-public import TauCeti.RingTheory.DividedPowers.ClassTwo
+import TauCeti.RingTheory.DividedPowers.ClassTwo
+import TauCeti.RingTheory.Nilpotent.ChevalleyCommutator
 
 /-!
 # The root subgroup of a central bracket

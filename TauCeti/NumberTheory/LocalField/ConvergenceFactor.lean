@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.WithDensity
-public import TauCeti.NumberTheory.LocalField.Haar.Character
-public import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.Haar.Character
+import TauCeti.NumberTheory.LocalField.Padic
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar
 import TauCeti.NumberTheory.LocalField.Topology
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+public import TauCeti.NumberTheory.LocalField.NormalizedValuation
+public import TauCeti.RingTheory.Valuation.ValuativeRel.ValueGroup
 
 /-!
 # Form measures on the multiplicative group need convergence factors

@@ -10,6 +10,7 @@ public import Mathlib.LinearAlgebra.TensorProduct.Opposite
 
 import Mathlib.Tactic.NoncommRing
 import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Diagram reflections of the quiver Hecke algebra

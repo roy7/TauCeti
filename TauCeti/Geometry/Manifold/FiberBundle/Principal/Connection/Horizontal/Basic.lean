@@ -11,6 +11,9 @@ import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.Kernel
 import TauCeti.Geometry.Manifold.FiberBundle.Submersion
 import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
+public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
+import TauCeti.Geometry.Manifold.Submersion.Basic
 
 /-!
 # Connection forms and equivariant horizontal complements

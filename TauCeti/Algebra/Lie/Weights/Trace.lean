@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Submodule.Finrank
+import TauCeti.Algebra.Lie.Submodule.Finrank
 public import TauCeti.Algebra.Lie.Weights.String
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The trace of a pair of opposite root vectors on a weight space

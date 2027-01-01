@@ -10,6 +10,8 @@ public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Basic
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.Logic.Equiv.Fin.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Mixed wedge powers of two-forms on diagonal pairs

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.QuarticReciprocity.IntCast
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.QuarticReciprocity.IntCast
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.RationalResidue
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.SupplementaryLaws
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.IntCast
 import TauCeti.RingTheory.Ideal.Quotient.Coprime
+public import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Primary
+public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Ideal
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Basic
+public import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
+import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.Algebra.GroupWithZero.Basic
 
 /-!
 # The law of biquadratic (quartic) reciprocity

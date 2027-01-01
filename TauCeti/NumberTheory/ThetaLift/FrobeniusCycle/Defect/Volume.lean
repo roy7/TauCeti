@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Lebesgue.DegreeSlab
+import TauCeti.MeasureTheory.Measure.Lebesgue.DegreeSlab
 public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Forms
+public import TauCeti.MeasureTheory.Measure.Lebesgue.PieriCone
 
 /-!
 # The volume budget for bounded-defect forms

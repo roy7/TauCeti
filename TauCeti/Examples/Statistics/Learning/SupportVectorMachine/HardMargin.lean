@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Statistics.Learning.SupportVectorMachine.HardMargin
+import TauCeti.Statistics.Learning.SupportVectorMachine.HardMargin
+public import TauCeti.Analysis.InnerProductSpace.HardMargin
+public import TauCeti.Analysis.InnerProductSpace.AffineMargin
 
 /-!
 # Examples: hard-margin solutions, margins and multiplier vectors on small samples

@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.MarkovChain.Harmonic
 public import TauCeti.Probability.MarkovChain.RandomWalk
 import TauCeti.Probability.RandomWalk.Group.Irreducible
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Random walks on finite groups and the Liouville property

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical.Circle
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical.Sum
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical.Circle
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical.Sum
 public import TauCeti.Examples.AlgebraicTopology.Singular.Cubical.Interval
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Relative
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The fundamental chain of `[0, 1] ⊔ S¹`

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.L1Space.Integrable
-public import TauCeti.Analysis.Normed.Order.Lattice.Basic
+import TauCeti.Analysis.Normed.Order.Lattice.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.Topology.ContinuousMap.Lattice
 import TauCeti.Algebra.Order.Group.Lattice
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
+public import Mathlib.Topology.ContinuousMap.Compact
+public import Mathlib.Topology.ContinuousMap.Ordered
 
 /-!
 # Integral bounds for positive operators on continuous functions

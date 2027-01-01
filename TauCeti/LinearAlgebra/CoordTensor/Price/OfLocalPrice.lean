@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CoordTensor.Price.SpectralPoint
+import TauCeti.LinearAlgebra.CoordTensor.Price.SpectralPoint
 public import TauCeti.LinearAlgebra.CoordTensor.Price.System
-public import TauCeti.LinearAlgebra.CoordTensor.WidthFunction
+import TauCeti.LinearAlgebra.CoordTensor.WidthFunction
+public import TauCeti.LinearAlgebra.CoordTensor.LocalPrice
+public import TauCeti.Algebra.Order.AsymptoticSpectrum.Spectrum
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Local prices for the trivial absolute value as price systems

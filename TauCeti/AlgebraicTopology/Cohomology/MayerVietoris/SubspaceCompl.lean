@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Compl
+import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Compl
 public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.SubspaceCompl
+import TauCeti.LinearAlgebra.Submodule.LineExtension
+public import TauCeti.AlgebraicTopology.Cohomology.Relative
+import TauCeti.Data.Set.Function
 
 /-!
 # Relative cohomology modulo the preimage of the complement of a subspace

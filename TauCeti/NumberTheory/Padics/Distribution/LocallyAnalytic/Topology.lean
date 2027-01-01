@@ -10,6 +10,8 @@ public import TauCeti.Topology.Algebra.Nonarchimedean.FinalTopology
 
 import TauCeti.Analysis.Normed.Ring.UnitBall
 import TauCeti.Topology.MetricSpace.Ultra.ContinuousMaps
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The inductive limit topology on locally analytic functions

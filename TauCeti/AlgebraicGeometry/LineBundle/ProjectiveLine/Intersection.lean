@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Basic
 import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Comparison
 import TauCeti.AlgebraicGeometry.Noetherian
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Intersection numbers on the projective line

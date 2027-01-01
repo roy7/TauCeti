@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.DirectImage
-public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.DirectImage
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.Algebra.Homology.DerivedCategory.Grothendieck
 import TauCeti.AlgebraicGeometry.Modules.Derived.Affine.Pushforward
@@ -19,6 +19,11 @@ import TauCeti.AlgebraicGeometry.Scheme.Opens
 import TauCeti.CategoryTheory.Limits.Preserves.NatTrans
 import TauCeti.CategoryTheory.Limits.Preserves.Shapes.Products
 import TauCeti.CategoryTheory.Triangulated.CoproductTriangle
+public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Basic
+import TauCeti.AlgebraicGeometry.Modules.Derived.BaseChange
+public import TauCeti.AlgebraicGeometry.Modules.Derived.TotalDirectImage
+import TauCeti.Algebra.Homology.DerivedCategory.Coproduct
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Colimits
 
 /-!
 # Total direct images commute with direct sums of quasi-coherent complexes

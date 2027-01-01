@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.Global.RayClass.Rat
 
 import Mathlib.Data.Nat.Totient
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
 
 /-!
 # The conductor of the trivial subgroup of a ray class group of `ℚ`

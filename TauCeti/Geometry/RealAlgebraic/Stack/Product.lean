@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.RealAlgebraic.Stack.Delineation
 import TauCeti.Topology.Algebra.Polynomial.Root.Multiplicity
 import TauCeti.RingTheory.Polynomial.Roots
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Recovering a family delineation from its product

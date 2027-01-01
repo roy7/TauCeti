@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Vertex.StateFieldProduct
+import TauCeti.Algebra.Vertex.StateFieldProduct
 public import TauCeti.Algebra.Vertex.Hom
 public import TauCeti.Algebra.Vertex.Restrict
 public import Mathlib.Order.CompleteLattice.Defs
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Vertex subalgebras

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Dolbeault
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Dolbeault
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Dolbeault.FormalAdjoint
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Hodge.Defs
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.SmoothHodge.Basic
@@ -13,6 +13,7 @@ import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Smooth
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 import TauCeti.LinearAlgebra.LinearMap.HodgeDecomposition
 import TauCeti.MeasureTheory.Function.LpSection.Dense
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
 
 /-!
 # Hodge theory of the Dolbeault complex

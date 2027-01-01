@@ -8,9 +8,12 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 public import Mathlib.RingTheory.MvPolynomial.Basic
 public import Mathlib.RingTheory.Polynomial.Basic
-public import TauCeti.Algebra.Homology.Linear
+import TauCeti.Algebra.Homology.Linear
 public import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Basic
-public import TauCeti.KnotTheory.Grid.XHomotopy.Complex
+import TauCeti.KnotTheory.Grid.XHomotopy.Complex
+public import TauCeti.KnotTheory.Grid.XHomotopy.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The variables act trivially on simply blocked grid homology

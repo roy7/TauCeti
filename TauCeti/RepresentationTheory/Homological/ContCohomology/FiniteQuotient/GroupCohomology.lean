@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Explicit
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.GroupCohomologyIso.Map
+import TauCeti.RepresentationTheory.Homological.ContCohomology.GroupCohomologyIso.Map
 public import TauCeti.RepresentationTheory.Rep.OfDistribMulAction
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.GroupCohomologyIso.Basic
 
 /-!
 # The explicit finite-quotient transitions in discrete group cohomology

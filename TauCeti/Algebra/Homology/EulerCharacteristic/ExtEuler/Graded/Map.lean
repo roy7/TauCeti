@@ -6,6 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Sesquilinear
+public import TauCeti.CategoryTheory.Equivalence.Pow
+public import TauCeti.Algebra.Homology.Ext.Equivalence
+public import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Naturality of the q-Euler form under graded exact functors

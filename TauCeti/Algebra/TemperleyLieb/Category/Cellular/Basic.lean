@@ -8,7 +8,9 @@ module
 public import TauCeti.Algebra.Cellular.CellModule
 public import TauCeti.Algebra.TemperleyLieb.Category.Algebra.Basic
 public import TauCeti.Algebra.TemperleyLieb.Category.Dagger
-public import TauCeti.Algebra.TemperleyLieb.Category.Factorization
+import TauCeti.Algebra.TemperleyLieb.Category.Factorization
+import TauCeti.Combinatorics.PlanarMatching.Factorization
+import TauCeti.Combinatorics.PlanarMatching.Cut
 
 /-!
 # The cellular basis of the Temperley–Lieb diagram algebras

@@ -8,6 +8,11 @@ module
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootCollection.G2
 public import TauCeti.LinearAlgebra.RootSystem.Finite.G2.RootString
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
+public import TauCeti.Algebra.Lie.Chevalley.Basic
+public import Mathlib.Algebra.Lie.UniversalEnveloping
+public import TauCeti.RingTheory.DividedPowers.Associative
+public import Mathlib.Algebra.Lie.BaseChange
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # G₂ collection calculations

@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Measure.Comap
 import TauCeti.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.Probability.Distributions.Gaussian.Limit
 import TauCeti.Probability.RandomField.GaussianField.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Continuous Gaussian processes as Gaussian vectors in the space of continuous maps

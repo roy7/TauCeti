@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.HomConjugation
-public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Splitting
+import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Splitting
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Tautological
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Coordinate
 public import TauCeti.Analysis.Complex.UpperHalfPlane.UpperLowerHalfPlane
 public import TauCeti.LinearAlgebra.Complex.BasisIOne
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Comul
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Center.FinTwo
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The standard homomorphism from the Deligne torus to `GL₂`

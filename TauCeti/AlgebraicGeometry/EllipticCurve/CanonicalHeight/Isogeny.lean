@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.CanonicalHeight.Limit
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.XRatFunc
+import TauCeti.AlgebraicGeometry.EllipticCurve.CanonicalHeight.Limit
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.XRatFunc
 import Mathlib.Algebra.Polynomial.Homogenize
+public import TauCeti.AlgebraicGeometry.EllipticCurve.CanonicalHeight.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.NaiveHeight
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.PointMap
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The canonical height along an isogeny

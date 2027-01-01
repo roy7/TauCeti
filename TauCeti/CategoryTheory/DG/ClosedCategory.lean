@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.DG.HomotopyCategory
 public import Mathlib.CategoryTheory.Enriched.Ordinary.Basic
 public import Mathlib.CategoryTheory.Whiskering
+import TauCeti.Algebra.Homology.Monoidal.Summand
 
 /-!
 # Closed morphisms and the underlying category of a DG category

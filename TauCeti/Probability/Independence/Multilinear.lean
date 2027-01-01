@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Independence.Basic
-public import TauCeti.MeasureTheory.Integral.Bochner.Multilinear
+import TauCeti.MeasureTheory.Integral.Bochner.Multilinear
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Expectations of multilinear maps of independent random vectors

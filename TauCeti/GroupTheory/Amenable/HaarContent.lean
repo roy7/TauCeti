@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Amenable.LocallyCompact
+import TauCeti.GroupTheory.Amenable.LocallyCompact
+import TauCeti.MeasureTheory.Function.Lp.AddContent
+public import Mathlib.MeasureTheory.Measure.AddContent
+public import TauCeti.GroupTheory.Amenable.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Group.Measure
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Amenability by finitely additive probabilities on Borel sets

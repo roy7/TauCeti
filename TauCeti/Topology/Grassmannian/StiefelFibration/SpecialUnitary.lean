@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Grassmannian.StiefelFibration.Unitary
+import TauCeti.Topology.Grassmannian.StiefelFibration.Unitary
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+public import TauCeti.Topology.Grassmannian.FrameQuotient
+import TauCeti.Topology.Algebra.Group.Quotient.LocalSection
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+import TauCeti.Topology.Algebra.UnitaryGroup
 
 /-!
 # The special unitary Stiefel fibration `SU(m) → SU(r + m) → V_r(𝕜^(r + m))`

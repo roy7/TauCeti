@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Monoidal.Cap.ChainMap
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
+import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Pullback
 import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
 import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Field
 import TauCeti.CategoryTheory.Preadditive.Injective.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.AbsoluteRelative
+import TauCeti.Algebra.Homology.Bifunctor.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The relative cap product followed by push-forward

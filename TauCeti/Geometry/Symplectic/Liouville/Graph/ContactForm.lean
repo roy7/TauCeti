@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Transition
+import TauCeti.Geometry.Contact.Transition
 public import TauCeti.Geometry.Symplectic.Liouville.Graph.Basic
 import TauCeti.Geometry.Contact.ClosedOrbit.Rescale
 import TauCeti.Geometry.Contact.Pullback
+import TauCeti.Geometry.Symplectic.Liouville.Flow.Out
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Every contact form defining the boundary contact structure, through a Liouville graph

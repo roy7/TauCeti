@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Acyclic.Space
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
+import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
 public import TauCeti.Topology.Homotopy.HomotopyPullback.Cartesian
-public import TauCeti.Topology.Homotopy.MappingPath.PathFibration
+import TauCeti.Topology.Homotopy.MappingPath.PathFibration
+import TauCeti.Topology.Homotopy.MappingPath.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Acyclic maps

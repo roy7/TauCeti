@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.IntegralLattice.Binary.NormForm
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
 public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Minimum
 import TauCeti.LinearAlgebra.IntegralLattice.StandardCoordinates
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The binary lattice of determinant 23

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Basic
-public import TauCeti.Analysis.Fourier.Uniqueness
+import TauCeti.Analysis.Fourier.Uniqueness
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Diagonal
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator
+import TauCeti.Analysis.Fourier.AddCircle
 
 /-!
 # The square and range of the periodic Hilbert transform

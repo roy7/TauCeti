@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.LocalProperties.ProjectiveDimension
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.RingTheory.Flat.ProjectiveDimension
+import TauCeti.RingTheory.Flat.ProjectiveDimension
 public import TauCeti.RingTheory.GlobalDimension
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.RingTheory.Ideal.Height
@@ -21,6 +21,7 @@ import TauCeti.RingTheory.Regular.ProjectiveDimension
 import TauCeti.RingTheory.RegularLocalRing.Basic
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
 import TauCeti.RingTheory.RegularLocalRing.OfQuotient
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Square
 
 /-!
 # Global dimension of regular rings

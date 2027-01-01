@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.EmpiricalMeasure
-public import TauCeti.Probability.DeFinetti.Theorem
+import TauCeti.Probability.DeFinetti.Theorem
 -- Non-public: conditional weak convergence is used only to prove the endpoint below; this module
 -- does not re-export the `ConditionallyIIDWith.*` convergence API.
 import TauCeti.Probability.Exchangeability.ConditionallyIID.WeakConvergence
+import TauCeti.Probability.Exchangeability.ConditionallyIID.StrongLaw
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+public import TauCeti.Probability.Exchangeability.Basic
 
 /-!
 # De Finetti's theorem in empirical form

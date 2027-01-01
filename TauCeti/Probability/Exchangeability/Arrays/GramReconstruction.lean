@@ -19,6 +19,10 @@ import TauCeti.Probability.Exchangeability.ConditionallyIID.Map
 import TauCeti.Probability.Exchangeability.ConditionallyIID.Support
 import TauCeti.Probability.Exchangeability.ConditionallyIID.WeakConvergence
 import TauCeti.Probability.IdentDistrib.Basic
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Borel
+public import Mathlib.Probability.ProductMeasure
+import TauCeti.Analysis.Normed.Lp.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Recovering a random measure from the Gram array of its samples

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Algebra.Group.CompactOpenSubgroup
 import Mathlib.Topology.Algebra.Group.Pointwise
+import TauCeti.Topology.Algebra.MulAction.Discrete
 
 /-!
 # Extending compact open subgroups

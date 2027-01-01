@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.Trace.Reflection.Seeley
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.ContDiff.Cutoff
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Convergence of localized Seeley extensions

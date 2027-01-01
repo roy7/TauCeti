@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.ModTwo
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.ModTwo
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.SpinorNorm
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.HyperbolicPlaneModTwo
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.HyperbolicPlaneModTwo
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
 import Mathlib.Algebra.Field.ZMod
 import TauCeti.Algebra.Module.Torsion.Int
 import TauCeti.LinearAlgebra.QuadraticForm.CartanDieudonne.CharTwo
+public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.OrthogonalGroup
+public import TauCeti.LinearAlgebra.IntegralLattice.Quadratic
+public import TauCeti.LinearAlgebra.QuadraticForm.ModTwo
+public import TauCeti.LinearAlgebra.IntegralLattice.AntipodalPairs.ModTwo
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Surjectivity of `O(M(2)) → O(q_{M(2)})` for `M = U ⊕ E₈(-1)`, and for `U ⊕ M(2)`

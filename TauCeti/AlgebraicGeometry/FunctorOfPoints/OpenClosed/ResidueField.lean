@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Subfunctor
-public import TauCeti.RingTheory.LocalRing.ResidueField.Ideal
-public import TauCeti.Algebra.Category.CommAlgCat.Quotient
+import TauCeti.RingTheory.LocalRing.ResidueField.Ideal
+import TauCeti.Algebra.Category.CommAlgCat.Quotient
+public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 
 /-!
 # Open subfunctors are detected on residue fields

@@ -11,6 +11,7 @@ import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Independence.CondExp
 import TauCeti.Probability.Process.Filtration.Natural
 import TauCeti.Probability.RandomSums.Realization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Blocks of unit-law sums on conditioning sets

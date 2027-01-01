@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Dynamics.Flow.Stable
 public import TauCeti.Topology.Path.Extend.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Connecting orbits of a real flow

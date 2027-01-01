@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
 public import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.Algebra.Module.ZLattice.DenseSubgroup
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+public import TauCeti.Geometry.Lie.Interior
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Kronecker's theorem: topological generators of commutative Lie groups

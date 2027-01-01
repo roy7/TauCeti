@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Augment
+import TauCeti.AlgebraicTopology.Singular.Cubical.Augment
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.CellChainSystem
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Prism
+import TauCeti.AlgebraicTopology.Singular.Cubical.Prism
 public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Slide.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Cell chain systems from slides along unbroken trajectories

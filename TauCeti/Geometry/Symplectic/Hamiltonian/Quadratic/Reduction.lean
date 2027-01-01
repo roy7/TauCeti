@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.Quadratic
 public import TauCeti.Geometry.Symplectic.LinearReduction
 
 import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Quadratic Hamiltonians on a reduced space

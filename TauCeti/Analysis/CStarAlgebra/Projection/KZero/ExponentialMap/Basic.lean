@@ -15,6 +15,13 @@ import TauCeti.Analysis.Normed.Algebra.Exponential.IdentityComponent
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
 import TauCeti.LinearAlgebra.Matrix.Defs
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.StableComponent.Inducing
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent
+import TauCeti.RingTheory.GrothendieckRing
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
+import Mathlib.CategoryTheory.Category.Basic
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The exponential map of an extension

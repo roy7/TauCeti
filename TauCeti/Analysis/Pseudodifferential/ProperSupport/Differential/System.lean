@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Differential.Basic
-public import TauCeti.Analysis.Pseudodifferential.ProperSupport.EllipticRegularity
-public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Microlocality
+import TauCeti.Analysis.Pseudodifferential.ProperSupport.Differential.Basic
+import TauCeti.Analysis.Pseudodifferential.ProperSupport.EllipticRegularity
+import TauCeti.Analysis.Pseudodifferential.ProperSupport.Microlocality
 import TauCeti.Analysis.Distribution.LineDeriv
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
+public import TauCeti.Analysis.Pseudodifferential.CharacteristicSet
+public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Distribution
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Differential systems on distributions and elliptic regularity

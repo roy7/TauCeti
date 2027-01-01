@@ -8,8 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.SpecialUnitary.Basic
 public import TauCeti.Geometry.Manifold.Morse.Bott.IndexFiltration
 public import TauCeti.AlgebraicTopology.Singular.SpecialUnitary
-public import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
 import TauCeti.Algebra.Category.ModuleCat.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The finite Bott model of `SU(2) → SU(3) → S⁵`

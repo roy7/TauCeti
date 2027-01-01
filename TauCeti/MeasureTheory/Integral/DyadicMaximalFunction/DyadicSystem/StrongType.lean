@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.Integral.DyadicMaximalFunction.DyadicSystem
 import TauCeti.MeasureTheory.Integral.DyadicMaximalFunction.DyadicSystem.StoppingCubes
 import TauCeti.MeasureTheory.Integral.Lebesgue.Superlevel
+import TauCeti.MeasureTheory.Integral.Average
 
 /-!
 # Weak and strong type bounds for the dyadic maximal function of a dyadic system

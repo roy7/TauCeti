@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.Cone.ErrorBound
-public import TauCeti.Geometry.Toric.Analytic.Fan.Compact
-public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Orbit
+import TauCeti.Geometry.Convex.Cone.ErrorBound
+import TauCeti.Geometry.Toric.Analytic.Fan.Compact
+import TauCeti.Geometry.Toric.Analytic.Fan.Map.Orbit
 public import Mathlib.Topology.Maps.Proper.CompactlyGenerated
+import TauCeti.Geometry.Toric.Analytic.Fan.Map.Torus
+public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Basic
+import TauCeti.Geometry.Toric.Analytic.Fan.Topology
 
 /-!
 # The cone-by-cone properness criterion for analytic toric maps

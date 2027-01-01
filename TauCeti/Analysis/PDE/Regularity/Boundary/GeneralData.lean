@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.OpenSet.Zero
-public import TauCeti.Analysis.PDE.Regularity.Boundary.BoundaryValues
-public import TauCeti.Analysis.PDE.Regularity.Boundary.DirichletHolder
+import TauCeti.Analysis.Holder.OpenSet.Zero
+import TauCeti.Analysis.PDE.Regularity.Boundary.BoundaryValues
+import TauCeti.Analysis.PDE.Regularity.Boundary.DirichletHolder
 import TauCeti.Analysis.Holder.LipschitzDomain
 import TauCeti.Analysis.PDE.Regularity.Inhomogeneous
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Holder.OpenSet.Basic
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import TauCeti.Analysis.Sobolev.FiniteMeasure
+import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The global Hölder estimate for the Dirichlet problem with general data

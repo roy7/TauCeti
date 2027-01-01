@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Subalgebra.MulOpposite
-public import TauCeti.Algebra.Cluster.BasedChart.Expansion
+import TauCeti.Algebra.Algebra.Subalgebra.MulOpposite
+import TauCeti.Algebra.Cluster.BasedChart.Expansion
 public import TauCeti.Algebra.Cluster.BasedChart.Subalgebra
 public import TauCeti.Algebra.QuantumTorus.Bar
 

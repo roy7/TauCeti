@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FiniteAbelian.TorsionFree
-public import TauCeti.GroupTheory.FreeGroup.TwoGenerator
+import TauCeti.GroupTheory.FiniteAbelian.TorsionFree
+import TauCeti.GroupTheory.FreeGroup.TwoGenerator
 public import TauCeti.GroupTheory.LimitGroup.ResiduallyFree
 import TauCeti.GroupTheory.CoprodI
 import TauCeti.GroupTheory.CoprodI.Word
-import TauCeti.GroupTheory.Subgroup.Centralizer
+public import TauCeti.GroupTheory.Subgroup.Centralizer
 
 /-!
 # Two-generated subgroups of residually free groups

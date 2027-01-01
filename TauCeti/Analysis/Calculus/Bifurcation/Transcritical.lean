@@ -27,6 +27,8 @@ import TauCeti.Analysis.Normed.Module.QuadraticMap
 import TauCeti.Dynamics.FixedPoints.Persistence
 import TauCeti.Logic.Equiv.Set
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Transcritical bifurcations of the zeros of a one-parameter family of maps

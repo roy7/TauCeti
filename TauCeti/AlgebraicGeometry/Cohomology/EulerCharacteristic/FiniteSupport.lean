@@ -8,9 +8,9 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.Topology.JacobsonSpace
 public import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic
-public import TauCeti.AlgebraicGeometry.Modules.FiniteType
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FiniteScheme
-public import TauCeti.AlgebraicGeometry.ResidueDegree
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FiniteScheme
+import TauCeti.AlgebraicGeometry.ResidueDegree
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.AlgebraicGeometry.Cohomology.ClosedImmersion.Linear
 import TauCeti.AlgebraicGeometry.Cohomology.Flasque
@@ -19,6 +19,8 @@ import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.Modules.SchemeTheoreticSupport
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Iso
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Pushforward
+public import TauCeti.AlgebraicGeometry.Modules.Stalk
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The Euler characteristic of a sheaf with finite support

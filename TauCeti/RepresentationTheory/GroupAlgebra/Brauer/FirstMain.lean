@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Induction
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Induction.Split
-public import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Trace
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Induction.Split
+import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Trace
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter.Split
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Defect.Sylow
+import TauCeti.RingTheory.Idempotents.Primitive.AlgHom
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Brauer's first main theorem

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Interval
+import TauCeti.Analysis.Fourier.Interval
 public import TauCeti.Analysis.SpecialFunctions.SineIntegral
 import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.Basic.Real.Sign
 import TauCeti.MeasureTheory.Integral.OddSymmetric
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Measure.Haar.Unique
+public import Mathlib.Analysis.Fourier.FourierTransform
 
 /-!
 # Fourier transforms of truncated Hilbert kernels

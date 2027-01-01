@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.PeriodRing.Laurent
+import TauCeti.RepresentationTheory.PeriodRing.Laurent
 public import TauCeti.NumberTheory.Padics.Complex.TateTwist
 import TauCeti.NumberTheory.Padics.Complex.FixedPoints
+public import TauCeti.RepresentationTheory.PeriodRing.Regular
+public import TauCeti.Algebra.Polynomial.Laurent.Character
+public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
+public import TauCeti.Topology.Algebra.UniformMulAction
+public import TauCeti.Topology.MetricSpace.IsometricSMul
 
 /-!
 # The Laurent presentation of the Hodge–Tate period ring

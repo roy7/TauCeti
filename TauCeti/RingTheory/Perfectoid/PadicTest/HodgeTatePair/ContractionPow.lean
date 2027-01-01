@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Homology.Ext.FunctorCocycle
 public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.Basic
 
 import TauCeti.Algebra.Homology.Ext.YonedaPower
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Contraction powers on Hodge–Tate pairs: linearity and weight

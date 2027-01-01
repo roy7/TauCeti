@@ -5,17 +5,21 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Soliton.Scalar.Curvature
-public import TauCeti.Geometry.RicciFlow.Soliton.Regularity
+import TauCeti.Geometry.RicciFlow.Soliton.Scalar.Curvature
+import TauCeti.Geometry.RicciFlow.Soliton.Regularity
 import TauCeti.Geometry.RicciFlow.Soliton.DistanceComparison
 import TauCeti.Analysis.Calculus.DerivativeTest
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
-import TauCeti.Geometry.Manifold.IsManifold.Basic
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.Geodesic
 import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple
 import TauCeti.Topology.MetricSpace.RadialCutoff
+public import TauCeti.Geometry.RicciFlow.Soliton.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Scalar nonnegativity of complete gradient shrinking solitons

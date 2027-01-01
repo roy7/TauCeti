@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
-public import TauCeti.Analysis.Matrix.Eigenvalues.Gram
+import TauCeti.Analysis.Matrix.Eigenvalues.Gram
 public import TauCeti.Analysis.Matrix.SampleSecondMoment
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Analysis.Matrix.SampleCovariance.Rank
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
+public import Mathlib.Analysis.Matrix.Spectrum
 
 /-!
 # Eigenvalues of sample covariance matrices

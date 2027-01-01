@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Variation
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `J`-variations of the Floer operator detect cokernel elements at injective points

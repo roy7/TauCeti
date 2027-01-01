@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.UpperTriangular
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.TorusCentralizer
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
+import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.UpperTriangular
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.TorusCentralizer
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
+import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Diagonal
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PreservesTensors
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The torus factor of an upper-triangular short-root G₂ point

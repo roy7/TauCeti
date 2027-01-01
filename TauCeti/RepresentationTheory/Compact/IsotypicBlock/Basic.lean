@@ -8,6 +8,10 @@ module
 public import TauCeti.RepresentationTheory.Compact.PeterWeyl
 public import TauCeti.RepresentationTheory.Compact.BiregularRepresentation
 import TauCeti.RepresentationTheory.Compact.Character.Isotypic.Basic
+import TauCeti.RepresentationTheory.Compact.Orthonormal
+import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
+import TauCeti.RepresentationTheory.Continuous.Intertwining
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
 
 /-!
 # The isotypic blocks of `L²(G)`

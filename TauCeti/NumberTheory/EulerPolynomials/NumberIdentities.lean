@@ -5,12 +5,14 @@ Authors: Bastiaan J Braams
 -/
 module
 
-public import TauCeti.NumberTheory.EulerPolynomials.Bernoulli
-public import TauCeti.NumberTheory.EulerPolynomials.EulerNumbers
+import TauCeti.NumberTheory.EulerPolynomials.Bernoulli
+import TauCeti.NumberTheory.EulerPolynomials.EulerNumbers
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.NumberTheory.Bernoulli.Polynomials
 import TauCeti.NumberTheory.ZetaValues
+public import TauCeti.Combinatorics.Enumerative.Zigzag
+public import Mathlib.NumberTheory.BernoulliPolynomials
 
 /-!
 # Euler numbers and Bernoulli numbers

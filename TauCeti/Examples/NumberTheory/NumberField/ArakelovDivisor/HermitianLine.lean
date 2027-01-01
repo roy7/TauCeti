@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.ArakelovDivisor.Isometry
-public import TauCeti.NumberTheory.NumberField.Quadratic.Model
+import TauCeti.NumberTheory.NumberField.ArakelovDivisor.Isometry
+import TauCeti.NumberTheory.NumberField.Quadratic.Model
+public import TauCeti.NumberTheory.NumberField.ArakelovDivisor.HermitianLine
+import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
+public import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Checks for the hermitian lines of Arakelov divisors

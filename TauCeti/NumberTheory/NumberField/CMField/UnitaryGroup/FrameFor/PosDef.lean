@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Matrix.PosDef
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FrameFor
-public import TauCeti.NumberTheory.NumberField.CMType.Basic
+import TauCeti.NumberTheory.NumberField.CMType.Basic
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal
 
 import TauCeti.Analysis.Matrix.PosDef.Similitude

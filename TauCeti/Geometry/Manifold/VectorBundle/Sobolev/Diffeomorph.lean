@@ -8,6 +8,7 @@ module
 public import Mathlib.Geometry.Manifold.Diffeomorph
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Complex
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.LocalDiffeomorph
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pulling Sobolev sections back along a diffeomorphism

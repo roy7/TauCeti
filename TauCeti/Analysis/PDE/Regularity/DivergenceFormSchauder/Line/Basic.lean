@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Ellipticity.Basic
-public import TauCeti.Analysis.PDE.IntervalDomain
+import TauCeti.Analysis.PDE.Ellipticity.Basic
+import TauCeti.Analysis.PDE.IntervalDomain
 public import TauCeti.MeasureTheory.Function.PreciseRepresentative
 import TauCeti.Analysis.PDE.Ellipticity.Regularity
 import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.Interval
 import TauCeti.Analysis.Sobolev.W1p.Interval.AbsolutelyContinuous
 import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
 import TauCeti.MeasureTheory.Measure.OpenPos
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 
 /-!
 # The scaled divergence-form Schauder estimate on the Euclidean line

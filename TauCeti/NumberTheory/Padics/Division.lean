@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.RingHoms
-public import TauCeti.Topology.ContinuousMap.Clopen
+import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.Topology.ContinuousMap.Clopen
 import Mathlib.Topology.ContinuousMap.Compact
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exact division on p-adic multiples

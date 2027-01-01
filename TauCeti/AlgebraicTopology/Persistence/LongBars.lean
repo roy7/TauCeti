@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Persistence.Bottleneck
+import Mathlib.Data.EReal.Operations
 
 /-!
 # Persistence beyond the error scale

@@ -7,10 +7,11 @@ module
 
 public import Mathlib.NumberTheory.Modular
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Analysis.Analytic.IsolatedZeros
+import TauCeti.Analysis.Analytic.IsolatedZeros
 
 import Mathlib.Analysis.Complex.Convex
 import Mathlib.Analysis.Complex.ReImTopology
+public import Mathlib.Analysis.Analytic.Basic
 
 /-!
 # The open box around the truncated fundamental domain

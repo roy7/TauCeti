@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.LinearAlgebra.Charpoly.Invertible
-public import TauCeti.LinearAlgebra.Charpoly.Trace
-public import TauCeti.LinearAlgebra.Determinant.Idempotent
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.LinearAlgebra.Charpoly.Invertible
+import TauCeti.LinearAlgebra.Charpoly.Trace
+import TauCeti.LinearAlgebra.Determinant.Idempotent
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.LinearAlgebra.Eigenspace.Minpoly
 import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
 import TauCeti.LinearAlgebra.Eigenspace.Trace
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.LinearAlgebra.Charpoly.Basic
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # Recovering the rank of a projection from a raising operator

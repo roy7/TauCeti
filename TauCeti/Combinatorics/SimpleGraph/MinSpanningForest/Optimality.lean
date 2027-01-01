@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.MinSpanningForest.Basic
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.EdgeSide
 
 /-!
 # Optimality criteria for minimum spanning forests

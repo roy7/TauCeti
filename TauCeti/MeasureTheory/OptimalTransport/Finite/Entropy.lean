@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Matrix.Scaling.Basic
-public import TauCeti.InformationTheory.KullbackLeibler.Finite
+import TauCeti.InformationTheory.KullbackLeibler.Finite
 public import TauCeti.MeasureTheory.OptimalTransport.Finite.TransportMatrix
+import TauCeti.Probability.ProbabilityMassFunction.Finite
 
 /-!
 # The relative entropy of a finite real transport plan

@@ -6,7 +6,7 @@ Authors: OpenAI Codex
 module
 
 public import TauCeti.Probability.HiddenMarkovModel.PathLaw
-public import TauCeti.Probability.Kernel.CondDistrib.RadonNikodym
+import TauCeti.Probability.Kernel.CondDistrib.RadonNikodym
 
 /-!
 # Posterior probabilities under the observation law

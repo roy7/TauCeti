@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.MFDeriv.Chart.TangentHom
 public import TauCeti.Geometry.Manifold.Measure
-public import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Bordered
+import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Bordered
 public import TauCeti.Topology.OpenPartialHomeomorph.Continuity
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Analysis.Sobolev.WeakDeriv.Local
@@ -16,6 +16,10 @@ import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.Measure.Atlas
 import TauCeti.Geometry.Manifold.Measure.Differentiable
+public import TauCeti.Geometry.Manifold.Sobolev.LocalMap
+public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.Basic
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weak differential of a local Sobolev map: definitions, locality, and uniqueness

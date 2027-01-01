@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 public import TauCeti.Geometry.Manifold.Distribution
+public import Mathlib.Geometry.Manifold.GroupLieAlgebra
 
 /-!
 # The left-invariant distribution of a Lie subalgebra

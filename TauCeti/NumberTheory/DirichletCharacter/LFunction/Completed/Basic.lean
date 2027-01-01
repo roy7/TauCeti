@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.Even
-public import TauCeti.Analysis.Meromorphic.Continuation
-public import TauCeti.Analysis.Meromorphic.Conj
-public import TauCeti.Analysis.SpecialFunctions.Pow.Complex
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Conjugate
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+import TauCeti.NumberTheory.DirichletCharacter.Even
+import TauCeti.Analysis.Meromorphic.Continuation
+import TauCeti.Analysis.Meromorphic.Conj
+import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Conjugate
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 import TauCeti.Analysis.Analytic.IsolatedZeros
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.DirichletCharacter.Conductor
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+public import Mathlib.Analysis.Meromorphic.Order
 
 /-!
 # Completed Dirichlet L-functions

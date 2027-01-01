@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.FieldExtension
 public import TauCeti.Analysis.Normed.Field.CompletedAlgClosure.Galois
 public import TauCeti.CategoryTheory.Comma.Over.Aut
 import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.Cancellation
+public import TauCeti.Topology.MetricSpace.Ultra.Completion
 
 /-!
 # Automorphisms of the completed algebraic closure as an adic space

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.TaylorProduct.Graded
+import TauCeti.RingTheory.Polynomial.Cyclotomic.TaylorProduct.Graded
 
 /-!
 # The Taylor graded equivalence: reference values

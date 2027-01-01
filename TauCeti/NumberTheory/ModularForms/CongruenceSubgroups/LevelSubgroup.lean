@@ -10,7 +10,7 @@ public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 -- `ZMod.unitsMap` occurs in the statements below.
 public import Mathlib.Data.ZMod.Units
 -- `TauCeti.GL2Borel` and `TauCeti.GL2Gamma1` occur in the statements below.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
 -- `TauCeti.GL2Mirabolic` occurs in the statements below.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Mirabolic
 -- `Subgroup.projectiveIndex` occurs in the statements below.
@@ -22,6 +22,10 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Lift
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ZMod.Basic
 -- The indices of `Γ₀(N)` and `Γ₁(N)` in `SL(2, ℤ)`, and strong approximation for `SL₂`.
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Index
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Level subgroups of `GL₂(ℤ / N)`

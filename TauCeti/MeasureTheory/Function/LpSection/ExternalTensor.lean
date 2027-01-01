@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.L2.TensorProduct.VectorValued
-public import TauCeti.Analysis.Normed.Operator.Completion
+import TauCeti.Analysis.InnerProductSpace.L2.TensorProduct.VectorValued
+import TauCeti.Analysis.Normed.Operator.Completion
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Hermitian
 public import TauCeti.MeasureTheory.Function.LpSection.Basic
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
+import TauCeti.MeasureTheory.Function.Lp.Product
+public import TauCeti.Analysis.InnerProductSpace.TensorProduct.HilbertBasis
+import TauCeti.Topology.FiberBundle.Countable
 
 /-!
 # `L²` sections of an external tensor product

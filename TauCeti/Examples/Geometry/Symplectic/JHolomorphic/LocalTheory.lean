@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.LocalFactorization
+import TauCeti.Geometry.Symplectic.JHolomorphic.LocalFactorization
 import Mathlib.Analysis.Calculus.Deriv.Pow
+import Mathlib.Analysis.Calculus.ContDiff.Operations
+import Mathlib.Topology.Algebra.Module.PerfectSpace
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Examples: critical points and local factorization of holomorphic discs

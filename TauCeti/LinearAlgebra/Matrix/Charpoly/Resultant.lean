@@ -8,7 +8,9 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 import TauCeti.LinearAlgebra.Matrix.Polynomial.Basic
-public import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
+import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
+import TauCeti.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.RingTheory.Norm.Defs
 
 /-!
 # Determinants of polynomials in a matrix as resultants

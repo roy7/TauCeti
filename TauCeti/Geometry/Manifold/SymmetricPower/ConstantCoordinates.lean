@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Sym.Pi
-public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Polynomial
+import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Polynomial
 import TauCeti.Analysis.Complex.Conformal.Strip.Basic
 import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Count
 import TauCeti.Geometry.Manifold.SymmetricPower.Incidence
 import TauCeti.Geometry.Manifold.SymmetricPower.Strip
+public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Number
+import TauCeti.Geometry.Manifold.SymmetricPower.ElementarySymmetric
 
 /-!
 # Holomorphic strips in `Sym ℂ (n + k)` with domain away from their constant coordinates

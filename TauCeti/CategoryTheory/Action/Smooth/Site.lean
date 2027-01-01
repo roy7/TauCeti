@@ -9,6 +9,11 @@ public import Mathlib.CategoryTheory.Sites.JointlySurjective
 public import Mathlib.CategoryTheory.Sites.Pretopology
 public import TauCeti.CategoryTheory.Action.Smooth.Limits
 import TauCeti.CategoryTheory.Sites.JointlySurjective
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The jointly surjective site of smooth `G`-sets

@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
-public import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 public import TauCeti.RepresentationTheory.ExteriorPower
-public import TauCeti.Topology.VectorBundle.SpinStructure.Spinor
+import TauCeti.Topology.VectorBundle.SpinStructure.Spinor
 import TauCeti.Analysis.Normed.Module.FiniteDimension.ContinuousSMul
 import TauCeti.RepresentationTheory.Continuous.ExteriorPower
+public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.VectorFrame
+public import TauCeti.Topology.VectorBundle.SpinStructure.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Neg
+public import TauCeti.Topology.VectorBundle.Associated.Equiv
+public import Mathlib.Analysis.InnerProductSpace.ExteriorPower
+public import Mathlib.LinearAlgebra.Orientation
 
 /-!
 # The bundle of two-vectors of a `Spinᶜ` structure of rank four

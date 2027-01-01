@@ -7,9 +7,14 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Sigmoid
 public import Mathlib.Topology.Homotopy.Path
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Topological
+import TauCeti.Geometry.Manifold.Boundary.Collar.Topological
 import TauCeti.Analysis.SpecialFunctions.Sigmoid
 import TauCeti.Topology.Constructions.Basic
+public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.Topology.ContinuousMap.Algebra
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The product chart of a collar of the boundary

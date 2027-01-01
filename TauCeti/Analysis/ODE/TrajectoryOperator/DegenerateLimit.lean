@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.TrajectoryOperator.Degenerate
+import TauCeti.Analysis.ODE.TrajectoryOperator.Degenerate
 import TauCeti.Analysis.ODE.Linear
+public import TauCeti.Analysis.ODE.TrajectoryOperator
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Nonhyperbolic limits of trajectory operators

@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.ChernNumber
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.FirstChernClass
+import TauCeti.Geometry.Symplectic.JHolomorphic.ChernNumber
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.FirstChernClass
 import TauCeti.Analysis.Complex.RiemannSurface.Branch.EulerCharacteristic
 import TauCeti.Geometry.Symplectic.JHolomorphic.GeneralizedTangent.Naturality
+public import TauCeti.Geometry.Symplectic.JHolomorphic.MultipleCover
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.Basic
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The generalized normal bundle of a multiple cover

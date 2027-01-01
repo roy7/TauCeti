@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.PrincipalBlock
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.PrincipalBlock
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.SimpleModules
 public import TauCeti.RepresentationTheory.Symmetric.Standard
-public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
+import TauCeti.RepresentationTheory.Symmetric.SignCharacter
 import Mathlib.Algebra.Field.ZMod
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.FDRep.Basic
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Symmetric.Modular.Three.CharTwo
 import TauCeti.RepresentationTheory.Symmetric.Modular.Three.Irreducible
+public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Regression examples: the simple modules of the blocks of `S₃`

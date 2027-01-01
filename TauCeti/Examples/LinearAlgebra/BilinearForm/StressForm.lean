@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.StressForm
+import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.StressForm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The energy–momentum tensor: checks

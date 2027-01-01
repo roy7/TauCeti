@@ -8,7 +8,15 @@ Authors: The Tau Ceti contributors
 
 module
 
-public import TauCeti.RingTheory.GradedAlgebra.Koszul.HomogeneousRelations
+import TauCeti.RingTheory.GradedAlgebra.Koszul.HomogeneousRelations
+public import TauCeti.RingTheory.GradedAlgebra.QuadraticCover.Basic
+public import TauCeti.RingTheory.GradedAlgebra.RightInduced.Basic
+public import TauCeti.RingTheory.GradedAlgebra.Koszul.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Lifting homogeneous elements to the quadratic cover

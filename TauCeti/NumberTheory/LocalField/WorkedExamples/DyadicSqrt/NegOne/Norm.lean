@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Defect.PadicTwo
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Filtration
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Defect.PadicTwo
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Filtration
 import TauCeti.NumberTheory.LocalField.Padic
+public import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
+public import Mathlib.NumberTheory.Padics.LocalField
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
 
 /-!
 # The conductor threshold for norms from `ℚ₂(i)`

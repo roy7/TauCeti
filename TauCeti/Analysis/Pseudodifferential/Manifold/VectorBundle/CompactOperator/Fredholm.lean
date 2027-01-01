@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.CompactPerturbation
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.CompactOperator.Composition
+import TauCeti.Analysis.Fredholm.CompactPerturbation
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.CompactOperator.Composition
 import TauCeti.Analysis.Normed.Operator.Compact.Parametrix
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Continuous.Comp
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Continuous.Concentration
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.CompactOperator.PrincipalSymbol
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fredholm operators in the norm closure of the pseudodifferential operators

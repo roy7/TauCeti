@@ -10,6 +10,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Translation
 import TauCeti.AlgebraicGeometry.EllipticCurve.SpreadingOut
 import TauCeti.AlgebraicGeometry.Limits.Affine.Localization
 import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Smooth.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.BaseChange
+import Mathlib.AlgebraicGeometry.QuasiAffine
 
 /-!
 # Spreading out Weierstrass models from the local rings of the base

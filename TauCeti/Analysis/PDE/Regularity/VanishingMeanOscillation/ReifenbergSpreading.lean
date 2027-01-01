@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.ReifenbergFlat
-public import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.Comparison
+import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.Comparison
 public import TauCeti.MeasureTheory.Integral.MaximalFunction
 import TauCeti.Analysis.PDE.EnergyForm.Restriction
 import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.FlatComparison
 import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.FlatSpreading
 import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.Spreading
 import TauCeti.MeasureTheory.Integral.MaximalFunction.Localization
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Spreading of the level sets of the gradient's maximal function on a Reifenberg-flat domain

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
 public import TauCeti.MeasureTheory.Function.MemLpLoc
-public import TauCeti.Topology.Algebra.Module.Trace
+import TauCeti.Topology.Algebra.Module.Trace
 import TauCeti.Analysis.Sobolev.Wkp.Bootstrap
 import TauCeti.Analysis.Sobolev.Wkp.Restriction
 import TauCeti.Analysis.Sobolev.Wkp.Restriction.Comparison

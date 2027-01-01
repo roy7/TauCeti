@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ConnectionLaplacian
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ConnectionLaplacian
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1
-public import TauCeti.MeasureTheory.Function.LpSection.RestrictScalars
+import TauCeti.MeasureTheory.Function.LpSection.RestrictScalars
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Sobolev space `H¹` of a connection is the chart Sobolev space `H¹`

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CoordinateChange
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
-public import TauCeti.Geometry.Manifold.ExtChartAt
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CoordinateChange
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
+import TauCeti.Geometry.Manifold.ExtChartAt
 public import Mathlib.Topology.Compactness.SigmaCompact
 public import Mathlib.Topology.Metrizable.Uniformity
 import Mathlib.Topology.Separation.Basic
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Seminorm
 
 /-!
 # Cofinal compact chart seminorms

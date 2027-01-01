@@ -7,7 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Subspace
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
-import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Linear independence of the Eisenstein series with character

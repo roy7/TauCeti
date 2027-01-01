@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.ClassFunction.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Variety
-public import TauCeti.RingTheory.Ideal.Quotient.Operations
+import TauCeti.RingTheory.Ideal.Quotient.Operations
 import TauCeti.Algebra.AlgebraicGroup.Hopf.ClassFunction.Character
 import TauCeti.RingTheory.FiniteType.PointSeparation
 import TauCeti.RingTheory.Polynomial.ContentIdeal
+import TauCeti.Algebra.Coalgebra.Convolution
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The unipotent cone of an affine group

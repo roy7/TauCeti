@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.DualMap
-public import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
+import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
 public import TauCeti.CategoryTheory.Monoidal.Closed.Kernels
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Dualizable
 import TauCeti.AlgebraicGeometry.Modules.Dual
@@ -14,6 +14,8 @@ import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
 import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Restriction
 import TauCeti.AlgebraicGeometry.Modules.Restriction.Lifting
 import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Pullback
+public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
+public import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 
 /-!
 # Internal Hom and short exact sequences

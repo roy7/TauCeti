@@ -5,8 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Link
-public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.ZeroDimensional
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Link
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.ZeroDimensional
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Relabel
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Homotopy
+import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Combinatorial
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Pure
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Link
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Map
+public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Link
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The boundary of a combinatorial manifold

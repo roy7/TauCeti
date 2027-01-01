@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Additive
-public import TauCeti.Topology.VectorBundle.Projectivization.Splitting.Chern
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Additive
+import TauCeti.Topology.VectorBundle.Projectivization.Splitting.Chern
+import TauCeti.Topology.VectorBundle.Projectivization.Chern.WhitneySum
+public import TauCeti.Topology.VectorBundle.Projectivization.Chern.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern class of the projective relation

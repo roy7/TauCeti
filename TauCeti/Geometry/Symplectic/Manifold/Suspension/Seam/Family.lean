@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Path
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Seam.Extension
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Seam-compatible vertical families and compatible structures on a symplectic suspension

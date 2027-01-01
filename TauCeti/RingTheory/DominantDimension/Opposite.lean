@@ -12,6 +12,8 @@ import TauCeti.Algebra.Category.FGModuleCat.MatlisDuality.Ext
 import TauCeti.RingTheory.MatlisDuality.ArtinAlgebra
 import TauCeti.RingTheory.Morita.Tachikawa.Basic
 import TauCeti.RingTheory.Morita.Tachikawa.Ext
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import Mathlib.Algebra.Category.ModuleCat.Injective
 
 /-!
 # Left–right symmetry of dominant dimension

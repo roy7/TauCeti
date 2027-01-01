@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.FullCover
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.FullCover
 public import Mathlib.Basic.Real.Basic
 import Mathlib.FieldTheory.IsRealClosed.Real
 import TauCeti.FieldTheory.SquareClassGroup.Real
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.SpinorNorm
 import TauCeti.Algebra.Order.Ring.Square
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.FullCover.Even
 
 /-!
 # The real full Clifford cover and the Spin group

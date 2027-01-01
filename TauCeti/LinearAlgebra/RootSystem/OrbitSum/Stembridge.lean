@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Base.Basic
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Base.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Chamber
 public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Realization
-public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Restrict
+import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Restrict
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.Balanced.Finite
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.Balanced.Hom
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Balanced
@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Positive
 import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Chamber
 import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Fold
 import TauCeti.LinearAlgebra.RootSystem.Stembridge
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Basic
 
 /-!
 # The invariant Stembridge step by orbit sums

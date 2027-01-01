@@ -8,6 +8,8 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import TauCeti.Algebra.Group.AddSubgroup.CharacterAnnihilator
 import TauCeti.Topology.Circle.Arc
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Topology of character annihilators

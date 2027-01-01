@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Convex.Contractible
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import Mathlib.Topology.Homotopy.Lifting
 public import TauCeti.Topology.MappingSpace.Based
-public import TauCeti.Topology.MappingSpace.Group
+import TauCeti.Topology.MappingSpace.Group
 import TauCeti.Topology.Circle.Arc
 
 /-!

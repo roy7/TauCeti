@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.FiniteBilinearModule.Basic
 public import TauCeti.Algebra.AddCircle
 import Mathlib.Data.ZMod.Units
 import Mathlib.Tactic.Ring
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Unit-square criterion for cyclic pairings

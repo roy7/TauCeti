@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ContDiff.Bilinear.Acoustical
+import TauCeti.Analysis.Calculus.ContDiff.Bilinear.Acoustical
 public import TauCeti.Analysis.PDE.CompressibleEuler.EquationOfState
 public import TauCeti.Analysis.Sobolev.Trace.Reflection.TimeSlice
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.Form
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Form
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.SoundCone
+public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Acoustical
+public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Extending the acoustical field below an initial slice

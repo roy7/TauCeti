@@ -10,7 +10,7 @@ public import TauCeti.GroupTheory.GroupAction.FixedPoints
 import Mathlib.LinearAlgebra.FixedSubmodule
 import TauCeti.Algebra.Group.Action.Basic
 import TauCeti.GroupTheory.Coset.Basic
-import TauCeti.GroupTheory.GroupAction.Transitive
+public import TauCeti.GroupTheory.GroupAction.Transitive
 import TauCeti.RingTheory.Idempotents.Combination
 import TauCeti.RingTheory.Idempotents.Module
 

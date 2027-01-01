@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Parity
+import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Parity
 public import TauCeti.Geometry.Symplectic.ConleyZehnder
 
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis

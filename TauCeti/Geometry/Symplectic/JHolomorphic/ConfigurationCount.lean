@@ -9,9 +9,11 @@ public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 public import Mathlib.LinearAlgebra.BilinearForm.Basic
 public import TauCeti.Geometry.Symplectic.JHolomorphic.TorusWeight
-public import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 public import TauCeti.RingTheory.NovikovSeries.PowerSeries
 import TauCeti.Algebra.BigOperators.Finsupp.EquivMapDomain
+import TauCeti.RingTheory.PowerSeries.Expand
+import TauCeti.Algebra.Group.Torsion
 
 /-!
 # Weighted counts of compatible configurations of pseudoholomorphic curves

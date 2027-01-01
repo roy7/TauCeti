@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.Examples.CurveArea.Basic
+import Mathlib.MeasureTheory.Integral.CircleIntegral
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Signed area of a plane curve

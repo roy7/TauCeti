@@ -6,9 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Algebra.Equiv
-public import TauCeti.Algebra.Lie.Current.HamiltonianReduction.Invariance
+import TauCeti.Algebra.Lie.Current.HamiltonianReduction.Invariance
 import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.Topology.Algebra.Ring.Ideal
+public import TauCeti.Algebra.Lie.Current.HamiltonianReduction.Basic
+public import TauCeti.Algebra.Lie.Sl2.DrinfeldSokolov
+import TauCeti.Algebra.Lie.Derivation.Gauge.Slice
+import Mathlib.Algebra.Order.Star.Int
+import TauCeti.Algebra.Lie.BaseChange.Basic
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The Drinfeld–Sokolov bracket on functions on opers

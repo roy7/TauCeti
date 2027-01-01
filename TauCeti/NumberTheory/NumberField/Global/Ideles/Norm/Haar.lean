@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Splitting
 public import TauCeti.RepresentationTheory.Compact.Haar
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.MeasureTheory.Group.Integral
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Integrating over the norm fibres of the idele class group

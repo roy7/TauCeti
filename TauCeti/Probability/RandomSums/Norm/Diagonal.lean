@@ -14,6 +14,8 @@ import TauCeti.Probability.RandomSums.Norm.Integral
 import TauCeti.Probability.RandomSums.Norm.Map
 import TauCeti.Probability.RandomSums.Norm.Semicontinuity
 import TauCeti.Probability.RandomSums.Norm.Symmetric
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Diagonals, analysis and synthesis for arrays with product randomization

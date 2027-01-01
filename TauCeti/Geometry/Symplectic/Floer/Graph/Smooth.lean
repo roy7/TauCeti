@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Graph.Manifold
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Inhomogeneous.Floer
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Inhomogeneous.Graph
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Inhomogeneous.Floer
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Inhomogeneous.Graph
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Inhomogeneous.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gromov's structure of the Floer equation is a smooth almost complex structure

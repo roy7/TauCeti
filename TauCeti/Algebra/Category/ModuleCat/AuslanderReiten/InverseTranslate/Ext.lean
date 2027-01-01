@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Translate
-public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.DualTransposeExt
-public import TauCeti.Algebra.Category.ModuleCat.Projective.Presentation.Dimension
+import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.DualTransposeExt
+import TauCeti.Algebra.Category.ModuleCat.Projective.Presentation.Dimension
 import TauCeti.Algebra.Homology.Ext.Basic
 import TauCeti.RingTheory.GlobalDimension.MulOpposite
+public import TauCeti.Algebra.Category.ModuleCat.Ext.MatlisDualRegular
+public import TauCeti.Algebra.Homology.DerivedCategory.Ext.WithSourceAction
+import TauCeti.Algebra.Module.MinimalProjectivePresentation.Finite
+import TauCeti.RingTheory.Artinian.FiniteLength
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # Computing the inverse Auslander–Reiten translate by Ext¹

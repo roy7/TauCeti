@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Pullback
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Relative
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Pullback of relative sheaf cohomology

@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.ExteriorAlgebra.Corestrict
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
+import TauCeti.Algebra.Coalgebra.Comodule.ExteriorAlgebra.Corestrict
+import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.ExteriorAlgebra.Power
 
 /-!
 # Exterior images of subrepresentations

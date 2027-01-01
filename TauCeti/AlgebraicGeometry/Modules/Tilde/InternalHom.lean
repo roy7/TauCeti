@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Dualizable
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
-public import TauCeti.CategoryTheory.Monoidal.Closed.Presentation
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Dualizable
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+import TauCeti.CategoryTheory.Monoidal.Closed.Presentation
+public import TauCeti.CategoryTheory.Monoidal.Closed.Functor
+public import Mathlib.Algebra.Module.FinitePresentation
 
 /-!
 # Internal Hom on an affine scheme

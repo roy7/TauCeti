@@ -13,6 +13,8 @@ import Mathlib.CategoryTheory.Presentable.Adjunction
 import TauCeti.CategoryTheory.Yoneda
 import TauCeti.Condensed.Light.NullSequence.Presentable
 import TauCeti.Condensed.Light.NullSequence.Projective
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # The countable product of discrete coefficients is projective and finitely presentable

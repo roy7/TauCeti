@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Probability.Kernel.Composition.MeasureCompProd
 public import Mathlib.Probability.Process.HittingTime
-public import TauCeti.Probability.MarkovChain.Filtered.Randomized
+import TauCeti.Probability.MarkovChain.Filtered.Randomized
 public import TauCeti.Probability.MarkovChain.StrongStationaryTime
 import Mathlib.Probability.Kernel.Composition.MeasureComp
 import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 import TauCeti.Probability.MarkovChain.Filtered.Path
 import TauCeti.Probability.Process.HittingTime.Basic
+public import TauCeti.Probability.MarkovChain.Simulation
+import TauCeti.Probability.Kernel.Randomization
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Strong stationary times from a dual chain

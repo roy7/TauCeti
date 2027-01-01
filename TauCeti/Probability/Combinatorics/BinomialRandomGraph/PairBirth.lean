@@ -11,6 +11,7 @@ import TauCeti.Combinatorics.SimpleGraph.NeighborSetWindow
 import TauCeti.MeasureTheory.Measure.Real
 import TauCeti.Probability.Distributions.OrderStatistic.Ranks
 import TauCeti.Probability.ProductMeasure
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Births of isolated pairs in the edge-clock process

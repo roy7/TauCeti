@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Variational.Spectrum
 import TauCeti.Analysis.InnerProductSpace.Coercive
+import TauCeti.Analysis.Normed.Operator.Coercive
 
 /-!
 # The Rayleigh principle for a coercive variational problem

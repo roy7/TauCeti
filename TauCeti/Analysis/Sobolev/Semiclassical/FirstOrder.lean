@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Semiclassical.CommutatorInduction
+import TauCeti.Analysis.Sobolev.Semiclassical.CommutatorInduction
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
+public import TauCeti.Analysis.Sobolev.Semiclassical.Basic
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-!
 # First-order operators with semiclassically bounded coefficients

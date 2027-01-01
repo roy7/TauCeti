@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.InvariantForm
 public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
 import TauCeti.LinearAlgebra.Eigenspace.Pairing
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Invariant forms on character eigensubmodules

@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.DyadicUnits
-public import TauCeti.Topology.Algebra.Group.Profinite.Index.Tower
+import TauCeti.Topology.Algebra.Group.Profinite.Index.Tower
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.Topology.Algebra.Group.Profinite.Lagrange
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Order
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+import TauCeti.NumberTheory.Padics.TwistedUnits
+public import TauCeti.Topology.Algebra.Group.Profinite.Index.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Supernatural indices of the closed subgroups of `ℤ_2ˣ`

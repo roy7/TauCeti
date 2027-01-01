@@ -14,6 +14,7 @@ import TauCeti.Analysis.Complex.Periodic.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
 import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The inversion law of the theta product

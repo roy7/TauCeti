@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Group.Affine
-public import TauCeti.AlgebraicGeometry.Cohomology.Cech.BigSheaf
-public import TauCeti.AlgebraicGeometry.Sites.Big.Sheaf.Pullback
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.BigSheaf
+import TauCeti.AlgebraicGeometry.Sites.Big.Sheaf.Pullback
 public import TauCeti.AlgebraicGeometry.Sites.Fppf.Cohomology
 
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Products
@@ -16,6 +16,10 @@ import TauCeti.AlgebraicGeometry.Sites.Fppf.Effacement
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Reindex
 import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.Detection
+public import TauCeti.AlgebraicGeometry.Sites.Big.Sheaf.Basic
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
+import Mathlib.AlgebraicGeometry.QuasiAffine
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Fppf cohomology of quasi-coherent modules on affine schemes

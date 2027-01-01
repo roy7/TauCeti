@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
 public import TauCeti.AlgebraicTopology.Cohomology.Slant
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
+public import TauCeti.CategoryTheory.Linear.Int
 
 /-!
 # Slant products evaluated on fundamental classes

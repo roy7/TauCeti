@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Fintype.Card
 public import Mathlib.Data.Sym.Sym2
-public import TauCeti.Data.List.FindIdx
+import TauCeti.Data.List.FindIdx
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 

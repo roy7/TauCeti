@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Grassmannian.Graph
-public import TauCeti.Analysis.Normed.Module.NegativeSubspace
+import TauCeti.Analysis.Normed.Module.NegativeSubspace
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.Normed.Module.Connected
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
 
 /-!
 # The space of maximal negative definite subspaces of the Morse form is contractible

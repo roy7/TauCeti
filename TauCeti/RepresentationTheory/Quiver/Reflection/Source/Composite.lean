@@ -7,7 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Reflection.Admissible
 public import TauCeti.RepresentationTheory.Quiver.Reflection.Coxeter
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Source.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Reflection.Source.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Reflection.Source.FullyFaithful
+public import TauCeti.RepresentationTheory.Quiver.Reflection.Source.Basic
+public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
 
 /-!
 # Composites of source reflection functors

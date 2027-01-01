@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Decomposition
+import TauCeti.QuantumGroups.HalfAlgebra.Serre.Decomposition
 
 import TauCeti.QuantumGroups.HalfAlgebra.Quotient.Strings
 import TauCeti.GroupTheory.GroupAction.Hom
+public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Kernel
+import TauCeti.Algebra.OreExtension.Nilpotent
 
 /-!
 # Adjoint strings and the subalgebra `Cᵢ` of the Serre half algebra

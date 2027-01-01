@@ -7,7 +7,8 @@ module
 
 public import Mathlib.AlgebraicGeometry.Spec
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Basic
-public import TauCeti.Geometry.RingedSpace.PresheafedSpace.Stalks
+import TauCeti.Geometry.RingedSpace.PresheafedSpace.Stalks
+import TauCeti.AlgebraicGeometry.StructureSheaf
 
 /-!
 # The thickenings of the formal spectrum

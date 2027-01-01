@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
-public import TauCeti.InformationTheory.PartitionEntropy.Finite
+import TauCeti.InformationTheory.PartitionEntropy.Finite
 public import Mathlib.MeasureTheory.Measure.Prod
 public import Mathlib.MeasureTheory.Measure.Count
 

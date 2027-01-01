@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Norm
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Normal.Ricci.Integral
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Pullback
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Normal.Ricci.Integral
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Pullback
 public import Mathlib.Data.EReal.Operations
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Normal.Ricci.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Stability tested by compactly supported ambient functions

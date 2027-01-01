@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LValues
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightOne.Bernoulli
+import TauCeti.NumberTheory.DirichletCharacter.LValues
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightOne.Bernoulli
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightOne.Normalized
-public import TauCeti.NumberTheory.ModularForms.Cusps.LevelRaise
+import TauCeti.NumberTheory.ModularForms.Cusps.LevelRaise
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Cotangent.Basic
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import TauCeti.NumberTheory.DirichletCharacter.GaussSum
+public import TauCeti.NumberTheory.DirichletCharacter.GeneralizedBernoulli
+public import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Constant terms of weight-one Eisenstein series

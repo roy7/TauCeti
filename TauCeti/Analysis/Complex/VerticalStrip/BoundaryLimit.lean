@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.DiscCoordinate
-public import TauCeti.Analysis.Complex.VerticalStrip.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.DiscCoordinate
+import TauCeti.Analysis.Complex.VerticalStrip.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Log
+public import Mathlib.Analysis.Complex.Hadamard
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
 
 /-!
 # Boundary limits of the logarithmic disc coordinate

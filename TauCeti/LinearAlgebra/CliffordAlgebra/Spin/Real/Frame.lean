@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.OrthonormalBasis
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Map
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Map
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Basic
 public import Mathlib.Analysis.InnerProductSpace.Orientation
 import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 
 /-!
 # Changing the orthonormal frame of the compact Spin group

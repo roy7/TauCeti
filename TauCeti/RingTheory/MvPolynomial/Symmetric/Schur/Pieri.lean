@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Interlacing
-public import TauCeti.Combinatorics.Young.Partitions
+import TauCeti.Combinatorics.Young.Interlacing
+import TauCeti.Combinatorics.Young.Partitions
 public import TauCeti.Combinatorics.Young.VerticalStrip
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
 import TauCeti.Data.Fin.StrictAnti
 import TauCeti.GroupTheory.Perm.SignedDomination
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Pieri rules for Schur polynomials

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Orbit.Quotient
+import TauCeti.GroupTheory.GroupAction.Orbit.Quotient
 public import TauCeti.RepresentationTheory.CharacterTable.ClassFunction.Basic
 public import TauCeti.RepresentationTheory.Tensor.Induction.Basic
 
@@ -15,6 +15,10 @@ import TauCeti.GroupTheory.QuotientGroup.Basic
 import TauCeti.GroupTheory.Perm.WreathProduct.Monomial
 import TauCeti.LinearAlgebra.PiTensorProduct.Trace
 import TauCeti.RepresentationTheory.Character.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # Traces and characters of tensor-induced representations

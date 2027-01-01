@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Wkp
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Solvability
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Wkp
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Solvability
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.KernelProjection.SobolevSection
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Pairing.Complement
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Wkp
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Solvability of elliptic equations between bundles on `W^{k,p}`

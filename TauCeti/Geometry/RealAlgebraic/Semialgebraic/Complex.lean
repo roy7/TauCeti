@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Complex
+import TauCeti.Algebra.MvPolynomial.Complex
 public import TauCeti.Analysis.Complex.Euclidean.Space
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Function
 

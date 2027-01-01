@@ -7,6 +7,9 @@ module
 
 public import TauCeti.SetTheory.Cardinal.Partition.ErdosRado
 import Mathlib.Tactic.FinCases
+public import Mathlib.Order.Hom.Basic
+import TauCeti.SetTheory.Cardinal.Partition.EndHomogeneous
+import TauCeti.SetTheory.Cardinal.Partition.Pigeonhole
 
 /-!
 # Regression examples: homogeneous sets and the partition relation

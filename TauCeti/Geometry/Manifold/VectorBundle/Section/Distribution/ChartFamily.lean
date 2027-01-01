@@ -7,12 +7,15 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartComponent
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Gluing
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Gluing
 import Mathlib.Analysis.Normed.Module.ContinuousInverse
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+import TauCeti.Geometry.Manifold.VectorBundle.Density.PreferredFrames
+public import TauCeti.Geometry.Manifold.VectorBundle.BaseSetChart
+import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 
 /-!
 # Scalar distributions on a manifold as compatible families of chart distributions

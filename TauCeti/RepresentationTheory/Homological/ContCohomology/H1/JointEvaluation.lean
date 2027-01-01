@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.Evaluation
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.Evaluation
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Joint evaluation in first continuous cohomology

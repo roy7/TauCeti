@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Connected.IdentityComponent
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Basic
+import TauCeti.Algebra.AlgebraicGroup.Connected.IdentityComponent
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Basic
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Map
 import TauCeti.Algebra.Coalgebra.Convolution
 import TauCeti.AlgebraicGeometry.AugmentationPoint.ConnectedComponent
@@ -15,6 +15,12 @@ import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 public import TauCeti.Topology.NoetherianSpace.ConnectedComponents
 import Mathlib.RingTheory.Idempotents
 public import Mathlib.RingTheory.Spectrum.Prime.Noetherian
+public import TauCeti.RingTheory.Idempotents.Connected.Component
+public import TauCeti.Algebra.Bialgebra.Augmentation
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The identity component as a Hopf ideal

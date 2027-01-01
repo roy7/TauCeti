@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.GeometricSemisimplePoint
-public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Semisimple
+import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Semisimple
 import TauCeti.LinearAlgebra.Eigenspace.Semisimple
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Points of diagonalizable groups are semisimple

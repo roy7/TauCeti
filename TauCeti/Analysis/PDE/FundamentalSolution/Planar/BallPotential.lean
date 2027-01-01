@@ -13,6 +13,10 @@ import TauCeti.Analysis.SpecialFunctions.Integrals.PosLog
 import TauCeti.Geometry.Euclidean.Inversion
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import TauCeti.Probability.Distributions.Uniform.Ball.LogarithmicPotential
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Newtonian potential of a disc

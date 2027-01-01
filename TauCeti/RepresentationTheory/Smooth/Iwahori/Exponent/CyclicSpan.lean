@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.Archimedean.Basic
-public import TauCeti.RepresentationTheory.Smooth.Iwahori.MonomialTranslate
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Smooth.Iwahori.MonomialTranslate
+import TauCeti.RepresentationTheory.Subrepresentation
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Valuation
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.IwasawaBruhat
 import TauCeti.RepresentationTheory.Smooth.Exponent.CyclicSpan
+public import TauCeti.RepresentationTheory.Smooth.Exponent
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Dominant
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
+public import Mathlib.Topology.Algebra.Valued.ValuationTopology
 
 /-!
 # Cyclic-span nonvanishing for pro-`p` Iwahori exponents of `GL_m(K)`

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Exp.Chord
-public import TauCeti.Probability.Quantile.IntervalWeight
+import TauCeti.Analysis.SpecialFunctions.Exp.Chord
+import TauCeti.Probability.Quantile.IntervalWeight
 public import TauCeti.Statistics.ExponentialFamily.Basic
-public import TauCeti.Statistics.Testing.NeymanPearson
+import TauCeti.Statistics.Testing.NeymanPearson
+public import TauCeti.Statistics.Experiments.Tests
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Uniformly most powerful interval tests

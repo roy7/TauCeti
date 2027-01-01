@@ -18,6 +18,7 @@ import TauCeti.Algebra.Quaternion.MatrixSplitting
 import TauCeti.Algebra.Quaternion.SpecialLinear
 import TauCeti.NumberTheory.HilbertSymbol.Archimedean
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.Algebra.Quaternion.SplittingCriterion
 
 /-!
 # Real splittings of quaternion algebras

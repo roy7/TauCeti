@@ -11,6 +11,7 @@ import Mathlib.Algebra.Algebra.Hom.Rat
 import TauCeti.RingTheory.Derivation.Matrix.Basic
 import TauCeti.RingTheory.MvPowerSeries.Derivative
 import TauCeti.RingTheory.MvPowerSeries.Substitution
+import TauCeti.RingTheory.PowerSeries.Substitution
 
 /-!
 # The residue potential of an integral matrix

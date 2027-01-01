@@ -12,6 +12,9 @@ public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Roots
 
 import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Covolume
 import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.OrthogonalSquare
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.NormShell
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The table row `E₈³` and its 720-root shell

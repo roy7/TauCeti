@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.BalancedProduct.FiberScaling
-public import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser.Orbit
-public import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser.Presymplectic
+import TauCeti.Geometry.Lie.Subgroup.BalancedProduct.FiberScaling
+import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser.Orbit
+import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser.Presymplectic
 public import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
 import TauCeti.Geometry.Manifold.DifferentialForm.Opens
 import TauCeti.Geometry.Manifold.DifferentialForm.Relative.Homotopy
@@ -23,6 +23,12 @@ import TauCeti.Geometry.Symplectic.Manifold.Opens
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Algebra.ConstMulAction.Invariant
+import TauCeti.Geometry.Manifold.GroupAction.Slice.Prescribed
+import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 
 /-!
 # Orbit neighbourhoods for two-forms with null directions along the orbits

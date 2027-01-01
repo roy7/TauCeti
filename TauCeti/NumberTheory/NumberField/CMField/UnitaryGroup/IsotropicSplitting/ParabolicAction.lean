@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.AdelicVectors
 import TauCeti.LinearAlgebra.Matrix.CoordinateSubspace
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PlaceProduct
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Parabolic elements on the adelic vectors of an isotropic splitting

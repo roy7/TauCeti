@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Equivariant
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Equivariant
+public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Map
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompletedGroupAlgebraModule
 
 /-!
 # Continuous conjugation on an abelian kernel

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.GradedAlgebra.FiniteType
+import TauCeti.RingTheory.GradedAlgebra.FiniteType
 public import Mathlib.RingTheory.Adjoin.Basic
 public import Mathlib.Data.Finset.NatAntidiagonal
 public import Mathlib.RingTheory.GradedAlgebra.Basic
 import TauCeti.RingTheory.GradedAlgebra.Basic
+public import Mathlib.RingTheory.FiniteType
 
 /-!
 # Generation in degree one

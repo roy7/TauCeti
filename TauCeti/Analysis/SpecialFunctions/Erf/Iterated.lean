@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.RegularizedHypergeometric
 public import Mathlib.RingTheory.Polynomial.Hermite.Basic
-public import TauCeti.Analysis.SpecialFunctions.Erf.Complex
+import TauCeti.Analysis.SpecialFunctions.Erf.Complex
 public import TauCeti.Analysis.SpecialFunctions.Gaussian.RepeatedIntegral
 public import TauCeti.Analysis.SpecialFunctions.ParabolicCylinder.Functions
 import TauCeti.Analysis.Complex.Sqrt

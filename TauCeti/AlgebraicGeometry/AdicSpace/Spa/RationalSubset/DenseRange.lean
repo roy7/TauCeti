@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.HuberPair
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Perturbation
 import TauCeti.RingTheory.Huber.OpenIdeal
+import TauCeti.Topology.Algebra.Group.DenseRange
 
 /-!
 # Rational subsets descend along dense maps of Huber rings

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Conj
-public import TauCeti.Algebra.Group.Exponent
+import TauCeti.Algebra.Group.Exponent
+public import Mathlib.GroupTheory.Exponent
 
 /-!
 # Exponent congruence and coprime powers of conjugacy classes

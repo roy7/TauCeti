@@ -9,14 +9,16 @@ public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 public import TauCeti.LinearAlgebra.Matrix.Adjugate.Line
 public import Mathlib.Algebra.Field.ZMod
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.UpperGamma0Line
-public import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.ConjGL
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.LevelSubgroup
 import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
 import TauCeti.GroupTheory.Coset.Basic
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The degree of the determinant-`p` double coset at tame level

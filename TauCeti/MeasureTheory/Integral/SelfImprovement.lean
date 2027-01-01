@@ -9,6 +9,7 @@ public import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 public import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 import TauCeti.Analysis.SpecificLimits.Absorption
 import TauCeti.MeasureTheory.Integral.LayerCake.Threshold
+import TauCeti.MeasureTheory.Integral.LayerCake
 
 /-!
 # Higher integrability from a level-set estimate

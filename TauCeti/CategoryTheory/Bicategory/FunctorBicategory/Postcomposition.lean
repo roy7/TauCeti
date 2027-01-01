@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Postcomposition
-public import TauCeti.CategoryTheory.Bicategory.FunctorBicategory.Precomposition
+import TauCeti.CategoryTheory.Bicategory.FunctorBicategory.Precomposition
 import TauCeti.CategoryTheory.Bicategory.Functor.Prelax
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictlyUnitary
+public import TauCeti.CategoryTheory.Bicategory.FunctorBicategory.Precomp
+public import TauCeti.CategoryTheory.Bicategory.Adjunction.Pseudofunctor
+import TauCeti.CategoryTheory.Bicategory.Functor.Pseudofunctor
 
 /-!
 # Postcomposition on bicategories of pseudofunctors

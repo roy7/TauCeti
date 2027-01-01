@@ -11,6 +11,8 @@ public import TauCeti.AlgebraicGeometry.Cohomology.Genus.Family
 public import TauCeti.AlgebraicGeometry.LineBundle.Degree
 public import TauCeti.AlgebraicGeometry.LineBundle.Fiber.Nonspecial
 import TauCeti.AlgebraicGeometry.Cohomology.Genus.GeometricallyConnected
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Nonspecial line bundles on a family of curves

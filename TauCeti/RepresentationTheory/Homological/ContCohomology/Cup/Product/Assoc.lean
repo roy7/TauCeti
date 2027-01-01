@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Associativity of explicit low-degree cup products

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.Disjoint
-public import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Cancellation
+import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.Disjoint
+import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Cancellation
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
+public import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.Decomposition
+public import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.Annulus
+public import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Pairing
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Recut pairing in the crossing change homotopy equation

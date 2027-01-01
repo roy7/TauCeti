@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Connected
+import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Connected
 public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Order
 import Mathlib.Data.ENat.BigOperators
 import TauCeti.Topology.Sym.Cons

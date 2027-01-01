@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
 public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Weak
-public import TauCeti.Analysis.Complex.Wirtinger.HalfPlaneAdjoint.Variable
+import TauCeti.Analysis.Complex.Wirtinger.HalfPlaneAdjoint.Variable
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Complex.Wirtinger.HalfPlaneAdjoint.Basic
+import TauCeti.Analysis.Green.HalfPlane
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Lemma C.1.9 on the half-plane with variable coefficients and the dual boundary condition

@@ -8,9 +8,10 @@ module
 public import Mathlib.Data.Finset.Grade
 public import Mathlib.Data.Finset.Interval
 public import Mathlib.Order.Interval.Finset.Nat
-public import TauCeti.Order.Flag.Grade
+import TauCeti.Order.Flag.Grade
 public import TauCeti.Order.Grade.Veronese
 import Mathlib.Data.SetLike.Fintype
+import TauCeti.Order.Flag.Basic
 
 /-!
 # Binomial posets

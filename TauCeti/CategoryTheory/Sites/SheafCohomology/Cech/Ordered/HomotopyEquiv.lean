@@ -15,6 +15,7 @@ import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Data.Fin.Tuple.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
 
 /-!
 # The ordered Čech complex is homotopy equivalent to the Čech complex

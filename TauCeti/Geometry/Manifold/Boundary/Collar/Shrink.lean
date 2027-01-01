@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Extend
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Extend
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Smooth
 public import Mathlib.Geometry.Manifold.Algebra.Structures
 public import Mathlib.Geometry.Manifold.ContMDiffMap
@@ -18,6 +18,9 @@ import TauCeti.Geometry.Manifold.Boundary.Collar.Scale
 import TauCeti.Geometry.Manifold.ContMDiffMap.Radius
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Shrinking a smooth collar

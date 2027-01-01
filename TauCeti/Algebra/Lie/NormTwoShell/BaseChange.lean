@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Lie.BaseChange.Hom
 public import TauCeti.Algebra.Lie.NormTwoShell.FixedBasis
 public import TauCeti.Algebra.Lie.Subalgebra.Fixed.Basic
+import TauCeti.LinearAlgebra.WeightedCycle.Family.SignedPerm
+public import TauCeti.LinearAlgebra.FixedSubmodule.BaseChange
 
 /-!
 # Scalar extension of the pinned shell fixed lattice

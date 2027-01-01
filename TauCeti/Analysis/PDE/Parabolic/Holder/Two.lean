@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Holder
-public import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Calculus
-public import TauCeti.Analysis.Holder.Normed
-public import TauCeti.Analysis.Calculus.UniformLimitsDeriv
+import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Calculus
+import TauCeti.Analysis.Holder.Normed
+import TauCeti.Analysis.Calculus.UniformLimitsDeriv
 public import Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries
+public import Mathlib.Analysis.Calculus.Deriv.Add
+public import Mathlib.Analysis.Calculus.Deriv.Mul
 
 /-!
 # Bounded order-two parabolic Hölder maps

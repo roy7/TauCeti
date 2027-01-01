@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Coordinates
 public import TauCeti.AlgebraicGeometry.NashBlowup.Basic
 public import TauCeti.AlgebraicGeometry.NashModification.GraphClosure
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Nash blowup as the closure of the graph of the Gauss map

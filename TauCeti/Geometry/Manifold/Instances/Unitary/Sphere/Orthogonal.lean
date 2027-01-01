@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
-public import TauCeti.Geometry.Manifold.Instances.Sphere.IsometricSMul
-public import TauCeti.Geometry.Manifold.Instances.Unitary
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import TauCeti.Geometry.Manifold.Instances.Sphere.IsometricSMul
+import TauCeti.Geometry.Manifold.Instances.Unitary
+public import TauCeti.Analysis.Normed.Group.BallSphere
+public import Mathlib.Geometry.Manifold.Instances.Sphere
 
 /-!
 # The orthogonal group of an inner product space acts smoothly on its unit sphere

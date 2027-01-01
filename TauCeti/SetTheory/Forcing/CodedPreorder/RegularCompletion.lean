@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.BooleanSubalgebra
-public import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.SetTheory.Definable
 public import TauCeti.SetTheory.Forcing.CodedPreorder
 public import TauCeti.SetTheory.Forcing.RegularCompletion
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.ModelTheory.SetTheory.Class.Axioms
+import TauCeti.ModelTheory.Definability.Basic
+import TauCeti.ModelTheory.SetTheory.Pair
+import TauCeti.ModelTheory.SetTheory.Ordinal
+import TauCeti.ModelTheory.Semantics
+import TauCeti.Order.UpperLower
 
 /-!
 # The ground-internal regular completion of a coded preorder

@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Schensted.Symmetry
+import TauCeti.Combinatorics.Young.Schensted.Symmetry
 public import TauCeti.Combinatorics.Young.StandardTableau.Skew.Chain
+public import TauCeti.Combinatorics.Young.Schensted.Growth
+public import TauCeti.Combinatorics.Young.RSK
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # The insertion and recording tableaux of a permutation as saturated chains

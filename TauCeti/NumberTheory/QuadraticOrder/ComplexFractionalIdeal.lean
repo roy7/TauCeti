@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.QuadraticOrder.ComplexEmbedding
 public import TauCeti.NumberTheory.QuadraticOrder.Field
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Complex lattices of fractional ideals of imaginary quadratic orders

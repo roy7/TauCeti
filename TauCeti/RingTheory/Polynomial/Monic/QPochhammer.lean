@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Algebra.CharZero.Defs
 public import TauCeti.RingTheory.Polynomial.Monic.Irreducible
-public import TauCeti.RingTheory.PowerSeries.Expand
+import TauCeti.RingTheory.PowerSeries.Expand
 public import TauCeti.RingTheory.QCalculus.Series
 import TauCeti.Logic.Equiv.Basic
 import TauCeti.RingTheory.Polynomial.Monic.EulerProduct
 import TauCeti.RingTheory.PowerSeries.Rescale
 import TauCeti.RingTheory.QCalculus.EulerProduct
 import TauCeti.Topology.Algebra.InfiniteSum.Sigma
+import TauCeti.RingTheory.PowerSeries.PiTopology
+public import Mathlib.RingTheory.PowerSeries.Expand
 
 /-!
 # Products of q-Pochhammer series over the monic irreducible polynomials of a finite field

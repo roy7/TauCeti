@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.HomotopyCategory
 public import TauCeti.CategoryTheory.Exact.Resolution.Complete.Comparison
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
 
 /-!
 # The stable category as a homotopy category of complete resolutions

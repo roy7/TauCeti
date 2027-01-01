@@ -9,6 +9,9 @@ public import TauCeti.Algebra.AlgebraicGroup.RealForm.Basic
 public import TauCeti.Algebra.AlgebraicGroup.RealReductive.Basic
 import TauCeti.Algebra.AlgebraicGroup.Reductive.BaseChange
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Real forms of complex reductive groups are real reductive data

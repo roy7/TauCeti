@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.FiberHomotopy.Basic
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Kunneth
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.FiberHomotopy.Basic
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Kunneth
+public import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Chains
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
+public import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.Basic
 
 /-!
 # The relative homology of a space fibre homotopy trivial over a pair of rank one

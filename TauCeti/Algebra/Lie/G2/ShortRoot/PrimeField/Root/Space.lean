@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Generated.Preserves
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
-public import TauCeti.Algebra.Lie.G2.ShortRoot.AdmissibleLattice
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Generated.Preserves
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
+import TauCeti.Algebra.Lie.G2.ShortRoot.AdmissibleLattice
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.MaximalTorus
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PreservesTensors
-public import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
 import Mathlib.Tactic.ReduceModChar
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
 
 /-!
 # Simple root spaces of the short-root type-G2 carrier over 𝔽₃

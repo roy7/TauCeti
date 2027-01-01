@@ -6,6 +6,24 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.SequentCalculus.Completeness
+public import TauCeti.ModelTheory.SequentCalculus.Derivation
+import TauCeti.ModelTheory.Term.Substitution
+import TauCeti.ModelTheory.SequentCalculus.ConsistencyProperty
+import TauCeti.ModelTheory.Infinitary.Subst.Open
+import TauCeti.ModelTheory.SequentCalculus.Structural
+import TauCeti.ModelTheory.SequentCalculus.LanguageMap
+import TauCeti.ModelTheory.SequentCalculus.Soundness
+import TauCeti.ModelTheory.Substitution
+import TauCeti.ModelTheory.Infinitary.FirstOrderImage
+import TauCeti.ModelTheory.Infinitary.ConstantAbstraction
+import TauCeti.ModelTheory.ModelExistence.ModelExistence
+import TauCeti.ModelTheory.Term.Constants
+import TauCeti.ModelTheory.Infinitary.Sublanguage
+import TauCeti.ModelTheory.LanguageMap
+import TauCeti.ModelTheory.Semantics
+import TauCeti.ModelTheory.Basic
+import TauCeti.ModelTheory.Infinitary.Equiv
+import TauCeti.ModelTheory.Syntax
 
 /-!
 # Examples of completeness for the sequent calculus `LK`

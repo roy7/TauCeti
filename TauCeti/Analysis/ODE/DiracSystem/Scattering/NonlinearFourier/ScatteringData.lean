@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Plancherel.Equality
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Plancherel.Equality
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering.NonlinearFourier.Basic
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering.NumeratorLimit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The non-linear Fourier transform determines the scattering data

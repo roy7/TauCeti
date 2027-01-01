@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.Abelian
-public import TauCeti.GroupTheory.FiniteAbelian.EulerFactor
-public import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
+import TauCeti.GroupTheory.FiniteAbelian.EulerFactor
+import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.NumberTheory.RamificationInertia.Galois
+public import Mathlib.RingTheory.Frobenius
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Local Euler factors of finite abelian extensions

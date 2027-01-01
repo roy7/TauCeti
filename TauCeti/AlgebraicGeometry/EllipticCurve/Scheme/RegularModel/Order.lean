@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.RegularModel.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.TautologicalPoint
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.TautologicalPoint
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
 
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRingMap
 
 /-!
 # Orders of functions along the fibres of a Weierstrass model

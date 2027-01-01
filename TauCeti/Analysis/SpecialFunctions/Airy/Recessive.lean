@@ -12,6 +12,7 @@ import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.SpecialFunctions.Airy.RayIntegral
+import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
 
 /-!
 # `Ai` as the recessive solution of Airy's equation on `[0, ∞)`

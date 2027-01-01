@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Proj.Transpose
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Stable
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
 
 /-!
 # Auslander–Bridger transpose duality over a preadditive category

@@ -10,6 +10,10 @@ public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Character
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Weighted
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import TauCeti.NumberTheory.ModularForms.Parity
+import TauCeti.NumberTheory.ModularForms.Basic
+public import TauCeti.Algebra.GroupWithZero.Divisibility
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weight-two Eisenstein series with character

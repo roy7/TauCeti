@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.Moduli
 public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
-public import TauCeti.CategoryTheory.Sites.LocallyBijective
+import TauCeti.CategoryTheory.Sites.LocallyBijective
 
 /-!
 # Sheafified isomorphism classes of relative gerbes

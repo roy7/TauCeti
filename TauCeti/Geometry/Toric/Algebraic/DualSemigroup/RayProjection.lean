@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Basic
-public import TauCeti.LinearAlgebra.Reflection
+import TauCeti.LinearAlgebra.Reflection
+public import Mathlib.LinearAlgebra.Reflection
 
 /-!
 # Character projection onto a ray

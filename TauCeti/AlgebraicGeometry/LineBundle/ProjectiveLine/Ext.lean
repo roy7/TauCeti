@@ -5,9 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.CoherentSheaf.Ext
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.Curves.CoherentSheaf.Ext
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Basic
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Regular
+public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Linear
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveLine.Basic
+public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.LocalTriviality
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import TauCeti.AlgebraicGeometry.Modules.Biprod
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Presentation
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # `Ext` between line bundles on the projective line

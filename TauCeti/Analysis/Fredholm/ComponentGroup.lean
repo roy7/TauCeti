@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Fredholm.Monoid
 public import TauCeti.Analysis.Fredholm.PathConnected
+public import TauCeti.Analysis.Fredholm.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The path components of the Fredholm operators as the group `ℤ`

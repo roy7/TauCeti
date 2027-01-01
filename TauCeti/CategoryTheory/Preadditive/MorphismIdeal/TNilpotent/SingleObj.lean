@@ -8,6 +8,9 @@ module
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.SingleObj
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.TNilpotent.Basic
 public import TauCeti.RingTheory.Jacobson.TNilpotent
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # T-nilpotence over a one-object category

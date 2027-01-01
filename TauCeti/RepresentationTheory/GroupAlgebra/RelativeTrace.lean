@@ -13,12 +13,13 @@ public import TauCeti.GroupTheory.DoubleCoset.Finite
 public import TauCeti.GroupTheory.Index.Basic
 public import Mathlib.GroupTheory.Sylow
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.RepresentationTheory.RelativeNorm
+import TauCeti.RepresentationTheory.RelativeNorm
 public import TauCeti.Algebra.MonoidAlgebra.Augmentation.Basic
 import TauCeti.Algebra.Group.Subgroup.Pointwise
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.GroupTheory.DoubleCoset.Cover
+public import Mathlib.RepresentationTheory.Invariants
 
 /-!
 # Relative traces in a group algebra

@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 public import Mathlib.NumberTheory.Real.Irrational
 public import TauCeti.Dynamics.Billiard.Circle.Basic
-public import TauCeti.Dynamics.Billiard.Inverse
+import TauCeti.Dynamics.Billiard.Inverse
 public import TauCeti.Dynamics.Billiard.PeriodicPolygon
 public import TauCeti.Dynamics.Billiard.RotationNumber
 import Mathlib.Analysis.Calculus.Deriv.Pow
@@ -24,6 +24,7 @@ import TauCeti.Analysis.SpecialFunctions.Complex.CircleMap
 import TauCeti.Dynamics.Rotation.Orbit
 import TauCeti.Order.Filter.Extr
 import TauCeti.Topology.Circle.Metric
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The circular billiard table

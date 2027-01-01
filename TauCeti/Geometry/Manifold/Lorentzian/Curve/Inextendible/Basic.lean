@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Curve.Endpoint.Basic
 public import TauCeti.Geometry.Manifold.Lorentzian.Curve.Interval
 import TauCeti.Geometry.Manifold.Curve.IntervalReparametrization
 import TauCeti.Order.Interval.Set.OrdConnected
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Inextendible timelike and causal curves

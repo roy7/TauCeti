@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.LocalRing.RamificationGroup.Basic
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Topology.Order.IntermediateValue
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Concavity
+import TauCeti.Algebra.Ring.Action.End
 
 /-!
 # The Herbrand function of a group acting on a local ring

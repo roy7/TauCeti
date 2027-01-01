@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Telegraph.KacSystem
+import TauCeti.Probability.Process.Telegraph.KacSystem
+public import TauCeti.Probability.Process.Telegraph.Basic
+public import Mathlib.Probability.Distributions.Exponential
 
 /-!
 # Kac's telegraph equation for a fixed initial direction

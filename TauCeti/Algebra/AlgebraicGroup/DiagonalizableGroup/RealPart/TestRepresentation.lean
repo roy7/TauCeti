@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SemidirectProduct.Induction
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SemidirectProduct.Induction
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RealPart.Dominant
 public import TauCeti.LinearAlgebra.RootSystem.HalfIntegral.TestRoot
 import TauCeti.Algebra.MonoidAlgebra.Finite
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.RootDatum
+public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SemidirectProduct.RestrictActing
+public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Test representations of the dual group

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.Decay
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Decay
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Linear
+public import Mathlib.Analysis.InnerProductSpace.Defs
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # A linear function is harmonic and unbounded

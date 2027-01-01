@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Cusps
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Cusps
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Basic
+import TauCeti.NumberTheory.ModularForms.Cusps.Rat.Slash
+import TauCeti.NumberTheory.ModularForms.BoundedAtCusp
 
 /-!
 # The twisted slash sum at the cusps

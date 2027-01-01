@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Quantization
-public import TauCeti.MeasureTheory.Integral.EnergyConcentration
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Quantization
+import TauCeti.MeasureTheory.Integral.EnergyConcentration
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Finitely many bubbling points

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PolynomialLaw.DegreeDecomposition
+import TauCeti.RingTheory.PolynomialLaw.DegreeDecomposition
 public import TauCeti.RingTheory.PolynomialLaw.Power
 public import Mathlib.Algebra.Field.Rat
+public import TauCeti.RingTheory.PolynomialLaw.Coeff
 
 /-!
 # Examples: the degree decomposition of a multiplicative polynomial law

@@ -6,12 +6,16 @@ Authors: Claude
 module
 
 public import TauCeti.GroupTheory.Abelianization.Transfer
-public import TauCeti.GroupTheory.Transfer.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Augmentation
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Induced.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Delta
-public import TauCeti.RepresentationTheory.RelativeNorm
+import TauCeti.GroupTheory.Transfer.Basic
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Augmentation
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Induced.Basic
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Delta
+import TauCeti.RepresentationTheory.RelativeNorm
+import TauCeti.RepresentationTheory.Homological.GroupHomology.LowDegree
+public import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Basic
+public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The transfer on first homology is the Verlagerung

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MarkedIdeal.Basic
+import TauCeti.RingTheory.RegularLocalRing.AssociatedGraded
 
 /-!
 # Companions of factored marked ideals

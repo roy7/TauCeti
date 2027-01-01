@@ -6,9 +6,13 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.DirichletMultinomial.Basic
-public import TauCeti.Probability.Distributions.Multinomial.Moments
-public import TauCeti.Probability.Distributions.Dirichlet.Moments
+import TauCeti.Probability.Distributions.Multinomial.Moments
+import TauCeti.Probability.Distributions.Dirichlet.Moments
 import TauCeti.Probability.Moments.Mixture
+import TauCeti.Probability.Distributions.Dirichlet.Measurability
+import TauCeti.Probability.Distributions.Multinomial.Measurability
+import TauCeti.MeasureTheory.Constructions.BorelSpace.StdSimplex
+public import TauCeti.Probability.Moments.Covariance.Basic
 
 /-!
 # Mean and covariance of Dirichlet-multinomial laws

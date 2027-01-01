@@ -12,6 +12,7 @@ public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 public import Mathlib.LinearAlgebra.SymplecticGroup
 import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
 import TauCeti.LinearAlgebra.SymplecticGroup
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # The standard principally polarized Hodge structure of weight one on `ℤ^{2g}`

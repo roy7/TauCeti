@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Logic.Function.BijectiveUpTo
+import TauCeti.Logic.Function.BijectiveUpTo
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange
-public import TauCeti.CategoryTheory.ObjectProperty.Extensions
+import TauCeti.CategoryTheory.ObjectProperty.Extensions
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Closure of flat base change under short exact sequences

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Borel.Existence
 public import TauCeti.Algebra.AlgebraicGroup.Borel.FieldExtension
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Borel
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Borel subgroups under an extension of algebraically closed fields: checks

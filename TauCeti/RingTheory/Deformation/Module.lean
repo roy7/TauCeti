@@ -8,12 +8,17 @@ module
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 public import Mathlib.RepresentationTheory.Basic
 public import Mathlib.RingTheory.TensorProduct.Free
-public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RingTheory.Deformation.Lift
+import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.RingTheory.Deformation.Lift
 
 import TauCeti.LinearAlgebra.Basis.ExtendedIdeal
 import TauCeti.LinearAlgebra.Basis.Semilinear
 import TauCeti.RingTheory.Ideal.Operations
+public import TauCeti.RingTheory.Deformation.ArtinLocalAlg
+public import Mathlib.RepresentationTheory.Intertwining
+public import Mathlib.Topology.LocallyConstant.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # Module deformations of a residual representation

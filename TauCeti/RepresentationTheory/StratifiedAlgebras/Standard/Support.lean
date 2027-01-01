@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ProjectiveCover.Support
-public import TauCeti.Algebra.Module.Trace.Orthogonal
+import TauCeti.Algebra.Module.Trace.Orthogonal
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Basic
+import TauCeti.Algebra.Module.ProjectiveCover.CompositionFactor
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Standard quotients and simple support

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.Idempotents
-public import TauCeti.RingTheory.Idempotents.Quotient.Principal
+import TauCeti.RingTheory.Idempotents.Quotient.Principal
+import TauCeti.Algebra.Group.Idempotent
 
 /-!
 # Projectivity of principal ideals of idempotents

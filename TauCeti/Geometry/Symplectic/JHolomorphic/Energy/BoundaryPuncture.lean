@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.Bounded
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.MeanValue
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.MeanValue
 import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.MeanValue
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import TauCeti.MeasureTheory.Measure.InterBall
@@ -15,6 +15,12 @@ import TauCeti.Analysis.Calculus.ContDiff.Differentiable
 import TauCeti.Analysis.Calculus.TangentCone.Basic
 import TauCeti.Analysis.RCLike.OperatorNorm
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.Topology.Algebra.Module.PerfectSpace
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Finite-energy `J`-holomorphic half-discs near a boundary puncture

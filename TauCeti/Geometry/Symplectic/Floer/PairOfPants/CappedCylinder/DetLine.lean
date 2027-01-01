@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder
 public import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.DetLine
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Basic
 
 /-!
 # The glued orientation at the ends of the pair of pants capped at `1`

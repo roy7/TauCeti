@@ -13,6 +13,7 @@ import TauCeti.GroupTheory.CrossedCocycle.Cyclic
 import TauCeti.GroupTheory.CrossedCocycle.NonabelianH1
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Inflation
 import TauCeti.Topology.Algebra.Group.Profinite.Generation
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Nonabelian cohomology of procyclic groups and twisted conjugacy classes

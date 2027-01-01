@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer.Residual
-public import TauCeti.Geometry.Symplectic.AtiyahBott.SecondCohomology
+import TauCeti.Geometry.Symplectic.AtiyahBott.SecondCohomology
 import TauCeti.Geometry.Lie.Adjoint.InvariantForm
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Integration
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer.RegularSemisimple
 import TauCeti.Geometry.Symplectic.AtiyahBott.SecondCohomology.Duality
+import TauCeti.Geometry.Symplectic.AtiyahBott.DeformationCohomology
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 
 /-!
 # Regularity of the curvature map at a connection with central curvature

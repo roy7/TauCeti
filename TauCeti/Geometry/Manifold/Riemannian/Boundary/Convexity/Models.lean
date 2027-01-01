@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.SecondFundamentalForm
+import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.SecondFundamentalForm
 public import TauCeti.Geometry.Manifold.Riemannian.EuclideanHalfSpace
 import TauCeti.Geometry.Manifold.Instances.ClosedBall.Boundary
+public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Convexity of the boundary of the closed unit ball and of the half-space

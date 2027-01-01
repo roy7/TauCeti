@@ -7,7 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Divisible
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Divisible
+public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Tensor
 
 /-!
 # Extension of coefficients and the cup product

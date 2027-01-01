@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Minkowski.ProfileBases
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdeleMatrix
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdeleMatrix
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
 import TauCeti.NumberTheory.NumberField.Global.Adeles.DyadicCount
 import TauCeti.Topology.Instances.Matrix.Prod
+import TauCeti.Topology.Instances.Matrix
 
 /-!
 # Rational bases of a dyadic profile for a hermitian space with an adelic frame

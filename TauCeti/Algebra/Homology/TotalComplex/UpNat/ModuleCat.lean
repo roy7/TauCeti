@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.TotalComplex.ModuleCat
+import TauCeti.Algebra.Homology.TotalComplex.ModuleCat
 public import TauCeti.Algebra.Homology.TotalComplex.UpNat
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Elements of total complexes of first-quadrant bicomplexes of modules

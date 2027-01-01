@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
-public import TauCeti.FieldTheory.KrullTopology
-public import TauCeti.NumberTheory.GaloisRepresentation.Selmer.Module
+import TauCeti.FieldTheory.KrullTopology
+import TauCeti.NumberTheory.GaloisRepresentation.Selmer.Module
 public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
 import TauCeti.Algebra.Module.ZMod.Dual
 import TauCeti.Algebra.Ring.Units
@@ -16,6 +16,11 @@ import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Cyclotomic
 import TauCeti.NumberTheory.Padics.Module
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.Ideal.Quotient.Operations
+public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Basic
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Above.Basic
+import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+import TauCeti.Topology.Algebra.Group.Units
+public import TauCeti.Algebra.Algebra.Equiv
 
 /-!
 # Even and odd cocycles in the Tate twists of a CM field

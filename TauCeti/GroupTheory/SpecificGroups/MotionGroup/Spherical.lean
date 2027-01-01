@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Bessel.Zonal.PositiveDefinite
+import TauCeti.Analysis.SpecialFunctions.Bessel.Zonal.PositiveDefinite
 public import TauCeti.GroupTheory.SpecificGroups.MotionGroup.Basic
+import TauCeti.Analysis.SpecialFunctions.Bessel.Zonal.Growth
+public import TauCeti.Analysis.SpecialFunctions.Bessel.Zonal.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Zonal Bessel functions on the motion group

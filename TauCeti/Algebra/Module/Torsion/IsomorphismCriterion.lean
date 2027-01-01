@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.QuotSMulTop
-public import TauCeti.Algebra.Module.LocalizedModule.Map
-public import TauCeti.Algebra.Module.Torsion.Essential
+import TauCeti.Algebra.Module.LocalizedModule.Map
+import TauCeti.Algebra.Module.Torsion.Essential
 import TauCeti.RingTheory.QuotSMulTop
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # Detecting isomorphisms modulo a regular element

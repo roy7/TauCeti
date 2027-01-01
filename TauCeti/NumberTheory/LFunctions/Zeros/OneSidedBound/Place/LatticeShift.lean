@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.LevelPrime.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DiagonalModification
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Changes of lattice at a split level prime

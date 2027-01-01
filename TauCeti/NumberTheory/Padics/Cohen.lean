@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.WittVector.AdicLift
 public import TauCeti.Topology.Algebra.Valued.Integer
-public import TauCeti.Topology.Algebra.Valued.NormedValued
+import TauCeti.Topology.Algebra.Valued.NormedValued
 import TauCeti.Algebra.Ring.Action.Invariant
 import TauCeti.RingTheory.WittVector.Units
 

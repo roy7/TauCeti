@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Exact
-public import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Exact
+import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
 import Mathlib.Topology.Metrizable.ContinuousMap
 import Mathlib.Topology.UniformSpace.CompactConvergence
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
@@ -28,6 +28,11 @@ import TauCeti.Topology.CompactOpen
 import TauCeti.Topology.Instances.EReal.Clamp
 import TauCeti.Topology.Instances.EReal.Flow
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Breaking of continuation cylinders in a compact subset of an exact symplectic manifold

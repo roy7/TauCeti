@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.IonescuTulcea.Traj
+import TauCeti.Probability.Kernel.IonescuTulcea.Traj
 public import TauCeti.Probability.Kernel.IonescuTulcea.PartialTraj
-public import TauCeti.Probability.Kernel.Composition.MeasureCompProd
-public import TauCeti.Probability.Process.PathLaw.FiniteMarginals
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+import TauCeti.Probability.Process.PathLaw.FiniteMarginals
 public import Mathlib.Probability.HasLaw
+public import TauCeti.Probability.Process.PathLaw.Basic
+public import Mathlib.Probability.Kernel.IonescuTulcea.Traj
 
 /-!
 # The path law of a homogeneous Markov chain

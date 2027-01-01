@@ -13,10 +13,10 @@ public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 public import Mathlib.RingTheory.TensorProduct.Free
 public import TauCeti.LinearAlgebra.Quotient.Subquotient
 public import TauCeti.LinearAlgebra.TensorProduct.KoszulDiff
-public import TauCeti.RingTheory.Adjoin.Polynomial.Basic
-public import TauCeti.RingTheory.Flat.Extensions
-public import TauCeti.RingTheory.PowerSeries.Cartier
-public import TauCeti.RingTheory.PowerSeries.Ideal
+import TauCeti.RingTheory.Adjoin.Polynomial.Basic
+import TauCeti.RingTheory.Flat.Extensions
+import TauCeti.RingTheory.PowerSeries.Cartier
+import TauCeti.RingTheory.PowerSeries.Ideal
 import TauCeti.RingTheory.Spectrum.Prime.Rank.BaseChange
 
 /-!

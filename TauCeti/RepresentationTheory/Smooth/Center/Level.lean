@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.OfMulAction.Coset.Transfer
 public import TauCeti.RepresentationTheory.Smooth.Center.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import Mathlib.CategoryTheory.Center.Preadditive
 
 /-!
 # The smooth centre as an inverse limit of centres of Hecke algebras

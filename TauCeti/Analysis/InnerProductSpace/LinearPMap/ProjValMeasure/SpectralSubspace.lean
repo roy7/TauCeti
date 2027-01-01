@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.l2Space
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Reducing
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.PointMass
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Reducing
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.PointMass
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralSubspace
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Eigenbasis
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectrumParts
 
 /-!
 # Spectral types of a self-adjoint operator

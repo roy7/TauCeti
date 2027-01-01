@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.NumberField.CMType.RealTensor
 import Mathlib.Algebra.Module.Rat
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
 import TauCeti.RingTheory.TensorProduct.LiftEquiv
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
 
 /-!
 # The Deligne homomorphism of a CM type

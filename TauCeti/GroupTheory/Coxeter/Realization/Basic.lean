@@ -7,9 +7,12 @@ module
 
 public import Mathlib.GroupTheory.Coxeter.Basic
 public import Mathlib.LinearAlgebra.Matrix.Symmetric
-public import TauCeti.LinearAlgebra.Reflection
+import TauCeti.LinearAlgebra.Reflection
 public import TauCeti.RepresentationTheory.BaseChange
 import TauCeti.GroupTheory.Coxeter.Basic
+public import Mathlib.LinearAlgebra.Reflection
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.Dual.BaseChange
 
 /-!
 # Realizations of a Coxeter matrix

@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Analysis.Matrix.SampleSecondMoment
 public import TauCeti.Combinatorics.TraceWord.Bipartite.Basic
-public import TauCeti.LinearAlgebra.Matrix.Trace.Pow
-public import TauCeti.Probability.Independence.Integration
+import TauCeti.LinearAlgebra.Matrix.Trace.Pow
+import TauCeti.Probability.Independence.Integration
 import TauCeti.Data.Finset.Card
 import TauCeti.Data.Fintype.SmallRange
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.MeanInequalities
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Trace words of sample covariance matrices

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+public import Mathlib.Analysis.Normed.Lp.PiLp
 
 /-!
 # Finite matrix norms and coordinate unit vectors

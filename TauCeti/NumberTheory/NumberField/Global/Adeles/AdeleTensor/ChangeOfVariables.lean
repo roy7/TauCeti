@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.AdeleTensor.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Haar
+import TauCeti.NumberTheory.NumberField.Global.Adeles.AdeleTensor.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Haar
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+import TauCeti.NumberTheory.NumberField.Countable
+import TauCeti.RingTheory.DedekindDomain.Countable
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.RingTheory.Henselian
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Change of variables on adelic vector spaces

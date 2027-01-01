@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.MDP.HistoryPolicy
-public import TauCeti.Probability.Kernel.IonescuTulcea.Traj
+import TauCeti.Probability.Kernel.IonescuTulcea.Traj
 public import TauCeti.Probability.Process.Markov.Chain
 import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 import Mathlib.Probability.Kernel.Composition.IntegralCompProd

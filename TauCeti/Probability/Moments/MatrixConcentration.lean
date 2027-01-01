@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 public import TauCeti.Analysis.Matrix.SampleSecondMoment
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
-public import TauCeti.Probability.Moments.Chebyshev
-public import TauCeti.Probability.Moments.Sample.Mean
+import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+import TauCeti.Probability.Moments.Chebyshev
+import TauCeti.Probability.Moments.Sample.Mean
+import TauCeti.Analysis.Matrix.EntrywiseOpNorm
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.Probability.Notation
+public import Mathlib.Analysis.Matrix.Spectrum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Elementary concentration of random matrices from entrywise second moments

@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.Clipped
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.ZeroFreeBox
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Riesz remainders from zero-free boxes and clipped sums

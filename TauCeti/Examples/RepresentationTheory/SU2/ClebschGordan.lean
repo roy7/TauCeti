@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.ClebschGordan.Hahn
-public import TauCeti.RepresentationTheory.SU2.ClebschGordan.Orthogonality
-public import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recursion
-public import TauCeti.RepresentationTheory.SU2.ClebschGordan.SpecialValues
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.Hahn
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.Orthogonality
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recursion
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.SpecialValues
 
 /-!
 # Checks for the Clebsch–Gordan coefficients of `SU(2)`

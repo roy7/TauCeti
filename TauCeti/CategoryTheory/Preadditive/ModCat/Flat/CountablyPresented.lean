@@ -7,13 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 public import Mathlib.CategoryTheory.Presentable.Basic
-public import TauCeti.CategoryTheory.Preadditive.ModCat.CountablyPresented
+import TauCeti.CategoryTheory.Preadditive.ModCat.CountablyPresented
 public import TauCeti.CategoryTheory.Preadditive.ModCat.FiniteFree
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Basic
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Submodule
 public import TauCeti.SetTheory.Cardinal.AlephOne
 
-import Mathlib.CategoryTheory.Functor.OfSequence
+public import Mathlib.CategoryTheory.Functor.OfSequence
 import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
 import TauCeti.CategoryTheory.Limits.Shapes.Products
 import TauCeti.CategoryTheory.Preadditive.ModCat.Evaluation

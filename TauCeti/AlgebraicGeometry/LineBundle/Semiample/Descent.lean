@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Trivial
+import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Trivial
 public import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple
 public import TauCeti.AlgebraicGeometry.LineBundle.Semiample.Relative
 public import TauCeti.AlgebraicGeometry.Morphisms.Contraction.Basic
@@ -18,6 +18,10 @@ import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple.AmpleLocus
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.Projection
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.TwistingSheaf
 import TauCeti.AlgebraicGeometry.Rigidity.Contraction
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Descent of relatively semiample, relatively numerically trivial classes

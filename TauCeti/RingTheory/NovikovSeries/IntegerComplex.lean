@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.Periodic.Unfold
 public import TauCeti.RingTheory.NovikovSeries.ParityComplex.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The integer complex of an index-graded Novikov matrix

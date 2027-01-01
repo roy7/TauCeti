@@ -7,11 +7,19 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 public import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.Ext
-public import TauCeti.AlgebraicGeometry.VectorBundle.Thickening.ExactLift
+import TauCeti.AlgebraicGeometry.VectorBundle.Thickening.ExactLift
 import TauCeti.Algebra.Homology.Ext.Map.ExactRightAdjoint
 import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Sequence
 import TauCeti.AlgebraicGeometry.Modules.SchemeTheoreticSupport
 import TauCeti.CategoryTheory.Adjunction.IsoUnit
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.ClosedImmersion
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Restriction
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Annihilator
+public import TauCeti.AlgebraicGeometry.Modules.Pushforward.ClosedEmbedding
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
+import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Deformations of vector bundles along a square-zero thickening

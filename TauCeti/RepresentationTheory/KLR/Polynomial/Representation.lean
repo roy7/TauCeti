@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Scalars
-public import TauCeti.RepresentationTheory.KLR.Polynomial.Factors
-public import TauCeti.RepresentationTheory.KLR.Polynomial.Relations
-public import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
+import TauCeti.RepresentationTheory.KLR.Polynomial.Factors
+import TauCeti.RepresentationTheory.KLR.Polynomial.Relations
+import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
 public import Mathlib.Algebra.Algebra.Tower
 import TauCeti.Algebra.Algebra.Tower
 
 import TauCeti.LinearAlgebra.Pi.Map
 import TauCeti.LinearAlgebra.Pi.Swap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The polynomial representation of the quiver Hecke algebra

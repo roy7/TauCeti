@@ -24,6 +24,7 @@ import TauCeti.Analysis.Normed.Algebra.Exponential
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.NonsingularInverse
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Compressions of products of matrix exponentials

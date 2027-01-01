@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.BilinearForm.MixedSignWalking.Basic
+import TauCeti.NumberTheory.Padics.BilinearForm.MixedSignWalking.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
 import TauCeti.NumberTheory.Padics.SerreSigns
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import Mathlib.LinearAlgebra.BilinearForm.IsometryEquiv
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 
 /-!
 # Mixed-type sign walking with the even constituent at the lower scale

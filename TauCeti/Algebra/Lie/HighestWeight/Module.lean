@@ -11,6 +11,7 @@ import TauCeti.Algebra.Lie.Submodule.Atom
 import TauCeti.Algebra.Lie.UniversalEnveloping.Module
 import TauCeti.Algebra.Lie.Weights.Basic
 import TauCeti.LinearAlgebra.RootSystem.Dominance
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Highest weight modules: the weight cone, the highest weight line and lowering by `U(n⁻)`

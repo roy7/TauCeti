@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Complexification
 public import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakLaplacianLp
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 public import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
 import Mathlib.Analysis.InnerProductSpace.Trace
 import TauCeti.Analysis.Convex.Uniform.Basic
@@ -22,6 +22,8 @@ import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.OperatorField.Comp
 import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+import TauCeti.Analysis.LocallyConvex.WeakSpace.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The weak Hessian of a field whose Laplacian lies in `L²`

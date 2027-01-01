@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
 public import TauCeti.Algebra.AlgebraicGroup.FixedPoints.Involution
-public import TauCeti.Algebra.AlgebraicGroup.FixedPoints.Smooth
+import TauCeti.Algebra.AlgebraicGroup.FixedPoints.Smooth
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
 import TauCeti.Algebra.Polynomial.Laurent.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # Fixed points of inversion on the multiplicative group

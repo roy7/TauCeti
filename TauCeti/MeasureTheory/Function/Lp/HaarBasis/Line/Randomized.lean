@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Martingale
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.OnCover
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Martingale
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.OnCover
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Piece
+public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Basic
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Randomized finite Haar sums on shifted line grids

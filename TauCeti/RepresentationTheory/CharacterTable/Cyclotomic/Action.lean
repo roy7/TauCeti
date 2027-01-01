@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.CoefficientAction
-public import TauCeti.RepresentationTheory.CharacterTable.Galois
+import TauCeti.RepresentationTheory.CharacterTable.CoefficientAction
+import TauCeti.RepresentationTheory.CharacterTable.Galois
 import TauCeti.RepresentationTheory.Induction.Cyclotomic.SplittingField
+public import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
+import Mathlib.RepresentationTheory.Maschke
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # Cyclotomic Galois actions on characters

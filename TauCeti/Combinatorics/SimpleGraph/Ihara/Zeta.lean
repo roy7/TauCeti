@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Hashimoto
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Zeta
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Zeta
+import TauCeti.RingTheory.PowerSeries.Log.Basic
+import TauCeti.RingTheory.PowerSeries.Exp.Subst
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+public import Mathlib.RingTheory.PowerSeries.Log
 
 /-!
 # The Ihara zeta function of a finite simple graph

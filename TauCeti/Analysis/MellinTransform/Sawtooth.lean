@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Asymptotics.Sum.EulerMaclaurin
-public import TauCeti.Analysis.MellinTransform.UpperTail
+import TauCeti.Analysis.Asymptotics.Sum.EulerMaclaurin
+import TauCeti.Analysis.MellinTransform.UpperTail
 import Mathlib.MeasureTheory.Function.Floor
+public import Mathlib.NumberTheory.ZetaValues
 
 /-!
 # Upper Mellin tails of the sawtooth

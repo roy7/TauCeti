@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Approximation
+import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Approximation
 import TauCeti.NumericalAnalysis.Galerkin.Mixed.Stokes
 import TauCeti.MeasureTheory.Function.L2Space.MeanZero
+public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Velocity and pressure errors for conforming Stokes elements

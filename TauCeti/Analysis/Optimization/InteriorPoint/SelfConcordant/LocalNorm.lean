@@ -12,6 +12,7 @@ import TauCeti.Analysis.RCLike.SesquilinearForm
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.LinearAlgebra.BilinearForm.Trilinear.Bound
 import TauCeti.LinearAlgebra.QuadraticForm.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The local norm and the basic inequality for self-concordant functions

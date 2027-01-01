@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Complex.Fuchsian.LimitSet
 import TauCeti.Analysis.Complex.UpperHalfPlane.IdealBoundary.Displacement
 import TauCeti.Topology.Compactification.OnePoint.Stabilizer
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Centralizers of subgroups with at least three limit points

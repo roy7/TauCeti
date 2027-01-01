@@ -9,6 +9,8 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Irreducibl
 import TauCeti.LinearAlgebra.Dimension.RankNullity
 import TauCeti.QuantumGroups.HalfAlgebra.Serre.Comparison
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Separation
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Weight multiplicities of `V(λ)` in low degree

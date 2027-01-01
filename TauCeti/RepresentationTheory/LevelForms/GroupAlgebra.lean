@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Height.FamilyOverPairs.Basic
-public import TauCeti.RepresentationTheory.AsAlgebraHom
+import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.GroupAlgebra.IdempotentCoefficients
+public import Mathlib.RepresentationTheory.Basic
 
 /-!
 # Scaled group-algebra actions on lifts of level forms

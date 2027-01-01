@@ -8,10 +8,15 @@ module
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.Superadditive
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Sinkless
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.Superadditive
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Sinkless
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.CartanMatrix
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Preprojective Hilbert series as inverse zigzag Cartan matrices

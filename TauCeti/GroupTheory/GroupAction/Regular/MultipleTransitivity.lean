@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Regular.Stabilizer
+import TauCeti.GroupTheory.GroupAction.Regular.Stabilizer
 import Mathlib.GroupTheory.PGroup
 import TauCeti.Algebra.Group.Action.Faithful
 import TauCeti.GroupTheory.ExponentPrime.Automorphisms
 import TauCeti.GroupTheory.GroupAction.Primitive.Basic
+public import Mathlib.GroupTheory.GroupAction.MultiplePrimitivity
 
 /-!
 # Multiply transitive groups with a regular normal subgroup

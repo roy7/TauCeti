@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polar.Bipolar
+import TauCeti.Analysis.Convex.Polar.Bipolar
 public import Mathlib.Analysis.Convex.Cone.InnerDual
+public import TauCeti.Analysis.Convex.Polar.Basic
+import TauCeti.Analysis.Convex.FenchelMoreau
 
 /-!
 # Polar cones and the bipolar theorem for cones

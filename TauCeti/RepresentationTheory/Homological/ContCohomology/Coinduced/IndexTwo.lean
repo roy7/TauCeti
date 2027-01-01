@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
 import TauCeti.GroupTheory.TransversalWord
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Discrete
+import TauCeti.GroupTheory.Index.Two
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The index-two coefficient sequence in characteristic two

@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.RademacherSum.TypeCotype
-public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
-public import TauCeti.Analysis.MeanInequalities.Expect
+import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
+import TauCeti.Analysis.MeanInequalities.Expect
 public import Mathlib.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.Normed.Lp.Dual
 import Mathlib.Analysis.Normed.Lp.LpEquiv
 import Mathlib.Analysis.Normed.Module.HahnBanach
+import TauCeti.Analysis.Normed.Module.RademacherSum.Signs
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Dual pairings of Rademacher sums

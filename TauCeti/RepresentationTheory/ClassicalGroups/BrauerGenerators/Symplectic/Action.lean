@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BrauerAlgebra.Generation
+import TauCeti.Algebra.BrauerAlgebra.Generation
 public import TauCeti.Combinatorics.Brauer.SkewWeight
 public import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Symplectic.Crossing
 -- Non-public: `Data.Fintype.BigOperators` supplies
@@ -19,6 +19,14 @@ import TauCeti.Combinatorics.Brauer.WeightedAssociativity
 import TauCeti.Data.Fintype.BigOperators
 import TauCeti.LinearAlgebra.Matrix.Congruence
 import TauCeti.LinearAlgebra.SymplecticGroup
+import TauCeti.Combinatorics.Brauer.Generation
+public import TauCeti.Algebra.BrauerAlgebra.Basic
+import TauCeti.Combinatorics.Brauer.Generator
+public import TauCeti.Combinatorics.Brauer.Flip
+import TauCeti.GroupTheory.Perm.SumCongr
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Brauer algebra acting on a tensor power of a symplectic space

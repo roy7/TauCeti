@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.LocalProduct.Shadowing
+import TauCeti.Dynamics.LocalProduct.Shadowing
 public import TauCeti.Dynamics.NonwanderingSet
+public import TauCeti.Dynamics.LocalProduct
 
 /-!
 # Periodic points of homeomorphisms with hyperbolic local product structure

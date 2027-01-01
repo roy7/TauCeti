@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.Affinoid.Subdomain.Rational.Basic
 
 import TauCeti.RingTheory.Affinoid.QuotientNorm
 import TauCeti.RingTheory.Affinoid.Subdomain.Cover
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Idempotent, rational, and Laurent affinoid subdomains

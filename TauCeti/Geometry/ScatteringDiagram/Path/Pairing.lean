@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.PolyhedralCochain.Pairing.ParameterSubdivision
+import TauCeti.Geometry.Convex.PolyhedralCochain.Pairing.ParameterSubdivision
 public import TauCeti.Geometry.ScatteringDiagram.Path.Subdivision
 public import Mathlib.Combinatorics.Quiver.Path.Weight
+public import TauCeti.Geometry.Convex.PolyhedralCochain.Pairing.Basic
 
 /-!
 # Subdivision invariance of polygonal path pairings

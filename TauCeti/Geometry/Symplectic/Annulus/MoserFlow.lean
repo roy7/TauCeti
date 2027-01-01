@@ -18,6 +18,8 @@ import TauCeti.Dynamics.Flow.Variational
 import TauCeti.Geometry.Symplectic.Liouville.Plane
 import TauCeti.Topology.Algebra.Module.Determinant
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+public import TauCeti.Dynamics.Flow.TimeDependent
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # The Moser flow of a periodic density on the annulus strip

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Rectangle.Grid.SmithNetwork
+import TauCeti.Combinatorics.Tiling.Rectangle.Grid.SmithNetwork
 import TauCeti.Combinatorics.ElectricalNetwork.UnitCurrent
+public import TauCeti.Combinatorics.Tiling.Rectangle.SmithNetwork
+public import TauCeti.Combinatorics.Tiling.Rectangle.Grid.Basic
+public import TauCeti.Combinatorics.ElectricalNetwork.EffectiveResistance
 
 /-!
 # Small grids as electrical networks

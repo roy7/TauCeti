@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.CombinatorialMap.Dual
 public import TauCeti.Examples.Combinatorics.CombinatorialMap.SmallMaps
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples of dual maps

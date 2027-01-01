@@ -6,6 +6,7 @@ Authors: Jin-Cheng Guu
 module
 
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.FusionBasis.Functor.Basic
+import Mathlib.Data.Nat.Totient
 
 /-! # Extraction under linear monoidal embeddings
 

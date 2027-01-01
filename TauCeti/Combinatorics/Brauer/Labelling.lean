@@ -7,7 +7,7 @@ module
 
 public import Mathlib.SetTheory.Cardinal.Finite
 public import TauCeti.Combinatorics.Brauer.Flip
-public import TauCeti.Combinatorics.Brauer.Generator
+import TauCeti.Combinatorics.Brauer.Generator
 
 /-!
 # Labellings of Brauer diagrams that are constant on arcs

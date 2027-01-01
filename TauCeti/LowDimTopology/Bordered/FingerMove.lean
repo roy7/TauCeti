@@ -8,6 +8,7 @@ module
 public import TauCeti.LowDimTopology.Bordered.Domain
 public import TauCeti.Logic.Equiv.Sum
 import TauCeti.GroupTheory.Perm.SumCongr
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Finger moves of a bordered Heegaard diagram

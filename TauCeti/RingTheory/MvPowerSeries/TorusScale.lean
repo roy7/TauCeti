@@ -13,6 +13,8 @@ import TauCeti.Algebra.BigOperators.ZPow
 import TauCeti.Algebra.Group.Subgroup.Pi
 import TauCeti.RingTheory.MvPowerSeries.Basic
 import TauCeti.RingTheory.MvPowerSeries.Rescale
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Integral `q`-shifts of the variables of a multivariate power series

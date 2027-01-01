@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
-public import TauCeti.Analysis.Pseudodifferential.Manifold.PatchedQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
+import TauCeti.Analysis.Pseudodifferential.Manifold.PatchedQuantization
 import Mathlib.Algebra.Ring.GeomSum
 import TauCeti.Analysis.Pseudodifferential.AsymptoticSum
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Smoothing
 
 /-!
 # Asymptotic summation of classical pseudodifferential operators on a manifold

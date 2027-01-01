@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzPick.Basic
-public import TauCeti.Analysis.Complex.Conformal.SchwarzPick.Isometry
+import TauCeti.Analysis.Complex.Conformal.SchwarzPick.Basic
+import TauCeti.Analysis.Complex.Conformal.SchwarzPick.Isometry
 public import Mathlib.Analysis.SpecialFunctions.Artanh
+public import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Basic
 
 /-!
 # The hyperbolic (Poincaré) distance on the unit disc

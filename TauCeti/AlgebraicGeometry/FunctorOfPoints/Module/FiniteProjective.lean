@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Module.FpqcStack
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Module.FpqcStack
 public import TauCeti.CategoryTheory.Sites.Descent.ObjectProperty
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Module.Family
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.Basic
 
 /-!
 # Fpqc descent of finite projective modules on the affine test category

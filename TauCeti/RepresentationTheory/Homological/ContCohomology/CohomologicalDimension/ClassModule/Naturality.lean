@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Map
 public import TauCeti.Topology.Algebra.GroupExtension.Cohomology
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Naturality of pro-`p` class-module extension classes

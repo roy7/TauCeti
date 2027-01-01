@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Place.Filtration
-public import TauCeti.Algebra.Polynomial.OfFn
+import TauCeti.Algebra.Polynomial.OfFn
 
 /-!
 # Truncated uniformizer expansions at rational places

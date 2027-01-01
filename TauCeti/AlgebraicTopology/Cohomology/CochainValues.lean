@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Singular cocycles are determined by their values on simplices

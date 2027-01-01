@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.EvenToOdd
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.EvenToOdd
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Index
 import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Kernel
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.EvenToOdd
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Fredholm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The even-to-odd block of the graded tensor sum

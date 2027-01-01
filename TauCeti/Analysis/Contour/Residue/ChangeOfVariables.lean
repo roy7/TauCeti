@@ -5,7 +5,7 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.Analysis.Contour.Residue.LogDeriv
+import TauCeti.Analysis.Contour.Residue.LogDeriv
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Complex.OpenMapping
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem.Comp
@@ -14,6 +14,8 @@ import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.StarConvex
 import TauCeti.Analysis.Normed.Module.Connected
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Circle
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Comp
+public import TauCeti.Analysis.Contour.Residue.Basic
+import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
 
 /-!
 # Change of variables for residues

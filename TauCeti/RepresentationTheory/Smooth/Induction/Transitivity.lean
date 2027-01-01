@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
 public import TauCeti.RepresentationTheory.Smooth.Induction
-public import TauCeti.RepresentationTheory.Smooth.Res
+import TauCeti.RepresentationTheory.Smooth.Res
 import Mathlib.CategoryTheory.Adjunction.Mates
 
 /-!

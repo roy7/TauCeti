@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Flow.Stable
-public import TauCeti.Topology.Path.Extend.Real
+import TauCeti.Topology.Path.Extend.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Topology.Path
 
 /-!
 # Half orbits converging to a fixed point are arcs

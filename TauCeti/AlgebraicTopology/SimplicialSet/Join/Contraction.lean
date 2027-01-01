@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplexCategory.JoinVertex
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+public import Mathlib.AlgebraicTopology.SimplicialSet.StdSimplexOne
+public import Mathlib.AlgebraicTopology.SimplicialSet.Monoidal
+public import TauCeti.AlgebraicTopology.SimplexCategory.Basic
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Contractions of simplicial sets shifted by a joined vertex

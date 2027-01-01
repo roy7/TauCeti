@@ -10,6 +10,7 @@ import TauCeti.Geometry.Manifold.Distribution.Kernel
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Submersion.Connection
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Submersion.Smoothness
 
 /-!
 # Symmetries of O'Neill's tensors and integrability of the horizontal distribution

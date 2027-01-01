@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.SecondCohomology
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.SecondCohomology
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.EulerClass
 import TauCeti.AlgebraicTopology.Singular.MappingTorus.FirstCohomology
 import TauCeti.Geometry.Manifold.Degree.Homological
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.FibreClass
+public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Basic
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The second cohomology of the smooth mapping torus of a surface

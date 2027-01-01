@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Hyperplane.Product
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.ProductOfDegrees
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Hyperplane.Product
+import TauCeti.RepresentationTheory.SymmetricAlgebra.ProductOfDegrees
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Degrees
 import TauCeti.RingTheory.GradedAlgebra.Basic
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Jacobian
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Jacobian
+public import TauCeti.RepresentationTheory.ReflectingHyperplane
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The exact reflecting-hyperplane Jacobian formula

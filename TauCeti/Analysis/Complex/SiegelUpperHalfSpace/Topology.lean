@@ -11,6 +11,7 @@ public import Mathlib.Topology.Algebra.MulAction
 public import Mathlib.Topology.Instances.Matrix
 public import TauCeti.Analysis.Complex.SiegelUpperHalfSpace
 import TauCeti.Analysis.Matrix.BlockFractionalLinear
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Continuity and holomorphy of the action on the Siegel upper half space

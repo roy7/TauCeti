@@ -10,7 +10,7 @@ public import Mathlib.Topology.LocallyClosed
 public import Mathlib.Topology.OpenPartialHomeomorph.Basic
 public import Mathlib.Topology.Sets.Opens
 public import Mathlib.Topology.Sets.Compacts
-public import TauCeti.Topology.PartialHomeomorph.Basic
+import TauCeti.Topology.PartialHomeomorph.Basic
 import Mathlib.Topology.OpenPartialHomeomorph.IsImage
 
 /-!

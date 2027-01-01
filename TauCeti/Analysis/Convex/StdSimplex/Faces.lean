@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Convex.Hull
 public import Mathlib.LinearAlgebra.AffineSpace.Independent
-public import TauCeti.Geometry.Convex.ConvexSpace.Defs
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
 import Mathlib.LinearAlgebra.StdBasis
+public import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Convexity and faces of the standard simplex

@@ -8,12 +8,18 @@ module
 public import Mathlib.FieldTheory.Galois.Basic
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Rescale
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Uniformization
+import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Uniformization
 public import TauCeti.Topology.Algebra.Group.Quotient.Basic
 import TauCeti.Algebra.Group.Hom.Defs
 import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Comap
+public import TauCeti.Geometry.Manifold.Algebra.Quotient
+public import TauCeti.Analysis.Normed.Field.ZPowers
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Algebra.Group.Units
+public import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The function field of the multiplicative elliptic quotient

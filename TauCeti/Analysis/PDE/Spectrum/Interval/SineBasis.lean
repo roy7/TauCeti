@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Spectrum.Interval.Basic
+import TauCeti.Analysis.PDE.Spectrum.Interval.Basic
 public import TauCeti.Analysis.PDE.Spectrum.MinMax
 import TauCeti.Analysis.InnerProductSpace.Variational.EigenExpansion
 import TauCeti.MeasureTheory.Function.Lp.Basic
+public import TauCeti.Analysis.PDE.IntervalDomain
+import TauCeti.Analysis.PDE.DirichletProblem.Poincare
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Dirichlet sine basis on an interval

@@ -8,7 +8,7 @@ module
 public import TauCeti.SecondOrderArithmetic.Syntax.Semantics
 import TauCeti.ModelTheory.Semantics
 import TauCeti.Data.Fin.VecNotation
-import Mathlib.Data.Fin.Tuple.Reflection
+public import Mathlib.Data.Fin.Tuple.Reflection
 
 /-!
 # The language `L₂` of second-order arithmetic

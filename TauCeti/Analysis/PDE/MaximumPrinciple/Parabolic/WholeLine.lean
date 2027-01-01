@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.WholeSpace
+import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.WholeSpace
 import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.Basic
+import Mathlib.Analysis.Calculus.ContDiff.Comp
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The comparison principle for parabolic equations on the whole line

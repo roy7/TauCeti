@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Basic
+import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Basic
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Chevalley
 
 import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import TauCeti.Algebra.Lie.Basis.Root
+import TauCeti.Algebra.Lie.Weights.Root.String
 
 /-!
 # The root system of the pinned rational Lie algebra

@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Analysis.Complex.Euclidean.Space
 public import TauCeti.Geometry.Manifold.DifferentialForm.Torus
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
 public import TauCeti.Geometry.Symplectic.Complex.CoordinateSpace
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
-public import TauCeti.Topology.Covering.Pi
+import TauCeti.Topology.Covering.Pi
 public import Mathlib.Topology.Covering.AddCircle
 import TauCeti.Algebra.AddCircle
+import TauCeti.Geometry.Manifold.MFDeriv.Pi
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 
 /-!
 # The standard symplectic torus

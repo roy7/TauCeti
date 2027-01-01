@@ -11,7 +11,7 @@ public import Mathlib.Combinatorics.SimpleGraph.Regularity.Uniform
 public import Mathlib.Basic.Real.Basic
 public import Mathlib.Data.Fintype.Pi
 public import TauCeti.Combinatorics.SimpleGraph.Density
-public import TauCeti.Order.Partition.Pi
+import TauCeti.Order.Partition.Pi
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Tactic.Linarith
 import TauCeti.Combinatorics.Regularity.Graph.Counting

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Holder.Iterated
-public import TauCeti.Analysis.SpecialFunctions.Sigmoid
+import TauCeti.Analysis.SpecialFunctions.Sigmoid
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Analysis.SpecialFunctions.Sigmoid
 
 /-!
 # The derivatives of the sigmoid in the bounded Hölder spaces `C_b^{k,α}(ℝ)`

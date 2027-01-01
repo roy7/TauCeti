@@ -11,6 +11,10 @@ public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
 
 import TauCeti.Algebra.DirectSum.Module
 import TauCeti.RingTheory.Idempotents.DirectPower
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The graded regular nilHecke module

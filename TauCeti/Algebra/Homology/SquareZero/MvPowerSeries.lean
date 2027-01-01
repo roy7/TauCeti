@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SquareZero.AdicCompletion
-public import TauCeti.RingTheory.MvPowerSeries.LinearMap.AdicCompletion
+import TauCeti.Algebra.Homology.SquareZero.AdicCompletion
+import TauCeti.RingTheory.MvPowerSeries.LinearMap.AdicCompletion
+public import TauCeti.RingTheory.MvPowerSeries.LinearMap
+public import TauCeti.Algebra.Homology.SquareZero
+public import Mathlib.RingTheory.MvPowerSeries.Equiv
 
 /-!
 # Homology of finite free polynomial complexes read over power series

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.CosetBasis
+import TauCeti.Algebra.TypeAHeckeAlgebra.CosetBasis
 import Mathlib.LinearAlgebra.TensorProduct.Pi
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Infinite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Disjoint blocks embed in the Hecke tower

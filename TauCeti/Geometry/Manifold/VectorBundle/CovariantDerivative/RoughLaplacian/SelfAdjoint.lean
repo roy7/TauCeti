@@ -9,6 +9,8 @@ public import TauCeti.Analysis.InnerProductSpace.Variational.Form.Operator
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1
 import TauCeti.Analysis.InnerProductSpace.LaxMilgram
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The rough Laplacian as a self-adjoint operator on `L²` sections

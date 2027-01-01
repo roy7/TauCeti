@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import TauCeti.Analysis.PDE.Ellipticity.Basic
 import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 
 /-!
 # Uniform ellipticity of continuous positive-definite matrix fields on compact sets

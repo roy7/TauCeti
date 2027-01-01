@@ -6,17 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Germ
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Germ
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocallyFree
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.FiniteLocallyFree
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.FinitePresentation
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.FiniteLocallyFree
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.FinitePresentation
 public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Basic
 public import TauCeti.AlgebraicGeometry.FormalScheme.Morphisms.Flat
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Biprod
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Biprod
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Pullback.Stalk
-public import TauCeti.Topology.Sheaves.Functors
+import TauCeti.Topology.Sheaves.Functors
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Flat
 
 /-!
 # Sheaves of modules and coherent modules on a formal scheme

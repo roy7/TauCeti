@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.EMetricSpace.VariationOnFromTo
-public import TauCeti.Topology.EMetricSpace.BoundedVariation
-public import TauCeti.Topology.MetricSpace.Arclength.Basic
+import TauCeti.Topology.EMetricSpace.VariationOnFromTo
+import TauCeti.Topology.EMetricSpace.BoundedVariation
+import TauCeti.Topology.MetricSpace.Arclength.Basic
 public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
 public import Mathlib.Topology.MetricSpace.Lipschitz
 public import Mathlib.Topology.EMetricSpace.BoundedVariation

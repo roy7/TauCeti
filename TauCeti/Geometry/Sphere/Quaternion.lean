@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Quaternion.Basic
+import TauCeti.Analysis.Quaternion.Basic
 public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import Mathlib.Analysis.Quaternion
 
 /-!
 # Quaternionic tangent vector fields on the spheres `S^{4k-1}`

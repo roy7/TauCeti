@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Orientation.Indegree
-public import TauCeti.Combinatorics.Graph.Orientation.OfSimpleGraph
-public import TauCeti.Combinatorics.Network.IntervalExcess
+import TauCeti.Combinatorics.Graph.Orientation.OfSimpleGraph
+import TauCeti.Combinatorics.Network.IntervalExcess
+public import TauCeti.Combinatorics.Network.Flow
+public import TauCeti.Combinatorics.Network.Shift
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Prescribed and bounded indegree orientations

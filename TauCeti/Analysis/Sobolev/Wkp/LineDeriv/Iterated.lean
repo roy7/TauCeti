@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
 import TauCeti.Data.Fin.Tuple.Perm
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Data.Fin.Tuple.Basic
 
 /-!
 # Iterated directional derivatives on `W^{k,p}`

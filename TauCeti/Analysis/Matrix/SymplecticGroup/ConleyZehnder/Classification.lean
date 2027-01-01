@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Homotopy
+import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Homotopy
 import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Parity
 import TauCeti.Analysis.Matrix.SymplecticGroup.PolarDisc
 import Mathlib.Analysis.Normed.Module.Connected
@@ -15,6 +15,9 @@ import TauCeti.LinearAlgebra.Eigenspace.Det
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RankOne
 import TauCeti.Topology.Circle.MonotoneArc
 import TauCeti.Topology.Homotopy.Path
+public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Homotopy.Product
 
 /-!
 # The Conley–Zehnder index classifies nondegenerate symplectic paths in dimension two

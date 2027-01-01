@@ -5,16 +5,18 @@ Authors: Riccardo Brasca
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
-public import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
+import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.ContDiff.Matrix
-import TauCeti.Analysis.InnerProductSpace.Adjoint
+public import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.InnerProductSpace.OrthogonalLeftInverse
 import TauCeti.Analysis.InnerProductSpace.Trace.Free
 import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+public import TauCeti.Topology.Algebra.Module.Trace
 
 /-!
 # Jacobians at isometries and on subspaces

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Conjugation
-public import TauCeti.Geometry.Lie.Subgroup.TangentFrame
+import TauCeti.Geometry.Lie.Subgroup.Conjugation
+import TauCeti.Geometry.Lie.Subgroup.TangentFrame
+public import TauCeti.Geometry.Lie.Subgroup.LinearTangent.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The exponential map on a subgroup tangent space

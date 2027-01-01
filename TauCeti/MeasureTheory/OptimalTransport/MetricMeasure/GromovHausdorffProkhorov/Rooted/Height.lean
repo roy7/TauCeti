@@ -10,6 +10,7 @@ public import TauCeti.Topology.MetricSpace.GromovHausdorff.Diameter
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Continuity
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Rooted.Continuity
 import TauCeti.Topology.MetricSpace.Bounded
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The height of a rooted compact metric probability space

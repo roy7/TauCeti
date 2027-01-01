@@ -24,6 +24,7 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.RestrictScalars
 import TauCeti.LinearAlgebra.Complex.BasisExt
 import TauCeti.LinearAlgebra.Complex.LeviForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Osculating holomorphic coordinates

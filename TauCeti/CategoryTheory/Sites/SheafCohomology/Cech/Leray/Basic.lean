@@ -9,12 +9,13 @@ public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
 public import TauCeti.Algebra.Homology.Ext.Basic
 public import TauCeti.Algebra.Homology.ShortComplex.Injective
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.DegreeZero
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Injective
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Injective
+import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
 
 import Mathlib.Algebra.Category.Grp.AB
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughInjectives
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.ExactSequences
 
 /-!
 # Leray's acyclicity theorem for a covering of a site

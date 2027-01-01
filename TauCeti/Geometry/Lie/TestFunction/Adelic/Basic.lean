@@ -15,6 +15,7 @@ import TauCeti.Topology.Algebra.Group.LocallyConstant.CompactSupport
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
 import TauCeti.Topology.Algebra.Support
 import TauCeti.Topology.Algebra.Support.Prod
+public import TauCeti.Topology.LocallyConstant.Algebra
 
 /-!
 # Test functions on the product of a Lie group and a locally profinite group

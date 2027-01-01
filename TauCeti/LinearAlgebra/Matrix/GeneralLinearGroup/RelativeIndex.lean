@@ -12,6 +12,7 @@ import TauCeti.GroupTheory.Index.Two
 import TauCeti.GroupTheory.Subgroup.Centralizer
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Centralizer
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
+import TauCeti.Algebra.Group.Subgroup.Centralizer
 
 /-!
 # Trace and rigidity in Cartan normalizers of GL₂

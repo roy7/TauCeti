@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.Integer
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.SymmetricFour.Basic
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.Integer
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.SymmetricFour.Basic
+public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.Solver
+public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.SymmetricFour
 
 /-!
 # Cyclotomic Dixon recovery for S₄

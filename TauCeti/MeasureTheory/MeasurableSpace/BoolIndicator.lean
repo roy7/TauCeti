@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.MeasurableSpace.Constructions
-public import TauCeti.Data.Set.BoolIndicator
+import TauCeti.Data.Set.BoolIndicator
+public import Mathlib.Data.Set.BoolIndicator
 
 /-!
 # Measurability of Boolean indicators

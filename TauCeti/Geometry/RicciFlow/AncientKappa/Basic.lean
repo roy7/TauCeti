@@ -5,7 +5,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Ricci
+import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Ricci
 public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator
 public import TauCeti.Geometry.RicciFlow.Noncollapsing.Basic
 

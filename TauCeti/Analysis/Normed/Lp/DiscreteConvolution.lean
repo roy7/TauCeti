@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Lp.lpSpace
 public import Mathlib.Analysis.Normed.Operator.Bilinear
-public import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
+import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
 public import TauCeti.Analysis.Normed.Lp.L2Norm
 import TauCeti.Analysis.MeanInequalities
 import TauCeti.Analysis.MeanInequalities.Pow
@@ -15,6 +15,7 @@ import TauCeti.Analysis.Normed.Lp.WeightedSum
 import TauCeti.Analysis.PSeries.Shifted
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+public import Mathlib.Topology.Algebra.InfiniteSum.DiscreteConvolution
 
 /-!
 # Young's inequality and weighted `ℓ²` estimates for discrete convolution

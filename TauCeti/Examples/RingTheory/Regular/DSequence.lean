@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Regular.DSequence
+import TauCeti.RingTheory.Regular.DSequence
 
 /-!
 # d-sequences that are not regular, and the role of the order

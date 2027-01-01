@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Positive.Basic
+import TauCeti.Analysis.InnerProductSpace.Positive.Basic
 public import Mathlib.Analysis.InnerProductSpace.Trace
 import TauCeti.Analysis.InnerProductSpace.QuadraticForm.OpNorm
 import TauCeti.LinearAlgebra.Trace.Basic
+public import Mathlib.Analysis.InnerProductSpace.Positive
 
 /-!
 # Trace bounds for nonnegative quadratic forms

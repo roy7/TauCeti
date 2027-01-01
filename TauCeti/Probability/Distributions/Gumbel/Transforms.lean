@@ -12,6 +12,10 @@ import TauCeti.Probability.GeneratingFunction
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Moments.IntegrableExpMul
 import Mathlib.Analysis.SpecialFunctions.Gamma.Deriv
+import TauCeti.Probability.Distributions.Exponential.Basic
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
+public import Mathlib.Probability.Moments.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Transforms of the Gumbel distribution

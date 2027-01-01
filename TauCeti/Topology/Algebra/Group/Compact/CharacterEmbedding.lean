@@ -9,6 +9,7 @@ public import Mathlib.GroupTheory.Torsion
 public import Mathlib.Topology.Algebra.Group.CompactOpen
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Compact groups of characters

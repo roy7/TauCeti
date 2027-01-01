@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Geometry.Toric.Algebraic.Examples.AffinePlane.Basic
 public import TauCeti.Geometry.Toric.Analytic.Examples.AffineRay
-public import TauCeti.Geometry.Toric.Analytic.Fan.Product.Manifold
+import TauCeti.Geometry.Toric.Analytic.Fan.Product.Manifold
+public import TauCeti.Geometry.Toric.Analytic.Fan.Product.Basic
 
 /-!
 # The analytic affine plane

@@ -8,17 +8,18 @@ module
 public import TauCeti.Algebra.Homology.ModuleCat.Exact
 public import TauCeti.Algebra.Homology.ModuleCat.HomologyOfDEqZero
 public import TauCeti.Algebra.Homology.ModuleCat.MatrixBaseChange
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Basic
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Basic
 public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Fold
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Homology
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Transpose
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Homology
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.Transpose
 public import TauCeti.LinearAlgebra.Determinant.Exact
 public import TauCeti.LinearAlgebra.TensorProduct.Dual
 import TauCeti.Algebra.Homology.ModuleCat.Finrank
 import TauCeti.LinearAlgebra.Exact
-import TauCeti.LinearAlgebra.ExteriorPower.Basic
+public import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.LinearAlgebra.LinearIndependent.Fin
 import TauCeti.RingTheory.PicardGroup.Contraction
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
 
 /-!
 # The determinant line of a two-periodic or bounded complex

@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Mixed
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Mixed
+public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.BotOrdinal
+import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Adjunction.OrdinalSum
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.OrdinalSum
+import TauCeti.CategoryTheory.Bicategory.Functor.Cat
 
 /-!
 # Bottom-preserving ordinal sum and mixed right whiskering

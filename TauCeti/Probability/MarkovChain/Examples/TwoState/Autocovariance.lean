@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.MarkovChain.Examples.TwoState
-public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Process.Markov.Chain
 public import Mathlib.Probability.Moments.Covariance
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.Probability.MarkovChain.Autocovariance
 import TauCeti.Probability.MarkovChain.Examples.TwoState.AsymptoticVariance
 import TauCeti.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The autocovariances of the two-state chain

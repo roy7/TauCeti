@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Oper.Algebroid
-public import TauCeti.Algebra.AlgebraicGroup.Oper.Isomonodromy
+import TauCeti.Algebra.AlgebraicGroup.Oper.Isomonodromy
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Deformation
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.LeviDecomposition.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Isomonodromy
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # First-order deformations of an oper and source-fixed isomorphisms

@@ -7,10 +7,10 @@ module
 
 public import Mathlib.Analysis.Analytic.Composition
 public import Mathlib.Analysis.Analytic.Polynomial
-public import TauCeti.Data.Set.Lattice
-public import TauCeti.Data.SignType.Basic
+import TauCeti.Data.Set.Lattice
+import TauCeti.Data.SignType.Basic
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
-public import TauCeti.MeasureTheory.SetAlgebra
+import TauCeti.MeasureTheory.SetAlgebra
 
 /-!
 # Semianalytic sets

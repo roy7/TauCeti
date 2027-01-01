@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.FiniteDimensional
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.FiniteDimensional
+import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.FiniteDimensional
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.FiniteDimensional
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.PointTwist
 public import TauCeti.Topology.Sheaves.Cech.Skyscraper.Quotient
+public import TauCeti.Topology.Sheaves.Cech.Skyscraper.Basic
+public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 
 /-!
 # The cohomology sequence of a point twist

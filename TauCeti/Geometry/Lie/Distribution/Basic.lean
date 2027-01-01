@@ -17,6 +17,9 @@ import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CountableSeminorms
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.FunctionalFamily
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The convolution algebra of compactly supported distributions on a Lie group

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Species.FiniteDualization
-public import TauCeti.RepresentationTheory.Species.RankTwo.FiniteType
-public import TauCeti.RepresentationTheory.Species.RankTwo.LeftRank
+import TauCeti.RepresentationTheory.Species.RankTwo.FiniteType
+import TauCeti.RepresentationTheory.Species.RankTwo.LeftRank
 import TauCeti.CategoryTheory.Preadditive.Indecomposable.Skeleton
+public import TauCeti.RepresentationTheory.Species.RankTwo.Classes
 
 /-!
 # Finite dualization in finite representation type

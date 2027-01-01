@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Injective.Model
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Resolution.SumTotal
+import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Injective.Model
+import TauCeti.Algebra.Homology.Curved.Module.Right.Resolution.SumTotal
+public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Injective.Basic
+import TauCeti.CategoryTheory.Triangulated.Orthogonal.Localization
+import TauCeti.Algebra.Homology.Curved.Module.Right.Cone.Triangulated
+public import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
+public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The graded-injective model of the coderived category

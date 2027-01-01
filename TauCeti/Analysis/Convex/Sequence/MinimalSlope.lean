@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Sequence.Truncation
+import TauCeti.Analysis.Convex.Sequence.Truncation
 import TauCeti.Analysis.Convex.Sequence.FirstBreak
 import Mathlib.Data.Set.Finite.Lemmas
+public import TauCeti.Analysis.Convex.Sequence.Vertex
 
 /-!
 # The initial minimal slope of a lower convex envelope

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Reciprocity
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Standard.Comparison
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Reciprocity
+import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Standard.Comparison
 import TauCeti.RingTheory.Length.Free
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Basic
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Basic
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Multiplicity
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # BGG reciprocity for quasihereditary orders

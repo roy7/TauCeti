@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Orthonormal
-public import TauCeti.RepresentationTheory.Compact.RepresentativeDensity
-public import TauCeti.RepresentationTheory.Compact.UnitaryModel
-public import TauCeti.RepresentationTheory.Continuous.Unitary.HilbertSum
-public import TauCeti.RepresentationTheory.Continuous.Unitary.Hom
+import TauCeti.RepresentationTheory.Compact.RepresentativeDensity
+import TauCeti.RepresentationTheory.Compact.UnitaryModel
+import TauCeti.RepresentationTheory.Continuous.Unitary.HilbertSum
+import TauCeti.RepresentationTheory.Continuous.Unitary.Hom
+import TauCeti.RepresentationTheory.Continuous.Hom
+public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Topology.Algebra.Group.NoSmallSubgroups
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Small-kernel and faithful unitary representations of compact Hausdorff groups

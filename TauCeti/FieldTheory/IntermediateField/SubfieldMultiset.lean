@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IntermediateField.Algebraic
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.PrimitiveElement
+import TauCeti.FieldTheory.IntermediateField.Adjoin.PrimitiveElement
 public import TauCeti.FieldTheory.IntermediateField.Isomorphic
 public import TauCeti.FieldTheory.IntermediateField.Map
 

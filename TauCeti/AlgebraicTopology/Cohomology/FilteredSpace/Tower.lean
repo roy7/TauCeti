@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Tower.MittagLeffler.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.FilteredSpace
+import TauCeti.AlgebraicTopology.Cohomology.FilteredSpace
 public import TauCeti.AlgebraicTopology.Cohomology.Tower
 public import TauCeti.AlgebraicTopology.Singular.CompactSupport
+public import TauCeti.AlgebraicTopology.Cohomology.Relative
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cohomology of a filtered space and of its stages

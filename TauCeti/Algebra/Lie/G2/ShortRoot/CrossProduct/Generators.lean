@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Basic
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
+public import TauCeti.Algebra.Lie.G2.ShortRoot.Basic
 
 /-!
 # Invariance of the G2 tensors under the root elements and torus

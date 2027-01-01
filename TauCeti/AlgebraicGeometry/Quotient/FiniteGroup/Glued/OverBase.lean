@@ -10,6 +10,8 @@ public import Mathlib.AlgebraicGeometry.Noetherian
 public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Basic
 import TauCeti.AlgebraicGeometry.Restrict
 import TauCeti.RingTheory.Invariant.FiniteType
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Affine
+import TauCeti.RingTheory.Invariant.Basic
 
 /-!
 # Glued finite group quotients over a base

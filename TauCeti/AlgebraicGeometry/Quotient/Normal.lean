@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Quotient.Affine
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
 import TauCeti.RingTheory.Invariant.Normal.Basic
 import TauCeti.RingTheory.Localization.Reduced
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Normality of invariant spectra

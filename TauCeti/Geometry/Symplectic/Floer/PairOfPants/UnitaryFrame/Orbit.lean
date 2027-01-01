@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Existence
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pullback
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.UnitaryFrame
+import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Existence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pullback
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.UnitaryFrame
 import TauCeti.Geometry.Manifold.Instances.AddCircle.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Frame
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.Topology.Instances.Real.Periodic
+public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Frame
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Unitary frames along a pair of pants which are unitary orbit frames on the ends

@@ -6,8 +6,9 @@ Authors: Fedor K. Popov, jcguu95
 module
 
 public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Basic
-public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Action
+import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Action
 public import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Weak-module representations of the mode Lie algebra

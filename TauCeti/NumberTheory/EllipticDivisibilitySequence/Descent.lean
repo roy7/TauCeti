@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.EllipticDivisibilitySequence.Recurrence
+import TauCeti.NumberTheory.EllipticDivisibilitySequence.Recurrence
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
+public import Mathlib.NumberTheory.EllipticDivisibilitySequence
 
 /-!
 # An elliptic net from its two doubling recurrences

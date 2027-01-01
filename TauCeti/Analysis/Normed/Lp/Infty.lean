@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Analysis.Normed.Group.Ultra
 public import Mathlib.Analysis.Normed.Lp.lpSpace
-public import TauCeti.Topology.Algebra.Module.ClosedSubmodule
+import TauCeti.Topology.Algebra.Module.ClosedSubmodule
 import Mathlib.Topology.MetricSpace.UniformConvergence
-import TauCeti.Analysis.Normed.Lp.Basic
+public import TauCeti.Analysis.Normed.Lp.Basic
 import TauCeti.Topology.ContinuousMap.Ascoli
 import TauCeti.Topology.MetricSpace.Bounded
 

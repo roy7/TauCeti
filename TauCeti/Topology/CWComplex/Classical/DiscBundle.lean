@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Topology.CWComplex.Classical.Finite
-public import TauCeti.Topology.VectorBundle.Contractible
+import TauCeti.Topology.VectorBundle.Contractible
 import Mathlib.Analysis.Convex.Contractible
 import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 import TauCeti.Topology.CWComplex.Classical.Image
@@ -15,6 +15,7 @@ import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
 import TauCeti.Topology.FiberBundle.Separation
 import TauCeti.Topology.MetricSpace.Isometry.Basic
 import TauCeti.Topology.Separation.InvFunOn
+public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
 
 /-!
 # The disc bundle of a vector bundle over a CW complex

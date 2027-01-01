@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Stallings.Fold.Cardinality
-public import TauCeti.Combinatorics.Graph.Stallings.Fold.Subgroup
+import TauCeti.Combinatorics.Graph.Stallings.Fold.Cardinality
+import TauCeti.Combinatorics.Graph.Stallings.Fold.Subgroup
+public import TauCeti.Combinatorics.Graph.Stallings.Fold.Basic
 
 /-!
 # Finite Stallings folding

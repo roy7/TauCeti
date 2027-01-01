@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Homology.ModelCategory.KInjective.Resolution
 public import TauCeti.AlgebraicTopology.DGNerve.Nerve
 public import TauCeti.CategoryTheory.DG.CochainComplex.KInjective
+import TauCeti.AlgebraicTopology.DGNerve.Quasicategory
+public import TauCeti.CategoryTheory.DG.QuasiEquivalence
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Complexes in the K-injective enhancement of the derived category

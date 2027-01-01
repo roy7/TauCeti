@@ -16,6 +16,7 @@ import TauCeti.Probability.Ergodic.Bernoulli.Action
 import TauCeti.Probability.Ergodic.Kingman
 import TauCeti.Logic.Equiv.Pi
 import TauCeti.Probability.ProductMeasure
+import TauCeti.Probability.Process.Tail.ProperAction
 
 /-!
 # First-passage percolation: the time constant

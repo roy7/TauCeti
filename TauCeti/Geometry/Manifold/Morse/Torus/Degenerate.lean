@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.MinCriticalCount
-public import TauCeti.Geometry.Manifold.Morse.Torus.Basic
+import TauCeti.Geometry.Manifold.Morse.Torus.Basic
 import TauCeti.Geometry.Manifold.Diffeomorph.Pi
 import TauCeti.Geometry.Manifold.Morse.Perfect
+import TauCeti.Topology.Circle.AddCircle
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Geometry.Manifold.IsManifold.Pi
+public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # A function with three critical points on the two-torus

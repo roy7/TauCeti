@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.StronglyMeasurable.BoundedFn
-public import TauCeti.Probability.Martingale.MaximalInequality.Family
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.BoundedFn
+import TauCeti.Probability.Martingale.MaximalInequality.Family
 import TauCeti.Probability.Martingale.Basic
 import TauCeti.Probability.Martingale.TotallyBounded
+import TauCeti.Probability.Martingale.MaximalInequality.Weighted
+public import TauCeti.Probability.Martingale.OnCover
+public import TauCeti.Analysis.Normed.Lp.Infty
 
 /-!
 # Doob's inequality in the Bochner spaces `Lᵖ(Ω; ℓ^∞)`

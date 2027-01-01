@@ -12,6 +12,7 @@ import TauCeti.Combinatorics.SimpleGraph.Connectivity.Finite
 import TauCeti.Combinatorics.SimpleGraph.Degree
 import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Cycle
 import TauCeti.Combinatorics.SimpleGraph.Finite
+import TauCeti.Combinatorics.SimpleGraph.CycleGraph
 
 /-!
 # Elementary edge sets

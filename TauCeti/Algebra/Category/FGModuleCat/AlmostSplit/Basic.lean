@@ -8,10 +8,10 @@ module
 public import Mathlib.Algebra.Category.FGModuleCat.Basic
 public import Mathlib.CategoryTheory.Preadditive.Injective.Basic
 public import Mathlib.RingTheory.Artinian.Defs
-public import TauCeti.Algebra.Category.FGModuleCat.Minimal
-public import TauCeti.Algebra.Module.ProjectiveCover.Simple
+import TauCeti.Algebra.Category.FGModuleCat.Minimal
+import TauCeti.Algebra.Module.ProjectiveCover.Simple
 public import TauCeti.CategoryTheory.FinitelyPresentedFunctor.AlmostSplit
-public import TauCeti.CategoryTheory.IrreducibleMorphism
+import TauCeti.CategoryTheory.IrreducibleMorphism
 import Mathlib.RingTheory.HopkinsLevitzki
 import TauCeti.Algebra.Category.FGModuleCat.Injective
 import TauCeti.Algebra.Category.FGModuleCat.KrullSchmidt
@@ -21,6 +21,10 @@ import TauCeti.Algebra.Category.ModuleCat.KrullSchmidt
 import TauCeti.CategoryTheory.AlmostSplit.Equivalence
 import TauCeti.CategoryTheory.AlmostSplit.Irreducible.Basic
 import TauCeti.CategoryTheory.Preadditive.Radical.Basic
+import TauCeti.Algebra.Module.Projective.Local
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.CategoryTheory.Functor.RingEquivEnd
+import TauCeti.LinearAlgebra.End.Basic
 
 /-!
 # Source and sink maps in `FGModuleCat`

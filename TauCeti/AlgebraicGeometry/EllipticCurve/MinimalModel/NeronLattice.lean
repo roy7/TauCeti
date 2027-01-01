@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.RealPeriod
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Reduced
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Reduced
 public import TauCeti.AlgebraicGeometry.EllipticCurve.RealPeriod.ComponentCount
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Discriminant
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Real
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Discriminant
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Real
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.GlobalExistence
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Integral
+public import TauCeti.NumberTheory.ModularForms.Petersson.Discriminant
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Conjugation
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Lattice
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+public import TauCeti.Algebra.Module.ZLattice.RealPeriod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The Néron lattice of an elliptic curve over `ℚ`

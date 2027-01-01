@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.Integral.Torsion.Basic
+import TauCeti.RingTheory.Perfectoid.Integral.Torsion.Basic
 public import TauCeti.RingTheory.Perfectoid.PreTilt.ValuationRing
 import TauCeti.RingTheory.AdicCompletion.Basic
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import TauCeti.RingTheory.Valuation.ValuationRing.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integral perfectoid valuation rings and their tilts

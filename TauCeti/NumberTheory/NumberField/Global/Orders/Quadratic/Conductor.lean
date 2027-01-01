@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.Orders.Discriminant
 import Mathlib.LinearAlgebra.Unimodular
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The conductor form of quadratic orders

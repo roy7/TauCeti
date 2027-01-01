@@ -14,6 +14,8 @@ import TauCeti.Topology.CellularSet.InverseSet.Normed
 import TauCeti.Topology.Separation.InvFunOn
 import TauCeti.Topology.Sphere.Shrink
 import TauCeti.Topology.Sphere.Stereographic
+import TauCeti.AlgebraicTopology.Sphere.Zero
+import Mathlib.Analysis.Normed.Module.Connected
 
 /-!
 # Inverse sets of maps into spheres are cellular

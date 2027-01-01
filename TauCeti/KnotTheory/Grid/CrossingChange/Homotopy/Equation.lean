@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.Unpaired
-public import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.SameSide
-public import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.Mixed
+import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.Unpaired
+import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.SameSide
+import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.Mixed
 import TauCeti.Algebra.BigOperators.Finset.Pairing
+public import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.Recut
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.SameSideRecut
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The homotopy equation of a crossing change

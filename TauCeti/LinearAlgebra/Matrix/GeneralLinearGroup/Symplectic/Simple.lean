@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Iwasawa
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Iwasawa
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Perfect
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Primitive
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Projective
+import TauCeti.GroupTheory.GroupAction.Iwasawa
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Iwasawa
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Perfect
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Primitive
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Projective
 import TauCeti.GroupTheory.NormalSubgroup.Perfect.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Center
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Simplicity of the projective symplectic groups

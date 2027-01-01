@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.SelfDual
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.SelfDual
 import TauCeti.NumberTheory.NumberField.Global.Adeles.PontryaginDual
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.SchwartzBruhat.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.SelfDualHaar
 
 /-!
 # The self-dual measure on the adeles for characters trivial on `K`

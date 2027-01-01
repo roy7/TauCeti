@@ -8,6 +8,12 @@ module
 public import TauCeti.Algebra.Lie.InvariantForm.RootPlane.RootPairing
 public import Mathlib.LinearAlgebra.RootSystem.Base
 import TauCeti.LinearAlgebra.RootSystem.Positive
+import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Center
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 
 /-!
 # Distinct root planes have roots distinct up to sign, and are counted by positive roots

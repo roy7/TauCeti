@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.ColumnRowPartitioned
-public import TauCeti.NumberTheory.Cyclotomic.TightFrame.Orbit
-public import TauCeti.NumberTheory.Cyclotomic.TightFrame.PairReplacement
-import TauCeti.Logic.Equiv.Set
+import TauCeti.LinearAlgebra.Matrix.ColumnRowPartitioned
+import TauCeti.NumberTheory.Cyclotomic.TightFrame.Orbit
+import TauCeti.NumberTheory.Cyclotomic.TightFrame.PairReplacement
+public import TauCeti.Logic.Equiv.Set
+import TauCeti.RingTheory.Trace.EmbeddingsMatrix
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.Trace.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Analysis.Complex.Norm
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The cyclotomic tight frame of corrected length

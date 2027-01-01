@@ -6,16 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Aut
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChange
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisDescent
+import TauCeti.AlgebraicGeometry.EllipticCurve.Aut
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisDescent
 public import TauCeti.AlgebraicGeometry.EllipticCurve.NodePolynomial
-public import TauCeti.FieldTheory.Galois.Restriction
-public import TauCeti.RingTheory.Norm.Quadratic
+import TauCeti.FieldTheory.Galois.Restriction
+import TauCeti.RingTheory.Norm.Quadratic
 -- Proof-only: `Point.cast_some`, the coordinates of a point transported along `AddEquiv.cast`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Basic
 import TauCeti.Data.Nat.Cast.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.VariableChange
+public import TauCeti.FieldTheory.Galois.Basic
+public import Mathlib.RingTheory.Trace.Defs
 
 /-!
 # The quadratic twist of a Weierstrass curve: definition and invariants

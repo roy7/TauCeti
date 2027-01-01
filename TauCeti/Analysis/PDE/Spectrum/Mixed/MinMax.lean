@@ -7,8 +7,15 @@ module
 
 public import TauCeti.Analysis.PDE.Spectrum.Mixed.Basic
 public import TauCeti.Analysis.PDE.Spectrum.MinMax
-public import TauCeti.Analysis.PDE.Spectrum.Operator.Mixed
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov
+import TauCeti.Analysis.PDE.Spectrum.Operator.Mixed
+import TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov
+import TauCeti.Analysis.InnerProductSpace.Variational.MinMax
+import TauCeti.Analysis.Normed.Operator.Coercive
+import TauCeti.MeasureTheory.Function.L2Space
+import TauCeti.Analysis.InnerProductSpace.OrthogonalFamily
+import TauCeti.Analysis.InnerProductSpace.Spectrum
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The min–max principle for the mixed eigenvalues

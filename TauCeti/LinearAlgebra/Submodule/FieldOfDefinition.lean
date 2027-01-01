@@ -12,6 +12,7 @@ public import TauCeti.InformationTheory.Coding.InformationSet
 
 import TauCeti.InformationTheory.Coding.Systematic.Basic
 import TauCeti.LinearAlgebra.Span.IntegralDescent
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Subspaces of `ι → K` defined over a subfield

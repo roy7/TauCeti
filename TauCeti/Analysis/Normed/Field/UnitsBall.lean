@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Field.RootsOfUnity
+import TauCeti.Analysis.Normed.Field.RootsOfUnity
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # Units near one in an ultrametric normed field

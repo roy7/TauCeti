@@ -9,6 +9,12 @@ import TauCeti.Topology.Spectral.Limits.Maps
 import TauCeti.Topology.Spectral.Limits.Detection
 import Mathlib.CategoryTheory.Functor.OfSequence
 import Mathlib.Topology.Order.UpperLowerSetTopology
+import TauCeti.Topology.Spectral.Limits.Basic
+import TauCeti.Topology.Category.TopCat.Limits.Compact
+import TauCeti.Topology.Spectral.ConstructibleTopology
+import TauCeti.Topology.Spectral.PatchCriterion
+import TauCeti.Topology.Spectral.Prespectral
+import TauCeti.Topology.Spectral.SpectralMap
 
 /-!
 # Checks for maps and finite-stage detection in spectral limits

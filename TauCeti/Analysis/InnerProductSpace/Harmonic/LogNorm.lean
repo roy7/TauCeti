@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Harmonicity of the logarithm of the norm in two dimensions

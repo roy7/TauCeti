@@ -7,9 +7,17 @@ module
 
 public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Basic
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Commutative
-public import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Commutative
+import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.BaseChange
 import TauCeti.Algebra.Coalgebra.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Representation.GeometricSemisimplePoint
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Recognizing groups of multiplicative type from geometric points

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Module.AuslanderReiten.Transpose
 public import TauCeti.Algebra.MonoidAlgebra.Dual
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Auslander--Reiten transpose over a finite group algebra

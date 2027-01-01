@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Range
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.ClassQuotient
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.OpenSubgroup
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Range
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.ClassQuotient
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.OpenSubgroup
 import TauCeti.NumberTheory.Chebotarev.RamifiedPrimes
 import TauCeti.NumberTheory.LocalField.PowerSubgroup.Open
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Norm
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.Subgroup
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.Units
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Openness of idele norms and finite index of idele-class norms

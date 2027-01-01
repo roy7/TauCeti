@@ -11,6 +11,7 @@ public import Mathlib.InformationTheory.KullbackLeibler.Basic
 import TauCeti.Analysis.Calculus.BumpFunction.DerivativeApproximation
 import TauCeti.InformationTheory.KullbackLeibler.Variational
 import TauCeti.Probability.Moments.IntegrableExpMul
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Donsker–Varadhan formula over smooth compactly supported functions

@@ -9,6 +9,7 @@ public import Mathlib.Topology.Subpath
 public import TauCeti.AlgebraicTopology.Homotopy.Relative.Group
 public import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
 import TauCeti.Topology.UnitInterval
+import TauCeti.Topology.Category.TopPair
 
 /-!
 # Base-point change for relative homotopy groups

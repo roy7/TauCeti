@@ -9,7 +9,7 @@ public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Sum
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Representable
 public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Jacobi.Basic
-public import TauCeti.AlgebraicGeometry.PicardFunctor.MultiplicativeAbel
+import TauCeti.AlgebraicGeometry.PicardFunctor.MultiplicativeAbel
 
 /-!
 # The Abel–Jacobi maps of degree `d`

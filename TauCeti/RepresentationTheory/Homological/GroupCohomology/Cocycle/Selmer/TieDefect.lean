@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Length
-public import TauCeti.Algebra.Module.ScalarDifference
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+import TauCeti.Algebra.Module.ScalarDifference
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Basic
-public import TauCeti.RingTheory.DiscreteValuationRing.KernelLength
+import TauCeti.RingTheory.DiscreteValuationRing.KernelLength
 import Mathlib.LinearAlgebra.Quotient.Basic
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+import Mathlib.Basic.NNReal.Defs
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # Tie relations and kernel-length bounds for cocycle Selmer modules

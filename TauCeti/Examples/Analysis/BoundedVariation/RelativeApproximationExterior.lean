@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Ball
-public import TauCeti.Analysis.BoundedVariation.RelativeSmoothApproximation
+import TauCeti.Analysis.BoundedVariation.Ball
+import TauCeti.Analysis.BoundedVariation.RelativeSmoothApproximation
 public import TauCeti.Analysis.BoundedVariation.Space
 import TauCeti.MeasureTheory.Group.Measure
+public import TauCeti.Analysis.BoundedVariation.Perimeter
 
 /-!
 # The exterior of a ball: finite perimeter without bounded variation

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Basic
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.ExteriorPower.Quotient
+import TauCeti.NumberTheory.NumberField.HermitianBundle.ExteriorPower.Quotient
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.Submodule
 
 /-!
 # The degree along a saturated sub-bundle

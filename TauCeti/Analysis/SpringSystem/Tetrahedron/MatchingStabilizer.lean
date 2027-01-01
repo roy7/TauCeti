@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.SpringSystem.Tetrahedron.Restriction
 public import TauCeti.GroupTheory.Perm.FinFour.Matching
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The spring tetrahedron restricted to the stabilizer of a perfect matching

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Thom.FiberwiseEquiv
-public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Naturality
+import TauCeti.Topology.VectorBundle.Thom.FiberwiseEquiv
+import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Naturality
 import TauCeti.Topology.VectorBundle.Thom.Attachment.Finrank
+public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Descent
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # Disc-sphere pairs, bundle isomorphisms and orientation-twisted homology

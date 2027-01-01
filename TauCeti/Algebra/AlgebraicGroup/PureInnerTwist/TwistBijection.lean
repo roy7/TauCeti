@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.PureInnerTwist.Automorphism
+import TauCeti.Algebra.AlgebraicGroup.PureInnerTwist.Automorphism
 public import TauCeti.Algebra.AlgebraicGroup.PureInnerTwist.Cohomology
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The twist bijection for a pure inner twist

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.KnotTheory.Grid.XHomotopy.Basic
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
+import TauCeti.KnotTheory.Grid.Rectangle.Annulus.Basic
+import TauCeti.KnotTheory.Grid.Rectangle.Swap
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The diagonal of the `X`-marking anticommutator

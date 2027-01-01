@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Monodromy.Classes
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pullback
 public import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Path
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Monodromy classes of pulled-back covers

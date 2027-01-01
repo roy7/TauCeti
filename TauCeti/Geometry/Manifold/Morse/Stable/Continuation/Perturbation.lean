@@ -14,6 +14,10 @@ import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.OrderedFlow
 import TauCeti.Geometry.Manifold.SmoothApprox.Basic
 import TauCeti.Topology.Algebra.MulAction.Basic
 import TauCeti.Topology.Homotopy.Trans
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Perturbing a map between sublevels to a Morse–Smale map

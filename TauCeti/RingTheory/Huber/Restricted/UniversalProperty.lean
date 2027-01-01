@@ -8,7 +8,7 @@ module
 public import TauCeti.RingTheory.Huber.Restricted.ModuleTopology
 public import Mathlib.Topology.Algebra.InfiniteSum.Module
 public import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
-public import TauCeti.Topology.Algebra.Equicontinuity
+import TauCeti.Topology.Algebra.Equicontinuity
 
 /-!
 # The universal property of restricted series with module coefficients

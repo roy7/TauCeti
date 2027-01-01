@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HeckeRing.GLn.Padic.Localization
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Checks for the central localization of the local Hecke ring of `GL_n`

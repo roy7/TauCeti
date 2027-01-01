@@ -8,8 +8,10 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.ConstantTerm
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.HomLocalDatum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.LocalDatum
-public import TauCeti.NumberTheory.ThetaLift.StandardData.ReadsAt
-public import TauCeti.NumberTheory.ThetaLift.StandardData.Tame
+import TauCeti.NumberTheory.ThetaLift.StandardData.ReadsAt
+import TauCeti.NumberTheory.ThetaLift.StandardData.Tame
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
 
 /-!
 # Plane data and their constant terms

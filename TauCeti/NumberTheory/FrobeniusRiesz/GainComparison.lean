@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.FrobeniusRiesz.SplitRamification
+import TauCeti.NumberTheory.FrobeniusRiesz.SplitRamification
+public import TauCeti.NumberTheory.FrobeniusRiesz.PrimeSide
+public import Mathlib.NumberTheory.PrimeCounting
 
 /-!
 # Comparing Frobenius Riesz sums with local gains

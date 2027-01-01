@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Semicircle.LocationScale
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LinearStatistic.LoopEquation
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LinearStatistic.LoopEquation
 import TauCeti.Probability.Distributions.Gaussian.Integrable
 import TauCeti.Probability.Distributions.Gaussian.Pi
 import TauCeti.Probability.Distributions.Semicircle.Chebyshev
@@ -15,6 +15,10 @@ import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LinearStatistic.Basic
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LinearStatistic.Fluctuation
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LinearStatistic.Mean
 import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Basic
+import TauCeti.MeasureTheory.Constructions.Pi
+public import Mathlib.Analysis.Matrix.Spectrum
+public import Mathlib.RingTheory.Polynomial.Chebyshev
 
 /-!
 # Linearization of the loop equations of the Gaussian ensembles

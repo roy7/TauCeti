@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Grading
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous.Dimension
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous.Dimension
+public import TauCeti.LinearAlgebra.GradedDimension.Series
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Graded dimensions of coloured polynomial summands

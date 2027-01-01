@@ -9,9 +9,10 @@ public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.ExceptionalPri
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Cutoff
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.InducedPrime
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.SmallNonsplitPrimes
-public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
+import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
 
 import TauCeti.Data.Finset.Image
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Marked sets of induced primes

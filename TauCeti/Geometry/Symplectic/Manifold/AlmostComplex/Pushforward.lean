@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Extension
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Extension
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pushing almost complex structures forward along partial diffeomorphisms

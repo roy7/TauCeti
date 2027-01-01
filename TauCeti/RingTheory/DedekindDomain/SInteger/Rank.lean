@@ -9,10 +9,11 @@ import Mathlib.GroupTheory.IndexNSmul
 import Mathlib.GroupTheory.FiniteAbelian.Basic
 import Mathlib.LinearAlgebra.Dimension.Localization
 import TauCeti.GroupTheory.Index.NSmul
-public import TauCeti.RingTheory.ClassGroup.Basic
-import TauCeti.RingTheory.DedekindDomain.Factorization
+import TauCeti.RingTheory.ClassGroup.Basic
+public import TauCeti.RingTheory.DedekindDomain.Factorization
 import TauCeti.RingTheory.DedekindDomain.SInteger.Power
 public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+import TauCeti.RingTheory.DedekindDomain.ValuationOfNeZero
 
 /-!
 # The rank of the S-unit group

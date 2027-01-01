@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.SimpleRoots.Covering
+import TauCeti.Analysis.Polynomial.SimpleRoots.Covering
 public import Mathlib.Algebra.Polynomial.FieldDivision
 import Mathlib.Analysis.Analytic.Constructions
 import TauCeti.Algebra.Polynomial.Roots
+public import Mathlib.Analysis.Analytic.Basic
 
 /-!
 # Analytic roots with constant multiplicity

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.CylinderAction.Exact
-public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.NearbyLoops
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction.Exact
+import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.NearbyLoops
 import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
 
 /-!
 # The energy of a Floer cylinder in a weakly exact symplectic manifold

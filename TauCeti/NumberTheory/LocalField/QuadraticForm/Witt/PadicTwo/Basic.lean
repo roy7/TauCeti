@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.ResidueParity
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Witt.Basic
+import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Witt.Basic
 import TauCeti.NumberTheory.HilbertSymbol.Pfister
+public import TauCeti.NumberTheory.Padics.Basic
 
 /-!
 # The Witt ring of `ℚ_2`

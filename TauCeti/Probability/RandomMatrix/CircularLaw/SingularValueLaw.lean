@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
 public import TauCeti.Analysis.Matrix.SpectralMeasure.SingularValues
 public import TauCeti.Probability.Distributions.CircularLaw
-public import TauCeti.Probability.RandomMatrices.Ginibre.ShiftedResolventLimit
+import TauCeti.Probability.RandomMatrices.Ginibre.ShiftedResolventLimit
 import TauCeti.Analysis.Matrix.SpectralMeasure.HermitianDilation
 import TauCeti.Analysis.SpecialFunctions.Integrability.Log
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Inversion
@@ -17,6 +17,13 @@ import TauCeti.Probability.RandomMatrix.CircularLaw.LogarithmicPotential
 import TauCeti.Probability.RandomMatrix.CircularLaw.PseudoVariance
 import TauCeti.Probability.RandomMatrix.CircularLaw.Replacement.AlmostSure
 import Mathlib.Probability.ProductMeasure
+public import TauCeti.Probability.RandomMatrix.CircularLaw.SelfConsistency
+public import TauCeti.Probability.RandomMatrix.ShiftedMatrix
+import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
+public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Almost-sure limits of shifted singular-value laws

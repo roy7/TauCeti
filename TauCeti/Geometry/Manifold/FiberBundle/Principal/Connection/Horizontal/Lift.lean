@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Geometry.Lie.Evolution
 public import TauCeti.Geometry.Manifold.ContMDiff.Curve
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Horizontal.Map
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Horizontal.Map
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Horizontal.Section
-public import TauCeti.Geometry.Manifold.MFDeriv.Curve
+import TauCeti.Geometry.Manifold.MFDeriv.Curve
 import TauCeti.Analysis.SpecialFunctions.SmoothLowerTruncation
 import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.Velocity
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pullback
+public import TauCeti.Geometry.Manifold.Distribution.Horizontal
 
 /-!
 # Existence of horizontal lifts and parallel transport

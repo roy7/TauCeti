@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Basic
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Basic
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Chains
 public import TauCeti.AlgebraicTopology.Cellular.Boundary
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Zero
+import TauCeti.AlgebraicTopology.Singular.Twisted.Zero
+import TauCeti.AlgebraicTopology.Singular.Twisted.Additivity.Relative
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Contractible
+import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
 
 /-!
 # The cellular chain group with local coefficients is a coproduct of fibres, one per cell

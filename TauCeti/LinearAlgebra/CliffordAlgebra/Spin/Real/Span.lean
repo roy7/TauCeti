@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.BaseChange
 import TauCeti.LinearAlgebra.CliffordAlgebra.ReflectionLift
 -- Private: the definiteness of a real anisotropic form is used only inside proofs.
 import TauCeti.LinearAlgebra.QuadraticForm.Real
+public import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # Definite real Spin groups span the even Clifford algebra

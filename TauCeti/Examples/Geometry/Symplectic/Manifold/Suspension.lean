@@ -5,17 +5,30 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Torus
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Rank
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.PeriodSpecialization
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Chamber
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.CircleLift
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Torus
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.Rank
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.PeriodSpecialization
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Chamber
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.CircleLift
 import TauCeti.AlgebraicTopology.Singular.MappingTorus.Refl
 import TauCeti.AlgebraicTopology.Singular.Torus.AddCircle
 import TauCeti.Analysis.SpecialFunctions.Complex.Circle.Inner
 import TauCeti.Dynamics.TorusAutomorphism.FixedPointIndex
 import TauCeti.Geometry.Symplectic.Manifold.PeriodPerturbation
 import TauCeti.Geometry.Symplectic.Manifold.Torus.Basic
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.PerturbedZeta
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinC.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Rotation
+public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Geometry.Manifold.IsManifold.Pi
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.PowerSeries.WellKnown
+import TauCeti.LinearAlgebra.BilinearForm.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Examples: the product `S¹ × Y` and the symplectic suspension of a surface map

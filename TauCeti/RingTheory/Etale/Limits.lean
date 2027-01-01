@@ -10,7 +10,7 @@ public import Mathlib.RingTheory.Etale.Finite
 public import Mathlib.RingTheory.Etale.Pi
 public import Mathlib.RingTheory.RingHom.Etale
 public import Mathlib.RingTheory.RingHom.Finite
-public import TauCeti.RingTheory.Etale.Equalizer
+import TauCeti.RingTheory.Etale.Equalizer
 
 /-!
 # Finite limits of finite étale algebras

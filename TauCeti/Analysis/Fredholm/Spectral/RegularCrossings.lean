@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Spectral.Crossing
+import TauCeti.Analysis.Fredholm.Spectral.Crossing
 import TauCeti.Analysis.Fredholm.SelfAdjoint
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Signature
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.Topology.Order.Interval.Basic
 import TauCeti.Topology.Order.Interval.Jumps
+public import TauCeti.Analysis.Fredholm.Spectral.Flow
+public import TauCeti.Analysis.Matrix.Hermitian.Signature.Crossing
+public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The regular-crossing formula for the spectral flow

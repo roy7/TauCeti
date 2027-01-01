@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Rep.DirectSum.AsModule
-public import TauCeti.RepresentationTheory.Rep.DirectSum.Character
+import TauCeti.RepresentationTheory.Rep.DirectSum.AsModule
+import TauCeti.RepresentationTheory.Rep.DirectSum.Character
 import Mathlib.LinearAlgebra.DirectSum.Finite
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Semisimple
 import TauCeti.RingTheory.KrullSchmidt.DirectSum
+import TauCeti.RingTheory.Semisimple.Multiplicity
+public import Mathlib.RepresentationTheory.Semisimple
+public import Mathlib.RepresentationTheory.Character
+import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Direct sum decompositions of monoid representations

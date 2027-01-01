@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.Injective.Copresentation.Basic
-public import TauCeti.Algebra.Module.Injective.Envelope.FiniteDimensional
+import TauCeti.Algebra.Module.Injective.Envelope.FiniteDimensional
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Finite-dimensional minimal injective copresentations

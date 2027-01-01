@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Interior
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.Analysis.PDE.Regularity.Hessian.Interior
+import TauCeti.Topology.Instances.Matrix
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.MeasureTheory.Function.LpSeminorm.Ball.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.UniformSpace.Matrix
 
 /-!
 # The Calderón–Zygmund estimate in `W^{2,p}(ℝⁿ)` for uniformly continuous coefficients

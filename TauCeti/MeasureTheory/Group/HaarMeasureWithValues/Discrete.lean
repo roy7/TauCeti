@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution
+import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Integral
+import Mathlib.Analysis.Normed.Group.Basic
+public import Mathlib.Topology.Metrizable.Basic
 
 /-!
 # The Hecke algebra of a discrete group

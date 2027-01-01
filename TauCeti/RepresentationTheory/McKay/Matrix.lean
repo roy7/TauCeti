@@ -15,6 +15,7 @@ import TauCeti.RepresentationTheory.RankTwo
 import TauCeti.RepresentationTheory.CharacterTable.TensorGeneration
 import TauCeti.RepresentationTheory.Irreducible.Dual
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.RepresentationTheory.FDRep.Basic
 
 /-!
 # The McKay matrix of a representation

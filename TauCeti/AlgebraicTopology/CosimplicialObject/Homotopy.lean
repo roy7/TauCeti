@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.Opposite
 public import Mathlib.AlgebraicTopology.SimplicialObject.ChainHomotopy
-public import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
+import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
 
 /-!
 # Cochain homotopies from simplicial homotopies of opposite cosimplicial objects

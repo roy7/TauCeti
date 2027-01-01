@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Gauge
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.TorusFamily
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Gauge
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.TorusFamily
 import Mathlib.Analysis.Convex.Contractible
 import TauCeti.Algebra.Module.ZLattice.Family.Lift
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Angle
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Basic
+public import TauCeti.LinearAlgebra.Matrix.TransposeLattice
+public import Mathlib.Algebra.Module.ZLattice.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Lifting a second section through the Hamiltonian flows

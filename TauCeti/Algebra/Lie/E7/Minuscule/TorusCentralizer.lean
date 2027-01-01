@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Carrier
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.GroupWithZero.Units.Basic
 
 /-!
 # The centralizer of the type-E₇ minuscule weight torus

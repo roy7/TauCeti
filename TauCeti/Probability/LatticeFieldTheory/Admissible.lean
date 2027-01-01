@@ -15,6 +15,7 @@ import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 import TauCeti.Probability.Distributions.Gaussian.ChiSquared
 import TauCeti.Probability.Moments.ComplexMGF
 import TauCeti.Probability.Moments.IntegrableExpMul
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Admissible single-site measures

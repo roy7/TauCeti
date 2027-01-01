@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Complex.IwasawaLog
+import TauCeti.NumberTheory.Padics.Complex.IwasawaLog
 public import TauCeti.NumberTheory.Padics.Complex.Valuation
-public import TauCeti.NumberTheory.Padics.LogarithmBranch
+import TauCeti.NumberTheory.Padics.LogarithmBranch
 import TauCeti.Analysis.Normed.Ring.Basic
 import TauCeti.Analysis.Normed.Ring.Ultra
+public import TauCeti.NumberTheory.Padics.IwasawaLog
+public import Mathlib.Analysis.Normed.Field.Instances
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The branches `log_a` of the `p`-adic logarithm on `ℂ_[p]`

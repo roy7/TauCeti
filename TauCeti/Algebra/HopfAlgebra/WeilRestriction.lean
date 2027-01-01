@@ -6,15 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
-public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
+import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
-public import TauCeti.RingTheory.TensorProduct.Maps
-public import TauCeti.RingTheory.WeilRestriction.Basic
+import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.RingTheory.WeilRestriction.Basic
 public import TauCeti.RingTheory.WeilRestriction.Composition
 import TauCeti.Algebra.AlgebraicGroup.Hopf.CentralPoint
 import TauCeti.Algebra.Coalgebra.Convolution
 import TauCeti.Algebra.Bialgebra.BaseChange
 import TauCeti.Algebra.TensorProduct.BaseChange
+import TauCeti.Algebra.Coalgebra.BaseChange
 
 /-!
 # Weil restriction of affine group schemes

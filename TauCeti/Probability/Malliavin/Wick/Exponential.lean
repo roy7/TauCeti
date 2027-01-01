@@ -13,6 +13,8 @@ import TauCeti.MeasureTheory.Function.Lp.Integral.L2NormSq
 import TauCeti.MeasureTheory.Function.UniformIntegrable
 import TauCeti.Probability.Distributions.Gaussian.Conditional.Exponential
 import TauCeti.Probability.Malliavin.Exponential
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Wick exponentials of an isonormal process

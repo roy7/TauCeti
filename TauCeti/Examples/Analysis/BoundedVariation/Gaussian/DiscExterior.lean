@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.LipschitzDomain
+import TauCeti.Analysis.BoundedVariation.Weighted.LipschitzDomain
 import TauCeti.MeasureTheory.Function.AreaFormula.Circle
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Ball.Basic
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks: the Gaussian perimeter of the exterior of a disc

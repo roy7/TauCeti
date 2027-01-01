@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.MorphismProperty.Comma
 public import Mathlib.CategoryTheory.MorphismProperty.WeakFactorizationSystem
-public import TauCeti.CategoryTheory.MorphismProperty.LiftingProperty
+import TauCeti.CategoryTheory.MorphismProperty.LiftingProperty
 
 import Mathlib.CategoryTheory.LiftingProperties.Over
 import TauCeti.CategoryTheory.LiftingProperties.Products

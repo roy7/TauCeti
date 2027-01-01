@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.ZMod.IntUnitsPower
+import TauCeti.Data.ZMod.IntUnitsPower
 public import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.ElementaryTwoQuotient
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.Independence
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.TwoRank
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.Independence
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.TwoRank
+import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Finite
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Ramification
 
 /-!
 # The principal genus theorem

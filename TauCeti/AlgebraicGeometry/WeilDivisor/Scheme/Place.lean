@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Scheme.Place.Injective
+import TauCeti.AlgebraicGeometry.Scheme.Place.Injective
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
 import TauCeti.AlgebraicGeometry.OrderOfVanishing.DVR
+public import TauCeti.AlgebraicGeometry.Scheme.Place.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Orders of vanishing at codimension-one points as orders at places

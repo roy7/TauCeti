@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.BigOperators.Expect
-public import TauCeti.RepresentationTheory.SU2.Weyl.Integration
+import TauCeti.RepresentationTheory.SU2.Weyl.Integration
 import Mathlib.Algebra.Order.BigOperators.Expect
 import TauCeti.Analysis.Normed.Operator.Dense.Basic
+public import TauCeti.RepresentationTheory.SU2.Borel
+import TauCeti.RepresentationTheory.SU2.Completeness
+public import TauCeti.RepresentationTheory.SU2.SymmetricPower
+public import TauCeti.RepresentationTheory.Compact.Averaging
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Weyl criterion for `SU(2)`

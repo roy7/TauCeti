@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Length
-public import TauCeti.Probability.RandomSums.UnitRandomization
-public import TauCeti.MeasureTheory.Function.Lp.PiLp
+import TauCeti.Analysis.Normed.Module.TypeCotype.Length
+import TauCeti.Probability.RandomSums.UnitRandomization
+import TauCeti.MeasureTheory.Function.Lp.PiLp
 
 import TauCeti.Analysis.Normed.Module.TypeCotype.Endpoints
 import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm.FiniteSum
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+public import TauCeti.Probability.RandomSums.Symmetry
+import TauCeti.MeasureTheory.Function.Lp.Iterated
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Optimal type and cotype bounds for independent symmetric summands

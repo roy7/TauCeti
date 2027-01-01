@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Bochner
-public import TauCeti.Probability.Distributions.Gaussian.HilbertEmbedding
+import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Bochner
+import TauCeti.Probability.Distributions.Gaussian.HilbertEmbedding
 import TauCeti.MeasureTheory.Function.Lp.Curry
+public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Scalar local models for Hilbert-valued Bochner spaces

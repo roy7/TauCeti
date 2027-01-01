@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
 import TauCeti.Probability.WhiteNoise.Walsh.Deterministic
 import TauCeti.Probability.WhiteNoise.Walsh.Existence
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Skorokhod integral extends the Walsh integral

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.TotallyReal.Euclidean
 public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Phase
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Maslov phase of rotated copies of `ℝⁿ`

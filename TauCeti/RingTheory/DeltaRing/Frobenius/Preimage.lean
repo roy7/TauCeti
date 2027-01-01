@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DeltaRing.Free
+import TauCeti.RingTheory.DeltaRing.Free
 import TauCeti.RingTheory.DeltaRing.FreeAlgebra
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+import TauCeti.RingTheory.DeltaRing.TensorProduct
+public import TauCeti.RingTheory.DeltaRing.Basic
+public import Mathlib.RingTheory.RingHom.FaithfullyFlat
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Adjoining Frobenius preimages in δ-rings

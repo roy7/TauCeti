@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.BaseChange.Basic
+import TauCeti.Algebra.Lie.BaseChange.Basic
 public import Mathlib.Algebra.Lie.OfAssociative
 public import Mathlib.CategoryTheory.Endomorphism
 public import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Basic
@@ -14,6 +14,8 @@ public import TauCeti.Algebra.Category.LieAlgCat.Basic
 public import TauCeti.LinearAlgebra.Matrix.ToLin
 import TauCeti.LinearAlgebra.Basis.MatrixLinearEquiv
 import Mathlib.Algebra.Lie.NonUnitalNonAssocAlgebra
+public import Mathlib.Algebra.Lie.BaseChange
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The automorphism group scheme of a finite free Lie algebra

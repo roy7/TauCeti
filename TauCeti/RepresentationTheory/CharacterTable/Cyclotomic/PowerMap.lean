@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.End.FiniteOrder
+import TauCeti.LinearAlgebra.End.FiniteOrder
 public import Mathlib.RepresentationTheory.Character
 public import TauCeti.RingTheory.Cyclotomic.Basic
 

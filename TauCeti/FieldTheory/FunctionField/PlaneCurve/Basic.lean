@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.RatFunc.AsPolynomial
-public import TauCeti.Algebra.MvPolynomial.Fin.Two
+import TauCeti.Algebra.MvPolynomial.Fin.Two
 public import TauCeti.FieldTheory.FunctionField.Basic
 import TauCeti.FieldTheory.Separable.SimpleRoot
+public import Mathlib.Algebra.MvPolynomial.PDeriv
 
 /-!
 # The function field of a plane curve

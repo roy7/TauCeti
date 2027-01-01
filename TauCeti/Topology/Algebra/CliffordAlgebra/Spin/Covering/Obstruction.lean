@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Covering.Basic
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Rotation
+public import TauCeti.Topology.Algebra.QuadraticForm.SpecialOrthogonal
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
 
 /-!
 # Continuous lift obstructions for the compact real Spin double cover

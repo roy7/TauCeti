@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Normalized
 import Mathlib.LinearAlgebra.BilinearMap
+import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # The cross product of cubical chains

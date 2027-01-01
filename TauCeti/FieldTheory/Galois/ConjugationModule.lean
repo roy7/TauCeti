@@ -7,6 +7,7 @@ module
 
 public import TauCeti.FieldTheory.Galois.GroupExtension
 public import TauCeti.Topology.Algebra.GroupExtension.Conjugation
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 
 /-!
 # The completed conjugation module of a Galois tower

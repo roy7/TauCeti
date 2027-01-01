@@ -7,8 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Resolution
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.StandardComplex
-public import TauCeti.CategoryTheory.Abelian.Projective.Resolution
-public import TauCeti.RepresentationTheory.Homological.Resolution
+import TauCeti.CategoryTheory.Abelian.Projective.Resolution
+import TauCeti.RepresentationTheory.Homological.Resolution
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # Milnor's join resolution is homotopy equivalent to the standard resolution

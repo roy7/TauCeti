@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Girsanov
+import TauCeti.Probability.BrownianMotion.Girsanov
 public import TauCeti.Probability.Finance.BlackScholes.Extension
-public import TauCeti.Probability.Finance.BlackScholes.GeometricBrownianMotion
-public import TauCeti.Probability.Independence.CondExp
+import TauCeti.Probability.Finance.BlackScholes.GeometricBrownianMotion
+import TauCeti.Probability.Independence.CondExp
+public import TauCeti.Probability.BrownianMotion.Geometric.Basic
 
 /-!
 # Black–Scholes prices as conditional risk-neutral expectations

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.EndpointCoordinate
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Cohomology
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Gluing
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Cohomology
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Gluing
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Records
 import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.LeafBroken
 import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Manifold
@@ -20,6 +20,12 @@ import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Topology.Closure
 import Mathlib.Data.Set.Card.Arithmetic
 import Mathlib.Geometry.Manifold.Metrizable
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.LongEdge
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Transverse
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Cohomology
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Broken metric flow trees come in pairs

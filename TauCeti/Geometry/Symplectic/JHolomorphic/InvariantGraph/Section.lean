@@ -18,6 +18,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.Topology.VectorBundle.Coordinates
 import TauCeti.Geometry.Symplectic.JHolomorphic.InvariantGraph.Basic
+import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Sections whose graphs have invariant tangent planes

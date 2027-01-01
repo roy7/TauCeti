@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GeometricSieve.PointsModPrime
-public import TauCeti.NumberTheory.GeometryOfNumbers.ResidueClassCount
+import TauCeti.NumberTheory.GeometricSieve.PointsModPrime
+import TauCeti.NumberTheory.GeometryOfNumbers.ResidueClassCount
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.Data.Set.Card.Arithmetic
@@ -20,6 +20,11 @@ import TauCeti.Data.Set.Card
 import TauCeti.Data.ZMod.IntCast
 import TauCeti.NumberTheory.PrimeFactors.Bounds
 import TauCeti.RingTheory.KrullDimension.GenericFiber
+public import Mathlib.RingTheory.KrullDimension.Basic
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Topology.Bornology.Constructions
+public import Mathlib.Data.Nat.PrimeFin
+public import Mathlib.Algebra.MvPolynomial.Eval
 
 /-!
 # The large-prime half of the geometric sieve

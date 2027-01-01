@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.CATZero.Geodesic
-public import TauCeti.Topology.MetricSpace.Length.Minimizer
+import TauCeti.Topology.MetricSpace.CATZero.Geodesic
+import TauCeti.Topology.MetricSpace.Length.Minimizer
+public import TauCeti.Topology.MetricSpace.CATZero
+public import TauCeti.Topology.MetricSpace.Length.GeodesicallyConvex
 
 /-!
 # Nearest points on convex sets of CAT(0) spaces

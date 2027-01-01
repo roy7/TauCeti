@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.LinearAlgebra.Trace.Exact
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.Subrepresentation
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # Characteristic polynomials of representations

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Cover.Map
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback.Assoc
+import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback.Assoc
 
 /-!
 # Composition law for morphisms of covers on étale cohomology

@@ -12,6 +12,8 @@ import TauCeti.LinearAlgebra.Matrix.AEval.BaseChange
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Subalgebra
 import TauCeti.RingTheory.KrullSchmidt.DirectSum
+import TauCeti.Algebra.Polynomial.Module.AEval
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Similarity and conjugacy descent over a field (Noether–Deuring theorem)

@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Triangulated.Generators
 public import Mathlib.CategoryTheory.Triangulated.TStructure.Heart
 public import Mathlib.CategoryTheory.Triangulated.TStructure.Induced
-public import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
+import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
 import TauCeti.CategoryTheory.Triangulated.TStructure.Comparison
 
 /-!

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Bool.Alternating
-public import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.GroupTheory.Coxeter.Basic
+public import Mathlib.GroupTheory.Coxeter.Basic
 
 /-!
 # Products of Boolean-indexed alternating words

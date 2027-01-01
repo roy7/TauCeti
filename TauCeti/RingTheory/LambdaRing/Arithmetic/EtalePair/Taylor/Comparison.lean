@@ -12,6 +12,9 @@ import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.LocalDetection
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.PrimeToP
 import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Graded
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The Taylor equalizer without twists

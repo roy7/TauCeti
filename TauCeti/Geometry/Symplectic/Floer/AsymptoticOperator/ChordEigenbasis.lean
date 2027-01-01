@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.BoundaryValue.Eigenbasis
+import TauCeti.Analysis.ODE.BoundaryValue.Eigenbasis
 public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
 import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 import TauCeti.Geometry.Symplectic.Lagrangian.CompatibleMetric
+import TauCeti.Analysis.ODE.BoundaryValue.Symmetric
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+public import Mathlib.MeasureTheory.Function.L2Space
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # The eigenbasis of `J d/dt` at transverse Lagrangian boundary conditions

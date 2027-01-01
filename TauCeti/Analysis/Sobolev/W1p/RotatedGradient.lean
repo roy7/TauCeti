@@ -10,6 +10,8 @@ import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Complex.Inner
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.Analysis.Sobolev.W1p.IntegrationByParts
+import Mathlib.Analysis.Calculus.ContDiff.RCLike
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Orthogonality of a gradient and a rotated zero-trace gradient

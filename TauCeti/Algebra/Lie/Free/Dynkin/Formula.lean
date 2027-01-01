@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Free.BCH
-public import TauCeti.Algebra.Lie.Free.Dynkin.Basic
+import TauCeti.Algebra.Lie.Free.Dynkin.Basic
 import TauCeti.Algebra.BigOperators.Group.List
 import TauCeti.Algebra.BigOperators.Ring.List
+import TauCeti.Algebra.Lie.Free.Enveloping
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Embedding
+import TauCeti.Algebra.DirectSum.Component
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Dynkin's formula for the universal BCH element

@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.OrientationPreserving
-public import TauCeti.Geometry.Diffeomorphism.Sphere.Isotopy
+import TauCeti.Geometry.Diffeomorphism.Sphere.Isotopy
 import TauCeti.Geometry.Diffeomorphism.Composition
 import TauCeti.Geometry.Diffeomorphism.Sphere.Circle
 import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
 import TauCeti.Geometry.Sphere.Connected
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
 import TauCeti.Topology.PathComponent
+public import TauCeti.Geometry.Diffeomorphism.Sphere
 
 /-!
 # Orientation-preserving diffeomorphisms of a sphere

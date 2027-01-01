@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.PairSequence
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Indexing
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The first differential of a filtered complex through the connecting map of a pair

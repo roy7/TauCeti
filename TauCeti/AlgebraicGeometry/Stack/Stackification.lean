@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.Sites.Big.Sheafify
 public import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
 public import TauCeti.AlgebraicGeometry.Stack.StackInGroupoids
 public import TauCeti.CategoryTheory.Sites.Descent.Stackification.OfPseudofunctor.Isom
+public import TauCeti.CategoryTheory.Sites.Descent.Stackification.OfPseudofunctor.Universal
+public import TauCeti.CategoryTheory.Sites.Precoverage
 
 /-!
 # The associated fppf stack in groupoids

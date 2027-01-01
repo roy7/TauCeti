@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.Groupoid.ReducedForm
 public import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Naturality
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Naturality of the reduced form of a groupoid action

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Perfectoid.BDeRham
-public import TauCeti.RingTheory.AdicCompletion.DiscreteValuationRing
-public import TauCeti.RingTheory.Perfectoid.FontaineTheta
-public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
+import TauCeti.RingTheory.AdicCompletion.DiscreteValuationRing
+import TauCeti.RingTheory.Perfectoid.FontaineTheta
+import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
 public import Mathlib.RingTheory.Valuation.LocalSubring
 public import TauCeti.RingTheory.Valuation.AdicSeparated
 public import Mathlib.RingTheory.Localization.Algebra
@@ -16,7 +16,7 @@ public import Mathlib.Algebra.Field.Equiv
 public import TauCeti.NumberTheory.Padics.FractionField
 public import TauCeti.RingTheory.Perfectoid.Pair
 public import TauCeti.RingTheory.Huber.Normed
-public import TauCeti.RingTheory.Huber.ValuedField
+import TauCeti.RingTheory.Huber.ValuedField
 public import TauCeti.RingTheory.WittVector.PadicInt
 
 import Mathlib.Analysis.Normed.Field.Ultra
@@ -24,6 +24,13 @@ import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.AdicCompletion.Multiplicity
 import TauCeti.RingTheory.Ideal.RegularPrincipal
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.RingTheory.AdicCompletion.Regular.Basic
+import TauCeti.RingTheory.Localization.Away.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The native de Rham valuation ring

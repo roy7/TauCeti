@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Set.Card
-public import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 public import TauCeti.NumberTheory.UnitEquation.Nondegenerate
+public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 /-!
 # Covering solutions of homogeneous unit equations by proper subspaces

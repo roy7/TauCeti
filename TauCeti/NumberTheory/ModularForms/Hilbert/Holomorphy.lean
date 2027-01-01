@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Hilbert.Domain
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Pi
+import TauCeti.Analysis.Complex.UpperHalfPlane.Pi
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 

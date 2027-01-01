@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.DensityEstimates
+import TauCeti.Analysis.BoundedVariation.DensityEstimates
 public import Mathlib.Analysis.FunctionalSpaces.SobolevInequality
 public import TauCeti.MeasureTheory.Covering.EssentialBoundary.Basic
 import TauCeti.Analysis.BoundedVariation.Compactness
@@ -26,6 +26,9 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Measure.Haar.HalfSpace
 import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+import TauCeti.Analysis.BoundedVariation.CutByBall.Basic
+public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Blow-ups at points of the reduced boundary

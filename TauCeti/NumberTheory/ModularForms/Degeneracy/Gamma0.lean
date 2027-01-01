@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Units
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Units
+public import Mathlib.Data.ZMod.Units
 
 /-!
 # The second degeneracy homomorphism for cyclic level

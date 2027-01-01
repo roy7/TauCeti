@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Order
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Order
 import Mathlib.Analysis.Meromorphic.IsolatedZeros
 import Mathlib.Analysis.Meromorphic.RCLike
 import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
 import TauCeti.Analysis.Contour.LogDerivFTC
 import TauCeti.Analysis.Contour.Residue.LogDeriv
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Function
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Parallelogram.Boundary
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Parallelogram.Basic
+import TauCeti.Analysis.Contour.Residue.SimplePole
+import TauCeti.Analysis.Contour.Argument.Principle
+import TauCeti.Analysis.Meromorphic.Divisor
+import TauCeti.Analysis.Calculus.LogDeriv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Abel's condition for elliptic functions

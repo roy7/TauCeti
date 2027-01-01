@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Analysis.Matrix.Order
 public import Mathlib.Analysis.Real.Sqrt
-public import TauCeti.Analysis.Matrix.BarrierPotential
+import TauCeti.Analysis.Matrix.BarrierPotential
 import TauCeti.Analysis.Matrix.Order
 import TauCeti.Analysis.Matrix.QR
 import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.Rank
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Linear-size reweighting of vectors

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Basic
 
 /-!
 # Tensor products with trivial invertible sheaves

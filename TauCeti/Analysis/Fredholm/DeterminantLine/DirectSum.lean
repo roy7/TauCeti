@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
-public import TauCeti.LinearAlgebra.Determinant.DirectSum.LinearMap
+import TauCeti.LinearAlgebra.Determinant.DirectSum.LinearMap
 public import Mathlib.Analysis.Normed.Operator.Prod
 public import TauCeti.Analysis.Fredholm.Prod
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.LinearAlgebra.Ray
 import TauCeti.LinearAlgebra.TensorProduct.Separation
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # Direct sums of Fredholm determinant lines

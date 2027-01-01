@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.Asymptotics.AsymptoticEquivalent
 public import Mathlib.Data.ZMod.Defs
-public import TauCeti.Combinatorics.Additive.Sidon.UpperBound
+import TauCeti.Combinatorics.Additive.Sidon.UpperBound
 import Mathlib.NumberTheory.Bertrand
 import Mathlib.NumberTheory.LSeries.WeakPNT
 import TauCeti.Combinatorics.Additive.Sidon.Singer
+public import TauCeti.Combinatorics.Additive.Sidon.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The size of the largest Sidon set

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.HomogeneousSymbol.Topology
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Remainder
+import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Remainder
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Basic
 
 /-!
 # The topology of the classical symbols

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Subalgebra
-public import TauCeti.Algebra.Module.Submodule.Pointwise.SMulTop
+import TauCeti.Algebra.Module.Submodule.Pointwise.SMulTop
 
 /-!
 # The rescaled Lie subalgebra `a • L`

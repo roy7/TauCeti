@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.CalderonZygmund.WeakType
-public import TauCeti.MeasureTheory.Integral.DistRpow
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.WeakType
+import TauCeti.MeasureTheory.Integral.DistRpow
 import TauCeti.MeasureTheory.Integral.NormRpow
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Standard Calderón–Zygmund kernels satisfy Hörmander's condition

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Matrix.Unipotent.Representation
-public import TauCeti.Topology.Algebra.Group.MatrixCoordinates
+import TauCeti.Topology.Algebra.Group.MatrixCoordinates
 import Mathlib.Topology.Algebra.MvPolynomial
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Continuity of invariant tests

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
+import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BasepointChange
-public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.RestrictScalars
+import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.RestrictScalars
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Pullback of DG local systems along maps that move the basepoints

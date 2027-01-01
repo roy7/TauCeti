@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.LocalCoefficient.Contractible
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
-public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.MayerVietoris
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Triple
-public import TauCeti.AlgebraicTopology.Singular.Twisted.CompactSupport.Basic
+import TauCeti.AlgebraicTopology.LocalCoefficient.Contractible
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.MayerVietoris
+import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+import TauCeti.AlgebraicTopology.Singular.Twisted.Triple
+import TauCeti.AlgebraicTopology.Singular.Twisted.CompactSupport.Basic
 public import TauCeti.Topology.OpenPartialHomeomorph.Ball
 import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Restriction
 import TauCeti.Geometry.Manifold.ModelTransport.Finrank
+import TauCeti.AlgebraicTopology.Singular.Twisted.MayerVietoris.Pair
+public import TauCeti.AlgebraicTopology.Singular.Twisted.LivesOver
 
 /-!
 # Local homology of a compact subset of a manifold with local coefficients

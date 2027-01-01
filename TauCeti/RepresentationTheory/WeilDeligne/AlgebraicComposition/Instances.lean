@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Representation.Determinant
 public import TauCeti.RepresentationTheory.WeilDeligne.AlgebraicComposition.Product
 public import TauCeti.RepresentationTheory.WeilDeligne.Determinant
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The standard operations on Weil–Deligne parameters are composites with algebraic representations

@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Completion.Plethysm
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Littlewood
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Littlewood
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Littlewood
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Littlewood's identities as plethystic exponentials

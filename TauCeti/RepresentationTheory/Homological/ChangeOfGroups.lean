@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.Augmented
+import TauCeti.Algebra.Homology.HomologicalComplex.Augmented
 public import TauCeti.RepresentationTheory.Homological.Resolution
 
 /-!

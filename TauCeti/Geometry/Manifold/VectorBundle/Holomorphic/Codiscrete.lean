@@ -15,6 +15,8 @@ import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Topology.Connected.Basic
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
+import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
 
 /-!
 # Holomorphic bundle maps are invertible off isolated points

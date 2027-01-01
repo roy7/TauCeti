@@ -15,6 +15,7 @@ import TauCeti.Algebra.Homology.Embedding.CochainComplex
 import TauCeti.Algebra.Homology.Homotopy.Cancellation
 import TauCeti.LinearAlgebra.LinearMap.Ker
 import TauCeti.RingTheory.LocalRing.Module
+import TauCeti.LinearAlgebra.Unimodular
 
 /-!
 # Minimal deformation retracts of finite projective complexes

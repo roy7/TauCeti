@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Embedding
-public import TauCeti.Analysis.Sobolev.W1p.Density
-public import TauCeti.Analysis.Sobolev.W1p.Localization
+import TauCeti.Analysis.Sobolev.W1p.Density
+import TauCeti.Analysis.Sobolev.W1p.Localization
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Sobolev.FiniteMeasure
 import TauCeti.Analysis.Sobolev.W1p.Holder.Embedding
 import TauCeti.MeasureTheory.Function.Lp.Exponent
 import TauCeti.MeasureTheory.Function.Lp.Restriction
+import TauCeti.Data.ENNReal.Holder
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
 
 /-!
 # Whole-space and interior Sobolev embeddings

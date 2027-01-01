@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Quantile
+import TauCeti.Probability.Distributions.Gaussian.Quantile
 import TauCeti.Analysis.Calculus.PowerGrowth
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import TauCeti.Probability.Quantile
 
 /-!
 # Comparison with Gaussian strips

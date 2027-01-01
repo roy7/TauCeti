@@ -9,6 +9,9 @@ public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.LongExactSequence
 public import TauCeti.Algebra.Coalgebra.Comodule.LinearHom.Functor
 import TauCeti.Algebra.Homology.Ext.Realization
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cohomology class of an extension of comodules

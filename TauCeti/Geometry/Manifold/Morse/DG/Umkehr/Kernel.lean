@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.ScalarRetraction
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Composition
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.IntegralDegree
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.ModTwoDegree
+import TauCeti.Algebra.Homology.ModuleCat.ScalarRetraction
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Composition
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.IntegralDegree
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.ModTwoDegree
 public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Restriction
 import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.Signed
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.DirectMap
+public import TauCeti.Geometry.Manifold.Morse.DG.Cell.Evaluation
+public import TauCeti.Geometry.Manifold.Morse.Boundary.DualOrientation
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+public import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+public import TauCeti.Geometry.Manifold.Degree.Continuous
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The kernel of the Umkehr map of the restriction to a sublevel

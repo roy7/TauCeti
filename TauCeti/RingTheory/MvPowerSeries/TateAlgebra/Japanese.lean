@@ -21,6 +21,9 @@ import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.FrobeniusRoot
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.IntegrallyClosed
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Expand
+import Mathlib.RingTheory.Henselian
+import TauCeti.LinearAlgebra.Dual.DoubleDual
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Restricted power series and Tate algebras are Japanese

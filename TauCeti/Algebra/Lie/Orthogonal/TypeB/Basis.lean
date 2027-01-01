@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Basis.Cartan
-public import TauCeti.Algebra.Lie.Basis.Root
-public import TauCeti.Algebra.Lie.Orthogonal.TypeB.CartanBasis
-public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Generation
-public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Serre.Relations
+import TauCeti.Algebra.Lie.Basis.Cartan
+import TauCeti.Algebra.Lie.Basis.Root
+import TauCeti.Algebra.Lie.Orthogonal.TypeB.CartanBasis
+import TauCeti.Algebra.Lie.Orthogonal.TypeB.Generation
+import TauCeti.Algebra.Lie.Orthogonal.TypeB.Serre.Relations
 import TauCeti.LinearAlgebra.Matrix.Cartan.Classical
+import TauCeti.Algebra.Lie.Orthogonal.TypeB.GeneratorRelations
+public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Root.Generators
+public import Mathlib.Algebra.Lie.Basis.Basic
+public import Mathlib.LinearAlgebra.Matrix.Cartan.Basic
 
 /-!
 # A Lie algebra basis for the split odd orthogonal Lie algebra

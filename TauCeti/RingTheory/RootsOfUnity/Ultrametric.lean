@@ -7,10 +7,11 @@ module
 
 public import Mathlib.RingTheory.Polynomial.Cyclotomic.Eval
 public import Mathlib.Data.Nat.Factorization.Defs
-public import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.Analysis.Normed.Ring.Ultra
 import Mathlib.Data.Nat.Factorization.Basic
 import Mathlib.RingTheory.RootsOfUnity.CyclotomicUnits
 import TauCeti.Analysis.Normed.Group.Ultra
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
 
 /-!
 # Distances between roots of unity in ultrametric fields

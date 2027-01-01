@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
 public import TauCeti.MeasureTheory.Integral.Kernel.Composition
 import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Weighted
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
 
 /-!
 # Composition of smooth integral kernels

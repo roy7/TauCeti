@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Basic
-public import TauCeti.Topology.FiberBundle.Prod
+import TauCeti.Topology.FiberBundle.Prod
 
 /-!
 # Smooth fibrewise products of bundles

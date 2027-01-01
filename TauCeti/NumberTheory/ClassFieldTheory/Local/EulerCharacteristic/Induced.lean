@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 public import TauCeti.NumberTheory.ClassFieldTheory.FiniteQuotient
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Shapiro
 public import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousMulEquiv
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.FiniteQuotient
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousMulEquiv
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.FiniteQuotient
 public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.FieldTheory.IsSepClosed
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The local Euler characteristic of an induced module

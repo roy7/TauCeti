@@ -8,7 +8,7 @@ module
 public import Mathlib.GroupTheory.OrderOfElement
 public import Mathlib.Data.Nat.Totient
 public import Mathlib.RingTheory.Coprime.Basic
-public import TauCeti.Data.Nat.Factorization.MulDvd
+import TauCeti.Data.Nat.Factorization.MulDvd
 import Mathlib.FieldTheory.Finite.Basic
 import TauCeti.Algebra.Group.Coprime
 

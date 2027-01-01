@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Quadratic.Basic
-public import TauCeti.NumberTheory.NumberField.Internal.QuadraticIntegralBasis
-public import TauCeti.NumberTheory.NumberField.Discriminant.OfIntegralBasis
-public import TauCeti.NumberTheory.NumberField.RingOfIntegers.QuadraticAlgebra
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import TauCeti.NumberTheory.NumberField.Internal.QuadraticIntegralBasis
+import TauCeti.NumberTheory.NumberField.Discriminant.OfIntegralBasis
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.QuadraticAlgebra
 public import Mathlib.NumberTheory.NumberField.Norm
 import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
 import Mathlib.NumberTheory.SumTwoSquares
@@ -18,6 +18,9 @@ import TauCeti.RingTheory.Norm.Quadratic
 import TauCeti.NumberTheory.NumberField.IntegralSqrt
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
 import TauCeti.NumberTheory.NumberField.Quadratic.Norm
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+public import Mathlib.Algebra.QuadraticAlgebra.Basic
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The ring of integers of a quadratic field

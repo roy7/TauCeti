@@ -8,12 +8,13 @@ module
 public import Mathlib.Algebra.Order.Group.Pointwise.Interval
 public import Mathlib.CategoryTheory.ObjectProperty.EpiMono
 public import TauCeti.CategoryTheory.Triangulated.Slicing.Interval
-public import TauCeti.CategoryTheory.Triangulated.TStructure.Bounded
-public import TauCeti.CategoryTheory.Triangulated.TStructure.Heart.Basic
+import TauCeti.CategoryTheory.Triangulated.TStructure.Bounded
+import TauCeti.CategoryTheory.Triangulated.TStructure.Heart.Basic
 public import TauCeti.CategoryTheory.Triangulated.TStructure.Homology.Basic
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.Triangulated.TStructure.Comparison
 import TauCeti.CategoryTheory.Triangulated.TStructure.Homology.Shift
+import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
 
 /-!
 # The t-structures of a slicing

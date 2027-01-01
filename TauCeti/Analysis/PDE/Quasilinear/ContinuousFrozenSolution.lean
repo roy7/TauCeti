@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Dynamics.FixedPoints.Basic
 public import Mathlib.Topology.ContinuousMap.Bounded.Normed
-public import TauCeti.Analysis.PDE.Quasilinear.GlobalHolder
+import TauCeti.Analysis.PDE.Quasilinear.GlobalHolder
 import Mathlib.Dynamics.FixedPoints.Topology
 import TauCeti.Analysis.Convex.SchauderFixedPoint
 import TauCeti.Analysis.PDE.Quasilinear.Stability
@@ -21,6 +21,11 @@ import TauCeti.Topology.Instances.Matrix
 import TauCeti.Topology.MetricSpace.Equicontinuity
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Topology.UniformSpace.Cauchy
+public import TauCeti.Analysis.PDE.Quasilinear.Existence
+import TauCeti.Analysis.PDE.Regularity.Boundary.GeneralData
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The frozen-coefficient map of a quasilinear problem on `C(closure Ω)`

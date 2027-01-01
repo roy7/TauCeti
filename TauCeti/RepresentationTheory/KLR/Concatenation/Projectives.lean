@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.DirectSum.Module
+import TauCeti.Algebra.DirectSum.Module
 public import TauCeti.RepresentationTheory.KLR.Concatenation.Restriction
 public import TauCeti.RepresentationTheory.KLR.Projectives
-public import TauCeti.RingTheory.Idempotents.TensorProduct
+import TauCeti.RingTheory.Idempotents.TensorProduct
+public import TauCeti.RepresentationTheory.KLR.Concatenation.Basis
+public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Restricting sequence projectives along concatenation

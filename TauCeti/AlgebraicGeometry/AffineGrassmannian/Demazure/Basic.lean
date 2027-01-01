@@ -7,9 +7,11 @@ module
 
 public import Mathlib.CategoryTheory.Subfunctor.Image
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Schubert.Basic
-public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Demazure
+import TauCeti.RingTheory.AffineGrassmannian.Lattice.Demazure
 
 import TauCeti.RingTheory.PowerSeries.Ideal
+public import TauCeti.Algebra.Module.ProjectiveLattice.Demazure
+public import TauCeti.RingTheory.PowerSeries.Dvd
 
 /-!
 # The Demazure resolution of the bounded pieces of the loop Grassmannian of `GL_n`

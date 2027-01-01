@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Logic.Equiv.Fin.Rotate
-public import TauCeti.Algebra.Group.Action.TwistedConj
+import TauCeti.Algebra.Group.Action.TwistedConj
 public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
 import TauCeti.Algebra.BigOperators.Group.List
 import TauCeti.Logic.Equiv.Fin.Rotate

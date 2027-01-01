@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.DetKernel
 public import TauCeti.LinearAlgebra.QuadraticForm.Split
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The points of `ker(det) ⊆ O(q_l)` for the standard split form

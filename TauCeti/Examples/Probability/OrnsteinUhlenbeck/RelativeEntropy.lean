@@ -7,13 +7,14 @@ module
 
 public import Mathlib.InformationTheory.KullbackLeibler.Basic
 public import Mathlib.Probability.Distributions.Gaussian.Multivariate
-public import TauCeti.Probability.OrnsteinUhlenbeck.Basic
+import TauCeti.Probability.OrnsteinUhlenbeck.Basic
 
 import TauCeti.Analysis.SpecialFunctions.Exp.Half
 import TauCeti.InformationTheory.KullbackLeibler.Basic
 import TauCeti.InformationTheory.KullbackLeibler.Gaussian
 import TauCeti.Probability.Distributions.Gaussian.Isotropic
 import TauCeti.Probability.OrnsteinUhlenbeck.RelativeEntropy
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Relative entropy along the Ornstein–Uhlenbeck semigroup: examples

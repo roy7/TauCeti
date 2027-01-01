@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.Global.Places.Basic
 public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.OfUnits
 
 import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
+import TauCeti.Algebra.BigOperators.Finprod
 
 /-!
 # The logarithmic embedding of S-units

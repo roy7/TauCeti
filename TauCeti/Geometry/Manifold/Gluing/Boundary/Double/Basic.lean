@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Gluing.Boundary.Diffeomorph
+import TauCeti.Geometry.Manifold.Gluing.Boundary.Diffeomorph
 public import TauCeti.Topology.Constructions.DoubleAlong.Basic
 import TauCeti.Geometry.Manifold.RegularValue
+public import TauCeti.Geometry.Manifold.Gluing.Boundary.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The double of a manifold with collared boundary

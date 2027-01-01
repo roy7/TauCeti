@@ -19,6 +19,10 @@ import TauCeti.Algebra.Lie.Weights.Basic
 import TauCeti.Algebra.Lie.Weights.Eigenvector
 -- Non-public: `Module.Basis.iInf_eigenspace_eq_span_image`, joint eigenspaces in a diagonal basis.
 import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basis
+import TauCeti.Data.Multiset.Sort
+import TauCeti.Data.Finsupp.Multiset
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weights of a Verma module and their multiplicities

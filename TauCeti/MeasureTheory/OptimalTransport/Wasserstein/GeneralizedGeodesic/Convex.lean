@@ -10,6 +10,7 @@ public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.GeneralizedGeod
 import Mathlib.Topology.Instances.EReal.Lemmas
 import TauCeti.Data.EReal.Operations
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Complete
+import TauCeti.Analysis.GradientFlow.MoreauYosida.Existence
 
 /-!
 # Convexity along generalized geodesics and the Jordan–Kinderlehrer–Otto step

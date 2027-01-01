@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
 public import TauCeti.RepresentationTheory.OfGL.TraceDual
-public import TauCeti.Topology.Algebra.GroupAction.InternalHom.Basic
+import TauCeti.Topology.Algebra.GroupAction.InternalHom.Basic
 import TauCeti.Algebra.Group.Hom.Instances
+public import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The Kummer self-duality of `ad⁰ ρ` when `μ_p ⊂ K`

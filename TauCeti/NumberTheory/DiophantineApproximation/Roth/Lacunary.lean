@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.Roth.Theorem
+import TauCeti.NumberTheory.DiophantineApproximation.Roth.Theorem
+public import Mathlib.NumberTheory.Transcendental.Liouville.LiouvilleWith
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Transcendence of lacunary series `∑ b ^ (-c ^ k)`

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.MuNRep
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
 
 /-!
 # The Tate dual and its evaluation pairing

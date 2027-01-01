@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.HalfAlgebra.Pairing
-public import TauCeti.GroupTheory.Perm.Inversion
+import TauCeti.GroupTheory.Perm.Inversion
 public import Mathlib.Algebra.Polynomial.Laurent
 
 import TauCeti.Algebra.FreeAlgebra
+public import TauCeti.Data.Finset.Inversions
 
 /-!
 # Lusztig's form on words, by counting permutations

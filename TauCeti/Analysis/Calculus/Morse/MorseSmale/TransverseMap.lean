@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Haar.Basic
-public import TauCeti.Analysis.Calculus.Morse.Basic
+import TauCeti.Analysis.Calculus.Morse.Basic
 public import TauCeti.Analysis.Calculus.Morse.Index
 public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Perturbation
 import TauCeti.Analysis.Calculus.FDeriv.Prod.Map
@@ -17,6 +17,9 @@ import TauCeti.Analysis.Calculus.Morse.GlobalChart
 import TauCeti.Analysis.Fredholm.LevelSet.Transverse
 import TauCeti.Analysis.Calculus.Morse.FlowExistence
 import TauCeti.Dynamics.Flow.TangentCone
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Transversality of a map to a stable or unstable set, by perturbation on a slab

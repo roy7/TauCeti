@@ -7,12 +7,18 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.Analysis.Complex.Euclidean.Space
-public import TauCeti.Geometry.RealAlgebraic.CAD.Existence
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Complex
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Complex
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
 public import TauCeti.LinearAlgebra.Projectivization.HermitianProjector
 public import TauCeti.LinearAlgebra.Projectivization.ZeroLocus
-public import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Topology.Algebra.Projectivization
+public import Mathlib.Topology.Algebra.Projectivization
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Function
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Complex projective space as a compact real algebraic set of matrices

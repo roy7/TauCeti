@@ -10,6 +10,9 @@ public import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegersExtension
 import TauCeti.RingTheory.DiscreteValuationRing.ValuedFractionField
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Extending to the fraction field of a complete DVR

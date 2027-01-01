@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.PuncturedSpectrum
 public import TauCeti.RingTheory.Henselization.Local
-public import TauCeti.RingTheory.StrictHenselization.MaximalIdeal
+import TauCeti.RingTheory.StrictHenselization.MaximalIdeal
+public import TauCeti.RingTheory.StrictHenselization.Local
 
 /-!
 # Punctured spectra of henselizations

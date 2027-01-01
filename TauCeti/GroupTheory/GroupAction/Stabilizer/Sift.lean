@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.Closure
-public import TauCeti.GroupTheory.GroupAction.Orbit.Card
+import TauCeti.Algebra.Group.Subgroup.Closure
+import TauCeti.GroupTheory.GroupAction.Orbit.Card
 public import TauCeti.GroupTheory.GroupAction.Stabilizer.Chain
 
 import Mathlib.Algebra.Order.BigOperators.Group.LocallyFinite

@@ -10,6 +10,10 @@ public import TauCeti.Geometry.Manifold.GroupAction.ActionGroupoid.Basic
 public import TauCeti.Geometry.Manifold.Groupoid.Examples
 import TauCeti.Topology.Algebra.ProperAction.Basic
 import TauCeti.Topology.CategoryTheory.Groupoid.Constructions
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Topology.NoetherianSpace
 
 /-!
 # Proper étale presentations from manifolds and group actions

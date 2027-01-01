@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ContDiff.Pi
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.Reciprocal
-public import TauCeti.Geometry.Manifold.Instances.CircleFamily.Pullback
+import TauCeti.Analysis.Calculus.ContDiff.Pi
+import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Reciprocal
+import TauCeti.Geometry.Manifold.Instances.CircleFamily.Pullback
 public import TauCeti.Geometry.Manifold.Instances.CircleFamily.Torus.Rescale
-public import TauCeti.Geometry.Manifold.Instances.CircleFamily.Torus
+import TauCeti.Geometry.Manifold.Instances.CircleFamily.Torus
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Uniform derivative estimates for normalized lifts and rescalings of families of circles and tori

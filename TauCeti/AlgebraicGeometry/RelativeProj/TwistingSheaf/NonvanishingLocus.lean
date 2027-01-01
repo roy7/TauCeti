@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
 public import TauCeti.AlgebraicGeometry.RelativeProj.BasicOpen
 public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Pushforward
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.NonvanishingLocus
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Nonvanishing loci of the tautological sections of a relative `Proj`

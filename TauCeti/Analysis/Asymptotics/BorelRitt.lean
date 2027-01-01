@@ -14,6 +14,7 @@ import TauCeti.Analysis.Complex.Sector.Bounds
 import TauCeti.Analysis.SpecialFunctions.Exp.Decay
 import TauCeti.Analysis.SpecialFunctions.Exp.StretchedDecay
 import TauCeti.Analysis.SpecialFunctions.Pow.Sector
+import TauCeti.Analysis.Asymptotics.Lemmas
 
 /-!
 # The Borel–Ritt theorem

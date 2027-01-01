@@ -6,9 +6,12 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.Dirichlet.Basic
-public import TauCeti.Probability.Distributions.Gamma.Support
-public import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.Probability.Distributions.Gamma.Support
+import TauCeti.MeasureTheory.Measure.Support
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+public import TauCeti.Analysis.Convex.StdSimplex.ProbabilitySimplex
+import TauCeti.Probability.Distributions.Gamma.Basic
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Support and singularity of the Dirichlet distribution

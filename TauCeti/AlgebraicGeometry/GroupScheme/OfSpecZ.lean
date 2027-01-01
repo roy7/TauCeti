@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Coordinate
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Coordinate
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.EqToHom
+public import Mathlib.AlgebraicGeometry.Group.Affine
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
 
 /-!
 # Group schemes base changed from `Spec ℤ`

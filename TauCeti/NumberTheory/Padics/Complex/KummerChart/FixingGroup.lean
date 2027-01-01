@@ -6,15 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.Restriction
-public import TauCeti.NumberTheory.LocalField.InertiaDegree
-public import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.InertiaDegree
+import TauCeti.NumberTheory.LocalField.Padic
 public import TauCeti.NumberTheory.LocalField.Unramified.Basic
-public import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.NumberTheory.Padics.Complex.Basic
 public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
 public import TauCeti.RingTheory.Perfectoid.Chart
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Action
-public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
+import TauCeti.RingTheory.Perfectoid.PreTilt.Map
 
 import TauCeti.Data.Nat.GCD
 import TauCeti.FieldTheory.Kummer.Extension
@@ -31,6 +31,9 @@ import TauCeti.RingTheory.Perfectoid.Padic
 import TauCeti.RingTheory.Perfectoid.Untilt
 import TauCeti.RingTheory.WittVector.MapEquiv
 import TauCeti.RingTheory.WittVector.PadicInt
+public import TauCeti.RingTheory.WittVector.KisinMap
+public import Mathlib.NumberTheory.Padics.LocalField
+import TauCeti.RingTheory.AdicCompletion.Perfection
 
 /-!
 # Kummer chart properties of the Breuil–Kisin embedding for finite `p`-adic fields

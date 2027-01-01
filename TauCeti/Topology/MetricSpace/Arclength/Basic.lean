@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.ConstantSpeed
-public import TauCeti.Topology.EMetricSpace.VariationOnFromTo
+import TauCeti.Topology.EMetricSpace.VariationOnFromTo
 public import Mathlib.Topology.Order.IntermediateValue
 public import Mathlib.Topology.Order.MonotoneContinuity
 import Mathlib.Analysis.Normed.MulAction
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Arclength factorization of rectifiable metric curves

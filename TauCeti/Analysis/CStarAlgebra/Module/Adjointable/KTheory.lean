@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Module.HilbertSum.Map
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Unital
-public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.UnitalComparison
+import TauCeti.Analysis.CStarAlgebra.Module.HilbertSum.Map
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Unital
+import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.UnitalComparison
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SwindleK1
 import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Swindle
+public import TauCeti.Analysis.CStarAlgebra.Module.HilbertSum
+public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
+public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The K-theory of adjointable operators on an infinite Hilbert sum

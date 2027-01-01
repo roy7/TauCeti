@@ -8,6 +8,7 @@ module
 public import TauCeti.Statistics.Semiparametric.InfluenceFunction
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import TauCeti.MeasureTheory.Function.Lp.Const
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The mean functional along bounded tilts

@@ -7,10 +7,15 @@ module
 
 public import TauCeti.FieldTheory.Galois.Abelian.Maximal
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Quotient
-public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 import TauCeti.FieldTheory.Galois.GaloisClosure
 import TauCeti.FieldTheory.Galois.SimpleComposita
 import TauCeti.GroupTheory.Nilpotent.LowerCentralSeries
+import TauCeti.FieldTheory.Galois.Quotient
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.FieldTheory.Galois.FixedField
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The maximal nilpotent extension of class at most `n`

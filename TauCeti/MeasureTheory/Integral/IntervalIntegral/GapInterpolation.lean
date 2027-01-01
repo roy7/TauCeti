@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Deriv.GapInterpolation
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.DerivIntegrable
+import TauCeti.Analysis.Calculus.Deriv.GapInterpolation
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.DerivIntegrable
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Integrating a derivative over a closed part of an interval

@@ -13,6 +13,7 @@ import Mathlib.Algebra.Order.Group.Action.End
 import TauCeti.GroupTheory.GroupAction.DisplacedSupport
 import TauCeti.GroupTheory.SpecificGroups.ThompsonF.Generation
 import TauCeti.GroupTheory.SpecificGroups.ThompsonF.Transitive
+import TauCeti.GroupTheory.SpecificGroups.ThompsonF.Halves
 
 /-!
 # The commutator subgroup of Thompson's group `F` is simple

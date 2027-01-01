@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Polynomial
 public import TauCeti.RepresentationTheory.SU2.SymmetricPower
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The polynomial model of the symmetric powers of `ℂ²`

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
-public import TauCeti.LinearAlgebra.IntegralLattice.Norm
-public import TauCeti.LinearAlgebra.IntegralLattice.Scaling
+import TauCeti.LinearAlgebra.IntegralLattice.Norm
+import TauCeti.LinearAlgebra.IntegralLattice.Scaling
 public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Reflection
 import Mathlib.LinearAlgebra.RootSystem.OfBilinear
-public import TauCeti.LinearAlgebra.Reflection
+import TauCeti.LinearAlgebra.Reflection
+public import Mathlib.LinearAlgebra.Reflection
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Reflections in roots of integral lattices

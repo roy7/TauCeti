@@ -10,6 +10,8 @@ public import TauCeti.Algebra.Lie.Orthogonal.TypeD.GraphAutomorphism
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Coordinates
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.LinearAlgebra.End.OrderTwoThree
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Basic
+public import TauCeti.Algebra.Ring.Invertible
 
 /-!
 # Root vectors for the type-D graph involution

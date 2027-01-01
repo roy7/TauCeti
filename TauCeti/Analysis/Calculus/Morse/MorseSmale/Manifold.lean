@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Basic
-public import TauCeti.Analysis.Calculus.Morse.TrajectorySpace
-public import TauCeti.Geometry.Manifold.LinearSlice
+import TauCeti.Analysis.Calculus.Morse.TrajectorySpace
+import TauCeti.Geometry.Manifold.LinearSlice
+import TauCeti.Analysis.Calculus.Morse.Transversality
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Trajectory spaces of a Morse–Smale negative-gradient flow are manifolds

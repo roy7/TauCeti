@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
 public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
-public import TauCeti.NumberTheory.Multiquadratic.Frobenius
+import TauCeti.NumberTheory.Multiquadratic.Frobenius
 import TauCeti.NumberTheory.Multiquadratic.Galois.Basic
 import TauCeti.FieldTheory.Galois.SquareRoot.Basic
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
@@ -21,6 +21,9 @@ import TauCeti.NumberTheory.NumberField.Inertia
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.NumberTheory.RamificationInertia.SquareRoot
 import TauCeti.RingTheory.Ideal.LiesOver
+public import TauCeti.NumberTheory.Multiquadratic.Galois.Group
+import TauCeti.NumberTheory.NumberField.Frobenius
+import TauCeti.NumberTheory.NumberField.IntegralSqrt
 
 /-!
 # The decomposition law at an unramified prime of a multiquadratic field

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.ResidueField
+import TauCeti.Algebra.Module.Torsion.ResidueField
 public import TauCeti.RingTheory.AdicCompletion.Torsion
-public import TauCeti.RingTheory.Length
-public import TauCeti.RingTheory.MatlisDuality.FiniteLength
+import TauCeti.RingTheory.Length
+import TauCeti.RingTheory.MatlisDuality.FiniteLength
+import TauCeti.Algebra.Module.Injective.Cogenerator.LocalRing
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
 
 /-!
 # The endomorphisms of the injective hull of the residue field

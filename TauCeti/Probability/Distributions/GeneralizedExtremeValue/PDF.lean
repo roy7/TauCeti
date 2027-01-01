@@ -12,6 +12,7 @@ public import Mathlib.MeasureTheory.Measure.Support
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Probability.Distributions.GeneralizedPareto.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Generalized extreme-value densities

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.Basic
-public import TauCeti.FieldTheory.IntermediateField.Quadratic
+import TauCeti.FieldTheory.IntermediateField.Quadratic
 import Mathlib.FieldTheory.SeparableDegree
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
 import Mathlib.RingTheory.Int.Basic
@@ -17,6 +17,7 @@ import TauCeti.Data.Rat.PrimitiveDenominator
 import TauCeti.FieldTheory.Galois.SquareRoot.Basic
 import TauCeti.FieldTheory.Separable.SimpleRoot
 import TauCeti.FieldTheory.SplittingField.Basic
+import TauCeti.Algebra.Field.Subfield.Quadratic
 
 /-!
 # Conic fields

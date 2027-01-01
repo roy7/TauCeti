@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Seamed.TorusClass
-public import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod.Circle
-public import TauCeti.Topology.UnitInterval.PathConnected
+import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod.Circle
+import TauCeti.Topology.UnitInterval.PathConnected
+public import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 
 /-!
 # The flux transgression of loops of seamed paths

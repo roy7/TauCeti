@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Decomposition
+import TauCeti.QuantumGroups.HalfAlgebra.Serre.Decomposition
 
 import TauCeti.Algebra.Module.LinearMap.LoweringString
+public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Kernel
 
 /-!
 # The rank-one calculation in the Serre half algebra

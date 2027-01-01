@@ -5,7 +5,9 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Polynomial
+import TauCeti.Geometry.RealAlgebraic.SignDetermination.Polynomial
+public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Moments
+public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Defs
 
 /-! # Sign determination at polynomial roots
 

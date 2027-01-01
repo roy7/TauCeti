@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.ExternalTensor.Norm
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.ExternalTensor.Norm
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.ExternalTensor
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.CutoffFrame
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `H¹` of a product in the completed partial Sobolev spaces

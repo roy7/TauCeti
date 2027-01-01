@@ -7,8 +7,8 @@ module
 
 public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.AlgebraicGeometry.Cohomology.CoherentHomology.Pushforward
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Congr
-public import TauCeti.CategoryTheory.Comma.Over.OverClass
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Congr
+import TauCeti.CategoryTheory.Comma.Over.OverClass
 
 /-!
 # The deck action on coherent homology

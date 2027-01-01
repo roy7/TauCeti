@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.Cochain.Augmentation
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.DirectMap
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.DirectMap
 public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Twisted
+import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.TotalSpace
+import TauCeti.Geometry.Manifold.Morse.DG.Continuation.Augmentation
+public import TauCeti.Geometry.Manifold.Morse.DG.Cell.Evaluation
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Algebra.Homology.Linear
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The direct map after the Umkehr map of an orientation-true map

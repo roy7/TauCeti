@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 import TauCeti.Algebra.Polynomial.Homogenize.Evaluation
 import TauCeti.RingTheory.Polynomial.Resultant.BinaryForm
+import TauCeti.Algebra.Polynomial.Homogenize.Basic
 
 /-!
 # Vanishing of resultants under specialization

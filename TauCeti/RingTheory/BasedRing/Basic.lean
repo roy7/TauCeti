@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Algebra.MonoidAlgebra.Module
 public import Mathlib.RingTheory.RingInvo
-public import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Character
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Character
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.Basis.NonnegRepr.Map
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # Unital based rings and fusion rings

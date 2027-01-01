@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.Product
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
 public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.MulLeft
 import Mathlib.RingTheory.MvPolynomial.Tower
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Translation, inverse transpose and base change on a product of general linear groups

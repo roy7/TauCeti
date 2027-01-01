@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.Action.Quotient.Cartesian
 public import TauCeti.CategoryTheory.Sites.Descent.Discrete.StrongTrans
+import TauCeti.CategoryTheory.Sites.Descent.Yoneda
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Groupoid
 
 /-!
 # The 2-cartesian square of the quotient by a group action

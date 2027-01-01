@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.QuasiIso
-public import TauCeti.Algebra.Homology.Bifunctor.Homotopy
-public import TauCeti.Algebra.Homology.Homotopy.JointlyEpi
+import TauCeti.Algebra.Homology.Bifunctor.Homotopy
+import TauCeti.Algebra.Homology.Homotopy.JointlyEpi
 public import TauCeti.AlgebraicTopology.SimplicialObject.Shuffle
 public import TauCeti.AlgebraicTopology.SimplicialSet.EilenbergZilber
+public import TauCeti.AlgebraicTopology.SimplicialObject.AlexanderWhitney
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Pairing
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Basic
 
 /-!
 # The Eilenberg–Zilber theorem for simplicial objects

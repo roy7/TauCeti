@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Matrix.Mul
-public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Basic
+public import Mathlib.RingTheory.TensorProduct.Basic
+public import Mathlib.Algebra.MonoidAlgebra.Basic
 
 /-!
 # Commutation with a universal diagonal matrix

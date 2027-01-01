@@ -8,8 +8,13 @@ module
 public import Mathlib.Algebra.Category.Grp.Abelian
 public import Mathlib.CategoryTheory.Limits.Lattice
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.OpenImmersion
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Functor
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.OpenImmersion
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Functor
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.CompletedRationalSubset
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
+public import Mathlib.Topology.Sheaves.Presheaf
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The structure presheaf on the opens of a fixed open, as a presheaf of abelian groups

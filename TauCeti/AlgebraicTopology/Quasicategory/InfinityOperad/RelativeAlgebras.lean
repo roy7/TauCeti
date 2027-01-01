@@ -9,6 +9,17 @@ public import TauCeti.AlgebraicTopology.Quasicategory.InfinityOperad.CoCartesian
 public import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.BaseChange
 import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.Cancellation
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Mono
+import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.Comparison
+import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Algebras over an `∞`-operad in an `O`-monoidal quasicategory

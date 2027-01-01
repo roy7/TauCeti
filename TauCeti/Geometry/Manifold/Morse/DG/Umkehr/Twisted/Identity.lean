@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Identity
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Identity
 public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Twisted
+public import TauCeti.Geometry.Manifold.Morse.DG.Cell.Evaluation
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Sign
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+import TauCeti.CategoryTheory.Shift.ShiftMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The identity law of twisted Umkehr maps

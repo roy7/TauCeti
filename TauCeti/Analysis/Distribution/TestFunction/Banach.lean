@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.TestFunction.Frechet
-public import TauCeti.Analysis.Normed.Module.Multilinear.SecondCountable
+import TauCeti.Analysis.Normed.Module.Multilinear.SecondCountable
 public import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 import TauCeti.Analysis.Calculus.BumpFunction.DerivativeApproximation
 import TauCeti.Analysis.Calculus.ContDiff.OperatorFamily
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Homothety
 import TauCeti.Analysis.Distribution.TestFunction.Convergence
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Banach space of `C^ℓ` functions supported in a fixed compact set

@@ -9,9 +9,9 @@ public import Mathlib.MeasureTheory.Integral.Bochner.Set
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-public import TauCeti.Analysis.Sobolev.Strip.Basic
+import TauCeti.Analysis.Sobolev.Strip.Basic
 public import TauCeti.Analysis.Sobolev.Strip.Cutoff
-public import TauCeti.Analysis.Sobolev.Strip.Operator
+import TauCeti.Analysis.Sobolev.Strip.Operator
 import Mathlib.Analysis.Normed.Operator.Mul
 import Mathlib.Analysis.Normed.Operator.Prod
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
@@ -22,6 +22,7 @@ import TauCeti.MeasureTheory.Integral.Rectangle
 import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
 import TauCeti.Topology.Algebra.Order.Floor
 import TauCeti.Topology.Compactness.Normed
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The Sobolev space `W^{1,2}` on the cylinder and Peetre's argument

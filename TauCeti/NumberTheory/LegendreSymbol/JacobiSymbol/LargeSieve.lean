@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
-public import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Matrix.L2OpNorm
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Reciprocity for the quadratic large sieve

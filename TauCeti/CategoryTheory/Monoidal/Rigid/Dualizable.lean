@@ -10,8 +10,8 @@ public import Mathlib.CategoryTheory.Monoidal.Rigid.Braided
 public import Mathlib.CategoryTheory.ObjectProperty.Shift
 public import Mathlib.CategoryTheory.Shift.CommShift
 public import TauCeti.CategoryTheory.Monoidal.Closed.Dualizable
-public import TauCeti.CategoryTheory.Monoidal.InvertibleObject
-public import TauCeti.CategoryTheory.Monoidal.Rigid.OfClosed
+import TauCeti.CategoryTheory.Monoidal.InvertibleObject
+import TauCeti.CategoryTheory.Monoidal.Rigid.OfClosed
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Subcategory
 public import TauCeti.CategoryTheory.NatTrans.IsoLocus
 import TauCeti.CategoryTheory.Monoidal.Rigid.Retract

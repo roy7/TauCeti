@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Ball
-public import TauCeti.Analysis.Normed.Module.Ball.Punctured
-public import TauCeti.Geometry.Euclidean.Volume.Sphere
-public import TauCeti.MeasureTheory.Covering.EssentialBoundary.Ball
+import TauCeti.Analysis.BoundedVariation.Ball
+import TauCeti.Analysis.Normed.Module.Ball.Punctured
+import TauCeti.Geometry.Euclidean.Volume.Sphere
+import TauCeti.MeasureTheory.Covering.EssentialBoundary.Ball
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.RationalPoints
+public import TauCeti.MeasureTheory.Covering.EssentialBoundary.Basic
+public import TauCeti.Analysis.BoundedVariation.Perimeter
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Checks for Federer's theorem: the perimeter sees the essential boundary, not the frontier

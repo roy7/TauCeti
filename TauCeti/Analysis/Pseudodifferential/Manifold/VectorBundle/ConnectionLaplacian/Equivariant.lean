@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.HaarAverage.He
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Isometry
 import TauCeti.Geometry.Manifold.VectorBundle.LinearAction
 import TauCeti.Topology.VectorBundle.LinearAction.RestrictScalars
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Equivariant nonnegative Laplacians for compact Lie group actions

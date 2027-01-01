@@ -9,9 +9,10 @@ public import Mathlib.Probability.Distributions.Uniform
 public import Mathlib.Probability.UniformOn
 public import Mathlib.MeasureTheory.Measure.Prod
 public import Mathlib.MeasureTheory.Measure.Support
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Cdf
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.Probability.ConditionalProbability
+public import Mathlib.Probability.CDF
 
 /-!
 # Uniform measures on finite types

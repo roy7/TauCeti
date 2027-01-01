@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Meromorphic.NormalForm
-public import TauCeti.Analysis.Complex.Taylor.WindowPoleComparison
+import TauCeti.Analysis.Complex.Taylor.WindowPoleComparison
 import TauCeti.Analysis.Meromorphic.ExpansionDisc
+public import Mathlib.Analysis.Meromorphic.TrailingCoefficient
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # Rightmost poles from Taylor bounds on windows

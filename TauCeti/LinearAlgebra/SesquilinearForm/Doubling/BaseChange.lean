@@ -7,7 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.SesquilinearForm.Doubling.Basic
 public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup.BaseChange
-public import TauCeti.LinearAlgebra.TensorProduct.Prod
+import TauCeti.LinearAlgebra.TensorProduct.Prod
+import TauCeti.LinearAlgebra.TensorProduct.Tower
+public import Mathlib.LinearAlgebra.TensorProduct.Prod
 
 /-!
 # Scalar extension of the doubling embeddings

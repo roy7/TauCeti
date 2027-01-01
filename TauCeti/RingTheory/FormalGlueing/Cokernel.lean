@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGlueing.Torsion
-public import TauCeti.Algebra.Module.Torsion.Localization
+import TauCeti.RingTheory.FormalGlueing.Torsion
+import TauCeti.Algebra.Module.Torsion.Localization
 public import Mathlib.Algebra.Module.LocalizedModule.Submodule
+public import Mathlib.RingTheory.IsTensorProduct
+public import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-!
 # Cokernels supported on a formal neighbourhood

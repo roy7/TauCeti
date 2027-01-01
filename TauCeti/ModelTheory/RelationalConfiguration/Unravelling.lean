@@ -7,13 +7,20 @@ module
 
 public import Mathlib.Logic.Encodable.Basic
 public import TauCeti.Combinatorics.SimpleGraph.RelationalConfiguration
-public import TauCeti.Data.List.Lex
-public import TauCeti.ModelTheory.BackAndForth.Countable
-public import TauCeti.ModelTheory.BackAndForth.Presentation
+import TauCeti.Data.List.Lex
+import TauCeti.ModelTheory.BackAndForth.Countable
+import TauCeti.ModelTheory.BackAndForth.Presentation
 public import TauCeti.ModelTheory.RelationalConfiguration.Isomorphism
-public import TauCeti.NumberTheory.Padics.DenominatorColouring
+import TauCeti.NumberTheory.Padics.DenominatorColouring
 import Mathlib.Data.List.GetD
 import Mathlib.Tactic.FinCases
+public import TauCeti.ModelTheory.BackAndForth.AtomicType
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.NumberTheory.Padics.PadicVal.Basic
+import Mathlib.Data.Nat.Totient
+public import Mathlib.RingTheory.Multiplicity
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Unravelling a graph into a coloured order on `List ℚ`

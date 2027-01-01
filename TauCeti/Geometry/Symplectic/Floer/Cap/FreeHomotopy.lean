@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Disc
+import TauCeti.Geometry.Symplectic.Floer.Cap.Disc
 import TauCeti.Algebra.Order.ToIntervalMod
 import TauCeti.Analysis.Complex.ThricePuncturedSphere.End.Coordinate
 import TauCeti.Analysis.SpecialFunctions.Complex.UnitCircleLoop
 import TauCeti.Geometry.Manifold.Instances.Icc.CollaredSmoothTransition
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cylinder
 import Mathlib.Analysis.InnerProductSpace.Calculus
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Transport
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Area
 
 /-!
 # The area of a cap lifted along a smooth free homotopy of loops

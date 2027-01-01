@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Homothety
+import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Homothety
 public import TauCeti.Algebra.QuadraticAlgebra.PeriodMatrix
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
+public import TauCeti.RingTheory.IntegralOrder.LeftOrder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Multipliers of a principal quadratic period lattice

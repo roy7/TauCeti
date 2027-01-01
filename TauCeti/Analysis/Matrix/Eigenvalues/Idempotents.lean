@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Matrix.Spectrum
 public import Mathlib.LinearAlgebra.Matrix.Rank
 public import Mathlib.RingTheory.Idempotents
-public import TauCeti.Algebra.Algebra.Spectrum.Idempotents
+import TauCeti.Algebra.Algebra.Spectrum.Idempotents
 import TauCeti.Analysis.Matrix.Eigenvalues.Multiplicity
 import TauCeti.LinearAlgebra.Eigenspace.Idempotents
 import TauCeti.LinearAlgebra.Matrix.Rank

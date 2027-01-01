@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Regular.RegularSequence
+import TauCeti.RingTheory.Regular.RegularSequence
 import TauCeti.RingTheory.Finiteness.Action
 import TauCeti.RingTheory.Ideal.GoingUp
 import TauCeti.RingTheory.LocalRing.Quotient
+import TauCeti.RingTheory.Depth.Basic
+public import Mathlib.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Basic
 
 /-!
 # Depth along a finite ring map

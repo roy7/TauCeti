@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.TrivialInt
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.IsoCriterion
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.IsoCriterion
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Basic
+public import TauCeti.Algebra.Group.Subgroup.Finite
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Tate's theorem: cup product with a degree-two class

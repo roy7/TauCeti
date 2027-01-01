@@ -10,6 +10,7 @@ public import TauCeti.Probability.Bandit.Stochastic
 import TauCeti.InformationTheory.KullbackLeibler.Basic
 import TauCeti.InformationTheory.KullbackLeibler.BretagnolleHuber
 import TauCeti.InformationTheory.KullbackLeibler.ChainRule
+import TauCeti.Probability.Kernel.IonescuTulcea.Maps
 
 /-!
 # The divergence decomposition for bandits

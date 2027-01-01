@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Exact.Split
-public import TauCeti.LinearAlgebra.ExteriorPower.Prod.Section
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.ExteriorPower.Prod
+import TauCeti.LinearAlgebra.ExteriorPower.Prod.Section
+import TauCeti.NumberTheory.NumberField.HermitianBundle.ExteriorPower.Prod
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.Submodule
 
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.ExteriorPower
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.TensorProduct
+public import TauCeti.LinearAlgebra.ExteriorPower.Prod.Top
 
 /-!
 # The determinant of a hermitian vector bundle along a saturated sub-bundle

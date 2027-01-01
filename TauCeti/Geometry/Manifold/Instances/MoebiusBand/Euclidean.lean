@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.MoebiusBand
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Lift
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.Lift
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.SpecialFunctions.Artanh

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Words.VeryPure
+import TauCeti.Combinatorics.Words.VeryPure
+public import Mathlib.Computability.Language
 
 /-!
 # A uniquely decodable language that is not very pure

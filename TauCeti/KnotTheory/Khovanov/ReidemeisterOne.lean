@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Khovanov.Homology
-public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Circle.Basic
-public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.One.Basic
+import TauCeti.KnotTheory.Khovanov.Homology
+import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Circle.Basic
+import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.One.Basic
 import TauCeti.KnotTheory.Khovanov.Resolution.ReidemeisterOne
+public import TauCeti.KnotTheory.PDCode.Reidemeister.One.Planar
+public import TauCeti.KnotTheory.Khovanov.Complex
+import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The normalized Khovanov complex under the first Reidemeister move

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Classified
 import TauCeti.AlgebraicGeometry.Modules.Pullback.RightExact
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-!
 # The functor of points of the relative Grassmannian along a surjection

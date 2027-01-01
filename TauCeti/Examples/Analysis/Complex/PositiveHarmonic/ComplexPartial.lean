@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Basic
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import TauCeti.Analysis.Complex.Harmonic.ComplexPartial
 import TauCeti.Analysis.Complex.RealDeriv
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Complex partials in the Checks for positive harmonic functions on the half-plane

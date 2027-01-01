@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Finiteness
-public import TauCeti.AlgebraicGeometry.Morphisms.Alteration.GenericFiniteness
+import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Finiteness
+import TauCeti.AlgebraicGeometry.Morphisms.Alteration.GenericFiniteness
+public import TauCeti.AlgebraicGeometry.Morphisms.Alteration
+public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Basic
 
 /-!
 # Proper morphisms of nonzero topological degree are alterations

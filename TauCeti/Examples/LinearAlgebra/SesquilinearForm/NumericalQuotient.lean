@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
-public import TauCeti.LinearAlgebra.SesquilinearForm.NumericalQuotient.Functoriality
+import TauCeti.LinearAlgebra.SesquilinearForm.NumericalQuotient.Functoriality
+public import TauCeti.LinearAlgebra.SesquilinearForm.NumericalQuotient.Basic
 
 /-!
 # Radicals and numerical quotients of small integral pairings

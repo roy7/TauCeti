@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Iwasawa.PseudoIsomorphism
-public import TauCeti.RingTheory.Polynomial.Distinguished
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
+import TauCeti.RingTheory.Polynomial.Distinguished
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
 public import Mathlib.Algebra.Module.Submodule.Pointwise
 public import Mathlib.RingTheory.PowerSeries.Ideal
 

@@ -8,8 +8,11 @@ module
 public import Mathlib.CategoryTheory.Sites.PrecoverageToGrothendieck
 public import Mathlib.CategoryTheory.Sites.Sheaf
 public import TauCeti.RingTheory.Prismatic.Flat.Family
-public import TauCeti.RingTheory.Prismatic.Flat.Prod
+import TauCeti.RingTheory.Prismatic.Flat.Prod
 public import TauCeti.RingTheory.Prismatic.Reduction
+public import TauCeti.RingTheory.Prismatic.Prod
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The site of bounded prisms

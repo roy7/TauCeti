@@ -6,11 +6,14 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.WrappedCauchy.Density
-public import TauCeti.Probability.Moments.IntegrableExpMul
+import TauCeti.Probability.Moments.IntegrableExpMul
 public import TauCeti.Probability.Quantile
-public import TauCeti.Probability.Distributions.Dirac
+import TauCeti.Probability.Distributions.Dirac
 import TauCeti.MeasureTheory.Measure.AddCircle
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+public import Mathlib.Probability.Moments.IntegrableExpMul
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Probability.Cdf
 
 /-!
 # The wrapped Cauchy law in the fixed angle chart

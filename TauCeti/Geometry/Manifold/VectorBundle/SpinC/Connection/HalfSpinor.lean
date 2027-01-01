@@ -8,8 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative
 public import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.Connection
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Form
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.HalfSpinor
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.HalfSpinor
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Smooth
+public import TauCeti.Topology.VectorBundle.SpinStructure.Spinor
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The `Spinᶜ` connection on a half-spinor bundle is smooth

@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.CliffordGroup.Norm
 public import TauCeti.Algebra.AlgebraicGroup.GeneralSpin.Basic
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.QuotientIso
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Clifford norm `ν : GSpin(q) ⟶ 𝔾_m` and the group scheme `Spin(q)`

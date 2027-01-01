@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.Order.Group.Int
 public import Mathlib.Data.Fin.VecNotation
 public import Mathlib.Tactic.Linarith
-public import TauCeti.Combinatorics.Network.Potential
-public import TauCeti.Combinatorics.Network.WeightedDistance.Dijkstra
+import TauCeti.Combinatorics.Network.Potential
+import TauCeti.Combinatorics.Network.WeightedDistance.Dijkstra
+public import TauCeti.Combinatorics.Network.WeightedDistance.Basic
 
 /-!
 # The invariant behind Dijkstra's method on small arrow families

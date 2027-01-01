@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Field.Ultra
+import TauCeti.Analysis.Normed.Field.Ultra
 public import Mathlib.RingTheory.Finiteness.Basic
 public import Mathlib.Topology.Algebra.Valued.NormedValued
 

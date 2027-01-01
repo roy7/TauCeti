@@ -8,12 +8,14 @@ module
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basic
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Pi
-public import TauCeti.RingTheory.Huber.Pair
+import TauCeti.RingTheory.Huber.Pair
 public import TauCeti.RingTheory.Huber.StronglyNoetherian
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Proper
 import TauCeti.RingTheory.Huber.LocalizationTopology.Laurent.Flat
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Support
+import TauCeti.RingTheory.Huber.Henselian.Basic
 
 /-!
 # Faithful flatness of a rational cover

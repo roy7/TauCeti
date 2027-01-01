@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Cdf
 public import Mathlib.Probability.HasLaw
 public import TauCeti.Probability.Quantile
-public import TauCeti.Probability.Distributions.Gaussian.OwensT
+import TauCeti.Probability.Distributions.Gaussian.OwensT
 import TauCeti.Probability.Distributions.Affine
+public import TauCeti.Analysis.SpecialFunctions.OwensT
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # The skew-normal distribution

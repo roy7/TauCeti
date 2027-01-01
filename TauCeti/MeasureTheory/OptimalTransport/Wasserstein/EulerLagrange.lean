@@ -10,6 +10,8 @@ public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.PotentialEnergy
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Pushforward
+import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Euler–Lagrange equation of the Jordan–Kinderlehrer–Otto step

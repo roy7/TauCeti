@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Minimum
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Minimum
 import TauCeti.Algebra.Ring.Int.Units
 import TauCeti.InformationTheory.Coding.Binary.Subword
 import TauCeti.SetTheory.Cardinal.Finite
+public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.ConstructionB.Minimum
+public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Minimum
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+import TauCeti.Data.ZMod.Two
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The minimal vectors of the Leech lattice

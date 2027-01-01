@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Semicircle.Spike
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.IsotropicResolvent
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LargestEigenvalue.Principle
+import TauCeti.Probability.Distributions.Semicircle.Spike
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.IsotropicResolvent
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LargestEigenvalue.Principle
+public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Basic
+public import Mathlib.Analysis.Matrix.Spectrum
+public import TauCeti.Analysis.Matrix.DotProduct
+import Mathlib.Algebra.Order.Floor.Extended
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Rank-one spiked GOE and GUE

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Taming
-public import TauCeti.Analysis.PDE.SeibergWitten.ConeDefect
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Taming
+import TauCeti.Analysis.PDE.SeibergWitten.ConeDefect
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The area of the cutoff current and Taubes's area inequality

@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.Conformal.W1p
 public import TauCeti.Analysis.Sobolev.Local.FirstOrder
 import Mathlib.Analysis.Calculus.LineDeriv.Basic
 import Mathlib.MeasureTheory.Function.Holder
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Weak derivatives of the elements of `W^{1,p}` of a conformal metric

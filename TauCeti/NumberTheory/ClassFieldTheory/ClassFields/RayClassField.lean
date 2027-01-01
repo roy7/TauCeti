@@ -16,6 +16,8 @@ import TauCeti.FieldTheory.IsSepClosed
 import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.NormLimitation
 import TauCeti.NumberTheory.NumberField.AlgEquiv
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Transport
+public import Mathlib.NumberTheory.NumberField.ClassNumber
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Ray class fields and the Hilbert class field

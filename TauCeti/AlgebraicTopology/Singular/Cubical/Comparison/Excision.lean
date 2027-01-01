@@ -7,6 +7,11 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Excision
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
+import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The long exact sequence and excision for cubical singular chains

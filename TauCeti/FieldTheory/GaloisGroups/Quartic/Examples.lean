@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisGroups.Quartic.Basic
+import TauCeti.FieldTheory.GaloisGroups.Quartic.Basic
 public import TauCeti.RingTheory.Polynomial.FactorDegrees
 import Mathlib.NumberTheory.Cyclotomic.Gal
 import Mathlib.RingTheory.Polynomial.Eisenstein.Criterion
@@ -14,6 +14,13 @@ import TauCeti.Algebra.Polynomial.SpecificDegree
 import TauCeti.FieldTheory.GaloisGroups.Reduction
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
 import TauCeti.RingTheory.Polynomial.Monic.Irreducible
+import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quartic.Discriminant
+public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quartic.Basic
+public import TauCeti.FieldTheory.GaloisGroups.Label
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The five quartic labels over `ℚ`

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Ring.Fin
 public import TauCeti.Algebra.Homology.DG.Twisted.Complex
-public import TauCeti.RingTheory.GradedAlgebra.Trivial
+import TauCeti.RingTheory.GradedAlgebra.Trivial
 
 /-!
 # Twisted complexes: the dependence on the coefficient action

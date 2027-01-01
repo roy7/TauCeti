@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Algebra.TensorProduct
 public import TauCeti.AlgebraicTopology.RationalHomotopy.SullivanAlgebra
-public import TauCeti.RingTheory.GradedAlgebra.FreeGradedCommutative.TensorProduct
+import TauCeti.RingTheory.GradedAlgebra.FreeGradedCommutative.TensorProduct
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Tensor products of Sullivan algebras

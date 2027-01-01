@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Map
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.Map
 public import TauCeti.Geometry.Manifold.Morse.Bott.Family
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.Morse.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.Morse.Prod
 import TauCeti.Geometry.Manifold.Morse.Submersion
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # Morse–Bott functions on mapping tori

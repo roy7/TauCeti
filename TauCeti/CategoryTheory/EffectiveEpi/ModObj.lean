@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 public import TauCeti.CategoryTheory.EffectiveEpi.Descent.Basic
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.DescentDatum.Tensor
-public import TauCeti.CategoryTheory.Monoidal.Mod.Basic
+import TauCeti.CategoryTheory.Monoidal.Mod.Basic
 public import TauCeti.CategoryTheory.Monoidal.Mod.Faithful
 
 /-!

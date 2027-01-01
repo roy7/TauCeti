@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Basic
-public import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
+import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
+public import Mathlib.Topology.Algebra.TopologicallyNilpotent
 
 /-!
 # Closure of mutual power bounds in the adic spectrum

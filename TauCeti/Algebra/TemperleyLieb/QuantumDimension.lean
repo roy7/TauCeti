@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.TemperleyLieb.JonesWenzl
 public import TauCeti.Algebra.TemperleyLieb.MarkovTrace
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # Quantum dimensions of Jones–Wenzl projections

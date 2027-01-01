@@ -8,9 +8,11 @@ module
 public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ChartEquality
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ReesAlgebra
+import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ReesAlgebra
 public import TauCeti.RingTheory.ReesAlgebra.AffineBlowup
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 
 /-!
 # The affine charts of the blowup of an affine scheme

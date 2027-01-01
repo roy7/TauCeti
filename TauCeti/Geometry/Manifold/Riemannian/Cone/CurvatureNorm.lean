@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Cone.SphericalCurvature
-public import TauCeti.Geometry.Manifold.Riemannian.Cone.TangentBasis
+import TauCeti.Geometry.Manifold.Riemannian.Cone.SphericalCurvature
+import TauCeti.Geometry.Manifold.Riemannian.Cone.TangentBasis
 import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Cone.PointwiseCurvature
+public import TauCeti.Geometry.Manifold.Riemannian.Cone
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Norm
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Squared norm of the second fundamental form of a cone

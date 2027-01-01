@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.DeterminantS
 import Mathlib.Data.Int.Order.Units
 import TauCeti.Analysis.Complex.QuasiPeriodic.CauchyRiemann
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Index
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal operator of a torus with a flat normal line

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Tensor
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Tensor
 
 import TauCeti.LinearAlgebra.TensorProduct.Separation
 import TauCeti.RingTheory.PicardGroup.Contraction
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Basic
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.TensorProduct
+import TauCeti.Algebra.Module.Torsion.GenericRankOne
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The Arakelov degree of a hermitian line

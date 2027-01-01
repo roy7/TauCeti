@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.RingHom.Unramified
 public import TauCeti.RingTheory.Huber.ModuleTopology.Pair
-public import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.Topology.Algebra.Module.ModuleTopology
 import Mathlib.RingTheory.Etale.Basic
 import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
 import TauCeti.RingTheory.RingHom.Etale

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.PermutationTriple.IsoClass
-public import TauCeti.GroupTheory.Perm.TransitiveCount
+import TauCeti.GroupTheory.Perm.TransitiveCount
 import TauCeti.Combinatorics.PermutationTriple.Monodromy
 import TauCeti.GroupTheory.Finiteness
 import TauCeti.GroupTheory.FreeGroup.Basic

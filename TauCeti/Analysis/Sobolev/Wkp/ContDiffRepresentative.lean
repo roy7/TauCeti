@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
+import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
 import TauCeti.Analysis.Sobolev.Wkp.CriticalEmbedding
-public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
+import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.Classical
 import TauCeti.Analysis.Sobolev.Wkp.MeyersSerrin
 import TauCeti.MeasureTheory.Function.LocalRepresentative
+import TauCeti.Analysis.Sobolev.Wkp.Extension
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 
 /-!
 # Interior Sobolev embeddings into `Cʲ(Ω)`

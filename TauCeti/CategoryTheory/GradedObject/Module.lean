@@ -11,9 +11,10 @@ public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import Mathlib.LinearAlgebra.TensorProduct.Projective
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.TensorProduct.Finite
-public import TauCeti.Algebra.Category.ModuleCat.Colimits
+import TauCeti.Algebra.Category.ModuleCat.Colimits
 import TauCeti.Algebra.Category.ModuleCat.DirectSum
 public import TauCeti.CategoryTheory.GradedObject.FiniteSupport.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # Finiteness, projectivity, freeness and flatness of graded modules under convolution

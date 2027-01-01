@@ -9,7 +9,7 @@ public import Mathlib.MeasureTheory.Function.ConditionalExpectation.CondexpL2
 public import TauCeti.Dynamics.Ergodic.Action.AEInvariants
 public import TauCeti.RepresentationTheory.Continuous.Invariants
 public import TauCeti.RepresentationTheory.Continuous.LpKoopman
-public import TauCeti.RepresentationTheory.Continuous.LpKoopman.Pullback
+import TauCeti.RepresentationTheory.Continuous.LpKoopman.Pullback
 
 /-!
 # Invariant vectors of the `Lᵖ` pullback representation

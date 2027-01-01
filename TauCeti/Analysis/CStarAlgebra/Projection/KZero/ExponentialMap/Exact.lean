@@ -15,6 +15,10 @@ import TauCeti.Analysis.Normed.Algebra.Exponential
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
 import TauCeti.LinearAlgebra.Matrix.Defs
 import TauCeti.LinearAlgebra.Matrix.Idempotent.Basic
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Exact
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Exact
+import TauCeti.Geometry.Lie.Exponential.Units.Basic
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The six-term exact sequence of an extension

@@ -12,7 +12,7 @@ public import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
 public import Mathlib.RingTheory.DualNumber
 public import Mathlib.RingTheory.LocalRing.Pullback
 public import TauCeti.Algebra.DualNumber.Basic
-public import TauCeti.RingTheory.Artinian.RestrictScalars
+import TauCeti.RingTheory.Artinian.RestrictScalars
 public import TauCeti.RingTheory.Ideal.PrincipalUnitGroup
 
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono

@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Diagonal
 public import TauCeti.Geometry.Manifold.Orientation.Prod
-public import TauCeti.Topology.VectorBundle.Orientation.Comap
+import TauCeti.Topology.VectorBundle.Orientation.Comap
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Orienting the normal bundle of the diagonal

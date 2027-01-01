@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.AffineBoundTightening.Optimum
+import TauCeti.Analysis.AffineBoundTightening.Optimum
 public import TauCeti.Analysis.AffineBoundTightening.Examples
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith

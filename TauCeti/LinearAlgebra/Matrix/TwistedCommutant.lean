@@ -7,15 +7,17 @@ module
 
 public import Mathlib.Algebra.Group.Submonoid.Units
 public import Mathlib.RingTheory.Flat.Basic
-public import TauCeti.Algebra.Algebra.Subalgebra.Basic
-public import TauCeti.Algebra.Matrix.BaseChange
+import TauCeti.Algebra.Algebra.Subalgebra.Basic
+import TauCeti.Algebra.Matrix.BaseChange
 public import TauCeti.LinearAlgebra.End.SemilinearCentralizer
-public import TauCeti.LinearAlgebra.Matrix.SemilinearMap
+import TauCeti.LinearAlgebra.Matrix.SemilinearMap
 import Mathlib.RingTheory.Flat.Equalizer
 import TauCeti.Algebra.TensorProduct.MapLinear
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.LinearAlgebra.Matrix.ToLin
 import TauCeti.RingTheory.TensorProduct.Injective
+public import Mathlib.LinearAlgebra.Matrix.Basis
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The twisted commutant of a matrix

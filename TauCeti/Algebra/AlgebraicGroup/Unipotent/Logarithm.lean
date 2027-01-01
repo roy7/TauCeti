@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Commute
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Naturality
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.ValuePoint
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.LocallyNilpotent
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Logarithm
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.PointConjugation
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The exponential and the logarithm of a unipotent group in characteristic zero

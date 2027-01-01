@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UnitBall
-public import TauCeti.RingTheory.PowerSeries.Geometric.Basic
-public import TauCeti.RingTheory.PowerSeries.OpenDisc.Basic
-public import TauCeti.RingTheory.PowerSeries.TateAlgebra
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UnitBall
+import TauCeti.RingTheory.PowerSeries.Geometric.Basic
+import TauCeti.RingTheory.PowerSeries.OpenDisc.Basic
+import TauCeti.RingTheory.PowerSeries.TateAlgebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+public import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples of restricted power series

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.SetTheory.Ordinal.FixedPoint
-public import TauCeti.SetTheory.Cardinal.Beth
+import TauCeti.SetTheory.Cardinal.Beth
+public import Mathlib.SetTheory.Cardinal.Cofinality.Ordinal
 
 /-!
 # Cutoff cardinals

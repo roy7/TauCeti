@@ -7,10 +7,13 @@ module
 
 import TauCeti.LinearAlgebra.AffineSpace.Ordered
 
-public import TauCeti.Geometry.Convex.PolyhedralComplex.AmbientSubdivision
-public import TauCeti.Geometry.Convex.PolyhedralComplex.HyperplanePair
-public import TauCeti.Geometry.ScatteringDiagram.Path.PolyhedralComplex
+import TauCeti.Geometry.Convex.PolyhedralComplex.AmbientSubdivision
+import TauCeti.Geometry.Convex.PolyhedralComplex.HyperplanePair
+import TauCeti.Geometry.ScatteringDiagram.Path.PolyhedralComplex
 import TauCeti.Geometry.ScatteringDiagram.WallSubcomplex
+public import TauCeti.Geometry.ScatteringDiagram.Path.Basic
+public import TauCeti.Geometry.Convex.PolyhedralComplex.Basic
+import TauCeti.LinearAlgebra.AffineSpace.Codimension
 
 /-!
 # Coordinate axes and their square loop

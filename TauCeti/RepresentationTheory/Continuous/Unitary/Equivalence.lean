@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.Schur
+import TauCeti.RepresentationTheory.Continuous.Schur
 public import TauCeti.RepresentationTheory.Continuous.Unitary.UnitarilyEquivalent
+import TauCeti.RepresentationTheory.Irreducible
 
 /-!
 # Equivalent irreducible unitary representations are unitarily equivalent

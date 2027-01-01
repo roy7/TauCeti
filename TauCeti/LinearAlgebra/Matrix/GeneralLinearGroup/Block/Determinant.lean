@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Module.Hom
 public import Mathlib.LinearAlgebra.Prod
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # Block determinant characters and restriction to scalar matrices

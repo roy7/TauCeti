@@ -11,6 +11,8 @@ public import TauCeti.Analysis.CStarAlgebra.Representation.Nondegenerate
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 import Mathlib.Analysis.InnerProductSpace.StarOrder
 import TauCeti.Analysis.CStarAlgebra.Quotient
+import TauCeti.Analysis.Normed.Algebra.Multiplier.Basic
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # Nondegeneracy and faithfulness of GNS representations

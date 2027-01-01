@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Gauge.SpecialLinear
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Gauge.SpecialLinear
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Basic
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Tangent.SpecialLinear
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Tangent.SpecialLinear
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Groupoid
 public import Mathlib.RingTheory.LaurentSeries
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Gauge.Basic
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Conjugation
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Basic
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lifting `PGL₂`-opers to `SL₂`

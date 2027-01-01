@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Conjugate
-public import TauCeti.NumberTheory.ModularForms.LFunction.Basic
+import TauCeti.NumberTheory.ModularForms.LFunction.Basic
 import TauCeti.NumberTheory.LSeries.Conjugate
 import TauCeti.NumberTheory.LSeries.Shift
+public import Mathlib.NumberTheory.ModularForms.LFunction
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 
 /-!
 # Conjugation at a fixed height for modular L-functions

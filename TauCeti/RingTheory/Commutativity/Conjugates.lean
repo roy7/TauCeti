@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Commutativity.CartanBrauerHua
+import TauCeti.RingTheory.Commutativity.CartanBrauerHua
 public import Mathlib.GroupTheory.GroupAction.ConjAct
 import TauCeti.Algebra.Ring.Subring.Center
 import TauCeti.RingTheory.Commutativity.CenterFiniteIndex
+public import Mathlib.Algebra.Ring.Subring.Basic
 
 /-!
 # Noncentral elements of a division ring have infinitely many conjugates

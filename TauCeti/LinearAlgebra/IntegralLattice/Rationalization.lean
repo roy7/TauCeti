@@ -7,8 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.BilinearForm.IsometryEquiv
 public import TauCeti.Algebra.Module.Lattice
-public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 public import TauCeti.LinearAlgebra.IntegralLattice.Basic
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # Rationalizing an integral lattice form

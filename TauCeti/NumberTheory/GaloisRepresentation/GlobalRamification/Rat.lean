@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification
 import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification.RestrictedRamification
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Galois representations of `ℚ` unramified at every finite prime are trivial

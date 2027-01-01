@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Basic
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Basic
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Weitzenbock
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Twist.CovariantDerivative
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Twist.Determinant
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Twist.CovariantDerivative
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Twist.Determinant
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Twist
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Twist.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Determinant
+public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Spinor
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The Dirac operator of a twisted `Spinᶜ` structure

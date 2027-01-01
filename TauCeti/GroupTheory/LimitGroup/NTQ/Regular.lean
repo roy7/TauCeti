@@ -7,6 +7,9 @@ module
 
 public import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Regular
 public import TauCeti.GroupTheory.LimitGroup.NTQ.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Regular NTQ systems

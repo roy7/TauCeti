@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Cyclotomic.Tower
-public import TauCeti.NumberTheory.Padics.UnitsDecomposition.ClosedSubgroup
-public import TauCeti.RingTheory.RootsOfUnity.DiscreteNorm
-public import TauCeti.RingTheory.Valuation.Spectral
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Range
+import TauCeti.NumberTheory.Padics.UnitsDecomposition.ClosedSubgroup
+import TauCeti.RingTheory.RootsOfUnity.DiscreteNorm
+import TauCeti.RingTheory.Valuation.Spectral
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Range
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+public import Mathlib.Topology.Algebra.Valued.NormedValued
 
 /-!
 # Cyclotomic image over a complete discretely normed field

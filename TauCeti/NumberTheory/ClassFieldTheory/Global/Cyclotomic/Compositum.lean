@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors, Codex
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.CharacterCarry
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.ProductFormula
+import TauCeti.NumberTheory.ClassFieldTheory.Global.CharacterCarry
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.ProductFormula
 import TauCeti.NumberTheory.Cyclotomic.PrimePower
 import TauCeti.Algebra.AddCircle
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Map
 import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.ArtinNorm
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ArtinMap
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.FiniteExtension
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.InvariantSum
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.ArtinMap
+import TauCeti.NumberTheory.Cyclotomic.CyclotomicCharacter
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.FieldTheory.IntermediateField.ScalarTower
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Reciprocity and Brauer invariants in composita of cyclotomic towers

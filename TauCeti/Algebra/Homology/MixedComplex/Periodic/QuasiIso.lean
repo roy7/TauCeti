@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.AB
-public import TauCeti.Algebra.Homology.MixedComplex.NegativeCyclic.QuasiIso
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Homology.MixedComplex.NegativeCyclic.QuasiIso
 public import TauCeti.Algebra.Homology.MixedComplex.Periodic.Basic
-public import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Quasi-isomorphism invariance of periodic cyclic homology

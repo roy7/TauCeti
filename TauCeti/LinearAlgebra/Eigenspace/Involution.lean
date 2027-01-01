@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
-public import TauCeti.LinearAlgebra.Projection.Centralizer
+import TauCeti.LinearAlgebra.Projection.Centralizer
 public import TauCeti.RingTheory.Idempotents.SquareRootOne
 
 import Mathlib.LinearAlgebra.Dimension.Free
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.LinearAlgebra.End.Basic
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # The eigenspace projections of an involution

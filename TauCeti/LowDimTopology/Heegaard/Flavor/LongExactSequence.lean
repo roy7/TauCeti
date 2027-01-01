@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Exact.Triangle
-public import TauCeti.Algebra.Homology.SquareZero.Bockstein.Basic
+import TauCeti.Algebra.Exact.Triangle
+import TauCeti.Algebra.Homology.SquareZero.Bockstein.Basic
 public import TauCeti.LowDimTopology.Heegaard.Flavor.Homology
 public import TauCeti.LowDimTopology.Heegaard.StableInvariant
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The long exact sequences relating `HF̂`, `HF⁻`, `HF^∞` and `HF⁺`

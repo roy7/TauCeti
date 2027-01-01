@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
-public import TauCeti.RepresentationTheory.Continuous.Determinant.Operations
-public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.BaseChange
+import TauCeti.RepresentationTheory.Continuous.Determinant.Operations
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.BaseChange
 public import Mathlib.Topology.Algebra.Group.Units
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.CompactOpen
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+public import TauCeti.RepresentationTheory.Continuous.Determinant.Basic
+public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Operations
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-!
 # Tate twists of continuous Galois representations

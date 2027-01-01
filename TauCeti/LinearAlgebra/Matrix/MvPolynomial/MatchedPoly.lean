@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.MvPolynomial.Rename
 public import Mathlib.RingTheory.MvPolynomial.DeterminantalIdeal
 public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.StackedDet
-public import TauCeti.RingTheory.MvPolynomial.DeterminantalIdeal
-public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.FamilySubst
+import TauCeti.RingTheory.MvPolynomial.DeterminantalIdeal
+import TauCeti.LinearAlgebra.Matrix.MvPolynomial.FamilySubst
 import TauCeti.Data.Matrix.Mul
 
 /-!

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.KZero
 import Mathlib.Data.Matrix.ColumnRowPartitioned
+import TauCeti.RingTheory.GrothendieckRing
 
 /-!
 # The Eilenberg swindle for projection classes

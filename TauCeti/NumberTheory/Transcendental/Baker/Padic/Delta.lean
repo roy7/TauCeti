@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.NumberTheory.Transcendental.Baker.Delta
+import TauCeti.NumberTheory.Transcendental.Baker.Delta
 import Mathlib.RingTheory.Polynomial.Pochhammer
 import TauCeti.NumberTheory.LcmUpto
 import TauCeti.NumberTheory.Padics.PadicNorm
 import TauCeti.NumberTheory.Padics.Polynomial
+public import Mathlib.RingTheory.Binomial
+public import Mathlib.Algebra.Polynomial.HasseDeriv
 
 /-!
 # Baker's binomial polynomials at `p`-adic integers

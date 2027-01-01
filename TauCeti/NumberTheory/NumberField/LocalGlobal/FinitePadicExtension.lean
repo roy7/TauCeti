@@ -8,9 +8,12 @@ module
 public import Mathlib.NumberTheory.Padics.HeightOneSpectrum
 public import TauCeti.Data.Nat.Prime.Basic
 public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.Completion
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Completion
 import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.Topology.Algebra.ValuativeRel.ContinuousRingHom
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The completion of a number field at a finite place is a finite extension of `ℚ_p`

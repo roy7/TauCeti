@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Orientation
+public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regular and critical levels of functions on the real line

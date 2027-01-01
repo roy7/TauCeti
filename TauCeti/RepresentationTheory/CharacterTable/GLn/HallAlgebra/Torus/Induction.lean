@@ -7,16 +7,23 @@ module
 
 public import Mathlib.NumberTheory.MulChar.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.LeftMulMatrix
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Cuspidal.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Frobenius
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Cuspidal.Basic
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Frobenius
 public import TauCeti.RepresentationTheory.CharacterTable.Pairing
-public import TauCeti.RepresentationTheory.Induction.Character
+import TauCeti.RepresentationTheory.Induction.Character
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 
 import Mathlib.NumberTheory.MulChar.Lemmas
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Torus.Basic
 import TauCeti.RepresentationTheory.Induction.FrobeniusReciprocity
 import TauCeti.RepresentationTheory.Induction.LinearCharacter
+public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Adjunction
+public import TauCeti.RepresentationTheory.Induction.ClassFunction
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Induction from the Coxeter torus and Green's cuspidal functions

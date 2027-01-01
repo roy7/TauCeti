@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.BlockRepresentation
-public import TauCeti.RepresentationTheory.CharacterTable.Independence
+import TauCeti.RepresentationTheory.CharacterTable.BlockRepresentation
+import TauCeti.RepresentationTheory.CharacterTable.Independence
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+public import TauCeti.RepresentationTheory.CharacterTable.Pairing
+import TauCeti.Algebra.Group.ConjFinite
+import TauCeti.Algebra.Group.Conj
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Completeness of the irreducible characters, and the second orthogonality relation

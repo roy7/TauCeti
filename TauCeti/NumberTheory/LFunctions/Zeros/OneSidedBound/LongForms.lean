@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AdmissibleData
-public import TauCeti.NumberTheory.Height.LatticeOverPairs.SpanningCompletion
+import TauCeti.NumberTheory.Height.LatticeOverPairs.SpanningCompletion
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AuxiliaryDenominator
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.RamificationBudget
+public import TauCeti.NumberTheory.Height.LatticeOverPairs.Covolume
+public import TauCeti.NumberTheory.Height.IndexOverPairs
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # The covolume lower bound from auxiliary-form estimates

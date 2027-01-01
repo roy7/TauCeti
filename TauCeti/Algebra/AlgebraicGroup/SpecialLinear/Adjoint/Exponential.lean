@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Basic
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Unipotent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Elementary
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.RootSubgroup.Basic
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Basic
 
 /-!
 # Transvections act by exponentials in the adjoint action of `SLₙ`

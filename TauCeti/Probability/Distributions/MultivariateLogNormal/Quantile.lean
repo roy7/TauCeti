@@ -5,10 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.MultivariateLogNormal.Moments
-public import TauCeti.Probability.Distributions.LogNormal.Quantile
+import TauCeti.Probability.Distributions.MultivariateLogNormal.Moments
+import TauCeti.Probability.Distributions.LogNormal.Quantile
 
 import Mathlib.Analysis.InnerProductSpace.Positive
+public import TauCeti.Probability.Distributions.MultivariateLogNormal.Basic
+public import TauCeti.Probability.Quantile
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Quantiles of multivariate log-normal observables

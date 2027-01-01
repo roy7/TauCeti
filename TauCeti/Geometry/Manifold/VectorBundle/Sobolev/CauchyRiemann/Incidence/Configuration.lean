@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Incidence
 import TauCeti.Topology.VectorBundle.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The incidence sign of a configuration, and its permutation law

@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.Diffeomorph.Family
+import TauCeti.Geometry.Manifold.Diffeomorph.Family
 import TauCeti.Geometry.Manifold.Diffeomorph.Prod
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The diffeomorphism built from two transverse rulings by intersecting leaves

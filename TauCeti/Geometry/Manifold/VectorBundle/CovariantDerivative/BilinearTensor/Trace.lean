@@ -5,9 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Endomorphism
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trace
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Endomorphism
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trace
 public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Differentiating traces of vector-valued bilinear tensors

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Ring.Int
+import TauCeti.Algebra.BigOperators.Ring.Int
 public import TauCeti.Geometry.Manifold.Boundary.InducedOrientation
-public import TauCeti.Geometry.Manifold.Boundary.OneDimensional
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Stokes
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ZeroDim
+import TauCeti.Geometry.Manifold.Boundary.OneDimensional
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Stokes
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ZeroDim
+import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The signed boundary count of a compact oriented one-manifold

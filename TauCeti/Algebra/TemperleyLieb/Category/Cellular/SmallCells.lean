@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.Category.Cellular.Hermitian
-public import TauCeti.Algebra.TemperleyLieb.Category.Cellular.Semisimple
-public import TauCeti.Combinatorics.PlanarMatching.HalfDiagram.Small
+import TauCeti.Algebra.TemperleyLieb.Category.Cellular.Hermitian
+import TauCeti.Algebra.TemperleyLieb.Category.Cellular.Semisimple
+import TauCeti.Combinatorics.PlanarMatching.HalfDiagram.Small
 import Mathlib.Analysis.Complex.Basic
+public import TauCeti.Algebra.TemperleyLieb.Category.Cellular.Basic
+public import TauCeti.Algebra.Cellular.Hermitian
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Cell forms on two and three strands

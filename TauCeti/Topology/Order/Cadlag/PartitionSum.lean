@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Group.InfiniteSum
-public import TauCeti.Topology.Order.Cadlag.Jumps
+import TauCeti.Topology.Order.Cadlag.Jumps
 import TauCeti.Analysis.Normed.Group.InfiniteSum
 import TauCeti.Analysis.QuadraticSums.Jumps
 import TauCeti.Topology.Order.GridCell
+public import Mathlib.Topology.Order.Cadlag
 
 /-!
 # Pathwise sums of a second-order remainder along a càdlàg path

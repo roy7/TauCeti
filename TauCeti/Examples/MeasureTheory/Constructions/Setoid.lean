@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Probability.UniformOn
 public import TauCeti.MeasureTheory.Constructions.Setoid.Exchangeable
-public import TauCeti.Order.Setoid.Partition.Sizes
+import TauCeti.Order.Setoid.Partition.Sizes
 import TauCeti.Combinatorics.Enumerative.Bell.Setoid
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.Data.Setoid.Finite
 
 /-!
 # An exchangeable partition law without an exchangeable extension

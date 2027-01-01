@@ -13,6 +13,7 @@ import Mathlib.RingTheory.TensorProduct.IsBaseChangeFree
 import TauCeti.LinearAlgebra.Basis.RangeSpan
 import TauCeti.RepresentationTheory.CoeffTwist.Charpoly
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Representations defined over a smaller coefficient ring

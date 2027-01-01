@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NoncommutativeGeometry.SpectralTriple.Basic
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Conj
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Conj
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Isomorphisms of spectral triples

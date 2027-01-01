@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
 public import TauCeti.Topology.PathSpace.Moore.Comparison.Between
-public import TauCeti.Topology.PathSpace.Moore.Comparison.Trans
+import TauCeti.Topology.PathSpace.Moore.Comparison.Trans
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+public import Mathlib.Topology.Homotopy.Path
 
 /-!
 # Homotopy classes of reparametrized Moore paths between two points

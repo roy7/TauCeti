@@ -8,8 +8,10 @@ module
 public import TauCeti.Analysis.Normed.Operator.ExteriorPowerCoords.Wedge
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.CoordinateFunctor
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Monoidal
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.WhitneySum
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.WhitneySum
 public import TauCeti.Topology.VectorBundle.FiniteRank.ExteriorPower
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Biproduct
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Exterior powers of variable-rank bundle atlases

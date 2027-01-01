@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
 public import TauCeti.AlgebraicTopology.DGLocalSystem.SphereResolution
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.CycleCell
+public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.DerivedTensor
+public import TauCeti.Algebra.Homology.DG.Bimodule.OfHom
 
 /-!
 # Brown's model of a sphere

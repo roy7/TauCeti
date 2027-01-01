@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.LSeries.RiemannZeta
 public import TauCeti.Analysis.Analytic.TaylorSeries
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Digamma.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Digamma.Basic
 import Mathlib.Analysis.Complex.TaylorSeries
 import TauCeti.Analysis.Analytic.OfScalars
 import TauCeti.Analysis.Complex.SlitPlane
@@ -16,6 +16,7 @@ import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.Order
 import TauCeti.Analysis.SpecialFunctions.Gamma.Taylor.Series
 import TauCeti.RingTheory.PowerSeries.Derivative
+public import Mathlib.NumberTheory.Harmonic.EulerMascheroni
 
 /-!
 # The Maclaurin series of the reciprocal Gamma function

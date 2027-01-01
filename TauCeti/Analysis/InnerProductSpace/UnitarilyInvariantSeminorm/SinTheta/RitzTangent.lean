@@ -6,8 +6,12 @@ Authors: Jon Crall, GPT 5.6 High, OpenAI GPT-6
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Projection.TanTheta
-public import TauCeti.Analysis.InnerProductSpace.RayleighRitz
+import TauCeti.Analysis.InnerProductSpace.RayleighRitz
 public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
+import TauCeti.Analysis.InnerProductSpace.FanDominance
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Ritz-residual tangent bounds

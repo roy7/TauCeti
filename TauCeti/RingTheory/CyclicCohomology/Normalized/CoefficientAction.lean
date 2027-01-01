@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.CyclicCohomology.Normalized.TensorCoordinates
+import TauCeti.RingTheory.CyclicCohomology.Normalized.TensorCoordinates
 public import Mathlib.Algebra.Homology.Linear
 import Mathlib.LinearAlgebra.TensorProduct.Map
 import Mathlib.RingTheory.TensorProduct.Maps
 import TauCeti.Algebra.Homology.Linear
 import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.Data.Fin.Tuple.Basic
+public import TauCeti.RingTheory.CyclicCohomology.Normalized.Chains
 
 /-!
 # Coefficient action on normalized Hochschild chains

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Algebraic
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteComponent
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Algebraic
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteComponent
 
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.PrincipalFinite
+public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.InfinityType
+public import TauCeti.NumberTheory.NumberField.Global.InfinityType.IdentityComponent
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
 
 /-!
 # Unit compatibility for algebraic Hecke characters

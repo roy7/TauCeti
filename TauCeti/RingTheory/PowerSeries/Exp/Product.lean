@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.DividedPowers.Associative
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Order
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Formal coefficients of a product of exponentials

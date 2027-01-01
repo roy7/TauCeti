@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.JordanCurve.Basic
-public import TauCeti.Analysis.Complex.Conformal.ShortCrosscut
+import TauCeti.Analysis.Complex.Conformal.ShortCrosscut
 import TauCeti.Analysis.Complex.Conformal.Crosscut.Arc
 import TauCeti.Analysis.Complex.Conformal.Crosscut.Jordan
 import TauCeti.Topology.JordanCurve.SmallArc
+import TauCeti.Analysis.Complex.Conformal.Area
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.Combinatorics.Matroid.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Small Jordan curves through image crosscuts

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.Extinction
+import TauCeti.Probability.GaltonWatson.Extinction
 public import TauCeti.Probability.MarkovChain.Recurrence
 import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+public import TauCeti.Probability.GaltonWatson.Process
+import TauCeti.Probability.Kernel.Composition.Power
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Extinction or escape to infinity for the Galton–Watson process

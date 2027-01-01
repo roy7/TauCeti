@@ -12,6 +12,8 @@ import TauCeti.Analysis.Matrix.WeakRegularSplitting
 import TauCeti.LinearAlgebra.Matrix.MMatrix
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Comparison
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.NeumannSeries
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Nonnegative
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The Stein–Rosenberg theorem

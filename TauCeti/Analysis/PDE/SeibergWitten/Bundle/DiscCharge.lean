@@ -6,12 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.CutoffCurrent
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.Degree
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.Degree
 import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.UnitSection
 import TauCeti.Topology.Algebra.Support
 import TauCeti.Topology.Circle.FreeLoop
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Winding
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cutoff
+public import TauCeti.Geometry.Manifold.Orientation.Euclidean.Basic
+public import TauCeti.Analysis.InnerProductSpace.TwoDim
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+public import TauCeti.Topology.Circle.Degree
+public import TauCeti.Topology.Circle.Loop
 
 /-!
 # The disc charge of the cutoff current of a Hermitian line

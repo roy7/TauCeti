@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.CovariantDerivative.Parallel
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Flat
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.Pointwise
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.CovariantDerivative.Parallel
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Flat
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.Pointwise
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Bianchi
 import TauCeti.Geometry.Manifold.DifferentialForm.Poincare
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.CovariantDerivative
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.Analysis.LocallyConvex.HahnBanach
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Local parallel frames of the adjoint bundle

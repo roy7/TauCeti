@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.RingTheory.Prismatic.Log.Envelope
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # A check for prelog prismatic envelopes

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.GlobalProduct
 public import TauCeti.Data.Finset.GapIndex
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
 
 /-!
 # Independence of gaps in a partial flag

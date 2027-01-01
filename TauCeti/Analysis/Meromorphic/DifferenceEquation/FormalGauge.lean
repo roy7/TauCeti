@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.DifferenceEquation.BirkhoffGuenther
-public import TauCeti.RingTheory.LaurentSeries.DifferenceEquation.Block.Gauge
+import TauCeti.RingTheory.LaurentSeries.DifferenceEquation.Block.Gauge
 import TauCeti.LinearAlgebra.Matrix.Block.DiagonalPart.Triangular
+import TauCeti.LinearAlgebra.Matrix.Block
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Formal trivialization of integral-slope meromorphic q-difference systems

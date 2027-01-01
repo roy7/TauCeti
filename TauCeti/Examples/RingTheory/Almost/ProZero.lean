@@ -7,6 +7,9 @@ module
 
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import TauCeti.RingTheory.Almost.ProZero
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Examples of almost-pro-zero towers

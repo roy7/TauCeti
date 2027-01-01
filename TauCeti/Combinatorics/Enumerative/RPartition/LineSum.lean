@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Enumerative.IrreducibleLineSumCount
 public import TauCeti.Combinatorics.Enumerative.RPartition.Sum
-public import TauCeti.Data.Matrix.LineSum.Decomposition
+import TauCeti.Data.Matrix.LineSum.Decomposition
 import TauCeti.Combinatorics.Enumerative.LineSumDecomposition
 
 /-!

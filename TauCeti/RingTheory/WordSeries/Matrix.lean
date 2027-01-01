@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.WordSeries.Inverse
+import TauCeti.RingTheory.WordSeries.Inverse
 public import Mathlib.Data.Matrix.Basic
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugation
 import TauCeti.RingTheory.LocalRing.RingHom.Matrix
+public import TauCeti.RingTheory.WordSeries.Basic
 
 /-!
 # Matrices of word series

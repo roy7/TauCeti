@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.QuotientRange
-public import TauCeti.Analysis.Normed.Operator.QuotientRange
+import TauCeti.Analysis.Normed.Operator.QuotientRange
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import Mathlib.Analysis.Normed.Module.ContinuousInverse
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 
 /-!
 # Differentiability of coordinates for quotients by varying ranges

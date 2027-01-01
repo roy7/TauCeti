@@ -9,6 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.NormDet
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
 import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The geometric Jacobian `normDet` of the Riemannian exponential map

@@ -12,6 +12,7 @@ import TauCeti.Analysis.InnerProductSpace.Gram.Factor
 import TauCeti.Analysis.InnerProductSpace.LinearCombination
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.MeasureTheory.Constructions.Pi
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Multiple Wiener–Itô integrals

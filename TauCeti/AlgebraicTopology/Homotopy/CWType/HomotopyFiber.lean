@@ -22,6 +22,7 @@ import TauCeti.Topology.Homotopy.HurewiczFibration.MappingPath
 import TauCeti.Topology.Homotopy.MappingPath.Transport
 import TauCeti.Topology.MappingSpace.Fibration
 import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Homotopy fibres and loop spaces have CW type

@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
 public import Mathlib.Algebra.MonoidAlgebra.Support
-public import TauCeti.Algebra.Group.Submonoid.Units
-public import TauCeti.Algebra.Group.UniqueProds.Submonoid
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.Algebra.Group.UniqueProds.Submonoid
 
 /-!
 # Units of monoid algebras

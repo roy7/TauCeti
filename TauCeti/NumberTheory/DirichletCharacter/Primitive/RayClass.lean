@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Bundle
-public import TauCeti.NumberTheory.LFunctions.Hecke.Dirichlet
-public import TauCeti.NumberTheory.LFunctions.Hecke.Primitive.Rat
+import TauCeti.NumberTheory.LFunctions.Hecke.Dirichlet
+import TauCeti.NumberTheory.LFunctions.Hecke.Primitive.Rat
 import TauCeti.NumberTheory.NumberField.Ideal.DegreeOne
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Weight.Rat
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Dirichlet
+public import TauCeti.NumberTheory.LFunctions.Hecke.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+import TauCeti.NumberTheory.DirichletCharacter.Primitive
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Primitive Dirichlet and ray class characters of ℚ

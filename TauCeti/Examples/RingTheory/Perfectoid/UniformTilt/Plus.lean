@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Padic.Field
-public import TauCeti.RingTheory.Perfectoid.Padic
-public import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.RingTheory.Huber.Padic.Field
+import TauCeti.RingTheory.Perfectoid.Padic
+import TauCeti.NumberTheory.Padics.Complex.Basic
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Plus
 public import Mathlib.Algebra.CharP.Quotient
+public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Basic
+public import Mathlib.NumberTheory.Padics.Complex
+public import TauCeti.RingTheory.Huber.Normed
+public import Mathlib.Analysis.Normed.Field.Instances
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Examples of the integral tilt

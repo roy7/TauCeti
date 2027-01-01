@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.DeterminantOne
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.DeterminantOne
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 import Mathlib.Topology.Algebra.Group.Matrix
+public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.Basic
 
 /-!
 # Generation of type A full-weight carrier points

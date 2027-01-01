@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 public import Mathlib.CategoryTheory.Monoidal.FunctorCategory
-public import TauCeti.Algebra.Homology.CapProduct
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Basic
+import TauCeti.Algebra.Homology.CapProduct
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Pullback
 public import TauCeti.AlgebraicTopology.CosimplicialObject.Cap
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Basic

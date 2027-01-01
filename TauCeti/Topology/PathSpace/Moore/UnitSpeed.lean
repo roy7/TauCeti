@@ -12,10 +12,11 @@ public import Mathlib.Analysis.Analytic.IsolatedZeros
 public import Mathlib.Analysis.SpecialFunctions.NonIntegrable
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 public import Mathlib.NumberTheory.Zsqrtd.GaussianInt
-public import TauCeti.Topology.PathSpace.Moore.Comparison.FreeLoop
+import TauCeti.Topology.PathSpace.Moore.Comparison.FreeLoop
 import TauCeti.Analysis.Calculus.MetricVariation
 import TauCeti.Analysis.Normed.Group.Quotient
 import TauCeti.Topology.EMetricSpace.BoundedVariation
+public import TauCeti.Topology.PathSpace.Moore.FreeLoop
 
 /-!
 # Unit-speed Moore loops do not form a closed subspace

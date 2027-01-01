@@ -9,6 +9,7 @@ public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdor
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Rooted.Estimates
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Scaling
 import TauCeti.Topology.EMetricSpace.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Scaling and the rooted Gromov–Hausdorff–Prokhorov distance

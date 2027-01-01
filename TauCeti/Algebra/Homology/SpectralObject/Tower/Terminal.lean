@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralObject.Basic
+import TauCeti.Algebra.Homology.SpectralObject.Basic
 public import TauCeti.Algebra.Homology.SpectralObject.SpectralSequenceMap
-public import TauCeti.Algebra.Homology.SpectralObject.Tower.FirstPage
+import TauCeti.Algebra.Homology.SpectralObject.Tower.FirstPage
 public import TauCeti.Algebra.Homology.SpectralObject.Stabilization
 public import TauCeti.Algebra.Homology.SpectralSequence.LimitPage
+import TauCeti.CategoryTheory.Subobject.Limits
 
 /-!
 # Terminal cycles and boundaries of a spectral object

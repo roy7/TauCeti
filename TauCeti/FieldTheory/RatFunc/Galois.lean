@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.Infinite
-public import TauCeti.FieldTheory.RatFunc.FixedField
+import TauCeti.FieldTheory.RatFunc.FixedField
+public import TauCeti.FieldTheory.RatFunc.Map
 
 /-!
 # Descent of rational functions under coefficient automorphisms

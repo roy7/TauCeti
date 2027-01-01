@@ -7,6 +7,27 @@ module
 
 public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Iterated
 public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Map
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import TauCeti.GroupTheory.PushoutI.Map
+import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
+import TauCeti.GroupTheory.FreeGroup.Discrimination
+import TauCeti.GroupTheory.FreeGroup.BigPowers
+import TauCeti.GroupTheory.PushoutI.Reduced
+import TauCeti.GroupTheory.FreeGroup.CSA
+import TauCeti.GroupTheory.FreeGroup.MaximalRoot.Basic
+import TauCeti.GroupTheory.FreeGroup.Centralizer
+import TauCeti.GroupTheory.FreeGroup.CyclicallyReduced
+import TauCeti.GroupTheory.HNNExtension.Basic
+import TauCeti.GroupTheory.FreeGroup.ProperPower.Basic
+import TauCeti.GroupTheory.ProperPower
+import TauCeti.GroupTheory.FreeGroup.ConjugateBasis
+import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Basic
+import TauCeti.Algebra.Group.Hom.Defs
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Iterated extensions of centralizers along an embedding of the base

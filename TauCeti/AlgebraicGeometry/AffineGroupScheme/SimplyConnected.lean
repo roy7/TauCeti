@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.SimplyConnected.Basic
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Semisimple.Reductive
-public import TauCeti.AlgebraicGeometry.GroupScheme.CentralIsogeny.Isomorphism
+import TauCeti.AlgebraicGeometry.GroupScheme.CentralIsogeny.Isomorphism
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Simply connected semisimple affine group schemes

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-public import TauCeti.Combinatorics.Quiver.BoundedPaths
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Corner
-public import TauCeti.RepresentationTheory.Quiver.LastArrow
+import TauCeti.Combinatorics.Quiver.BoundedPaths
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Corner
+import TauCeti.RepresentationTheory.Quiver.LastArrow
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Grading
+public import TauCeti.RingTheory.Idempotents.Corner.Basic
 
 /-!
 # Paths ending at a vertex

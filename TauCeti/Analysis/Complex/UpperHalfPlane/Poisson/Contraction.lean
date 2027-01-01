@@ -8,6 +8,8 @@ module
 public import Mathlib.Analysis.Convolution
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Function
 import TauCeti.Analysis.Convolution.Young
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Horizontal contraction of the half-plane Poisson integral

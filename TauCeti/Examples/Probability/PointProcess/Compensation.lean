@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.PointProcess.OccurrenceTime.Basic
-public import TauCeti.Probability.PointProcess.Poisson.Construction
+import TauCeti.Probability.PointProcess.Poisson.Construction
 public import TauCeti.Probability.PointProcess.Poisson.Filtered
 public import TauCeti.Probability.Process.Filtration.Optional
 import TauCeti.MeasureTheory.Measure.Prod
@@ -17,6 +17,8 @@ import TauCeti.Probability.PointProcess.Poisson.IntegerValued
 import TauCeti.Probability.PointProcess.Poisson.OccurrenceTime
 import TauCeti.Probability.PointProcess.Poisson.Simplicity
 import TauCeti.Probability.Process.Predictable.Basic
+import TauCeti.Probability.PointProcess.OccurrenceTime.Reconstruction
+import Mathlib.Algebra.Order.Floor.Extended
 
 /-!
 # Examples: the compensation formula of a Poisson random measure

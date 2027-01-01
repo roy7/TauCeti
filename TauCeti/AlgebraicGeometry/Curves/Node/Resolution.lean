@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.Node
+import TauCeti.AlgebraicGeometry.Blowup.Node
 public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 import TauCeti.AlgebraicGeometry.Gluing.Extension
 import TauCeti.AlgebraicGeometry.Restrict
+public import TauCeti.AlgebraicGeometry.Curves.Node.Relative
+import TauCeti.RingTheory.RegularLocalRing.Node.Basic
+import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Resolving the node `xy = πⁿ` by repeated blowups

@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
 public import TauCeti.Topology.VectorBundle.EulerClass
 public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
 import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The orientation local system on the Thom pair and its fibre trivializations

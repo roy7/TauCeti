@@ -9,13 +9,14 @@ public import Mathlib.Algebra.Order.AbsoluteValue.Basic
 public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 public import Mathlib.Algebra.Polynomial.HasseDeriv
 public import Mathlib.Algebra.MvPolynomial.PDeriv
-public import TauCeti.Algebra.MvPolynomial.Monomial
-public import TauCeti.Data.Finsupp.Choose
-public import TauCeti.Data.Finsupp.Interval
+import TauCeti.Algebra.MvPolynomial.Monomial
+import TauCeti.Data.Finsupp.Choose
+import TauCeti.Data.Finsupp.Interval
 
 import Mathlib.Algebra.Order.Ring.IsNonarchimedean
 import Mathlib.Data.Nat.Factorial.NatCast
 import TauCeti.Algebra.Order.AbsoluteValue.Basic
+public import Mathlib.Data.Finsupp.Weight
 
 /-!
 # Hasse derivatives of multivariate polynomials

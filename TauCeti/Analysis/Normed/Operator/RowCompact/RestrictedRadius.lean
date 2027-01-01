@@ -11,6 +11,8 @@ import Mathlib.Topology.WithTopology
 import TauCeti.Analysis.SpecificLimits.MonomialWeight
 import TauCeti.Order.Filter.Cofinite.Basic
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.VariableProjection
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Improvement of radius is compact

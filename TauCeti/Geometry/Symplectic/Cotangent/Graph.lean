@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.Liouville
 public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lagrangian graphs in a cotangent space

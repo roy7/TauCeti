@@ -7,6 +7,12 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf
 public import TauCeti.Topology.Sheaves.Fine
+import TauCeti.CategoryTheory.Sites.Preadditive
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Partitions of unity on sheaves of modules

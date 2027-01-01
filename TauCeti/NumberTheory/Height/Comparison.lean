@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Absolute
+import TauCeti.NumberTheory.Height.Absolute
 public import TauCeti.NumberTheory.Height.Naive
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.Analysis.Polynomial.SupNorm.MahlerMeasure
+import TauCeti.Analysis.Polynomial.SupNorm.Basic
+public import TauCeti.NumberTheory.Height.MahlerMeasure
+import TauCeti.NumberTheory.Height.NumberField
 
 /-!
 # Comparison of naive height, Mahler measure, and absolute height

@@ -9,6 +9,9 @@ module
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Congruence
 -- `Matrix.GeneralLinearGroup.center_eq_range_scalar`.
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Line-stabilizer congruence subgroups and their normalized determinant

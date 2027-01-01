@@ -14,6 +14,7 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Integral
 import TauCeti.Analysis.Normed.Group.Real
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.NormRpow
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 
 /-!
 # Rellich's inequality

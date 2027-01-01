@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Determinant
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
+import Mathlib.LinearAlgebra.Dual.Lemmas
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Pullback in cohomology as the transpose of pushforward in homology

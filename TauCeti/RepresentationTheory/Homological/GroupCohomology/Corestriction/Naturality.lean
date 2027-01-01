@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
 import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Naturality of operators built from corestriction

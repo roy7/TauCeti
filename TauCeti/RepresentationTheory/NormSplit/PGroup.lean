@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.PGroup
 public import Mathlib.RepresentationTheory.Coinvariants
-public import TauCeti.RepresentationTheory.NormSplit.Basic
+import TauCeti.RepresentationTheory.NormSplit.Basic
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.RepresentationTheory.PGroupInvariants
 

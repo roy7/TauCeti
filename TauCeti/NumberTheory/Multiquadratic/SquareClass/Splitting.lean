@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Frobenius
-public import TauCeti.NumberTheory.Multiquadratic.MultiquadraticSplitting
-public import TauCeti.NumberTheory.Multiquadratic.SquareClass.Rational
+import TauCeti.NumberTheory.Multiquadratic.Frobenius
+import TauCeti.NumberTheory.Multiquadratic.MultiquadraticSplitting
+import TauCeti.NumberTheory.Multiquadratic.SquareClass.Rational
+import TauCeti.FieldTheory.IntermediateField.Rescale
+import TauCeti.NumberTheory.NumberField.Frobenius
+public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+public import Mathlib.RingTheory.Frobenius
+public import Mathlib.NumberTheory.LegendreSymbol.Basic
 
 /-!
 # Frobenius and the splitting law for rational radicands

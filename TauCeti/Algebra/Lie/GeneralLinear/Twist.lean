@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CharacterTwist
+import TauCeti.Algebra.Lie.CharacterTwist
 public import TauCeti.Algebra.Lie.GeneralLinear.Basic
-public import TauCeti.Algebra.Lie.GeneralLinear.YoungWedge
+import TauCeti.Algebra.Lie.GeneralLinear.YoungWedge
 public import Mathlib.LinearAlgebra.ExteriorPower.Basis
+public import TauCeti.Algebra.Lie.GeneralLinear.BlockDiagonal
 
 /-!
 # The trace twist of a `gl n`-module, and every dominant weight as a highest weight

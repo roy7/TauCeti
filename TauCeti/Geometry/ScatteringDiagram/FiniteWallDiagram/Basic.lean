@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Affine
 public import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.JointMeridian
-public import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Word
+import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Word
 import TauCeti.Geometry.ScatteringDiagram.Path.PolyhedralComplex
 public import Mathlib.LinearAlgebra.Ray
 import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Perturbation

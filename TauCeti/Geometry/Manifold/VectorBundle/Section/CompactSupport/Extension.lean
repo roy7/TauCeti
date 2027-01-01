@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CompactSupport.Continuous
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Support
-public import TauCeti.Topology.VectorBundle.CompactlySupportedSection
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Support
+import TauCeti.Topology.VectorBundle.CompactlySupportedSection
 public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 import TauCeti.Algebra.Order.Module.Field
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Approximation

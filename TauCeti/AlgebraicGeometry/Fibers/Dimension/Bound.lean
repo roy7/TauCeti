@@ -13,6 +13,8 @@ import Mathlib.RingTheory.FiniteStability
 import TauCeti.AlgebraicGeometry.Fibers.TotalDimension
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 import TauCeti.Topology.Sober
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import TauCeti.RingTheory.KrullDimension.FiniteType
 
 /-!
 # Dimension bounds for algebras from a family of parametrizations

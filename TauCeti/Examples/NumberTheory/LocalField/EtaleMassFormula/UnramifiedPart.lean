@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.IntermediateField.Isomorphic
-public import TauCeti.NumberTheory.LocalField.MassFormula.Quadratic.PadicTwo
+import TauCeti.FieldTheory.IntermediateField.Isomorphic
+import TauCeti.NumberTheory.LocalField.MassFormula.Quadratic.PadicTwo
 public import TauCeti.NumberTheory.LocalField.Unramified.IntermediateField
 import TauCeti.FieldTheory.IntermediateField.Quadratic
+public import Mathlib.NumberTheory.Padics.LocalField
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Checks: the unramified part and the automorphism count

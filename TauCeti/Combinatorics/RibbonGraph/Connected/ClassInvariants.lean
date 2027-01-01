@@ -9,6 +9,9 @@ public import TauCeti.Combinatorics.PermutationTriple.ClassInvariants
 public import TauCeti.Combinatorics.RibbonGraph.Connected.Classification
 public import TauCeti.Combinatorics.RibbonGraph.Genus
 public import TauCeti.Combinatorics.RibbonGraph.Regular
+import TauCeti.Combinatorics.RibbonGraph.EulerCharacteristic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Invariants of connected ribbon-graph classes

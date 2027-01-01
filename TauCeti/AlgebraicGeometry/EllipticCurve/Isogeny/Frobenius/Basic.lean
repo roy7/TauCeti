@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.FrobeniusTower
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.FrobeniusTower
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Separability
-public import TauCeti.FieldTheory.Finite.Frobenius
+import TauCeti.FieldTheory.Finite.Frobenius
+public import Mathlib.FieldTheory.Finite.Basic
 
 /-!
 # The Frobenius isogeny

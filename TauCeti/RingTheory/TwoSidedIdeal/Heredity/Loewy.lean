@@ -8,11 +8,15 @@ module
 public import Mathlib.RingTheory.Jacobson.Semiprimary
 public import TauCeti.RingTheory.GlobalDimension
 public import TauCeti.RingTheory.Jacobson.LeftPerfect
-public import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Primitive
+import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Primitive
 import TauCeti.Algebra.Module.ProjectiveCover.Loewy
 import TauCeti.CategoryTheory.Preadditive.LeftPerfect
 import TauCeti.RingTheory.Idempotents.Primitive.Loewy
 import TauCeti.RingTheory.Idempotents.Projective
+public import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Basic
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+public import TauCeti.RingTheory.Idempotents.Primitive.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # A first heredity ideal in global dimension at most two

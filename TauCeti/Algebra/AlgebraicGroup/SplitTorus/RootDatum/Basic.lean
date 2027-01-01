@@ -6,10 +6,11 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
-public import TauCeti.LinearAlgebra.RootSystem.Reduced
+import TauCeti.LinearAlgebra.RootSystem.Reduced
 import Mathlib.LinearAlgebra.RootSystem.Basic
 import TauCeti.LinearAlgebra.Basis.SumCoords
 import TauCeti.LinearAlgebra.RootSystem.Swap
+public import Mathlib.LinearAlgebra.RootSystem.Reduced
 
 /-!
 # The coordinate-difference root datum

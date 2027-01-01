@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gaussian.Moments
+import TauCeti.Analysis.SpecialFunctions.Gaussian.Moments
 public import TauCeti.Probability.Distributions.BetaGas.Basic
 
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.Analysis.SpecialFunctions.Pow.Scaling
 import TauCeti.MeasureTheory.Group.MidpointDifference
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The two-particle Gaussian beta-gas partition function

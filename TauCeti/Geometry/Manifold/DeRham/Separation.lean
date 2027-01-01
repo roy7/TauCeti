@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.MayerVietoris
-public import TauCeti.Geometry.Manifold.LocallyFlat.Separation
+import TauCeti.Geometry.Manifold.DeRham.MayerVietoris
+import TauCeti.Geometry.Manifold.LocallyFlat.Separation
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import TauCeti.Geometry.Manifold.LocallyFlat.Bicollar
+public import TauCeti.Geometry.Manifold.DeRham.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Bicollared hypersurfaces separate manifolds with vanishing first de Rham cohomology

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Perfect
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.FiniteModule
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Perfect
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.FiniteModule
 
 import TauCeti.Algebra.Module.ZMod.Dual
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.RootsOfUnity
 import TauCeti.NumberTheory.ClassFieldTheory.FiniteCohomology.DegreeTwo
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.NumberTheory.LocalField.Basic
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The order of `H²` by local duality

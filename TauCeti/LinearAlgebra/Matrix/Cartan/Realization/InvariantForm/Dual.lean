@@ -13,6 +13,7 @@ import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.InvariantForm.Uniqueness
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The dual invariant form, simple root reflections, and Casimir norm inequality

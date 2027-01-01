@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.Analysis.SpecialFunctions.Beta.Basic
 
 /-!
 # The quadratic transformation and the negative binomial series of the incomplete Beta function

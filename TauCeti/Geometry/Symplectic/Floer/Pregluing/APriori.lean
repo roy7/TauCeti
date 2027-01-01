@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Cylinder
-public import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay.Neck
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Convergence
+import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay.Neck
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Convergence
 import TauCeti.Analysis.Sobolev.Cylinder.Regularity
 import TauCeti.Analysis.SpecialFunctions.Exp.Shift
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
+public import TauCeti.Analysis.ODE.DysonSeries
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The a priori estimate for Floer cylinders near a broken trajectory

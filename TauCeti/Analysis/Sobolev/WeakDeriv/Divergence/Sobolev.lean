@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Basic
-public import TauCeti.Analysis.Sobolev.W1p.Symmetry
+import TauCeti.Analysis.Sobolev.W1p.Symmetry
+public import TauCeti.Analysis.Sobolev.W1p.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Weak divergence of a field with Sobolev components

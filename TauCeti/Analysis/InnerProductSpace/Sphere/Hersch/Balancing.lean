@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.Sphere.Hersch.Basic
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.AlgebraicTopology.Singular.BrouwerFixedPoint
+import TauCeti.Analysis.InnerProductSpace.Sphere.Basic
 
 /-!
 # Hersch's conformal balancing lemma

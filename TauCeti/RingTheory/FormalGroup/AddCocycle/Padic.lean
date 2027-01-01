@@ -11,6 +11,8 @@ public import Mathlib.NumberTheory.Padics.PadicNumbers
 public import TauCeti.RingTheory.FormalGroup.AddCocycle.Basic
 import Mathlib.Order.Filter.Cofinite
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Bounded denominators for additive analytic 2-cocycles

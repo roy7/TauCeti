@@ -16,6 +16,7 @@ import TauCeti.Analysis.Bochner.Fourier.Nonneg
 import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Analysis.Bochner.CharFun.Basic
 
 /-!
 # Fourier inversion for measures with integrable characteristic function

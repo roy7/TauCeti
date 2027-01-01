@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.Lie.Killing
 public import Mathlib.Algebra.Lie.TensorProduct
-public import TauCeti.Algebra.Lie.Dual
+import TauCeti.Algebra.Lie.Dual
 public import TauCeti.Algebra.Lie.Killing.DualBasis
 public import TauCeti.LinearAlgebra.PerfectPairing.Casimir
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 
 /-!
 # The Killing duality `L ≃ L*` and invariance of the Killing Casimir tensor

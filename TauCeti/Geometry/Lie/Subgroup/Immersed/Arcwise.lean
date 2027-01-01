@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Immersed.Correspondence
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Correspondence
 public import TauCeti.Geometry.Manifold.PiecewisePath
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Lie.Subalgebra.LieSpan
@@ -15,6 +15,15 @@ import TauCeti.Geometry.Lie.CurveProduct
 import TauCeti.Geometry.Manifold.ContMDiff.Curve
 import TauCeti.Geometry.Manifold.Foliation.Horizontal
 import TauCeti.Geometry.Manifold.MFDeriv.Curve
+import TauCeti.Geometry.Lie.Subgroup.Immersed.LieAlgebra
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
+public import TauCeti.Geometry.Lie.InvariantVectorField.Foliation
+public import TauCeti.Geometry.Lie.Subgroup.Immersed.Basic
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import TauCeti.Geometry.Lie.Adjoint.Smooth
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Subgroups connected by piecewise `C¹` arcs are immersed Lie subgroups

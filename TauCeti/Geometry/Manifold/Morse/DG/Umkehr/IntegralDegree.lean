@@ -8,11 +8,18 @@ module
 public import TauCeti.Geometry.Manifold.Degree.Continuous
 public import TauCeti.Geometry.Manifold.Morse.Boundary.DualOrientation
 public import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.DirectMap
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.DirectMap
 import TauCeti.Geometry.Manifold.Degree.Continuous.RegularValue
 import TauCeti.Geometry.Manifold.Morse.Boundary.DualOrientation.ExtremeIndex
 import TauCeti.Geometry.Manifold.Morse.DG.Continuation.Maxima
 import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.Signed
+public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr
+public import TauCeti.Geometry.Manifold.Morse.DG.Cell.Evaluation
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The direct map after the Umkehr map is the integral degree

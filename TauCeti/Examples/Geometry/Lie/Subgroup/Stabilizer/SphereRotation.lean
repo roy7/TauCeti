@@ -6,15 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
-public import TauCeti.Analysis.InnerProductSpace.Euclidean.AxisRotation
-public import TauCeti.Geometry.Lie.FundamentalVectorField.OrbitMap
-public import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+import TauCeti.Analysis.InnerProductSpace.Euclidean.AxisRotation
+import TauCeti.Geometry.Lie.FundamentalVectorField.OrbitMap
+import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 public import TauCeti.Geometry.Manifold.Algebra.TypeTags
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.Circle
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.Tangent
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Circle
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Tangent
 public import TauCeti.Geometry.Manifold.Instances.Sphere.AxisRotation
 import TauCeti.Algebra.Lie.Submodule.Finrank
 import TauCeti.Analysis.InnerProductSpace.PiL2
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Checks: stabilizers and orbit maps of the rotations of `S²` about an axis

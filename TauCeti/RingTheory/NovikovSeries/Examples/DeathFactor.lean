@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.NovikovSeries.TopologicalRing
+import TauCeti.RingTheory.NovikovSeries.TopologicalRing
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.NoncommRing
+public import TauCeti.RingTheory.NovikovSeries.Multiplication
 
 /-!
 # The factor `1 + β e^A` of a death and its first-order truncations

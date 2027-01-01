@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Probability.MarkovRandomField.AutoModel.Basic
 public import TauCeti.Probability.MarkovRandomField.CanonicalPotential
-public import TauCeti.Probability.MarkovRandomField.HammersleyClifford
+import TauCeti.Probability.MarkovRandomField.HammersleyClifford
 
 import TauCeti.Algebra.BigOperators.Finset.Powerset
 import TauCeti.Logic.Function.Update
+public import TauCeti.Probability.MarkovRandomField.Basic
 
 /-!
 # Besag's auto-model theorem

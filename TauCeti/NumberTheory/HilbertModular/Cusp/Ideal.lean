@@ -12,6 +12,9 @@ import TauCeti.RingTheory.FractionalIdeal.Basic
 import TauCeti.RingTheory.FractionalIdeal.CoprimeRepresentative
 import TauCeti.RingTheory.FractionalIdeal.Inverse
 import TauCeti.RingTheory.Ideal.Quotient.Semilocal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The ideal invariants of a Hilbert modular cusp

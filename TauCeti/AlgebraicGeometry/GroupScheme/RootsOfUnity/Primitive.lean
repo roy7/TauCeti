@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 public import TauCeti.AlgebraicGeometry.GroupScheme.Constant.Sections
 public import TauCeti.AlgebraicGeometry.GroupScheme.RootsOfUnity.Points
-public import TauCeti.Data.ZMod.MonoidHomEquiv
+import TauCeti.Data.ZMod.MonoidHomEquiv
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.AlgebraicGeometry.EqualizerCarrier
 import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.Smooth

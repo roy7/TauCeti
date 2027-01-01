@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Genus
+import TauCeti.Analysis.Complex.RiemannSurface.Genus
 public import TauCeti.Geometry.Manifold.Complex.Analytic
 public import TauCeti.Geometry.Symplectic.JHolomorphic.VirtualDimension
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.Analysis.Complex.RiemannSurface.Ramification
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The virtual dimension of a multiple cover

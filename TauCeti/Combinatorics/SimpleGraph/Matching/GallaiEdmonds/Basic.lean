@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.DeleteEdges
-public import TauCeti.Combinatorics.SimpleGraph.Matching.Berge
+import TauCeti.Combinatorics.SimpleGraph.Matching.Berge
 import TauCeti.Data.Set.Card
+public import TauCeti.Combinatorics.SimpleGraph.Matching.Basic
 
 /-!
 # The Gallai–Edmonds sets and deleting a vertex of `A(G)`

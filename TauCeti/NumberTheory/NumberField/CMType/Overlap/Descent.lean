@@ -10,9 +10,10 @@ public import TauCeti.NumberTheory.ComplexMultiplication.ClassFunction
 public import TauCeti.NumberTheory.NumberField.CMType.Overlap
 import TauCeti.Algebra.Algebra.Equiv
 import TauCeti.FieldTheory.IsAlgClosed.Automorphism
-import TauCeti.FieldTheory.Galois.Restriction
+public import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.FieldTheory.Normal.Closure
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.RepresentationTheory.CharacterTable.ClassFunction.Periods
 
 /-!
 # Galois descent of the averaged overlap

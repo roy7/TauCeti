@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.Iwasawa.LevelCoordinate
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.SignedControl.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Characters of signed control elements in the Iwasawa algebra

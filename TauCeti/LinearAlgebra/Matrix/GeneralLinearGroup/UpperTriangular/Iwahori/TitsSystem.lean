@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.AffineWeyl
-public import TauCeti.GroupTheory.TitsSystem.Coxeter
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.KottwitzInvariant
+import TauCeti.GroupTheory.TitsSystem.Coxeter
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.KottwitzInvariant
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.WeylGroup
 import TauCeti.GroupTheory.DoubleCoset.Basic
 import TauCeti.GroupTheory.DoubleCoset.Map
 import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.IwasawaBruhat
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Transvection
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Valuation
+public import TauCeti.GroupTheory.TitsSystem.Length
+import TauCeti.GroupTheory.Coxeter.Length
 
 /-!
 # The affine Tits system of `GL_n`

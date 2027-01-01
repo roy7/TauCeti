@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder
-public import TauCeti.Geometry.Symplectic.Cotangent.SignConvention
+import TauCeti.Geometry.Symplectic.Cotangent.SignConvention
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Flow
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Oscillator.Basic
+public import TauCeti.Geometry.Symplectic.Cotangent.Fiberwise
+import TauCeti.Geometry.Symplectic.Hamiltonian.Transport
+public import TauCeti.Geometry.Symplectic.Rescale
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The harmonic oscillator on `T*ℝ` and its Conley–Zehnder index in both sign conventions

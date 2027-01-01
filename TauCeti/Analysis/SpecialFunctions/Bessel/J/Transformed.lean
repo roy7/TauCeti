@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Bessel.Basic
+import TauCeti.Analysis.SpecialFunctions.Bessel.Basic
 import TauCeti.Analysis.Complex.IteratedDeriv
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.SpecialFunctions.Bessel.Rotation
 import TauCeti.Analysis.SpecialFunctions.Bessel.Transformed
+public import Mathlib.Analysis.SpecialFunctions.Bessel
+import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
 
 /-!
 # Transformed Bessel functions of the first kind on the positive real axis

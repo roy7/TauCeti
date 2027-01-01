@@ -8,8 +8,8 @@ module
 public import Mathlib.FieldTheory.Galois.Basic
 public import Mathlib.NumberTheory.MulChar.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.LeftMulMatrix
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Cuspidal.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Frobenius
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Cuspidal.Basic
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Frobenius
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Shintani.Lift
 
 import Mathlib.FieldTheory.Finite.GaloisField
@@ -21,6 +21,10 @@ import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Torus.Inducti
 import TauCeti.RepresentationTheory.Induction.Character
 import TauCeti.RepresentationTheory.Induction.LinearCharacter
 import TauCeti.RepresentationTheory.LinearCharacter.Basic
+public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Adjunction
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Shintani torus-induced character lift

@@ -8,6 +8,9 @@ module
 public import TauCeti.Topology.VectorBundle.Complex.Orientation
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
 import TauCeti.Topology.VectorBundle.Orientation.FiberwiseEquiv
+import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Euler class of a real vector bundle with a continuous complex structure

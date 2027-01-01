@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.Factor
+import TauCeti.Dynamics.Ergodic.Action.Factor
 public import Mathlib.MeasureTheory.Group.Action
 import TauCeti.MeasureTheory.Measure.Comap
+public import Mathlib.Dynamics.Ergodic.Action.Basic
 
 /-!
 # Ergodic actions along equivariant maps

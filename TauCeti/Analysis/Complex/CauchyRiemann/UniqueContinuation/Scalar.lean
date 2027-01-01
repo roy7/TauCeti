@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.CauchyRiemann.UniqueContinuation
-public import TauCeti.Analysis.Complex.Wirtinger.Similarity.Basic
+import TauCeti.Analysis.Complex.Wirtinger.Similarity.Basic
 import TauCeti.Analysis.Complex.CauchyRiemann.Similarity.Scalar
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The scalar similarity principle as a similarity factorization

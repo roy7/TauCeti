@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Current.Completion
 public import TauCeti.Algebra.Lie.Current.Derivation
-public import TauCeti.Algebra.Lie.Derivation.Completion
+import TauCeti.Algebra.Lie.Derivation.Completion
 
 /-!
 # Vector-field derivations on completed current enveloping algebras

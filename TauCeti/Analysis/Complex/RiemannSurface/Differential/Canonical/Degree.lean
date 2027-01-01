@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.RiemannHurwitz
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Divisor
-public import TauCeti.Analysis.Complex.RiemannSurface.PowerMap
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.RiemannHurwitz
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Divisor
+import TauCeti.Analysis.Complex.RiemannSurface.PowerMap
+public import TauCeti.Analysis.Complex.RiemannSurface.Ramification
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Sphere
+public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The degree of a canonical divisor

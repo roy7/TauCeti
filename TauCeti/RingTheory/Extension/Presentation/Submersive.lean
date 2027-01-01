@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Etale.Basic
 public import Mathlib.RingTheory.Extension.Presentation.Submersive
-public import TauCeti.RingTheory.Extension.Presentation.Basic
+import TauCeti.RingTheory.Extension.Presentation.Basic
 public import TauCeti.RingTheory.MvPolynomial.Jacobian.Basic
 
 import Mathlib.RingTheory.Smooth.StandardSmoothOfFree

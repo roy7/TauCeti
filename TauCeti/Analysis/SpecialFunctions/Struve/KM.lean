@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Bessel.ComplexI
 public import TauCeti.Analysis.SpecialFunctions.Bessel.Y
-public import TauCeti.Analysis.SpecialFunctions.Struve.Poisson
+import TauCeti.Analysis.SpecialFunctions.Struve.Poisson
 import TauCeti.Analysis.SpecialFunctions.Bessel.Basic
 import TauCeti.Analysis.SpecialFunctions.Beta.OneSubSq
 import TauCeti.Analysis.SpecialFunctions.Bessel.PoissonI
+public import TauCeti.Analysis.SpecialFunctions.Struve.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The Struve functions `𝐊_ν` and `𝐌_ν`

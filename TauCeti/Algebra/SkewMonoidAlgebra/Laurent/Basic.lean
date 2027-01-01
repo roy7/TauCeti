@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.SkewMonoidAlgebra.Basic
+import TauCeti.Algebra.SkewMonoidAlgebra.Basic
 public import Mathlib.Algebra.Group.Int.TypeTags
 public import Mathlib.Algebra.Group.Units.Hom
 public import Mathlib.Algebra.SkewPolynomial.Basic

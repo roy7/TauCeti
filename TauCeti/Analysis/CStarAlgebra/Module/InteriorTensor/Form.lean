@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Basic
 public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable
-public import TauCeti.Analysis.CStarAlgebra.Module.Gram
+import TauCeti.Analysis.CStarAlgebra.Module.Gram
 import Mathlib.LinearAlgebra.TensorProduct.Finiteness
 import TauCeti.Analysis.CStarAlgebra.CStarMatrix
 

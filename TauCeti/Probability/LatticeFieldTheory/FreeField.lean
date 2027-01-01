@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.LatticeGraph.Green
-public import TauCeti.Probability.LatticeFieldTheory.Gaussian
+import TauCeti.Combinatorics.SimpleGraph.LatticeGraph.Green
+import TauCeti.Probability.LatticeFieldTheory.Gaussian
 import TauCeti.Data.Pi.Interval
+public import TauCeti.Probability.LatticeFieldTheory.SingleSite
+public import TauCeti.Probability.LatticeFieldTheory.GibbsMeasure
+public import TauCeti.Combinatorics.SimpleGraph.DirichletGreen
+public import TauCeti.Combinatorics.SimpleGraph.LatticeGraph
+public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Weighted
+public import TauCeti.Analysis.Fourier.LatticeGreen
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Data.Pi.Interval
 
 /-!
 # The free lattice field on `ℤ^d`

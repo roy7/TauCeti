@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.AffineGrassmannian.BeilinsonDrinfeld.Bas
 public import TauCeti.AlgebraicGeometry.VectorBundle.FrobeniusTwist
 public import TauCeti.CategoryTheory.Inserter.UniversalProperty
 import TauCeti.CategoryTheory.Functor.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.DenseOpen
 
 /-!
 # Global shtukas for `GL_n`

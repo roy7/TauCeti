@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.BooleanCube.MartingaleDecomposition
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.InitialValue
+import TauCeti.Analysis.Fourier.BooleanCube.MartingaleDecomposition
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.InitialValue
 import Mathlib.Logic.Equiv.Bool
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Cube
+public import TauCeti.Analysis.Fourier.BooleanCube.RademacherProjection
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 
 /-!
 # Randomized UMD bounds for the Rademacher projection

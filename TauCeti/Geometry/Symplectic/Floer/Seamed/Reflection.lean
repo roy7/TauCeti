@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DeRham.MappingTorus.Symm
 public import TauCeti.Geometry.Symplectic.Floer.Seamed.Action
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Reflecting reference cylinders of seamed paths

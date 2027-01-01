@@ -5,7 +5,7 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.Algebra.Order.Ring.Ordering.Extension
+import TauCeti.Algebra.Order.Ring.Ordering.Extension
 public import Mathlib.Algebra.Order.Field.Basic
 public import Mathlib.Algebra.Order.Hom.Monoid
 public import Mathlib.Algebra.QuadraticAlgebra.Basic

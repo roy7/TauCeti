@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Meromorphic.ZeroFree
+import TauCeti.Analysis.Meromorphic.ZeroFree
 import TauCeti.Analysis.Meromorphic.Order
 
 /-!

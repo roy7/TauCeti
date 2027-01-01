@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.CodRestrict
-public import TauCeti.Topology.ContinuousMap.RestrictPreimage
+import TauCeti.Topology.ContinuousMap.CodRestrict
+import TauCeti.Topology.ContinuousMap.RestrictPreimage
 public import TauCeti.Topology.Homotopy.HomotopyPullback.Cartesian
 import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence.Prod
 import TauCeti.Topology.UnitInterval.Contractible

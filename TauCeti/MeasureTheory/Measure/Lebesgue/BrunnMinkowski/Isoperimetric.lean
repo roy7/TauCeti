@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-public import TauCeti.Analysis.BoundedVariation.ParallelVolume
-public import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Parallel
+import TauCeti.Analysis.BoundedVariation.ParallelVolume
+import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Parallel
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import TauCeti.Analysis.BoundedVariation.Ball
 import TauCeti.Analysis.BoundedVariation.Convex
@@ -16,6 +16,9 @@ import TauCeti.Analysis.Convex.Measure
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Measure.Lebesgue.EssentialConvexity
+public import TauCeti.Analysis.BoundedVariation.Perimeter
+import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Basic
+public import Mathlib.Analysis.Convex.Body
 
 /-!
 # The isoperimetric inequality for convex bodies and a.e. ball rigidity

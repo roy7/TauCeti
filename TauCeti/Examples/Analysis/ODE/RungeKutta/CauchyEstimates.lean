@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.ODE.RungeKutta.CauchyEstimates
 public import TauCeti.Analysis.ODE.RungeKutta.ExplicitEuler
 public import TauCeti.Analysis.ODE.RungeKutta.Implicit.Euler
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # Checks for the Cauchy estimates of Runge–Kutta methods

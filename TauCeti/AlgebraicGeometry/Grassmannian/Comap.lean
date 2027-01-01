@@ -7,11 +7,13 @@ module
 
 public import TauCeti.AlgebraicGeometry.Grassmannian.RankLocus
 public import TauCeti.AlgebraicGeometry.Grassmannian.StableLocus.Basic
-public import TauCeti.RingTheory.Grassmannian.Comap
+import TauCeti.RingTheory.Grassmannian.Comap
 
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
 import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+public import TauCeti.AlgebraicGeometry.Grassmannian.Congr
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
 
 /-!
 # Closed incidence embeddings from quotients of the ambient module

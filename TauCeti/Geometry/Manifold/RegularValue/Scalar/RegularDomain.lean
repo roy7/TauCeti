@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Exhaustion
-public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Topology
+import TauCeti.Geometry.Manifold.Exhaustion
+import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Topology
 import TauCeti.Geometry.Manifold.Sard.Basic
 import TauCeti.Topology.Maps.Proper.LocallyCompact
+public import TauCeti.Geometry.Manifold.RegularValue
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Compact regular sublevels around a compact set

@@ -11,6 +11,8 @@ public import TauCeti.LinearAlgebra.TensorPower.Symmetric.Basic
 import TauCeti.Data.Fin.Rev
 import TauCeti.LinearAlgebra.ExteriorPower.Basis
 import TauCeti.LinearAlgebra.SymmetricPower.Coordinates
+import TauCeti.LinearAlgebra.SymmetricPower.Lift
+import TauCeti.LinearAlgebra.Alternating.Basic
 
 /-!
 # The determinant pairing on symmetric tensors

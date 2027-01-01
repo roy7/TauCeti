@@ -7,8 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Quadratic.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Radical
-import TauCeti.Algebra.Group.Pow
+public import TauCeti.Algebra.Group.Pow
 import Mathlib.GroupTheory.FiniteAbelian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Quadratic refinements of symmetric pairings

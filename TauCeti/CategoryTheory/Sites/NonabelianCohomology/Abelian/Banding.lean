@@ -7,8 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Sites.AbelianSheafToGrpSheaf
 public import TauCeti.CategoryTheory.Sites.Descent.Banding
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Automorphisms
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Automorphisms
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Over
+public import TauCeti.CategoryTheory.Sites.Over.Basic
 
 /-!
 # The canonical banding of the stack of torsors under an abelian sheaf

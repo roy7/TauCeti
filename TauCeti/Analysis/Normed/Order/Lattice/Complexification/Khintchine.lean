@@ -9,6 +9,11 @@ public import TauCeti.Analysis.Normed.Order.Lattice.Complexification.PrincipalId
 public import TauCeti.Analysis.Normed.Module.RademacherSum.OptimalConstant.Basic
 import TauCeti.Analysis.Normed.Order.Lattice.Basic
 import TauCeti.Basic.Real.ConjExponents
+import TauCeti.Analysis.Normed.Order.PrincipalIdeal.ContinuousMap
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Khintchine inequalities in complex Banach lattices

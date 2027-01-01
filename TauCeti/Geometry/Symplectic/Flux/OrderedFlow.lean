@@ -7,13 +7,17 @@ module
 
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.OrderedFlow
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.PathClass
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Stabilizer
-public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
-public import TauCeti.Geometry.Symplectic.Flux.Flow
-public import TauCeti.Geometry.Symplectic.Flux.Trans
-public import TauCeti.Geometry.Symplectic.Flux.Velocity
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Stabilizer
+import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
+import TauCeti.Geometry.Symplectic.Flux.Flow
+import TauCeti.Geometry.Symplectic.Flux.Trans
+import TauCeti.Geometry.Symplectic.Flux.Velocity
 
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+public import TauCeti.Geometry.Symplectic.Flux
+public import TauCeti.Geometry.Symplectic.Hamiltonian.SymplecticVectorField
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The flux of ordered symplectic flows

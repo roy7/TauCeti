@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Subbundle
 public import TauCeti.Topology.VectorBundle.Complex.Structure
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Restrict
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Complex structures on invariant subbundles

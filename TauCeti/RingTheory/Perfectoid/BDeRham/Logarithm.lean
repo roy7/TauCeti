@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Map
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.Basic
 public import TauCeti.RingTheory.Ideal.AdicLogarithm
+public import TauCeti.RingTheory.Perfectoid.Untilt
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The logarithmic uniformizer in the native de Rham ring

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth.Pair
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
 import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
 
 /-!
 # Fundamental chains of a product

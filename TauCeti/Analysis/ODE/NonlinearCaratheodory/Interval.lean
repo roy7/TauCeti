@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.LocallyIntegrable
-public import TauCeti.Analysis.ODE.NonlinearCaratheodory.Basic
-public import TauCeti.Topology.Order.Interval.Basic
+import TauCeti.Analysis.ODE.NonlinearCaratheodory.Basic
+import TauCeti.Topology.Order.Interval.Basic
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+public import Mathlib.Analysis.ODE.PicardLindelof
 
 /-!
 # The nonlinear Carathéodory theorem on an interval

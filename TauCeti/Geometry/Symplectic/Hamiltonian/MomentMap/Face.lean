@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Interior
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Stabilizer
-public import TauCeti.Geometry.Toric.Delzant.NormalFan.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Interior
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Stabilizer
+import TauCeti.Geometry.Toric.Delzant.NormalFan.Basic
 import TauCeti.Analysis.Convex.FeasibleDirection
 import TauCeti.Analysis.Convex.Star
 import TauCeti.Geometry.Lie.FundamentalVectorField.Isotropy
@@ -15,6 +15,16 @@ import TauCeti.Geometry.Manifold.GroupAction.IdentityPrinciple
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ConvexHull
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Convexity
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.FixedPoints
+public import TauCeti.Geometry.Toric.Delzant.Face.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import TauCeti.Geometry.Lie.Interior
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Isotropy algebras and subtori over the faces of the moment polytope

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.UMD.Basic
-public import TauCeti.Probability.Martingale.Transform.Duality
+import TauCeti.Probability.Martingale.Transform.Duality
 import TauCeti.Probability.Martingale.PaleyWalsh.Transform
 import Mathlib.Probability.HasLawExists
+public import TauCeti.Probability.Martingale.Transform.LpCLM
+import TauCeti.Probability.Martingale.Basic
 
 /-!
 # Duality of the optimal UMD cube constant

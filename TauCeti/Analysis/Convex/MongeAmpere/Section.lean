@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.MongeAmpere.Affine
-public import TauCeti.Analysis.Convex.MongeAmpere.Comparison
+import TauCeti.Analysis.Convex.MongeAmpere.Affine
+import TauCeti.Analysis.Convex.MongeAmpere.Comparison
 public import TauCeti.Analysis.Convex.Section.Basic
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Convex.AffineNormalization
@@ -18,6 +18,9 @@ import TauCeti.Analysis.Convex.Subgradient.Image
 import TauCeti.Analysis.Normed.Module.Convex
 import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.MeasureTheory.Measure.Smul
+public import TauCeti.Analysis.Convex.MongeAmpere.Basic
+import Mathlib.Analysis.Convex.Continuous
+import Mathlib.Analysis.Normed.Affine.AddTorsor
 
 /-!
 # Volume of sections of solutions of the Monge–Ampère equation

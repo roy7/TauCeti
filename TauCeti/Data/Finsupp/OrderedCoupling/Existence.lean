@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Preorder.Chain
-public import TauCeti.Data.Finsupp.Order
+import TauCeti.Data.Finsupp.Order
 import Mathlib.Data.Finset.Max
+public import Mathlib.Order.Preorder.Finsupp
+public import Mathlib.Data.Finsupp.Basic
+public import Mathlib.Algebra.Order.Monoid.Defs
 
 /-!
 # Existence of staircase couplings

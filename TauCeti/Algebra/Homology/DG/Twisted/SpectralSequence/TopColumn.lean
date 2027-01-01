@@ -7,9 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.Coefficients
 public import TauCeti.Algebra.Homology.DG.Twisted.Restrict
-public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence
+import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.SecondPageMap
-public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Splitting
+import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Splitting
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.TopColumn
 import Mathlib.Algebra.Category.ModuleCat.EpiMono
 import Mathlib.Algebra.Homology.HomologySequence

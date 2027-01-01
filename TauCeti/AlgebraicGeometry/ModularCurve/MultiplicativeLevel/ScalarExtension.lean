@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
-public import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
-public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Representable
+import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
+import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Representable
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Diamond
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Universal.Basic
-public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.WeakArithmeticForm
+import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.WeakArithmeticForm
 import Mathlib.RingTheory.Flat.IsBaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Range
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Weak arithmetic modular forms and extension of scalars

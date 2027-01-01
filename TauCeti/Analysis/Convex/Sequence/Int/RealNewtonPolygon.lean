@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Convex.InfLegendre
 public import TauCeti.Analysis.Convex.Sequence.Int.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Real Newton polygons of coefficient data and their Legendre transforms

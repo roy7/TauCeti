@@ -14,6 +14,8 @@ import TauCeti.Geometry.Symplectic.Manifold.Surface
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
 import TauCeti.Topology.Algebra.Module.Determinant
 import TauCeti.Topology.Order.IntermediateValue
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Two-forms on the closed annulus, read on the strip

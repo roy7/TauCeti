@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Contour.Cycle.Basic
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Trace
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Null traces of contour cycles

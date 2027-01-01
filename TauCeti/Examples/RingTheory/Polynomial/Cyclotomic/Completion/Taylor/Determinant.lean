@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.RingTheory.Polynomial.Cyclotomic.Remainder
+import TauCeti.Examples.RingTheory.Polynomial.Cyclotomic.Remainder
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Determinant
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The determinant of the Taylor matrix: reference values

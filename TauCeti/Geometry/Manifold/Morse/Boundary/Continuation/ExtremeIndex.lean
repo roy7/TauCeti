@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.TimeDependent.Orientation
+import TauCeti.Geometry.Manifold.Flow.TimeDependent.Orientation
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Basic
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ExtremeIndex
-public import TauCeti.Geometry.Manifold.Morse.Boundary.PullbackSign
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ExtremeIndex
+import TauCeti.Geometry.Manifold.Morse.Boundary.PullbackSign
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
+import TauCeti.Geometry.Manifold.Morse.Stable.Diffeomorph
+public import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Integral continuation coefficients at critical points of extreme index

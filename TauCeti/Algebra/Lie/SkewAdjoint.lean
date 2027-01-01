@@ -9,12 +9,13 @@ public import Mathlib.Algebra.Lie.SkewAdjoint
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import TauCeti.Algebra.Lie.Killing.DualBasis
 public import TauCeti.LinearAlgebra.Matrix.SkewAdjoint
-public import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
 
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.Algebra.Lie.Dual
 import TauCeti.Algebra.Lie.InvariantForm.Basic
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
 
 /-!
 # Skew-adjoint Lie algebras

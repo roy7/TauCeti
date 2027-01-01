@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Tower
-public import TauCeti.FieldTheory.Galois.DirectedComposita
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.Tower
+import TauCeti.FieldTheory.Galois.DirectedComposita
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.Tower
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Product
 import TauCeti.FieldTheory.Galois.Abelian.Basic
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The ray class field of modulus `p^∞ 𝔣` and its Galois group

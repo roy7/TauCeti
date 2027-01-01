@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.InfinitelyDivisible.Poisson
-public import TauCeti.Probability.LevyProcesses.Triplet
+import TauCeti.Probability.LevyProcesses.Triplet
 public import TauCeti.Probability.Process.Poisson.Filtered
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
+public import TauCeti.Probability.LevyProcesses.Basic
 
 /-!
 # Lévy processes with Poisson marginals

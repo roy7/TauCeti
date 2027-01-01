@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.Prismatic.Crystalline
 public import TauCeti.RingTheory.Prismatic.Log.BreuilKisin
 public import TauCeti.RingTheory.Prismatic.Log.PrelogPrism
 public import TauCeti.RingTheory.Prismatic.Orientation
+public import TauCeti.RingTheory.DeltaRing.PadicInt
 
 /-!
 # Checks for prelog prisms

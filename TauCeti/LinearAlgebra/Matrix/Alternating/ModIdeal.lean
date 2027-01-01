@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.IdealEntries
+import TauCeti.LinearAlgebra.Matrix.IdealEntries
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
+public import Mathlib.RingTheory.Ideal.Quotient.Defs
+public import Mathlib.RingTheory.Ideal.Maps
+public import Mathlib.Data.Matrix.Mul
 
 /-!
 # Matrices alternating modulo an ideal

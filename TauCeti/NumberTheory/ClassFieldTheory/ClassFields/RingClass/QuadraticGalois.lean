@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.Field
 import TauCeti.NumberTheory.Chebotarev.DegreeOneNormality
 import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.OrderOfConductor
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Ring class fields of quadratic orders are Galois over the rationals

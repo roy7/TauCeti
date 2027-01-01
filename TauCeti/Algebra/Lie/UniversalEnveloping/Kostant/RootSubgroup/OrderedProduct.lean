@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Primitive.Matrix
-public import TauCeti.LinearAlgebra.Matrix.RaisesDegree
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Elementary.Basic
+import TauCeti.Algebra.Module.Primitive.Matrix
+import TauCeti.LinearAlgebra.Matrix.RaisesDegree
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Elementary.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Coordinate
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.Basic
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Elementary.Coordinate
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ClosedImmersion
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+public import TauCeti.Algebra.Module.Primitive.Basic
 
 /-!
 # Integral recovery of ordered Kostant root parameters

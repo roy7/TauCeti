@@ -16,6 +16,9 @@ import TauCeti.Analysis.SpecificLimits.DiscreteGronwall
 import TauCeti.Topology.MetricSpace.Pseudo.Basic
 import TauCeti.Topology.Order.Interval.Basic
 import TauCeti.Topology.UniformSpace.UniformConvergence.Complete
+import TauCeti.Analysis.GradientFlow.MoreauYosida.Existence
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Convergence of minimizing movements of penalized convex energies to `EVI` solutions

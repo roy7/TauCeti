@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.W1p.Restriction
 import TauCeti.Analysis.Sobolev.WeakDeriv.Local
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.Topology.Sets.Opens
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gluing first-order Sobolev functions along finite open covers

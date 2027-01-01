@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.Functor.Flat
 public import Mathlib.CategoryTheory.Sites.CoverPreserving
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Map
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.PreTorsor
 
 /-!
 # Pullback of torsors along a morphism of sites

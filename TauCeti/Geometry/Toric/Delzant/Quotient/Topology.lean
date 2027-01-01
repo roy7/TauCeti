@@ -8,12 +8,18 @@ module
 public import TauCeti.AlgebraicTopology.Singular.BettiNumber
 public import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
 public import TauCeti.Geometry.Toric.Delzant.Hirzebruch
-public import TauCeti.Geometry.Toric.Delzant.Quotient.Hamiltonian
-public import TauCeti.Geometry.Toric.Delzant.Quotient.Vertex
-public import TauCeti.Geometry.Toric.Delzant.Simplex
+import TauCeti.Geometry.Toric.Delzant.Quotient.Hamiltonian
+import TauCeti.Geometry.Toric.Delzant.Quotient.Vertex
+import TauCeti.Geometry.Toric.Delzant.Simplex
 import TauCeti.Algebra.AddCircle
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Perfect
 import TauCeti.Topology.Connected.TypeTags
+public import TauCeti.Geometry.Toric.Delzant.Quotient.Symplectic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The topology of Delzant toric manifolds

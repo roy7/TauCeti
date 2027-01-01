@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Hypoexponential.Support
+import TauCeti.Probability.Distributions.Hypoexponential.Support
 public import TauCeti.Probability.Distributions.Hypoexponential.PartialFractions
 public import Mathlib.Probability.HasLaw
 import TauCeti.Probability.Distributions.Hypoexponential.Transforms
 import TauCeti.Probability.Distributions.Gamma.CharFun
 import TauCeti.Probability.Distributions.Gamma.PDF
+public import TauCeti.Probability.Distributions.Hypoexponential.Basic
 
 /-!
 # The density of a hypoexponential law

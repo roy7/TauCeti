@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Functoriality
 import Mathlib.GroupTheory.GroupAction.Transitive
 import TauCeti.CategoryTheory.Aut.Torsor
+public import TauCeti.CategoryTheory.Galois.Topology
 
 /-!
 # Homomorphisms of étale fundamental groups along a morphism and an étale path

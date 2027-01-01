@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Divisor.Normalized
-public import TauCeti.Analysis.PDE.Vortex.Equivariance
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Regularity
+import TauCeti.Analysis.PDE.Vortex.Divisor.Normalized
+import TauCeti.Analysis.PDE.Vortex.Equivariance
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.Regularity
 public import TauCeti.Analysis.PDE.Vortex.Isometry
 public import TauCeti.Analysis.PDE.Vortex.RigidMotion
 import TauCeti.Analysis.Polynomial.Monic.OfCoeff
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+public import TauCeti.Analysis.PDE.Vortex.Divisor.JointSmooth
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Sobolev
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Translation, rotation and line-frame laws of the plane vortex family and its splitting

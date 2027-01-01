@@ -14,6 +14,7 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Convexity
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Precomp
 import TauCeti.Topology.OpenPartialHomeomorph.Germ
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Local convexity of the slice model of a torus moment map

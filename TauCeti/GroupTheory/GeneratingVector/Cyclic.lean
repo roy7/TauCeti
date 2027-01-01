@@ -7,8 +7,10 @@ module
 
 public import TauCeti.GroupTheory.GeneratingVector.Basic
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
-public import TauCeti.Data.ZMod.AddOrderOfSum
+import TauCeti.Data.ZMod.AddOrderOfSum
 import TauCeti.GroupTheory.OrderOfElement.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Harvey's criterion for cyclic groups

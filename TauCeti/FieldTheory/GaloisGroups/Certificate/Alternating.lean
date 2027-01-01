@@ -11,6 +11,11 @@ import TauCeti.Algebra.Polynomial.SpecificDegree
 import TauCeti.RingTheory.Polynomial.Resultant.Trinomial
 import Mathlib.Tactic.ComputeDegree
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.GroupTheory.Nilpotent
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # An alternating quintic certificate

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
-public import TauCeti.LinearAlgebra.Dimension.SubspaceRank
+import TauCeti.LinearAlgebra.Dimension.SubspaceRank
 public import TauCeti.Topology.Algebra.Module.SolidComplemented
 import TauCeti.LinearAlgebra.QuadraticForm.DefiniteSplitting
 import TauCeti.Topology.Algebra.QuadraticForm.Continuity

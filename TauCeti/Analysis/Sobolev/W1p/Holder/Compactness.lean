@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
-public import TauCeti.Analysis.Sobolev.W1p.BoundedContinuous
-public import TauCeti.Analysis.Sobolev.W1p.Holder.Embedding
+import TauCeti.Analysis.Sobolev.W1p.BoundedContinuous
+import TauCeti.Analysis.Sobolev.W1p.Holder.Embedding
 import TauCeti.Analysis.Holder.Inclusion
+public import TauCeti.Analysis.Holder.Normed
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
 
 /-!
 # Hölder compactness and continuous representatives on extension domains

@@ -18,6 +18,9 @@ import Mathlib.Topology.Algebra.OpenSubgroup
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.GroupTheory.GroupAction.Effective
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Openness, local constancy and conjugation for the Krull topology

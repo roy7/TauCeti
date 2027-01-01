@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.FrobeniusSchur.InvariantTensors
-public import TauCeti.RepresentationTheory.Continuous.Square.Invariants
+import TauCeti.RepresentationTheory.Compact.FrobeniusSchur.InvariantTensors
+import TauCeti.RepresentationTheory.Continuous.Square.Invariants
 -- the fundamental theorem of algebra, for the `IsAlgClosed ℂ` instance that
 -- `ContRepresentation.finrank_invariants_squares_le_one` needs; used in proofs only
 import Mathlib.Analysis.Complex.Polynomial.Basic
+public import TauCeti.RepresentationTheory.Compact.FrobeniusSchur.Basic
+public import TauCeti.RepresentationTheory.Continuous.Square.Basic
 
 /-!
 # The Frobenius-Schur reality trichotomy for compact groups

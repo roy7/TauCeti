@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ExitTime.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Geodesic.Basic
+import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Geodesic.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Extension
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Trajectory
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The exit time of a regular sublevel

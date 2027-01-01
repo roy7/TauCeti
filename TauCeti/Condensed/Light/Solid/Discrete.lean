@@ -5,8 +5,9 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Condensed.Light.NullSequence.Discrete.Families
+import TauCeti.Condensed.Light.NullSequence.Discrete.Families
 public import TauCeti.Condensed.Light.Solid.Basic
+public import Mathlib.Condensed.Discrete.Module
 
 /-!
 # Discrete light condensed modules are solid

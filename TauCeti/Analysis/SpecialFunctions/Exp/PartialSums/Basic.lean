@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Exp.PartialSums.Coeff
-public import TauCeti.Analysis.SpecialFunctions.Exp.Taylor
+import TauCeti.Analysis.SpecialFunctions.Exp.Taylor
 
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Uniform asymptotics of scaled exponential partial sums

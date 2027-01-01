@@ -6,8 +6,10 @@ Authors: Claude
 module
 
 public import TauCeti.RingTheory.DividedPowers.RootString.G2.Basic
-public import TauCeti.RingTheory.Nilpotent.RootString.Basic
+import TauCeti.RingTheory.Nilpotent.RootString.Basic
 import TauCeti.Algebra.BigOperators.Finset.Range
+import TauCeti.Algebra.Ring.Commutator.G2
+public import TauCeti.RingTheory.Nilpotent.BaseChangeAction
 
 /-!
 # The Chevalley commutator relation in type `G₂`

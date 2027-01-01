@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Compactness.CompactlyGeneratedSpace
-public import TauCeti.Topology.UnitInterval.PathConnected
+import TauCeti.Topology.UnitInterval.PathConnected
 public import Mathlib.Topology.DiscreteSubset
-public import TauCeti.Topology.Category.TopCat.Limits.Basic
+import TauCeti.Topology.Category.TopCat.Limits.Basic
+public import Mathlib.Topology.Connected.PathConnected
 
 /-!
 # Compact subsets of colimits in `TopCat`

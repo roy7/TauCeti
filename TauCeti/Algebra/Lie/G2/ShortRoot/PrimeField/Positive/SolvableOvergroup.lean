@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.StandardComodule
 import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Solvable.Basic
 
 /-!
 # Solvable overgroups of the positive short-root G₂ subgroup

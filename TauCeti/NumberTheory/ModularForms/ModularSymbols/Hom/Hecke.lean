@@ -13,6 +13,8 @@ import TauCeti.GroupTheory.Coset.RightCosetFamily
 import TauCeti.GroupTheory.DoubleCoset.Normalizer
 import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.PrimeCosets
 import TauCeti.NumberTheory.HeckeRing.GL2.Sigma0.Action
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hecke operators on modular symbols with values in a representation

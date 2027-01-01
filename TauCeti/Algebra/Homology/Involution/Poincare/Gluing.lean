@@ -13,6 +13,7 @@ import TauCeti.Algebra.Homology.HomotopyCofiber.DegreewiseSplit
 import TauCeti.Algebra.Homology.ModuleCat.Biprod
 import TauCeti.Algebra.Homology.ModuleCat.HomotopyCofiber
 import TauCeti.Algebra.Homology.ShortComplex.Splitting
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
 
 /-!
 # Gluing symmetric Poincaré pairs

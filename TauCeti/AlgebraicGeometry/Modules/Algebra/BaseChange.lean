@@ -7,8 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.RelativeSpec.PullbackAlgebra
 public import TauCeti.AlgebraicGeometry.Modules.Algebra.Functoriality
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.BaseChange
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.BaseChange
 public import TauCeti.AlgebraicGeometry.Modules.Algebra.Quasicoherent
+public import TauCeti.AlgebraicGeometry.Modules.Pushforward.BaseChange
 
 /-!
 # Flat base change for algebras of regular functions

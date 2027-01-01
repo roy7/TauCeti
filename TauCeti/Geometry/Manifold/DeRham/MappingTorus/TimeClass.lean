@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.BaseCircle
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.FirstCohomology
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.FirstCohomology
 public import TauCeti.Geometry.Manifold.DeRham.MappingTorus
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
 import TauCeti.Algebra.Module.Equiv.IntLinear
 import TauCeti.LinearAlgebra.Determinant.IdSub
+import TauCeti.Geometry.Manifold.DeRham.AddCircle
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 
 /-!
 # The integral class of the time form of a mapping torus

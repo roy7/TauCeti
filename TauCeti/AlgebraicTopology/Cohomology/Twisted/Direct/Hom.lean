@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Basic
 public import TauCeti.AlgebraicTopology.LocalCoefficient.Dual
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Direct cochains with values in a Hom system are cochains on twisted chains

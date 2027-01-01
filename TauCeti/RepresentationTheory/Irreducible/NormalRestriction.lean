@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Determinant
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.Algebra.Polynomial.Roots
+public import Mathlib.RepresentationTheory.Irreducible
 
 /-!
 # Finite image from a finite irreducible restriction to a normal subgroup

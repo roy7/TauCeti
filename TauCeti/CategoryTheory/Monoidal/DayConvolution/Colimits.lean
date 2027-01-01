@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.DayConvolution.Basic
+import TauCeti.CategoryTheory.Monoidal.DayConvolution.Basic
 public import Mathlib.CategoryTheory.Functor.KanExtension.Adjunction
-public import TauCeti.CategoryTheory.Monoidal.ExternalProduct.Colimits
+import TauCeti.CategoryTheory.Monoidal.ExternalProduct.Colimits
 public import Mathlib.CategoryTheory.Adjunction.Limits
+public import Mathlib.CategoryTheory.Monoidal.DayConvolution
 
 /-!
 # Colimits and Day convolution

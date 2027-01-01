@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Matrix.Pi
-public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis
+import TauCeti.Algebra.Matrix.Pi
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis
 public import Mathlib.Algebra.MonoidAlgebra.Module
 public import Mathlib.RepresentationTheory.Maschke
 public import Mathlib.RingTheory.SimpleModule.IsAlgClosed
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Wedderburn blocks of a finite group algebra

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.GlobalFunctional
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Multiplication
+import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Multiplication
+import TauCeti.Algebra.Coalgebra.Subcomodule.Noetherian
 
 /-!
 # Reconstructing algebra-valued points from tensor automorphisms

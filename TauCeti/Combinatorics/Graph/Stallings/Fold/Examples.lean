@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Stallings.Fold.Cardinality
+import TauCeti.Combinatorics.Graph.Stallings.Fold.Cardinality
 public import TauCeti.Combinatorics.Graph.Stallings.Flower
+public import TauCeti.Combinatorics.Graph.Stallings.Fold.Basic
 
 /-!
 # Examples of Stallings folds

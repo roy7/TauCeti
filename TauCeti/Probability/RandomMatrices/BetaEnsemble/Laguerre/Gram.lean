@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Exponential
-public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.SpectralIntegration
+import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.SpectralIntegration
 public import TauCeti.Probability.RandomMatrices.BetaEnsemble.Laguerre.Basic
 public import TauCeti.Probability.RandomMatrices.Ginibre.Basic
 import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
@@ -15,6 +15,13 @@ import TauCeti.Probability.RandomMatrices.BetaEnsemble.Laguerre.Eigenvalues
 import TauCeti.Probability.RandomMatrices.BetaEnsemble.Laguerre.Normalization
 import TauCeti.Probability.RandomMatrices.Ginibre.Gram
 import TauCeti.Probability.RandomMatrices.Ginibre.Invariant
+public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+public import TauCeti.RepresentationTheory.Compact.Haar
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Eigenvalues of complex Gaussian Gram matrices

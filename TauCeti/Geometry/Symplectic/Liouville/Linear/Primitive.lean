@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
 public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
-public import TauCeti.Geometry.Symplectic.Liouville.Linear.Basic
+import TauCeti.Geometry.Symplectic.Liouville.Linear.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Linear Liouville fields and their primitives

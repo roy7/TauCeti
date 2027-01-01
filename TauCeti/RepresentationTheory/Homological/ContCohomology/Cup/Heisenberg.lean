@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Heisenberg cochains: continuous primitives of a cup product

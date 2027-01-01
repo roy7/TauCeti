@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
 import TauCeti.GroupTheory.Perm.Inversion
+public import Mathlib.LinearAlgebra.Orientation
 
 /-!
 # Block and interleaved orders of a basis of pairs

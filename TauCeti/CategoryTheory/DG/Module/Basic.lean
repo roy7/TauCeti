@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Homology.Localization
 public import TauCeti.CategoryTheory.DG.Functor.Evaluation.HomotopyCategory
-public import TauCeti.CategoryTheory.DG.Opposite.Basic
+import TauCeti.CategoryTheory.DG.Opposite.Basic
+public import Mathlib.CategoryTheory.Enriched.Opposite
 
 /-!
 # Right modules over a DG category

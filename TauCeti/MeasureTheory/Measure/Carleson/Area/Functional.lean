@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
-public import TauCeti.MeasureTheory.Measure.Carleson.Area.Integral
+import TauCeti.MeasureTheory.Measure.Carleson.Area.Integral
 import TauCeti.MeasureTheory.Integral.Prod.Basic
+public import TauCeti.MeasureTheory.Measure.Carleson.Cone
+public import TauCeti.MeasureTheory.Measure.Haar.MultHaar.UpperHalfSpace
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 
 /-!
 # The area functional of a tent space

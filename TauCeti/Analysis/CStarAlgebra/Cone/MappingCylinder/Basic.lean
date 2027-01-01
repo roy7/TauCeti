@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Cone.MappingCone.Basic
-public import TauCeti.Analysis.CStarAlgebra.Homotopy.Basic
+import TauCeti.Analysis.CStarAlgebra.Homotopy.Basic
 
 /-!
 # Mapping cylinders of C⋆-algebra homomorphisms

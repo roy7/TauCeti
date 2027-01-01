@@ -5,11 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.MayerVietoris
-public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.MayerVietoris
+import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Basic
 public import TauCeti.AlgebraicTopology.Singular.Relative
-public import TauCeti.CategoryTheory.Abelian.CommSq.Basic
-public import TauCeti.Topology.Category.TopPair
+import TauCeti.CategoryTheory.Abelian.CommSq.Basic
+import TauCeti.Topology.Category.TopPair
+import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Equiv
+public import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Chains
+import TauCeti.AlgebraicTopology.Singular.Subspace
+public import Mathlib.Algebra.Homology.HomologicalComplexBiprod
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Data.Set.Lattice
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Relative Mayer–Vietoris sequences

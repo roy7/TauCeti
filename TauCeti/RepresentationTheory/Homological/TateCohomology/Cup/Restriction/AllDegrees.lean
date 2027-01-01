@@ -5,9 +5,15 @@ Authors: Claude, Codex
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Restriction.Basic
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Delta
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Restriction.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Delta
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.AllDegrees
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
+import TauCeti.Algebra.Ring.NegOnePow
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Restriction of the Tate cup product in all integer bidegrees

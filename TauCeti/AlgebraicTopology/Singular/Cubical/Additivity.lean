@@ -11,6 +11,8 @@ public import TauCeti.Topology.ContinuousMap.CodRestrict
 import TauCeti.Algebra.Category.ModuleCat.AB
 import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
 import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.Topology.UnitInterval.PathConnected
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Additivity of normalized cubical chains along path components

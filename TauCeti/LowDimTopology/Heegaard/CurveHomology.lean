@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Group.Subgroup.Basic
 public import Mathlib.GroupTheory.QuotientGroup.Defs
 public import TauCeti.LowDimTopology.Heegaard.Domain
 import Mathlib.Tactic.Abel
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # The class `ε(x, y)` of a pair of generators

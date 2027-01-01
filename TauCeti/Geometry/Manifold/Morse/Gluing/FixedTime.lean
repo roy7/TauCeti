@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Gluing.Broken
+import TauCeti.Geometry.Manifold.Morse.Gluing.Broken
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.Calculus.Morse.Gluing.FixedTime
+import TauCeti.Geometry.Manifold.Morse.Gluing.BoxCrossing
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Passage
+import TauCeti.Geometry.Manifold.Morse.Gluing.TransverseDisc
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
+public import TauCeti.Geometry.Manifold.TangentCone.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gluing in a fixed time at a critical point

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Equiv
 public import TauCeti.Algebra.MvPolynomial.Laurent.Partial
-public import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.Algebra.MonoidAlgebra.Basic
 
 /-!
 # Laurent polynomials in a disjoint union of variables

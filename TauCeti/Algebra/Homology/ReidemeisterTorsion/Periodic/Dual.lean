@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Periodic.ModuleCat
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Componentwise.Basic
+import TauCeti.Algebra.Homology.Periodic.ModuleCat
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.Componentwise.Basic
 public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.SignRefined
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Transpose
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.Transpose
 import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.MatrixBaseChange
 
 /-!
 # Duality and parity shift of the torsions of a two-periodic complex

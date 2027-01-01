@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.XSubT
 public import TauCeti.AlgebraicGeometry.EllipticCurve.NormalForms
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
+import TauCeti.GroupTheory.QuotientGroup.PowMonoidHom
+import TauCeti.RingTheory.AdjoinRoot.Basic
 
 /-!
 # Base change of the étale algebra, and the local condition of `2`-descent

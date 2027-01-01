@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Perfectoid.AMax.AwayPeriod
 
 import TauCeti.Algebra.Group.Action.MulDistribMulAction
 import TauCeti.RingTheory.Localization.Action
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Group actions on `B_max`

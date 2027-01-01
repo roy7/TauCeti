@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebyshev.ThetaTransfer
+import TauCeti.NumberTheory.Chebyshev.ThetaTransfer
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
 import TauCeti.Analysis.SpecialFunctions.LogIntegral.Bounds
 import TauCeti.NumberTheory.Chebyshev.Basic
+public import TauCeti.Analysis.SpecialFunctions.LogIntegral.Unoffset
+public import Mathlib.NumberTheory.Chebyshev
 
 /-!
 # Büthe's positivity transfer: `θ(t) ≤ t` gives `π(x) < li x`

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Binomial.Basic
-public import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.Distributions.Binomial.Basic
+import TauCeti.Probability.Kernel.Composition.Power
 public import TauCeti.Probability.Process.Markov.Chain
+public import Mathlib.Probability.Distributions.Binomial
 
 /-!
 # Nearest-neighbor walks on the integers

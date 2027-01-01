@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.GaltonWatson.SurvivingLines
 import TauCeti.Probability.ConditionalProbability
 import TauCeti.Probability.GaltonWatson.GenerationSize
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Examples: the surviving lines of descent of a Bienaymé–Galton–Watson tree

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Obstruction.Invariance
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Obstruction.Invariance
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.WordPairing
 import Mathlib.Algebra.Group.Subgroup.Even
 import Mathlib.Algebra.Ring.Parity
 import TauCeti.Algebra.BigOperators.Finset.Involution
 import TauCeti.Data.List.ProdOfFn
 import TauCeti.Logic.Equiv.Fin.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.HochschildClass
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Parity of trace pairings on formal deformations of zigzag algebras

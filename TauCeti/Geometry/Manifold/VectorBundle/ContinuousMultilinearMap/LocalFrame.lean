@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap
-public import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 import Mathlib.Analysis.Normed.Module.Multilinear.Basic
 import Mathlib.Geometry.Manifold.Algebra.Monoid
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Topology.VectorBundle.ContinuousMultilinearMap
+public import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
 
 /-!
 # Testing sections of the bundle of continuous multilinear maps on sections

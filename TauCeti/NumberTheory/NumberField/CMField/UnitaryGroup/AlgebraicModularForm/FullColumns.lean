@@ -7,7 +7,8 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.Weight
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.FullColumns
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Full columns of the weights of the infinite unitary group

@@ -7,11 +7,18 @@ module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Serre
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.Basic
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.CartanWeights
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Serre.Relations
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.CartanWeights
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Serre.Relations
 
 import TauCeti.LinearAlgebra.Eigenspace.Binomial
 import TauCeti.RingTheory.DividedPowers.Associative
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.RootBivectors
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.D.SpinWeight
+import TauCeti.RingTheory.Binomial
+public import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The type-D spinor lattice is Kostant-stable

@@ -9,9 +9,14 @@ public import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 public import Mathlib.CategoryTheory.Presentable.Finite
 public import Mathlib.CategoryTheory.Presentable.StrongGenerator
 public import Mathlib.Topology.Spectral.Prespectral
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
-public import TauCeti.Topology.Sheaves.Functors
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
+import TauCeti.Topology.Sheaves.Functors
 import TauCeti.Topology.Sheaves.Cohomology.FilteredColimit
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Module
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.Topology.Sheaves.Functors
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The free sheaf of modules on an open set

@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Module.LocalizedModule.Away
 public import Mathlib.Order.Filter.AtTopBot.Defs
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import Mathlib.RingTheory.Localization.Module
-public import TauCeti.Algebra.Module.LocalizedModule.Basic
+import TauCeti.Algebra.Module.LocalizedModule.Basic
 import Mathlib.Tactic.Module
 import TauCeti.Algebra.Group.Action.Pow
 

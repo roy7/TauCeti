@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.Laurent.AdjoinRoot
-public import TauCeti.RingTheory.Ideal.Quotient.FamilyLimit
+import TauCeti.RingTheory.Ideal.Quotient.FamilyLimit
 public import TauCeti.RingTheory.Polynomial.FamilyLimit.Basic
 import TauCeti.RingTheory.AdjoinRoot.Basic
 

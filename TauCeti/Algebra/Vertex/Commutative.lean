@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Vertex.Hom
 public import Mathlib.RingTheory.Derivation.Basic
 import Mathlib.Algebra.Module.Rat
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The commutative vertex algebra of a differential algebra

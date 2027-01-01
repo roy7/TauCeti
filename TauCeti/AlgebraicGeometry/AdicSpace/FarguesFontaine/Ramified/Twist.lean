@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Eigen.CyclicQuotient
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Eigen.Zpow
 public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.Ramified.PreAdicSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Frobenius twists `𝒪(n)` on the Fargues–Fontaine curve for ramified Witt vectors

@@ -8,6 +8,7 @@ module
 public import TauCeti.Statistics.Semiparametric.PathScore.Basic
 public import TauCeti.Statistics.Semiparametric.ScoreSpace
 import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Families of differentiable paths in a statistical model

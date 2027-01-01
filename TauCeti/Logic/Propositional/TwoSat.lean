@@ -9,6 +9,7 @@ public import Mathlib.Logic.Relation
 public import TauCeti.Logic.Propositional.MinimalImplicate
 
 import Mathlib.Order.Zorn
+public import TauCeti.Data.Bool.Lattice
 
 /-!
 # The implication relation of a clause set and the 2-SAT criterion

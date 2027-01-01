@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Kernel.Lazy
-public import TauCeti.Probability.MarkovChain.HitBefore
-public import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.MarkovChain.HitBefore
+import TauCeti.Probability.MarkovChain.MarkovProperty
 public import TauCeti.Probability.MarkovChain.Recurrence
-public import TauCeti.Probability.Process.HittingTime.Basic
-public import TauCeti.Probability.Process.PathLaw.Filtration
-public import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Process.HittingTime.Basic
+import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Process.PathLaw.Shift
 public import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 public import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Mean hitting times of a Markov chain

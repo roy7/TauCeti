@@ -7,8 +7,9 @@ module
 
 -- Public: the finite separable splitting-field theorem and `IsGalois` both occur in the exported
 -- theorem. Mathlib's Galois module also supplies the finite and Galois normal-closure instances.
-public import TauCeti.Algebra.CentralSimple.FiniteSeparable
+import TauCeti.Algebra.CentralSimple.FiniteSeparable
 public import Mathlib.FieldTheory.Galois.Basic
+public import TauCeti.Algebra.CentralSimple.Splitting
 
 /-!
 # Finite Galois splitting fields

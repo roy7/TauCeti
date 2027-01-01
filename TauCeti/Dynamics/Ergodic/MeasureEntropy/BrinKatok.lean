@@ -15,6 +15,7 @@ import TauCeti.InformationTheory.Hamming.AtomNeighborhood
 import TauCeti.MeasureTheory.Measure.SmallPartition
 import TauCeti.Probability.Ergodic.PointwiseErgodic
 import TauCeti.Topology.MetricSpace.Bounded
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.FinitePartition
 
 /-!
 # The Brin–Katok local entropy formula

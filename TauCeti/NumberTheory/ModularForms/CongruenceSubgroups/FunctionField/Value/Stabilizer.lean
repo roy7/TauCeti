@@ -10,6 +10,10 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Invariants
 import TauCeti.Analysis.SpecialFunctions.Elliptic.LatticeClassification
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MulVec
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Separation
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.QuadraticPoint
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.QuadraticPoint
+public import TauCeti.NumberTheory.QuadraticOrder.LevelMatrix.Quotient
+import TauCeti.Analysis.Complex.UpperHalfPlane.Quadratic
 
 /-!
 # The matrices fixing all values at a quadratic point

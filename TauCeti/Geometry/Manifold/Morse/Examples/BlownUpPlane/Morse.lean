@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Examples.BlownUpPlane.Manifold
-public import TauCeti.Geometry.Manifold.Morse.CWModel.Lacunary
+import TauCeti.Geometry.Manifold.Morse.CWModel.Lacunary
 public import TauCeti.Geometry.Manifold.Morse.Perfect
-public import TauCeti.Geometry.Manifold.Morse.Projectivization
+import TauCeti.Geometry.Manifold.Morse.Projectivization
 import Mathlib.Geometry.Manifold.Algebra.Structures
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The invariant height on the blown-up plane is a perfect Morse function

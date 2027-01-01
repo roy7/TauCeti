@@ -7,11 +7,18 @@ module
 
 public import TauCeti.Data.Nat.Prime.Basic
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.BaseChange
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Closed
-public import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Congr
-public import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.SpecialOrthogonal
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Closed
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Congr
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.SpecialOrthogonal
 public import Mathlib.NumberTheory.Padics.ProperSpace
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Projection
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
+public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Topology.Algebra.OpenSubgroup
 
 /-!
 # Compatible compact-open subgroups for orthogonal and Spin groups

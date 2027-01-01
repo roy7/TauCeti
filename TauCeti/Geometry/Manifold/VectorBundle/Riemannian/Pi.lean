@@ -8,15 +8,16 @@ module
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Pi
-public import TauCeti.Geometry.Manifold.VectorBundle.Scalar
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Pi
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Pi
-public import TauCeti.Geometry.Manifold.VectorBundle.Trivial
-public import TauCeti.LinearAlgebra.Pi.Decomposition
+import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+import TauCeti.LinearAlgebra.Pi.Decomposition
 public import TauCeti.Topology.VectorBundle.Riemannian.Pi
 import Mathlib.Geometry.Manifold.Algebra.Monoid
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
 
 /-!
 # Smooth orthogonal direct sums of finitely many Hermitian vector bundles

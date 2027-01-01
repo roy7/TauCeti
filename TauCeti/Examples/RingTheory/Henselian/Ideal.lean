@@ -6,6 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Henselian.Ideal
+import TauCeti.RingTheory.Henselian.Radical
+import TauCeti.RingTheory.Henselian.Basic
+public import Mathlib.Data.ZMod.Defs
+public import Mathlib.RingTheory.Ideal.Span
+import TauCeti.RingTheory.Henselian.Quotient
 
 /-!
 # Tests for henselian pairs and nested ideals

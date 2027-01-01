@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.BilinearForm.IsometryEquiv
 public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 public import TauCeti.LinearAlgebra.IntegralLattice.Basic
+public import TauCeti.Algebra.Module.Lattice
 
 /-!
 # Isometries of integral lattices

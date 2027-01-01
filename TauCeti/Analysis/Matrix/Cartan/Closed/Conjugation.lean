@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Matrix.Cartan.Closed.FiniteModel
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Transporting a finite Cartan matrix model

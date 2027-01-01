@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.LogConcave
+import TauCeti.MeasureTheory.Measure.LogConcave
 import Mathlib.Analysis.Convex.Continuous
 import Mathlib.Analysis.SpecialFunctions.Log.RpowTendsto
 import TauCeti.Algebra.Order.Field.Power
@@ -14,6 +14,10 @@ import TauCeti.Analysis.Convex.Measure
 import TauCeti.MeasureTheory.Integral.Dilation
 import TauCeti.MeasureTheory.Integral.Exp.Decay
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
+public import TauCeti.Analysis.Convex.LogConcave
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.MeasureTheory.Integral.Average
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The value of a log-concave density at its barycenter

@@ -16,6 +16,8 @@ import TauCeti.RingTheory.Henselian.Quotient
 import TauCeti.RingTheory.Valuation.Discrete.Basic
 import TauCeti.RingTheory.Valuation.Independent.Basic
 import TauCeti.RingTheory.Valuation.ValuationSubring
+import TauCeti.RingTheory.Henselian.Basic
+public import Mathlib.RingTheory.Valuation.Discrete.Basic
 
 /-!
 # The valuation subrings of the `p`-adic valuations on `ℚ_[p]` and `ℚ`

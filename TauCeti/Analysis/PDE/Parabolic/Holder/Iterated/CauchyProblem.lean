@@ -5,17 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.SpatialDerivative
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Bilinear
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.CompLeft
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Differentiation
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Inclusion
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.LowOrder
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.OfDeriv
+import TauCeti.Analysis.PDE.Parabolic.Holder.SpatialDerivative
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Bilinear
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.CompLeft
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Differentiation
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Inclusion
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.LowOrder
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.OfDeriv
 import TauCeti.Analysis.Holder.CompLinear
 import TauCeti.Analysis.Holder.Inclusion
 import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.DirectionalDerivative
 import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.TimeReversal
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Solvability
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Higher regularity for the parabolic Cauchy and terminal-value problems

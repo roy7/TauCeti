@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Arakelov.RelativeSiegel
+import TauCeti.NumberTheory.Height.Arakelov.RelativeSiegel
 public import Mathlib.Algebra.MvPolynomial.Degrees
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.NumberTheory.Height.NumberField
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 import TauCeti.RingTheory.MvPolynomial.Abv.Eval
+public import TauCeti.NumberTheory.Height.Arakelov.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Siegel's lemma for values of integer polynomials

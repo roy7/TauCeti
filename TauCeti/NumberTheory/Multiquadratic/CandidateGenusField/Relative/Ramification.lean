@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Quadratic
-public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Ramification
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Quadratic
+import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Ramification
 import TauCeti.Algebra.Squarefree
 import TauCeti.NumberTheory.Multiquadratic.Quadratic.Ramification
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Degree
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.RingTheory.Unramified.Locus
 
 /-!
 # The candidate genus field is unramified over `ℚ(√d)` at the finite places

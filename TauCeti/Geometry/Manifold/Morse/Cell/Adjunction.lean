@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Cell.Comparison
-public import TauCeti.Geometry.Manifold.Morse.Deformation
-public import TauCeti.Topology.CWComplex.Classical.AdjunctionModel
+import TauCeti.Geometry.Manifold.Morse.Cell.Comparison
+import TauCeti.Geometry.Manifold.Morse.Deformation
+import TauCeti.Topology.CWComplex.Classical.AdjunctionModel
 import TauCeti.Geometry.Manifold.Morse.Deformation.Attachment
+public import TauCeti.Topology.CWComplex.Classical.Disk
+public import TauCeti.Geometry.Manifold.Morse.Cell.Map
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Crossing a critical value between regular levels attaches cells

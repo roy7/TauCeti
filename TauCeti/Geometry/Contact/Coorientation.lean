@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Distribution
-public import TauCeti.Geometry.Manifold.Distribution.Coorientation.Quotient
+import TauCeti.Geometry.Manifold.Distribution.Coorientation.Quotient
 import TauCeti.Geometry.Manifold.Distribution.Coorientation.Neighborhood
+public import TauCeti.Geometry.Manifold.Distribution.Coorientation
 
 /-!
 # Coorientable contact structures and global contact forms

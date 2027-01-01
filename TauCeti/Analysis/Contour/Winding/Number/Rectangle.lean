@@ -11,6 +11,9 @@ import TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On.AbsolutelyContinuous
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Basic
 import TauCeti.Analysis.Contour.Winding.Number.Segment.Bounds
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.StarConvex
+import TauCeti.Analysis.Complex.Rectangle
+import TauCeti.Analysis.Contour.NullHomologous
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Winding numbers of the boundary of a rectangle

@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.QuantumTorus.Positive
 public import TauCeti.Geometry.ScatteringDiagram.WallSpace.Basic
 public import TauCeti.Geometry.ScatteringDiagram.WallSpace.Bilinear
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Directed wall spaces for based quantum tori

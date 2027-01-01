@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
 public import TauCeti.RingTheory.MilnorSquare.RowPatch
+public import TauCeti.Algebra.Ring.Opposite
 
 /-!
 # The Milnor boundary for left projectives

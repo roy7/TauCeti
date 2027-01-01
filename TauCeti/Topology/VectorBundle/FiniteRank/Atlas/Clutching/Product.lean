@@ -7,10 +7,12 @@ module
 
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Preadditive
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Biproduct
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Clutching.Existence
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Clutching.Existence
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.HomotopyInvariance
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Map
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Clutching.Homotopy
+import Mathlib.Analysis.Complex.Order
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Clutching bundles over a product with a glued space

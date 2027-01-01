@@ -13,6 +13,8 @@ import TauCeti.Algebra.Polynomial.Comp.XPow
 import TauCeti.RingTheory.Polynomial.Dickson
 import TauCeti.RingTheory.Polynomial.Dickson.Composition
 import TauCeti.RingTheory.Polynomial.Dickson.Descent
+import TauCeti.Algebra.Polynomial.Degree.Comp
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The normal forms of Ritt's second theorem

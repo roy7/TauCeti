@@ -16,6 +16,8 @@ import TauCeti.Data.Set.Card
 import TauCeti.NumberTheory.GeometryOfNumbers.ResidueClassCount
 import TauCeti.RingTheory.Finite.FiberPoints
 import TauCeti.RingTheory.NoetherNormalization
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lattice points on affine varieties in dilated regions

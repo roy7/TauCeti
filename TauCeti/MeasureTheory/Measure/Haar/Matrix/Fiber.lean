@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.FiberMeasure
-public import TauCeti.MeasureTheory.Measure.Haar.Matrix.Complex
+import TauCeti.MeasureTheory.Measure.Haar.Matrix.Complex
+public import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
 
 /-!
 # Fiber measures of orthogonal projections on complex matrices

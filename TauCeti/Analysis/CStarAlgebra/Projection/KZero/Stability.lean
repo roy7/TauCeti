@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.ProjectionClass
-public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Stability
-public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.UnitalComparison
-public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Split
+import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Stability
+import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.UnitalComparison
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Split
 public import TauCeti.Analysis.CStarAlgebra.Matrix.MatrixUnit.Basic
 public import TauCeti.Analysis.CStarAlgebra.CStarMatrix
-public import TauCeti.Algebra.Algebra.Unitization
+import TauCeti.Algebra.Algebra.Unitization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Matrix stability of the operator `K₀`-group

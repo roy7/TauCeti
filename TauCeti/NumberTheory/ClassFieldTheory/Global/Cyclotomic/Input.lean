@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
-public import TauCeti.Algebra.Module.CharacterModule
-public import TauCeti.Data.ZMod.Units
+import TauCeti.Algebra.Module.CharacterModule
+import TauCeti.Data.ZMod.Units
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.Algebra.Module.CharacterModule
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.Data.Nat.GCD
 
 /-!
 # Characters for the cyclotomic input to global class field theory

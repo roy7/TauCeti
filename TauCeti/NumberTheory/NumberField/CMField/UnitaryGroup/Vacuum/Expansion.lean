@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.FourierInversion
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Scale.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FinitePointIntegrality
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.FourierInversion
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Scale.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FinitePointIntegrality
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Combination
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.RealTheta
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaDictionary
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The integral vacuum as an integral combination of translates

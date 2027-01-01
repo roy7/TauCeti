@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Mackey.Split
+import TauCeti.RepresentationTheory.Induction.Mackey.Split
+public import TauCeti.RepresentationTheory.Induction.Mackey.Irreducible
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # An induced representation from a trivially meeting conjugate is never irreducible

@@ -9,12 +9,15 @@ public import Mathlib.Algebra.Lie.SkewAdjoint
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import TauCeti.Geometry.Symplectic.Darboux.Basis
-public import TauCeti.Geometry.Symplectic.PolarCompatible
-public import TauCeti.Geometry.Symplectic.Restrict
+import TauCeti.Geometry.Symplectic.PolarCompatible
+import TauCeti.Geometry.Symplectic.Restrict
 import TauCeti.Geometry.Symplectic.Complex.JointEigenvector
 import TauCeti.Geometry.Symplectic.Complex.Module.Hom
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+public import Mathlib.RepresentationTheory.Continuous.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Weight decompositions of symplectic representations of compact abelian groups

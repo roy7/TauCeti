@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.CyclicVector
+import TauCeti.Algebra.Category.FrobeniusModuleCat.CyclicVector
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.SkewLaurent
 public import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Support
 import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Division
 import Mathlib.LinearAlgebra.Isomorphisms
 import TauCeti.LinearAlgebra.Quotient.SpanSingleton
+import TauCeti.LinearAlgebra.LinearEquiv.CyclicVector
+public import TauCeti.LinearAlgebra.CyclicVector
+public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Equivalence
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Cyclic presentations of difference modules

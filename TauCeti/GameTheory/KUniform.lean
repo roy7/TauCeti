@@ -12,6 +12,7 @@ import Mathlib.Algebra.BigOperators.Ring.Finset
 import TauCeti.Algebra.BigOperators.GroupWithZero.Action
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.Probability.Moments.SubGaussian.FiniteHoeffding
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # `k`-uniform mixed strategies and the sampling theorem

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Transitivity
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Transitivity
 public import Mathlib.GroupTheory.GroupAction.Primitive
-public import TauCeti.LinearAlgebra.Matrix.Nondegenerate
-public import TauCeti.LinearAlgebra.Projectivization.Basic
+import TauCeti.LinearAlgebra.Matrix.Nondegenerate
+import TauCeti.LinearAlgebra.Projectivization.Basic
 import TauCeti.Algebra.Group.Submonoid.Defs
 import TauCeti.LinearAlgebra.Projectivization.Action
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
+public import Mathlib.LinearAlgebra.Projectivization.Action
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The symplectic group acts primitively on projective space

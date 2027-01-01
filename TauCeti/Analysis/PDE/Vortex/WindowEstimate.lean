@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.EllipticEstimate
+import TauCeti.Analysis.PDE.Vortex.EllipticEstimate
 import TauCeti.Analysis.Calculus.FDeriv.Norm
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.PDE.Vortex.Multiplier
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Exp
 import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Real
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.PDE.Vortex.EllipticRegularity
+public import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.SoftMin
+public import TauCeti.Analysis.PDE.Vortex.Gauge.Fixed
+public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import TauCeti.MeasureTheory.Function.L2Space
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weighted Sobolev estimates for the right inverse, uniformly over windows of vortices

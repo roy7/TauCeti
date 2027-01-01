@@ -8,7 +8,8 @@ module
 public import Mathlib.Topology.Algebra.Ring.Compact
 public import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Basic
 public import TauCeti.Topology.Algebra.PointTopology.Basic
-public import TauCeti.Topology.Algebra.Ring.Compact
+import TauCeti.Topology.Algebra.Ring.Compact
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 
 /-!
 # Congruence subgroups are open and form a neighbourhood basis

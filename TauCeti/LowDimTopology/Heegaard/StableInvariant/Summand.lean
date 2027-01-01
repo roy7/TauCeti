@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Dimension.DirectSum
-public import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 public import TauCeti.LowDimTopology.Heegaard.AddBasepoint.Summand
-public import TauCeti.LowDimTopology.Heegaard.LensSpace.Summand
+import TauCeti.LowDimTopology.Heegaard.LensSpace.Summand
 public import TauCeti.LowDimTopology.Heegaard.Stabilization.Summand
 public import TauCeti.LowDimTopology.Heegaard.StableInvariant
 import Mathlib.Algebra.BigOperators.Field
 import TauCeti.LinearAlgebra.LinearMap.Range
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The `ε`-class summands of the hat homology and the two stabilizations

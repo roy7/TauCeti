@@ -10,6 +10,8 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.
 public import TauCeti.RepresentationTheory.Rep.OfDistribMulAction
 
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Inflation and restriction against Mathlib's `groupCohomology`

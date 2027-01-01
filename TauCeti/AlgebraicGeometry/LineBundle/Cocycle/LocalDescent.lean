@@ -5,8 +5,14 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Cocycle.BaseChange
+import TauCeti.AlgebraicGeometry.LineBundle.Cocycle.BaseChange
 import TauCeti.CategoryTheory.Sites.Over.Pullback
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Fpqc
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
 
 /-!
 # Descent of line bundles trivialized on a base changed cover

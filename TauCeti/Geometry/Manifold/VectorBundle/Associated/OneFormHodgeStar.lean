@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.OneForm
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Exterior
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Hodge star of tensorial one-forms over an oriented surface

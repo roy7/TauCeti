@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
 public import TauCeti.RepresentationTheory.Smooth.CompactSupport.ConvIndicator
 public import Mathlib.Topology.Algebra.Group.Units
 

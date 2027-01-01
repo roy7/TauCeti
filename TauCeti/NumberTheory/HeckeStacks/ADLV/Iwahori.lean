@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.FieldIntersection
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.FieldIntersection
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Spherical
 import TauCeti.RingTheory.AffineGrassmannian.Lattice.IwahoriChain.SimpleReflection
 import TauCeti.RingTheory.WittVector.FractionRing
+public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Flag
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Perfect.FieldIntersection
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.RelativePosition.Locus
 
 /-!
 # Affine Deligne–Lusztig loci of `GL_n` in the Witt vector affine flag variety

@@ -7,8 +7,12 @@ module
 
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivabilityStructure
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivedTensor
-public import TauCeti.Algebra.Homology.Monoidal.Braiding
+import TauCeti.Algebra.Homology.Monoidal.Braiding
 public import Mathlib.CategoryTheory.Localization.Monoidal.Basic
+import TauCeti.Algebra.Homology.Bifunctor.TwoTermSupport
+import TauCeti.Algebra.Homology.Monoidal.Basic
+import TauCeti.Algebra.Homology.Bifunctor.Single
+public import Mathlib.CategoryTheory.Monoidal.Limits.Preserves
 
 /-!
 # Bilateral quasi-isomorphism invariance of K-flat tensor products

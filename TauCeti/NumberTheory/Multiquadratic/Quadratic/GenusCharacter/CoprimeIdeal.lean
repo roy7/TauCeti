@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.Basic
 public import Mathlib.Algebra.CharZero.Infinite
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Genus characters on coprime ideals

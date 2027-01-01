@@ -9,6 +9,7 @@ public import TauCeti.Dynamics.HardSphere.Configurations.Contact.Basic
 public import TauCeti.Dynamics.HardSphere.Configurations.Contact.Normal
 public import TauCeti.Dynamics.HardSphere.Scattering.Matching
 import TauCeti.Data.Fin.Basic
+import TauCeti.Data.Sym.Sym2
 
 /-!
 # Contact scattering and time reversal

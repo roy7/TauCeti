@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent.Riemannian
+import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent.Riemannian
 public import Mathlib.Analysis.InnerProductSpace.NormDet
 import TauCeti.Analysis.InnerProductSpace.ExteriorPower.NormDet
 import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
+public import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent
+public import Mathlib.Topology.VectorBundle.Riemannian
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Unit-comass bounds for chart-local simplex evaluations

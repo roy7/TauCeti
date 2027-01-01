@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.ComplexConjugation.Friendly.Conjugation
+import TauCeti.NumberTheory.NumberField.ComplexConjugation.Friendly.Conjugation
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
 import TauCeti.NumberTheory.NumberField.CMField.Extension
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
+public import TauCeti.NumberTheory.NumberField.ComplexConjugation.Friendly.Basic
+import TauCeti.NumberTheory.NumberField.CMField.Inertia
+import TauCeti.NumberTheory.NumberField.CMField.Basic
+public import TauCeti.RingTheory.IntegralClosure.Subfield
 
 /-!
 # Conjugate and self-conjugate places

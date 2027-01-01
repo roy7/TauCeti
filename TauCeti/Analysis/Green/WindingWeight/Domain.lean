@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Green.WindingWeight.Basic
 import TauCeti.Analysis.Green.WindingWeight.FiniteSum
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Winding weights on a field domain

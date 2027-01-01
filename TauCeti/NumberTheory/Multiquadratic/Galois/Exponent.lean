@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Exponent
-public import TauCeti.NumberTheory.Multiquadratic.Galois.Group
+import TauCeti.NumberTheory.Multiquadratic.Galois.Group
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # The Galois group of a multiquadratic field has exponent two

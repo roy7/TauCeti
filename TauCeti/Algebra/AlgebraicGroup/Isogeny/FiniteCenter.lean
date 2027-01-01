@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Center.Functoriality
+import TauCeti.Algebra.AlgebraicGroup.Center.Functoriality
 public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
 public import Mathlib.RingTheory.TotallySplit
@@ -18,6 +18,7 @@ import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Preimage
 import TauCeti.Algebra.AlgebraicGroup.Isogeny.Etale
 import TauCeti.RingTheory.Idempotents.Connected.ScalarExtension
 import Mathlib.RingTheory.Unramified.Field
+public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
 
 /-!
 # Centers under isogenies with reduced kernel

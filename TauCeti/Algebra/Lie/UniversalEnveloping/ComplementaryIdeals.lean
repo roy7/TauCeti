@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.Prod
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Product.Center
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The enveloping algebra of a Lie algebra with complementary ideals

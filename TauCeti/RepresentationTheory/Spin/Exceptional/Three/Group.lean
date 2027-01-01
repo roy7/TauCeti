@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Spin.Exceptional.Three.Basic
+import TauCeti.RepresentationTheory.Spin.Exceptional.Three.Basic
 public import TauCeti.RepresentationTheory.ClassicalGroups.Restriction
 public import TauCeti.RepresentationTheory.Spin.Representation
 import TauCeti.RepresentationTheory.Spin.OddStructure
 import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.Representation
 import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.Action
+import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Three
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.RootGenerators
+import TauCeti.RepresentationTheory.Spin.Polarization.Exists
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+public import Mathlib.FieldTheory.IsSepClosed
 
 /-!
 # The three-dimensional Spin group

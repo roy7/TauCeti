@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.CauchyRiemann.Fredholm
+import TauCeti.Analysis.Sobolev.Conformal.CauchyRiemann.Fredholm
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Complex.ExponentialBounds
@@ -16,6 +16,9 @@ import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
 import TauCeti.MeasureTheory.Integral.Radial.LogPolar
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+public import TauCeti.Analysis.Sobolev.Conformal.CauchyRiemann.LocalEstimate
+public import TauCeti.Analysis.Sobolev.Conformal.Height
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The height function of the pair of pants, and the Fredholm index on `W^{1,p}`

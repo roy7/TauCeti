@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Ginzburg.Basic
+import TauCeti.Combinatorics.Quiver.Path.Weight
 
 /-!
 # The loop-count grading of the two-dimensional Ginzburg path algebra

@@ -7,11 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 public import Mathlib.RingTheory.AdjoinRoot
-public import TauCeti.RingTheory.PowerBasis
+import TauCeti.RingTheory.PowerBasis
 
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.RingTheory.AdjoinRoot.Minpoly
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # The characteristic polynomial of multiplication by an adjoined root

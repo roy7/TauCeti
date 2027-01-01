@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.GlobalDimension
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.GlobalDimension
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Strong.Basic
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.SimpleDimension
+import TauCeti.Algebra.Module.ProjectiveCover.GlobalDimension
+public import TauCeti.RingTheory.GlobalDimension
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Global dimension of left strongly quasihereditary rings

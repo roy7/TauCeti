@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Diagonal and elementary matrices preserving a constant multiplication

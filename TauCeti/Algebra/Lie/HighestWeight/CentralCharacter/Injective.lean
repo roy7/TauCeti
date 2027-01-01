@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.LeadingTerm
+import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.LeadingTerm
 public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Linear
 -- Non-public: the inputs of the degree induction, and the determination of an element of `S(H)`
 -- by its values over the infinite field `K`, used only inside the proofs.
@@ -14,6 +14,9 @@ import TauCeti.Algebra.Lie.Killing.ChevalleyRestriction
 import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Center.Basic
 import TauCeti.LinearAlgebra.SymmetricAlgebra.DegreeFiltration
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Basic
+public import TauCeti.Algebra.Lie.Killing.CartanRestriction
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The Harish-Chandra projection is injective

@@ -8,10 +8,11 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 public import Mathlib.CategoryTheory.EquivalenceRelation
-public import TauCeti.CategoryTheory.Sites.KernelPair
-public import TauCeti.RingTheory.Invariant.EquivalenceRelation.Quotient
+import TauCeti.CategoryTheory.Sites.KernelPair
+import TauCeti.RingTheory.Invariant.EquivalenceRelation.Quotient
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+public import TauCeti.RingTheory.Invariant.EquivalenceRelation.Basic
 
 /-!
 # The quotient of an affine scheme by a finite locally free equivalence relation

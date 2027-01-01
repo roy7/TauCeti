@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.Index
-public import TauCeti.Analysis.Calculus.Morse.Linearization
+import TauCeti.Analysis.Calculus.Morse.Linearization
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.Analysis.Calculus.FDeriv.WithLp
 import TauCeti.Algebra.Order.Ring.Abs
@@ -15,6 +15,8 @@ import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.LinearAlgebra.QuadraticForm.Binary.Signature
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
 
 /-!
 # Functions `A(x) + B(y) + C(x) D(y)` on the Euclidean plane

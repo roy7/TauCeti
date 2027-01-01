@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Presheaf
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Defs
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.LocalScalars
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Sections of degree-zero higher direct images

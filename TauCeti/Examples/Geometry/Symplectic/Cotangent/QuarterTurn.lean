@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Chain
-public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Oscillator
+import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Oscillator
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.ModelSpace
 import TauCeti.Data.ZMod.Two
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Oscillator.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples: the chain dictionary for the quarter turn of `T*ℝ`

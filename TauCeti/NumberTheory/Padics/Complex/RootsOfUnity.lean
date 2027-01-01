@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Field.UnitsBall
-public import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.Analysis.Normed.Field.UnitsBall
+import TauCeti.NumberTheory.Padics.Complex.Basic
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.Analysis.Normed.Field.RootsOfUnity
+public import Mathlib.NumberTheory.Padics.Complex
+public import TauCeti.Analysis.Normed.Ring.Ultra
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # The cyclotomic radius in `ℂ_p`

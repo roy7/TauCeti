@@ -10,6 +10,8 @@ public import Mathlib.Topology.Algebra.IsUniformGroup.Defs
 import Mathlib.Analysis.Normed.Operator.Completeness
 import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity in operator norm, tested on a dense set of vectors

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.PositiveEnd
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Surjectivity
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.PositiveEnd
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Surjectivity
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Gluing
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Section
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
 
 /-!
 # Gluing a Floer cylinder to the input end of the pair of pants capped at `1`

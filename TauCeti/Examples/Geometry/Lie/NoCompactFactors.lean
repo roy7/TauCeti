@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.SpecialLinear.NoCompactFactors
-public import TauCeti.RepresentationTheory.SU2.LieGroup
+import TauCeti.Geometry.Lie.SpecialLinear.NoCompactFactors
+import TauCeti.RepresentationTheory.SU2.LieGroup
+public import TauCeti.Geometry.Lie.NoCompactFactors
+public import TauCeti.Geometry.Lie.Subgroup.SpecialUnitary
+public import TauCeti.Geometry.Manifold.Instances.SpecialLinearGroup
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Compact factors of some Lie groups

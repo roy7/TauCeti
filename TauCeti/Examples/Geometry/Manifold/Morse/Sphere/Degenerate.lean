@@ -7,6 +7,8 @@ module
 
 import TauCeti.Geometry.Manifold.Morse.Sphere.Degenerate
 import TauCeti.Geometry.Manifold.Morse.TwoCriticalPoints
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples: a sphere recognized from two degenerate critical points

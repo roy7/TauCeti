@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.NormalOperator
 public import TauCeti.Analysis.Calculus.ContDiff.Twisted
-public import TauCeti.Analysis.InnerProductSpace.SymplecticCokernel
+import TauCeti.Analysis.InnerProductSpace.SymplecticCokernel
 public import TauCeti.LinearAlgebra.Determinant.Line
 import TauCeti.Analysis.ODE.HamiltonianCokernel
 

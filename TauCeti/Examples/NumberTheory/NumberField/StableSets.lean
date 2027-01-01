@@ -10,6 +10,7 @@ public import TauCeti.Examples.NumberTheory.Chebotarev.PrimesAbove
 public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
 public import TauCeti.NumberTheory.NumberField.StableSets.Basic
 import TauCeti.NumberTheory.NumberField.StableSets.Chebotarev
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Stability of the primes congruent to three modulo four

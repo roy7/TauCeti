@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Monoidal
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.HabiroComplete.TensorProduct
+import TauCeti.RingTheory.Polynomial.Cyclotomic.HabiroComplete.TensorProduct
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.HabiroComplete
 
 /-!
 # The symmetric monoidal category of Habiro-complete objects

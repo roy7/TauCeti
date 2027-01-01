@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.PeriodAction
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.PeriodRelation
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.PeriodRelation
 public import TauCeti.NumberTheory.ModularForms.LevelOne.Hecke
 public import TauCeti.NumberTheory.ModularForms.LevelOne.PeriodPolynomial.CuspForm
+import TauCeti.NumberTheory.ModularForms.Cusps.ModularGroup
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Solutions of the period relation act as Hecke operators

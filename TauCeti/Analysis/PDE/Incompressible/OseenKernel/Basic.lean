@@ -12,7 +12,10 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.Homothety
 import TauCeti.Analysis.Convolution.Young
 import TauCeti.Analysis.PDE.HeatKernel.TimeIntegral
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Lp
-import TauCeti.Topology.Algebra.Module.Trace
+public import TauCeti.Topology.Algebra.Module.Trace
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # The Oseen kernel

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Vector action of the floor subgroups `𝒩_{<l}` and `H_l`

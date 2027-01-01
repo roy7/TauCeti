@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Adjoint.CenterPr
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Harmonic
 import TauCeti.Geometry.Lie.Tangent.Bracket
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.FormalAdjoint.Parallel
+import TauCeti.Geometry.Manifold.FiberBundle.Submersion
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The central part of forms with values in the adjoint bundle

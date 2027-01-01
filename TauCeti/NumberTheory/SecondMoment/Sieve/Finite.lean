@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.RCLike.Basic
+import TauCeti.Analysis.RCLike.Basic
 import Mathlib.Tactic.GCongr
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # The normalized finite-place mass bound

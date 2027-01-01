@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.SphereMappingCone.HomotopyGroup
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.MooreSpace
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.MooreSpace
 public import TauCeti.AlgebraicTopology.Sphere.SelfMapDegree
+public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.NonTorsionKernel
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Checks on the Moore spaces `M(ℤ/3, 2)`, `M(ℤ/3, 3)` and `M(ℤ/2, 3)`

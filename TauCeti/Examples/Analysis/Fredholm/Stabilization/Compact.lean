@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Stabilization.Compact
+import TauCeti.Analysis.Fredholm.Stabilization.Compact
+import TauCeti.Analysis.Fredholm.ConstantNullity
+import TauCeti.Analysis.Fredholm.Parametric
+import TauCeti.Analysis.Fredholm.Basic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import TauCeti.Topology.VectorBundle.Subbundle
+public import Mathlib.Topology.FiberBundle.Constructions
 
 /-!
 # A Fredholm family whose kernel jumps, and its stabilization

@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.SpringSystem.Tetrahedron.Basic
 public import TauCeti.RepresentationTheory.Symmetric.Four.Basic
 import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.RepresentationTheory.FDRep.Basic
 
 /-!
 # The symmetry module of the spring tetrahedron and its displacement character

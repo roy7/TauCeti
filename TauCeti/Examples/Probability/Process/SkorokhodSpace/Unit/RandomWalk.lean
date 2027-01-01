@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Rademacher.Basic
-public import TauCeti.Probability.LevyProcesses.Poisson.Basic
-public import TauCeti.Probability.Process.SkorokhodSpace.Unit.RandomWalk
+import TauCeti.Probability.LevyProcesses.Poisson.Basic
+import TauCeti.Probability.Process.SkorokhodSpace.Unit.RandomWalk
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure.Slutsky
 import TauCeti.Probability.Approximation.Poisson.Limit
 import TauCeti.Probability.Distributions.Bernoulli.Support
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Probability.InfinitelyDivisible.IidArray
+public import TauCeti.Probability.BrownianMotion.WienerMeasure
+public import TauCeti.Probability.Process.SkorokhodSpace.Unit.StepPath
+public import Mathlib.Probability.ProductMeasure
 
 /-!
 # Checks: random walks on the unit interval

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Analytic.Fan.Orbit.Basic
-public import TauCeti.Geometry.Toric.Analytic.Fan.Product.Basic
-public import TauCeti.Topology.Maps.Proper.Basic
+import TauCeti.Geometry.Toric.Analytic.Fan.Orbit.Basic
+import TauCeti.Geometry.Toric.Analytic.Fan.Product.Basic
+import TauCeti.Topology.Maps.Proper.Basic
+public import TauCeti.Geometry.Toric.Algebraic.Fan.Product.Basic
+public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Basic
 
 /-!
 # Properness of products of analytic toric maps

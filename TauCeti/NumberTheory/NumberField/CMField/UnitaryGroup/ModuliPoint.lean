@@ -8,7 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.Reflection
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Similitude
 public import TauCeti.NumberTheory.NumberField.CMType.PeriodMap
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.TorsionClass
 import TauCeti.NumberTheory.NumberField.CMField.Basic
 import TauCeti.NumberTheory.NumberField.CMType.SolutionLattice

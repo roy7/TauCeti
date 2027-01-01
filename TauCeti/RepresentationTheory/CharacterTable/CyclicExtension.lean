@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.CharacterTable.Table
 import TauCeti.RepresentationTheory.Character.Basic
 import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Cyclic
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.Irreducible
 
 /-!
 # Irreducible character extensions across cyclic quotients

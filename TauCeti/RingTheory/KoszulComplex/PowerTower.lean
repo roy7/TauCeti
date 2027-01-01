@@ -8,7 +8,8 @@ module
 public import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 public import TauCeti.RingTheory.KoszulComplex.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Milnor.Basic
-public import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Basic
+import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Basic
+public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 /-!
 # The tower of Koszul complexes on powers

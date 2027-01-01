@@ -6,8 +6,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Topology.UniformSpace.LocallyUniformConvergence
-public import TauCeti.Geometry.Manifold.MFDeriv.Opens
+import TauCeti.Geometry.Manifold.MFDeriv.Opens
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Bilinear.Convergence
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
 
 /-!
 # Bilinear pullback on open submanifolds

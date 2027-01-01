@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Degeneracy
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.QExpansion
+import TauCeti.NumberTheory.ModularForms.Degeneracy
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.QExpansion
+public import TauCeti.NumberTheory.HeckeRing.GL2.CosetDecomposition
+public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
+public import TauCeti.NumberTheory.ModularForms.SlashActionRat
+public import Mathlib.NumberTheory.ModularForms.Cusps
 
 /-!
 # Upper-triangular slashes of a level-raise

@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.MapExtend
-public import TauCeti.Algebra.Homology.ModuleCat.BaseChange.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.Cech.BaseChange.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.Cech.Flat
+import TauCeti.Algebra.Homology.Embedding.MapExtend
+import TauCeti.Algebra.Homology.ModuleCat.BaseChange.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.BaseChange.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.Flat
 public import TauCeti.AlgebraicGeometry.Cohomology.Cech.Ordered
 import TauCeti.Algebra.Homology.Embedding.Extend
 import TauCeti.Algebra.Homology.HomologicalComplex.QuasiIso
 import TauCeti.CategoryTheory.Limits.Shapes.Kernels
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.Linear
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+public import TauCeti.AlgebraicGeometry.Modules.BaseStalk
+public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # A finite projective complex computing the cohomology of every base change

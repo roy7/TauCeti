@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LaxMilgram
-public import TauCeti.Analysis.PDE.EnergyForm.InverseCoercive
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.BoundaryPart
+import TauCeti.Analysis.InnerProductSpace.LaxMilgram
+import TauCeti.Analysis.PDE.EnergyForm.InverseCoercive
+import TauCeti.Analysis.Sobolev.LipschitzDomain.BoundaryPart
 import TauCeti.Analysis.InnerProductSpace.Variational.Lifting
 import TauCeti.Analysis.PDE.EnergyForm.Symmetry
 import TauCeti.Analysis.Variational.QuadraticEnergy
 import TauCeti.MeasureTheory.Function.L2Space.Pairing
 import TauCeti.MeasureTheory.Function.Lp.Restriction
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.AdmissibleBoundaryPart
+import TauCeti.Analysis.Normed.Operator.Coercive
+public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The mixed boundary value problem in the coercive case

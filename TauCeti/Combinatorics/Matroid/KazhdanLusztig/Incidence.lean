@@ -12,6 +12,7 @@ import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Flats
 import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Interval
 import TauCeti.Combinatorics.Matroid.Rank.ENat
 import TauCeti.Order.Interval.Set.OrderIso
+import TauCeti.Combinatorics.Matroid.Flat.Interval
 
 /-!
 # The Kazhdan–Lusztig function of the lattice of flats

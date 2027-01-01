@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Field.OrbifoldDeficit
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.EulerCharacteristic
-public import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Cofinite
+import TauCeti.Algebra.Order.Field.OrbifoldDeficit
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.EulerCharacteristic
+import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Cofinite
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.LevelOne
 import TauCeti.Analysis.Complex.Fuchsian.Cusp.Finite
 import TauCeti.Analysis.Complex.Fuchsian.Cusp.VertexCycle
@@ -16,6 +16,11 @@ import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
 import TauCeti.Analysis.Complex.Fuchsian.Polygon.Area
 import TauCeti.Analysis.Complex.Fuchsian.Polygon.LocallyFinite
 import TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Group
+import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.SidePairing
+import TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Polygon
+public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
+public import TauCeti.Analysis.Complex.Fuchsian.Covolume
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
 
 /-!
 # The minimal areas of cofinite Fuchsian groups

@@ -11,6 +11,9 @@ public import TauCeti.LowDimTopology.Heegaard.HomologyAction
 public import TauCeti.LowDimTopology.Heegaard.Twisted.CoefficientChange
 import TauCeti.Data.Int.MulPred
 import TauCeti.GroupTheory.QuotientGroup.Basic
+import Mathlib.RingTheory.PiTensorProduct
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The hat homology as a module over an exterior algebra

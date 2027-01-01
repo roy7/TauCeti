@@ -8,9 +8,11 @@ module
 public import TauCeti.Combinatorics.Graph.Connectivity.EdgeConnectivity
 public import TauCeti.Combinatorics.Graph.Connectivity.Separator
 public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Bidirected
-public import TauCeti.Combinatorics.Graph.Connectivity.Walk.OfSimpleGraph
-public import TauCeti.Combinatorics.Network.Acyclic
-public import TauCeti.Combinatorics.Network.Menger.Edge
+import TauCeti.Combinatorics.Graph.Connectivity.Walk.OfSimpleGraph
+import TauCeti.Combinatorics.Network.Acyclic
+import TauCeti.Combinatorics.Network.Menger.Edge
+public import TauCeti.Combinatorics.Network.SetFlow
+import TauCeti.Combinatorics.Graph.Delete
 
 /-!
 # Menger's theorem for edge-disjoint paths in multigraphs

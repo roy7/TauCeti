@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.Connection.DeRham
 public import TauCeti.LinearAlgebra.Quotient.Subquotient
-import TauCeti.LinearAlgebra.LinearMap.Range
+public import TauCeti.LinearAlgebra.LinearMap.Range
 
 /-!
 # The graded Higgs field of a Griffiths-transversal connection

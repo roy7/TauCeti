@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GrothendieckGroup.SimpleBasis
-public import TauCeti.RepresentationTheory.Symmetric.Modular.Three.Stabilizer
+import TauCeti.RepresentationTheory.Symmetric.Modular.Three.Stabilizer
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.OfModule
 import TauCeti.GroupTheory.Perm.FinThree.Basic
+public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
 
 /-!
 # The simple-class basis of a point stabilizer in S₃

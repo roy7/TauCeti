@@ -6,7 +6,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.StrictlyPerfect.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.ComplexPullback
+import TauCeti.AlgebraicGeometry.Modules.Tilde.ComplexPullback
 import TauCeti.Algebra.Homology.ModuleCat.BaseChange.Basic
 import TauCeti.Algebra.Homology.HomologicalComplex.QuasiIso
 

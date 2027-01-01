@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Orthogonal
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Extension
-public import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame
+import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Orthogonal
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Extension
+import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame
 public import TauCeti.Topology.VectorBundle.SpinStructure.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.Extension
+public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Manifold
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+public import TauCeti.Geometry.Manifold.Algebra.Quotient
+public import TauCeti.Geometry.Manifold.Instances.Unitary
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
+public import Mathlib.RingTheory.PicardGroup
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Smoothness of the `Spinᶜ` structure induced by a lift

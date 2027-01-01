@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Lifting
-public import TauCeti.Topology.Homotopy.LoopSpaceFibration
-public import TauCeti.Topology.Homotopy.Path
-public import TauCeti.Topology.PathComponent
-public import TauCeti.Topology.PathSpace.Moore.Covering
+import TauCeti.Topology.Homotopy.LoopSpaceFibration
+import TauCeti.Topology.Homotopy.Path
+import TauCeti.Topology.PathComponent
+import TauCeti.Topology.PathSpace.Moore.Covering
+public import TauCeti.Topology.PathSpace.Moore
+public import Mathlib.Topology.Homotopy.HomotopyGroup
 
 /-!
 # Contractible loops of a covering space

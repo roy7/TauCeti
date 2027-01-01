@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Frame.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Dual
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Dual
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trivial
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Dual
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.InnerProductSpace.Dual
 
 /-!
 # Geodesic coframes

@@ -13,6 +13,8 @@ import TauCeti.NumberTheory.NumberField.Frobenius.Tower
 import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
 import TauCeti.NumberTheory.NumberField.SplitsCompletely.GaloisClosure
 import TauCeti.NumberTheory.RamificationInertia.Splitting
+import TauCeti.NumberTheory.RamificationInertia.InfiniteGalois
+import TauCeti.NumberTheory.NumberField.Frobenius
 
 /-!
 # Decomposed genericity under inflation and restriction

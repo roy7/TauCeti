@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.Enumerative.Lah
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.Combinatorics.Enumerative.Stirling.Basic
+import TauCeti.RingTheory.Polynomial.Pochhammer
 
 /-!
 # The inverse of the Lah triangle

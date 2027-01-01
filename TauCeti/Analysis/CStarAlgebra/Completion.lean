@@ -11,7 +11,7 @@ public import Mathlib.Analysis.Normed.Group.Completion
 public import Mathlib.Analysis.Normed.Module.Completion
 public import Mathlib.Topology.Algebra.LinearMapCompletion
 public import TauCeti.Analysis.Normed.Ring.Completion
-public import TauCeti.Topology.Algebra.Star.Completion
+import TauCeti.Topology.Algebra.Star.Completion
 
 /-!
 # Isometric star operations and the C⋆-identity on completions

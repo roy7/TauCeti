@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Fredholm.DeterminantLine.Chart
 public import Mathlib.Topology.VectorBundle.Basic
 public import Mathlib.Topology.Algebra.Module.ModuleTopology
 import TauCeti.Analysis.Fredholm.Stabilization
+public import Mathlib.LinearAlgebra.ExteriorPower.Basis
 
 /-!
 # The determinant line bundle of Fredholm operators

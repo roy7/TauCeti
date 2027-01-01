@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.EvenToOdd
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.EvenToOdd
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Index
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HermitianDilation
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HermitianDilation
 public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor.GradedTensorSum
 import TauCeti.Analysis.InnerProductSpace.Spectral.BlockSum
 import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion.Equiv
@@ -16,6 +16,11 @@ import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.GraphSpa
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Solvability
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Spectrum
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.EvenToOdd
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Fredholm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The product `D_P ⊗ 1 + Γ ⊗ D_Q` of two elliptic operators

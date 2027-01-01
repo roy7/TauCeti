@@ -9,6 +9,61 @@ import TauCeti.NumberTheory.HilbertSymbol.Henselian
 public import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
 import TauCeti.NumberTheory.LocalField.Henselian
 import TauCeti.NumberTheory.LocalField.Padic
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
+import TauCeti.Algebra.Quaternion.SplittingCriterion
+public import TauCeti.Algebra.Quaternion.NormForm
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
+import TauCeti.NumberTheory.LocalField.FractionalIdeal
+import TauCeti.RingTheory.Henselian.BinaryForm
+import TauCeti.Algebra.Quaternion.Split
+import TauCeti.Algebra.Quaternion.SquareSplit
+import TauCeti.Algebra.Quaternion.SymbolEquiv
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.RingTheory.Huber.ZeroSequenceOfUnits
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Analysis.SpecialFunctions.Log.Base
+import TauCeti.Analysis.Normed.Unbundled.SmoothingSeminorm
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.Analysis.Normed.Monoid.MulUnit
+import TauCeti.Data.Int.WithZero
+import TauCeti.RingTheory.Valuation.AbsoluteValue
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.Algebra.CharP.LocalRing
+import TauCeti.LinearAlgebra.QuadraticForm.Prod
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
+import TauCeti.LinearAlgebra.Matrix.IdealEntries
+import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Neighborhood
+import TauCeti.Algebra.Group.PowMonoidHom
+import TauCeti.RingTheory.Valuation.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.GroupTheory.GroupAction.ConjAct
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.Topology.Discrete
+import TauCeti.LinearAlgebra.ExtendByZero
+import TauCeti.Algebra.Group.Prod
+import TauCeti.Algebra.Ring.Invertible
+import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Worked examples: quaternion algebras over `ℚ` and its completions

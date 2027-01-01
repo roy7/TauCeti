@@ -6,9 +6,16 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.ResidueSequence.Basic
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
 import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence.FiniteDimensional
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PointSeparation
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.Cohomology.Flasque
+public import TauCeti.FieldTheory.FunctionField.Differential.CanonicalDivisor
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Canonical divisor evaluation at a rational point

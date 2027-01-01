@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Module.Alternating.Bilinear
 public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Multilinear.Pow
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # Characteristic forms of a skew bilinear map

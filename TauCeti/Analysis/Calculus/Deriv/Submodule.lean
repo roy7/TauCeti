@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.Comp
-public import TauCeti.Analysis.Calculus.FDeriv.Submodule
+import TauCeti.Analysis.Calculus.FDeriv.Submodule
 import Mathlib.Analysis.Calculus.FDeriv.Linear
 
 /-!

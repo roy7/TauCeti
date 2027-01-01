@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Convex.SimplicialComplex.Basic
 public import Mathlib.Topology.Homeomorph.Defs
 public import Mathlib.Topology.LocallyFinite
-public import TauCeti.Analysis.Convex.Combination
+import TauCeti.Analysis.Convex.Combination
 import TauCeti.AlgebraicTopology.SimplicialComplex.Basic
 import TauCeti.LinearAlgebra.AffineSpace.AffineMap
 

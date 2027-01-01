@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.KrullDimension
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Quasihereditary.Chains
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Quasihereditary.Chains
 import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Dimension
 import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.SimpleDimension
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Basic
+import TauCeti.Algebra.Module.ProjectiveCover.Ext
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # Height bounds for extensions and projective dimensions

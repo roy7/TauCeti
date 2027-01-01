@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Kernel
+import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Kernel
 public import TauCeti.AlgebraicGeometry.Cohomology.Basic
 public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.FieldProduct.Twist
 import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
 import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Class
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Quasicoherent
+import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Comp
+import TauCeti.CategoryTheory.Comma.Over
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Vanishing of the cohomology of a line bundle in the kernel of the Mumford correspondence

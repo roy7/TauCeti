@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.Group.Defs
-public import TauCeti.Algebra.Order.SuccPred
-public import TauCeti.Order.SuccPred.Basic
+import TauCeti.Algebra.Order.SuccPred
+import TauCeti.Order.SuccPred.Basic
 public import Mathlib.Tactic.Abel
+public import Mathlib.Order.SuccPred.Basic
 
 /-!
 # Infinite words over an ordered abelian group

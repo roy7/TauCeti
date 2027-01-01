@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.Topology.Algebra.Valued.DiscreteValuationRing
+import TauCeti.Topology.Algebra.Valued.DiscreteValuationRing
 import Mathlib.Analysis.SpecificLimits.Basic
+import TauCeti.Topology.Algebra.Valued.Integer
+public import Mathlib.Topology.Algebra.Valued.NormedValued
+public import Mathlib.Topology.Algebra.Valued.ValuedField
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Frobenius eigenvectors over complete discretely valued fields

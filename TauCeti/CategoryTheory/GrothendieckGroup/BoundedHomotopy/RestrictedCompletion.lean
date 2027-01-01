@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.FiniteDomination
-public import TauCeti.CategoryTheory.GrothendieckGroup.Split.ClassSubcategory
+import TauCeti.CategoryTheory.GrothendieckGroup.Split.ClassSubcategory
 public import TauCeti.CategoryTheory.Idempotents.Karoubi
 import TauCeti.CategoryTheory.GrothendieckGroup.BoundedHomotopy.EulerCriterion
+public import TauCeti.CategoryTheory.ObjectProperty.Small
+public import TauCeti.CategoryTheory.GrothendieckGroup.Split
+public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 
 /-!
 # Finite models over the restricted completion

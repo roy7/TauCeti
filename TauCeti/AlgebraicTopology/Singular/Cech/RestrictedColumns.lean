@@ -6,11 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cech.Subcomplex
-public import TauCeti.AlgebraicTopology.Singular.Cech.UnorderedColumns
+import TauCeti.AlgebraicTopology.Singular.Cech.UnorderedColumns
 import TauCeti.Algebra.Homology.HomologicalComplex.QuasiIso
 import TauCeti.AlgebraicTopology.SimplicialSet.Subcomplex
 import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.Coproducts
 import TauCeti.CategoryTheory.Subfunctor.Coproduct
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+import TauCeti.CategoryTheory.MorphismProperty.Colimits
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Restricted unordered Čech columns

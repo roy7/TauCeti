@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Examples.AlgebraicTopology.SimplicialComplex.ProjectivePlane.Basic
 public import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.OrderedChainComplex
 
 /-!
 # Integral homology of the six-vertex projective plane in degrees 1 and 2

@@ -9,6 +9,8 @@ public import TauCeti.GroupTheory.SemidirectProduct.TwistedRoot
 public import TauCeti.RepresentationTheory.Induction.ClassFunction
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import TauCeti.Algebra.Group.Subgroup.Map
+public import TauCeti.Algebra.Group.End
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Induction commutes with coset descent along twisted roots

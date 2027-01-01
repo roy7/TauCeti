@@ -9,9 +9,10 @@ public import TauCeti.Algebra.Polynomial.Laurent.Polynomial
 public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Cartan
 public import TauCeti.RingTheory.LaurentSeries.Basic
 public import TauCeti.RingTheory.LaurentSeries.LaurentPolynomial
-public import TauCeti.RingTheory.Patching.Lattice
+import TauCeti.RingTheory.Patching.Lattice
 public import TauCeti.RingTheory.Patching.Polynomial
 import TauCeti.RingTheory.AffineGrassmannian.Lattice.Bounded.RankOne
+public import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Lattices over the affine line

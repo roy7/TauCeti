@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Quasicategory.HasLimits
 public import TauCeti.AlgebraicTopology.Quasicategory.Product
 public import TauCeti.AlgebraicTopology.Quasicategory.Stable
-public import TauCeti.AlgebraicTopology.SimplicialSet.Product
+import TauCeti.AlgebraicTopology.SimplicialSet.Product
 
 /-!
 # Limits and colimits in products of quasicategories

@@ -6,17 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Geometric
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.HalfSpin
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Neg
+import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Geometric
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.HalfSpin
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Neg
 public import TauCeti.Topology.VectorBundle.Associated.Equiv
-public import TauCeti.Topology.VectorBundle.Associated.Metric
+import TauCeti.Topology.VectorBundle.Associated.Metric
 public import TauCeti.Topology.VectorBundle.Associated.Pullback
-public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.VectorBilinearMap
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.VectorBilinearMap
 public import TauCeti.Topology.VectorBundle.SpinStructure.Basic
 import TauCeti.Analysis.InnerProductSpace.IsometricSMul
 import TauCeti.Analysis.Normed.Module.FiniteDimension.ContinuousSMul
 import TauCeti.Data.ZMod.Two
+public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.VectorFrame
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Neg
+import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Spinor bundles of Spin structures

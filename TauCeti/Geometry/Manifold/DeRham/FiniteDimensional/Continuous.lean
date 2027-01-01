@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
-public import TauCeti.Geometry.Manifold.DeRham.FiniteDimensional
-public import TauCeti.Geometry.Manifold.DifferentialForm.ParametricIntegral
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+import TauCeti.Geometry.Manifold.DeRham.FiniteDimensional
+import TauCeti.Geometry.Manifold.DifferentialForm.ParametricIntegral
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Geometry.Manifold.DeRham.Basic
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The de Rham class of a continuous family of closed one-forms is continuous

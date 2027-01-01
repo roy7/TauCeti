@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FreeAlgebra
+import TauCeti.LinearAlgebra.FreeAlgebra
+public import Mathlib.LinearAlgebra.FreeAlgebra
 
 /-!
 # Total degree of a noncommutative polynomial

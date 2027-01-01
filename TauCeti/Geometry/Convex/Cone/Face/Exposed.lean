@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors, Codex
 module
 
 public import Mathlib.Geometry.Convex.Cone.Face.Basic
-public import TauCeti.Geometry.Convex.Cone.Alternative
+import TauCeti.Geometry.Convex.Cone.Alternative
 public import Mathlib.Data.Fintype.Sum
 public import Mathlib.Geometry.Convex.Cone.Dual
 public import Mathlib.Analysis.Convex.Exposed

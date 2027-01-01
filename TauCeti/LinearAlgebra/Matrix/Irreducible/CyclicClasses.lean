@@ -11,6 +11,7 @@ public import TauCeti.LinearAlgebra.Matrix.Irreducible.Period
 import Mathlib.Combinatorics.Quiver.Path.Vertices
 import Mathlib.Order.Filter.Finite
 import TauCeti.Combinatorics.Quiver.CyclicLabeling
+import TauCeti.Data.Matrix.Mul
 
 /-!
 # Cyclic classes of an irreducible matrix and the blocks of `A ^ d`

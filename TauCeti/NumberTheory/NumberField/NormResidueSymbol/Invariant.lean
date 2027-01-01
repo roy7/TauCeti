@@ -12,6 +12,11 @@ import TauCeti.FieldTheory.GaloisCohomology.MuTwo.LocalSymbol
 import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Invariant
 import TauCeti.NumberTheory.NumberField.NormResidueSymbol.Quadratic
 import TauCeti.RingTheory.RootsOfUnity.ZMod
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.BaseChange
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Local factors on `K₂` of a number field and Brauer invariants

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.Equiv
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Normal closed subgroups under base change

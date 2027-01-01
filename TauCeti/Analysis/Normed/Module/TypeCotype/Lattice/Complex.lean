@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.ContinuousMap
+import TauCeti.Analysis.Normed.Module.TypeCotype.ContinuousMap
 public import TauCeti.Analysis.Normed.Order.Lattice.Complexification.Space
 import TauCeti.Analysis.Normed.Order.Lattice.Complexification.PrincipalIdeal
+public import TauCeti.MeasureTheory.Function.Lorentz.Embedding
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Concavity of complex Banach lattices with finite cotype

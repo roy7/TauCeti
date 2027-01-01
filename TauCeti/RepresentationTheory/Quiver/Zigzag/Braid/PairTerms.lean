@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Unit
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Tensor
+import TauCeti.Algebra.Homology.Bifunctor.Support
+import TauCeti.Algebra.Homology.ComplexShape.Signs
 
 /-!
 # Terms of graded zigzag braid tensor products

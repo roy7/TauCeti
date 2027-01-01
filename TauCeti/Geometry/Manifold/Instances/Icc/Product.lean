@@ -8,10 +8,17 @@ module
 public import Mathlib.Geometry.Manifold.Instances.Icc
 public import TauCeti.Geometry.Manifold.Instances.Icc.Boundary
 public import TauCeti.Geometry.Manifold.PullbackGroupoid
-public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Height
+import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Height
 public import TauCeti.Topology.Homeomorph.Prod
 import TauCeti.Geometry.Manifold.Boundary.SmoothMap
 import TauCeti.Geometry.Manifold.ContMDiff.Pullback
+public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Basic
+public import TauCeti.Geometry.Manifold.Boundary.Charts
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
+public import TauCeti.LinearAlgebra.Dimension.Prod
 
 /-!
 # Products with a closed interval as manifolds with boundary

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Minimal
+import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.Algebra.Category.ModuleCat.Minimal
 import TauCeti.CategoryTheory.ObjectProperty.Retract
+public import TauCeti.CategoryTheory.Minimal
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
+public import Mathlib.RingTheory.FiniteLength
 
 /-!
 # Minimal reductions of maps of finitely generated modules

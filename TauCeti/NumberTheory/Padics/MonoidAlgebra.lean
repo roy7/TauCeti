@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.MonoidAlgebra.Defs
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.Algebra.Ring.SubOnePow
+import TauCeti.Algebra.Ring.SubOnePow
 
 /-!
 # Monoid algebras over the `p`-adic integers: powers of `g - 1`

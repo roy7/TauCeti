@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.BaseChange
-public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Sobolev.Comparison
+import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Sobolev.Comparison
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.MonomialWord
 
 /-!
 # Sobolev seminorms along a basis of the complexified Lie algebra

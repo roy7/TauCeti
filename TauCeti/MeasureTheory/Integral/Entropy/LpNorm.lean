@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
-public import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
+import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 public import TauCeti.MeasureTheory.Integral.Entropy.Basic
-public import TauCeti.Analysis.Calculus.ParametricIntegral.Rpow
+import TauCeti.Analysis.Calculus.ParametricIntegral.Rpow
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The entropy derivative of a varying-exponent norm

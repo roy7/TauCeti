@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.MaximalInequality.Lp
-public import TauCeti.Probability.Martingale.MaximalInequality.Weighted
+import TauCeti.Probability.Martingale.MaximalInequality.Lp
+import TauCeti.Probability.Martingale.MaximalInequality.Weighted
 import TauCeti.MeasureTheory.Function.ConditionalLExpectation
+public import TauCeti.Probability.Martingale.OnCover
+import TauCeti.Probability.Martingale.Basic
 
 /-!
 # Doob's maximal inequality for countable families of submartingales

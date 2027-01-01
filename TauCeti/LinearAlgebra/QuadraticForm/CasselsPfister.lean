@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.PurelyTranscendental
+import TauCeti.LinearAlgebra.QuadraticForm.PurelyTranscendental
+public import TauCeti.LinearAlgebra.QuadraticForm.ExtendScalars
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+public import Mathlib.FieldTheory.RatFunc.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Cassels–Pfister theorem

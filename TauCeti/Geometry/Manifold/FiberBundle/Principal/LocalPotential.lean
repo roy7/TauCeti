@@ -10,6 +10,9 @@ import TauCeti.Geometry.Lie.Adjoint.Smooth
 import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Basic
+public import TauCeti.Geometry.Lie.MaurerCartan
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.PartitionOfUnity
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
 
 /-!
 # Local potentials of connection forms

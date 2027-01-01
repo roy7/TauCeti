@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Geometry.Manifold.Measure.DifferentialForm
 public import TauCeti.Geometry.Manifold.Sobolev.Map.WeakDifferential
-public import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Along.Continuity
 import TauCeti.Geometry.Manifold.Measure.Chart.MeasurableMFDeriv.Form
 import TauCeti.Geometry.Manifold.Sobolev.Map.ChainRule
 import TauCeti.Geometry.Manifold.Sobolev.Map.Submersion
 import TauCeti.MeasureTheory.Function.MemLpLoc.NormPow
+public import Mathlib.Geometry.Manifold.Submersion
 
 /-!
 # Pullback of differential forms along Sobolev maps

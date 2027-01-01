@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Zero
+import TauCeti.Analysis.Sobolev.W1p.Zero
 public import TauCeti.Analysis.Sobolev.W1p.Restriction
 public import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Analysis.Distribution.TestFunction.Basic
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Extending a `W^{1,p}_0` function by zero

@@ -15,6 +15,8 @@ import TauCeti.Probability.RandomSums.Norm.Map
 import TauCeti.Probability.RandomSums.Norm.Semicontinuity
 import TauCeti.Topology.Algebra.Module.Spaces.ContinuousLinearMap
 import TauCeti.Topology.Instances.ENNReal
+import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # Random norms of tuples of operators and functionals

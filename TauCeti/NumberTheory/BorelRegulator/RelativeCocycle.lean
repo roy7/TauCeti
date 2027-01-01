@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Lie.Cohomology.Relative.Basic
 public import TauCeti.Algebra.Lie.Unitary
 public import TauCeti.Analysis.Complex.TateLine
-import Mathlib.Algebra.Star.UnitaryStarAlgAut
+public import Mathlib.Algebra.Star.UnitaryStarAlgAut
 import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.Algebra.Lie.Cohomology.SymmetricPair
 import TauCeti.Data.Matrix.Block
@@ -16,6 +16,7 @@ import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.GroupTheory.Perm.Inversion
 import TauCeti.LinearAlgebra.Matrix.Trace.Alternating
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The relative trace representative of the Borel class

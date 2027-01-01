@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Geometry.Manifold.Algebra.Structures
 public import TauCeti.Analysis.Analytic.Complexification.Germ
-public import TauCeti.Analysis.Analytic.Germ
+import TauCeti.Analysis.Analytic.Germ
 public import TauCeti.Geometry.Manifold.ContMDiff.Analytic
-public import TauCeti.Geometry.Manifold.ContMDiff.Atlas
+import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 public import TauCeti.Geometry.Manifold.ExtChartAt.ModelCoordinate
 public import TauCeti.Order.Filter.Germ
+import TauCeti.Analysis.Analytic.Complexification.Basic
+public import TauCeti.Geometry.Manifold.ExtChartAt
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Analytic germs on a manifold and under changes of charts

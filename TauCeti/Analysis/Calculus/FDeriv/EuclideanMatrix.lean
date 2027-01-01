@@ -17,6 +17,8 @@ import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Analysis.Calculus.FDeriv.Pi.Lp
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.Normed.Lp.PiLp.Topology
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.Analysis.InnerProductSpace.Calculus
 
 /-!
 # The Jacobian matrix of a map on Euclidean space

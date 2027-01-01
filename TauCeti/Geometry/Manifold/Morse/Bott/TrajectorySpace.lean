@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.LevelCrossing
-public import TauCeti.Geometry.Manifold.Morse.Bott.Transversality
+import TauCeti.Dynamics.Flow.LevelCrossing
+import TauCeti.Geometry.Manifold.Morse.Bott.Transversality
 import TauCeti.Geometry.Manifold.Morse.Bott.LevelCrossing
 import TauCeti.Geometry.Manifold.PullbackGroupoid
+import TauCeti.Geometry.Manifold.Morse.Bott.StableManifold
+public import TauCeti.Geometry.Manifold.Morse.Bott.Flow
+public import TauCeti.Geometry.Manifold.Morse.Bott.Basic
+public import TauCeti.Geometry.Manifold.TangentCone.Basic
+public import TauCeti.Dynamics.Flow.ConnectingOrbit
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Spaces of unparametrized trajectories between critical submanifolds

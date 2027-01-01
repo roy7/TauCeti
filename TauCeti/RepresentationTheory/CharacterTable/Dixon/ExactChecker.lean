@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.EigenvectorSearch
 public import TauCeti.RepresentationTheory.CharacterTable.Specification
+import TauCeti.Algebra.Group.ConjFinite
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
 
 /-!
 # Exact certificates for character tables

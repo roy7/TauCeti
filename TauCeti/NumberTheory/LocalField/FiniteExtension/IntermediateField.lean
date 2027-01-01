@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.AlgebraicExtension.IntermediateField
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.NumberTheory.LocalField.AlgebraicExtension.IntermediateField
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
 import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+public import Mathlib.FieldTheory.IntermediateField.Basic
 
 /-!
 # Local-field structures on finite intermediate fields

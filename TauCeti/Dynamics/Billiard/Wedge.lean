@@ -11,6 +11,9 @@ public import Mathlib.Data.Set.Card
 import Mathlib.Topology.Algebra.Order.Floor
 import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.Analysis.Complex.Circle.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Unfolding billiard trajectories in a wedge

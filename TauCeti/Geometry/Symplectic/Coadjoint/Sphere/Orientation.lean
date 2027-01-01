@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Coadjoint.Sphere.DoubleCover
-public import TauCeti.Geometry.Symplectic.Manifold.Orientation
-public import TauCeti.Geometry.Symplectic.Manifold.Rescale
+import TauCeti.Geometry.Symplectic.Manifold.Orientation
+import TauCeti.Geometry.Symplectic.Manifold.Rescale
+import TauCeti.Geometry.Symplectic.Coadjoint.Sphere
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Kirillov–Kostant–Souriau orientation of the coadjoint spheres

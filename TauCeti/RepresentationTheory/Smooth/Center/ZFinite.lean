@@ -13,6 +13,8 @@ import Mathlib.RingTheory.Ideal.Quotient.Operations
 import Mathlib.RingTheory.Noetherian.Basic
 import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
 import TauCeti.RepresentationTheory.Smooth.Invariants.Exact
+import TauCeti.CategoryTheory.Center.Linear
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Z-finite smooth representations

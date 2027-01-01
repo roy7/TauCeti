@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.PatternRace.LiSystem
+import TauCeti.Probability.PatternRace.LiSystem
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+public import TauCeti.Probability.PatternRace.Winner
 
 /-!
 # Conway's formulas for a race between two patterns

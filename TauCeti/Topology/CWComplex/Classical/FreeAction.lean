@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Topology.Covering.Quotient
 public import Mathlib.Topology.TietzeExtension
-public import TauCeti.Topology.CWComplex.Classical.CellAction.Basic
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Induction
+import TauCeti.Topology.CWComplex.Classical.CellAction.Basic
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Induction
+import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
+public import Mathlib.Topology.CWComplex.Classical.Basic
 
 /-!
 # Orbit spaces of free cellular actions are Hausdorff

@@ -8,9 +8,9 @@ module
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
 public import TauCeti.NumberTheory.Cyclotomic.Tower
-public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 public import TauCeti.RepresentationTheory.Continuous.BanachRep.Basic
-public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import TauCeti.RepresentationTheory.LinearCharacter.Basic
 
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Surjectivity
@@ -22,6 +22,11 @@ import TauCeti.NumberTheory.Padics.Complex.FixedPoints
 import TauCeti.NumberTheory.Padics.PrincipalUnits
 import TauCeti.NumberTheory.Padics.UnitsCharacter
 import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Operations
+public import Mathlib.FieldTheory.NormalizedTrace
+import TauCeti.FieldTheory.Galois.IsometricAction
+public import Mathlib.NumberTheory.Padics.Complex
+public import Mathlib.Analysis.Normed.Field.Instances
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 
 /-!
 # Tate twists of `ℂ_p` and their Galois invariants

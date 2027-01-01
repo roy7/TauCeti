@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorAlgebra.Coordinates
-public import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Coordinates
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 public import TauCeti.RingTheory.KoszulComplex.Commuting
 
 /-!

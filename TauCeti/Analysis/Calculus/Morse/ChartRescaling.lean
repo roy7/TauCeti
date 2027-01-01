@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Topology.Homotopy.Basic
 public import TauCeti.Analysis.Calculus.FDeriv.Rescale
-public import TauCeti.Analysis.InnerProductSpace.Indefinite
+import TauCeti.Analysis.InnerProductSpace.Indefinite
 public import TauCeti.Analysis.InnerProductSpace.Polar.Deformation
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Small-disk rescaling of Morse coordinate transitions

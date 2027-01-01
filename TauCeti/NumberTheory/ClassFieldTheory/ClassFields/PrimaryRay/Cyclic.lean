@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PrimaryRay.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.Tower
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.Tower
 import TauCeti.GroupTheory.Index.Prime.Part
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Cyclic relative primary ray extensions

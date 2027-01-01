@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Homology.EulerCharacteristic
-public import TauCeti.KnotTheory.Grid.Homology.Series.EulerCharacteristic
+import TauCeti.KnotTheory.Grid.Homology.Series.EulerCharacteristic
 public import TauCeti.KnotTheory.Grid.TorusLink.Basic
 
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
+public import TauCeti.KnotTheory.Grid.Homology.Series.SimplyBlocked
+import TauCeti.Algebra.Polynomial.Laurent.Basic
+public import Mathlib.Algebra.Field.ZMod
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Euler characteristic of the trefoil grid

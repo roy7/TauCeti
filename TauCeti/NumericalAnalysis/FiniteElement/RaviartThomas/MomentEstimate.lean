@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Stability
-public import TauCeti.NumericalAnalysis.FiniteElement.AffineScaling
+import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Stability
+import TauCeti.NumericalAnalysis.FiniteElement.AffineScaling
 import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Affine
 import TauCeti.Analysis.MvPolynomial.RaviartThomas.Affine
 import Mathlib.MeasureTheory.Function.L2Space
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import TauCeti.Analysis.MvPolynomial.RaviartThomas.Trace
+public import TauCeti.Geometry.Euclidean.Altitude
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniform control of Raviart–Thomas fields by their moment data

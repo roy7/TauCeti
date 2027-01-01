@@ -9,6 +9,7 @@ public import Mathlib.GroupTheory.Sylow
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Generated
 import TauCeti.Algebra.Group.Subgroup.Finite
 import TauCeti.GroupTheory.Index.Basic
+import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # The torus of the Suzuki group

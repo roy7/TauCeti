@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Projection.NormalCone
+import TauCeti.Analysis.InnerProductSpace.Projection.NormalCone
+public import TauCeti.Analysis.Convex.NormalCone.Basic
+public import Mathlib.Analysis.InnerProductSpace.LinearMap
 
 /-!
 # Checks: nearest points of an interval and its normal cones

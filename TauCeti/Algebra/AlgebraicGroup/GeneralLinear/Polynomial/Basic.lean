@@ -6,8 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.Polynomial
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Descent
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Descent
 public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
+import TauCeti.Algebra.Coalgebra.Comodule.Descent
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
 
 /-!
 # Extending polynomial general-linear representations to the matrix monoid

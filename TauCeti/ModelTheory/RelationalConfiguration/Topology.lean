@@ -8,7 +8,7 @@ module
 public import TauCeti.ModelTheory.RelationalConfiguration.Basic
 public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 public import TauCeti.Topology.Algebra.Group.Perm
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.Perm
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Perm
 import TauCeti.Dynamics.SymbolicDynamics.Basic
 
 /-!

@@ -8,12 +8,14 @@ module
 public import TauCeti.Analysis.Matrix.SymplecticGroup.Graph
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
-public import TauCeti.LinearAlgebra.TotallyReal.Lagrangian
+import TauCeti.LinearAlgebra.TotallyReal.Lagrangian
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.AlgebraicTopology.FundamentalGroupoid.Basic
 import Mathlib.Topology.Homotopy.Product
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import TauCeti.Basic.Real.Sign
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Conley–Zehnder index of a path of symplectic matrices

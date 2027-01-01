@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PeriodGroup
-public import TauCeti.RingTheory.NovikovSeries.Functoriality
+import TauCeti.RingTheory.NovikovSeries.Functoriality
 public import TauCeti.RingTheory.NovikovSeries.Grading
+public import TauCeti.RingTheory.NovikovSeries.Topology
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Comparing quantum and Floer coefficients

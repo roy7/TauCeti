@@ -10,8 +10,10 @@ public import Mathlib.Data.Nat.Fib.Basic
 public import Mathlib.NumberTheory.LucasLehmer
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 public import TauCeti.NumberTheory.LucasSequence.Basic
-public import TauCeti.RingTheory.Polynomial.Dickson
+import TauCeti.RingTheory.Polynomial.Dickson
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
+public import Mathlib.RingTheory.Polynomial.Dickson
+public import Mathlib.RingTheory.PowerSeries.Basic
 
 /-!
 # Polynomial evaluations, generating functions, and specializations of Lucas sequences

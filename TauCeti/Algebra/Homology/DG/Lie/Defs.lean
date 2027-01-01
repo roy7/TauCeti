@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.GradedFunLike
 public import Mathlib.Algebra.Lie.Basic
 public import Mathlib.Algebra.Ring.NegOnePow
-public import TauCeti.Algebra.CharP.Invertible
+import TauCeti.Algebra.CharP.Invertible
 public import TauCeti.Algebra.Module.GradedModule.Trivial
 import Mathlib.Tactic.Abel
 

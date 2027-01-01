@@ -5,11 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.Probability.Distributions.Gamma.Basic
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 import TauCeti.Probability.Distributions.Gamma.CharFun
 import Mathlib.MeasureTheory.Measure.LevyConvergence
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+public import Mathlib.Probability.Distributions.Gamma
 
 /-!
 # Weak continuity of gamma laws

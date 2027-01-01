@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.AdjointAction.RootExponential
-public import TauCeti.Algebra.Lie.AdjointAction.SymmetricInvariants
+import TauCeti.Algebra.Lie.AdjointAction.RootExponential
+import TauCeti.Algebra.Lie.AdjointAction.SymmetricInvariants
 public import TauCeti.Algebra.Lie.Killing.CartanRestriction
-public import TauCeti.Algebra.Lie.Sl2.Weyl.Automorphism
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
+import TauCeti.Algebra.Lie.Sl2.Weyl.Automorphism
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
 
 /-!
 # Chevalley's restriction theorem: injectivity and the coreflections

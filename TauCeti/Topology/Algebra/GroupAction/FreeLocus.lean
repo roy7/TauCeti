@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Baire.Lemmas
 public import Mathlib.Topology.Covering.Quotient
-public import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.GroupTheory.GroupAction.Hom
 
 /-!

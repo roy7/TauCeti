@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Hypergeometric.Specialization
-public import TauCeti.Examples.NumberTheory.Hypergeometric.CyclotomicData
+import TauCeti.NumberTheory.Hypergeometric.Specialization
+import TauCeti.Examples.NumberTheory.Hypergeometric.CyclotomicData
 import Mathlib.Tactic.NormNum.Prime
 
 /-!

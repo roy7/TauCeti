@@ -15,6 +15,7 @@ import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Analysis.Normed.Module.FilledHull
 import TauCeti.Analysis.Convex.Topology
 import TauCeti.LinearAlgebra.Complex.AffineIndependent
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Polygonal billiard tables

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Product
-public import TauCeti.RingTheory.NovikovSeries.Count
+import TauCeti.Geometry.Symplectic.Floer.Cap.Product
+import TauCeti.RingTheory.NovikovSeries.Count
+public import TauCeti.RingTheory.NovikovModule.Topology
+public import TauCeti.RingTheory.NovikovModule.Grading
+public import TauCeti.Geometry.Symplectic.Floer.CoefficientComparison
+public import TauCeti.RingTheory.NovikovSeries.Count.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Count matrices of the pair-of-pants product from rigid solutions

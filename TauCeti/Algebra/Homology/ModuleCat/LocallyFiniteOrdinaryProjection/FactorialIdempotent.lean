@@ -12,6 +12,8 @@ import TauCeti.Algebra.Homology.ModuleCat.FiniteHom
 import TauCeti.CategoryTheory.Linear.Endomorphism
 import TauCeti.RingTheory.AdicCompletion.Finite
 import TauCeti.RingTheory.Finiteness.Cardinality
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The degreewise ordinary projector as a factorial idempotent

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Quaternion.Subfield
+import TauCeti.Algebra.Quaternion.Subfield
 public import TauCeti.NumberTheory.Quaternion.Ramification.Basic
 
 /-!

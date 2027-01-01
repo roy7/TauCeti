@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GlobalMinimalModel
-public import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralReduction
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Valuation
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Additive
 import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Localization
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 
 /-!
 # Minimal equations under adic completion

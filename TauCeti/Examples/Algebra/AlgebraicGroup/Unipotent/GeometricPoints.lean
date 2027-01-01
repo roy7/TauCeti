@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.GeometricPoints
-public import TauCeti.Examples.Algebra.AlgebraicGroup.Unipotent.Comodule
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.GeometricPoints
+import TauCeti.Examples.Algebra.AlgebraicGroup.Unipotent.Comodule
 import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.CharP
+public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Scheme
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Comodule
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for unipotence by geometric points

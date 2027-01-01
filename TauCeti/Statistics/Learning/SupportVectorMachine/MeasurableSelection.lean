@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
-public import TauCeti.Statistics.Learning.SupportVectorMachine.HardMargin
+import TauCeti.Statistics.Learning.SupportVectorMachine.HardMargin
 
 -- Proof-only: continuity of the inner product along filters.
 import Mathlib.Analysis.InnerProductSpace.Continuous
+public import TauCeti.Analysis.InnerProductSpace.HardMargin
 
 /-!
 # Continuity and a measurable choice of hard-margin solutions

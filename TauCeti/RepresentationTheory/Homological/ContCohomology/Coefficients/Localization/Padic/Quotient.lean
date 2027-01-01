@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.ContinuousMapLattice
+import TauCeti.NumberTheory.Padics.ContinuousMapLattice
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coefficients.DirectedUnion
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Cohomology of the discrete quotient `W = V/T`

@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Artin.Basic
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Artin.Basic
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.GenusCharacter
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.GaloisGroup
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Ramification
+public import TauCeti.NumberTheory.NumberField.Ideal.ArtinMap
 
 /-!
 # Artin reciprocity for the imaginary quadratic genus field

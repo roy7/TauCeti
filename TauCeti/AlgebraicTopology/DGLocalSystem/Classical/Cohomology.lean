@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Module.Right.ZeroDifferential
+import TauCeti.Algebra.Homology.DG.Module.Right.ZeroDifferential
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The cohomology of a classical local system

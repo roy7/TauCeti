@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Logic.Relation
 public import TauCeti.Algebra.Polynomial.Indecomposable
+import TauCeti.Algebra.Polynomial.Degree.Comp
+import Mathlib.Algebra.Polynomial.Degree.Lemmas
 
 /-!
 # Ritt moves between decompositions of polynomials

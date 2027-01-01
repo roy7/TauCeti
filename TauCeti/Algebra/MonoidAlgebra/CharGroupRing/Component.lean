@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.CharGroupRing.Norm
+import TauCeti.Algebra.MonoidAlgebra.CharGroupRing.Norm
 public import TauCeti.Algebra.MonoidAlgebra.TwistedProj
-public import TauCeti.RepresentationTheory.GroupAlgebra.IdempotentEval
+import TauCeti.RepresentationTheory.GroupAlgebra.IdempotentEval
 public import TauCeti.RingTheory.Idempotents.Corner.Basic
+public import TauCeti.Algebra.MonoidAlgebra.CharGroupRing.Basic
+public import TauCeti.RepresentationTheory.GroupAlgebra.CharIdempotent
 
 /-!
 # Character components of group rings as character group rings

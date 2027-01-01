@@ -12,6 +12,8 @@ import TauCeti.AlgebraicGeometry.Limits.BaseChange
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Limit.Descent
 import TauCeti.AlgebraicGeometry.VectorBundle.Functoriality
 import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite locally free sheaves on a limit come from a finite stage

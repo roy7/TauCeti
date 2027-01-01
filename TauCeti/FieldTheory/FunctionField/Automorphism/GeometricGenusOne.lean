@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Automorphism.Elliptic
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Automorphism
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Orbit
+import TauCeti.FieldTheory.FunctionField.Automorphism.Elliptic
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Automorphism
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Orbit
 
 import Mathlib.Algebra.Algebra.Shrink
 import Mathlib.Algebra.Field.Shrink
@@ -18,6 +18,14 @@ import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
 import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
 import TauCeti.RingTheory.Algebraic.Cardinality
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Algebraic
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Automorphism groups when the geometric genus is one

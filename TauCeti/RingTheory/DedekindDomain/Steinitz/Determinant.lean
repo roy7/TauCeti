@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.Picard
-public import TauCeti.RingTheory.PicardGroup.ClassGroup
+import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.Picard
+import TauCeti.RingTheory.PicardGroup.ClassGroup
 import TauCeti.RingTheory.DedekindDomain.Steinitz.Basic
+public import TauCeti.RingTheory.DedekindDomain.Steinitz.Class
+public import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
 
 /-!
 # The Steinitz class is the determinant

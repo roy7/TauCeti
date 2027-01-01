@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.AmplitudeForm
-public import TauCeti.Analysis.PDE.Vortex.Decay
+import TauCeti.Analysis.PDE.Vortex.AmplitudeForm
+import TauCeti.Analysis.PDE.Vortex.Decay
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.Algebra.Order.BigOperators.GroupWithZero.Multiset
 import TauCeti.Algebra.Order.BigOperators.Ring.Multiset
 import TauCeti.Analysis.Complex.LogOneAddNormSq
 import TauCeti.Analysis.SpecialFunctions.Exp.Shift
+import TauCeti.Analysis.PDE.Vortex.ScalarEquation
+public import TauCeti.Analysis.PDE.Vortex.Deformation
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakMaximumPrinciple
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A lower bound for the modulus of a plane vortex in terms of its zeros

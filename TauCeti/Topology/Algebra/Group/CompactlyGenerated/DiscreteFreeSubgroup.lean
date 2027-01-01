@@ -10,6 +10,12 @@ public import TauCeti.Topology.Algebra.Group.CompactlyGenerated
 import TauCeti.GroupTheory.FiniteAbelian.TorsionFree
 import TauCeti.Topology.Algebra.Group.Monothetic
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import TauCeti.GroupTheory.QuotientGroup.Map
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Ring.Lemmas
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # A discrete free subgroup with compact quotient

@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Basic
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
 public import Mathlib.Analysis.Matrix.Normed
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 
 /-!
 # Normed real and complex Clifford algebras

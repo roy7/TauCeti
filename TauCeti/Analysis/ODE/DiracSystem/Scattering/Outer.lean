@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Plancherel.Basic
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Plancherel.Basic
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Outer.Normalized
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Logarithm
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The normalized outer function of finite-time Dirac scattering

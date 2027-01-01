@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.SampleSecondMoment
-public import TauCeti.Analysis.Matrix.SpectralMeasure.ExtremeEigenvalues
+import TauCeti.Analysis.Matrix.SpectralMeasure.ExtremeEigenvalues
 public import TauCeti.Probability.Distributions.MarchenkoPastur.Basic
-public import TauCeti.Probability.RandomMatrix.Wigner.SemicircleLaw
+import TauCeti.Probability.RandomMatrix.Wigner.SemicircleLaw
 import TauCeti.Analysis.Matrix.SampleCovariance.Eigenvalues
+public import TauCeti.Probability.RandomMatrix.Wigner.Basic
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Extreme eigenvalues beyond the edges of global laws

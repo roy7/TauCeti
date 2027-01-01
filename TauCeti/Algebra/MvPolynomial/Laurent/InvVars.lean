@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Laurent.FractionRing
+import TauCeti.Algebra.MvPolynomial.Laurent.FractionRing
+public import Mathlib.RingTheory.Localization.FractionRing
+public import Mathlib.Algebra.MvPolynomial.Eval
 
 /-!
 # Inverting the variables of a rational function

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Rademacher.Basic
-public import TauCeti.MeasureTheory.Function.L2Space
+import TauCeti.MeasureTheory.Function.L2Space
 public import TauCeti.Probability.Moments.CenteredFiniteVariance
 import Mathlib.Probability.Independence.Integration
 

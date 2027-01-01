@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.DenseSubsite.SheafEquiv
-public import TauCeti.CategoryTheory.Sites.Equivalence
+import TauCeti.CategoryTheory.Sites.Equivalence
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Restrict
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.SheafIso
 

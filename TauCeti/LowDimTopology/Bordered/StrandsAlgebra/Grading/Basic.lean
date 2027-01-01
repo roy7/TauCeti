@@ -12,13 +12,14 @@ public import Mathlib.GroupTheory.Subgroup.Center
 public import TauCeti.GroupTheory.GroupExtension.Of.FactorSet
 public import TauCeti.Algebra.GroupAction.Trivial
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.AddHorizontal
-public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Basic
+import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Basic
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Differential
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Horizontal
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Data.Int.MulPred
 import TauCeti.LinearAlgebra.Finsupp.Supported
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The grading of the strands algebra

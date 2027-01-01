@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.RealLine
 public import Mathlib.Algebra.MvPolynomial.Supported
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.PolynomialVector
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The real terms along a line on positive polynomial vectors

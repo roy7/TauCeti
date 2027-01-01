@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SIdeles
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.GaloisDescent
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Galois.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.GaloisDescent
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Galois.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
 
 /-!
 # The representation norm on the ideles

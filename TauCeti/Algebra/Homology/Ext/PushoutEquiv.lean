@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.Ext.EquivFor.Basic
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Kernels
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # `Ext`-equivalences from pushouts

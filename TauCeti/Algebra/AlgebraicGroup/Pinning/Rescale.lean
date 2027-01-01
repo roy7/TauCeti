@@ -7,6 +7,13 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Pinning.BaseChange
 import TauCeti.Algebra.Module.LinearMap.End
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Rescaling the root vectors of a pinning

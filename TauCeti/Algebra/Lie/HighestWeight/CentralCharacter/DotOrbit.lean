@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.HarishChandra
-public import TauCeti.Algebra.Lie.HighestWeight.Integrability
+import TauCeti.Algebra.Lie.HighestWeight.Integrability
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction
 -- `Invertible (2 : K)`, which the dot action asks of the coefficient field.
 public import Mathlib.Algebra.CharP.Invertible
@@ -16,6 +16,7 @@ import TauCeti.LinearAlgebra.RootSystem.SimpleReflections
 -- roots is zero; both are used only in the density step.
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
 import Mathlib.Algebra.Polynomial.Roots
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Central characters are constant on dot orbits

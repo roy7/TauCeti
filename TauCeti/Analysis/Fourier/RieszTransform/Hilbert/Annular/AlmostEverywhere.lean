@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Annular.Real
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Annular.Real
 public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import Mathlib.Analysis.SpecialFunctions.NonIntegrable
 import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
@@ -14,6 +14,10 @@ import TauCeti.Analysis.Fourier.Haar.Grid.LogarithmicAverage
 import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Annular.Geometric
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import TauCeti.Analysis.Fourier.Haar.Grid.Dilation
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Almost-everywhere Hilbert principal values on UMD spaces

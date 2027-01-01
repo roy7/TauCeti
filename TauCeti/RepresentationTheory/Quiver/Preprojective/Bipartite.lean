@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Quiver.AlternatingSign
+import TauCeti.Combinatorics.Quiver.AlternatingSign
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless
 
 /-!

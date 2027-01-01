@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.StandardTableau.Reading
-public import TauCeti.Combinatorics.Young.StandardTableau.Skew.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MultiplicativeBasis
+import TauCeti.Combinatorics.Young.StandardTableau.Reading
+import TauCeti.Combinatorics.Young.StandardTableau.Skew.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MultiplicativeBasis
 import TauCeti.Combinatorics.Enumerative.Partition.Dominance
 import TauCeti.Combinatorics.Enumerative.Partition.MergeCount
 import Mathlib.Data.Nat.Choose.Cast
 import TauCeti.Data.Finsupp.Antidiagonal
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.HallInner
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Monomial
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.JacobiTrudi
+public import TauCeti.Combinatorics.Young.StandardTableau.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The squarefree coefficients and the exponential specialization

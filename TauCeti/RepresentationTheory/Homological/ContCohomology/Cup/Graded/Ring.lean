@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.DirectSum.Ring
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Assoc
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Unit
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The graded cohomology ring of an associative unital coefficient pairing

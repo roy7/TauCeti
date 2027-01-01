@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.PowerSeries.Coefficient
+import TauCeti.Analysis.Complex.PowerSeries.Coefficient
 public import Mathlib.Analysis.Analytic.Basic
-public import TauCeti.Analysis.Complex.PowerSeries.Integration
+import TauCeti.Analysis.Complex.PowerSeries.Integration
+public import Mathlib.MeasureTheory.Integral.TorusIntegral
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Identifying multivariate Cauchy coefficients of native series

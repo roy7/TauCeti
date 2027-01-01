@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
-public import TauCeti.Analysis.SpecialFunctions.SU11.BoostMatrixElement.Hypergeometric
+import TauCeti.Analysis.SpecialFunctions.SU11.BoostMatrixElement.Hypergeometric
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.EulerIntegral.EulerTransformation
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 import TauCeti.Analysis.SpecialFunctions.OrdinaryHypergeometric
+public import TauCeti.Analysis.SpecialFunctions.SU11.BoostMatrixElement.Basic
+import TauCeti.RingTheory.Binomial
 
 /-!
 # Transposition and reflection of the degree for `𝔓^τ_{mn}(cosh t)`

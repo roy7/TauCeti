@@ -12,6 +12,7 @@ import TauCeti.RepresentationTheory.WeilDeligne.Geometric.Basic
 import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.MonodromyUnique
 import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Sl2Triple
 import TauCeti.RepresentationTheory.WeilDeligne.Special
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
 
 /-!
 # Essentially tempered Weil–Deligne parameters

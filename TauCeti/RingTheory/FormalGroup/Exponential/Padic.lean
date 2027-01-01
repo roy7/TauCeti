@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.Exponential.Norm
+import TauCeti.RingTheory.FormalGroup.Exponential.Norm
 public import Mathlib.Analysis.Normed.Module.Basic
 public import Mathlib.NumberTheory.Padics.PadicNumbers
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.NumberTheory.Padics.Factorial
 import Mathlib.Analysis.SpecificLimits.Basic
+public import TauCeti.RingTheory.FormalGroup.Logarithm.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Convergence of integral formal exponentials

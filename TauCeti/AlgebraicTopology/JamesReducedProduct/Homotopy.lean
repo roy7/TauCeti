@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Topology.Homotopy.Equiv
 public import TauCeti.AlgebraicTopology.JamesReducedProduct.Basic
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Homotopy
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Homotopy
 public import TauCeti.Topology.Homotopy.Homotopic.Rel
+import TauCeti.Topology.Convenient.CompactlyGenerated
 
 /-!
 # Pointed homotopies and the James reduced product

@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Contact.Sphere
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
 import TauCeti.Geometry.Symplectic.CompatibleMetric
 import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+public import TauCeti.Analysis.Normed.Group.BallSphere
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Reeb flow of the standard contact sphere is the Hopf flow

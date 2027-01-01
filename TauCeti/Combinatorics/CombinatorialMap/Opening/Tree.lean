@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.CombinatorialMap.LabelledTree
-public import TauCeti.Combinatorics.CombinatorialMap.Opening.Distance
+import TauCeti.Combinatorics.CombinatorialMap.Opening.Distance
 import TauCeti.Combinatorics.CombinatorialMap.Connectivity
+public import TauCeti.Combinatorics.CombinatorialMap.Opening.Invariants
+public import TauCeti.Combinatorics.CombinatorialMap.Distance
 
 /-!
 # The opening of a pointed planar quadrangulation is a tree

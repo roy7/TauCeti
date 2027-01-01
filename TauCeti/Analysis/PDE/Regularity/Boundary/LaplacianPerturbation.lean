@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
-public import TauCeti.Analysis.PDE.Regularity.Boundary.Meyers
-public import TauCeti.Analysis.Sobolev.D1p0.W1p
+import TauCeti.Analysis.PDE.Regularity.Boundary.Meyers
+import TauCeti.Analysis.Sobolev.D1p0.W1p
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 import Mathlib.Topology.MetricSpace.Contracting
 import TauCeti.Analysis.PDE.DirichletProblem
@@ -23,6 +23,8 @@ import TauCeti.Analysis.Sobolev.FiniteMeasure
 import TauCeti.MeasureTheory.Function.Lp.Integral.Functional
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Lp.Exponent
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Meyers' `W^{1,p}` theory on domains where the Laplacian is `W^{1,q}`-regular

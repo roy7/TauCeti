@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Endomorphism.Descent
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Subring
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Endomorphism.Descent
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Subring
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.ComplexMultiplication
 public import TauCeti.AlgebraicGeometry.EllipticCurve.CurveX3SubX
 public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
@@ -18,6 +18,11 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Differential
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Ordinary
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.PowTrace
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Supersingular
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Basic
+import Mathlib.RingTheory.PiTensorProduct
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Worked examples: Frobenius on `y² = x³ - x` over `𝔽₃` and `y² = x³ + x` over `𝔽₅`

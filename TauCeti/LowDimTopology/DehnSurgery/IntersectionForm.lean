@@ -8,8 +8,12 @@ module
 public import Mathlib.LinearAlgebra.ExteriorPower.Orientation
 public import TauCeti.AlgebraicTopology.Singular.Torus.TopExterior
 public import TauCeti.LowDimTopology.DehnSurgery.Distance
-public import TauCeti.LowDimTopology.DehnSurgery.Homology
+import TauCeti.LowDimTopology.DehnSurgery.Homology
 import TauCeti.LinearAlgebra.ExteriorPower.Orientation
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+import TauCeti.LinearAlgebra.Orientation.Basis
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The intersection form of a boundary torus

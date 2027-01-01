@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Sphere.Equator
-public import TauCeti.Topology.Dimension.SphereExtension
+import TauCeti.Topology.Dimension.SphereExtension
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 import TauCeti.Analysis.InnerProductSpace.Hemisphere
+public import TauCeti.Topology.ContinuousMap.StableValue
+public import TauCeti.Topology.Dimension.Covering
 
 /-!
 # Vaserstein's stable-value dimension

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
+import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
 import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.RepresentationTheory.Compact.Haar
+public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
+import Mathlib.MeasureTheory.Group.Integral
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.RepresentationTheory.Irreducible
 
 /-!
 # Reconstruction from a fixed matrix-coefficient vector

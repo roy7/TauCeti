@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.ClosedImmersion
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Injective
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Basic
-public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.FieldEndomorphism
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.ClosedImmersion
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Injective
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Basic
+import TauCeti.LinearAlgebra.Basis.DiagonalTorus.FieldEndomorphism
 import TauCeti.Algebra.Group.End
 import TauCeti.Algebra.Module.NatInt
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Borel
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Standard and based endomorphisms of a Chevalley datum

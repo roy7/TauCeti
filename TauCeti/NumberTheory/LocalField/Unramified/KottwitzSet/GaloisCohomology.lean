@@ -8,12 +8,13 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.HopfAlgebra
 public import TauCeti.NumberTheory.LocalField.Unramified.KottwitzSet
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.TwistedConjClasses
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.TwistedConjClasses
 
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.TwistedConj
 import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
 import TauCeti.NumberTheory.LocalField.Unramified.ZHat
 import TauCeti.RingTheory.Isocrystal.DecentBasis.LocalField
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Abelian
 
 /-!
 # Galois cohomology inside Kottwitz's set `B(G)`

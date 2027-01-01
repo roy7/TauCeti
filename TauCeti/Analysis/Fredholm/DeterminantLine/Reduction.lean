@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Endomorphism
-public import TauCeti.Analysis.Normed.Operator.Banach
+import TauCeti.Analysis.Fredholm.DeterminantLine.Endomorphism
+import TauCeti.Analysis.Normed.Operator.Banach
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.Analysis.Fredholm.ClosedRange
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
+public import TauCeti.LinearAlgebra.Determinant.Endomorphism
 
 /-!
 # Finite-dimensional reductions of Fredholm determinant lines

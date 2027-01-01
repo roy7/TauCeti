@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Dihedral
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Dihedral
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.Solver
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.CentralCharacterCount
 
 /-!
 # The rational Dixon computation for the dihedral group of order six

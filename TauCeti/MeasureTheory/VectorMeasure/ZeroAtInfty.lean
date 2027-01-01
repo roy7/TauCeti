@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.VectorMeasure.BoundedContinuousFunction
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+import TauCeti.MeasureTheory.VectorMeasure.BoundedContinuousFunction
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+public import Mathlib.MeasureTheory.VectorMeasure.Integral
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Scalar measures as functionals on functions vanishing at infinity

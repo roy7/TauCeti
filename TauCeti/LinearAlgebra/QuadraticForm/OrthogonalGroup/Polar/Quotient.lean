@@ -8,7 +8,7 @@ module
 public import TauCeti.LinearAlgebra.BilinearMap.QuotKer
 public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.Radical
-public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
+import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
 
 /-!
 # The action of the orthogonal group on the quotient by the polar kernel

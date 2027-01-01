@@ -7,7 +7,7 @@ module
 
 public import TauCeti.ModelTheory.Algebra.Group.TermWord
 public import TauCeti.GroupTheory.FreeGroup.EqIneqSystem.Basic
-public import TauCeti.ModelTheory.Complexity
+import TauCeti.ModelTheory.Complexity
 
 /-!
 # The formula of a finite system of equations and inequations

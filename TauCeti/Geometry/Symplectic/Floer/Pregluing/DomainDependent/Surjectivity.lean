@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.ThinNeck
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Surjectivity
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.ThinNeck
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Surjectivity
 import TauCeti.Analysis.SpecialFunctions.Exp.Shift
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Action
+public import TauCeti.Analysis.Sobolev.Cylinder.W1p
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cylinders with domain-dependent data converging to a broken configuration are glued solutions

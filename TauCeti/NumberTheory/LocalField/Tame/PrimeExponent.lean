@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Tame.KummerValuation
+import TauCeti.NumberTheory.LocalField.Tame.KummerValuation
 public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Extension
 import TauCeti.FieldTheory.GaloisCohomology.Kummer.Basic
+public import TauCeti.NumberTheory.LocalField.Tame.PadicCharacter
+import TauCeti.NumberTheory.LocalField.Tame.Quotient
 
 /-!
 # Inertia images of prime exponent

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Quaternion.Basic
+import TauCeti.GroupTheory.SpecificGroups.Quaternion.Basic
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Prime
+public import Mathlib.GroupTheory.SpecificGroups.Quaternion
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Dixon prime data for the quaternion group of order eight

@@ -9,6 +9,7 @@ public import TauCeti.Probability.MarkovChain.Filtered.Basic
 public import TauCeti.Probability.MarkovChain.Simulation
 import TauCeti.Probability.Independence.CondExp
 import TauCeti.Probability.Process.Filtration.Natural
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Chains driven by independent noise are Markov for the noise filtration

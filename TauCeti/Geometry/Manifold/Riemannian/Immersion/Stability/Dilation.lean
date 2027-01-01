@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.Ambient
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Conformal
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Conformal
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
 import TauCeti.Data.EReal.Operations
 import TauCeti.Geometry.Manifold.ContMDiffMap.Dilation
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Rescale
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.Euclidean
+import TauCeti.Geometry.Manifold.Riemannian.Conformal
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+public import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Dilation invariance of ambient stability in Euclidean space

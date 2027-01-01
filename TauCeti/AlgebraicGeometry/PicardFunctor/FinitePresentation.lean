@@ -14,6 +14,11 @@ import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.LocallyConstant
 import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Curve
 import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Sheaf
 import TauCeti.AlgebraicGeometry.Pullback.Over
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
+public import Mathlib.AlgebraicGeometry.Geometrically.Reduced
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Picard scheme is locally of finite presentation

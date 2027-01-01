@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.RationalFunctions
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.AlgebraicGeometry.Modules.RationalFunctions
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Principal
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Submodule
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Submodule
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Submodule
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Submodule
 
 /-!
 # The sheaf `𝒪_X(D)` of a Weil divisor

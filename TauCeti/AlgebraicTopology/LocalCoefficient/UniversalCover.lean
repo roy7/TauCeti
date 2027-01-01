@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Coordinates
+import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Coordinates
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
+import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Trivialization
+public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Exact
 
 /-!
 # Local systems are associated to their monodromy on the universal cover

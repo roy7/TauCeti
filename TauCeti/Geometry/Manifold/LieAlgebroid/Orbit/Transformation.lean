@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.LieAlgebroid.Orbit
 public import TauCeti.Geometry.Manifold.LieAlgebroid.Transformation
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.Geometry.Lie.Exponential.Generation
 import TauCeti.Geometry.Lie.FundamentalVectorField.Flow
 import TauCeti.Geometry.Lie.FundamentalVectorField.IntegralCurve

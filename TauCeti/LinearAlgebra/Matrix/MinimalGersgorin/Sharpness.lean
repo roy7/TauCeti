@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.MinimalGersgorin.Basic
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Nonnegative
 
 /-!
 # Sharpness of the minimal Geršgorin set

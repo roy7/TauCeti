@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Hermitian.Signature.Matrix
-public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Normalization
+import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Normalization
 import Mathlib.Topology.Subpath
 import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Homotopy
 import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 import TauCeti.LinearAlgebra.QuadraticForm.Radical
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.SymplecticGroup
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.Deriv.Add
+import Mathlib.Analysis.Calculus.Deriv.Mul
 
 /-!
 # The crossing form formula for the Conley–Zehnder index

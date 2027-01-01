@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Exponential.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
 import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 import TauCeti.MeasureTheory.Measure.Measurability
 import TauCeti.Probability.Distributions.Gamma.Basic
 import TauCeti.Probability.HasLaw
+public import Mathlib.Probability.Distributions.Exponential
+public import Mathlib.Probability.HasLaw
 
 /-!
 # The generalized Pareto distribution

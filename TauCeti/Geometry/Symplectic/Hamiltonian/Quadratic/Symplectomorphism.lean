@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Quadratic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Quadratic Hamiltonians under linear symplectomorphisms

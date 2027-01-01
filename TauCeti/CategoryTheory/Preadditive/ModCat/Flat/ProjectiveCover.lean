@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Projective.Cover
+import TauCeti.CategoryTheory.Abelian.Projective.Cover
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Pure
 
 import TauCeti.CategoryTheory.Preadditive.ModCat.Projective.Basic
+public import TauCeti.CategoryTheory.Projective.Cover
+public import TauCeti.Order.Superfluous
 
 /-!
 # Pure projective covers and projective covers of flat modules

@@ -8,9 +8,10 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Basic
 public import Mathlib.CategoryTheory.Monoidal.Closed.Basic
 public import TauCeti.Topology.Category.TopCat.MappingSpace
-public import TauCeti.Topology.Category.TopCat.Monoidal
-public import TauCeti.Topology.Convenient.Category
+import TauCeti.Topology.Category.TopCat.Monoidal
+import TauCeti.Topology.Convenient.Category
 public import TauCeti.Topology.Convenient.HomSpace
+public import Mathlib.Topology.Convenient.Category
 
 /-!
 # Cartesian closed structure on categories of generated spaces

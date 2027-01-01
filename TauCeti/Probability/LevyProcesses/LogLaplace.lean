@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.InfinitelyDivisible.LogLaplace.Basic
-public import TauCeti.Probability.LevyProcesses.Triplet
+import TauCeti.Probability.LevyProcesses.Triplet
+public import TauCeti.Probability.LevyProcesses.Basic
 
 /-!
 # The Laplace exponent of a Lévy process without negative jumps

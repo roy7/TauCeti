@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Distribution.Flat.Lipschitz.Pushforward
 import TauCeti.Topology.MetricSpace.Lipschitz.Basic
 import TauCeti.Topology.MetricSpace.Lipschitz.Compact
+import TauCeti.Analysis.Distribution.Support
 
 /-!
 # Localized mass bounds for Lipschitz pushforwards

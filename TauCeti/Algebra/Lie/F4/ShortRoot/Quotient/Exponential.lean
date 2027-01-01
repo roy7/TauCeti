@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Exponential
-public import TauCeti.Algebra.Lie.F4.ShortRoot.Quotient.Pinning.First
-public import TauCeti.Algebra.Lie.F4.ShortRoot.Quotient.Pinning.DividedSquare
+import TauCeti.Algebra.Lie.F4.ShortRoot.Quotient.Pinning.First
+import TauCeti.Algebra.Lie.F4.ShortRoot.Quotient.Pinning.DividedSquare
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Quotient.Pinning.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Integral root exponentials on the modular F₄ quotient

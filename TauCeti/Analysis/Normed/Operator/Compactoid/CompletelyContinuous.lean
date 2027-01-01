@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.Compactoid
-public import TauCeti.Analysis.Normed.Module.Bases.ModelSpace
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Compactoid
+import TauCeti.Analysis.Normed.Module.Bases.ModelSpace
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Compactoid
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Operators with compactoid image are completely continuous

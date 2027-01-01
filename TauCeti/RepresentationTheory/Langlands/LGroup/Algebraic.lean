@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Group.Matrix
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
-public import TauCeti.RepresentationTheory.Langlands.ArthurHom.Basic
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
+import TauCeti.RepresentationTheory.Langlands.ArthurHom.Basic
 public import TauCeti.RepresentationTheory.Langlands.LGroup.Semisimple
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Semisimple
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Topology
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Coroot
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.HomConjugation
+import TauCeti.Topology.Algebra.PointTopology.Group
 
 /-!
 # Algebraic homomorphisms from `SL₂` to the L-group

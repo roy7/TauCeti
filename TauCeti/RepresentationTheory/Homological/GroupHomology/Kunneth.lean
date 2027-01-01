@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorPower.Prod.Square
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.ExteriorSquare
+import TauCeti.LinearAlgebra.ExteriorPower.Prod.Square
+import TauCeti.RepresentationTheory.Homological.GroupHomology.ExteriorSquare
 import TauCeti.Algebra.Group.Equiv.TypeTags
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
+public import TauCeti.RepresentationTheory.Homological.GroupHomology.HomologicalCommutator
 
 /-!
 # The Schur multiplier of a product of commutative groups

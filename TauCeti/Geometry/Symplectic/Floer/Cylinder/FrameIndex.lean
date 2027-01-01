@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.FramedCap
+import TauCeti.Geometry.Symplectic.Floer.Cap.FramedCap
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Transport
 public import TauCeti.Geometry.Symplectic.Floer.Cylinder.Frame
 import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.Cylinder.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Grading
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The indices of the ends of a cylinder in a frame over it

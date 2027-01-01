@@ -10,6 +10,11 @@ public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Basic
 
 import Mathlib.Algebra.Polynomial.Eval.Irreducible
 import Mathlib.RingTheory.AdjoinRoot
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Evidence for quintic Galois-group certificates

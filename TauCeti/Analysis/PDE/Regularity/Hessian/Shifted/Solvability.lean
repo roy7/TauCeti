@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.ZeroOrderShift
+import TauCeti.Analysis.PDE.Regularity.Hessian.ZeroOrderShift
 import TauCeti.Analysis.Matrix.Contraction
 import TauCeti.Analysis.PDE.Ellipticity.AlmostEverywhere
 import TauCeti.Analysis.PDE.Regularity.Hessian.Resolvent
@@ -14,6 +14,10 @@ import TauCeti.Analysis.Sobolev.W1p.Density
 import TauCeti.Analysis.Sobolev.Wkp.Chain
 import TauCeti.Analysis.Sobolev.Wkp.FirstOrderZero
 import TauCeti.MeasureTheory.Measure.Restrict
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Solvability and regularity of Krylov's shifted whole-space equation in `W^{2,p}`

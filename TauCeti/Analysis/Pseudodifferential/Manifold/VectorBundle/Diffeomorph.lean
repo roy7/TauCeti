@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Basic
-public import TauCeti.Geometry.Diffeomorphism.PushforwardOperator
+import TauCeti.Geometry.Diffeomorphism.PushforwardOperator
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Semilinear
 import TauCeti.Analysis.Pseudodifferential.Manifold.Diffeomorph
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic

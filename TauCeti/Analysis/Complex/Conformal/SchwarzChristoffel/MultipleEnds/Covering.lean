@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.SphericalExtension
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Covering
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Covering
 import TauCeti.Topology.Homotopy.Covering
+import TauCeti.Analysis.Complex.UpperHalfPlane.Compactification
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Image
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Topology
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Schwarz--Christoffel coverings with several ends

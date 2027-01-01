@@ -17,6 +17,7 @@ import TauCeti.Analysis.Convex.MongeAmpere.Section
 import TauCeti.Analysis.Convex.MongeAmpere.StrictConvexity
 import TauCeti.Analysis.Convex.AffineNormalization
 import TauCeti.Analysis.Sobolev.WeakDeriv.Local
+import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 /-!
 # Interior `W^{2,1+ε}` regularity for the Monge–Ampère equation

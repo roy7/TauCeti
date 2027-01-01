@@ -7,7 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.RepresentationTheory.Irreducible
-public import TauCeti.RepresentationTheory.Continuous.Intertwining
+import TauCeti.RepresentationTheory.Continuous.Intertwining
+public import Mathlib.RepresentationTheory.Continuous.Basic
+public import Mathlib.Analysis.Normed.Field.Basic
 
 /-!
 # Schur's lemma for continuous intertwiners

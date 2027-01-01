@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Hermitian
-public import TauCeti.NumberTheory.NumberField.CMField.Basic
+import TauCeti.NumberTheory.NumberField.CMField.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Basic
 import TauCeti.Algebra.Star.SelfAdjoint
 import TauCeti.NumberTheory.NumberField.Global.Adeles.DyadicCount
+public import Mathlib.NumberTheory.NumberField.CMField
 
 /-!
 # Counting hermitian matrices in dyadic dilates of a compact set of adelic matrices

@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.WeilOperators
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction.Cocycle
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteRestriction
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.Analysis.HeisenbergModel.WeilOperators
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction.Cocycle
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteRestriction
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction.Haar
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FockUnitary
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FiniteCocycle
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVacuum.Haar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The adelic Weil representation

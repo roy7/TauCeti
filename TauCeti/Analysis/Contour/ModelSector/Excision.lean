@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Crossing.Decomposition
+import TauCeti.Analysis.Contour.Crossing.Decomposition
 public import TauCeti.Analysis.Contour.ModelSector.Closed
+public import TauCeti.Analysis.Contour.Crossing.Excision
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Excising the corner of a model sector

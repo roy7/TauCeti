@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.BigOperators.Ring.Finset
-public import TauCeti.Analysis.Matrix.DotProduct
-public import TauCeti.Analysis.Matrix.Resolvent.Basic
-public import TauCeti.LinearAlgebra.Matrix.SecularEquation
+import TauCeti.Algebra.Order.BigOperators.Ring.Finset
+import TauCeti.Analysis.Matrix.DotProduct
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import TauCeti.LinearAlgebra.Matrix.SecularEquation
 import TauCeti.Analysis.Matrix.EntrywiseOpNorm
 import TauCeti.Analysis.Matrix.Resolvent.Stability
 import TauCeti.Analysis.Matrix.Spectrum
 import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
+public import Mathlib.Analysis.Matrix.Spectrum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Outliers of rank-one perturbations of Hermitian matrices

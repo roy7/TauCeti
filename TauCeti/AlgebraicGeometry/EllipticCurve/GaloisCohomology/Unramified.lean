@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Selmer.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Inertia
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Inertia
 public import TauCeti.NumberTheory.LocalField.Unramified.Cohomology
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.LocalField
 import TauCeti.Data.Nat.Cast.IsUnit
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
+public import TauCeti.Algebra.CharP.LocalRing
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Unramified Kummer classes at integral elliptic models

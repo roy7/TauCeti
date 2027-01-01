@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Notation
-public import TauCeti.Analysis.ODE.LinearMultistep.AStability.Barrier
+import TauCeti.Analysis.ODE.LinearMultistep.AStability.Barrier
 public import TauCeti.Analysis.ODE.LinearMultistep.Adams
-public import TauCeti.Examples.Analysis.ODE.LinearMultistep.GStability
+import TauCeti.Examples.Analysis.ODE.LinearMultistep.GStability
 import Mathlib.Tactic.IntervalCases
+public import TauCeti.Analysis.ODE.LinearMultistep.AStability.Basic
 
 /-!
 # Checks for the second Dahlquist barrier

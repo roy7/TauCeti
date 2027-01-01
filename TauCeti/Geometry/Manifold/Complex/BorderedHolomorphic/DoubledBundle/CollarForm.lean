@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.DoubledBundle
-public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.CollarProjection
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Glue
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Pullback.Comparison
-public import TauCeti.Geometry.Manifold.VectorBundle.RestrictScalars
-public import TauCeti.Topology.VectorBundle.FiniteRank.Glue.Pullback
+import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.CollarProjection
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Glue
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Pullback.Comparison
+import TauCeti.Geometry.Manifold.VectorBundle.RestrictScalars
+import TauCeti.Topology.VectorBundle.FiniteRank.Glue.Pullback
+public import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # Every bundle pair has a smooth doubled bundle up to isomorphism

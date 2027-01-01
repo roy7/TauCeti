@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.PartitionEntropy.Conditional
+import TauCeti.InformationTheory.PartitionEntropy.Conditional
 public import Mathlib.Probability.Kernel.Composition.MeasureCompProd
+public import TauCeti.InformationTheory.PartitionEntropy
 
 /-!
 # Entropy after one kernel step

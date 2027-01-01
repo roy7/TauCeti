@@ -17,6 +17,7 @@ import TauCeti.Probability.MarkovChain.RatioLimit
 import TauCeti.Probability.Martingale.Difference.Batch
 import TauCeti.Probability.Martingale.Difference.Series
 import TauCeti.Probability.Process.BlockAverage.Measurable
+import TauCeti.Probability.Process.PathLaw.Filtration
 
 /-!
 # Batch means: a consistent estimator of the asymptotic variance

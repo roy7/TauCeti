@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Dynamics.Billiard.ConvexTable.ClosedCylinder
 public import TauCeti.Dynamics.TwistMap.TwistLift
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard map of a convex table is a twist map

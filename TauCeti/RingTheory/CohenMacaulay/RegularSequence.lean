@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.CohenMacaulay.Basic
-public import TauCeti.RingTheory.KrullDimension.Regular
+import TauCeti.RingTheory.KrullDimension.Regular
 public import Mathlib.Algebra.Module.Torsion.Free
 public import Mathlib.RingTheory.Localization.AtPrime.Basic
 import Mathlib.RingTheory.Flat.Localization

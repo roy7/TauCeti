@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.HardSphere.FreeFlow.Basic
-public import TauCeti.Dynamics.HardSphere.TwoBody.Displacement
+import TauCeti.Dynamics.HardSphere.TwoBody.Displacement
+public import TauCeti.Dynamics.HardSphere.TwoBody.Map
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Pair maps in the `N`-particle phase space

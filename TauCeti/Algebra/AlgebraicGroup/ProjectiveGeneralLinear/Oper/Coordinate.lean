@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Basic
 public import TauCeti.RingTheory.LaurentSeries.Substitution.Schwarzian
 import TauCeti.Algebra.Ring.Invertible
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Changes of coordinate for `PGL₂`-opers

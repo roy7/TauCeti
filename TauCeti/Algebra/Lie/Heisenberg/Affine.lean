@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Lie.Loop
 public import TauCeti.Algebra.Lie.Extension.Basic
 public import TauCeti.Algebra.Lie.InvariantForm.Basic
-public import TauCeti.Algebra.Lie.Loop.Cocycle
+import TauCeti.Algebra.Lie.Loop.Cocycle
 
 /-!
 # The Heisenberg Lie algebra of a symmetric bilinear space

@@ -15,6 +15,8 @@ import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.CM
 import TauCeti.NumberTheory.QuadraticForm.Global.ArchimedeanSymbol
 import TauCeti.NumberTheory.QuadraticForm.Global.IdeleCharacter
 import TauCeti.NumberTheory.QuadraticForm.Global.SignPrescription
+import TauCeti.RingTheory.IntegralClosure.Subfield
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 
 /-!
 # Self-adjoint finite ideles of a CM field

@@ -8,8 +8,10 @@ module
 public import Mathlib.Algebra.Category.Grp.Ulift
 public import TauCeti.Algebra.Category.Grp.FiniteAddCommGrp.Basic
 public import TauCeti.CategoryTheory.Exact.YonedaExt.TrivialIdeal
-public import TauCeti.CategoryTheory.Exact.Abelian
+import TauCeti.CategoryTheory.Exact.Abelian
 public import TauCeti.Data.ZMod.MulCastHom
+public import TauCeti.CategoryTheory.ObjectProperty.Extensions
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Yoneda self-extensions of finite cyclic groups

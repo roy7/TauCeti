@@ -9,7 +9,7 @@ public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 public import Mathlib.MeasureTheory.Constructions.UnitInterval
 public import Mathlib.Topology.UnitInterval
 public import TauCeti.Topology.ContinuousMap.Interpolate
-public import TauCeti.Topology.ContinuousMap.Minimizers
+import TauCeti.Topology.ContinuousMap.Minimizers
 import Mathlib.Topology.Algebra.Order.Floor
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 import Mathlib.Topology.Maps.Proper.Basic

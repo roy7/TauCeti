@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Cotangent
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Cotangent
+public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Map
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The cotangent relation of the covering `ℝ → ℝ / pℤ`

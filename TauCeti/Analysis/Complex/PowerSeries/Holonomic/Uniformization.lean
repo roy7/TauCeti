@@ -13,6 +13,7 @@ import TauCeti.Analysis.Analytic.Polynomial.Basic
 import TauCeti.Analysis.ODE.Complex.Continuation
 import TauCeti.FieldTheory.RatFunc.NumDenom
 import TauCeti.Topology.Algebra.Polynomial.Root.Isolated
+import TauCeti.Analysis.Complex.Conformal.GlobalBranch
 
 /-!
 # Uniformization of holonomic power series after clearing poles

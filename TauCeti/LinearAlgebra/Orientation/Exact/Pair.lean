@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Orientation.Exact.Basic
 import TauCeti.LinearAlgebra.Ray
+import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.LinearAlgebra.Prod
 
 /-!
 # Two short exact sequences meeting along a line

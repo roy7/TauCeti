@@ -7,12 +7,13 @@ module
 
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import Mathlib.RingTheory.PowerSeries.Basic
-public import TauCeti.RingTheory.Localization.Away.Quotient
+import TauCeti.RingTheory.Localization.Away.Quotient
 
 import Mathlib.Tactic.LinearCombination
 import TauCeti.RingTheory.Ideal.Span.Comap
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Dvd
+public import Mathlib.RingTheory.Localization.Away.Basic
 
 /-!
 # Quotients of power series rings under change of coefficients

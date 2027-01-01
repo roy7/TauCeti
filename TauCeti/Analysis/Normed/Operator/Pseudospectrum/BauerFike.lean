@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
-public import TauCeti.Analysis.Normed.Operator.BauerFike
+import TauCeti.Analysis.Normed.Operator.BauerFike
 public import TauCeti.Analysis.Normed.Operator.Pseudospectrum.Basic
 public import TauCeti.Analysis.Normed.Ring.StableSequence
-import TauCeti.Analysis.Matrix.EuclideanLin
+public import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Bauer–Fike inclusion for pseudospectra

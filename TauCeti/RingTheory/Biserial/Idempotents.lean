@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Biserial.Submodule
-public import TauCeti.RingTheory.Idempotents.Corner.Basic
+import TauCeti.RingTheory.Biserial.Submodule
+import TauCeti.RingTheory.Idempotents.Corner.Basic
 import TauCeti.RingTheory.Idempotents.Corner.Opposite
 import TauCeti.RingTheory.Idempotents.Semiperfect
 import TauCeti.RingTheory.Idempotents.Simple.Basic
+public import TauCeti.RingTheory.Biserial.Basic
+import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # Biseriality at a complete family of local idempotents

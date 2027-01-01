@@ -16,6 +16,7 @@ import TauCeti.NumberTheory.LSeries.Positivity
 import TauCeti.NumberTheory.LSeries.SumCoeff
 import TauCeti.NumberTheory.LSeries.Term
 import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
+import TauCeti.Analysis.Asymptotics.Sum.Norm
 
 /-!
 # Dirichlet series of modular forms

@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.Function.StronglyMeasurable.OperatorField
 import TauCeti.Probability.Martingale.Difference.Pairing
 import TauCeti.Probability.Martingale.Difference.Projection
 import TauCeti.Probability.Martingale.Difference.Series
+import Mathlib.Analysis.Normed.Module.HahnBanach
 
 /-!
 # Duality between martingale type and cotype

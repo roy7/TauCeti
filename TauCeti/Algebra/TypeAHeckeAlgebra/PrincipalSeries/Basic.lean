@@ -14,6 +14,10 @@ import TauCeti.Algebra.Algebra.Pi
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.BaseChange
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Block
 import TauCeti.LinearAlgebra.TensorProduct.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
+import TauCeti.Algebra.Algebra.Tower
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The principal series of the affine Hecke algebra of `GL_n`

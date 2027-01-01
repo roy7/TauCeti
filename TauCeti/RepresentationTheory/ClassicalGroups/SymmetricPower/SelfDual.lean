@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.TensorPower.Symmetric.SelfDual
 public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Basic
 public import TauCeti.RepresentationTheory.InvariantForm
 public import TauCeti.RepresentationTheory.Tensor.Pi.External
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Self-duality of the symmetric powers of the standard representation of `SL₂`

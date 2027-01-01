@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupAction.Primitive
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Held.Transversal
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Held.Transversal
 import all TauCeti.GroupTheory.SpecificGroups.Sporadic.Held.Transversal
 import TauCeti.GroupTheory.GroupAction.Primitive.Basic
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Held.Basic
 
 /-!
 # Primitivity of the permutation model of the Held group

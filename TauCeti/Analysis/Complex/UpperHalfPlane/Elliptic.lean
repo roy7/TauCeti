@@ -8,10 +8,14 @@ module
 public import TauCeti.Analysis.Complex.RootsOfUnity.Quotient
 public import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Stabilizer
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 public import TauCeti.Topology.MetricSpace.IsometricSMul
 public import TauCeti.Topology.MetricSpace.Orbit.StabilizerBall.Basic
-public import TauCeti.Topology.MetricSpace.ProperlyDiscontinuous
+import TauCeti.Topology.MetricSpace.ProperlyDiscontinuous
+import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
+import TauCeti.Topology.Homeomorph.Quotient
 
 /-!
 # The elliptic disc of a point of the upper half-plane

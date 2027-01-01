@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralObject.ConvergenceBounds
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Comparison
+import TauCeti.Algebra.Homology.SpectralObject.ConvergenceBounds
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Comparison
 public import TauCeti.Examples.Algebra.Homology.SpectralObject.Tower.NonExhaustive
 import Mathlib.Algebra.Homology.SingleHomology
+public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Naturality
 
 /-!
 # The comparison theorem needs a condition at the top

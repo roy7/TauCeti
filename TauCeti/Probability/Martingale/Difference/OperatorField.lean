@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Difference.OnCover
+import TauCeti.Probability.Martingale.Difference.OnCover
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.OperatorField
 import TauCeti.MeasureTheory.Function.LpSeminorm.OperatorField.Apply
+public import TauCeti.Probability.Martingale.Difference.Finite
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.OperatorField
 
 /-!
 # Predictable operator fields on finite martingale differences

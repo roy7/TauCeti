@@ -7,6 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Space
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.LowerBounds
+public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov
 
 /-!
 # Gromov–Prokhorov convergence from Gromov–Hausdorff–Prokhorov convergence

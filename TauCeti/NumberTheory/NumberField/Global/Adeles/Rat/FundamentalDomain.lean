@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Discrete
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Discrete
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Rat.Basic
 
 /-!

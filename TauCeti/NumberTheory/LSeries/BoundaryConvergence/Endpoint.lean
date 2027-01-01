@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LSeries.Basic
-public import TauCeti.NumberTheory.LSeries.Newman.Tauberian
+import TauCeti.NumberTheory.LSeries.Newman.Tauberian
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.NumberTheory.LSeries.Deriv
 import TauCeti.Analysis.Complex.ClosedHalfPlane
 import TauCeti.Analysis.LaplaceTransform.ExponentialStep
 import TauCeti.Analysis.SpecialFunctions.Log.NatCastAdd
 import TauCeti.NumberTheory.LSeries.BoundaryConvergence.LaplaceBridge
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Ordered boundary convergence of bounded Dirichlet series at `s = 1`

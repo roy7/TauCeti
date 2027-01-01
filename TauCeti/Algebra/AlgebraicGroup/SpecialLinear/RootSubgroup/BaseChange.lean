@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.RootSubgroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.CoordinateBaseChange
 
 /-!
 # Base change of special-linear root subgroups

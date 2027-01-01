@@ -6,16 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Genus
-public import TauCeti.AlgebraicGeometry.Cohomology.MayerVietoris
-public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
-public import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.Vanishing
-public import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Linear
+import TauCeti.AlgebraicGeometry.Cohomology.MayerVietoris
+import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.Vanishing
+import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Linear
 public import TauCeti.AlgebraicGeometry.Cohomology.Trivial
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Localization
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+import TauCeti.AlgebraicGeometry.Modules.Localization
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
-public import TauCeti.RingTheory.Adjoin.Inverse
+import TauCeti.RingTheory.Adjoin.Inverse
+import TauCeti.AlgebraicGeometry.Cohomology.Affine
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.RingTheory.Adjoin.Polynomial.Basic
 
 /-!
 # Cohomology of the projective line

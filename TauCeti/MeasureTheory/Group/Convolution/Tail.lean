@@ -6,8 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.MeasureTheory.Group.Convolution.Power
-public import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
-public import TauCeti.MeasureTheory.Measure.Interval
+import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+import TauCeti.MeasureTheory.Measure.Interval
 import TauCeti.MeasureTheory.Integral.Bind
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 

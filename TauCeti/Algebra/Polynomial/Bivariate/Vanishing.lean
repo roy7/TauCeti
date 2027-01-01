@@ -17,6 +17,7 @@ import TauCeti.Algebra.Polynomial.Taylor
 import TauCeti.RingTheory.Polynomial.IrreducibleBasis.Basic
 import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 import TauCeti.RingTheory.Polynomial.Resultant.Multiplicity
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Bivariate polynomial vanishing estimates

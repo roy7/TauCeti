@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Orientation
 public import TauCeti.FieldTheory.GaloisCohomology.Kummer.Basic
-public import TauCeti.RingTheory.RootsOfUnity.ZMod
+import TauCeti.RingTheory.RootsOfUnity.ZMod
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Inflation
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Inflation
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.RingTheory.RootsOfUnity.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The prescription property of the cyclotomic character

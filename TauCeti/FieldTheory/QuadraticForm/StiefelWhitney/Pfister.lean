@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Hasse
+import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Hasse
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Basic
+public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Class
 
 /-!
 # The Stiefel–Whitney classes of Pfister forms

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.ModuleSheaf.Basic
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.SmoothSheaf
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.SmoothSheaf
 public import TauCeti.CategoryTheory.Galois.ModuleSheaf.Equiv
+import Mathlib.FieldTheory.Galois.Profinite
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Étale sheaves of modules on a field as smooth Galois representations

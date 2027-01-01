@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Pi
 public import Mathlib.LinearAlgebra.Span.Basic
-import Mathlib.LinearAlgebra.StdBasis
+public import Mathlib.LinearAlgebra.StdBasis
 import TauCeti.LinearAlgebra.Pi.Map
 import TauCeti.LinearAlgebra.Span.Basic
 

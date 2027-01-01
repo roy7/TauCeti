@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.Oddity
-public import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.Unimodular
-public import TauCeti.NumberTheory.IntegralLattice.Genus
-public import TauCeti.NumberTheory.IntegralLattice.JordanSplitting
+import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.Unimodular
+import TauCeti.NumberTheory.IntegralLattice.Genus
+import TauCeti.NumberTheory.IntegralLattice.JordanSplitting
+public import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.JordanSplitting
 
 /-!
 # The dyadic oddity of an integral lattice

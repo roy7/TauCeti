@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Algebra.LinearRecurrence.NatShift
+import TauCeti.Algebra.LinearRecurrence.NatShift
 public import TauCeti.Analysis.ODE.LinearMultistep.Basic
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Analysis.Complex.Polynomial.Basic

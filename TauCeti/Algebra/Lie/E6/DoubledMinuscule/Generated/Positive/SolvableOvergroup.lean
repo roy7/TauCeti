@@ -5,15 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.Positive.BorelCandidate
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E6.MinusculeWeight.Positive
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.Positive.BorelCandidate
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E6.MinusculeWeight.Positive
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.Quotient
 import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
 import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
-import TauCeti.Algebra.Coalgebra.Comodule.Flag.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Flag.Basic
 import TauCeti.Algebra.Coalgebra.Subcomodule.Coordinate
 import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
+public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.Positive.Basic
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.StandardComodule
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Levi
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.LinearAlgebra.RootSystem.Positive
+public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
 
 /-!
 # Solvable overgroups of the positive doubled E₆ subgroup

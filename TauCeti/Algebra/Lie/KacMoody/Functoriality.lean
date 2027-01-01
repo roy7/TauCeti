@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.KacMoody.Basic
-public import TauCeti.Algebra.Lie.Hom
+import TauCeti.Algebra.Lie.Hom
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Iso
-public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Uniqueness
+import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Uniqueness
 
 /-!
 # Functoriality in the Cartan realization

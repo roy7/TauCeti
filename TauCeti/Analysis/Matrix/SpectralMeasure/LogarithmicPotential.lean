@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
-public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.InProbability
+import TauCeti.MeasureTheory.Measure.LogarithmicPotential.InProbability
 
 import TauCeti.Analysis.Matrix.SpectralMeasure.Continuous
+public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Logarithmic potentials of empirical eigenvalue measures

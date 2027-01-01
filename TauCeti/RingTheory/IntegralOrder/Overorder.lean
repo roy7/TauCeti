@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.IntegralOrder.Basic
 import TauCeti.Algebra.MonoidAlgebra.Trace
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
 
 /-!
 # One trace-dual lattice bounds every overorder

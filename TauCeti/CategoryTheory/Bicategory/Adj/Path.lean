@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.Adj.Strict
-public import TauCeti.CategoryTheory.Bicategory.Adj.Hom
-public import TauCeti.CategoryTheory.Bicategory.Adj.Mate
+import TauCeti.CategoryTheory.Bicategory.Adj.Hom
+import TauCeti.CategoryTheory.Bicategory.Adj.Mate
 public import TauCeti.CategoryTheory.Bicategory.Path.Eval
 import TauCeti.CategoryTheory.Bicategory.Path.Map
 import TauCeti.CategoryTheory.Bicategory.Path.Functor
 import Mathlib.CategoryTheory.Bicategory.Strict.Pseudofunctor
+import TauCeti.CategoryTheory.Bicategory.Adj.Basic
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Mate
 
 /-!
 # Evaluation of paths of specified adjunctions

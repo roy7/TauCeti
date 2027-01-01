@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.ImageComplex
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.PL
-public import TauCeti.Topology.PL.Simplicial
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.ImageComplex
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.PL
+import TauCeti.Topology.PL.Simplicial
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.PL.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LinearExtension.Basic
+import TauCeti.Topology.Homeomorph.SetCongr
+public import Mathlib.Analysis.LocallyConvex.WithSeminorms
 
 /-!
 # Realizations identified by linear embeddings with one image

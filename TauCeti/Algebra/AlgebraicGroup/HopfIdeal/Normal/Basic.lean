@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.TensorIdeal
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Map
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.TensorIdeal
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Map
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
 
 /-!
 # Normal Hopf ideals

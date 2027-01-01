@@ -9,10 +9,11 @@ public import Mathlib.LinearAlgebra.AffineSpace.AffineEquiv
 public import Mathlib.MeasureTheory.Group.Measure
 public import TauCeti.Probability.Moments.CenteredCovariance
 public import TauCeti.Probability.Moments.SecondOrder
-import TauCeti.Analysis.InnerProductSpace.Adjoint
+public import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.InnerProductSpace.Positive.Definite
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Isotropic position of a random vector

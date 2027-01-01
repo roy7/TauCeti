@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Flux.Basic
-public import TauCeti.Analysis.PDE.Vortex.Index
+import TauCeti.Analysis.PDE.Vortex.Flux.Basic
+import TauCeti.Analysis.PDE.Vortex.Index
 public import TauCeti.Analysis.PDE.Vortex.Moduli.Symmetry
 public import TauCeti.Analysis.PDE.Vortex.Moduli.Topology
-public import TauCeti.Topology.Sym.Basic
+import TauCeti.Topology.Sym.Basic
+public import TauCeti.Analysis.PDE.Vortex.Sobolev.Realization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Normalization checks for framed plane vortices

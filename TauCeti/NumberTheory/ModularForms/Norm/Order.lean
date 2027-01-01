@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.ModularForms.Order.OfVanishing
 import TauCeti.GroupTheory.DoubleCoset.Orbits
 import TauCeti.NumberTheory.ModularForms.Norm.Trace
 import TauCeti.NumberTheory.ModularForms.Order.Orbits
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Orders along the norm map

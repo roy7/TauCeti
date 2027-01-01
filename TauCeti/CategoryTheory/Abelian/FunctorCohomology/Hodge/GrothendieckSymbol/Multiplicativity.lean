@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.CrossProduct
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.GrothendieckSymbol.DegreeOne
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.GrothendieckSymbol.DegreeOne
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.RelativeProduct
 import TauCeti.Algebra.Homology.Ext.SignComm
 import TauCeti.Algebra.Ring.NegOnePow
@@ -15,6 +15,8 @@ import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.UniversalPoin
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.LinearAlgebra.ExteriorAlgebra.IotaMulti
 import TauCeti.LinearAlgebra.Matrix.Determinant.DotProductMinor
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.GrothendieckSymbol
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Multiplicativity of Grothendieck's symbol

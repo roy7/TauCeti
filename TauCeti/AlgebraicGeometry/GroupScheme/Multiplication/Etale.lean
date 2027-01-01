@@ -5,11 +5,14 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Multiplication.Unramified
-public import TauCeti.AlgebraicGeometry.Morphisms.Etale.FormallyEtale
+import TauCeti.AlgebraicGeometry.GroupScheme.Multiplication.Unramified
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.FormallyEtale
 import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth.Lift.Sheaf
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.CategoryTheory.Comma.Over
+public import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.CommGrp_
 
 /-!
 # Étale multiplication on smooth commutative group schemes

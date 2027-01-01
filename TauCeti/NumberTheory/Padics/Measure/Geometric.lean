@@ -11,8 +11,8 @@ public import TauCeti.NumberTheory.Padics.Polylogarithm.Modified
 public import TauCeti.NumberTheory.Padics.UnitLocus
 public import TauCeti.Topology.ContinuousMap.FiberIndicator
 import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Analysis.Normed.Algebra.Ultra
-import TauCeti.Analysis.Normed.Ring.Ultra
+public import Mathlib.Analysis.Normed.Algebra.Ultra
+public import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.Analysis.SpecificLimits.Normed
 import TauCeti.Data.ZMod.Count
 import TauCeti.Data.ZMod.FinEquiv
@@ -22,6 +22,13 @@ import TauCeti.NumberTheory.Padics.Measure.Translation
 import TauCeti.NumberTheory.Padics.PrimePowerDenominator
 import TauCeti.RingTheory.PowerSeries.Binomial.Basic
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
+import TauCeti.NumberTheory.Padics.Measure.Moments
+public import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # The geometric measure on `ℤ_p` of a point outside the residue disc of `1`

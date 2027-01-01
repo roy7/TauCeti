@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.AlgebraicCocycle.Basic
-public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Basic
 import TauCeti.GroupTheory.CrossedCocycle.NonabelianH1
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Classes of algebraic 1-cocycles

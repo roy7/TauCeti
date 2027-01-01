@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CWComplex.Abstract.OpenCell
-public import TauCeti.Topology.Compactness.Compact
+import TauCeti.Topology.CWComplex.Abstract.OpenCell
+import TauCeti.Topology.Compactness.Compact
+import TauCeti.Topology.CWComplex.Abstract.ClosedEmbedding
+public import Mathlib.Topology.CWComplex.Abstract.Basic
+import TauCeti.AlgebraicTopology.Disk
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
 
 /-!
 # Closure finiteness for categorical relative CW complexes

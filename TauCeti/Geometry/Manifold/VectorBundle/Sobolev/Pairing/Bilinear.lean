@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Integral
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Integral
 public import Mathlib.MeasureTheory.Function.Holder
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.PositiveDensity
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
+public import TauCeti.Geometry.Manifold.Measure.PositiveDensity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bilinear pairings of Sobolev sections

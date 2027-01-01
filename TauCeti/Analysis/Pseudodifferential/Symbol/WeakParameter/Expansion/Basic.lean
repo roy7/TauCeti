@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.NegativePower
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.NegativePower
+public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Balakrishnan
+public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Parametrix
 
 /-!
 # The resolvent parametrix of an expansion in the weakly parametric calculus

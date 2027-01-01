@@ -11,6 +11,42 @@ public import TauCeti.RingTheory.RegularLocalRing.RegularAlgebraMap.Basic
 import Mathlib.RingTheory.TensorProduct.Quotient
 import TauCeti.RingTheory.AdicCompletion.Quotient
 import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Basic
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.LocalRing.Basic
+import TauCeti.FieldTheory.PurelyInseparable.TensorProduct
+import TauCeti.RingTheory.AdicCompletion.Finite
+import TauCeti.RingTheory.AdicCompletion.Pi
+import TauCeti.RingTheory.Smooth.Regular
+import TauCeti.RingTheory.RegularLocalRing.Flat
+import TauCeti.RingTheory.KrullDimension.Fiber
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Flat
+import TauCeti.RingTheory.Ideal.Cotangent.BaseChange
+import TauCeti.RingTheory.RegularLocalRing.Descent
+import TauCeti.RingTheory.Flat.ProjectiveDimension
+import TauCeti.Algebra.Module.PseudoCoherent.TwoOutOfThree
+import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Basic
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
+import TauCeti.Algebra.Category.ModuleCat.Quotient
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.Kaehler.FormallyEtale
+import TauCeti.RingTheory.Kaehler.Polynomial
+import TauCeti.RingTheory.Jacobson.Semiprimary
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Square
+import TauCeti.RingTheory.LocalRing.Residue
+import TauCeti.RingTheory.Jacobson.MulOpposite
+import TauCeti.Algebra.Module.SpanRank
+import TauCeti.Algebra.Module.Projective.Schanuel
+import TauCeti.RingTheory.KrullDimension.Regular
+import TauCeti.LinearAlgebra.Span.Basic
+import TauCeti.Algebra.Ring.Units
+import TauCeti.Algebra.Module.Submodule.Map
 
 /-!
 # Base change and composition of regular ring maps

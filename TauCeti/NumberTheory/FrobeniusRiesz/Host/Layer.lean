@@ -5,11 +5,13 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Cyclotomic.CompatibleTower
-public import TauCeti.NumberTheory.FrobeniusRiesz.Host.Degree
+import TauCeti.NumberTheory.Cyclotomic.CompatibleTower
+import TauCeti.NumberTheory.FrobeniusRiesz.Host.Degree
 import TauCeti.Algebra.GroupWithZero.Divisibility
 import TauCeti.NumberTheory.NumberField.Cyclotomic.DyadicCompositum
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+public import TauCeti.NumberTheory.FrobeniusRiesz.Host.Basic
+public import TauCeti.RingTheory.Cyclotomic.ComplexField
 
 /-!
 # Choosing the dyadic layer of a cyclic host

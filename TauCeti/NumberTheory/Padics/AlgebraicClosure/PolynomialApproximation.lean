@@ -5,18 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Gauss.Valuation.RootCounting
+import TauCeti.RingTheory.Polynomial.Gauss.Valuation.RootCounting
 public import Mathlib.Data.NNRat.BigOperators
 public import Mathlib.Analysis.PSeries
-public import TauCeti.Data.Nat.Totient
+import TauCeti.Data.Nat.Totient
 public import Mathlib.Data.NNRat.Floor
-public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Valuation
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.Valuation
 import TauCeti.RingTheory.RootsOfUnity.ValuationAverage
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.RingTheory.Valuation.AddValuation
 import TauCeti.Algebra.Order.BigOperators.WithTop
 import TauCeti.Algebra.Order.WithTop.Nsmul
 import TauCeti.RingTheory.Valuation.ValuationSubring
+public import TauCeti.RingTheory.Polynomial.Gauss.Valuation.Additive
+public import TauCeti.RingTheory.Valuation.NormNormalization
+public import Mathlib.NumberTheory.Padics.Complex
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # Sparse root multiplicities at prime-power cyclotomic radii

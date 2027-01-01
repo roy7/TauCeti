@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Determinant.Endomorphism
-public import TauCeti.LinearAlgebra.End.Fitting.Basic
+import TauCeti.LinearAlgebra.End.Fitting.Basic
 public import TauCeti.LinearAlgebra.End.InvariantCompl
 public import TauCeti.LinearAlgebra.End.Stable
 import TauCeti.Data.Fin.Tuple.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
+public import Mathlib.RingTheory.FiniteLength
 
 /-!
 # The determinant line of an endomorphism on an invariant summand

@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Surjectivity
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Surjectivity
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Surjectivity
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Action
+public import TauCeti.Analysis.Sobolev.Cylinder.W1p
 
 /-!
 # Solutions converging to a broken configuration at the output end of the capped pair of pants

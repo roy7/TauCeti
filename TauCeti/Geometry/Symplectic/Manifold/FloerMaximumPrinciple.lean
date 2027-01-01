@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Line
-public import TauCeti.Geometry.Symplectic.Manifold.MaximumPrinciple
+import TauCeti.Geometry.Symplectic.Manifold.MaximumPrinciple
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
 import TauCeti.Analysis.Complex.IntegratedMaximumPrinciple
 import TauCeti.Analysis.Complex.ReProdIm
@@ -17,6 +17,14 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Periodic
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Basic
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The maximum principle for solutions of Floer equations

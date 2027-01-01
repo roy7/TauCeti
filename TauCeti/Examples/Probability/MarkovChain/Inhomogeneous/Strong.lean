@@ -11,6 +11,10 @@ public import TauCeti.Probability.MarkovChain.Inhomogeneous.Strong
 public import TauCeti.Probability.MarkovChain.Examples.TwoState
 import TauCeti.Examples.Probability.MarkovChain.EigenvalueComparison
 import TauCeti.MeasureTheory.Measure.TotalVariation.Limit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Strong ergodicity of chains on two states

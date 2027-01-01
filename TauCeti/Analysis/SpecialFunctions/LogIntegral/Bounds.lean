@@ -16,6 +16,8 @@ import TauCeti.Analysis.SpecialFunctions.Log.Bounds
 import TauCeti.Analysis.SpecialFunctions.Log.NegLogOneSub
 import TauCeti.NumberTheory.Harmonic.EulerMascheroni
 import TauCeti.NumberTheory.Harmonic.Remainder
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Explicit bounds and asymptotic expansion for the logarithmic integral

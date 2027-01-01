@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.Topology.VectorBundle.Constructions
 public import Mathlib.Topology.VectorBundle.Hom
-public import TauCeti.Topology.FiberBundle.Pullback.Atlas
+import TauCeti.Topology.FiberBundle.Pullback.Atlas
 public import TauCeti.Topology.FiberBundle.Pullback.Section
 import TauCeti.Topology.VectorBundle.Trivialization
 

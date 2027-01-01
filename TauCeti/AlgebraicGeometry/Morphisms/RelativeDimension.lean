@@ -12,8 +12,8 @@ public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import Mathlib.RingTheory.Valuation.ValuationRing
 public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
-public import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
-public import TauCeti.RingTheory.KrullDimension.Fiber
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import TauCeti.RingTheory.KrullDimension.Fiber
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.RingTheory.Valuation.LocalSubring
 import TauCeti.AlgebraicGeometry.Morphisms.Dominant
@@ -21,6 +21,7 @@ import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 import TauCeti.RingTheory.KrullDimension.ValuationRing
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Morphisms of relative dimension at most `d`

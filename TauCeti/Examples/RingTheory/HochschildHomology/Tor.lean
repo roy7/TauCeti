@@ -13,6 +13,37 @@ import Mathlib.Algebra.Category.Grp.AB
 import TauCeti.Algebra.Homology.BalancedTor.Colimits
 import TauCeti.RingTheory.Flat.Balanced.Closure
 import TauCeti.RingTheory.Flat.Balanced.Projective
+public import Mathlib.Algebra.Azumaya.Defs
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.ChangeBase
+import TauCeti.RingTheory.Flat.Balanced.SingleObj
+import TauCeti.CategoryTheory.Preadditive.ModCat.Noetherian
+import TauCeti.CategoryTheory.Preadditive.Mat.Karoubi
+import TauCeti.CategoryTheory.Preadditive.Projective.FiniteProducts
+import TauCeti.CategoryTheory.Linear.FunctorCategory
+import TauCeti.CategoryTheory.Limits.Shapes.Coend.EssentiallySmall
+import TauCeti.CategoryTheory.Retract.Basic
+import TauCeti.CategoryTheory.Linear.Biproduct
+import TauCeti.Algebra.Homology.HomotopyCategory.Linear
+import TauCeti.Algebra.Homology.HomotopyCategory.PreservesHomology
+import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.CategoryTheory.Functor.OfSequence
+import TauCeti.CategoryTheory.Abelian.Subobject.Modular
+import TauCeti.CategoryTheory.Abelian.ImageSubobject
+import TauCeti.CategoryTheory.Functor.LocallySmall
+import TauCeti.CategoryTheory.Preadditive.Mono
+import TauCeti.Algebra.Homology.Linear
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Unit
+import TauCeti.Algebra.Module.GradedModule.Quotient
+import TauCeti.Data.List.ProdOfFn
+import TauCeti.LinearAlgebra.TensorProduct.Decomposition
+import TauCeti.LinearAlgebra.Submodule.Independent
 
 /-!
 # Checks for Hochschild homology as `Tor` over the enveloping algebra

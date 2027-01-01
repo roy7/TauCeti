@@ -9,9 +9,11 @@ public import Mathlib.RingTheory.AdicCompletion.Topology
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 public import Mathlib.Topology.Algebra.Valued.ValuativeRel
-public import TauCeti.Topology.Algebra.ValuativeRel.Integer
+import TauCeti.Topology.Algebra.ValuativeRel.Integer
 import TauCeti.Topology.Algebra.IsUniformGroup.Subring
 import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Adic descriptions of the valuation topology

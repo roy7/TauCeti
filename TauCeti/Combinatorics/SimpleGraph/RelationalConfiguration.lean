@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.RelationalConfiguration.Basic
+import TauCeti.ModelTheory.RelationalConfiguration.Basic
 public import TauCeti.ModelTheory.RelationalConfiguration.Structure
-public import TauCeti.ModelTheory.RelationalConfiguration.ModelsOf
+import TauCeti.ModelTheory.RelationalConfiguration.ModelsOf
 public import TauCeti.ModelTheory.RelationalConfiguration.Topology
 public import Mathlib.ModelTheory.Graph
 public import Mathlib.MeasureTheory.Constructions.SimpleGraph
@@ -18,6 +18,10 @@ import Mathlib.Tactic.FinCases
 import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 import TauCeti.ModelTheory.BackAndForth.Graph
 import TauCeti.ModelTheory.Scott.Isomorphism
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Simple graphs as relational configurations

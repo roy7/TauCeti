@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.AffineSubgraph
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Affine.D
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Affine.E
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.AffineSubgraph
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Affine.D
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Affine.E
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Grading
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Basic
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Nonzero cyclic classes of non-Dynkin trees

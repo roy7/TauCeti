@@ -16,6 +16,7 @@ import TauCeti.Probability.BrownianMotion.Version
 import TauCeti.Probability.Distributions.Gaussian.MillsRatio
 import TauCeti.Probability.Independence.Basic
 import TauCeti.Probability.Independence.BorelCantelli
+import TauCeti.Probability.Distributions.Gaussian.Cdf
 
 /-!
 # The law of the iterated logarithm for Brownian motion

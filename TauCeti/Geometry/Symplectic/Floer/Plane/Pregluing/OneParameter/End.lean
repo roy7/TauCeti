@@ -9,7 +9,7 @@ public import TauCeti.Dynamics.Flow.Translation
 public import TauCeti.Geometry.Symplectic.Floer.Plane.ModuliSpace.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Basic
 import TauCeti.Analysis.Calculus.Deriv.LevelCrossing
 import TauCeti.Analysis.Normed.Operator.BallBound
@@ -18,6 +18,10 @@ import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.OneParameter.Surjectivi
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Regularity
 import TauCeti.Topology.Maps.IsOpenMap.Ray
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.OneParameter
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Constraint
+public import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The end of the moduli space of PSS planes at a broken plane

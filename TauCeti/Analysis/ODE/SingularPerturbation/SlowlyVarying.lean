@@ -11,6 +11,8 @@ public import Mathlib.Analysis.SpecialFunctions.Exp
 import TauCeti.Analysis.LaplaceTransform.GammaKernel
 import TauCeti.Analysis.ODE.VariationOfConstants
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Slowly varying fast systems

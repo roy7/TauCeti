@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Dimension
+import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Dimension
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Stabilizer.TwistedInertia
 import TauCeti.AlgebraicGeometry.Fibers.TotalDimension
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Over
+public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # The dimension of the twisted inertia of a group action

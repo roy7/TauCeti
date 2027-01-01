@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.NovikovModule.Grading
-public import TauCeti.RingTheory.NovikovModule.MapOfMatrix
-public import TauCeti.Algebra.Ring.NegOnePow
+import TauCeti.RingTheory.NovikovModule.MapOfMatrix
+import TauCeti.Algebra.Ring.NegOnePow
 
 /-!
 # The Leibniz rule for supported products

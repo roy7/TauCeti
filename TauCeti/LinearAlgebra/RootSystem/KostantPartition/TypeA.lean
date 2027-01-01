@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Basic
+import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Basic
 public import TauCeti.LinearAlgebra.RootSystem.KostantPartition.IntervalMatrix
-public import TauCeti.LinearAlgebra.RootSystem.KostantPartition.VectorPartition
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.A.Positive
+import TauCeti.LinearAlgebra.RootSystem.KostantPartition.VectorPartition
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.A.Positive
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+public import TauCeti.Combinatorics.VectorPartition.Basic
+public import TauCeti.LinearAlgebra.RootSystem.KostantPartition.Basic
+public import TauCeti.LinearAlgebra.RootSystem.CoefficientReflection
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.A.Basic
 
 /-!
 # The type-A Kostant partition function as an interval-matrix count

@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
 import TauCeti.Analysis.Distribution.TestFunction.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartLocalization
+import TauCeti.Analysis.Distribution.TestFunction.Schwartz
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of cut-off frame coefficients in a chart

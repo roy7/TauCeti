@@ -7,7 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.Core
 public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.ExteriorPower.LocallyConstantRank
+import TauCeti.AlgebraicGeometry.VectorBundle.ExteriorPower.LocallyConstantRank
+public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.LocallyConstant
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The determinant of a vector bundle of locally constant rank

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.DiscreteSeries.GL2
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Irreducibility of the discrete series of `GL₂(ℝ)`

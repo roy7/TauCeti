@@ -10,7 +10,7 @@ public import Mathlib.RingTheory.AdicCompletion.Noetherian
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import Mathlib.RingTheory.MvPowerSeries.Inverse
 public import TauCeti.RingTheory.Ideal.Order.Basic
-public import TauCeti.RingTheory.MvPowerSeries.Ideal.Basic
+import TauCeti.RingTheory.MvPowerSeries.Ideal.Basic
 
 import TauCeti.RingTheory.MvPowerSeries.Adic.Complete
 

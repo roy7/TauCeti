@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.CompactSupport.PathIntegral
-public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Kernel
-public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.OrderedFlow
+import TauCeti.Geometry.Manifold.DeRham.CompactSupport.PathIntegral
+import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Kernel
+import TauCeti.Geometry.Symplectic.Flux.CompactSupport.OrderedFlow
 
 import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.FiniteDimensional
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+import TauCeti.Geometry.Symplectic.Flux.OrderedFlow
+public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Hamiltonian
+import TauCeti.Geometry.Manifold.DifferentialForm.Flow.Eulerian
+import TauCeti.Topology.FilledHull
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!
 # The kernel of the compactly supported flux of a symplectic form

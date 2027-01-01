@@ -5,10 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.BaseChange
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
 import TauCeti.RingTheory.Flat.Descent
 import TauCeti.RingTheory.TensorProduct.Descent
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Descent of faithful flatness over coinvariants

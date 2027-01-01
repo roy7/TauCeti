@@ -17,6 +17,7 @@ import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Probability.Distributions.Gaussian.Moments
 import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
 import TauCeti.RingTheory.Polynomial.Hermite.GeneratingFunction
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Heat polynomials on the line

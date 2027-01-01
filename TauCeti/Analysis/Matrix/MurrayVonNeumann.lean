@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.MurrayVonNeumann
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Murray–von Neumann equivalence of matrix projections over `ℝ` and `ℂ`

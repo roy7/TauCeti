@@ -7,9 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Grading
 public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.AssociatedGraded
-public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Finite
+import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Finite
 public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Map
 import TauCeti.RingTheory.GradedAlgebra.Basic
+import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The degree filtration on cyclotomic quiver Hecke algebras

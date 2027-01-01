@@ -5,8 +5,12 @@ Authors: Jon Crall, GPT 5.6 High, OpenAI GPT-6
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.YuWangSamworth.Basic
+import TauCeti.Analysis.InnerProductSpace.YuWangSamworth.Basic
 public import TauCeti.Analysis.InnerProductSpace.Spectral.Eigenframe
+import TauCeti.Analysis.InnerProductSpace.HoffmanWielandt.Basic
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Population-gap residuals for arbitrary ordered eigenframes

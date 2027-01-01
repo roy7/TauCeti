@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.Frobenius
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Additive
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Additive
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.FactorThrough
 
 /-!

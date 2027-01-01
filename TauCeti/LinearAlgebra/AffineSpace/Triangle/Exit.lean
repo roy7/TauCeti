@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Interval.Set.UnorderedInterval
-public import TauCeti.LinearAlgebra.AffineSpace.Ordered
+import TauCeti.LinearAlgebra.AffineSpace.Ordered
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Push
 import Mathlib.Tactic.Ring
+import TauCeti.LinearAlgebra.AffineSpace.AffineMap
+public import Mathlib.LinearAlgebra.AffineSpace.AffineMap
 
 /-!
 # Leaving a triangle along a segment

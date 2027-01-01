@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.RelationalConfiguration.BackAndForth
-public import TauCeti.ModelTheory.RelationalConfiguration.Topology
+import TauCeti.ModelTheory.RelationalConfiguration.Topology
 public import TauCeti.SetTheory.Descriptive.WellFoundedTree
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The forced back-and-forth tree of two relational configurations

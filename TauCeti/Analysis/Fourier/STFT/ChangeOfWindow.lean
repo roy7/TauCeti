@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.STFT.Ambiguity
+import TauCeti.Analysis.Fourier.STFT.Ambiguity
 public import TauCeti.Analysis.Fourier.STFT.Feichtinger
 public import Mathlib.Analysis.Convolution
 import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
 import Mathlib.MeasureTheory.Group.Integral
+import TauCeti.Analysis.Fourier.STFT.Moyal
 
 /-!
 # Change of window for the short-time Fourier transform

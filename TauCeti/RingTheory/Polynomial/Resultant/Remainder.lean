@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
+import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
 import TauCeti.Algebra.Polynomial.BigOperators
 import TauCeti.LinearAlgebra.Determinant.Prod
+import TauCeti.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import TauCeti.RingTheory.Polynomial.DegreeLT
 
 /-!
 # The simultaneous remainder map and the resultant

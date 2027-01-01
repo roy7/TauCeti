@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.DoubleCoset.Fiber
+import TauCeti.GroupTheory.DoubleCoset.Fiber
 public import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.Arithmetic
 public import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.Quotient
 import TauCeti.Topology.Homeomorph.Quotient
+import TauCeti.Analysis.Complex.Fuchsian.Descent
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Holomorphic maps between the quotients `Γ_{g,U}\ℍ`

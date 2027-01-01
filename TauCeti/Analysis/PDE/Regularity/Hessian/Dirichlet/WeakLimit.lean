@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.LocallyConvex.WeakSpace
 public import TauCeti.Analysis.Sobolev.W1p.Zero
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
-public import TauCeti.Topology.Algebra.Module.Trace
+import TauCeti.Topology.Algebra.Module.Trace
 import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 import Mathlib.MeasureTheory.Function.Holder
 import TauCeti.Analysis.Normed.Module.Dual.Reflexive.WeakCompact
@@ -18,6 +18,7 @@ import TauCeti.MeasureTheory.Function.Lp.Dual
 import TauCeti.MeasureTheory.Function.Lp.WeakConvergence
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.BoundedLimit
 import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Weak limits of strong solutions of non-divergence-form equations

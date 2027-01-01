@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Arsinh
-public import TauCeti.Analysis.InnerProductSpace.Positive.Basic
+import TauCeti.Analysis.InnerProductSpace.Positive.Basic
 public import TauCeti.Analysis.InnerProductSpace.Projection.Gap.Basic
 import Mathlib.Tactic.Abel
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Angular operators and graph subspaces

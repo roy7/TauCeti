@@ -7,7 +7,8 @@ module
 
 public import TauCeti.GroupTheory.SemidirectProduct.Equivariant
 public import TauCeti.Topology.Algebra.Group.Semidirect.Product
-public import TauCeti.Topology.Algebra.GroupAction.TypeTags
+import TauCeti.Topology.Algebra.GroupAction.TypeTags
+public import Mathlib.Topology.Algebra.MulAction
 
 /-!
 # Continuity of the action on an equivariant semidirect product

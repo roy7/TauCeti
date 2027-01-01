@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Binomial
+import TauCeti.RingTheory.Binomial
 public import TauCeti.RingTheory.Nilpotent.Log
 import TauCeti.RingTheory.PowerSeries.Trunc
+import Mathlib.RingTheory.PowerSeries.Binomial
+public import Mathlib.RingTheory.Binomial
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Binomial powers of unipotent elements

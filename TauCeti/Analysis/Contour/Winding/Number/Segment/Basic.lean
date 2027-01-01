@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Winding.Number.Affine
+import TauCeti.Analysis.Contour.Winding.Number.Affine
 import Mathlib.Analysis.Calculus.Deriv.Linear
 import TauCeti.MeasureTheory.Integral.OddSymmetric
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
 
 /-!
 # The generalized winding number of a straight segment through the point

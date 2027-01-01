@@ -11,9 +11,9 @@ public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
-public import TauCeti.Algebra.Coalgebra.Convolution
-public import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
-public import TauCeti.RingTheory.Flat.Projective
+import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import TauCeti.RingTheory.Flat.Projective
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import TauCeti.CategoryTheory.Monoidal.Grp.Basic
 

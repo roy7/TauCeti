@@ -16,6 +16,9 @@ import TauCeti.Algebra.Homology.ModuleCat.FiberVanishing
 import TauCeti.Algebra.Homology.ModuleCat.KFlat.BaseChange
 import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
 import TauCeti.GroupTheory.Index.Exact
+import TauCeti.Algebra.Homology.Monoidal.KFlat.HomologicalFunctor
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Tor amplitude of complexes of modules

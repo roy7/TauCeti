@@ -11,13 +11,14 @@ public import Mathlib.CategoryTheory.Pi.Basic
 public import Mathlib.Topology.Instances.Rat
 public import TauCeti.CategoryTheory.Groupoid.Mass.Basic
 public import TauCeti.Data.Finset.Finsupp
-public import TauCeti.RingTheory.PowerSeries.Expand
+import TauCeti.RingTheory.PowerSeries.Expand
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.CategoryTheory.Aut.Basic
 import TauCeti.CategoryTheory.Limits.Shapes.ZeroObjects
 import TauCeti.CategoryTheory.Pi.Basic
 import TauCeti.Data.Finite.Pi
 import TauCeti.SetTheory.Cardinal.Finite
+public import Mathlib.RingTheory.PowerSeries.Expand
 
 /-!
 # Masses of families of objects with finitely many nonzero components

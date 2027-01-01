@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Rank.OrbitClosure
+import TauCeti.LinearAlgebra.Matrix.Rank.OrbitClosure
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugation
+public import TauCeti.LinearAlgebra.End.JordanChain.Partition
+public import Mathlib.RingTheory.Nullstellensatz
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Regular and subregular nilpotent orbit closures in type A

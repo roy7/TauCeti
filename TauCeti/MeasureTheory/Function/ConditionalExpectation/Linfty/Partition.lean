@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Linfty.Basic
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Partition
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.Partition
 public import TauCeti.MeasureTheory.MeasurableSpace.Discrete
 import TauCeti.MeasureTheory.Function.Lp.Basic
+public import TauCeti.Algebra.BigOperators.Finset.Fiber.Average
 
 /-!
 # The conditional expectation on `L∞` for a finite partition

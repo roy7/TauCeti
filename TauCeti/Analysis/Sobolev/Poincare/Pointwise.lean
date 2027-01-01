@@ -11,6 +11,7 @@ import Mathlib.MeasureTheory.Covering.DensityTheorem
 import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.W1p
 import TauCeti.MeasureTheory.Integral.Average
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The pointwise Poincaré inequality

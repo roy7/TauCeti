@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Nash.Graph
-public import TauCeti.Analysis.Analytic.Complexification.Basic
+import TauCeti.Geometry.RealAlgebraic.Nash.Graph
+import TauCeti.Analysis.Analytic.Complexification.Basic
 public import TauCeti.Analysis.Complex.Euclidean.Space
 import TauCeti.Analysis.Analytic.Polynomial.Basic
 import TauCeti.Order.Filter.Germ.Complex
+public import TauCeti.Geometry.RealAlgebraic.Nash.Basic
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Topology
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Function
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Realification of holomorphic algebraic germs

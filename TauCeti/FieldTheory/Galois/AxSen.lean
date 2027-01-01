@@ -30,6 +30,8 @@ import TauCeti.FieldTheory.Galois.IsometricAction
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.MetricSpace.Ultra.Completion
 import TauCeti.Topology.MetricSpace.Ultra.Isometry
+import Mathlib.Topology.Algebra.Nonarchimedean.Completion
+public import TauCeti.Topology.Algebra.UniformRing
 
 /-!
 # The Ax–Sen lemma and the Ax–Sen–Tate theorem

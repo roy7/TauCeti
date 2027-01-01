@@ -14,6 +14,7 @@ public import Mathlib.Topology.UrysohnsLemma
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Basic
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.Topology.UrysohnsLemma
+import TauCeti.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-!
 # Integrable functions vanishing against continuous functions

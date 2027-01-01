@@ -11,6 +11,7 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.Lp
 import TauCeti.Analysis.Fourier.Decay
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Basic
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Peetre
+import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 
 /-!
 # Oscillatory integrals with the phase `-⟪y, ξ⟫`

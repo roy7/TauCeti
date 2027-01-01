@@ -11,6 +11,7 @@ import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 import Mathlib.Analysis.Calculus.TangentCone.Deriv
 import TauCeti.Analysis.Optimization.NonlinearProgramming.LinearizedCone
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Examples of tangent and linearized cones

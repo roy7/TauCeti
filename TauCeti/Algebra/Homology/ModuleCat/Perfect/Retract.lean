@@ -10,6 +10,7 @@ import TauCeti.Algebra.Homology.DerivedCategory.KProjective.Bounds
 import TauCeti.Algebra.Homology.DerivedCategory.TStructure
 import TauCeti.CategoryTheory.Retract.Basic
 import TauCeti.CategoryTheory.Triangulated.FullSubcategory
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 
 /-!
 # Retracts of perfect complexes of modules are perfect

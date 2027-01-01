@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.FpqcSheaf
+import TauCeti.AlgebraicGeometry.Sites.Etale.FpqcSheaf
 public import TauCeti.AlgebraicGeometry.Sites.Fppf.GeometricPoint
 
 /-!

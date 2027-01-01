@@ -9,7 +9,7 @@ public import Mathlib.FieldTheory.Galois.Basic
 public import Mathlib.FieldTheory.Galois.IsGaloisGroup
 public import Mathlib.FieldTheory.KrullTopology
 public import Mathlib.FieldTheory.PurelyInseparable.PerfectClosure
-public import TauCeti.Algebra.Group.Subgroup.ZPowers
+import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.FieldTheory.Normal.Embeddings
 import Mathlib.FieldTheory.Galois.Infinite
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient

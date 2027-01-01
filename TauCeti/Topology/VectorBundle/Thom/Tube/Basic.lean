@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Excision
+import TauCeti.AlgebraicTopology.Cohomology.Excision
 public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
 public import TauCeti.Topology.VectorBundle.Thom.Homology
-public import TauCeti.Topology.VectorBundle.Thom.Isomorphism
+import TauCeti.Topology.VectorBundle.Thom.Isomorphism
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
 
 /-!
 # The Gysin map of a tube, the self-intersection formula and the cap formula

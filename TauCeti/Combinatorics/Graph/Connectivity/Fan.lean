@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.VertexConnectivity
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Fan
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Fan
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Fans in vertex-connected multigraphs

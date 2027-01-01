@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.PDCode.Kauffman
-public import TauCeti.GroupTheory.Perm.SumCongr
+import TauCeti.GroupTheory.Perm.SumCongr
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Disjoint unions of PD-codes

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Induction.Inertia
-public import TauCeti.RepresentationTheory.FDRep.Scalar
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Twist
+import TauCeti.RepresentationTheory.FDRep.Scalar
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.Twist
 import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
+public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Projective extension to the inertia group

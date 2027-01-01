@@ -8,11 +8,14 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.ExactOrder.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Hom.Kernel
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.SubgroupQuotient.EllipticCurve
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Torsion
-public import TauCeti.AlgebraicGeometry.GroupScheme.Isogeny.FactorisationDual
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Torsion
+import TauCeti.AlgebraicGeometry.GroupScheme.Isogeny.FactorisationDual
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Hom.Pointed
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.SubgroupQuotient.OfIsogeny
 import TauCeti.AlgebraicGeometry.IdealSheaf.FaithfullyFlat
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # The complementary isogeny of a quotient and its kernel

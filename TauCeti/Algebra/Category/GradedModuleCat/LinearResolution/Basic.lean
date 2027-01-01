@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Resolution
-public import TauCeti.Algebra.Homology.Ext.Projective.Resolution
+import TauCeti.Algebra.Homology.Ext.Projective.Resolution
 import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
+public import Mathlib.CategoryTheory.Abelian.Projective.Ext
 
 /-!
 # Diagonal Ext from linear graded resolutions

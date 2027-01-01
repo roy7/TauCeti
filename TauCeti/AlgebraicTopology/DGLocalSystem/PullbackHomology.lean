@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Intertwining
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
+import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Homology
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The homology of the pullback of a DG local system along a based map

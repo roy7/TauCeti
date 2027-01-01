@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.Coding.Krawtchouk.Basic
-public import TauCeti.InformationTheory.Coding.MacWilliams.Basic
+import TauCeti.InformationTheory.Coding.MacWilliams.Basic
+public import TauCeti.InformationTheory.Coding.Weight.Enumerator
+public import TauCeti.InformationTheory.Coding.EuclideanDual
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Krawtchouk form of the MacWilliams identity

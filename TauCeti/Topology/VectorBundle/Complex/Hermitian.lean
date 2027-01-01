@@ -8,7 +8,9 @@ module
 public import TauCeti.Topology.VectorBundle.Complex.Structure
 public import Mathlib.Topology.VectorBundle.Riemannian
 import TauCeti.Analysis.Calculus.Bilinear
-import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+public import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+public import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Hermitian fibre metric of the complex bundle of a complex structure

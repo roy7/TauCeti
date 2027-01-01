@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Frobenius
-public import TauCeti.Analysis.Matrix.HoffmanWielandt
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.HoffmanWielandt
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+public import Mathlib.Analysis.Matrix.Spectrum
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Backward stability of sequences of unitary similarity transformations

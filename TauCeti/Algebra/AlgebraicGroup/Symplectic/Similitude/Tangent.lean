@@ -11,6 +11,8 @@ public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.Root.Subgroup
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.RootLine
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Differential
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Lie algebra of `GSp₂ₘ`

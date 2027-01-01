@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.LocalEulerFactor.Basic
 public import TauCeti.NumberTheory.NumberField.PrimeIdeal
-public import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
+import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
 import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 
 /-!

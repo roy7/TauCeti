@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Complex.Herglotz.Basic
 public import TauCeti.Analysis.Complex.Pick.Schur
 public import TauCeti.Analysis.PositiveDefinite.CircleMoment
 import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Schur function of a measure on the unit circle

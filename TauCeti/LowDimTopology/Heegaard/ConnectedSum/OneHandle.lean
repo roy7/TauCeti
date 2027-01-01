@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.CobordismDegree
-public import TauCeti.LowDimTopology.Heegaard.ConnectedSum.Flavor
+import TauCeti.LowDimTopology.Heegaard.ConnectedSum.Flavor
 public import TauCeti.LowDimTopology.Heegaard.ConnectedSum.Homology
+public import TauCeti.LowDimTopology.Heegaard.AddBasepoint.Grading
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The one-handle map and the absolute grading of connected sums with `S¹ × S²`

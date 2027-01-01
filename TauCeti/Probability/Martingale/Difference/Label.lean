@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Lp.lpSpace
 public import TauCeti.Probability.Process.Filtration.Interleave
-public import TauCeti.Probability.Process.Filtration.Comap
+import TauCeti.Probability.Process.Filtration.Comap
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Analysis.Normed.Lp.UnitVector
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.MeasurePreserving

@@ -11,6 +11,9 @@ public import Mathlib.Analysis.Normed.MulAction
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 
 import Mathlib.Algebra.Ring.Action.End
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The trace homotopy of a finite group with a trace-one weight

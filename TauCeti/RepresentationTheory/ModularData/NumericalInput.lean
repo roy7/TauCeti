@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.LinearAlgebra.Matrix.Permutation
 public import Mathlib.LinearAlgebra.Matrix.Symmetric
-public import TauCeti.RepresentationTheory.ModularData.Verlinde
+import TauCeti.RepresentationTheory.ModularData.Verlinde
 
 /-!
 # Raw numerical modular data

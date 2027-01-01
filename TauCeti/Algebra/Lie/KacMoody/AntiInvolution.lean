@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.KacMoody.Triangular
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Antipode
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
+import TauCeti.Algebra.Lie.UniversalEnveloping.Antipode
+import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
 
 /-!
 # The Chevalley anti-involution

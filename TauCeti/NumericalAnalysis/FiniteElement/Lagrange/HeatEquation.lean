@@ -6,9 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
-public import TauCeti.NumericalAnalysis.Parabolic.CrankNicolson.HeatEquation
-public import TauCeti.NumericalAnalysis.Parabolic.HeatEquation
+import TauCeti.NumericalAnalysis.Parabolic.CrankNicolson.HeatEquation
+import TauCeti.NumericalAnalysis.Parabolic.HeatEquation
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Order
+public import TauCeti.NumericalAnalysis.Parabolic.ThetaScheme
+public import TauCeti.NumericalAnalysis.Galerkin.DirichletProblem
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import TauCeti.Analysis.PDE.Parabolic.Galerkin.Semidiscrete
+public import TauCeti.Analysis.PDE.DirichletProblem.LaplacianForm
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lagrange finite elements for the heat equation

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.Prod
-public import TauCeti.AlgebraicGeometry.Grassmannian.RankLocus
+import TauCeti.AlgebraicGeometry.Grassmannian.Prod
+import TauCeti.AlgebraicGeometry.Grassmannian.RankLocus
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 import TauCeti.LinearAlgebra.TensorProduct.Prod
+public import TauCeti.RingTheory.Grassmannian.Prod
+public import TauCeti.RingTheory.Grassmannian.RankLocus
+public import TauCeti.AlgebraicGeometry.Grassmannian.Points
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 
 /-!
 # Intersection of two varying subspaces

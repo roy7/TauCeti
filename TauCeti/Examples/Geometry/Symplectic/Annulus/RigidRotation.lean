@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Annulus.PoincareBirkhoffLift
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Examples: rigid rotations of the annulus and the boundary twist

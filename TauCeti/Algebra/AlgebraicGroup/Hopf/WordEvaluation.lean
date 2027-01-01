@@ -7,9 +7,9 @@ module
 
 public import Mathlib.GroupTheory.FreeGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
-public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
+import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 public import TauCeti.RingTheory.PiTensorProduct.Equiv
-public import TauCeti.RingTheory.PiTensorProduct.Map
+import TauCeti.RingTheory.PiTensorProduct.Map
 
 /-!
 # Evaluation of words on powers of an affine group

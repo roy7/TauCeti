@@ -11,6 +11,7 @@ import TauCeti.Analysis.Sobolev.Trace.Kernel
 import TauCeti.Analysis.Sobolev.W1p.CompactSupport
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.Topology.Sets.Opens
+import TauCeti.Analysis.Sobolev.Local.Wkp
 
 /-!
 # Zero real-axis trace of odd Sobolev functions

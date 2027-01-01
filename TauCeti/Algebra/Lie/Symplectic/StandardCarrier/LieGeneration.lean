@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Lie
 import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.AllGenerators
+import TauCeti.Algebra.Lie.Symplectic.Basic
 
 /-!
 # Lie generation by the standard symplectic simple roots

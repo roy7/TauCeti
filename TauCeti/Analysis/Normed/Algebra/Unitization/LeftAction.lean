@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Algebra.Unitization
 public import Mathlib.Analysis.Normed.Operator.Banach
 public import Mathlib.Analysis.SpecificLimits.Normed
-public import TauCeti.Algebra.Star.Basic
+import TauCeti.Algebra.Star.Basic
 public import TauCeti.Analysis.Normed.Operator.Mul
 import TauCeti.Algebra.Group.Action.Faithful
 

@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.HasLaw
-public import TauCeti.Probability.Distributions.Beta.Basic
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+import TauCeti.Probability.Distributions.Beta.Basic
+import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
 import TauCeti.Analysis.Calculus.RealCharts
 import TauCeti.Analysis.SpecialFunctions.Beta.Basic
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.Probability.Distributions.Beta.Reflection
+public import Mathlib.Probability.Distributions.Beta
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Fisher's F distribution

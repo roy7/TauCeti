@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.Determinant
-public import TauCeti.Analysis.Normed.Operator.FiniteDimensional
-public import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import TauCeti.Analysis.Normed.Operator.FiniteDimensional
+import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Analysis.Normed.Module.FiniteDimension
+public import Mathlib.MeasureTheory.Group.Measure
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Inscribed ellipsoids of maximal volume

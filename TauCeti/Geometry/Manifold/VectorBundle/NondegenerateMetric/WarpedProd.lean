@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Musical
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Signature
+public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.WarpedBilinear
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Warped and orthogonal products of nondegenerate metrics

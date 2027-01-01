@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Basic
 public import TauCeti.RepresentationTheory.KLR.AffineDot
 import Mathlib.RingTheory.Coprime.Lemmas
 import TauCeti.Algebra.Polynomial.AlgebraMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The cyclotomic polynomial in affine dot coordinates

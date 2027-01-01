@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Rigid.OfClosed
-public import TauCeti.CategoryTheory.Monoidal.Closed.Preadditive
-public import TauCeti.CategoryTheory.Monoidal.Closed.Unit
+import TauCeti.CategoryTheory.Monoidal.Closed.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Closed.Unit
 public import TauCeti.CategoryTheory.Monoidal.InvertibleObject
 import Mathlib.Tactic.CategoryTheory.Monoidal.Basic
 import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.TensorStrength
 import TauCeti.CategoryTheory.Monoidal.Opposite.Rigid
 import TauCeti.CategoryTheory.Monoidal.Rigid.Closed
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Tensoring an internal hom in closed monoidal categories

@@ -8,6 +8,19 @@ module
 import TauCeti.Algebra.Group.Conj.OuterExponent
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
 import Mathlib.GroupTheory.SpecificGroups.Quaternion
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import TauCeti.Algebra.Group.Conj.CoprimePow
+import TauCeti.Algebra.Group.Exponent
+import TauCeti.GroupTheory.Subgroup.Centralizer
+import TauCeti.Data.ZMod.Units
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
+import TauCeti.Algebra.Group.Coprime
 
 /-!
 # Outer exponents of small groups

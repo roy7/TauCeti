@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.Ring.Units
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 public import TauCeti.RingTheory.Extension.SquareZero.Units
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Thickening.Basic
+import Mathlib.Algebra.Category.Grp.Abelian
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The units sequence of the thickening on `p`-adic tests

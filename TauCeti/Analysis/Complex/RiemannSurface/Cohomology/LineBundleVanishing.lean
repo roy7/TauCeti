@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.PointTwist
+import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.PointTwist
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.RiemannRoch
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
 import TauCeti.Analysis.Complex.RiemannSurface.Divisor.LineBundle.Zeros
 import TauCeti.Topology.Sheaves.GlobalSections
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.FiniteDimensional
+public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Iterate
+import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.FiniteDimensional
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Cech
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Vanishing of first cohomology for high point twists of a line bundle

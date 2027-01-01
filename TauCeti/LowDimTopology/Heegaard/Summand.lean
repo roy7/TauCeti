@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.DirectSum.Module
 public import TauCeti.LowDimTopology.Heegaard.CurveHomology
 public import TauCeti.LowDimTopology.Heegaard.MinusDifferential
+import TauCeti.LinearAlgebra.Finsupp.Supported
 
 /-!
 # The summands of the Heegaard Floer complexes indexed by `ε`-classes

@@ -7,10 +7,10 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic
 public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
-public import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Projection
-public import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital
-public import TauCeti.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.InnerProductSpace.Projection.Gap.Basic
+import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Projection
+import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unital
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.InnerProductSpace.Projection.Gap.Basic
 import Mathlib.Analysis.InnerProductSpace.Positive
 import Mathlib.Topology.LocallyConstant.Basic
 import Mathlib.Analysis.CStarAlgebra.Spectrum

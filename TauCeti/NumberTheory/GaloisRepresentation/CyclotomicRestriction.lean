@@ -10,6 +10,7 @@ public import Mathlib.FieldTheory.Galois.Basic
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.NumberTheory.Cyclotomic.FixingSubgroup
+import TauCeti.NumberTheory.Cyclotomic.Adjoin
 
 /-!
 # The image after cyclotomic restriction

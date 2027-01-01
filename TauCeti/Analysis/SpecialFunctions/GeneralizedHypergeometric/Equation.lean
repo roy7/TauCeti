@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Derivative
+import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Derivative
 import TauCeti.Analysis.Analytic.OfScalars
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Derivative
+import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.EulerIntegral
+public import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Basic
+public import TauCeti.Analysis.Calculus.EulerDeriv.ThetaShift.Basic
 
 /-!
 # The generalized hypergeometric differential equation

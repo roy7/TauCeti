@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Schauder
+import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Schauder
 import TauCeti.Topology.MetricSpace.Holder
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import Mathlib.Analysis.Normed.Operator.Bilinear
+import TauCeti.Analysis.Complex.Pompeiu.Newtonian
+import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.MetricSpace.Holder
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Uniform smooth-data Hölder gain for the actual Cauchy transform

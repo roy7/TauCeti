@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Basic
-public import TauCeti.LinearAlgebra.JordanChevalley.Commuting
+import TauCeti.LinearAlgebra.JordanChevalley.Commuting
 import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Basic
 import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.PointFaithful
+import TauCeti.LinearAlgebra.GeneralLinearGroup.Intertwining
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Jordan decomposition of commuting algebraic-group points

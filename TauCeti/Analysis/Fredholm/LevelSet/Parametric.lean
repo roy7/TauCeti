@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.LevelSet.Smooth
-public import TauCeti.Analysis.Fredholm.LevelSet.Tangent
+import TauCeti.Analysis.Fredholm.LevelSet.Smooth
+import TauCeti.Analysis.Fredholm.LevelSet.Tangent
 public import TauCeti.Analysis.Fredholm.UniversalLevelSet
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 import TauCeti.Analysis.Calculus.FDeriv.ParametricSum
 import TauCeti.Analysis.Fredholm.SardSmale
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Coprod
+public import TauCeti.Analysis.Normed.Operator.Splitting.Basic
+public import TauCeti.Analysis.Fredholm.LevelSet.Basic
+public import TauCeti.Analysis.Fredholm.Parametric
 
 /-!
 # Parameter maps on universal Fredholm level sets

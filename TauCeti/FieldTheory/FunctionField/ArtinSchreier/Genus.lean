@@ -8,7 +8,7 @@ module
 public import TauCeti.FieldTheory.FunctionField.Different.Divisor
 public import TauCeti.FieldTheory.FunctionField.Divisor.Conorm
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
-public import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
+import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
 -- Supplies splitting-field and Galois instances in the public theorem statements.
 public import TauCeti.FieldTheory.ArtinSchreier.Basic
 
@@ -17,6 +17,17 @@ import TauCeti.FieldTheory.FunctionField.Different.ArtinSchreier.Basic
 import TauCeti.FieldTheory.FunctionField.Place.ConstantField
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Unramified
+import TauCeti.FieldTheory.FunctionField.Place.ArtinSchreier
+import TauCeti.FieldTheory.FunctionField.Place.Extension.ArtinSchreier.Basic
+import TauCeti.RingTheory.Valuation.Discrete.PowerSubSelf
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.RatFunc
+import TauCeti.FieldTheory.FunctionField.Place.Zeros
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import TauCeti.FieldTheory.FunctionField.ConstantField
+import TauCeti.FieldTheory.RatFunc.Transcendental
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The genus formula for Artin--Schreier extensions

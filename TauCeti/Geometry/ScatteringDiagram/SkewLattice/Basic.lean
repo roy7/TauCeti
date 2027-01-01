@@ -9,8 +9,8 @@ public import Mathlib.LinearAlgebra.FreeModule.PID
 public import TauCeti.GroupTheory.Index.Basic
 public import TauCeti.Algebra.Module.Submodule.Saturation
 public import TauCeti.LinearAlgebra.Dual.FiniteIndex
-public import TauCeti.LinearAlgebra.Submodule.Primitive
-public import TauCeti.LinearAlgebra.Quotient.Basic
+import TauCeti.LinearAlgebra.Submodule.Primitive
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.LinearAlgebra.BilinearMap.IntLinear

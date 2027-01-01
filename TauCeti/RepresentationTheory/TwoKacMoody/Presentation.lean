@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Bicategory.Computad.AdjoinInverses
 public import TauCeti.RepresentationTheory.TwoKacMoody.Family
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Rouquier's Kac–Moody 2-category

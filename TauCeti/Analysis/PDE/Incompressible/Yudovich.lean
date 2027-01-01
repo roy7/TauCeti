@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.PDE.Incompressible.BiotSavart.Basic
 public import TauCeti.Dynamics.Flow.Interval
 import TauCeti.Analysis.PDE.Incompressible.BiotSavart.Flow
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Yudovich solutions of the two-dimensional Euler equations

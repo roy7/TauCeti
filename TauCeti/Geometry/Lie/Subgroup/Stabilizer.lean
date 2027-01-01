@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Topology.Algebra.ProperAction.Basic
 public import TauCeti.Geometry.Lie.FundamentalVectorField
-public import TauCeti.Geometry.Lie.Subgroup.Embedded
+import TauCeti.Geometry.Lie.Subgroup.Embedded
 public import TauCeti.Geometry.Lie.Subgroup.OneParameter
-public import TauCeti.Geometry.Lie.Tangent.LieEquiv
+import TauCeti.Geometry.Lie.Tangent.LieEquiv
 
 import TauCeti.Algebra.GroupAction.TypeTags
 import TauCeti.Geometry.Lie.FundamentalVectorField.OrbitMap
@@ -20,6 +20,8 @@ import TauCeti.Geometry.Manifold.MFDeriv.LocalInjectivity
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Algebra.GroupAction.Effective
 import TauCeti.Topology.Algebra.ProperAction.Orbit
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Stabilizers of smooth actions and their Lie algebras

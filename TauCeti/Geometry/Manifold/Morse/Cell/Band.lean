@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.DirectedUnion
-public import TauCeti.AlgebraicTopology.Singular.Empty
-public import TauCeti.AlgebraicTopology.Singular.Sublevel
-public import TauCeti.AlgebraicTopology.Singular.Triple
-public import TauCeti.Geometry.Manifold.Morse.Cell.Homology
-public import TauCeti.Geometry.Manifold.Morse.Deformation.Homology
-public import TauCeti.Geometry.Manifold.Morse.Exhaustion
+import TauCeti.AlgebraicTopology.Singular.DirectedUnion
+import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.AlgebraicTopology.Singular.Sublevel
+import TauCeti.AlgebraicTopology.Singular.Triple
+import TauCeti.Geometry.Manifold.Morse.Cell.Homology
+import TauCeti.Geometry.Manifold.Morse.Deformation.Homology
+import TauCeti.Geometry.Manifold.Morse.Exhaustion
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import TauCeti.AlgebraicTopology.Singular.Relative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Homology of a Morse function with bounded indices

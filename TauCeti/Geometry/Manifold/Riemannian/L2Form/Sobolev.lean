@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Regularity
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BesselPotential
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BesselPotential
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
 
 import TauCeti.Analysis.Sobolev.BesselPotential.Duality
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2.SmoothSection
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Density
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 
 /-!
 # `L²` forms in the Sobolev spaces of a square chart partition

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Ring.Basic
-public import TauCeti.Combinatorics.NoncrossingPartition.Mobius
+import TauCeti.Combinatorics.NoncrossingPartition.Mobius
+import TauCeti.Combinatorics.Enumerative.Catalan.Basic
+public import Mathlib.Combinatorics.Enumerative.IncidenceAlgebra
+public import TauCeti.Combinatorics.NoncrossingPartition.Basic
 
 /-!
 # Exponential bounds on noncrossing Möbius coefficients

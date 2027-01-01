@@ -7,12 +7,16 @@ module
 
 public import TauCeti.Algebra.Category.FGModuleCat.Quotient
 public import TauCeti.Algebra.Category.FGModuleCat.Tilting.Basic
-public import TauCeti.Algebra.Module.Trace.Generation
+import TauCeti.Algebra.Module.Trace.Generation
 import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
 import TauCeti.Algebra.Homology.Ext.Efface
 import TauCeti.Algebra.Module.Submodule.Finite
 import TauCeti.CategoryTheory.Exact.ExtOrthogonal.AdditiveClosure
 import TauCeti.CategoryTheory.Preadditive.Projectivization.Basic
+import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.ExtOrthogonal
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Generation by a tilting module

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Valuation.Integral.Basic
-public import TauCeti.RingTheory.Huber.LocalizationTopology.Plus
-public import TauCeti.RingTheory.Valuation.LtAddSubgroup
+import TauCeti.RingTheory.Valuation.Integral.Basic
+import TauCeti.RingTheory.Huber.LocalizationTopology.Plus
+import TauCeti.RingTheory.Valuation.LtAddSubgroup
 public import TauCeti.RingTheory.Valuation.Continuous.Basic
 public import TauCeti.RingTheory.Valuation.ExtendToLocalization
+public import TauCeti.RingTheory.Huber.LocalizationTopology.Basic
 
 /-!
 # Extending a valuation to Wedhorn's topological localisation

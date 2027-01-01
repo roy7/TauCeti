@@ -6,10 +6,16 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Hilbert.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.IncidenceLocus
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
-public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Map
+import TauCeti.AlgebraicGeometry.IdealSheaf.IncidenceLocus
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Map
 public import Mathlib.CategoryTheory.RepresentedBy
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
+import TauCeti.CategoryTheory.Comma.Over
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hilbert functors of closed subschemes

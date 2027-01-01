@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.Seed.Exchange
+import TauCeti.Algebra.Cluster.Seed.Exchange
 
 import Mathlib.Tactic.NoncommRing
 import TauCeti.Algebra.Cluster.OneExchange.Independence
 import TauCeti.Algebra.Cluster.Replacement
 import TauCeti.Algebra.Cluster.Seed.ChartAlgebra
+public import TauCeti.Algebra.Cluster.Seed.Mutation
 
 /-!
 # Replacement in interacting polynomial seed exchanges

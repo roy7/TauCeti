@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.Normed
-public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.PrescribedSlices
+import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.PrescribedSlices
 public import TauCeti.Topology.Algebra.Matrix.Curry
 import TauCeti.Analysis.Matrix.ContDiff
 import TauCeti.Topology.Algebra.Support
+public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.PlaceProduct
+public import TauCeti.Analysis.HeisenbergModel.Fock.MixedModel
 
 /-!
 # Fock vectors with the values of the exchange section

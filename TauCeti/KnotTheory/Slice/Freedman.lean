@@ -7,6 +7,7 @@ module
 
 public import TauCeti.KnotTheory.KnotGroup
 public import TauCeti.KnotTheory.Slice.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Freedman's theorem: Alexander polynomial one knots are topologically slice

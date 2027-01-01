@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polyhedron.MinkowskiWeyl
+import TauCeti.Analysis.Convex.Polyhedron.MinkowskiWeyl
 public import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
+public import TauCeti.Analysis.Convex.Polyhedron.Basic
+import Mathlib.Algebra.Order.BigOperators.Expect
+public import Mathlib.Analysis.Convex.Hull
 
 /-!
 # Simplices are convex polyhedra

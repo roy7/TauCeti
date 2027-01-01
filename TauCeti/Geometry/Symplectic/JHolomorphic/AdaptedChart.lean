@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Banach
-public import TauCeti.Analysis.Calculus.AdaptedChart
+import TauCeti.Analysis.Calculus.AdaptedChart
 public import TauCeti.Analysis.Calculus.FDeriv.PullbackEnd
 public import TauCeti.Analysis.Calculus.NormalExtension.Basic
 public import TauCeti.LinearAlgebra.Complex.LinearPart
-public import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.Analysis.Calculus.NormalExtension.Chart
+import Mathlib.Analysis.Calculus.ContDiff.RCLike
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Coordinates adapted to a pseudoholomorphic disc

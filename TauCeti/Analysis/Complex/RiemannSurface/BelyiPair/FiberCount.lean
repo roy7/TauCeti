@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Complex.RiemannSurface.BelyiPair.Basic
 
 import TauCeti.Analysis.Complex.RiemannSurface.Branch.FiberCount
 import TauCeti.Data.Set.Card
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Marked-fibre counting for analytic Belyi pairs

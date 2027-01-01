@@ -5,7 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveAction.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveAction.Naturality
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveAction.Translation
+public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # Base-valued points in universal projective translation

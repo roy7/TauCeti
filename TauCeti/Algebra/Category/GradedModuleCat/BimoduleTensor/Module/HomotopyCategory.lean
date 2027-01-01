@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Module.Ass
 public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Module.Coproducts
 public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Module.Unit
 public import TauCeti.Algebra.Homology.HomotopyCategory.Bifunctor
+public import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
 
 /-!
 # The graded bimodule action on homotopy categories

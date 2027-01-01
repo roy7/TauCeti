@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Irreducible
-public import TauCeti.RepresentationTheory.Smooth.Averaging
+import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Irreducible
+import TauCeti.RepresentationTheory.Smooth.Averaging
 public import TauCeti.Topology.Algebra.Group.CharacterAnnihilator
 public import TauCeti.Topology.Algebra.GroupExtension.FactorSet
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Induced
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Basic
+public import TauCeti.RepresentationTheory.Smooth.Basic
 
 /-!
 # Uniqueness of the smooth Schrödinger model

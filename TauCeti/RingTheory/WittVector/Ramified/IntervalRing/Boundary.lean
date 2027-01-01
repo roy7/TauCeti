@@ -12,6 +12,7 @@ import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Glue
 import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Injective
 import TauCeti.Topology.MetricSpace.Ultra.Completion
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The boundary of the fundamental annulus

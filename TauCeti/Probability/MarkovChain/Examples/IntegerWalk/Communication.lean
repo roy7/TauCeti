@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Basic
 public import TauCeti.Probability.MarkovChain.Period
-public import TauCeti.Probability.Kernel.Reachability
+import TauCeti.Probability.Kernel.Reachability
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Communication and period of integer walks

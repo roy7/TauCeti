@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.LinearTangent.Basic
+import TauCeti.Geometry.Lie.Subgroup.LinearTangent.Basic
 public import Mathlib.Order.Minimal
 import TauCeti.Topology.Connected.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Maximal connected unipotent subgroups

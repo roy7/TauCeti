@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Frobenius.OfCoordinates
+import TauCeti.Combinatorics.Young.Frobenius.OfCoordinates
 public import TauCeti.Combinatorics.Young.PlanePartition.Basic
 public import TauCeti.Combinatorics.Young.ReverseTableau
 import TauCeti.Combinatorics.Young.OfRowLens
 import TauCeti.Data.Nat.Count
+public import TauCeti.Combinatorics.Young.Frobenius.Coordinates
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Plane partitions as pairs of reverse semistandard tableaux

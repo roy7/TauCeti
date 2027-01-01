@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.MonoidAlgebra.Conjugation
-public import TauCeti.RepresentationTheory.Induction.Clifford.Orbit.Basic
-public import TauCeti.RingTheory.Semisimple.Multiplicity
+import TauCeti.RepresentationTheory.Induction.Clifford.Orbit.Basic
+import TauCeti.RingTheory.Semisimple.Multiplicity
+public import TauCeti.RepresentationTheory.Induction.Clifford.Basic
+import TauCeti.RepresentationTheory.Induction.Conjugate
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The constituents of a restriction to a normal subgroup share one hom-space dimension

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Topology.Grassmannian.Graph
 public import TauCeti.Topology.Grassmannian.Realification.Basic
-public import TauCeti.Topology.Grassmannian.Map
+import TauCeti.Topology.Grassmannian.Map
 import TauCeti.LinearAlgebra.LinearMap.RestrictScalars
 import TauCeti.LinearAlgebra.Prod.Graph
 

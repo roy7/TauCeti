@@ -10,6 +10,8 @@ public import Mathlib.GroupTheory.GroupExtension.Basic
 public import TauCeti.AlgebraicGeometry.AugmentationPoint.Basic
 public import TauCeti.AlgebraicGeometry.Curves.StableMaps.Category
 public import TauCeti.AlgebraicGeometry.Deformation.InfinitesimalAut.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Infinitesimal automorphisms of prestable maps

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SierpinskiGasket.Network
-public import TauCeti.Combinatorics.ElectricalNetwork.Harmonic
+import TauCeti.Combinatorics.ElectricalNetwork.Harmonic
 import TauCeti.Analysis.SierpinskiGasket.EdgeDecomposition
 
 /-!

@@ -5,18 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Sphere.SelfProduct
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Field
-public import TauCeti.Geometry.Diffeomorphism.Sphere.HomologyAction
-public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.RiemannSphere
-public import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Equiv
+import TauCeti.AlgebraicTopology.Cohomology.Sphere.SelfProduct
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Field
+import TauCeti.Geometry.Diffeomorphism.Sphere.HomologyAction
+import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.RiemannSphere
+import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Equiv
 public import TauCeti.Geometry.Symplectic.Manifold.Prod.Stabilizer
-public import TauCeti.Topology.Compactification.OnePoint.Sphere
-public import TauCeti.Geometry.Diffeomorphism.Inversion
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.Complement
+import TauCeti.Topology.Compactification.OnePoint.Sphere
+import TauCeti.Geometry.Diffeomorphism.Inversion
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Complement
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.GroupTheory.Complement.Basic
+public import TauCeti.Geometry.Manifold.SmoothSingular.SingularCohomology
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import TauCeti.Geometry.Manifold.Complex.Orientation
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.GroupTheory.Complement
 
 /-!
 # Equal-area symplectomorphisms of `S² × S²` act on homology by the identity or the swap

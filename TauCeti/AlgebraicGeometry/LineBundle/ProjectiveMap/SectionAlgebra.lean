@@ -9,9 +9,9 @@ public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Relative
 public import TauCeti.AlgebraicGeometry.LineBundle.SectionAlgebra
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.RankOne
 public import TauCeti.AlgebraicGeometry.RelativeProj.BaseChange.TwistingSheaf
-public import TauCeti.AlgebraicGeometry.RelativeProj.Map
-public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Map
-public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Away
+import TauCeti.AlgebraicGeometry.RelativeProj.Map
+import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Map
+import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Away
 import TauCeti.AlgebraicGeometry.LineBundle.Ample
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Evaluation
 import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple
@@ -22,6 +22,8 @@ import TauCeti.AlgebraicGeometry.RelativeProj.BaseChange.Functoriality
 import TauCeti.AlgebraicGeometry.RelativeProj.BaseChange.TwistingSheaf.Iso
 import TauCeti.AlgebraicGeometry.RelativeProj.ClosedImmersion
 import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Pullback
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Sections
+import Mathlib.Algebra.Order.Archimedean.Basic
 
 /-!
 # The morphism to the relative `Proj` of the section algebra

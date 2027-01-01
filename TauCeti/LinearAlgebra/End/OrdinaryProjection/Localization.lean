@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Module.LocalizedModule.Away
 public import Mathlib.Algebra.Polynomial.Module.AEval
 public import TauCeti.LinearAlgebra.End.OrdinaryProjection.Basic
+import TauCeti.LinearAlgebra.End.Idempotent
 
 /-!
 # The ordinary part as a localization

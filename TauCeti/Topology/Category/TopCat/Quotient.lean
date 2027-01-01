@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Category.TopCat.Opens
-public import TauCeti.Topology.Constructions.Basic
+import TauCeti.Topology.Constructions.Basic
 
 /-!
 # Quotient projections in the category of topological spaces

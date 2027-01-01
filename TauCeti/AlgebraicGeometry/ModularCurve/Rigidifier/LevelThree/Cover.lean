@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.ModularCurve.Gamma.Zero.Basic
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.InvariantDescent
 public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Basic
-public import TauCeti.AlgebraicGeometry.ModularCurve.Simultaneous.Basic
+import TauCeti.AlgebraicGeometry.ModularCurve.Simultaneous.Basic
 
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.CyclicSubgroup.Field.Points
 

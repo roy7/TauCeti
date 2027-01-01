@@ -12,6 +12,7 @@ import TauCeti.Analysis.Analytic.Subfield
 import Mathlib.Analysis.Analytic.Uniqueness
 import Mathlib.LinearAlgebra.Multilinear.Basis
 import TauCeti.Topology.Algebra.Module.Equiv.Pi
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Complexification of real analytic functions

@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.BaseChange
+import TauCeti.AlgebraicGeometry.Grassmannian.BaseChange
 public import TauCeti.AlgebraicGeometry.Grassmannian.Congr
 public import TauCeti.AlgebraicGeometry.Grassmannian.Plucker.Basic
-import TauCeti.LinearAlgebra.ExteriorPower.Localization
+public import TauCeti.LinearAlgebra.ExteriorPower.Localization
 
 /-!
 # The Plücker morphism commutes with base change

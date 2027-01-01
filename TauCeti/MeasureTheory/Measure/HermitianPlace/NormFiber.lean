@@ -7,11 +7,13 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.HyperbolicBasis
 public import TauCeti.MeasureTheory.Measure.HermitianPlace.Complex
-public import TauCeti.MeasureTheory.Measure.HermitianPlace.Disintegration
+import TauCeti.MeasureTheory.Measure.HermitianPlace.Disintegration
 public import TauCeti.MeasureTheory.Measure.HermitianPlace.Quadric
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Disintegration
 import TauCeti.MeasureTheory.Measure.HermitianPlace.SphereFibres
 import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
+import Mathlib.Probability.Kernel.Composition.MapComap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fibre measures of the standard hermitian form

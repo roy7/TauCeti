@@ -11,6 +11,7 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.EulerLagrange.Covariance
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Noether's theorem for Lagrangian systems

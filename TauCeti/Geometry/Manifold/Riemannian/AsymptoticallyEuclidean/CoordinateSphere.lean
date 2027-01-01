@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Decay
+import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Decay
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.LinearAlgebra.Determinant
 import TauCeti.Analysis.InnerProductSpace.OrthogonalSpanSingleton
+public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Basic
+import TauCeti.Analysis.Calculus.ContDiff.SymbolClass.Matrix
+public import TauCeti.Analysis.Calculus.ContDiff.SymbolClass.Infinity
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Unit normals and area densities of coordinate spheres

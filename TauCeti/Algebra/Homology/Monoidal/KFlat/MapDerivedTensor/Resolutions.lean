@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Basic
-public import TauCeti.CategoryTheory.Functor.Currying
+import TauCeti.CategoryTheory.Functor.Currying
 
 /-!
 # Exact functors and derived tensor products

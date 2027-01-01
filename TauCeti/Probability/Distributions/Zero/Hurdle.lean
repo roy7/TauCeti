@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Zero.Inflation
-public import TauCeti.Probability.Distributions.Zero.Truncation
+import TauCeti.Probability.Distributions.Zero.Inflation
+import TauCeti.Probability.Distributions.Zero.Truncation
+import TauCeti.Probability.Distributions.AtomMixture
+import TauCeti.Probability.Quantile.Discrete
+public import TauCeti.MeasureTheory.Measure.AtomMixture
+public import Mathlib.Probability.Moments.IntegrableExpMul
+public import TauCeti.Probability.Quantile
+public import Mathlib.Probability.Moments.Variance
+import TauCeti.Probability.ConditionalProbability
 
 /-!
 # Hurdle laws on the natural numbers

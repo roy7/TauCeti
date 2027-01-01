@@ -8,6 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.AffineSpace
 public import TauCeti.Geometry.Toric.Algebraic.Fan.AffineSpace.Basic
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Over
+import TauCeti.Geometry.Toric.Algebraic.Fan.ProjectiveSpace.Coordinates
 
 /-!
 # The toric scheme of the fan of affine space

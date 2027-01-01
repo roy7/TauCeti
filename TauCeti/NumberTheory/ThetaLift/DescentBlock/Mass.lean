@@ -9,6 +9,9 @@ public import Mathlib.Analysis.Normed.Ring.Basic
 public import TauCeti.NumberTheory.ThetaLift.DescentBlock.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import TauCeti.NumberTheory.MulChar.Real
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The mass of the descent block datum

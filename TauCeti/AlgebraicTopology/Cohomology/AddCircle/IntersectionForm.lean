@@ -6,15 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
-public import TauCeti.AlgebraicTopology.Cohomology.AddCircle
-public import TauCeti.AlgebraicTopology.Cohomology.AddCircle.Cap
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Coefficients
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle.Cap
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Coefficients
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
 
 import TauCeti.Geometry.Sphere.Circle
 import TauCeti.LinearAlgebra.BilinearForm.HyperbolicPair
 import TauCeti.LinearAlgebra.TensorProduct.Torsion
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+public import TauCeti.AlgebraicTopology.Singular.AddCircle
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # The intersection form of `(ℝ / Tℤ) × M`

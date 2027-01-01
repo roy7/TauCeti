@@ -8,6 +8,10 @@ module
 public import Mathlib.Algebra.Polynomial.Laurent
 public import Mathlib.RingTheory.Valuation.Basic
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Valuations at infinity and Laurent polynomials

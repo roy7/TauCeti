@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 import TauCeti.Analysis.InnerProductSpace.GramSchmidt.BlockTriangular
 import TauCeti.LinearAlgebra.Matrix.Range
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 
 /-!
 # Matrices over the adeles of a CM field

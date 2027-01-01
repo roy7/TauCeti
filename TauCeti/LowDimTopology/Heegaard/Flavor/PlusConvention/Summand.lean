@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.Flavor.EpsilonTower
+import TauCeti.LowDimTopology.Heegaard.Flavor.EpsilonTower
 public import TauCeti.LowDimTopology.Heegaard.Flavor.PlusConvention
 import Mathlib.Tactic.Linarith
+public import TauCeti.LowDimTopology.Heegaard.Flavor.Summand
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The `ε`-class summands of `HF⁺` in the convention of Ozsváth and Szabó

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.SkorokhodSpace.Concat
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 
 /-!
 # The infimum of a real càdlàg path over an interval

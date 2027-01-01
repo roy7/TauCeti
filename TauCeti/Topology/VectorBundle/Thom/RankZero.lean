@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
+import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
 public import TauCeti.Topology.VectorBundle.Thom.Isomorphism
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
 import TauCeti.Topology.FiberBundle.Trivialization
+import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Thom isomorphism in rank zero

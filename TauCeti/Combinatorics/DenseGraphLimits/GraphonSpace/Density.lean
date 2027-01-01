@@ -6,7 +6,8 @@ Authors: Claude
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Basic
-public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Density
+import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Density
+public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Basic
 
 /-!
 # Step graphons are dense in graphon space

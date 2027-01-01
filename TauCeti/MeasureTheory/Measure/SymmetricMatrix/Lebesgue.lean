@@ -5,7 +5,7 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+import TauCeti.MeasureTheory.Measure.Haar.OfBasis
 public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Basic
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 

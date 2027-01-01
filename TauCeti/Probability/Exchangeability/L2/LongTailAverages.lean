@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.L2.BlockAverages
+import TauCeti.Probability.Exchangeability.L2.BlockAverages
+public import TauCeti.Probability.Process.BlockAverage.Basic
+public import TauCeti.Probability.Exchangeability.Basic
+public import Mathlib.Probability.Moments.Variance
 
 /-!
 # Long averages and following tail averages

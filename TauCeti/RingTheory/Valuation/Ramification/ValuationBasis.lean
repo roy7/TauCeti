@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Basis.Defs
-public import TauCeti.RingTheory.Valuation.Ramification.FundamentalInequality
+import TauCeti.RingTheory.Valuation.Ramification.FundamentalInequality
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.RingTheory.Valuation.LinearIndependent
+public import TauCeti.RingTheory.Valuation.Ramification.Idx
+public import TauCeti.RingTheory.Valuation.ValuationIndependent
 
 /-!
 # Valuation bases and equality in the fundamental inequality

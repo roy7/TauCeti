@@ -13,6 +13,9 @@ import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Group.Prod
 import TauCeti.MeasureTheory.Measure.Prod
 import TauCeti.Topology.Algebra.Module.ExtendByZero
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Dual-vector fiber measure bound at `ℂ`

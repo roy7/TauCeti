@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.PairingSpace
-public import TauCeti.RepresentationTheory.GroupAlgebra.OrthogonalIdempotent
+import TauCeti.RepresentationTheory.GroupAlgebra.OrthogonalIdempotent
 import TauCeti.RepresentationTheory.AsAlgebraHom
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.ChosenAction
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.ChosenTamePart
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.Hecke.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.InvariantForm
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Idempotent
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Type projections on the forms of a descent pair

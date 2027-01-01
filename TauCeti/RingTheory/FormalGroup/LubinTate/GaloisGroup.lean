@@ -8,6 +8,7 @@ module
 public import Mathlib.FieldTheory.Galois.Abelian
 public import TauCeti.RingTheory.FormalGroup.LubinTate.DivisionField
 import TauCeti.RingTheory.Ideal.Quotient.Totient
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # The Galois group of a Lubin–Tate division field

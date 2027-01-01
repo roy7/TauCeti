@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Gluing.Corner
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Passage
-public import TauCeti.Geometry.Manifold.Morse.Stable.Gluing
+import TauCeti.Analysis.Calculus.Morse.Gluing.Corner
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Passage
+import TauCeti.Geometry.Manifold.Morse.Stable.Gluing
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem.Sphere
 import TauCeti.Geometry.Manifold.Morse.Gluing.Broken
@@ -15,6 +15,11 @@ import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Analysis.Normed.Lp.ProdLp.Congr
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Geometry.Manifold.Morse.Stable.Transversality
+import TauCeti.Analysis.Calculus.Morse.Gluing.TransverseDisc
+public import TauCeti.Analysis.Calculus.Morse.Gluing.Compactification
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gluing a twice-broken Morse trajectory through two Morse boxes

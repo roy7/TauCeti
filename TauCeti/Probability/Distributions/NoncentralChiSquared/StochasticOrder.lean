@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.NoncentralChiSquared.Convolution
-public import TauCeti.Probability.StochasticOrder.Basic
+import TauCeti.Probability.Distributions.NoncentralChiSquared.Convolution
+import TauCeti.Probability.StochasticOrder.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Quantile.Basic
+public import TauCeti.Probability.Distributions.NoncentralChiSquared.Basic
 
 /-!
 # Stochastic comparison of noncentral chi-squared laws

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.AMax.Divisibility
+import TauCeti.RingTheory.Perfectoid.AMax.Divisibility
 public import TauCeti.RingTheory.Perfectoid.Chart
 
 import TauCeti.RingTheory.AdicCompletion.Basic
@@ -13,6 +13,9 @@ import TauCeti.RingTheory.Perfectoid.AMax.Frobenius.Twist
 import TauCeti.RingTheory.Perfectoid.AMax.Reduction
 import TauCeti.RingTheory.Perfectoid.AMax.Theta
 import TauCeti.RingTheory.Perfectoid.Chart.ShiftedTheta
+public import TauCeti.RingTheory.Perfectoid.AMax
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Divisibility by `z` in `A_inf`, `A_max` and `B⁺_max` for a chart

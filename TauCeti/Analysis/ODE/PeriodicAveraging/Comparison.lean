@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.PeriodicAveraging.BoundedCorrector
-public import TauCeti.Analysis.ODE.PeriodicAveraging.Corrector
+import TauCeti.Analysis.ODE.PeriodicAveraging.BoundedCorrector
+import TauCeti.Analysis.ODE.PeriodicAveraging.Corrector
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Topology.Algebra.Monoid
+public import TauCeti.Analysis.ODE.PeriodicAveraging.AveragedField
+public import Mathlib.Analysis.ODE.Basic
+public import Mathlib.Analysis.ODE.Gronwall
 
 /-!
 # First-order periodic averaging

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Order.AsymptoticSpectrum.StrassenPreorder
-public import TauCeti.LinearAlgebra.CoordTensor.BorderRank
+import TauCeti.LinearAlgebra.CoordTensor.BorderRank
+public import TauCeti.LinearAlgebra.CoordTensor.Basic
 
 /-!
 # Restriction of tensors is a Strassen preorder

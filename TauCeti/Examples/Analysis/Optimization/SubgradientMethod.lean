@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Subdifferential.Abs
-public import TauCeti.Analysis.Optimization.SubgradientMethod
+import TauCeti.Analysis.Convex.Subdifferential.Abs
+import TauCeti.Analysis.Optimization.SubgradientMethod
 import TauCeti.Basic.Real.Sign
 import TauCeti.Analysis.PSeries.Shifted
+public import Mathlib.Basic.Real.Sign
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Examples of the subgradient method

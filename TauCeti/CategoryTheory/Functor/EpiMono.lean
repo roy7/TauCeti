@@ -8,7 +8,9 @@ module
 public import Mathlib.CategoryTheory.Functor.EpiMono
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 public import Mathlib.CategoryTheory.MorphismProperty.Limits
-public import TauCeti.CategoryTheory.Projective.Separator
+import TauCeti.CategoryTheory.Projective.Separator
+public import Mathlib.CategoryTheory.Generator.Basic
+public import Mathlib.CategoryTheory.Preadditive.Projective.Basic
 
 /-!
 # Functors and monomorphisms, epimorphisms, and strong epimorphisms

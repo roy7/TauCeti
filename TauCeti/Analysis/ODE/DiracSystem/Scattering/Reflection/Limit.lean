@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Reflection.Tail
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Reflection.Tail
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Measure.Restrict.Basic
@@ -14,6 +14,8 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 import TauCeti.Topology.MetricSpace.Pseudo.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.LocallyUniform
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Riccati
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
 
 /-!
 # The Dirac reflection limit

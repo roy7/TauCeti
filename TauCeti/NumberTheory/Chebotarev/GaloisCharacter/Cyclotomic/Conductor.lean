@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Cyclotomic.Basic
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.SubgroupConductor.Rat
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.SubgroupConductor.Rat
 
 import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Cyclotomic.Surjective
 import TauCeti.NumberTheory.NumberField.Global.Cyclotomic.RayClass
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.SubgroupConductor.Basic
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Rat
 
 /-!
 # The conductor of a cyclotomic extension

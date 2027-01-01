@@ -11,6 +11,7 @@ public import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.DoubleComplex
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Injective
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
+public import TauCeti.Algebra.Homology.Single.Kernel
 
 /-!
 # The Čech-to-cohomology spectral sequence of a covering of a site

@@ -5,11 +5,14 @@ Authors: Riccardo Brasca, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.IteratedFDeriv
+import TauCeti.Analysis.InnerProductSpace.Harmonic.IteratedFDeriv
 import Mathlib.Analysis.Normed.Module.DoubleDual
 import TauCeti.Analysis.Calculus.MeanValue.Quadratic
 import TauCeti.Analysis.InnerProductSpace.Harmonic.InteriorLp
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
 
 /-!
 # Affine approximation of harmonic functions

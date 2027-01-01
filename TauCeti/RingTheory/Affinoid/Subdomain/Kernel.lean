@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Affinoid.Subdomain.Basic
 import Mathlib.RingTheory.Filtration
 import TauCeti.RingTheory.Affinoid.FiniteQuotient
 import TauCeti.RingTheory.Ideal.KrullIntersection
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The kernel of restriction to an affinoid subdomain

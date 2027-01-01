@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Contractible
-public import TauCeti.Topology.Circle.Degree
+import TauCeti.Topology.Circle.Degree
 public import TauCeti.Topology.Circle.MatrixAction
-public import TauCeti.Topology.Covering.Quotient
+import TauCeti.Topology.Covering.Quotient
 
 /-!
 # Homotopy classes of self-maps of the torus

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Cohomology.PrincipalParts
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The Mittag-Leffler connecting map

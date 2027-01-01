@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Data.Matrix.Basis
 public import Mathlib.LinearAlgebra.Matrix.ToLin
-public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.BundleMap
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.DifferentialOperator
+import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.BundleMap
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.DifferentialOperator
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trivial
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Section
 
 /-!
 # Commutators of matrix-valued operators need not lose an order

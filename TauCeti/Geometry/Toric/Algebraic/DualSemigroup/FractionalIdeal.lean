@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Pointwise.Set.PowSaturation
+import TauCeti.Algebra.Group.Pointwise.Set.PowSaturation
 public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.OrderFunction
 import Mathlib.Algebra.Group.Pointwise.Set.BigOperators
 import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Separation

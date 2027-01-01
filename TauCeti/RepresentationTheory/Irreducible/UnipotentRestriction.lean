@@ -11,6 +11,10 @@ public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.LinearAlgebra.Eigenspace.Unipotent
 import TauCeti.RepresentationTheory.Induction.Clifford.Basic
 import TauCeti.RingTheory.Nilpotent.GeomSum
+import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Irreducibility on a normal subgroup through a unipotent element

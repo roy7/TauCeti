@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Order.BigOperators.Majorization
-public import TauCeti.RingTheory.Isocrystal.NewtonVector
+import TauCeti.RingTheory.Isocrystal.NewtonVector
 public import TauCeti.RingTheory.Isocrystal.WeaklyAdmissible.Basic
-public import TauCeti.RingTheory.WittVector.FractionRing
+import TauCeti.RingTheory.WittVector.FractionRing
 import Mathlib.Dynamics.PeriodicPts.Defs
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 import TauCeti.Data.Fintype.Fin
@@ -17,6 +17,8 @@ import TauCeti.LinearAlgebra.Basis.RationalSubspace
 import TauCeti.LinearAlgebra.LinearIndependent.Powers
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
 import TauCeti.RingTheory.Isocrystal.DecentBasis.Subquotient
+public import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Existence of weakly admissible filtrations

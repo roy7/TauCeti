@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.CosetCriterion
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.CosetSum
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.CosetCriterion
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.CosetSum
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.ExchangeRelations
+public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.PeriodRelation
+public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.Basic
 
 /-!
 # Popa–Zagier's explicit element satisfies the period relation

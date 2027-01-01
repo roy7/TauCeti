@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Analysis.Normed.Group.Tannery
 public import Mathlib.NumberTheory.LSeries.Convolution
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Data
 import Mathlib.Analysis.SpecialFunctions.Log.Summable
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import TauCeti.Analysis.Analytic.OfScalars
 import TauCeti.Analysis.SpecialFunctions.Pow.EulerFactor
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Regroup
+public import Mathlib.NumberTheory.NumberField.DedekindZeta
 
 /-!
 # The analytic Euler product of an ideal arithmetic function

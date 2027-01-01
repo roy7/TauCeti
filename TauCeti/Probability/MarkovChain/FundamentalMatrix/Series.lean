@@ -11,6 +11,9 @@ public import Mathlib.Topology.Instances.Matrix
 import TauCeti.Algebra.BigOperators.Module
 import TauCeti.Probability.MarkovChain.Equilibrium
 import TauCeti.Probability.MarkovChain.PoissonEquation.Mixing
+import TauCeti.Probability.MarkovChain.Mixing.Matrix
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The fundamental matrix as a series

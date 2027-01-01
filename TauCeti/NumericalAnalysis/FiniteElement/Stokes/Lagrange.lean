@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.BoundaryValues
+import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.BoundaryValues
 public import TauCeti.NumericalAnalysis.Galerkin.Mixed.Stokes.Stability
 import TauCeti.NumericalAnalysis.FiniteElement.Bubble.Stokes
+public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A nodal obstruction to Stokes stability

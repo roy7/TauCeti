@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Convex.Function
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Function.UniformIntegrable
-public import TauCeti.MeasureTheory.Integral.Lebesgue.Truncation
+import TauCeti.MeasureTheory.Integral.Lebesgue.Truncation
 import TauCeti.Analysis.Convex.Function.Topology
 
 /-!

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.Node.Ordinary
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Residual
+import TauCeti.AlgebraicGeometry.IdealSheaf.Residual
 import TauCeti.AlgebraicGeometry.AffineSpace.Line
 import TauCeti.AlgebraicGeometry.Curves.Node.Reduced
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.FinitePresentation
@@ -15,6 +15,19 @@ import TauCeti.AlgebraicGeometry.Sites.Etale.MorphismProperty
 import TauCeti.RingTheory.Localization.Finiteness
 import TauCeti.RingTheory.Node.Residual
 import TauCeti.Topology.Irreducible
+import TauCeti.RingTheory.Node.Branches
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Colon
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.SourceDescent
+import TauCeti.AlgebraicGeometry.Pullback.SpecMap
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The residual curve of a component of a nodal curve

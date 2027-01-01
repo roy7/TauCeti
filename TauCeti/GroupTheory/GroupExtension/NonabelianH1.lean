@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Splittings and nonabelian first cohomology

@@ -8,6 +8,10 @@ module
 public import Mathlib.LinearAlgebra.AffineSpace.AffineEquiv
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
 import TauCeti.Algebra.MvPolynomial.AffineMap
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Semialgebraic functions

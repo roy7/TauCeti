@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Fourier.Hardy.CircleIndexOperator.Basic
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Elliptic
 import TauCeti.Analysis.Fourier.Uniqueness
 import TauCeti.Analysis.Fredholm.FiniteRank
+import TauCeti.Analysis.Fourier.AddCircle
+public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
 
 /-!
 # Classical symbols for the circle Fourier index operator

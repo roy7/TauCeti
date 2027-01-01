@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
-public import TauCeti.AlgebraicTopology.Cohomology.Sphere.Product
+import TauCeti.AlgebraicTopology.Cohomology.Sphere.Product
 public import TauCeti.AlgebraicTopology.Singular.AddCircle
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
 import TauCeti.Geometry.Manifold.Instances.AddCircle
 import TauCeti.Geometry.Sphere.Circle
+import TauCeti.AlgebraicTopology.Cohomology.Cup.Prod
+import TauCeti.AlgebraicTopology.Cohomology.Manifold
+public import TauCeti.AlgebraicTopology.Cohomology.Slant
+import TauCeti.AlgebraicTopology.Cohomology.GradedCommutativity
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The cohomology of `ℝ / pℤ` and of products `(ℝ / pℤ) × Y`

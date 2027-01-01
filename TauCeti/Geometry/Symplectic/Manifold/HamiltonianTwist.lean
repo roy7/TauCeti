@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Hamiltonian
-public import TauCeti.Geometry.Symplectic.Manifold.Darboux
-public import TauCeti.Geometry.Symplectic.Complex.Line
+import TauCeti.Geometry.Symplectic.Manifold.Darboux
+import TauCeti.Geometry.Symplectic.Complex.Line
 public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 import TauCeti.Topology.OpenPartialHomeomorph.Support
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
@@ -19,6 +19,9 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Analysis.Calculus.FDeriv.Perturbation
 import Mathlib.Topology.Algebra.Module.Cardinality
 import TauCeti.Geometry.Symplectic.Manifold.ReturnMapPerturbation
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Hamiltonian twists of a symplectic surface and nondegenerate periodic orbits

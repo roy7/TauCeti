@@ -6,6 +6,7 @@ Authors: Jin-Cheng Guu
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.TensorStrength
+import Mathlib.Tactic.SetLike
 
 /-!
 # Tensor isomorphisms for represented internal Homs

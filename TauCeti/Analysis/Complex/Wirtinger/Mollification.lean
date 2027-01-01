@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
-public import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 public import Mathlib.Analysis.Calculus.ContDiff.Convolution
 import TauCeti.Analysis.Distribution.TestFunction.Translation
+public import Mathlib.Analysis.Distribution.TestFunction
 
 /-!
 # Mollifying a distributional Cauchy–Riemann equation

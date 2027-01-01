@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Taylor.LipschitzDeriv
+import TauCeti.Analysis.Calculus.Taylor.LipschitzDeriv
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # The linear interpolation residual of a curve with a Lipschitz derivative

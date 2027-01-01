@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Bicategory.Functor.Cat.ObjectProperty
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Pseudofunctor
+import TauCeti.Algebra.Category.ModuleCat.Pseudofunctor
 
 /-!
 # Base change of strict character fibers

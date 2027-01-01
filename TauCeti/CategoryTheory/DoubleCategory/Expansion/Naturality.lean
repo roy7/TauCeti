@@ -9,7 +9,8 @@ public import TauCeti.CategoryTheory.DoubleCategory.Expansion.Comparison
 public import TauCeti.CategoryTheory.DoubleCategory.Expansion.RepresentedFunctor
 public import TauCeti.CategoryTheory.DoubleCategory.Extraction.Functor
 public import TauCeti.CategoryTheory.DoubleCategory.Expansion.Extraction
-public import TauCeti.CategoryTheory.DoubleCategory.Representation.Functor
+import TauCeti.CategoryTheory.DoubleCategory.Representation.Functor
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Naturality of the expansion and extraction comparisons

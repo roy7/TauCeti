@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Module.Lattice
 public import TauCeti.LinearAlgebra.IntegralLattice.Neighbor.Basic
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.LinearAlgebra.Matrix.Basis
@@ -14,6 +14,8 @@ public import Mathlib.LinearAlgebra.Matrix.Rank
 import TauCeti.LinearAlgebra.Matrix.Rank
 import Mathlib.GroupTheory.OrderOfElement
 import Mathlib.LinearAlgebra.Matrix.Notation
+import TauCeti.LinearAlgebra.IntegralLattice.Restriction
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Deciding a neighbor edge from a change of basis

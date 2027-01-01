@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Homology.DG.Module.Right.Category
 public import Mathlib.Algebra.DirectSum.Module
 public import Mathlib.Topology.Algebra.MulAction
 public import Mathlib.Topology.Algebra.Constructions
+import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Assoc
 
 /-!
 # Cubical chains on a space with a right action of a topological monoid

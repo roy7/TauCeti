@@ -7,13 +7,19 @@ module
 
 public import Mathlib.Probability.HasLaw
 public import Mathlib.Probability.Independence.Basic
-public import TauCeti.Probability.RandomSums.Norm
+import TauCeti.Probability.RandomSums.Norm
 public import TauCeti.Probability.RandomSums.Norm.Double
-public import TauCeti.MeasureTheory.Function.Lp.MixedNorm.FiniteSum
+import TauCeti.MeasureTheory.Function.Lp.MixedNorm.FiniteSum
 import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.Probability.RandomSums.Realization
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.MeasureTheory.Function.Lp.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Moment comparison for random sums in Bochner spaces

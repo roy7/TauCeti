@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Scheme.RegularUnits
 public import TauCeti.AlgebraicGeometry.Sites.Big.GmGrp
 import Mathlib.Topology.Sheaves.SheafCondition.Sites
 import TauCeti.AlgebraicGeometry.Sites.Etale.Opens
+import TauCeti.CategoryTheory.Sites.Over.Basic
 
 /-!
 # The small and big Zariski sites

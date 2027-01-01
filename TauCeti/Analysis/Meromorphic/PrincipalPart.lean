@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Analysis.Meromorphic.Order
 public import Mathlib.Data.Multiset.Fintype
-public import TauCeti.Algebra.Polynomial.BigOperators
-public import TauCeti.Analysis.Analytic.ExtractZeros
-public import TauCeti.Analysis.Calculus.DSlope.Basic
+import TauCeti.Algebra.Polynomial.BigOperators
+import TauCeti.Analysis.Analytic.ExtractZeros
+import TauCeti.Analysis.Calculus.DSlope.Basic
 public import TauCeti.Analysis.Meromorphic.Germ
 import TauCeti.Analysis.Meromorphic.Polynomial
 import Mathlib.Topology.Algebra.Polynomial
+public import Mathlib.Algebra.Polynomial.Eval.Defs
+public import Mathlib.Algebra.Polynomial.Degree.Defs
 
 /-!
 # The principal part of a meromorphic germ

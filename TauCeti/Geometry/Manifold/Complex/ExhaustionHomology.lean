@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.Pseudoconvex.Strong
-public import TauCeti.Geometry.Manifold.Morse.Generic.Strong
-public import TauCeti.Geometry.Manifold.Morse.TopHomology
+import TauCeti.Geometry.Manifold.Complex.Pseudoconvex.Strong
+import TauCeti.Geometry.Manifold.Morse.Generic.Strong
+import TauCeti.Geometry.Manifold.Morse.TopHomology
 
 import TauCeti.AlgebraicTopology.Cohomology.Point
 import TauCeti.AlgebraicTopology.Singular.Basic
@@ -15,6 +15,17 @@ import TauCeti.Geometry.Manifold.Exhaustion
 import TauCeti.Geometry.Manifold.Morse.Generic.Inequalities
 import TauCeti.Topology.Maps.Proper.Basic
 import TauCeti.Topology.Maps.Proper.LocallyCompact
+import TauCeti.Geometry.Manifold.Morse.Cell.Band
+public import TauCeti.Geometry.Manifold.Complex.LeviForm
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+import TauCeti.AlgebraicTopology.Singular.Empty
+public import TauCeti.AlgebraicTopology.Singular.Relative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Morse approximation and homology vanishing on pseudoconvex complex manifolds

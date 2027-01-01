@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Inverse
+import TauCeti.Algebra.Coalgebra.Comodule.Inverse
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Cohomology
-public import TauCeti.Algebra.Homology.Contraction.Linear.TensorProduct
+import TauCeti.Algebra.Homology.Contraction.Linear.TensorProduct
 public import TauCeti.Algebra.Homology.Contraction.Perturbation
-public import TauCeti.LinearAlgebra.End.LocallyNilpotent
+import TauCeti.LinearAlgebra.End.LocallyNilpotent
 import TauCeti.Algebra.Homology.Contraction.Linear.Homology.Equiv
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homological transfer of right A-infinity modules

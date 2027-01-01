@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Data.Nat.Factorization.Defs
 public import TauCeti.LinearAlgebra.Matrix.FixedDetMatrices
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Data.Nat.Factorization.Basic
 import Mathlib.Data.Nat.Factorization.Induction
 import TauCeti.Data.ZMod.Divisibility
 import TauCeti.LinearAlgebra.Matrix.PrimitiveRepsCard
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection.FinTwo
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Indices of the congruence subgroups `Γ₀(N)` and `Γ₁(N)`

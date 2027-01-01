@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Real
+import TauCeti.Analysis.SpecialFunctions.Gamma.Real
 public import Mathlib.Topology.UniformSpace.UniformConvergence
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.GaussSeries
 import TauCeti.Analysis.SpecificLimits.ReciprocalSeries
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Digamma
 
 /-!
 # Explicit remainders of the digamma and trigamma series

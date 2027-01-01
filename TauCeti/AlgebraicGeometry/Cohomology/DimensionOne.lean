@@ -16,6 +16,11 @@ import TauCeti.AlgebraicGeometry.Cohomology.KrullDimension
 import TauCeti.AlgebraicGeometry.Modules.GenericRank
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import TauCeti.CategoryTheory.Monoidal.Epi
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cohomology in dimension at most one

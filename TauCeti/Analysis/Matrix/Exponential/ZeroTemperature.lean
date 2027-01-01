@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Analysis.Matrix.HermitianFunctionalCalculus
-public import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.ZeroTemperature
+import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.ZeroTemperature
 import Mathlib.LinearAlgebra.Matrix.PosDef
 import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Projection
 

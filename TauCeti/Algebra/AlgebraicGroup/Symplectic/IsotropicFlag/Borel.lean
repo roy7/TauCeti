@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Borel.Conjugation
+import TauCeti.Algebra.AlgebraicGroup.Borel.Conjugation
 public import TauCeti.Algebra.AlgebraicGroup.Borel.Over
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Connected
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Connected
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Smooth
 import TauCeti.Algebra.AlgebraicGroup.Connected.AlgebraicallyClosed
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
 import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
@@ -18,6 +18,11 @@ import TauCeti.Algebra.Coalgebra.Comodule.Flag.Extension
 import TauCeti.LinearAlgebra.BilinearForm.Lagrangian.Basis
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.RepresentationTheory.ClassicalGroups.Symplectic
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Basic
+import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Borel subgroups of `Sp₂ₘ`

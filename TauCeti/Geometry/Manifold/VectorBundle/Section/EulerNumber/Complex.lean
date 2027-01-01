@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.Orientation
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber
+import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
 import TauCeti.LinearAlgebra.Orientation.Basic
 import TauCeti.Topology.Algebra.Module.ComplexSmulI
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Euler number of a complex bundle as a count of complex transverse zeros

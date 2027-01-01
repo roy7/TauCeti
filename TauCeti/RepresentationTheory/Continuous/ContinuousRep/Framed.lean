@@ -12,6 +12,8 @@ public import Mathlib.Topology.Algebra.Group.Matrix
 public import Mathlib.LinearAlgebra.Charpoly.Basic
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 import Mathlib.LinearAlgebra.Charpoly.ToMatrix
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Framed continuous representations

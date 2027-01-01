@@ -7,10 +7,12 @@ module
 
 public import TauCeti.RingTheory.Huber.TensorProduct.Completion
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Adic
-public import TauCeti.RingTheory.Huber.WeightedEval.Completion
+import TauCeti.RingTheory.Huber.WeightedEval.Completion
 public import Mathlib.Topology.Homeomorph.Defs
 
 import Mathlib.Topology.Homeomorph.Lemmas
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Completion
 
 /-!
 # Completed base change of weighted restricted power series

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RingTheory.Pure.Basic
 import TauCeti.RingTheory.Almost.Pure.FinitePresentation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Pure maps and finitely presented modules

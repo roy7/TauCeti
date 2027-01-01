@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Algebra.Lie.Current.JetSymbol.Basic
 public import TauCeti.Algebra.Lie.SpecialLinear.GenericMatrix
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
 import TauCeti.Algebra.Lie.Killing.CurrentInvariants
 import TauCeti.Algebra.Lie.SpecialLinear.ArcInvariants
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # Generators of the completed center of a split semisimple Lie algebra

@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Different.Herbrand
-public import TauCeti.NumberTheory.LocalField.Herbrand.Tower
-public import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.NumberTheory.LocalField.Different.Herbrand
+import TauCeti.NumberTheory.LocalField.Herbrand.Tower
+import TauCeti.NumberTheory.LocalField.Norm.Basic
 import TauCeti.Data.Nat.RoundUp
 import TauCeti.FieldTheory.Galois.Trace
 import TauCeti.NumberTheory.LocalField.FiniteExtension.GaloisInduction
 import TauCeti.NumberTheory.LocalField.Herbrand.PPrimary
 import TauCeti.NumberTheory.LocalField.Norm.PrimeDegree
+import TauCeti.NumberTheory.LocalField.Different.Trace
+import TauCeti.NumberTheory.LocalField.Herbrand.UpperQuotient
+public import TauCeti.NumberTheory.LocalField.Herbrand.Basic
+import TauCeti.NumberTheory.LocalField.Different.Hilbert
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+public import TauCeti.NumberTheory.LocalField.Different.Basic
+public import TauCeti.RingTheory.Norm.Units
 
 /-!
 # The norm on the unit filtration, with the Herbrand shift

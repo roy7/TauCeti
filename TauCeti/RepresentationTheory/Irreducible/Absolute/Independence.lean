@@ -13,6 +13,10 @@ import TauCeti.RepresentationTheory.Character.Basic
 import TauCeti.RepresentationTheory.Semisimple
 import TauCeti.RingTheory.Semisimple.Burnside
 import TauCeti.RingTheory.Semisimple.Trace.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Independence of absolutely irreducible characters

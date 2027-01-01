@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
-public import TauCeti.Geometry.Manifold.Morse.Stable.Closure
+import TauCeti.Geometry.Manifold.Morse.Stable.Closure
 import TauCeti.Geometry.Manifold.Morse.Stable.Disc
 import TauCeti.Logic.Relation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Morse cocycles of degree zero on a connected manifold

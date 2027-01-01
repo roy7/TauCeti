@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Fourier.LittlewoodPaley
 public import TauCeti.Analysis.PDE.Wave.Propagator
-public import TauCeti.Analysis.PDE.Wave.Strichartz
+import TauCeti.Analysis.PDE.Wave.Strichartz
 import TauCeti.Analysis.Fourier.Bernstein
 import TauCeti.Analysis.Fourier.LittlewoodPaley.Reconstruction
 import TauCeti.MeasureTheory.Function.Lp.Integral.Functional

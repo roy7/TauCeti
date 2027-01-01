@@ -11,6 +11,9 @@ public import Mathlib.Topology.IsLocalHomeomorph
 public import Mathlib.Topology.SeparatedMap
 import TauCeti.FieldTheory.KrullTopology
 import TauCeti.Topology.Algebra.Group.Covering
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Lifting homomorphisms from Galois groups after a finite extension

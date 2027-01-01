@@ -11,6 +11,8 @@ public import Mathlib.RepresentationTheory.Invariants
 public import Mathlib.RepresentationTheory.Rep.Res
 import TauCeti.GroupTheory.Solvable.Basic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.InflationRestriction
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Bounding `H²` of a finite solvable group from its cyclic subquotients

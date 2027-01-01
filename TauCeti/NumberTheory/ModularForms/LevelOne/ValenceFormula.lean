@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Order.AtCusp
-public import TauCeti.NumberTheory.ModularForms.Order.OrbitReduction
+import TauCeti.NumberTheory.ModularForms.Order.OrbitReduction
 import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.ValencePV
+public import TauCeti.NumberTheory.ModularForms.Order.Orbits
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The valence formula for level-one modular forms

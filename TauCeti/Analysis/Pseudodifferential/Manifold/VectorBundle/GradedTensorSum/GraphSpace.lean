@@ -6,6 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Extend
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.CutoffFrame
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.GradedTensorSum
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Basic
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HermitianDilation
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.GraphSpace
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 public import
   TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.GradedTensorSum.ProductSobolev
 import TauCeti.Analysis.InnerProductSpace.Spectral.BlockSum

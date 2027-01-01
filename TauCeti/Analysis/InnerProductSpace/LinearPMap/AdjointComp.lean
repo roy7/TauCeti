@@ -10,6 +10,7 @@ public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.GraphProjection
 import TauCeti.LinearAlgebra.LinearPMap.Basic
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
 
 /-!
 # The operator `T†T` for a closed densely defined operator

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Maps on `AddCircle p × M` read on `ℝ × M`

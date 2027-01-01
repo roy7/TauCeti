@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+public import TauCeti.AlgebraicGeometry.Fibers
 
 /-!
 # Special fibres and local base change

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Independence
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Invariance
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Independence
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Invariance
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Basic
+public import TauCeti.NumberTheory.ModularForms.DiamondOperators
 
 /-!
 # The twisted slash sum depends only on the double coset

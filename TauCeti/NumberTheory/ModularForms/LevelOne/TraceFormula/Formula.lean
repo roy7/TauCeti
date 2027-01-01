@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.Trace
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.Trace
 public import TauCeti.NumberTheory.HurwitzClassNumber
 import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.ClassNumber
 import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.Hyperbolic
 import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.Parabolic
 import TauCeti.NumberTheory.Divisors
+public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.ExchangeRelations
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.TraceReduction
+public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.PeriodAction
+import TauCeti.RingTheory.Polynomial.Dickson
 
 /-!
 # The class-number trace formula for Popa–Zagier's explicit element

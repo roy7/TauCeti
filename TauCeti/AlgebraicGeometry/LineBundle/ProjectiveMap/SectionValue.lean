@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates
 public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.SectionValue
 import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Chart.Ideal
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Values of functions at points with given homogeneous coordinates

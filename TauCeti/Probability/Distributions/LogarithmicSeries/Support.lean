@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.Support
 public import TauCeti.Probability.Distributions.LogarithmicSeries.Basic
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Topological support of logarithmic-series laws

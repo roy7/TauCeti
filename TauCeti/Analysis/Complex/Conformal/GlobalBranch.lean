@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.UniversalCoverBranch
-public import TauCeti.Topology.Homotopy.Path
+import TauCeti.Analysis.Complex.Conformal.UniversalCoverBranch
+import TauCeti.Topology.Homotopy.Path
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Topology.MetricSpace.Thickening
+import TauCeti.Analysis.Complex.Conformal.Monodromy
+public import TauCeti.Analysis.Complex.Conformal.Continuation.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # The global branch of a germ on a simply connected domain

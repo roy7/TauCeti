@@ -10,6 +10,8 @@ public import Mathlib.RingTheory.RootsOfUnity.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Algebra.Order.Ring.Units
 import TauCeti.GroupTheory.Index.NSmul
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The `n`-th power classes of `ℝ`

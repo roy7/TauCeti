@@ -8,19 +8,27 @@ module
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.Geometry.Manifold.Instances.Quotient
 public import Mathlib.Geometry.Manifold.Instances.Sphere
-public import TauCeti.AlgebraicTopology.Cellular.CellAttachment
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.FiniteCyclic.Prod
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Uniqueness
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.Covering
-public import TauCeti.AlgebraicTopology.Homotopy.CellAttachment
-public import TauCeti.AlgebraicTopology.Homotopy.KillHomotopyGroups
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.ConnectedMap
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
-public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
-public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
-public import TauCeti.AlgebraicTopology.Sphere.Zero
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Covering
+import TauCeti.AlgebraicTopology.Cellular.CellAttachment
+import TauCeti.AlgebraicTopology.ClassifyingSpace.FiniteCyclic.Prod
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Uniqueness
+import TauCeti.AlgebraicTopology.EilenbergMacLane.Covering
+import TauCeti.AlgebraicTopology.Homotopy.CellAttachment
+import TauCeti.AlgebraicTopology.Homotopy.KillHomotopyGroups
+import TauCeti.AlgebraicTopology.Singular.Homotopy.ConnectedMap
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.AlgebraicTopology.Sphere.Zero
+import TauCeti.Topology.Homotopy.HomotopyGroup.Covering
 import TauCeti.Topology.Homotopy.Monodromy.FundamentalGroup
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Field
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Basic
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Free actions of finite groups on spheres

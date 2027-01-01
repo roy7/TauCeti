@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.FiniteType.Graph
-public import TauCeti.GroupTheory.Coxeter.Geometric.Comparison
+import TauCeti.GroupTheory.Coxeter.FiniteType.Graph
+import TauCeti.GroupTheory.Coxeter.Geometric.Comparison
 import TauCeti.Combinatorics.SimpleGraph.Cohomology.Holonomy
 import TauCeti.GroupTheory.Coxeter.Geometric.Finite
 import TauCeti.LinearAlgebra.RootSystem.Coxeter.Geometric
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classification
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Graph
+public import TauCeti.GroupTheory.Coxeter.Graph
+public import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Coxeter.DynkinType
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+import Mathlib.Algebra.Order.Star.Rat
 
 /-!
 # Reduction of Coxeter diagrams to Dynkin diagrams

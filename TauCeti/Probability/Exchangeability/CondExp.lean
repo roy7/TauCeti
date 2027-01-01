@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation
-public import TauCeti.Probability.Exchangeability.Contractability
+import TauCeti.MeasureTheory.Function.ConditionalExpectation
+import TauCeti.Probability.Exchangeability.Contractability
 public import TauCeti.Probability.Process.Tail.Basic
+public import TauCeti.Probability.Exchangeability.Basic
+public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
 
 /-!
 # Conditional law of a contractable selection given the tail

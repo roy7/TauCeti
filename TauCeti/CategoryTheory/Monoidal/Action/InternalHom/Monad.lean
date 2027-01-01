@@ -5,8 +5,11 @@ Authors: Jin-Cheng Guu
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.Free
+import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.Free
 public import TauCeti.CategoryTheory.Monoidal.Mod.Free.Right
+public import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.TensorStrength
+public import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.End
+import Mathlib.Tactic.SetLike
 
 /-!
 # The internal-End monad comparison

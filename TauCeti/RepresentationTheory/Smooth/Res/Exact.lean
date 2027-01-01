@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Linear.LinearFunctor
-public import TauCeti.RepresentationTheory.Smooth.Abelian
-public import TauCeti.RepresentationTheory.Smooth.Colimits
+import TauCeti.RepresentationTheory.Smooth.Abelian
+import TauCeti.RepresentationTheory.Smooth.Colimits
 public import TauCeti.RepresentationTheory.Smooth.Res
 import TauCeti.CategoryTheory.Linear.LinearFunctor
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Exactness of restriction of smooth representations

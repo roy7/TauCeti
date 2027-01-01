@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.SmulSequence.Telescope
-public import TauCeti.Algebra.Homology.DerivedCategory.HomFromProjective.Basic
+import TauCeti.Algebra.Category.ModuleCat.SmulSequence.Telescope
+import TauCeti.Algebra.Homology.DerivedCategory.HomFromProjective.Basic
 import Mathlib.Algebra.Category.ModuleCat.Projective
+public import TauCeti.Algebra.Category.ModuleCat.SmulSequence
+public import TauCeti.LinearAlgebra.Pi.Telescope
+public import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Morphisms from a sequential colimit of copies of the ring

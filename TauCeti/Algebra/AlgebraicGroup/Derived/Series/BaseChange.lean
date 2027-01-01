@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Derived.FreeBaseChange
+import TauCeti.Algebra.AlgebraicGroup.Derived.FreeBaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Derived.Series.Basic
+import TauCeti.Algebra.AlgebraicGroup.Derived.Functoriality
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The derived series commutes with free base change

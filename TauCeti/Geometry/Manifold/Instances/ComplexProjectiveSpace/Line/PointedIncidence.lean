@@ -5,12 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.ContractedMarks
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.SphereModuli
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.ThreePointed
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.ContractedMarks
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.SphereModuli
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.ThreePointed
 import TauCeti.Geometry.Manifold.Projectivization.MarkedLine.Embedding
 import TauCeti.Topology.Constructions.Pi
 import TauCeti.Topology.Perfect
+public import TauCeti.Geometry.Manifold.Projectivization.MarkedLine.Evaluation
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Class
+public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Class
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplectic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+public import TauCeti.Topology.Grassmannian.Basic
+public import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
+public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.SerreGraph
+public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The compact space of pointed lines of `CPⁿ⁺¹`

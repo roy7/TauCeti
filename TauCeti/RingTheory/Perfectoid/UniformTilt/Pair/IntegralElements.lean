@@ -7,6 +7,11 @@ module
 
 public import TauCeti.RingTheory.Huber.Pair.Reduction
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Pair.Basic
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Quotient
+public import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Rings of integral elements under tilting

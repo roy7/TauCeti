@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.SmoothKernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.SmoothKernel
 import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
 import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Basic
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pseudodifferential operators between bundles from the charts of one atlas

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Triple.Terms
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.TensorEvaluation
-public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Coproducts
+import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Coproducts
 public import Mathlib.Algebra.Homology.BifunctorAssociator
+import TauCeti.Algebra.Homology.ComplexShape.Signs
 
 /-!
 # Signed differentials of triple zigzag braid products

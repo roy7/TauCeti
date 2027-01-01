@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Satisfiability
+import TauCeti.ModelTheory.Satisfiability
 public import TauCeti.ModelTheory.SequentCalculus.Instance
 public import TauCeti.ModelTheory.SequentCalculus.Valid
-public import TauCeti.ModelTheory.Substructures
+import TauCeti.ModelTheory.Substructures
 
 /-!
 # Herbrand's theorem

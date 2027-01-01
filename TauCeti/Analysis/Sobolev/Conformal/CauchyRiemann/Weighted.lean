@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.CauchyRiemann.Regularity
+import TauCeti.Analysis.Sobolev.Conformal.CauchyRiemann.Regularity
 public import TauCeti.Analysis.Sobolev.Conformal.Height
 import TauCeti.MeasureTheory.Function.Holder
+public import TauCeti.Analysis.Sobolev.Conformal.CauchyRiemann.LocalEstimate
 
 /-!
 # From `L²` to `Lᵖ` estimates by exponential weights

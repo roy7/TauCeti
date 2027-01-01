@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.ContinuousHom
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.ZMod
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.TypeTags
+import TauCeti.NumberTheory.Padics.ContinuousHom
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.ZMod
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.TypeTags
 import Mathlib.NumberTheory.Padics.ProperSpace
+public import TauCeti.Topology.Algebra.ConstMulAction.ZMod
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
+public import TauCeti.Algebra.Module.ZMod.SMulCommClass
+import TauCeti.NumberTheory.Padics.RingHoms
+public import Mathlib.NumberTheory.Padics.RingHoms
+public import Mathlib.Topology.Instances.ZMod
+import Mathlib.Data.EReal.Inv
 
 /-!
 # First continuous cohomology of the p-adic integers

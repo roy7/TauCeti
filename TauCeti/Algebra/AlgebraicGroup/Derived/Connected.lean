@@ -6,13 +6,20 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Connected.AlgebraicallyClosed
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Connected
+import TauCeti.Algebra.AlgebraicGroup.Connected.AlgebraicallyClosed
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Connected
 import Mathlib.RingTheory.FiniteStability
 import TauCeti.Algebra.AlgebraicGroup.Connected.Comultiplication
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Comap
 import TauCeti.AlgebraicGeometry.AugmentationPoint.ConnectedComponent
 import TauCeti.RingTheory.FiniteType.PointSeparation
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Connectedness of the derived subgroup

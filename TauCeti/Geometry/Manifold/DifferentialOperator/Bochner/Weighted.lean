@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Bochner.Basic
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Riemannian
+import TauCeti.Geometry.Manifold.DifferentialOperator.Bochner.Basic
+import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Riemannian
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.Exp
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.NormedSpace
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.InnerProductSpace
+public import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Basic
+import TauCeti.Geometry.Manifold.Riemannian.DivergenceTheorem.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The weighted Laplacian and its Bochner connection

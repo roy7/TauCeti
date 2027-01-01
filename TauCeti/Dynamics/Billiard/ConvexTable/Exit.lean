@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.ConvexTable
+import TauCeti.Dynamics.Billiard.ConvexTable
 public import TauCeti.Dynamics.Billiard.ClosedCylinder
 public import TauCeti.Dynamics.Billiard.ConvexTable.Region
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Chords and exit points of a convex table

@@ -10,8 +10,8 @@ public import Mathlib.Topology.Category.Profinite.Nobeling.Induction
 public import TauCeti.Condensed.Discrete.LocallyConstant
 public import TauCeti.Condensed.Discrete.Module
 public import TauCeti.Condensed.Free
-public import TauCeti.Condensed.Solid
-public import TauCeti.Topology.Category.Profinite.Extend
+import TauCeti.Condensed.Solid
+import TauCeti.Topology.Category.Profinite.Extend
 public import TauCeti.Topology.LocallyConstant.FinsuppEquiv
 
 /-!

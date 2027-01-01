@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Seamed.Action
 import TauCeti.Geometry.Manifold.SmoothApprox.SeamedPath
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Every point of the covers of seamed paths comes from a smooth reference cylinder

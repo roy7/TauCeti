@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Composition
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Narrow.Equivalence
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Composition
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Narrow.Equivalence
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Narrow.Class
 
 /-!
 # Dirichlet composition and the principal form in the narrow Picard group

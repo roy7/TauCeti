@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.LeftDual
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.DoubleOrthogonal
-public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Congr
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Congr
 
 /-!
 # Left quadratic duals and the mixed double quadratic quotient

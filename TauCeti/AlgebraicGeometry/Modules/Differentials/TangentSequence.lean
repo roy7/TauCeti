@@ -5,11 +5,13 @@ Authors: The Tau Ceti Contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Cotangent.Sequence
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Cotangent.Sequence
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Restriction
 import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Coherence
 import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Pullback
 import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.ShortExact
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Pullback
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # The tangent sequence of a smooth morphism

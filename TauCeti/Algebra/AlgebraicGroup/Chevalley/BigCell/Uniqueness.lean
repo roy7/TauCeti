@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Opposite
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Positive.Blocks
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Uniqueness of Chevalley big-cell factors

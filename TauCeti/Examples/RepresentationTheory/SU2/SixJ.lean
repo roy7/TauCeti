@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recoupling.ThreeJ
-public import TauCeti.RepresentationTheory.SU2.ClebschGordan.SixJ.Regge
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recoupling.ThreeJ
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.SixJ.Regge
 
 /-!
 # Checks for the 6-j symbol through 3-j symbols and for its Regge symmetry

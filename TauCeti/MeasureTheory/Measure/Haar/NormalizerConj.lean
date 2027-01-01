@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.IndexRatio
-public import TauCeti.Topology.Algebra.Group.Conjugacy
-public import TauCeti.Topology.Instances.NNReal
+import TauCeti.MeasureTheory.Measure.Haar.IndexRatio
+import TauCeti.Topology.Algebra.Group.Conjugacy
+import TauCeti.Topology.Instances.NNReal
+import TauCeti.MeasureTheory.Measure.Haar.MulEquivHaarChar
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.Modulus.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.MulEquivHaarChar
 
 /-!
 # Haar measures of a subgroup under conjugation by its normaliser

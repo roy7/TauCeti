@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.ReesAlgebra.Extended
 public import Mathlib.RingTheory.Localization.Away.Basic
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Localization of the extended Rees algebra

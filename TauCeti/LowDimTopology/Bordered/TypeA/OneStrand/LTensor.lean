@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.LTensor
 public import TauCeti.LowDimTopology.Bordered.TypeA.OneStrand
 import TauCeti.LinearAlgebra.Multilinear.TensorProduct
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The module of three points tensored with a second algebra

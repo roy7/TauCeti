@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Elliptic
-public import TauCeti.Geometry.Symplectic.WeightDecomposition
+import TauCeti.Geometry.Symplectic.WeightDecomposition
+import TauCeti.Geometry.Symplectic.PolarCompatible
+import TauCeti.Algebra.Lie.SkewAdjoint
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Williamson's normal form of a positive definite quadratic Hamiltonian

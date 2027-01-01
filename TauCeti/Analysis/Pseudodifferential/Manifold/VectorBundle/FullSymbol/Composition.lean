@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FullSymbol.Basic
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.SmulLeft
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.SmulLeft
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Pseudodifferential.Composition.Parametrix
 import TauCeti.Analysis.Pseudodifferential.Composition.Quantization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The full symbol of a composition of operators between bundles

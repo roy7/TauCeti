@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
 public import TauCeti.AlgebraicTopology.Singular.Twisted.CompactSupport.Relative
 public import TauCeti.Topology.VectorBundle.MayerVietoris.Twisted
-public import TauCeti.Topology.VectorBundle.ZeroSection
+import TauCeti.Topology.VectorBundle.ZeroSection
 import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Twisted homology of the Thom pair over finite trivializing unions

@@ -9,10 +9,11 @@ public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
 public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 public import Mathlib.Topology.Category.TopCat.Monoidal
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Cross
-public import TauCeti.Algebra.Homology.Monoidal.Summand
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
 public import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
 public import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Chains
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The cubical cross product as a chain map

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.RootsOfUnity.NthRoots
-public import TauCeti.Algebra.Polynomial.XPow.SubC
-public import TauCeti.FieldTheory.Galois.Compositum
+import TauCeti.RingTheory.RootsOfUnity.NthRoots
+import TauCeti.Algebra.Polynomial.XPow.SubC
+import TauCeti.FieldTheory.Galois.Compositum
 import TauCeti.FieldTheory.Kummer.Solvable
 import Mathlib.FieldTheory.KummerExtension
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.GroupTheory.Solvable
+public import Mathlib.FieldTheory.Normal.Defs
+public import Mathlib.FieldTheory.SplittingField.IsSplittingField
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Adjoining a radical and roots of unity

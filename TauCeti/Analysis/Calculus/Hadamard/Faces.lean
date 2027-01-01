@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Fintype.Powerset
-public import TauCeti.Analysis.Calculus.Hadamard.Hyperplane
+import TauCeti.Analysis.Calculus.Hadamard.Hyperplane
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Topology.Algebra.Module.Baire
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Smooth expansion over coordinate faces

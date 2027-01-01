@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Gluing
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Restriction
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Restriction
 public import TauCeti.AlgebraicGeometry.Modules.Tilde.Pushforward.Basic
 public import TauCeti.Geometry.Toric.Algebraic.BaseChange.Fan
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Divisor.Sections
 import TauCeti.AlgebraicGeometry.Modules.Restriction.Pushforward
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Separation
 
 /-!
 # The sheaf of an invariant divisor on a toric scheme

@@ -7,11 +7,13 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.IsDiag
 public import TauCeti.Algebra.AlgebraicGroup.CharacterVariety.ReductiveHom
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Points
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Points
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Points
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Points
 import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.OfGL.Semisimple
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+public import TauCeti.RepresentationTheory.OfGL
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
 
 /-!
 # Reductive homomorphisms to `GLₙ` and `SLₙ`

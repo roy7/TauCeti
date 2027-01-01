@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Quaternion.Unitary.Sphere
-public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+public import TauCeti.Topology.Circle.Loop
 
 /-!
 # The free loop space of the three-sphere

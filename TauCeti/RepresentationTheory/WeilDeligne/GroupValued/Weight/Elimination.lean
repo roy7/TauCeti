@@ -7,9 +7,15 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.WeightExcess
 public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.HyperbolicShift.Classification
-public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Weight.Array
-public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Weight.Neutral
+import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Weight.Array
+import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Weight.Neutral
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation.Equivariance
+public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Pure
+import TauCeti.RepresentationTheory.WeilDeligne.WeightArray
+import Mathlib.Algebra.Order.Star.Int
+import Mathlib.RingTheory.RegularLocalRing.Defs
+public import TauCeti.Algebra.Lie.RestrictScalars
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Elimination of extraneous points

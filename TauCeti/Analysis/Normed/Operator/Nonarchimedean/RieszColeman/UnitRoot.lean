@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.FiniteSlope
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.FiniteSlope
 import TauCeti.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Analysis.Normed.Operator.Restrict
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.PrModule
+import TauCeti.NumberTheory.NewtonPolygon.Preparation
+public import TauCeti.RingTheory.PowerSeries.Entire.Preparation
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.Basic
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
+public import TauCeti.NumberTheory.NewtonPolygon.Multiplicity
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The operator norm bounds the slopes, and the unit-root part

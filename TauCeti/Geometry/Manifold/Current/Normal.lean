@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Current.Boundary
 public import TauCeti.Geometry.Manifold.Current.Dirac
-public import TauCeti.Geometry.Manifold.Current.Mass
+import TauCeti.Geometry.Manifold.Current.Mass
 
 /-!
 # Normal and locally normal currents on a Riemannian manifold

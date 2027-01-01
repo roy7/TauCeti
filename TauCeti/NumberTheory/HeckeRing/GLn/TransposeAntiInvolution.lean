@@ -6,8 +6,13 @@ Authors: Chris Birkbeck
 module
 
 public import TauCeti.NumberTheory.HeckeRing.Commutativity
-public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Cosets
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
+import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Cosets
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
+public import TauCeti.NumberTheory.HeckeRing.GLn.Basic
+public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Commutativity of the `GL_n` Hecke ring

@@ -10,6 +10,9 @@ import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import TauCeti.Analysis.Holder.Directional
 import TauCeti.Geometry.Manifold.ContMDiff.Holder.ChartRange
+import TauCeti.Analysis.Holder.CompLinear
+import TauCeti.Analysis.Holder.Jet.Bounds
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # The class `C^{k,α}_loc` on an open subset of a normed space

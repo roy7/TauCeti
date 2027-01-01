@@ -12,6 +12,8 @@ import TauCeti.Combinatorics.Enumerative.Stirling.Basic
 import TauCeti.Combinatorics.Enumerative.Stirling.GeneratingFunction
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
+import TauCeti.RingTheory.Polynomial.Pochhammer
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Stirling numbers as symmetric functions of consecutive integers

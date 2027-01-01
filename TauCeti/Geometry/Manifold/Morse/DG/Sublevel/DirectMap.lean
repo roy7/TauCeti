@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.Restrict.DirectMap
-public import TauCeti.Geometry.Manifold.Morse.DG.Identity
+import TauCeti.Algebra.Homology.DG.Twisted.Restrict.DirectMap
+import TauCeti.Geometry.Manifold.Morse.DG.Identity
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel
+import TauCeti.AlgebraicTopology.DGLocalSystem.ContinuationQuasiIso
+public import TauCeti.Algebra.Homology.DG.Twisted.Restrict.Map
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The DG Morse direct map of sublevel pairs

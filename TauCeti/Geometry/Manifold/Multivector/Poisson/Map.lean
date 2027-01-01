@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Multivector.Bivector
 public import TauCeti.Geometry.Manifold.Multivector.Prod
+import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 
 /-!
 # Poisson maps

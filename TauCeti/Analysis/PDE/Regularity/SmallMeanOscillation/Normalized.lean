@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.SmallMeanOscillation
+import TauCeti.Analysis.PDE.Regularity.SmallMeanOscillation
+public import TauCeti.Analysis.Sobolev.D1p0.Basic
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The `W^{1,p}` estimates for coefficients of small mean oscillation, normalized by `λ`

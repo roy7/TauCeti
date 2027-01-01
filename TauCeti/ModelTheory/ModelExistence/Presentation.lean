@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.ModelExistence.Morleyization
-public import TauCeti.ModelTheory.Semantics
+import TauCeti.ModelTheory.Semantics
 
 /-!
 # First-order presentations of infinitary fragments

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Regular
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Regular
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Parameter
-import TauCeti.FieldTheory.RatFunc.Map
+public import TauCeti.FieldTheory.RatFunc.Map
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.FractionField
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
 
 /-!
 # Maps over `k(t)` after a regular extension of constants

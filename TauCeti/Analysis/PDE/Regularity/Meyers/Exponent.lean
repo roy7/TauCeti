@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Meyers.Cylinder
+import TauCeti.Analysis.PDE.Regularity.Meyers.Cylinder
+public import TauCeti.Analysis.PDE.Regularity.Meyers.Example
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The exponent in Meyers' theorem degenerates with the ellipticity ratio

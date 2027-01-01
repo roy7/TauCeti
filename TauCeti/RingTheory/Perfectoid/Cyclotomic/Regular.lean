@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Level
-public import TauCeti.RingTheory.WittVector.RegularSequence
+import TauCeti.RingTheory.WittVector.RegularSequence
 
 import Mathlib.RingTheory.WittVector.Complete
 import Mathlib.RingTheory.WittVector.Identities
 import TauCeti.RingTheory.Regular.PrimePair
 import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+import TauCeti.RingTheory.Perfectoid.Untilt
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Regular.RegularSequence
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Regularity of the cyclotomic periods

@@ -10,6 +10,10 @@ public import TauCeti.Geometry.ScatteringDiagram.SkewLattice.Ray
 import Mathlib.LinearAlgebra.FreeModule.Finite.Quotient
 import Mathlib.LinearAlgebra.Matrix.Diagonal
 import TauCeti.Geometry.ScatteringDiagram.SkewLattice.AdaptedBasis
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity
 
 /-!
 # A fractional rank-two skew lattice datum

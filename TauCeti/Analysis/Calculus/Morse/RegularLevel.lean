@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.ConnectingOrbit
-public import TauCeti.Analysis.Calculus.Gradient
+import TauCeti.Dynamics.Flow.ConnectingOrbit
+import TauCeti.Analysis.Calculus.Gradient
 import Mathlib.Algebra.Module.LinearMap.DivisionRing
+public import TauCeti.Dynamics.Flow.Stable
+public import Mathlib.Analysis.Calculus.Gradient.Basic
 
 /-!
 # Regular levels along connecting gradient trajectories

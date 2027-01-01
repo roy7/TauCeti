@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.CriticalPairing
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Torsor.Turaev.Localization
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Torsor.Turaev.Localization
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Torsor.Turaev
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntCohomology
+public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Changing some trajectories of a critical pairing

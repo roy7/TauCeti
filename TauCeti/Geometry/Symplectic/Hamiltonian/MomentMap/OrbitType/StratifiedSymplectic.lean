@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.StratifiedSpace
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Stratification
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Stratification
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.SingularPoisson.SmoothFunctions
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Poisson.SmoothFunctions
 import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.Topology.Algebra.ProperAction.SubMulAction
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.OrbitType
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.ProperAction.Orbit
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The singular reduced space is a stratified symplectic space

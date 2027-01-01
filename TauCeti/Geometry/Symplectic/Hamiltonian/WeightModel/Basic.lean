@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Darboux.EuclideanBasis
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
+import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.Complex
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
@@ -20,6 +20,8 @@ import TauCeti.Geometry.Convex.Cone.Basis
 import TauCeti.Analysis.Normed.Group.Prod
 import TauCeti.Data.Set.Card
 import TauCeti.LinearAlgebra.Basis.NonnegRepr.Integral
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The weight model of a torus action at a fixed point

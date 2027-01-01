@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.SpecialIsogeny.RootSubgroup
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.TorusCentralizer
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.WeightTorus
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Weyl.Relations
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Weyl.Square
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.SpecialIsogeny.RootSubgroup
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.TorusCentralizer
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.WeightTorus
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Weyl.Relations
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Weyl.Square
+public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Weyl.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Weyl.Basic
+public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.QuotientSpecialIsogeny
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Group.Subgroup.Normalizer
 
 /-!
 # Weyl representatives fixed by the exceptional F₄ isogeny

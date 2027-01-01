@@ -10,6 +10,7 @@ public import TauCeti.MeasureTheory.MeasurableSpace.Multiset
 public import Mathlib.MeasureTheory.Measure.GiryMonad
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
+import TauCeti.Combinatorics.ButcherTree.Finite
 
 /-!
 # Markov branching families of random rooted trees

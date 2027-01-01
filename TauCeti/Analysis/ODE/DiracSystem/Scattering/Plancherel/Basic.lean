@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Logarithm
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Logarithm
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 import TauCeti.Analysis.ODE.DiracSystem.Scattering.HighFrequency
 import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The finite-time Dirac Plancherel identity

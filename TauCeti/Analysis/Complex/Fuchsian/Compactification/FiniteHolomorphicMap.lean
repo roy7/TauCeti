@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Elliptic.LocalMultiplicity
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Elliptic.LocalMultiplicity
 public import TauCeti.Analysis.Complex.RiemannSurface.Degree
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.Fiber
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Holomorphic
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Map
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bundled finite holomorphic maps of compactified Fuchsian quotients

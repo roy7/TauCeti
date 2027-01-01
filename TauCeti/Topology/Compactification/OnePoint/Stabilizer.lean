@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
-public import TauCeti.Topology.Compactification.OnePoint.MultipleTransitivity
+import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+import TauCeti.Topology.Compactification.OnePoint.MultipleTransitivity
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SpecialLinear
+public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+public import Mathlib.LinearAlgebra.AffineSpace.AffineEquiv
 
 /-!
 # Stabilizers of one, two and three points of the projective line

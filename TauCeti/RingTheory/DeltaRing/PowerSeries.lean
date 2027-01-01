@@ -8,9 +8,9 @@ module
 public import Mathlib.RingTheory.PowerSeries.Expand
 public import TauCeti.Algebra.Ring.QInteger
 public import TauCeti.NumberTheory.Padics.CyclotomicPowerSeries
-public import TauCeti.RingTheory.DeltaRing.Basic
+import TauCeti.RingTheory.DeltaRing.Basic
 public import TauCeti.RingTheory.DeltaRing.Distinguished
-public import TauCeti.RingTheory.PowerSeries.Frobenius.Basis
+import TauCeti.RingTheory.PowerSeries.Frobenius.Basis
 import Mathlib.RingTheory.AdicCompletion.Completeness
 import TauCeti.RingTheory.DeltaRing.QDividedPower
 import TauCeti.RingTheory.PowerSeries.Dvd

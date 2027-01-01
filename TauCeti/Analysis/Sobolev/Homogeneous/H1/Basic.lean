@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Analysis.Distribution.TestFunction.Lp
 public import TauCeti.Analysis.Sobolev.D1p0.Range
-public import TauCeti.MeasureTheory.Function.Lp.Complexification
+import TauCeti.MeasureTheory.Function.Lp.Complexification
 import TauCeti.Analysis.Distribution.TestFunction.Postcomp
 import TauCeti.MeasureTheory.Measure.Restrict
+public import TauCeti.Analysis.InnerProductSpace.Complexification
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The complex homogeneous Sobolev space `\dot H^1(E)`

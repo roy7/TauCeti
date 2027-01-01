@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Projectivization.Collinear
-public import TauCeti.LinearAlgebra.Projectivization.Independence
+import TauCeti.LinearAlgebra.Projectivization.Independence
 import Mathlib.GroupTheory.CosetCover
 import TauCeti.LinearAlgebra.Dimension.ProperSubspace
 import TauCeti.LinearAlgebra.LinearIndependent.Basic
 import TauCeti.LinearAlgebra.Projectivization.Collinear
+public import Mathlib.LinearAlgebra.Projectivization.Independence
+import TauCeti.LinearAlgebra.Projectivization.Basic
+public import Mathlib.LinearAlgebra.Projectivization.Action
 
 /-!
 # Points of a projective space in general position

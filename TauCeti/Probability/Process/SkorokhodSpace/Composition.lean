@@ -19,6 +19,8 @@ import TauCeti.Probability.Process.SkorokhodSpace.LogSlope.Interpolation
 import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 import TauCeti.Topology.Order.Cadlag.Jumps
 import TauCeti.Topology.Order.Monotone.GeneralizedInverse
+import TauCeti.Probability.Process.SkorokhodSpace.LogConvergence
+import TauCeti.Topology.Order.Cadlag
 
 /-!
 # Composition of a càdlàg path with a clock

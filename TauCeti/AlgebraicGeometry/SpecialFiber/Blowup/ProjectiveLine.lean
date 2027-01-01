@@ -6,10 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.SpecialFiber
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Blowup.RationalPoint
+import TauCeti.AlgebraicGeometry.SpecialFiber.Blowup.RationalPoint
 import TauCeti.AlgebraicGeometry.Blowup.Modification
 import TauCeti.AlgebraicGeometry.Blowup.Regular
 import TauCeti.Data.Fin.VecNotation
+public import TauCeti.AlgebraicGeometry.SpecialFiber.Blowup.IntersectionMatrix
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Regular
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Infinity
+import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
+public import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.KrullDimension.PID
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Blowing up `ℙ¹` over a discrete valuation ring twice

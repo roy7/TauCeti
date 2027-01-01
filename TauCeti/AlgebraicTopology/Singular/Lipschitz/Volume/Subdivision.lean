@@ -11,6 +11,7 @@ import TauCeti.AlgebraicTopology.Singular.Subdivision.Geometry
 import TauCeti.MeasureTheory.Constructions.PiLp
 import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
 import TauCeti.MeasureTheory.Integral.FiberCardinality
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Volume under affine subdivision of Lipschitz simplices

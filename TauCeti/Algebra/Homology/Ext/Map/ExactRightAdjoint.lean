@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.Map.Injective
+import TauCeti.Algebra.Homology.Ext.Map.Injective
 import Mathlib.CategoryTheory.Abelian.ShortExact
 import Mathlib.CategoryTheory.Functor.ReflectsIso.Balanced
 import TauCeti.CategoryTheory.Adjunction.IsoUnit
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 
 /-!
 # First extension groups and an exact faithful right adjoint

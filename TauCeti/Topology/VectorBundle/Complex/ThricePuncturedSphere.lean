@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Basic
-public import TauCeti.Topology.VectorBundle.Contractible
+import TauCeti.Topology.VectorBundle.Contractible
 public import TauCeti.Topology.Circle.Normalize
 import Mathlib.Analysis.Convex.Contractible
 import Mathlib.Topology.EMetricSpace.Paracompact
 import TauCeti.AlgebraicTopology.ThricePuncturedSphere.ClosedHalfPlanes
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.Connected
 import TauCeti.Analysis.SpecialFunctions.Ramp
+public import Mathlib.Topology.VectorBundle.Basic
 
 /-!
 # Complex vector bundles along the thrice-punctured sphere are trivial

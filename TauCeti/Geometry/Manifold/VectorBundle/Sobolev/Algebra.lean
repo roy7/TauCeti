@@ -14,7 +14,11 @@ import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Lp
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.LowerExponent
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HomMultiplication.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.LocalRep
-import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.Algebra.Order.Star.Real
+public import TauCeti.Analysis.Normed.Operator.Basic
+public import TauCeti.Topology.Algebra.Module.Submodule
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The algebra property of Sobolev spaces of sections

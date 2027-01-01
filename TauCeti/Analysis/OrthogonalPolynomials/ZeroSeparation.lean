@@ -5,7 +5,7 @@ Authors: Bastiaan J Braams
 -/
 module
 
-public import TauCeti.Analysis.OrthogonalPolynomials.System
+import TauCeti.Analysis.OrthogonalPolynomials.System
 public import TauCeti.Analysis.OrthogonalPolynomials.Zeros
 import TauCeti.Analysis.OrthogonalPolynomials.GaussQuadrature
 

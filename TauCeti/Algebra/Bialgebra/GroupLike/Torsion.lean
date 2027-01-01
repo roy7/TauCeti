@@ -7,9 +7,11 @@ module
 
 public import Mathlib.GroupTheory.Torsion
 public import Mathlib.RingTheory.HopfAlgebra.GroupLike
-public import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
-public import TauCeti.Algebra.MonoidAlgebra.Torsion
+import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
+import TauCeti.Algebra.MonoidAlgebra.Torsion
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Torsion in groups of group-like elements

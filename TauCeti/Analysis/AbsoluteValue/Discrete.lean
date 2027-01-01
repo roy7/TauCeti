@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.AbsoluteValue.ValuationSubring
 public import TauCeti.RingTheory.Valuation.Approximation
-public import TauCeti.Topology.Algebra.GroupWithZero.Order
+import TauCeti.Topology.Algebra.GroupWithZero.Order
 import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 import Mathlib.Topology.Algebra.Order.ArchimedeanDiscrete
 import TauCeti.Algebra.GroupWithZero.Range

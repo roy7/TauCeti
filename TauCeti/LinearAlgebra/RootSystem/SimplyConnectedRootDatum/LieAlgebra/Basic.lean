@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.RootSystem.GeckConstruction.Basis
-public import TauCeti.Algebra.Lie.Basis.Cartan
-public import TauCeti.Algebra.Lie.Basis.Reindex
+import TauCeti.Algebra.Lie.Basis.Cartan
+import TauCeti.Algebra.Lie.Basis.Reindex
 import TauCeti.Algebra.Lie.Weights.Automorphism
 public import TauCeti.LinearAlgebra.RootSystem.GeckConstruction.ChevalleyInvolution
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The pinned split Lie algebra of a Dynkin type

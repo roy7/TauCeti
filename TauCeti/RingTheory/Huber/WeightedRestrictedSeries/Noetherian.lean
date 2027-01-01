@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
 
 import TauCeti.RingTheory.Huber.Completion.Noetherian
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Basic
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Monomial
 
 /-!
 # Noetherianity of the ring of definition of `A⟨X⟩_T` modulo its ideal of definition

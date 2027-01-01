@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.Hyperbolic.Distance
-public import TauCeti.Analysis.Complex.Conformal.Moebius
-public import TauCeti.Analysis.SpecialFunctions.Artanh
+import TauCeti.Analysis.Complex.Conformal.Moebius
+import TauCeti.Analysis.SpecialFunctions.Artanh
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The triangle inequality for the hyperbolic distance on the unit disc

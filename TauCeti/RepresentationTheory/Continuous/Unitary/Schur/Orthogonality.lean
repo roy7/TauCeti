@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearMap
-public import TauCeti.RepresentationTheory.Continuous.Unitary.FormalDegree
+import TauCeti.Analysis.InnerProductSpace.LinearMap
+import TauCeti.RepresentationTheory.Continuous.Unitary.FormalDegree
 public import TauCeti.RepresentationTheory.Continuous.Unitary.SquareIntegrable
 public import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.L2Space
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Coefficient maps and Schur orthogonality for a representation with a formal degree

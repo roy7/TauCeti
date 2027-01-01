@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Cohomology
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Cohomology
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Minimal
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Transfer.Perturbation
-public import TauCeti.Algebra.Homology.Contraction.TensorTrick.Perturbation.Basic
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Transfer.Perturbation
+import TauCeti.Algebra.Homology.Contraction.TensorTrick.Perturbation.Basic
+public import TauCeti.Algebra.Homology.Contraction.Perturbation
+import TauCeti.Algebra.Homology.Contraction.TensorTrick.Filtration
+public import TauCeti.Algebra.Homology.Contraction.TensorTrick
+public import TauCeti.Algebra.Homology.AInfinity.Algebra.BarDifferential
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homological transfer of A-infinity structures

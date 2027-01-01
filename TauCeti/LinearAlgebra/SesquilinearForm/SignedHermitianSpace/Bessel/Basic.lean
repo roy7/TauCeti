@@ -11,6 +11,7 @@ public import Mathlib.GroupTheory.Subgroup.Centralizer
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.RelevantPair.Basic
 public import TauCeti.LinearAlgebra.Span.Flag
 import TauCeti.GroupTheory.SemidirectProduct
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Bessel subgroup and the Bessel character of a framed relevant pair

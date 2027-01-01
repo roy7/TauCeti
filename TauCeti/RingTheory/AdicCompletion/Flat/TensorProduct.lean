@@ -13,6 +13,7 @@ import Mathlib.RingTheory.Finiteness.Cardinality
 import TauCeti.RingTheory.AdicCompletion.Exactness
 import TauCeti.RingTheory.AdicCompletion.Finite
 import TauCeti.RingTheory.Flat.TensorProduct
+import TauCeti.RingTheory.AdicCompletion.Pi
 
 /-!
 # Tensor products of finite modules with flat complete modules

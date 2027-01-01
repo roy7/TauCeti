@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Concatenation.Limit
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Concatenation.Limit
 public import TauCeti.Analysis.ODE.DiracSystem.Scattering.NonlinearFourier.Basic
 import TauCeti.Analysis.Complex.Conformal.PseudoHyperbolic
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Function.LpSeminorm.Translation
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering.BoundaryTransmission
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The concatenation law for the scattering data at the boundary

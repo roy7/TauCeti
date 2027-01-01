@@ -7,8 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.RingTheory.Artinian.Defs
-public import TauCeti.CategoryTheory.Preadditive.BiproductEnd.Matrix
-public import TauCeti.CategoryTheory.Preadditive.Radical.Quotient.Category
+import TauCeti.CategoryTheory.Preadditive.BiproductEnd.Matrix
+import TauCeti.CategoryTheory.Preadditive.Radical.Quotient.Category
 import Mathlib.RingTheory.Artinian.Ring
 import Mathlib.RingTheory.LittleWedderburn
 import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Basic
@@ -18,6 +18,8 @@ import TauCeti.RingTheory.Jacobson.TNilpotent
 import TauCeti.RingTheory.LocalRing.Residue
 import TauCeti.RingTheory.Nilpotent.Card
 import TauCeti.RingTheory.Nilpotent.Pi
+public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
+public import TauCeti.CategoryTheory.Preadditive.Endomorphism
 
 /-!
 # The endomorphism ring of a biproduct modulo its radical

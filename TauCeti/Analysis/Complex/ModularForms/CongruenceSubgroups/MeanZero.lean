@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.LaplacianKernel
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Reducing
+import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.LaplacianKernel
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Reducing
 public import TauCeti.MeasureTheory.Function.L2Space.MeanZero
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
+public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.FriedrichsLaplacian
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The mean-zero subspace of `L²(Γ \ ℍ)`

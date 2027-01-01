@@ -11,6 +11,7 @@ public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 import TauCeti.Algebra.Coalgebra.Subcomodule.Noetherian
 import TauCeti.Algebra.Module.LocalizedModule.Submodule
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Stable lattices in comodules

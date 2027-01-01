@@ -7,6 +7,10 @@ module
 
 public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
 import TauCeti.NumberTheory.Padics.Factorial
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Cauchy products in the dual Amice stage norms

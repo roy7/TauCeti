@@ -8,13 +8,16 @@ module
 public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 public import TauCeti.Analysis.Complex.Circle.PolarCurve
 public import TauCeti.Geometry.Contact.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 public import TauCeti.Geometry.Manifold.Flow.Basic
 public import TauCeti.Geometry.Manifold.VectorField.Transverse
 public import TauCeti.Geometry.Symplectic.Liouville.Radial.Basic
 import Mathlib.Order.Monotone.Union
 import TauCeti.Geometry.Manifold.Flow.NormedSpace
 import TauCeti.Geometry.Symplectic.Liouville.ContactType
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A spiral with no Liouville collar of uniform width

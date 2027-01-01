@@ -5,10 +5,11 @@ Authors: pi
 -/
 module
 
-public import TauCeti.Algebra.CharP.Interval
-public import TauCeti.Algebra.QuadraticAlgebra.CoordinateSet
+import TauCeti.Algebra.CharP.Interval
+import TauCeti.Algebra.QuadraticAlgebra.CoordinateSet
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.Algebra.QuadraticAlgebra.Basic
 
 /-!
 # Reduction of coordinate rectangles

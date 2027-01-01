@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Map
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Map
 
 import Mathlib.Tactic.Linarith
 import TauCeti.LinearAlgebra.Quotient.Basic
 import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Quotient
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Basic
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.Submodule
 
 /-!
 # Supermodularity of the degree

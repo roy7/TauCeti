@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Orbit
 import TauCeti.CategoryTheory.Sites.EpiMono
 import TauCeti.CategoryTheory.Subfunctor.Pullback
 import TauCeti.RingTheory.WittVector.Defs
+public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.FiniteJet.Basic
 
 /-!
 # Rigidified Witt vector lattices over the Witt vector affine Grassmannian

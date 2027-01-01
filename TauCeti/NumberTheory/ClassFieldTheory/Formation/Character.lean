@@ -6,9 +6,11 @@ Authors: Claude, Codex
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Basic
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Character
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Character
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.CharacterCarry
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Character classes for the Artin map of a finite normal layer

@@ -7,10 +7,14 @@ module
 
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Restriction
 public import TauCeti.RingTheory.Huber.StronglyNoetherian
-public import TauCeti.RingTheory.Huber.WeightedEval.Quotient
+import TauCeti.RingTheory.Huber.WeightedEval.Quotient
 
 import TauCeti.RingTheory.Huber.ClosedSubmodule
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PowerBounded
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.Topology.Algebra.Ring.Ideal
 
 /-!
 # The Laurent quotient of a numerator enlargement, and the maps between it and `A⟨T'/s⟩`

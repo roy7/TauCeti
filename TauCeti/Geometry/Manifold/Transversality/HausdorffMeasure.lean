@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.RegularValue
-public import TauCeti.MeasureTheory.Function.Coarea.Eilenberg
+import TauCeti.MeasureTheory.Function.Coarea.Eilenberg
 public import Mathlib.Topology.UnitInterval
 import TauCeti.Geometry.Manifold.Flow.SpanningFamily
 import TauCeti.Geometry.Manifold.SmoothApprox.ClosedBall
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Geometry.Manifold.Submersion.HausdorffMeasure
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.MeasureTheory.Measure.Hausdorff
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.RingTheory.Finiteness.Prod
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # General position with respect to a set of locally finite Hausdorff measure

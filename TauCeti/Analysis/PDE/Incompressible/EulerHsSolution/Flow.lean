@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.CauchyFormula
-public import TauCeti.Analysis.PDE.Incompressible.Circulation
+import TauCeti.Analysis.PDE.Incompressible.CauchyFormula
+import TauCeti.Analysis.PDE.Incompressible.Circulation
 public import TauCeti.Analysis.PDE.Incompressible.EulerHsSolution
-public import TauCeti.Dynamics.Flow.Volume
+import TauCeti.Dynamics.Flow.Volume
+import TauCeti.Analysis.Sobolev.BesselPotential.Complexification
+public import TauCeti.Analysis.PDE.Incompressible.Vorticity.Basic
+public import TauCeti.Dynamics.Flow.Interval
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.CrossProduct
+public import Mathlib.MeasureTheory.Integral.CurveIntegral.Basic
 
 /-!
 # The flow of an `Hˢ` solution of the Euler equations and the transport of vorticity

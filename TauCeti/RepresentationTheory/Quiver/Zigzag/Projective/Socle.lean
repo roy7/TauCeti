@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.CartanMap
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Loewy
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Loewy
 import Mathlib.CategoryTheory.Preadditive.Schur
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Radical
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The graded socle of a zigzag vertex projective

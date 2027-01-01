@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.ChartQuantization.Basic
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Quantization
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Quantization
+public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Balakrishnan
 
 /-!
 # Chart quantizations of Balakrishnan integrals of weakly parameter-dependent symbols

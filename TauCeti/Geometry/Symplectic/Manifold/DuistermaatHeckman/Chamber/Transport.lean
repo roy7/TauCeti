@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Level.Trivialization
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Level.Trivialization
 import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.BasicCohomology
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Level.Trivialization
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RegularLevel
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The transport of the cohomology of reduced orbifolds over a chamber

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.ObjectProperty.Map
-public import TauCeti.CategoryTheory.Triangulated.Slicing.Filtration.Map
+import TauCeti.CategoryTheory.ObjectProperty.Map
+import TauCeti.CategoryTheory.Triangulated.Slicing.Filtration.Map
 public import TauCeti.CategoryTheory.Triangulated.Slicing.Metric
 import TauCeti.CategoryTheory.EssentialImage
 import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms

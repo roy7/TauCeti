@@ -10,6 +10,8 @@ public import TauCeti.KnotTheory.Grid.SmallGrid.Gradings
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
 import TauCeti.KnotTheory.Grid.Rectangle.Count
 import Mathlib.Tactic.FinCases
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The simply blocked differential of the two-by-two unknot

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Matrix.Mul
-public import TauCeti.Data.Fin.Tuple.Basic
+import TauCeti.Data.Fin.Tuple.Basic
 
 /-!
 # De Bruijn graphs and their adjacency powers

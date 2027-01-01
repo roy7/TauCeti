@@ -11,6 +11,7 @@ public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.B.Datum
 public import TauCeti.RepresentationTheory.Spin.Weight
 import TauCeti.Data.Fin.Basic
 import TauCeti.LinearAlgebra.Matrix.Cartan.Chain
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Type `B` spin weights in the simply connected character lattice

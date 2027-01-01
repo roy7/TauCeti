@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Algebra.Opposite
 public import Mathlib.RingTheory.TensorProduct.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Trace
+import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Trace
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Trace
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Decomposition
 
 /-!
 # The Casimir element of the componentwise zigzag algebra

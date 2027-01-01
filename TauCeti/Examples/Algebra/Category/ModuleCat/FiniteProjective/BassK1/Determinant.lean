@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.BassK1.Determinant
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.BassK1.Determinant
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.BassK1.Transfer
+public import TauCeti.Algebra.Module.Opposite
+public import TauCeti.RingTheory.Norm.Projective
 
 /-!
 # The determinant of the transfer along a projection `k × l → k`

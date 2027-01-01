@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Integral.Basic
+import TauCeti.Analysis.Pseudodifferential.Integral.Basic
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Contour
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Sobolev
 import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
 import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
+public import TauCeti.Analysis.Pseudodifferential.Sobolev
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Quantization of contour integrals of parameter-dependent symbols

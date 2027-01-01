@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Dagger.IntegralWashnitzer.AnalyticSubst
+import TauCeti.RingTheory.Dagger.IntegralWashnitzer.AnalyticSubst
 import Mathlib.RingTheory.AdicCompletion.Noetherian
 import Mathlib.RingTheory.Ideal.Quotient.Noetherian
 import TauCeti.RingTheory.Dagger.IntegralWashnitzer.Noetherian
+public import TauCeti.RingTheory.Dagger.IntegralWashnitzer.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weakly complete finitely generated algebras

@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Index
-public import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.QuadraticIndex
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Index
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.QuadraticIndex
 public import TauCeti.Analysis.InnerProductSpace.Calculus
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Algebra.Order.Floor.Ring
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Quadratic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of the quadratic model pair of pants at every slope

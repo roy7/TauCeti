@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.Equiv.AutCongr
-public import TauCeti.LinearAlgebra.End.ScalarExtension
+import TauCeti.LinearAlgebra.End.ScalarExtension
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
+public import Mathlib.LinearAlgebra.TensorProduct.Tower
 
 /-!
 # Conjugation and change of value algebra for automorphisms of a scalar extension

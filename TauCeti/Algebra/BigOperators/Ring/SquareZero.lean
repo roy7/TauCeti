@@ -9,8 +9,8 @@ public import Mathlib.Algebra.BigOperators.Ring.Finset
 public import Mathlib.Data.Finset.NoncommProd
 public import Mathlib.Data.Finset.Powerset
 public import Mathlib.Data.Nat.Factorial.Basic
-public import TauCeti.Algebra.BigOperators.Finset.Powerset
-public import TauCeti.Algebra.Ring.SquareZero
+import TauCeti.Algebra.BigOperators.Finset.Powerset
+import TauCeti.Algebra.Ring.SquareZero
 import Mathlib.Algebra.Module.NatInt
 
 /-!

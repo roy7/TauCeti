@@ -12,6 +12,7 @@ import TauCeti.Combinatorics.SimpleGraph.Degree
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.PerronFrobenius
 import TauCeti.Combinatorics.SimpleGraph.Spectrum.CompleteMultipartite
 import TauCeti.Combinatorics.SimpleGraph.Star
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Hong's bound on the largest adjacency eigenvalue

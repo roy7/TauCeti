@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.Rectifiable.Integral.Basic
-public import TauCeti.Analysis.Distribution.Flat.Simplex.Pushforward
+import TauCeti.Analysis.Distribution.Flat.Simplex.Pushforward
 public import TauCeti.Analysis.Distribution.TestFunction.CubicalGrid
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
 import TauCeti.Analysis.Distribution.Rectifiable.CubicalGrid
 import TauCeti.Analysis.Distribution.Flat.Simplex.Boundary
 import TauCeti.MeasureTheory.Integral.FullSimplex
+public import TauCeti.Analysis.Distribution.Flat.Lipschitz.Pushforward
+public import TauCeti.Analysis.Distribution.TestFunction.SimplexCurrent
+public import TauCeti.MeasureTheory.Function.AreaFormula.Multiplicity
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Integrality of Lipschitz simplex currents in low and top dimension

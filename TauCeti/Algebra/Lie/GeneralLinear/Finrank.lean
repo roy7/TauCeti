@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.Basic
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
 
 import Mathlib.LinearAlgebra.Dimension.Finite
 import TauCeti.LinearAlgebra.Dual.Lemmas
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # The dimension of the special linear Lie algebra

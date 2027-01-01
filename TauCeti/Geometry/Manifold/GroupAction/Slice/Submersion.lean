@@ -10,6 +10,7 @@ public import Mathlib.Geometry.Manifold.Algebra.SMul
 import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Geometry.Manifold.Submersion.Split
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Sweeping a slice by a Lie group action

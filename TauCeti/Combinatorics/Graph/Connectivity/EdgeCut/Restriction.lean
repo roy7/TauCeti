@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
+import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
+public import Mathlib.Combinatorics.Graph.Connected.EdgeCut
 
 /-!
 # Edge cuts under vertex restriction

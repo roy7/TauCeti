@@ -12,6 +12,7 @@ import TauCeti.Algebra.Regular.SMul
 import TauCeti.LinearAlgebra.TensorProduct.Quotient
 import TauCeti.RingTheory.Flat.QuotientIdeal
 import TauCeti.RingTheory.Grassmannian.BaseChange
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 
 /-!
 # Grassmannian points of a reduction `M ⧸ I • M`

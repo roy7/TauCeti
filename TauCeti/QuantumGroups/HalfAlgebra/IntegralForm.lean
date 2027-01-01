@@ -7,7 +7,7 @@ module
 
 public import TauCeti.QuantumGroups.HalfAlgebra.Reversal
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
 public import TauCeti.RingTheory.GradedAlgebra.Subalgebra
 
 import Mathlib.Algebra.Algebra.Subalgebra.MulOpposite

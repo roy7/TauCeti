@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Condensation.DeletionCriterion
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Deleting the largest letter: sequences of sums and uniformity over the sums

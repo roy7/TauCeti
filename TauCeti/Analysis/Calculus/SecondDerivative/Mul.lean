@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.SecondDerivative
+import TauCeti.Analysis.Calculus.SecondDerivative
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Second derivatives of products at a common second-order zero

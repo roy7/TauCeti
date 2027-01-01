@@ -5,12 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Infinity
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Regular
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Irreducible
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Reduced
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Infinity
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Regular
+import TauCeti.AlgebraicGeometry.SpecialFiber.Irreducible
+import TauCeti.AlgebraicGeometry.SpecialFiber.Reduced
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
 import TauCeti.AlgebraicGeometry.SpecialFiber.Regular
+public import TauCeti.AlgebraicGeometry.SpecialFiber.Divisor
+import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
+public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.KrullDimension.PID
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The special fibre of the projective line over a local ring

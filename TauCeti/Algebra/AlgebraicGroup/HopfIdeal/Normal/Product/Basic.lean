@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SemidirectProduct
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Categorical
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Basic
 public import TauCeti.CategoryTheory.Monoidal.SemidirectProduct.Normal
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Yoneda
 
 /-!
 # Products with a normal closed affine subgroup

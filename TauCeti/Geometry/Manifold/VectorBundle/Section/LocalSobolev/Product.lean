@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev
 import TauCeti.Analysis.Sobolev.BesselPotential.Local.Product
 import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev.OfSection
 import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Map
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
+import TauCeti.Geometry.Manifold.VectorBundle.Density.PreferredFrames
+import TauCeti.Geometry.Manifold.ExtChartAt.PartialHomeomorph
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Products of locally `H^{s,p}` sections

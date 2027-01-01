@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.SingleTriangle
 public import Mathlib.CategoryTheory.ObjectProperty.Kernels
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Triangulated
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.TorAmplitude
+import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Triangulated
+import TauCeti.Algebra.Homology.Monoidal.KFlat.TorAmplitude
 import TauCeti.CategoryTheory.Triangulated.MapTriangle
+import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Linear
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Shift
+public import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
 
 /-!
 # The `Tor` bifunctor of a derived tensor product

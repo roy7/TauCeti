@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Approximation.Poisson.LocalDependence
+import TauCeti.Probability.Approximation.Poisson.LocalDependence
 public import TauCeti.Probability.MarkovChain.Examples.TwoState
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.MeasurePreserving
@@ -14,6 +14,9 @@ import TauCeti.Probability.MarkovChain.Examples.TwoState.Mixing
 import TauCeti.Probability.MarkovChain.Examples.TwoState.PathLaw
 import TauCeti.Probability.MarkovChain.Mixing.PastFuture
 import TauCeti.Probability.Process.Tail.ShiftInvariant
+public import TauCeti.Probability.Approximation.Poisson.ChenStein
+import TauCeti.Probability.Process.PathLaw.Filtration
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Poisson approximation of the number of visits of a two-state Markov chain

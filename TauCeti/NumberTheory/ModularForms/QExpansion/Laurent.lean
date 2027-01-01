@@ -9,8 +9,8 @@ public import Mathlib.Analysis.Meromorphic.NormalForm
 public import Mathlib.RingTheory.LaurentSeries
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Laurent
 public import TauCeti.Analysis.Meromorphic.LaurentSeries
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
-public import TauCeti.RingTheory.LaurentSeries.BoundedDenominators
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.RingTheory.LaurentSeries.BoundedDenominators
 public import TauCeti.RingTheory.LaurentSeries.Ramified
 import Mathlib.Algebra.Polynomial.Degree.Operations
 import Mathlib.Analysis.Complex.TaylorSeries
@@ -22,6 +22,11 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.QExpansion.Order
 import TauCeti.Analysis.Meromorphic.Order
 import TauCeti.NumberTheory.ModularForms.QExpansion.Order
 import TauCeti.RingTheory.LaurentSeries.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
+public import TauCeti.RingTheory.HahnSeries.BoundedDenominators
+import TauCeti.Topology.Algebra.InfiniteSum.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Laurent `q`-expansions of functions meromorphic at `i∞`

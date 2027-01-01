@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Bicategory.Adjunction.Adj
-public import TauCeti.CategoryTheory.Bicategory.Adjunction.Mate
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Mate
 
 /-!
 # Changing the adjunction boundaries of a mate

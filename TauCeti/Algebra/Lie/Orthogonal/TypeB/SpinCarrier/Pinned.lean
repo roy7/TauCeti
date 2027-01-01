@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Pinned
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The pinned type-B action on the spin lattice

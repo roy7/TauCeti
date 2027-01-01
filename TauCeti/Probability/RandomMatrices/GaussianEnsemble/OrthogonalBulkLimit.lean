@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Pfaffian.SineKernel
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Pfaffian
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Pfaffian
 import TauCeti.Analysis.Calculus.Deriv.AffineProfile
 import TauCeti.Analysis.Calculus.UniformLimitsDeriv.Interpolation
 import TauCeti.Analysis.Matrix.DeterminantBound.Pfaffian
@@ -19,6 +19,10 @@ import TauCeti.Probability.RandomMatrices.GaussianEnsemble.BulkLimit
 import TauCeti.Topology.Instances.Matrix.Pfaffian
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Topology.UniformSpace.UniformConvergence.Bounded
+public import TauCeti.Probability.RandomMatrices.BetaEnsemble.Hermite.Pfaffian
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
+public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Measure
+public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 
 /-!
 # The bulk scaling limit of the Gaussian orthogonal ensemble

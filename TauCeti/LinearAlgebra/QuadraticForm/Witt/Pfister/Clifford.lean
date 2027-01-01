@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Clifford.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Quaternion
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Quaternion
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Basic
 import TauCeti.Algebra.Quaternion.AlgEquiv
+public import TauCeti.Algebra.Quaternion.NormForm
 
 /-!
 # Clifford invariants of Pfister generators

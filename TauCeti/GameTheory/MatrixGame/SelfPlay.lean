@@ -11,6 +11,7 @@ import TauCeti.Analysis.Convex.Combination
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
+import TauCeti.Analysis.Convex.StdSimplex.DotProduct
 
 /-!
 # No-regret self-play in matrix games

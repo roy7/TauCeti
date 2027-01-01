@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.GaugeChart.JacobianBound
-public import TauCeti.RingTheory.Henselian.Approximation.Newton
+import TauCeti.RingTheory.Henselian.Approximation.Newton
+public import TauCeti.RingTheory.Henselian.Approximation.Jacobian
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # Effective approximation of solutions of the gauge chart equations

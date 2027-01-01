@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.PowerTorsion
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Comparison
+import TauCeti.AlgebraicTopology.EilenbergMacLane.PowerTorsion
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Comparison
 public import TauCeti.AlgebraicTopology.Homotopy.NConnectedCover
 import TauCeti.AlgebraicTopology.Homotopy.WhiteheadTower
 import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
 import TauCeti.CategoryTheory.Abelian.SerreClass.MorphismProperty
+public import TauCeti.AlgebraicTopology.SerreClass.PowerTorsion
+import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
+import TauCeti.AlgebraicTopology.EilenbergMacLane.LoopSpace
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Hurewicz theorem modulo the groups annihilated by a power of `d`

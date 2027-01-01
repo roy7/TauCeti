@@ -8,13 +8,18 @@ module
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Congruence
 public import Mathlib.GroupTheory.Frattini
 public import TauCeti.GroupTheory.QuotientGroup.MulAut
-public import TauCeti.Topology.Algebra.Group.Generation.Basic
+import TauCeti.Topology.Algebra.Group.Generation.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteGeneration
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteGeneration
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
 import TauCeti.GroupTheory.Frattini
 import TauCeti.Topology.Algebra.Group.ContinuousAut.Profinite
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.MaximalSubgroup
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Topology.MetricSpace.Polish
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Continuous automorphisms of pro-`p` groups

@@ -7,9 +7,9 @@ module
 
 public import TauCeti.ModelTheory.Term.Symbols
 public import TauCeti.ModelTheory.Infinitary.LanguageMap
-public import TauCeti.ModelTheory.Infinitary.Reindex
-public import TauCeti.ModelTheory.Infinitary.Operations
-public import TauCeti.ModelTheory.Infinitary.Substitution
+import TauCeti.ModelTheory.Infinitary.Reindex
+import TauCeti.ModelTheory.Infinitary.Operations
+import TauCeti.ModelTheory.Infinitary.Substitution
 public import Mathlib.Data.Set.Countable
 
 /-!

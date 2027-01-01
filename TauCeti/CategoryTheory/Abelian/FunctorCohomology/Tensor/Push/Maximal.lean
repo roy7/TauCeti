@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Tensor.Push.BaseChange
-public import TauCeti.RingTheory.Localization.EventuallyOne
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Tensor.Push.BaseChange
+import TauCeti.RingTheory.Localization.EventuallyOne
 import Mathlib.Order.Zorn
 import Mathlib.RingTheory.Flat.Localization
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Tensor.Push
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # Maximal divisibility relations preserving a cohomology class

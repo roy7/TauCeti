@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.NilHecke.Restriction.GradedSimple
 public import TauCeti.Algebra.NilHecke.Restriction.Quotient
+import TauCeti.Algebra.Category.GradedModuleCat.SimpleFamily
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finiteness of graded simple parabolic nilHecke modules

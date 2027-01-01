@@ -6,12 +6,15 @@ Authors: Codex
 module
 
 public import TauCeti.Examples.Probability.MarkovChain.AsymptoticVariance
-public import TauCeti.Probability.CentralLimitTheorem.Regenerative
+import TauCeti.Probability.CentralLimitTheorem.Regenerative
 import TauCeti.Probability.MarkovChain.Examples.TwoState.Autocovariance
 import TauCeti.Probability.MarkovChain.Examples.TwoState.PoissonEquation
 import TauCeti.Probability.MarkovChain.RegenerativeVariance.Finite
 import TauCeti.Probability.Moments.Variance
 import TauCeti.Topology.UnitInterval.Half
+public import TauCeti.Probability.MarkovChain.RegenerativeVariance
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Examples of regenerative variance

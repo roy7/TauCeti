@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebyshev.FinitePrimeSums
-public import TauCeti.NumberTheory.Padics.PadicNorm
+import TauCeti.NumberTheory.Chebyshev.FinitePrimeSums
+import TauCeti.NumberTheory.Padics.PadicNorm
+public import Mathlib.NumberTheory.Chebyshev
+public import Mathlib.NumberTheory.Padics.PadicNorm
 
 /-!
 # Rational normalisation by local divisibility gains

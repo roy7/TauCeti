@@ -9,6 +9,13 @@ public import Mathlib.Topology.Homotopy.Basic
 public import TauCeti.Geometry.Manifold.Morse.Bott.DiscBundle
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Topology.VectorBundle.Smul
+import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
+import TauCeti.Geometry.Manifold.Morse.Bott.Coordinates
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Deforming a map of the negative disc bundle to a self-map of it

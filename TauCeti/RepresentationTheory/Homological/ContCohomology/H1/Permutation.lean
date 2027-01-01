@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.CyclicallyTrivial
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 public import TauCeti.RepresentationTheory.IsPermutation
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Permutation.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Continuous `H¹` of permutation modules

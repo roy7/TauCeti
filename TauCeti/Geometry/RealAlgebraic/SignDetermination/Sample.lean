@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Moments
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import Mathlib.Basic.Sign.Basic
+public import Mathlib.Basic.Sign.Basic
 import TauCeti.LinearAlgebra.Matrix.Determinant.Rectangular
+import TauCeti.Data.Matrix.OccCount
 
 /-! # Sign moments of a finite sample of monoid homomorphisms
 

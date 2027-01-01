@@ -8,8 +8,9 @@ module
 public import Mathlib.RingTheory.Flat.TorsionFree
 public import Mathlib.RingTheory.LocalRing.Module
 public import Mathlib.RingTheory.Valuation.ValuationRing
-public import TauCeti.LinearAlgebra.TensorProduct.Tower
-public import TauCeti.RingTheory.Grassmannian.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.RingTheory.Grassmannian.Basic
+public import Mathlib.RingTheory.Grassmannian
 
 /-!
 # Points of the Grassmannian over a valuation ring

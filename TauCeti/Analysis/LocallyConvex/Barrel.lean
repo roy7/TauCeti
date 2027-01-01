@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecificLimits.RCLike
-public import TauCeti.Analysis.Convex.Gauge.Basic
-public import TauCeti.Analysis.LocallyConvex.Barrelled
-public import TauCeti.Analysis.LocallyConvex.Bipolar
+import TauCeti.Analysis.Convex.Gauge.Basic
+import TauCeti.Analysis.LocallyConvex.Barrelled
+import TauCeti.Analysis.LocallyConvex.Bipolar
+import TauCeti.Analysis.LocallyConvex.Polar.Basic
+public import Mathlib.Analysis.LocallyConvex.AbsConvex
+public import Mathlib.Analysis.LocallyConvex.Barrelled
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
+public import Mathlib.Analysis.Convex.Gauge
 
 /-!
 # Barrels and barrelled spaces

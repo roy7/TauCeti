@@ -19,6 +19,9 @@ import TauCeti.FieldTheory.RealClosure.AbstractRolle
 import TauCeti.FieldTheory.RealClosure.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import TauCeti.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Newton's and Maclaurin's inequalities

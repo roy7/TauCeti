@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.EtaleChart.Algebra
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.ResidueField
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.EtaleChart.Algebra
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.ResidueField
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.EtaleChart.Basic
 
 /-!
 # Atlases restrict to open subfunctors

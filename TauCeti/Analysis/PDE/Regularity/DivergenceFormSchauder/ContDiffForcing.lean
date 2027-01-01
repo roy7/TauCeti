@@ -16,6 +16,10 @@ import TauCeti.Analysis.PDE.Regularity.DifferentiatedEquation
 import TauCeti.Analysis.PDE.Regularity.Hessian.DivergenceForm
 import TauCeti.Dynamics.Ergodic.MeasurePreserving
 import TauCeti.Geometry.Manifold.ContMDiff.Holder.Comp.PositiveOrder
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.Basic
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Interior regularity of finite order for divergence-form equations

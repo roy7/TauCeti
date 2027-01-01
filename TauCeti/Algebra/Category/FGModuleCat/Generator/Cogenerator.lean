@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
-public import TauCeti.Algebra.Category.FGModuleCat.KrullSchmidt
+import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
+import TauCeti.Algebra.Category.FGModuleCat.KrullSchmidt
 public import TauCeti.Algebra.Category.FGModuleCat.MatlisDuality.Basic
-public import TauCeti.Algebra.Category.FGModuleCat.Projective
-public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.AdditiveClosure
+import TauCeti.Algebra.Category.FGModuleCat.Projective
+import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.AdditiveClosure
 
 import Mathlib.LinearAlgebra.FreeModule.PID
 import Mathlib.RingTheory.Flat.TorsionFree
@@ -19,6 +19,7 @@ import TauCeti.RingTheory.SimpleModule.Basic
 import TauCeti.Algebra.Subalgebra.Center.Basic
 import TauCeti.RingTheory.Artinian.Subalgebra
 import TauCeti.Logic.Small.Opposite
+public import TauCeti.CategoryTheory.Generator.GeneratorCogenerator
 
 /-!
 # Generator-cogenerators of `mod A` for an Artin algebra

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Determinantal.Correlation
+import TauCeti.Probability.Determinantal.Correlation
 public import Mathlib.Probability.Moments.Covariance
 public import Mathlib.Probability.Moments.Variance
 import TauCeti.Data.Fin.Tuple.Embedding
+public import TauCeti.Probability.Determinantal.Ensemble
+import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Linear statistics of finite determinantal ensembles

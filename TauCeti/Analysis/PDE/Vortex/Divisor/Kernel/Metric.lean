@@ -10,6 +10,10 @@ import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 import TauCeti.Analysis.Normed.Operator.CompactFamily
 import TauCeti.Analysis.PDE.Vortex.Gauge.IntegrationByParts
 import TauCeti.MeasureTheory.Function.L2Space
+public import TauCeti.Analysis.InnerProductSpace.OrthogonalLeftInverse
+import TauCeti.Analysis.Calculus.ContDiff.ContinuousLinearMap
+import TauCeti.Analysis.Normed.Module.ContinuousInverse
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `L²` metric and the kernel coordinates of the plane vortices over the divisor space

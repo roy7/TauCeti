@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ProjectiveDimension
-public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.MinimalResolution
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.FiniteLength
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ProjectiveDimension
+import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.MinimalResolution
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.FiniteLength
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Resolution
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Matrix
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.SimpleFamily
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
+import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Graded Euler-admissibility and the graded Cartan isomorphism

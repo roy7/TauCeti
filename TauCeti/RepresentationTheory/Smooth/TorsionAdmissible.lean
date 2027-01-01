@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.Smooth.LocallyAdmissible
 import TauCeti.RepresentationTheory.Invariants
 import TauCeti.RingTheory.Artinian.FiniteLength
 import TauCeti.RingTheory.Length
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Torsion-admissible representations

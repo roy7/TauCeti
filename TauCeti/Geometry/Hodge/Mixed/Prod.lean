@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hodge.Mixed.Bigrading
-public import TauCeti.Geometry.Hodge.Mixed.Zero
+import TauCeti.Geometry.Hodge.Mixed.Bigrading
+import TauCeti.Geometry.Hodge.Mixed.Zero
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
 import Mathlib.CategoryTheory.Limits.Constructions.FiniteProductsOfBinaryProducts
+public import TauCeti.Geometry.Hodge.Mixed.Category
 
 /-!
 # Products of mixed Hodge structures

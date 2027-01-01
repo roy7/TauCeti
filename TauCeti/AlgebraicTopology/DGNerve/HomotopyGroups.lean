@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGNerve.RightMappingSpace.Basic
-public import TauCeti.AlgebraicTopology.DoldKan.HomotopyGroups
-public import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.ULift
+import TauCeti.AlgebraicTopology.DoldKan.HomotopyGroups
+import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.ULift
+public import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.HomotopyGroup
 
 /-!
 # Homotopy groups of mapping spaces in the differential graded nerve

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Minimal
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Unit
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Unit
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Grading
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # `A∞` deformations of a zigzag algebra supported on closed walks

@@ -9,6 +9,8 @@ public import TauCeti.Combinatorics.CombinatorialMap.SimpleBoundary
 public import TauCeti.Combinatorics.Graph.Orientation.Indegree
 import TauCeti.Combinatorics.CombinatorialMap.EdgeBound
 import TauCeti.Combinatorics.Graph.Orientation.Hakimi
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The 3-orientations of a simple triangulation

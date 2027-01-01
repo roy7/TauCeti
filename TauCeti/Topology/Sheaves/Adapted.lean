@@ -8,11 +8,11 @@ module
 public import Mathlib.CategoryTheory.GuitartExact.KanExtension
 public import Mathlib.CategoryTheory.Sites.DenseSubsite.InducedTopology
 public import Mathlib.Topology.Sheaves.Functors
-public import TauCeti.CategoryTheory.Sites.DenseSubsite.Basic
-public import TauCeti.CategoryTheory.Sites.IsSheafFor
-public import TauCeti.CategoryTheory.Sites.TopologicalBasis
-public import TauCeti.CategoryTheory.Thin
-public import TauCeti.Topology.Category.TopCat.Opens
+import TauCeti.CategoryTheory.Sites.DenseSubsite.Basic
+import TauCeti.CategoryTheory.Sites.IsSheafFor
+import TauCeti.CategoryTheory.Sites.TopologicalBasis
+import TauCeti.CategoryTheory.Thin
+import TauCeti.Topology.Category.TopCat.Opens
 
 /-!
 # Presheaves adapted to a basis

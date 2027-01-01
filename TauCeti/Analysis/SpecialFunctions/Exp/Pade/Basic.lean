@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Analytic.Order
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.Complex.Exponential
-public import TauCeti.RingTheory.PowerSeries.Exp.Derivative
+import TauCeti.RingTheory.PowerSeries.Exp.Derivative
 public import TauCeti.RingTheory.PowerSeries.Pade.Basic
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Analysis.Analytic.Polynomial
@@ -17,6 +17,8 @@ import TauCeti.Analysis.Calculus.Deriv.Polynomial
 import TauCeti.Data.Nat.Choose.Vandermonde
 import TauCeti.RingTheory.PowerSeries.Exp.Basic
 import TauCeti.RingTheory.PowerSeries.Derivative
+public import TauCeti.Algebra.Polynomial.ExpDerivFactor
+public import Mathlib.RingTheory.PowerSeries.Exp
 
 /-!
 # The Padé approximants of the exponential

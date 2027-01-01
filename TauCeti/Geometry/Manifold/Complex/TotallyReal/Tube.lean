@@ -6,9 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.TotallyReal.Basic
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Coordinates
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff
-public import TauCeti.LinearAlgebra.TotallyReal.Frame
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Coordinates
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff
+import TauCeti.LinearAlgebra.TotallyReal.Frame
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Differential
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.ZeroSection
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Section
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Neighborhood
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The `J`-normal exponential tube of a totally real submanifold

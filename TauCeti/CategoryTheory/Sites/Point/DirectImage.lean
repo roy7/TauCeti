@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.Continuous
-public import TauCeti.CategoryTheory.Sites.Point.Category
+import TauCeti.CategoryTheory.Sites.Point.Category
+public import TauCeti.CategoryTheory.Sites.Point.Basic
+public import Mathlib.CategoryTheory.Sites.Point.Category
 
 /-!
 # Stalks of direct images at points of a site

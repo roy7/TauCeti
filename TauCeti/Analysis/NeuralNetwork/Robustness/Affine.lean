@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.NeuralNetwork.Robustness.Margin
-public import TauCeti.Analysis.Normed.Module.Dual.Basic
-public import TauCeti.Analysis.Normed.Module.Dual.Pi
+import TauCeti.Analysis.Normed.Module.Dual.Basic
+import TauCeti.Analysis.Normed.Module.Dual.Pi
 import TauCeti.Algebra.BigOperators.Pi
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.Normed.Group.Basic
+import TauCeti.Analysis.InnerProductSpace.PiL2
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Exact robustness certificates for affine classifiers

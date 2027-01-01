@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.Comodule
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Coaction
-public import TauCeti.Algebra.Polynomial.Homogenize.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Coaction
+import TauCeti.Algebra.Polynomial.Homogenize.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.Basic
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Polynomial
-public import TauCeti.Algebra.Coalgebra.Comodule.SymmetricAlgebra.Polynomial
+import TauCeti.Algebra.Coalgebra.Comodule.SymmetricAlgebra.Polynomial
 public import TauCeti.RingTheory.MvPolynomial.BinaryMonomial
 public import Mathlib.Data.Nat.Digits.Defs
 import Mathlib.Algebra.MvPolynomial.Coeff
@@ -20,6 +20,9 @@ import TauCeti.Algebra.Coalgebra.Subcomodule.PointSeparation
 import TauCeti.Algebra.MvPolynomial.Fin.Two
 import TauCeti.RingTheory.MvPolynomial.Finrank
 import TauCeti.RingTheory.TensorProduct.MvPolynomial
+public import TauCeti.Algebra.Coalgebra.Comodule.LeftRegular
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
+import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # Binary forms as rational representations of `SL₂`

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.SumError
+import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.SumError
+public import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.Basic
+import TauCeti.NumericalAnalysis.FloatingPoint.Spacing
 
 /-!
 # Fast2Sum in binary and ternary arithmetic

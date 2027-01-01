@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.TateTwist.RootsOfUnity
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Checks: `ℤ_ℓ(1)` and the Tate module of roots of unity

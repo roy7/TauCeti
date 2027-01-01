@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Contractible
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Admissible.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The block almost complex structures of a symplectic suspension form a contractible space

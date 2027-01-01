@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.ThricePuncturedSphere.End.Clamp
+import TauCeti.Analysis.Complex.ThricePuncturedSphere.End.Clamp
 public import TauCeti.Analysis.Complex.ThricePuncturedSphere.Plumbing
+public import TauCeti.Analysis.InnerProductSpace.Radial.Clamp
 
 /-!
 # Radial clamps about the center of an end of the plumbed sphere

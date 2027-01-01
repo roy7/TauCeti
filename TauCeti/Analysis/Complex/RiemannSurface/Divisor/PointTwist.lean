@@ -7,12 +7,12 @@ module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Germ
 public import TauCeti.Analysis.Meromorphic.PointTwist
-public import TauCeti.Topology.Sheaves.Skyscraper
+import TauCeti.Topology.Sheaves.Skyscraper
 public import Mathlib.Algebra.Module.ULift
 public import Mathlib.Topology.Sheaves.Abelian
 import Mathlib.Topology.Sheaves.LocallySurjective
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.ContMDiff.Analytic
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Order

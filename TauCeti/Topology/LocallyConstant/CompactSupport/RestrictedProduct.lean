@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.PiTensorProduct.Restricted
-public import TauCeti.Topology.LocallyConstant.CompactSupport.Kunneth
+import TauCeti.Topology.LocallyConstant.CompactSupport.Kunneth
 public import TauCeti.Topology.Algebra.Group.CompactOpens
 public import TauCeti.Topology.Algebra.RestrictedProduct.Basic
 import TauCeti.Topology.Algebra.RestrictedProduct.Finprod
 import TauCeti.Topology.Algebra.RestrictedProduct.UpdateFinset
+public import TauCeti.Topology.LocallyConstant.CompactSupport
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Test functions on a restricted product

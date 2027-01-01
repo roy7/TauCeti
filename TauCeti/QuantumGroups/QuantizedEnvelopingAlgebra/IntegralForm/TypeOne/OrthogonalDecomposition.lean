@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.OrthogonalDecomposition.Ext
+import TauCeti.CategoryTheory.Preadditive.OrthogonalDecomposition.Ext
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Coset
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Abelian
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Graded
+public import TauCeti.CategoryTheory.Preadditive.OrthogonalDecomposition.Basic
+public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Abelian
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
 
 /-!
 # The decomposition of `Rep_q(G)` by the cosets of the root lattice

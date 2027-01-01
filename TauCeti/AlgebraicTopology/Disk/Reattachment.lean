@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Disk.Annulus
+import TauCeti.AlgebraicTopology.Disk
 
 /-!
 # The disc-to-cylinder map of a cell reattachment

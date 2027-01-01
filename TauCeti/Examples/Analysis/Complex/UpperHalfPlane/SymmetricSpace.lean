@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.SymmetricSpace
+import TauCeti.Analysis.Complex.UpperHalfPlane.SymmetricSpace
+public import TauCeti.Analysis.Matrix.Cartan.Closed.SymmetricSpace.Conformal
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks for the symmetric space `GL(2, ℝ) ⧸ ℝ^× · O(2) ≃ₜ ℍ`

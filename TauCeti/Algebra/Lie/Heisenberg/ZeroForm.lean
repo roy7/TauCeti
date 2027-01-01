@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Basic
 public import TauCeti.Algebra.Vertex.Commutative
 import Mathlib.Algebra.Module.Rat
+import TauCeti.Algebra.Vertex.StateFieldProduct
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The zero-form Heisenberg vertex algebra

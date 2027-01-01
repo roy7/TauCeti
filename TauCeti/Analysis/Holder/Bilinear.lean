@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Holder.Normed
-public import TauCeti.Analysis.Normed.Operator.Holder
+import TauCeti.Analysis.Normed.Operator.Holder
 import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
+public import Mathlib.Analysis.Normed.Operator.Mul
 
 /-!
 # Continuous bilinear operations on Hölder spaces

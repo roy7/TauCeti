@@ -6,12 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.BaseChange
-public import TauCeti.AlgebraicTopology.DGLocalSystem.FiberHomotopyEquiv
+import TauCeti.AlgebraicTopology.DGLocalSystem.FiberHomotopyEquiv
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Homology
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Independence
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Independence
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Map
-public import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.MooreReplacement
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.QuasiIso
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ConnectedMap
+import TauCeti.Topology.PathSpace.Moore.Comparison.Between
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Basic
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
+import TauCeti.Algebra.Homology.DG.Module.Augmentation
+import TauCeti.Algebra.Homology.Homotopy
 
 /-!
 # Brown's theorem over a path-connected base and over the path component of the base point

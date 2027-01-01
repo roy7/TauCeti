@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Basic
 public import TauCeti.FieldTheory.FunctionField.Basic
 import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Tate
 import TauCeti.RingTheory.LaurentSeries.Transcendence
+import Mathlib.RingTheory.Radical.NatInt
+public import TauCeti.RingTheory.HahnSeries.PowerSeries
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The formal `q`-expansion field of level `Γ₀(N)`

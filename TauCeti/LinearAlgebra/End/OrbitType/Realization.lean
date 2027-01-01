@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.End.OrbitType.Basic
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Companion.Module
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Companion.Module
 import TauCeti.Algebra.DirectSum.FiniteSupport
 import TauCeti.Combinatorics.Enumerative.Partition.SigmaParts
 import TauCeti.LinearAlgebra.End.CyclicDecomposition
 import TauCeti.LinearAlgebra.End.OrbitType.Charpoly
+public import TauCeti.LinearAlgebra.Matrix.Charpoly.Companion
+import TauCeti.Algebra.Polynomial.Module.AEval
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Endomorphisms and matrices with a prescribed orbit type

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.InertCongruence
-public import TauCeti.NumberTheory.Padics.Frobenius.Norm
+import TauCeti.NumberTheory.NumberField.Cyclotomic.InertCongruence
+import TauCeti.NumberTheory.Padics.Frobenius.Norm
 import TauCeti.NumberTheory.NumberField.AutomorphismAction
+public import Mathlib.NumberTheory.NumberField.CMField
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # The inert-prime bound for conjugate partner coefficients

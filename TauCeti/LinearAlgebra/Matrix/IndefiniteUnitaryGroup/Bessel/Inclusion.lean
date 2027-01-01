@@ -9,6 +9,9 @@ public import TauCeti.GroupTheory.SemidirectProduct.Graph
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Basic
 import TauCeti.Algebra.Star.SelfAdjoint
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.SiegelTransvection
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # The inclusion of the unitary group of `X₀` in the split unitary group, and frame blocks

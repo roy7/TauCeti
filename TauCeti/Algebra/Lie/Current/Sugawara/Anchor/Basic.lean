@@ -6,10 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.LieRinehart
-public import TauCeti.Algebra.Lie.Current.LevelDeformation.CompletedDifferential
+import TauCeti.Algebra.Lie.Current.LevelDeformation.CompletedDifferential
 public import TauCeti.Algebra.Lie.Current.Sugawara.CompletedDifferential
 public import TauCeti.Algebra.Lie.Current.Sugawara.OperCharacter
 import TauCeti.Algebra.Module.Basic
+import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Fiber
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.VectorField
+public import TauCeti.RingTheory.LaurentSeries.CoordinateAlgebra.Differential.Value
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Continuous differentials on opers and self-extensions at the critical level

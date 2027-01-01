@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.BifunctorHomotopy
 public import Mathlib.Algebra.Homology.QuasiIso
-public import TauCeti.Algebra.Homology.Bifunctor.Basic
+import TauCeti.Algebra.Homology.Bifunctor.Basic
 
 /-!
 # Bifunctors on homological complexes preserve homotopy equivalences

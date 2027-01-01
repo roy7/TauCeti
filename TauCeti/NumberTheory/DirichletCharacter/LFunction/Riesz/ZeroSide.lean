@@ -8,13 +8,17 @@ module
 public import TauCeti.Analysis.Complex.Hadamard.Riesz
 public import TauCeti.Analysis.SpecialFunctions.Gamma.LogDeriv.Riesz
 public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.LogDeriv
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.Mellin
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.Mellin
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
 import TauCeti.Analysis.MellinTransform.PowerLog
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Growth
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.LogDeriv
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Origin
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Zeros
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.RemainderMellin
+public import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
+public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The zero side of the Dirichlet Riesz formula

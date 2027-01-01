@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors, Codex
 -/
 module
 
-public import TauCeti.RingTheory.FormalGlueing.Lifting
+import TauCeti.RingTheory.FormalGlueing.Lifting
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Gluing module homomorphisms across a formal neighbourhood

@@ -7,6 +7,14 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.ModularLambda.MulOneSubRoot
 public import TauCeti.RingTheory.HahnSeries.BoundedDenominators
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bounded denominators of the roots of `λ (1 - λ) / 16`

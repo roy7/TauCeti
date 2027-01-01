@@ -11,6 +11,10 @@ public import Mathlib.GroupTheory.Commutator.Basic
 public import Mathlib.GroupTheory.OrderOfElement
 public import Mathlib.GroupTheory.GroupAction.Quotient
 import TauCeti.Data.ZMod.Two
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.Tactic.Continuity
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Generating vectors of a finite group action on a surface

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
-public import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Linear.Endomorphism
 import TauCeti.Algebra.Algebra.Hom
+public import Mathlib.CategoryTheory.Linear.Basic
 
 /-!
 # Descent to images of algebra actions

@@ -25,6 +25,8 @@ import TauCeti.Topology.Algebra.Module.Finite
 import TauCeti.Topology.Algebra.Module.Submodule
 import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.FiniteModule
 import TauCeti.Topology.Maps.OpenQuotient
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Functions that are continuous into a finitely generated submodule

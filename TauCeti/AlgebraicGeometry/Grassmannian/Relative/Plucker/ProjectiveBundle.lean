@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Plucker
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.RankOne.Naturality
-public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.DegreeOne
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.RankOne.Naturality
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.DegreeOne
 import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Properties
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.RankOne
+public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.RankOne.UniversalQuotient
+public import TauCeti.AlgebraicGeometry.Modules.Epi
+public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Map
 
 /-!
 # The Plücker embedding into the projective bundle of the exterior power

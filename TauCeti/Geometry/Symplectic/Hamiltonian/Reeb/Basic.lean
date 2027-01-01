@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Pullback
+import TauCeti.Geometry.Contact.Pullback
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
 import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
 import TauCeti.Geometry.Contact.Flat
 import TauCeti.Geometry.Manifold.Flow.Complete
 import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Geometry.Manifold.IntegralCurve.Reparam
+public import TauCeti.Geometry.Contact.Reeb
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 
 /-!
 # Reeb fields of energy hypersurfaces

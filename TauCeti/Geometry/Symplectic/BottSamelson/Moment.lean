@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Projection.Diagonal
 public import TauCeti.Geometry.Symplectic.BottSamelson.FixedMoment
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The moment map of the word `121` Bott–Samelson variety

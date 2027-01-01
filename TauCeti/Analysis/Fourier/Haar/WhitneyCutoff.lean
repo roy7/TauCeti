@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.Mihlin
-public import TauCeti.Analysis.Fourier.Multiplier.Mihlin.Localized
+import TauCeti.Analysis.Fourier.Haar.Mihlin
+import TauCeti.Analysis.Fourier.Multiplier.Mihlin.Localized
+public import TauCeti.Analysis.Fourier.Multiplier.Mihlin
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import TauCeti.Analysis.Fourier.Haar.Basic
 
 /-!
 # Removing Haar factors on Whitney cubes

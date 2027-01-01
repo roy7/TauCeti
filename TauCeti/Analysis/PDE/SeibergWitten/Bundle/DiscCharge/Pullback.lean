@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.CutoffCurrent.Pullback
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DiscCharge
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.CutoffCurrent.Pullback
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DiscCharge
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.Pullback
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.CutoffCurrent
+public import TauCeti.Geometry.Manifold.Orientation.Euclidean.Basic
+public import TauCeti.Analysis.InnerProductSpace.TwoDim
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+public import TauCeti.Topology.Circle.Degree
+public import TauCeti.Topology.Circle.Loop
 
 /-!
 # The disc charge of the cutoff current along a smooth map

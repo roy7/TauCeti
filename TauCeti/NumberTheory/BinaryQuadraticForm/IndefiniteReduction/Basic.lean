@@ -8,9 +8,10 @@ module
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.Data.Int.Sqrt
 public import Mathlib.GroupTheory.Perm.Cycle.Basic
-public import TauCeti.NumberTheory.BinaryQuadraticForm.LagrangeReduction
+import TauCeti.NumberTheory.BinaryQuadraticForm.LagrangeReduction
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Data.Int.Sqrt
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Content
 
 /-!
 # Gauss reduction of indefinite binary quadratic forms, and its cycles

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.ShortPair
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Absolute sums in the short pair estimate

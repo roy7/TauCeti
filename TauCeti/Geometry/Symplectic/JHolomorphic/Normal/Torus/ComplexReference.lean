@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Complex
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Complex
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Operator
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Fredholm
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Complex
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Complex
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The complex-linear reference of the normal operator of a torus

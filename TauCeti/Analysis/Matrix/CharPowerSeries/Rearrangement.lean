@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
 public import TauCeti.Topology.Order.DecreasingRearrangement.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Ordered row bounds for Fredholm coefficients

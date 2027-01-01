@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Borel.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.Comodule
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Transitive
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Transitive
 public import TauCeti.Algebra.AlgebraicGroup.Parabolic.Basic
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.ProjectiveLine.Basic
 import TauCeti.Algebra.AlgebraicGroup.Parabolic.ProjectiveOrbit
@@ -15,6 +15,8 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer.Coordinate
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonzeroVectors
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Quotient
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The flag variety of `SL₂` is the projective line

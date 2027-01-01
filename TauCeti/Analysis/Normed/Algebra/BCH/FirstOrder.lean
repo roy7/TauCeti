@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Asymptotics.Lemmas
+import TauCeti.Analysis.Asymptotics.Lemmas
 public import TauCeti.Analysis.Normed.Algebra.Basic
 public import TauCeti.Analysis.Normed.Algebra.BCH.Local
-public import TauCeti.Analysis.Normed.Algebra.Exponential
+import TauCeti.Analysis.Normed.Algebra.Exponential
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Basic
 
 /-!
 # The first-order term of the local Baker--Campbell--Hausdorff germ

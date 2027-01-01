@@ -11,6 +11,7 @@ import Mathlib.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Function.L2Space.Integral
 import TauCeti.MeasureTheory.Integral.Prod.Support
 import TauCeti.Probability.Malliavin.Skorokhod.Divergence
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Skorokhod integral of a random function against white noise

@@ -7,6 +7,8 @@ module
 
 public import Mathlib.NumberTheory.Real.Irrational
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Weight
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A weight decomposition along irrational lines

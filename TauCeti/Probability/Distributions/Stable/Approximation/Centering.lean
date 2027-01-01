@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.Approximation.Support
+import TauCeti.Probability.Distributions.Stable.Approximation.Support
 import TauCeti.Analysis.SpecialFunctions.Integrals.PowerSin
+public import TauCeti.Probability.Distributions.Stable.Approximation.Basic
+public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Divergent centering of skewed stable approximations

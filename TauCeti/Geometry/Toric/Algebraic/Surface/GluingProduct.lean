@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Divisor.LinearFactors
+import TauCeti.FieldTheory.FunctionField.Divisor.LinearFactors
 public import TauCeti.Geometry.Toric.Algebraic.Surface.Period.Map
+public import TauCeti.FieldTheory.FunctionField.Place.Residue
+public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+public import TauCeti.FieldTheory.RatFunc.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Signed gluing product for the toric period map

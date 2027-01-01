@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Lie.Current.AdjointLift.MatrixCurrents
 public import TauCeti.Algebra.Lie.Current.Sugawara.FeiginFrenkel
+import TauCeti.Algebra.Lie.Sl2.Killing
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The critical fibres of `sl₂` and the action of `SL₂(K⸨t⸩)`

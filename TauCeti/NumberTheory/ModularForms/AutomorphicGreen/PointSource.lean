@@ -10,6 +10,8 @@ public import TauCeti.Analysis.Complex.UpperHalfPlane.Laplacian.TestFunction
 public import TauCeti.NumberTheory.ModularForms.AutomorphicGreen.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Laplacian.PointPair.FundamentalSolution
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The point source of the automorphic Green function of level `N`

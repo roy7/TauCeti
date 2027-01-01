@@ -7,7 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.Function.LpSection.Action
 public import TauCeti.MeasureTheory.Function.LpSection.HermitianSum
-public import TauCeti.RepresentationTheory.Continuous.WithLpProd
+import TauCeti.RepresentationTheory.Continuous.WithLpProd
 public import TauCeti.Topology.VectorBundle.IsometricAction.HermitianSum
 import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
 

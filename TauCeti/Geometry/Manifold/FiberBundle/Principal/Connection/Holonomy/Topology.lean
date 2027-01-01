@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Gauge.Continuity
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Topology
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Gauge.Continuity
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Topology
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Continuity
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Gauge
+public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.WeakWhitney
+public import TauCeti.Topology.Algebra.PointwiseTopology.Basic
 
 /-!
 # The holonomy maps of the flat moduli spaces for the weak Whitney topology

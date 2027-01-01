@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.BinaryQuadraticForm.ComplexMultiplication
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.Generators
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.Generators
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.Field
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Weber
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Division values at the exceptional CM points

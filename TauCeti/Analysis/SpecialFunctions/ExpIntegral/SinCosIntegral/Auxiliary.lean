@@ -12,6 +12,7 @@ import TauCeti.Analysis.Complex.ReImTopology
 import TauCeti.Analysis.LaplaceTransform.OneAddSqKernel
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.SlitPlane
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # The auxiliary functions of the sine and cosine integrals

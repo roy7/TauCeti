@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Subfunctor.Pullback
-public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Fiber
+import TauCeti.CategoryTheory.Subfunctor.Pullback
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.Fiber
+public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Basic
 
 /-!
 # Pullbacks of simplicial joins

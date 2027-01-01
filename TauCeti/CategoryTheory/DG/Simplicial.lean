@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DG.Opposite.Basic
+import TauCeti.CategoryTheory.DG.Opposite.Basic
 public import TauCeti.AlgebraicTopology.DoldKan.Cochain
+public import Mathlib.CategoryTheory.Enriched.Opposite
+public import TauCeti.CategoryTheory.DG.Basic
+public import TauCeti.Algebra.Homology.Monoidal.Braiding
 
 /-!
 # The simplicial enrichment of a differential graded category

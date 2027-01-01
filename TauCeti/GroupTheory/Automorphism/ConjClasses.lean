@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Group.Subgroup.Lattice
 public import Mathlib.GroupTheory.GroupAction.Defs
 public import TauCeti.Algebra.Group.Conj
 public import Mathlib.Algebra.Group.Subgroup.Ker
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Automorphisms fixing the conjugacy classes of a family

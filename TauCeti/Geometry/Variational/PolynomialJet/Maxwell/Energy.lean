@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Variational.PolynomialJet.Maxwell.MetricVariation
-public import TauCeti.MeasureTheory.Integral.DivergenceTheorem.CompactSupport
+import TauCeti.MeasureTheory.Integral.DivergenceTheorem.CompactSupport
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Energy of the Maxwell field

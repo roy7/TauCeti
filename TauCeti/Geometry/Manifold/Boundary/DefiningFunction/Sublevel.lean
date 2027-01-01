@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Boundary.DefiningFunction.Basic
 public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary defining function of a regular sublevel

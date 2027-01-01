@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.FieldPoints
 public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.Frobenius
-public import TauCeti.FieldTheory.Finite.SepClosedSubfield
+import TauCeti.FieldTheory.Finite.SepClosedSubfield
 
 /-!
 # The Frobenius-fixed points of the type-A carrier

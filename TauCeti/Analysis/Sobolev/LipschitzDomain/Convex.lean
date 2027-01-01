@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
-public import TauCeti.Analysis.Convex.InnerApprox
+import TauCeti.Analysis.Convex.InnerApprox
 import TauCeti.Analysis.Convex.LowerEnvelope
 import TauCeti.Analysis.Convex.Prod
 import Mathlib.Analysis.Convex.Continuous
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 import TauCeti.Analysis.InnerProductSpace.Reflection
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Convex domains are Lipschitz domains, with uniform charts

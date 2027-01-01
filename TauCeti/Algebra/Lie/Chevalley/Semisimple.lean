@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Chevalley.Transport
+import TauCeti.Algebra.Lie.Chevalley.Transport
 public import TauCeti.Algebra.Lie.Weights.PairingInvariance
-public import TauCeti.Algebra.Lie.Weights.Root.IntegralBasis
+import TauCeti.Algebra.Lie.Weights.Root.IntegralBasis
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Vector
 
 import TauCeti.LinearAlgebra.RootSystem.PairingInvariance
+public import TauCeti.Algebra.Lie.Chevalley.Basic
+public import TauCeti.Algebra.Lie.Weights.Root.IntegralLattice
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Lie.Weights.Root.String
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Realizing Chevalley structure constants from a Killing Chevalley system

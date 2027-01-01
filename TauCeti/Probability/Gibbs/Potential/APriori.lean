@@ -11,6 +11,7 @@ public import TauCeti.Probability.Gibbs.Potential.Specification
 import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 import TauCeti.MeasureTheory.Constructions.Cylinder.Events
 import TauCeti.MeasureTheory.Integral.Marginal
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Gibbs distributions of a potential with an a priori measure

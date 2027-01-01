@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Nullstellensatz
-public import TauCeti.RingTheory.Etale.Reduced
+import TauCeti.RingTheory.Etale.Reduced
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 import TauCeti.RingTheory.MvPolynomial.ZeroLocus
+public import Mathlib.FieldTheory.IsSepClosed
 
 /-!
 # The number of points of a zero-dimensional ideal

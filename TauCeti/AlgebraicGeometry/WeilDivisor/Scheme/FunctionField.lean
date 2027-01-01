@@ -6,15 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
-public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
 public import TauCeti.AlgebraicGeometry.Scheme.Place.Proper
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Principal.Congr
+import TauCeti.AlgebraicGeometry.WeilDivisor.Principal.Congr
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Degree.Basic
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Place
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Principal
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Place
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Principal
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Sheaf
 public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Divisors on a scheme of dimension at most one and divisors of its function field

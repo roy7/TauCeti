@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.BigOperators.Dominance
+import TauCeti.Algebra.Order.BigOperators.Dominance
 public import TauCeti.RingTheory.Isocrystal.WeaklyAdmissible.Basic
 import Mathlib.Data.Fin.Tuple.Sort
 import TauCeti.Algebra.BigOperators.WithZero

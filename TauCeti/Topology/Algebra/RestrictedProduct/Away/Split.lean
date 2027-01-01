@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.RestrictedProduct.Away.Decomposition
+import TauCeti.Topology.Algebra.RestrictedProduct.Away.Decomposition
 public import TauCeti.Topology.Algebra.RestrictedProduct.Box
 
 /-!

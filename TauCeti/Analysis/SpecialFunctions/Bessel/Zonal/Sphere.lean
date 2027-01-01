@@ -10,6 +10,9 @@ public import TauCeti.Analysis.SpecialFunctions.Bessel.Zonal.Basic
 public import TauCeti.Probability.Distributions.Uniform.Sphere.Basic
 import TauCeti.Probability.Distributions.VonMisesFisher.Normalizer
 import TauCeti.Probability.Moments.ComplexMGF
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The zonal Bessel functions as sphere means

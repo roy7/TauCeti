@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Ulift
-public import TauCeti.Algebra.Lie.Cohomology.ChevalleyEilenberg
-public import TauCeti.Algebra.Lie.Cohomology.Map
+import TauCeti.Algebra.Lie.Cohomology.ChevalleyEilenberg
+import TauCeti.Algebra.Lie.Cohomology.Map
 public import TauCeti.Geometry.Manifold.LieAlgebroid.ChevalleyEilenberg
 public import TauCeti.Geometry.Manifold.LieAlgebroid.LieAlgebraBundle.Basic
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology

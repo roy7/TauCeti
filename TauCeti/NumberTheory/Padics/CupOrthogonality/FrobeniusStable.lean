@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.CupOrthogonality.Roots
+import TauCeti.NumberTheory.Padics.CupOrthogonality.Roots
 import TauCeti.LinearAlgebra.Eigenspace.ConjugatePow
 import TauCeti.LinearAlgebra.Eigenspace.Finite
 import TauCeti.LinearAlgebra.Eigenspace.Semisimple
 import TauCeti.LinearAlgebra.End.FiniteOrder
+public import TauCeti.NumberTheory.Padics.CupOrthogonality.TameType
+public import Mathlib.NumberTheory.Padics.Complex
+import Mathlib.RingTheory.Henselian
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tame types from an operator of finite order normalized by a Frobenius

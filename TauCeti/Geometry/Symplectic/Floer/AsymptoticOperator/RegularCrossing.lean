@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fredholm.Spectral.CommonDomain.RegularCrossings
-public import TauCeti.Analysis.Sobolev.Circle.LinearODE.DeterminantLine
-public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
+import TauCeti.Analysis.Sobolev.Circle.LinearODE.DeterminantLine
+import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 public import TauCeti.Geometry.Symplectic.ConleyZehnder.Crossing
-public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.Crossing
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.Crossing
 import Mathlib.Analysis.Fourier.AddCircle
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.Algebra.Order.Group.Pointwise.Interval
@@ -21,6 +21,10 @@ import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 import TauCeti.LinearAlgebra.QuadraticForm.Radical
 import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
 import TauCeti.Topology.Algebra.Module.ComplexSmulI
+public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Basic
+import TauCeti.Analysis.ODE.DysonSeries.Parameter
+import TauCeti.Topology.Instances.AddCircle.Coe
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The regular-crossing formula for the asymptotic operators of periodic orbits

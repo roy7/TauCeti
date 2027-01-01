@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.HardSphere.Configurations.Contact.Scatter
-public import TauCeti.Dynamics.HardSphere.Configurations.Invariants
+import TauCeti.Dynamics.HardSphere.Configurations.Invariants
+public import TauCeti.Dynamics.HardSphere.Configurations.Velocity
 
 /-!
 # Collision invariants of contact scattering and reversal

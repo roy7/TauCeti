@@ -10,7 +10,7 @@ public import Mathlib.LinearAlgebra.Semisimple
 public import Mathlib.RingTheory.TensorProduct.Maps
 public import Mathlib.RingTheory.Nilpotent.Exp
 public import TauCeti.LinearAlgebra.End.LocallyNilpotent
-public import TauCeti.LinearAlgebra.End.LocallyNilpotent.Commute
+import TauCeti.LinearAlgebra.End.LocallyNilpotent.Commute
 import Mathlib.RingTheory.TensorProduct.Finite
 import TauCeti.LinearAlgebra.Semisimple
 import Mathlib.Tactic.NoncommRing

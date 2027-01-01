@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.Instances.Comap.Basic
 import TauCeti.Geometry.Manifold.Instances.PunctureFilling
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.LocallyConstant.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The normalization of a multisection over a compact Riemann surface

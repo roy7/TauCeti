@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Complex.AppellHumbert.ComplexLattice
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Basic
 import TauCeti.Analysis.Complex.AppellHumbert.Isogeny
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Isogeny pullback of CM theta sections

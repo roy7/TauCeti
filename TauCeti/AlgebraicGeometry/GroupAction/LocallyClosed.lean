@@ -18,6 +18,7 @@ import TauCeti.AlgebraicGeometry.RationalPoint.Over
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 import TauCeti.Topology.Algebra.MulAction.Orbit.Basic
 import TauCeti.Topology.Maps.OpenQuotient
+import TauCeti.Topology.JacobsonSpace
 
 /-!
 # Orbits of algebraic group actions are locally closed

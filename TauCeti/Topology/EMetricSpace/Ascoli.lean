@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Bases
 public import Mathlib.Topology.Instances.ENNReal.Lemmas
-public import TauCeti.Order.Filter.AtTopBot
+import TauCeti.Order.Filter.AtTopBot
 
 /-!
 # A refined Arzelà–Ascoli theorem for maps with an asymptotic modulus

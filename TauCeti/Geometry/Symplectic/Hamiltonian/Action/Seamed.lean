@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.Flow.Seamed
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Action.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.LoopVariation
+import TauCeti.Geometry.Symplectic.Hamiltonian.LoopVariation
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Variation
 import TauCeti.Geometry.Manifold.MFDeriv.Curve
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Hamiltonian action of seamed paths

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Delzant.FacetRing.TopDegree
-public import TauCeti.LinearAlgebra.PerfectPairing.Basis
+import TauCeti.Geometry.Toric.Delzant.FacetRing.TopDegree
+import TauCeti.LinearAlgebra.PerfectPairing.Basis
 import Mathlib.LinearAlgebra.Matrix.Block
+public import TauCeti.Geometry.Toric.Delzant.FacetRing.Graded
+public import TauCeti.Geometry.Toric.Delzant.FacetRing.PointClass
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 
 /-!
 # Poincaré duality for the facet ring of a Delzant polytope

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.PoissonBinomial.Count
+import TauCeti.Probability.Distributions.PoissonBinomial.Count
 public import TauCeti.Probability.RandomizedSmoothing.CertifiedRadius
 public import TauCeti.Probability.RandomizedSmoothing.ClopperPearson
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+import TauCeti.MeasureTheory.Constructions.Pi
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Monte Carlo certification of a smoothed classifier

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.Analysis.Calculus.MeanValue.Puncture
+import TauCeti.Analysis.Calculus.MeanValue.Puncture
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.FreeProbability.Topology
+import TauCeti.Probability.FreeProbability.Topology
 public import Mathlib.Analysis.InnerProductSpace.WeakOperatorTopology
+public import TauCeti.Probability.FreeProbability.Independence
 
 /-!
 # Free independence and weak operator closure

@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Jordan.Basic
 public import Mathlib.Algebra.Regular.SMul
 public import Mathlib.Algebra.Ring.IsFormallyReal
 public import TauCeti.Algebra.Group.Subsemigroup.Defs
-public import TauCeti.Algebra.Regular.SMul
+import TauCeti.Algebra.Regular.SMul
 import TauCeti.Algebra.Ring.IsFormallyReal
 
 /-!

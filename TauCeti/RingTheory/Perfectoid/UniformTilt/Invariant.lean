@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.Huber.Pair.Invariant
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Plus
+public import TauCeti.RingTheory.Huber.Subring
+public import TauCeti.Topology.Algebra.IsUniformGroup.Subring
 
 /-!
 # Fixed points of the tilt

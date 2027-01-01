@@ -10,7 +10,7 @@ public import Mathlib.CategoryTheory.Center.Basic
 public import Mathlib.CategoryTheory.Discrete.Basic
 public import Mathlib.CategoryTheory.Products.Basic
 public import Mathlib.CategoryTheory.SingleObj
-public import TauCeti.CategoryTheory.Center.Basic
+import TauCeti.CategoryTheory.Center.Basic
 
 /-!
 # The centre of a disjoint union of copies of a one-object groupoid

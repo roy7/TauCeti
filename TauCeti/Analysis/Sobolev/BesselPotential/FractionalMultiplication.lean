@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.Postcomp
+import TauCeti.Analysis.Sobolev.BesselPotential.Postcomp
 public import TauCeti.Analysis.Sobolev.BesselPotential.SupercriticalMultiplication
 import TauCeti.Analysis.Sobolev.BesselPotential.FractionalLeibniz
 import TauCeti.Analysis.Sobolev.BesselPotential.Holder

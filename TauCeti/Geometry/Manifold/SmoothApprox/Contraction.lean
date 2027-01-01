@@ -9,6 +9,9 @@ public import Mathlib.Geometry.Manifold.ContMDiff.Constructions
 public import Mathlib.Topology.Homotopy.Contractible
 import Mathlib.Topology.Homotopy.Path
 import TauCeti.Geometry.Manifold.SmoothApprox.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth contractions of contractible open sets

@@ -10,8 +10,8 @@ public import Mathlib.Topology.Metrizable.Urysohn
 public import Mathlib.Topology.Order.OrderClosed
 public import Mathlib.Topology.Separation.Hausdorff
 public import TauCeti.Data.Setoid.Basic
-public import TauCeti.Data.Setoid.Finite
-public import TauCeti.Data.Setoid.Nat
+import TauCeti.Data.Setoid.Finite
+import TauCeti.Data.Setoid.Nat
 
 /-!
 # The space of equivalence relations

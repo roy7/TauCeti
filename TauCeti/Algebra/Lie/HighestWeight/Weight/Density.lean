@@ -11,6 +11,7 @@ import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Polarization
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The dominant integral weights are polynomially dense

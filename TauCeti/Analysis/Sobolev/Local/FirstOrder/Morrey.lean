@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Local.FirstOrder
-public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import TauCeti.MeasureTheory.Function.PreciseRepresentative
 public import Mathlib.Topology.MetricSpace.Holder
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.Analysis.Calculus.BumpFunction.Convolution

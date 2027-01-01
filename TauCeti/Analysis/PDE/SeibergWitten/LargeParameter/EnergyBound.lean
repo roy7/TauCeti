@@ -5,8 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.DefectBound
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.DefectBound
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Projection
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Solution.Bounds
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Pairing
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ScalarOneForm
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Total
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Taubes's scaled `L²` energy bound for solutions of the large-parameter equations

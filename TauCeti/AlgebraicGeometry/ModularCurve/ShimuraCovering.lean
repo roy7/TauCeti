@@ -7,9 +7,10 @@ module
 
 public import Mathlib.FieldTheory.Finite.Basic
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
-public import TauCeti.Data.ZMod.Units
-public import TauCeti.GroupTheory.SpecificGroups.Cyclic.Quotient.Basic
+import TauCeti.Data.ZMod.Units
+import TauCeti.GroupTheory.SpecificGroups.Cyclic.Quotient.Basic
 import TauCeti.Algebra.Group.Subgroup.ZPowers
+public import Mathlib.Data.ZMod.Units
 
 /-!
 # The diamond subgroup defining the Shimura covering

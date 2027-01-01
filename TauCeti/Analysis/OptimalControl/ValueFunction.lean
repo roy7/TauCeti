@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OptimalControl.Trajectory
+import TauCeti.Analysis.OptimalControl.Trajectory
+public import TauCeti.Analysis.OptimalControl.Basic
 
 /-!
 # The value function and the dynamic programming principle

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Injective.Envelope.Indecomposable
-public import TauCeti.Algebra.Module.Injective.SelfInjective
+import TauCeti.Algebra.Module.Injective.Envelope.Indecomposable
+import TauCeti.Algebra.Module.Injective.SelfInjective
 public import TauCeti.RingTheory.SimpleModule.Socle
+import TauCeti.Algebra.Module.Injective.Envelope.Existence
+import TauCeti.Algebra.Module.Submodule.Essential
+public import Mathlib.Algebra.Module.Injective
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 
 /-!
 # Socles of injectives and maps to indecomposable modules

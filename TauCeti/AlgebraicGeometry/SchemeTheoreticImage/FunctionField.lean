@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
 import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Birationality
 import TauCeti.AlgebraicGeometry.ResidueDegree
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Rational functions on a scheme-theoretic image

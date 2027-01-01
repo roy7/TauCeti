@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.QuasiSplitLattice.MatrixPoints
 import Mathlib.Tactic.NormNum
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Matrix points of the quasi-split unitary similitude group: checks

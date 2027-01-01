@@ -21,6 +21,7 @@ import TauCeti.RingTheory.FittingIdeal.Span
 import TauCeti.RingTheory.Ideal.RegularPrincipal
 import TauCeti.RingTheory.LocalRing.Module
 import TauCeti.RingTheory.PicardGroup.Contraction
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Projectivity of a submodule with an invertible ideal of minors

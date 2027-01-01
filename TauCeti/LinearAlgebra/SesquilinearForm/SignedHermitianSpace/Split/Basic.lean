@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Dimension.Free
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Isometry
 import TauCeti.RingTheory.Artinian.Module
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 
 /-!
 # Signed hermitian spaces over the split quadratic algebra `F × F`

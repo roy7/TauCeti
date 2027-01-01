@@ -10,6 +10,11 @@ import Mathlib.Data.ZMod.Basic
 import Mathlib.NumberTheory.Padics.PadicNumbers
 import Mathlib.Topology.Instances.ZMod
 import TauCeti.Topology.Algebra.PointTopology.Localization
+import TauCeti.RingTheory.Localization.AlgHom
+import TauCeti.Topology.Algebra.PointTopology.Functoriality
+import TauCeti.Algebra.MvPolynomial.Lift
+import TauCeti.Topology.Algebra.MvPolynomial.Aeval
+import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # Examples of the point topology on points of an affine algebra

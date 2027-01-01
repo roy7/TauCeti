@@ -13,6 +13,7 @@ import TauCeti.Probability.Martingale.Basic
 import TauCeti.Probability.Martingale.RestrictIcc
 import TauCeti.Probability.Process.StochasticInterval
 import TauCeti.Topology.Order.Cadlag
+import TauCeti.Probability.Process.Predictable.Basic
 
 /-!
 # Doob–Meyer decompositions are local in time

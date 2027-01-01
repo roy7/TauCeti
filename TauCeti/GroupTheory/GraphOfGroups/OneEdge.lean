@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Subgroup.Ker
-public import TauCeti.GroupTheory.GraphOfGroups.SpanningTree
-public import TauCeti.GroupTheory.PushoutI.TrivialBase
+import TauCeti.GroupTheory.GraphOfGroups.SpanningTree
+import TauCeti.GroupTheory.PushoutI.TrivialBase
 public import Mathlib.GroupTheory.HNNExtension
+public import TauCeti.GroupTheory.GraphOfGroups.Path
+public import Mathlib.GroupTheory.PushoutI
 
 /-!
 # One-edge graphs of groups: amalgamated products and HNN extensions

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
-public import TauCeti.FieldTheory.KrullTopology
+import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
+import TauCeti.FieldTheory.KrullTopology
+public import Mathlib.AlgebraicGeometry.EllipticCurve.VariableChange
+public import Mathlib.FieldTheory.KrullTopology
+public import Mathlib.Topology.LocallyConstant.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Galois conjugation of changes of variables

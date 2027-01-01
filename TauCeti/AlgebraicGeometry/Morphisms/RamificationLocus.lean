@@ -6,11 +6,14 @@ Authors: Taylor Dupuy, Thomas Tucker, Zhuoran Wang
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyClosed
-public import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
-public import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
-public import TauCeti.Topology.Sets.Opens
-import TauCeti.RingTheory.Derivation.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
+import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
+import TauCeti.Topology.Sets.Opens
+public import TauCeti.RingTheory.Derivation.Basic
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+import TauCeti.AlgebraicGeometry.Restrict
 
 /-!
 # The ramification, non-étale and branch loci of a morphism of schemes

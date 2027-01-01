@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDis
 public import TauCeti.RepresentationTheory.Smooth.DiscreteComparison
 public import TauCeti.RepresentationTheory.Smooth.Induction
 import TauCeti.RepresentationTheory.Smooth.CompactInduction
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Continuous coinduction as smooth induction from the trivial subgroup

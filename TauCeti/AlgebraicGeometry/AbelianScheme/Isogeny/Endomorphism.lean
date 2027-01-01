@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
-public import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Fiber
+import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Fiber
 public import TauCeti.AlgebraicGeometry.AbelianScheme.MulBy
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Dimension
+public import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Basic
 
 /-!
 # Finite endomorphisms of abelian schemes are isogenies

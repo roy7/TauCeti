@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polyhedron.MinkowskiWeyl
+import TauCeti.Analysis.Convex.Polyhedron.MinkowskiWeyl
 import TauCeti.LinearAlgebra.AffineSpace.AffineMap
+public import TauCeti.Analysis.Convex.Polyhedron.Basic
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Affine images of convex polyhedra

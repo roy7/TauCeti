@@ -7,11 +7,11 @@ module
 
 public import Mathlib.NumberTheory.Padics.RingHoms
 public import TauCeti.Algebra.AddCircle
-public import TauCeti.Algebra.GroupAction.TypeTags
+import TauCeti.Algebra.GroupAction.TypeTags
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Over
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Over
 public import TauCeti.RingTheory.RootsOfUnity.ZMod
-public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.PrincipalUnits
+import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.PrincipalUnits
 import TauCeti.Algebra.Algebra.Units.Action
 import TauCeti.Algebra.BigOperators.GroupWithZero.Units
 import TauCeti.FieldTheory.IsAlgClosed.Units
@@ -23,6 +23,11 @@ import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Tame.Gen
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.RingTheory.Valuation.Basic
 import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Inertia.Subgroup
+public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
+import TauCeti.NumberTheory.Padics.HeightOneSpectrum
+public import TauCeti.RingTheory.Valuation.UnitGroup
+import TauCeti.FieldTheory.KrullTopology
+public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 
 /-!
 # Exponents of roots of unity for Kolyvagin's cocycles

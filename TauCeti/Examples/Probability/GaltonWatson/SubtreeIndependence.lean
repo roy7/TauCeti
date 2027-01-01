@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Probability.GaltonWatson.ConditionedTree
-public import TauCeti.Probability.GaltonWatson.SubtreeIndependence
+import TauCeti.Probability.GaltonWatson.SubtreeIndependence
 import TauCeti.Topology.UnitInterval.Half
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
 
 /-!
 # Examples: independence of the subtrees of the Bienaymé–Galton–Watson tree

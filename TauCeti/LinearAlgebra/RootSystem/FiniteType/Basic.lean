@@ -7,7 +7,7 @@ module
 
 import Mathlib.Algebra.Order.Star.Rat
 import TauCeti.LinearAlgebra.Determinant.Basic
-public import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
 public import TauCeti.LinearAlgebra.RootSystem.DynkinType
 
 /-!

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Order.Disjointed
 public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.LocallyDirected
+import TauCeti.AlgebraicGeometry.Scheme.LocallyDirected
 import TauCeti.AlgebraicGeometry.Scheme.Opens
 
 /-!

@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.Ring.FilteredColimits
-public import TauCeti.RingTheory.Perfectoid.Integral.Completion
+import TauCeti.RingTheory.Perfectoid.Integral.Completion
 import TauCeti.Algebra.Category.Ring.FilteredColimits
 import TauCeti.RingTheory.Ideal.Quotient.Frobenius.Colimit
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Completed filtered colimits that are integral perfectoid

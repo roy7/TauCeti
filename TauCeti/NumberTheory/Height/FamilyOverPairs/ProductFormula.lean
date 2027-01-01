@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Height.FamilyOverPairs.Basic
-public import TauCeti.NumberTheory.Height.FundamentalInequality
+import TauCeti.NumberTheory.Height.FundamentalInequality
 
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 import Mathlib.LinearAlgebra.Countable
@@ -18,6 +18,7 @@ import TauCeti.NumberTheory.Padics.AlgebraicClosure.ComplexEmbed
 import TauCeti.NumberTheory.Padics.Cardinality
 import TauCeti.NumberTheory.Padics.PadicNormProductFormula
 import TauCeti.RingTheory.Norm.Logarithm
+public import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # The product formula for constant families

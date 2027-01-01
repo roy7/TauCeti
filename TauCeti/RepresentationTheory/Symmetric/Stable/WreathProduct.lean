@@ -12,6 +12,9 @@ public import TauCeti.RepresentationTheory.Symmetric.Partitions
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Adams.Basic
 import TauCeti.RepresentationTheory.Symmetric.PermutationModule.PowerSum
 import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.WreathProduct
+import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Power sums of the cycle types of block permutations

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.RingTheory.AdicCompletion.Topology
 public import Mathlib.RingTheory.Perfectoid.Untilt
-public import TauCeti.RingTheory.AdicCompletion.Principal
-public import TauCeti.RingTheory.Perfection
+import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.RingTheory.Perfection
 import TauCeti.RingTheory.Ideal.Quotient.Frobenius
+import TauCeti.RingTheory.AdicCompletion.Pow
 
 /-!
 # Adic completeness and change-of-ideal isomorphisms of ring perfections and tilts

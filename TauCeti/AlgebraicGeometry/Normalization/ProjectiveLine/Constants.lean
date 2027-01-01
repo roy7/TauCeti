@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Normalization.ProjectiveLine.Cohomology
-public import TauCeti.AlgebraicGeometry.Normalization.ProjectiveLine.Proper
-public import TauCeti.AlgebraicGeometry.Geometrically.GlobalSections
+import TauCeti.AlgebraicGeometry.Normalization.ProjectiveLine.Proper
+import TauCeti.AlgebraicGeometry.Geometrically.GlobalSections
 public import Mathlib.FieldTheory.AlgebraicClosure
 import TauCeti.FieldTheory.AlgebraicClosure
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The constants of the normalized projective line

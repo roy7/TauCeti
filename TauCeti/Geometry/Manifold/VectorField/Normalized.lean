@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorField.Regularity
+import TauCeti.Geometry.Manifold.VectorField.Regularity
 import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Normalizing a descending vector field near a compact set

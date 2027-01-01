@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Isometry
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Dual
+public import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Tangent.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Convexity of the boundary of a Riemannian manifold

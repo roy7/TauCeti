@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Orientation.Cover
-public import TauCeti.Topology.Covering.Proper
+import TauCeti.Topology.Covering.Proper
 public import Mathlib.Data.Set.Card
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Properness of the orientation cover

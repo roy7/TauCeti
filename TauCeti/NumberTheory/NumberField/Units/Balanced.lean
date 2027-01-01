@@ -8,7 +8,7 @@ module
 public import Mathlib.NumberTheory.Height.NumberField
 public import Mathlib.NumberTheory.NumberField.CanonicalEmbedding.NormLeOne
 public import Mathlib.NumberTheory.NumberField.House
-public import TauCeti.NumberTheory.NumberField.RingOfIntegers.Norm
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Norm
 
 import TauCeti.NumberTheory.Height.House
 

@@ -5,11 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RingTheory.Huber.ModuleTopology.BaseChange
+import TauCeti.RingTheory.Huber.ModuleTopology.BaseChange
 public import TauCeti.RingTheory.Huber.LocalizationTopology.RatLoc
 import TauCeti.Algebra.Algebra.IsUnit
 import TauCeti.RingTheory.Huber.LocalizationTopology.Noetherian
 import Mathlib.RingTheory.Localization.BaseChange
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Completing localized modules

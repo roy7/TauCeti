@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Torus.FirstHomology
-public import TauCeti.Geometry.Manifold.DeRham.PrescribedPeriods
+import TauCeti.Geometry.Manifold.DeRham.PrescribedPeriods
 public import TauCeti.Geometry.Manifold.DeRham.Torus
+public import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The first de Rham cohomology of a torus

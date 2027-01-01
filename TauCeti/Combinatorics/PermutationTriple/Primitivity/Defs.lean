@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Combinatorics.PermutationTriple.Basic
 public import Mathlib.GroupTheory.GroupAction.Primitive
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Primitivity of a permutation triple

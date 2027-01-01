@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Dilation
+import TauCeti.Analysis.Sobolev.W1p.Dilation
 import TauCeti.Algebra.GroupWithZero.Action.Basic
+public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Dilation scaling of the Poincaré constants

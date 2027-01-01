@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Initial.Mixed
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.Cross.Partners
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.PentagonTerminal.Mixed
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Initial.Mixed
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.Cross.Partners
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.PentagonTerminal.Mixed
 public import TauCeti.KnotTheory.Grid.Commutation.TurnCut
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.PentagonTerminal.Sum
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Initial.Sum
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.Cross.Sum
+import TauCeti.KnotTheory.Grid.Differential.Square.OverlapOrder
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The residual mixed pentagon--rectangle terms of grid commutation

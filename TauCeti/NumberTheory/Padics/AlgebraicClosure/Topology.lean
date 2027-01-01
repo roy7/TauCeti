@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.Padics.Complex
 import TauCeti.Analysis.Normed.Field.Approximation
-import TauCeti.Analysis.Normed.Field.Basic
+public import TauCeti.Analysis.Normed.Field.Basic
 import TauCeti.FieldTheory.IsAlgClosed.Factor
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
 

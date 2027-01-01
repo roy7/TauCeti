@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Primitive.Basic
+import TauCeti.GroupTheory.GroupAction.Primitive.Basic
 public import TauCeti.GroupTheory.Perm.WreathProduct.Basic
 
 import Mathlib.Algebra.Group.Subgroup.Finite
+public import Mathlib.GroupTheory.GroupAction.Primitive
 
 /-!
 # Primitivity of the two actions of a wreath product

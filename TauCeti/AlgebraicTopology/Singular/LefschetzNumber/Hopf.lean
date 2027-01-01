@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.HopfModification
-public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Retract
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Retract
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Zeta
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Compact
@@ -14,6 +14,13 @@ import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LinearExtension.B
 import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Orientation
 import TauCeti.Data.SignType.Basic
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.FixedPoint
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Simplicial
+public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Iterated.Ordered
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.EuclideanNeighborhoodRetract
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Skeleton
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
 
 /-!
 # The Lefschetz–Hopf theorem

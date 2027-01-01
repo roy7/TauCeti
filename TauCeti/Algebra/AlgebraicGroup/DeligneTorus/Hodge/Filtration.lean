@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Cocharacter
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Hodge filtration as the weight filtration of `μ_h⁻¹`

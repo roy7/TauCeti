@@ -12,6 +12,7 @@ import TauCeti.Algebra.Lie.Orthogonal.Basic
 import TauCeti.Analysis.Matrix.Hermitian.Signature.Sign
 import TauCeti.LinearAlgebra.Matrix.Block.Congruence
 import TauCeti.LinearAlgebra.Matrix.Block.Submatrix
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # Adapted points of an isotropic splitting

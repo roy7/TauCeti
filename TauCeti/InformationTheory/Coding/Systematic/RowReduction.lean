@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.InformationTheory.Coding.Systematic.Basic
-public import TauCeti.InformationTheory.Coding.RowOperations
+import TauCeti.InformationTheory.Coding.RowOperations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Systematic row reduction of a given generator

@@ -11,7 +11,7 @@ public import Mathlib.SetTheory.Cardinal.Finite
 import Mathlib.FieldTheory.Galois.Basic
 import Mathlib.RingTheory.Localization.FractionRing
 import Mathlib.RingTheory.Localization.Integer
-import Mathlib.RingTheory.Trace.Basic
+public import Mathlib.RingTheory.Trace.Basic
 import TauCeti.RingTheory.Invariant.Basic
 import TauCeti.RingTheory.Localization.FiniteDimensional
 

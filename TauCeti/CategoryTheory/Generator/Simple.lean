@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Generator.Preadditive
-public import TauCeti.CategoryTheory.Abelian.Subobject.Coatom
-public import TauCeti.CategoryTheory.Generator.Biproduct
-public import TauCeti.CategoryTheory.Preadditive.Projective.Basic
-public import TauCeti.CategoryTheory.Simple.Artinian
+import TauCeti.CategoryTheory.Abelian.Subobject.Coatom
+import TauCeti.CategoryTheory.Generator.Biproduct
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.CategoryTheory.Simple.Artinian
+public import TauCeti.CategoryTheory.Simple.Classes
+public import Mathlib.CategoryTheory.Subobject.ArtinianObject
 
 /-!
 # Simple quotients and projective generators

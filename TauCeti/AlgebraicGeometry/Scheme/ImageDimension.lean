@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
-public import TauCeti.Topology.KrullDimension.Image
+import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
+import TauCeti.Topology.KrullDimension.Image
+public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Dimension of the closure of an image over a field

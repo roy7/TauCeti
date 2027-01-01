@@ -10,6 +10,7 @@ import TauCeti.Examples.Probability.PatternRace.Hypotheses
 import TauCeti.MeasureTheory.Measure.Bool
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.PatternRace.TwoPatterns
+import TauCeti.Probability.PatternRace.LiSystem
 
 /-!
 # Examples: winning probabilities and mean lengths of pattern races

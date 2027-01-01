@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Modules
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Quotient
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Quotient
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Partial cyclotomic quotients as induced modules

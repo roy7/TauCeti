@@ -9,6 +9,10 @@ public import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.EnoughInjec
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Invariants.Functor
 public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Derived
 public import TauCeti.CategoryTheory.Abelian.RightDerived
+public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.LongExactSequence
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Rational cohomology of point representations

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
-public import TauCeti.Probability.RandomSums.Bochner
+import TauCeti.Probability.RandomSums.Bochner
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.Probability.RandomSums.Norm.Semicontinuity
+import TauCeti.Probability.RandomSums.UnitRandomization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Family bounds of pointwise operators on Bochner spaces

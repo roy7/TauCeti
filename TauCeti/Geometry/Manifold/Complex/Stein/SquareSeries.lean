@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.Stein.Exhaustion
+import TauCeti.Geometry.Manifold.Complex.Stein.Exhaustion
 public import Mathlib.Topology.Algebra.InfiniteSum.UniformOn
 import Mathlib.Analysis.Normed.Group.FunctionSeries
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 import Mathlib.Topology.Maps.Proper.CompactlyGenerated
+public import TauCeti.Geometry.Manifold.Complex.Stein.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Proper sums of squared moduli on Stein manifolds

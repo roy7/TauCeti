@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.MinimalVectors
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.MinimalVectors
 public import TauCeti.LinearAlgebra.BilinearForm.TracelessSelfAdjoint
 import TauCeti.LinearAlgebra.BilinearForm.SkewAdjoint
 import TauCeti.LinearAlgebra.Matrix.Trace.LinearMap
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.One
+import TauCeti.LinearAlgebra.BilinearForm.SelfAdjoint
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu.TwentyFour.Golay
+import TauCeti.Data.ZMod.Two
+import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The stabilizer of a minimal vector in `Co₀`: commutant and symmetric square

@@ -13,6 +13,7 @@ public import Mathlib.MeasureTheory.Integral.IntegrableOn
 public import Mathlib.Topology.ContinuousMap.Compact
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
 import TauCeti.MeasureTheory.Function.SimpleFunc.Dense
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Bounded Borel symbols

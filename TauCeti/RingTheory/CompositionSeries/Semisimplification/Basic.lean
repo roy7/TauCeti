@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
-public import TauCeti.RingTheory.Semisimple.Multiplicity
-public import TauCeti.RingTheory.SimpleModule.Basic
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import TauCeti.RingTheory.Semisimple.Multiplicity
+import TauCeti.RingTheory.SimpleModule.Basic
+import TauCeti.RingTheory.CompositionSeries.Additivity
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The semisimplification of a module of finite length

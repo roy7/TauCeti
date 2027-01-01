@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Sobolev.W1p.Basic
 import TauCeti.Analysis.Sobolev.W1p.Restriction
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Average
 
 /-!
 # Componentwise Poincaré–Wirtinger inequalities

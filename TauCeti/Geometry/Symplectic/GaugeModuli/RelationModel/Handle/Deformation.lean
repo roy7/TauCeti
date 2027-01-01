@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.GaugeModuli.RelationModel.Handle.Basic
 public import TauCeti.RepresentationTheory.SurfaceGroup.SpecialUnitary.Deformation
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Infinitesimal restriction across a one-handle

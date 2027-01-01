@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.PDCode.Alexander.ReidemeisterThree
-public import TauCeti.KnotTheory.PDCode.Alexander.ReidemeisterTwo.Basic
-public import TauCeti.KnotTheory.PDCode.Alexander.ReidemeisterTwo.CircleArc
-public import TauCeti.KnotTheory.PDCode.Alexander.ReidemeisterTwo.Circles
+import TauCeti.KnotTheory.PDCode.Alexander.ReidemeisterThree
+import TauCeti.KnotTheory.PDCode.Alexander.ReidemeisterTwo.Basic
+import TauCeti.KnotTheory.PDCode.Alexander.ReidemeisterTwo.CircleArc
+import TauCeti.KnotTheory.PDCode.Alexander.ReidemeisterTwo.Circles
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
+import TauCeti.KnotTheory.PDCode.Alexander.Invariance
+public import TauCeti.KnotTheory.PDCode.Alexander.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Alexander module is an invariant of Reidemeister equivalence

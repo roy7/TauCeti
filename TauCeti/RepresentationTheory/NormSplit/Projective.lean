@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.NormSplit.Basic
+import TauCeti.RepresentationTheory.NormSplit.Basic
 import TauCeti.RepresentationTheory.GroupAlgebra.TraceSplit
 import TauCeti.RepresentationTheory.Rep.Projective
+public import Mathlib.RepresentationTheory.Rep.Basic
+public import Mathlib.CategoryTheory.Preadditive.Projective.Basic
 
 /-!
 # Higman's criterion for projectivity

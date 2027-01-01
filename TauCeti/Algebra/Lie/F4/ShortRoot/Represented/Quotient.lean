@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Centralizer
+import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Centralizer
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Action
-public import TauCeti.Algebra.Module.Submodule.Quotient.Basic
+import TauCeti.Algebra.Module.Submodule.Quotient.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The quotient represented by the modular F₄ short-root action

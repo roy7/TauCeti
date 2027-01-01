@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Sign
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Comparison
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Pair
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Sign
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Comparison
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Pair
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Basic
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
 
 /-!
 # The cubical and singular Hurewicz maps in degree one

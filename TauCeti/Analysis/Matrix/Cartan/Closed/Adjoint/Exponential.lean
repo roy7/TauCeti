@@ -9,6 +9,10 @@ public import TauCeti.Analysis.Matrix.Cartan.Closed.Adjoint
 public import TauCeti.Analysis.Matrix.Cartan.Realify.Basic
 import TauCeti.Geometry.Lie.Adjoint.OperatorExponential
 import TauCeti.Geometry.Lie.Subgroup.Symplectic
+import TauCeti.Analysis.Matrix.Exponential.Log
+import TauCeti.LinearAlgebra.BilinearForm.OrthonormalBasis
+import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+import TauCeti.Algebra.Lie.Symplectic.Killing
 
 /-!
 # `Ad (exp X) = exp (ad X)` and the symmetric coordinate of the adjoint model of `Sp(2n, ℝ)`

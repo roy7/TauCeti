@@ -19,6 +19,7 @@ import TauCeti.Algebra.CentralSimple.End
 import TauCeti.Algebra.CentralSimple.BaseChange
 import TauCeti.Algebra.Subalgebra.Center.Basic
 import TauCeti.LinearAlgebra.Trace.Nondegenerate
+import TauCeti.Algebra.Central.BaseChange
 
 /-!
 # Descending `End_K(V)` along traces

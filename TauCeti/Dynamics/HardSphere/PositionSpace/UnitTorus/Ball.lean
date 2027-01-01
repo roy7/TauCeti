@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.HardSphere.PositionSpace.UnitTorus
+import TauCeti.Dynamics.HardSphere.PositionSpace.UnitTorus
 import TauCeti.Geometry.Euclidean.Volume.UnitBall
+public import TauCeti.Dynamics.HardSphere.PositionSpace.Torus
+import TauCeti.Dynamics.HardSphere.PositionSpace.Measure
+public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The ball of radius one half is not a fundamental domain of `ℤ^d`

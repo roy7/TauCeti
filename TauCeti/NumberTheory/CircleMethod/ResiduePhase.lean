@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Laurent
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Laurent
 public import TauCeti.NumberTheory.CircleMethod.HankelArc
 public import TauCeti.NumberTheory.CircleMethod.MappingScheme
 public import TauCeti.RingTheory.MvPolynomial.PolarForm
+public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 
 /-!
 # The residue phase of a polynomial mapping equation

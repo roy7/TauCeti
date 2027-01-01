@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
 import TauCeti.NumberTheory.NumberField.RestrictedRamification.Roots
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Checks: roots in `ℚ_S` for `S` the places above `2`

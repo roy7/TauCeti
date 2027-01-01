@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Width
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Width
+public import TauCeti.NumberTheory.ModularForms.Norm.Cusps
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The strict level of a subgroup of `SL₂(ℤ)`

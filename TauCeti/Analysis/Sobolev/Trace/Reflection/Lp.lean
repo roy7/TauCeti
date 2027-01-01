@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.Trace.Reflection.Basic
 public import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
 
 import TauCeti.MeasureTheory.Function.Lp.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Even reflection of `Lᵖ` classes across a hyperplane

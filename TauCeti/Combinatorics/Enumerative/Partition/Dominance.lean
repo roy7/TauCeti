@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Combinatorics.Enumerative.Partition.Basic
 public import TauCeti.Combinatorics.Enumerative.Partition.Basic
-public import TauCeti.Data.List.Lex
+import TauCeti.Data.List.Lex
 
 /-!
 # Dominance order on partitions

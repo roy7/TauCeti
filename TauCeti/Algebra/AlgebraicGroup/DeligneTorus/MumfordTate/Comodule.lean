@@ -8,17 +8,21 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Kernel
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Tate
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Tautological
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Centralizer.Coordinate
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.PointSeparation
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Centralizer.Coordinate
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.PointSeparation
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Coordinate
-public import TauCeti.Algebra.AlgebraicGroup.Representation.VectorStabilizer
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Intertwiner
+import TauCeti.Algebra.AlgebraicGroup.Representation.Coordinate
+import TauCeti.Algebra.AlgebraicGroup.Representation.VectorStabilizer
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Intertwiner
 import Mathlib.Algebra.Algebra.Hom.Rat
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.RingTheory.Complex
 import TauCeti.FieldTheory.IsAlgClosed.Units
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Centralizer.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+import TauCeti.Algebra.Algebra.Hom
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Mumford–Tate groups of representations of the Deligne torus

@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.PadicComplex
-public import TauCeti.RingTheory.Perfectoid.PadicTest.Thickening.Twist
+import TauCeti.RingTheory.Perfectoid.PadicTest.Thickening.Twist
+public import TauCeti.RingTheory.Perfectoid.PadicTest.Thickening.Basic
+public import TauCeti.RingTheory.Perfectoid.PadicTest.Twist
+import TauCeti.NumberTheory.Padics.Complex.Tilt
+public import TauCeti.RingTheory.Perfectoid.Integral.AbsolutelyIntegrallyClosed
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The inclusion `ι : T → B_S` under Galois twists

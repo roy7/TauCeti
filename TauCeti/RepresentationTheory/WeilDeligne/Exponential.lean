@@ -10,6 +10,8 @@ public import TauCeti.RepresentationTheory.Exp.Monodromy
 import TauCeti.LinearAlgebra.End.Log
 import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.Exp.Twist
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Weil–Deligne parameters and representations with exponential inertia action

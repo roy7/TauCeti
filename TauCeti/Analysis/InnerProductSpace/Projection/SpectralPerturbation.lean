@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
 public import TauCeti.Analysis.InnerProductSpace.Projection.Gap.Basic
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.OpNorm
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.SinTheta.Basic
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.OpNorm
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.SinTheta.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Equal-rank spectral projector perturbation

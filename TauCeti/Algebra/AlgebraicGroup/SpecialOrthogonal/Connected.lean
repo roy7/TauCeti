@@ -13,6 +13,8 @@ import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
 import TauCeti.Algebra.AlgebraicGroup.Connected.AlgebraicallyClosed
 import TauCeti.Algebra.Polynomial.Laurent.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Generation
+import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.QuadraticForm
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Geometric connectedness of the special orthogonal groups

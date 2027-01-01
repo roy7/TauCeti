@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.EtaleLocal
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
+import TauCeti.AlgebraicGeometry.Sites.Etale.MorphismProperty
 
 /-!
 # Morphisms of algebraic spaces locally of finite type

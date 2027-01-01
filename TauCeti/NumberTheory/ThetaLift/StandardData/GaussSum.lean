@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.Ideal.Maps
 public import TauCeti.NumberTheory.ThetaLift.StandardData.Basic
 import TauCeti.LinearAlgebra.Matrix.Determinant.GaussSum
 import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gauss sums of shears of the standard column datum

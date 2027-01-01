@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Algebra
-public import TauCeti.Algebra.Category.GradedModuleCat.HomLaurentSupport
+import TauCeti.Algebra.Category.GradedModuleCat.HomLaurentSupport
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Shift
+public import Mathlib.RingTheory.GradedAlgebra.Basic
 
 /-!
 # Degree-zero graded Ext after forgetting the grading

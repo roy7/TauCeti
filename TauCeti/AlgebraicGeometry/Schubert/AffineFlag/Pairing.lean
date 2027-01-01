@@ -7,13 +7,14 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.PointIdeals
+import TauCeti.AlgebraicGeometry.IdealSheaf.PointIdeals
 public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Basic
-public import TauCeti.RingTheory.Grassmannian.Isotropic
+import TauCeti.RingTheory.Grassmannian.Isotropic
 import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
 
 import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
 import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Forget
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Orthogonality conditions on transition schemes

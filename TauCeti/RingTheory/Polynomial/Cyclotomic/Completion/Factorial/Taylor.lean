@@ -12,6 +12,7 @@ import Mathlib.Algebra.QuadraticAlgebra.Basic
 import Mathlib.Data.List.GetD
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Expand
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Root values and Taylor coefficients of factorial series

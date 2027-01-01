@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SecondCovariantDerivative
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
-public import TauCeti.Topology.Algebra.Module.Spaces.ContinuousLinearMap
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import TauCeti.Topology.Algebra.Module.Spaces.ContinuousLinearMap
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The second covariant derivative as an induced Hom derivative

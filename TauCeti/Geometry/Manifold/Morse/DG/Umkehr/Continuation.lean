@@ -5,9 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.Signed
-public import TauCeti.Geometry.Manifold.Morse.DG.Opposite.Poincare.Continuation
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Identity
+import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.Signed
+import TauCeti.Geometry.Manifold.Morse.DG.Opposite.Poincare.Continuation
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Identity
+public import TauCeti.Geometry.Manifold.Morse.DG.Opposite.Continuation
+import TauCeti.Geometry.Manifold.Morse.DG.Continuation.Augmentation
+public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr
+public import TauCeti.Geometry.Manifold.Morse.DG.Cell.Evaluation
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Sign
+public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap.Augmentation
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+import TauCeti.AlgebraicTopology.DGLocalSystem.TwistedPullback
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftedConjugate
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The DG Morse Umkehr map along the identity between two Morse functions

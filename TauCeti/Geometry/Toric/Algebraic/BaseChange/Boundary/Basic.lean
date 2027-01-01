@@ -5,13 +5,16 @@ Authors: Tau Ceti Contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Gluing
-public import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import TauCeti.AlgebraicGeometry.IdealSheaf.Gluing
+import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
 public import TauCeti.AlgebraicGeometry.NormalCrossings.Strict
-public import TauCeti.Geometry.Toric.Algebraic.BaseChange.RegularChart
+import TauCeti.Geometry.Toric.Algebraic.BaseChange.RegularChart
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Ray
 import TauCeti.RingTheory.Ideal.Maps
+public import TauCeti.Geometry.Toric.Algebraic.BaseChange.Fan
+public import TauCeti.Geometry.Toric.Algebraic.BaseChange.RayIdeal
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Separation
 
 /-!
 # Toric boundary divisors and strict normal crossings

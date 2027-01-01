@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.PrimeGain
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.NormalizationBudget
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.NormalizationBudget
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Cutoff
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.OfInt
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.PrimeAdicGain
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.PrimeAdicGain
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Level.PrimeBounds
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.RamificationBudget
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.GainFactor
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AllowedLoss
+import TauCeti.NumberTheory.Chebyshev.FinitePrimeSums
+public import TauCeti.NumberTheory.Height.FamilyOverPairs.Basic
 
 /-!
 # Divisibility normalization on admissible theta-lift data

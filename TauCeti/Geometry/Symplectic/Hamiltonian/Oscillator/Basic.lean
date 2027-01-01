@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
+import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 public import Mathlib.Analysis.Calculus.Deriv.Prod
 public import Mathlib.Analysis.Calculus.FDeriv.Pow
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Basic
+public import TauCeti.Geometry.Symplectic.Standard.Compatible
 
 /-!
 # The harmonic oscillator flow

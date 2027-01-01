@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.Continuation
-public import TauCeti.NumberTheory.LFunctions.Hecke.EulerCorrection.Basic
+import TauCeti.NumberTheory.LFunctions.Hecke.EulerCorrection.Basic
+public import TauCeti.NumberTheory.LFunctions.Hecke.Primitive.Basic
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Presented Hecke L-functions of ray class characters

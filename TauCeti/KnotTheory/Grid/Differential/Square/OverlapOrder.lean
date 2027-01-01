@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Differential.Square.SideOverlap
+import TauCeti.KnotTheory.Grid.Differential.Square.SideOverlap
+public import TauCeti.KnotTheory.Grid.Differential.Square.Decomposition
 
 /-!
 # Cyclic order for overlapping empty grid rectangles

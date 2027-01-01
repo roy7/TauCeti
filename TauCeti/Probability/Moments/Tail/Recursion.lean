@@ -9,6 +9,8 @@ public import Mathlib.Analysis.Asymptotics.Defs
 public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 import TauCeti.Algebra.Order.Archimedean.Dilation
 import TauCeti.Probability.Moments.PowerTail
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # A tail recursion gives all moments

@@ -6,6 +6,45 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.TensorProduct.Finite.Plus
+import TauCeti.RingTheory.Huber.TensorProduct.Unit
+import TauCeti.RingTheory.Huber.TensorProduct.Finite.Algebra
+import TauCeti.RingTheory.Huber.ModuleTopology.FiniteAlgebra
+import TauCeti.RingTheory.Huber.TensorProduct.UniversalProperty
+import TauCeti.RingTheory.Huber.ModuleTopology.Basic
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Comp
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
+import TauCeti.RingTheory.Huber.ClosedSubmodule
+import TauCeti.RingTheory.Huber.DenseSubmodule
+import TauCeti.RingTheory.Huber.Perturbation
+import TauCeti.Topology.Algebra.Module.Noetherian
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.QuotientMapping
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Monomial
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PowerBounded
+import TauCeti.RingTheory.Huber.OpenMapping
+import TauCeti.Topology.UniformSpace.DiscreteUniformity
+import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.RingTheory.IntegralClosure.PowRelation
+import TauCeti.RingTheory.Huber.ZeroSequenceOfUnits
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Topology.Algebra.IsUniformGroup.Submodule
+import TauCeti.Topology.Algebra.OpenMapping.Henkel
+import TauCeti.Topology.Algebra.OpenMapping.Complete
+import TauCeti.Topology.Algebra.OpenMapping.Sequence
+import TauCeti.Topology.Algebra.OpenMapping.Basic
+import TauCeti.Topology.Algebra.Group.Pointwise
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.Topology.Algebra.Ring.Ideal
+import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.LinearAlgebra.End.Split
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Module.Finite
+import TauCeti.Topology.Algebra.Nonarchimedean.Basic
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # The plus-ring hypothesis of finite étale base change

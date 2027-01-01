@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.LineBundle.Basic
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.LineBundle.Basic
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.RiemannRoch
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Cech
-public import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.PointTwist
+import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.PointTwist
 import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.MeromorphicSection
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.Section.Meromorphic
 import TauCeti.Topology.Sheaves.GlobalSections
+public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Iterate
+import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.FiniteDimensional
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Meromorphic sections and the degree of a holomorphic line bundle

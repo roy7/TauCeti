@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Rational
-public import TauCeti.LinearAlgebra.RootSystem.DualAction.BaseChange
+import TauCeti.LinearAlgebra.RootSystem.DualAction.BaseChange
 public import TauCeti.LinearAlgebra.RootSystem.DualAction.FundamentalGroup
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Dominance
-public import TauCeti.RingTheory.Flat.TorsionFree
+import TauCeti.RingTheory.Flat.TorsionFree
 import TauCeti.LinearAlgebra.RootSystem.RootSpan
+public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Hom
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+public import TauCeti.RepresentationTheory.BaseChange
 
 /-!
 # Newton orbits and rational dominance

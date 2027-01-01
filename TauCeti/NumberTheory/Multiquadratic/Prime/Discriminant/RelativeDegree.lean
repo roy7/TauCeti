@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Independence
-public import TauCeti.NumberTheory.Multiquadratic.Subfield.Classification
+import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Independence
+import TauCeti.NumberTheory.Multiquadratic.Subfield.Classification
 import TauCeti.NumberTheory.Multiquadratic.RelativeDegree
+public import TauCeti.NumberTheory.Multiquadratic.Quadratic.Subfield
+public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
+import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Algebra.Module.Rat
 
 /-!
 # The relative degree of the prime-discriminant compositum over its quadratic base

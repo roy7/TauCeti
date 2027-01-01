@@ -7,8 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.ComposableArrows.Basic
 public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Basic
-public import TauCeti.CategoryTheory.Exact.Split
+import TauCeti.CategoryTheory.Exact.Split
 import TauCeti.CategoryTheory.ComposableArrows.Basic
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Adjoining a single quotient to a finite flag

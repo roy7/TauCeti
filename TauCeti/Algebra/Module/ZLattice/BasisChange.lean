@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Basis
-public import TauCeti.Algebra.Module.ZLattice.Basic
-public import TauCeti.Geometry.Manifold.Algebra.Quotient
+import TauCeti.Algebra.Module.ZLattice.Basic
+import TauCeti.Geometry.Manifold.Algebra.Quotient
 import TauCeti.Algebra.Module.ZLattice.Coordinates
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import Mathlib.Algebra.Module.ZLattice.Basic
+public import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
 
 /-!
 # Integral changes of coordinates on standard real tori

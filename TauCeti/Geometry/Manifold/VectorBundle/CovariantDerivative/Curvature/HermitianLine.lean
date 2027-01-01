@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.TwoDim
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Flat
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Form
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
+import TauCeti.Analysis.InnerProductSpace.TwoDim
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Flat
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Form
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.UnitSection
 import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Squared
 import TauCeti.Geometry.Manifold.VectorBundle.UnitSection
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
 
 /-!
 # The curvature form of a Hermitian line

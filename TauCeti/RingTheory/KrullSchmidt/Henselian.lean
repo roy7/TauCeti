@@ -7,8 +7,9 @@ module
 
 public import Mathlib.RingTheory.IntegralClosure.Algebra.Basic
 public import Mathlib.RingTheory.Henselian
-public import TauCeti.RingTheory.KrullSchmidt.Noetherian
+import TauCeti.RingTheory.KrullSchmidt.Noetherian
 import TauCeti.RingTheory.Henselian.Integral
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 
 /-!
 # Krull-Schmidt cancellation over a Henselian local ring

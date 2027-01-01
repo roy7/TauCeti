@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Algebraic.Defs
 public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
-public import TauCeti.RingTheory.Ideal.MinimalPrime.Basic
+import TauCeti.RingTheory.Ideal.MinimalPrime.Basic
 import TauCeti.Algebra.Polynomial.AlgebraMap
 
 /-!

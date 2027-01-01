@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Pairing
+import TauCeti.RepresentationTheory.CharacterTable.Pairing
 import Mathlib.RepresentationTheory.Maschke
 import TauCeti.RepresentationTheory.Semisimple
+import TauCeti.RepresentationTheory.AsModule
+public import Mathlib.RepresentationTheory.Character
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Finite-group representations are determined by their characters

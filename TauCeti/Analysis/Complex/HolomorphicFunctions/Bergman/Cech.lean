@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.HolomorphicFunctions.Bergman.Restriction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Square-integrable holomorphic Čech cocycles

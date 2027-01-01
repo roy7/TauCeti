@@ -16,6 +16,8 @@ import Mathlib.Analysis.Normed.Module.Convex
 import TauCeti.Analysis.Normed.Module.FilledHull
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.Frontier
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Field.Power
 
 /-!
 # Filled compact exhaustions of open sets

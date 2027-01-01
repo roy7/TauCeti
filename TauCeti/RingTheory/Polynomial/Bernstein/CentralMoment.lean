@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Bernstein.Basic
+import TauCeti.RingTheory.Polynomial.Bernstein.Basic
 -- Proof-only: sums divided by a scalar, evaluation of scalar multiples, `field_simp` and
 -- `linear_combination`.
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Algebra.Polynomial.Eval.SMul
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.RingTheory.Polynomial.Bernstein
 
 /-!
 # Central moments of the Bernstein basis

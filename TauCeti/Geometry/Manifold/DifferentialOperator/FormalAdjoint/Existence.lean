@@ -11,6 +11,122 @@ public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Riemannia
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.Geometry.Manifold.VectorBundle.GramSchmidt
 import TauCeti.Geometry.Manifold.VectorBundle.Section.LocallyFiniteSum
+import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Existence
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Basic
+import TauCeti.Geometry.Manifold.ContMDiffMap.Integrable
+import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import TauCeti.Geometry.Manifold.DifferentialOperator.Coordinates
+import TauCeti.Geometry.Manifold.ContMDiffMap.Support
+import TauCeti.Geometry.Manifold.Riemannian.DivergenceTheorem.Basic
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Integration
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Support.Local
+import TauCeti.Geometry.Manifold.VectorBundle.Section.VanishingIdeal
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.ChangeOfCoordinates
+import TauCeti.Geometry.Manifold.Boundary.Basic
+import TauCeti.Geometry.Manifold.Measure.Chart.Basic
+import TauCeti.MeasureTheory.Measure.Glue
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Chart
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Tangent
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Tangent
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Change
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Tangent.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Distance
+import TauCeti.Geometry.Manifold.Instances.Icc
+import TauCeti.Analysis.Calculus.Bilinear
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Geometry.Manifold.MFDeriv.ContinuousLinearMap
+import TauCeti.Topology.FiberBundle.Pullback.Atlas
+import TauCeti.Analysis.Normed.Module.Seminorm.Comparison
+import TauCeti.Geometry.Manifold.VectorField.LieBracket
+import TauCeti.Geometry.Manifold.VectorField.Regularity
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+import TauCeti.Topology.PartialHomeomorph.Basic
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import TauCeti.Topology.Algebra.Module.Trace
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.Chart
+import TauCeti.Analysis.Calculus.ContDiff.Pi
+import TauCeti.Analysis.InnerProductSpace.Complex.Basic
+import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import TauCeti.Logic.Equiv.Fin.Basic
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Existence
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Integrable
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Coordinates
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Support
+public import TauCeti.Geometry.Manifold.Riemannian.DivergenceTheorem.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Integration
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Support.Local
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.VanishingIdeal
+public import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.ChangeOfCoordinates
+public import TauCeti.Geometry.Manifold.Boundary.Basic
+public import TauCeti.Geometry.Manifold.Measure.Chart.Basic
+public import TauCeti.MeasureTheory.Measure.Glue
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Regularity
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Chart
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pullback
+public import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Tangent
+public import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Tangent
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Change
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Tangent.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Distance
+public import TauCeti.Geometry.Manifold.Instances.Icc
+public import TauCeti.Topology.VectorBundle.Riemannian.Basic
+public import TauCeti.Analysis.Calculus.Bilinear
+public import TauCeti.Topology.VectorBundle.RestrictScalars
+public import TauCeti.Geometry.Manifold.MFDeriv.ContinuousLinearMap
+public import TauCeti.Topology.FiberBundle.Pullback.Atlas
+public import TauCeti.Geometry.Manifold.VectorField.LieBracket
+public import TauCeti.Geometry.Manifold.VectorField.Regularity
+public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+public import TauCeti.Topology.PartialHomeomorph.Basic
+public import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+public import TauCeti.Topology.Algebra.Module.Trace
+public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+public import TauCeti.Topology.VectorBundle.Trivialization
+public import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+public import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.Chart
+public import TauCeti.Analysis.Calculus.ContDiff.Pi
+public import TauCeti.Analysis.InnerProductSpace.Complex.Basic
+public import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
+public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+public import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+public import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+public import TauCeti.Analysis.SpecialFunctions.Pow.Real
+public import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+public import TauCeti.Logic.Equiv.Fin.Basic
 
 /-!
 # Existence of formal adjoints

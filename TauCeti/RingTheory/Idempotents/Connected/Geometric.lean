@@ -16,6 +16,8 @@ import TauCeti.RingTheory.Idempotents.Connected.ScalarExtension
 import TauCeti.RingTheory.Spectrum.Prime.TensorProduct
 import TauCeti.RingTheory.Spectrum.Prime.Topology
 import TauCeti.Topology.ConnectedComponents
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Geometric connectedness of algebras over a field

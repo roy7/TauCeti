@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.Coding.EuclideanDual
-public import TauCeti.InformationTheory.Coding.RowOperations
+import TauCeti.InformationTheory.Coding.RowOperations
+public import TauCeti.InformationTheory.Coding.Matrix
 
 /-!
 # Generator matrices and parity-check matrices

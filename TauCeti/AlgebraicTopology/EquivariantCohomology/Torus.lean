@@ -13,6 +13,8 @@ public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Classifying
 import TauCeti.Algebra.DirectSum.MvPolynomial
 import TauCeti.Algebra.Module.LocalizedModule.Map
 import TauCeti.AlgebraicTopology.Cohomology.ConnectedMap
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The cohomology ring of the classifying space of a torus

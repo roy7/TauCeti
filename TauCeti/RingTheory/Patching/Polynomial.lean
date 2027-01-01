@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.LaurentSeries
 public import TauCeti.RingTheory.Patching.GlueingPair
 import Mathlib.RingTheory.PowerSeries.Trunc
 import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!
 # The glueing pair of polynomials and power series

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Eigenvector
+import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Eigenvector
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.ContravariantForm
 import TauCeti.RepresentationTheory.ClassicalGroups.Branching.ContravariantForm
+public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Line
+public import TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic
+public import TauCeti.Algebra.Lie.GeneralLinear.GelfandInvariant.HighestWeight
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The Gelfand–Tsetlin basis of a rational Weyl module

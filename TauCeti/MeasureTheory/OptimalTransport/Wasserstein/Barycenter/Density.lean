@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.MultiMarginal.Barycenter
-public import TauCeti.MeasureTheory.OptimalTransport.MultiMarginal.Quadratic
-public import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
-public import TauCeti.MeasureTheory.Measure.Decomposition.RNDeriv
+import TauCeti.MeasureTheory.OptimalTransport.MultiMarginal.Barycenter
+import TauCeti.MeasureTheory.OptimalTransport.MultiMarginal.Quadratic
+import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+import TauCeti.MeasureTheory.Measure.Decomposition.RNDeriv
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.FrechetMean
+public import TauCeti.MeasureTheory.OptimalTransport.MultiMarginal.Basic
+public import TauCeti.MeasureTheory.Measure.FrechetMean.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
 
 /-!
 # The Agueh–Carlier density bound for quadratic Wasserstein barycenters

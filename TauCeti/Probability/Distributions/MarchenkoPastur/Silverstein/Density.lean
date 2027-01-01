@@ -11,6 +11,7 @@ public import Mathlib.Topology.ExtendFrom
 import TauCeti.Analysis.Complex.ReImTopology
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Density
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
 
 /-!
 # The density of the generalized Marchenko–Pastur law

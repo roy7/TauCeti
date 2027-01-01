@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Comaximal
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Comaximal
 
 import TauCeti.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Injective
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Adjacency
 
 /-!
 # Restriction of cyclotomic completions and comaximal components

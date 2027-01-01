@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Continued.Basic
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Basic
+import TauCeti.NumberTheory.LFunctions.GammaFactor.Order
 
 /-!
 # Comparing the entire completion with the continued L-function

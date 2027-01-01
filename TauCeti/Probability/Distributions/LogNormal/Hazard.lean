@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.LogNormal.Basic
-public import TauCeti.Probability.Hazard
+import TauCeti.Probability.Hazard
+import TauCeti.Probability.Cdf.Density
 
 /-!
 # The log-normal hazard

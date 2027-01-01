@@ -7,6 +7,7 @@ module
 
 public import TauCeti.InformationTheory.Coding.Binary.CodeLoop.DiagonalExtension.Basic
 import Mathlib.Algebra.CharP.Two
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The triple maps of a code loop and triality

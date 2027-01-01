@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.Perfectoid.AMax.GaloisAdmissible.Basic
 public import TauCeti.RingTheory.Perfectoid.BDeRham.AlgebraicClosure
 import TauCeti.RepresentationTheory.PeriodRing.Filter.InvariantColumns
 import TauCeti.RingTheory.Perfectoid.AMax.BDeRham.Galois
+import TauCeti.RingTheory.Perfectoid.AMax.BDeRham.Action
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # de Rham period matrices of potentially `B_max`-admissible representations

@@ -13,6 +13,11 @@ import TauCeti.Analysis.Convex.SchauderFixedPoint
 import Mathlib.Algebra.Order.Group.Indicator
 import Mathlib.Analysis.Convex.PartitionOfUnity
 import Mathlib.Topology.EMetricSpace.Paracompact
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The lemma of Knaster, Kuratowski and Mazurkiewicz and Ky Fan's minimax inequality

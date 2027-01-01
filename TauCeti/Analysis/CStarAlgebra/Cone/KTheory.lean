@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Cone.Homotopy
-public import TauCeti.Analysis.CStarAlgebra.Homotopy.KTheory
+import TauCeti.Analysis.CStarAlgebra.Cone.Homotopy
+import TauCeti.Analysis.CStarAlgebra.Homotopy.KTheory
 import TauCeti.Algebra.Algebra.Unitization.Matrix
+public import TauCeti.Analysis.CStarAlgebra.Cone.Basic
+public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
+public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `K`-theory of cones

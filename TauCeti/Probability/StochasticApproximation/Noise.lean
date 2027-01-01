@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecificLimits.Averaging
-public import TauCeti.Probability.Martingale.Difference.Series
+import TauCeti.Analysis.SpecificLimits.Averaging
+import TauCeti.Probability.Martingale.Difference.Series
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
+public import Mathlib.Probability.Process.Adapted
 
 /-!
 # The scalar noise lemma of stochastic approximation

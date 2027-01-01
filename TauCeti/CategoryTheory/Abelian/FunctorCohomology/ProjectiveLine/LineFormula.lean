@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.Grp.FunctorTensor.FreeProd
 public import TauCeti.Algebra.Category.Grp.FunctorTensor.Point
-public import TauCeti.Algebra.Homology.Ext.Line.Retract
+import TauCeti.Algebra.Homology.Ext.Line.Retract
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.ExternalProduct
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.ProjectiveLine.ChernClass
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Tensor.Class
@@ -15,6 +15,10 @@ public import TauCeti.CategoryTheory.Elements.TautologicalSection
 import Mathlib.Algebra.Category.Grp.AB
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
 import TauCeti.CategoryTheory.Abelian.GrothendieckCategory.FunctorCategory
+public import TauCeti.Algebra.Homology.Ext.Line.Integration
+public import TauCeti.Algebra.Homology.Ext.FiniteLerayHirsch
+import TauCeti.Algebra.Homology.Ext.Map.NatTrans
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # The product with `η` and the projective line formula

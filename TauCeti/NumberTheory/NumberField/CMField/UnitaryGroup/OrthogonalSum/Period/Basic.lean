@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Stages
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdeleMatrix
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Stages
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdeleMatrix
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RationalFramePeriod
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
@@ -15,6 +15,10 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.AdeleMatrix
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.Components
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.RationalFrameStabilizer
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.CosetMeasure
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Periods over the first summand of an orthogonal sum

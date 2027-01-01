@@ -9,6 +9,7 @@ import Mathlib.Topology.Instances.Int
 import Mathlib.Topology.Instances.ZMod
 import TauCeti.RepresentationTheory.Continuous.Determinant.Basic
 import TauCeti.RepresentationTheory.Continuous.Determinant.Operations
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Examples: the determinant character

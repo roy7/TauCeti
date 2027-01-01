@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.CategoryTheory.ExtremalEpi
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Pullback of the relative differentials of a morphism

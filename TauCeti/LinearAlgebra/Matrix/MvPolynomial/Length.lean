@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.MvPolynomial.L1Norm
-public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
+import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
+public import Mathlib.LinearAlgebra.Matrix.MvPolynomial
 
 /-!
 # Coefficient length of the generic determinant

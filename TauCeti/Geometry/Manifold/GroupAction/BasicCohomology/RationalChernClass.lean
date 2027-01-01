@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.OrbitChernClass
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.OrbitChernClass
 public import TauCeti.Geometry.Manifold.GroupAction.BasicCohomology.Borel
 import TauCeti.Geometry.Manifold.GroupAction.LocallyFree.Connection
+public import TauCeti.Topology.VectorBundle.Associated.Circle.Character.OrbitSpace
+import TauCeti.Geometry.Lie.Interior
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Curvature classes and rational first Chern classes of orbifold principal bundles

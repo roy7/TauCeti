@@ -15,6 +15,7 @@ import TauCeti.Analysis.ODE.LogLipschitz
 import TauCeti.Topology.MetricSpace.Equicontinuity
 import TauCeti.Topology.MetricSpace.Holder
 import TauCeti.Topology.UniformSpace.Equicontinuity
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Flows of log-Lipschitz fields

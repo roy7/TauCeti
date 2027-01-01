@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Extreme
-public import TauCeti.Probability.Exchangeability.Arrays.AldousHoover.Decomposition
+import TauCeti.Probability.Exchangeability.Arrays.AldousHoover.Decomposition
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!
 # Uniform mixtures of dissociated exchangeable graph laws

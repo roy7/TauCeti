@@ -10,9 +10,11 @@ public import Mathlib.Algebra.Algebra.Tower
 public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.CategoryTheory.Linear.FunctorCategory
 public import Mathlib.CategoryTheory.Linear.LinearFunctor
-public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
-public import TauCeti.CategoryTheory.Linear.FunctorCategory
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.ChangeBase
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import TauCeti.CategoryTheory.Linear.FunctorCategory
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.ChangeBase
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basic
 
 /-!
 # The balanced tensor product as a bifunctor on module categories

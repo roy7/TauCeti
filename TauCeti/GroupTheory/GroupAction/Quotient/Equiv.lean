@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Quotient.Hom
-public import TauCeti.GroupTheory.GroupAction.ConjAct
+import TauCeti.GroupTheory.GroupAction.Quotient.Hom
+import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.Algebra.Group.Subgroup.Conjugates
 import TauCeti.Algebra.Group.Subgroup.Prod
 import TauCeti.Algebra.GroupAction.CosetRepresentation
 import TauCeti.GroupTheory.DoubleCoset.Map
 import TauCeti.GroupTheory.DoubleCoset.Orbits
 import TauCeti.GroupTheory.GroupAction.Hom
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Data.Setoid.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.GroupTheory.GroupAction.Quotient
+public import Mathlib.Algebra.Group.Subgroup.Pointwise
 
 /-!
 # Equivalences for coset actions

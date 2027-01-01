@@ -5,12 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Beta.Basic
-public import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.Probability.Distributions.Beta.Basic
+import TauCeti.Probability.Distributions.Gamma.Basic
 import Mathlib.MeasureTheory.Function.Jacobian
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.Probability.Distributions.Beta.PDF
 import TauCeti.Probability.Distributions.Gamma.PDF
+public import Mathlib.Probability.Distributions.Gamma
+public import Mathlib.Probability.Distributions.Beta
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Independent Gamma variables and the Beta distribution

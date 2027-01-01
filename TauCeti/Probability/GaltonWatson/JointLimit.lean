@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.Interpolated.Limit
+import TauCeti.Combinatorics.Tree.Plane.Interpolated.Limit
 public import TauCeti.Probability.BrownianMotion.Bridge.Standard
 public import TauCeti.Probability.GaltonWatson.ConditionedTree
 public import TauCeti.Topology.ContinuousMap.Vervaat
@@ -19,6 +19,10 @@ import TauCeti.Probability.GaltonWatson.LargeTree
 import TauCeti.Probability.GaltonWatson.MaximalDiscrepancy
 import TauCeti.Probability.GaltonWatson.VervaatLimit
 import TauCeti.Topology.UnitInterval.Half
+public import TauCeti.Combinatorics.Tree.Plane.Interpolated.Height
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+public import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
+public import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 
 /-!
 # Łukasiewicz paths, height functions and contour functions of large conditioned trees

@@ -16,6 +16,7 @@ import TauCeti.LinearAlgebra.Matrix.StdBasis
 import TauCeti.RepresentationTheory.BaseChange.Descent
 import TauCeti.RepresentationTheory.GFinite
 import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Irreducible representations defined over a finite extension

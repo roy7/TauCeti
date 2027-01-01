@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.ConstantTerm
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
 import TauCeti.Algebra.Star.SelfAdjoint
@@ -14,6 +14,7 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Support
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.UnipotentInvariance
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.WeakApproximation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Constancy of automorphic functions on a unitary group with a hyperbolic plane

@@ -8,6 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.FunctionField
 public import Mathlib.AlgebraicGeometry.Morphisms.Integral
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Integral morphisms into normal integral schemes

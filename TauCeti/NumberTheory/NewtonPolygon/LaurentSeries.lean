@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.Mul
-public import TauCeti.RingTheory.HahnSeries.Multiplication
+import TauCeti.NumberTheory.NewtonPolygon.Mul
+import TauCeti.RingTheory.HahnSeries.Multiplication
 public import TauCeti.RingTheory.LaurentSeries.Valuation.Basic
 import TauCeti.Algebra.Polynomial.Taylor
 import TauCeti.Analysis.Convex.Sequence.Vertex
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
 
 /-!
 # Newton polygons and initial polynomials over Laurent series

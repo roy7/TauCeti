@@ -26,6 +26,7 @@ public import Mathlib.RingTheory.SimpleRing.Matrix
 -- `Mathlib.RingTheory.MatrixAlgebra`, hence `Matrix.compAlgEquiv` and
 -- `Algebra.TensorProduct.congr` are also available here.
 public import TauCeti.LinearAlgebra.Matrix.TensorProduct
+public import TauCeti.Algebra.Central.TensorProduct
 
 /-!
 # Brauer equivalence: bundling central simple algebras, matrices, and the tensor product

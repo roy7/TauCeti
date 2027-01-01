@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Defs
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Localization
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.PushforwardContinuous
-public import TauCeti.CategoryTheory.Sites.CoverLifting
+import TauCeti.CategoryTheory.Sites.CoverLifting
 
 /-!
 # Restriction and sheafification for sheaves of modules

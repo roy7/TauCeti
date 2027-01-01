@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Support.Adjunction
+import TauCeti.AlgebraicGeometry.Cohomology.Support.Adjunction
 public import TauCeti.AlgebraicGeometry.Cohomology.Support.DerivedGlobalSections
-public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Comp.SpectralSequenceAbutment
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Comp.SpectralSequenceAbutment
+public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Comp.SpectralSequence
 
 /-!
 # The local-to-global spectral sequence of cohomology with supports

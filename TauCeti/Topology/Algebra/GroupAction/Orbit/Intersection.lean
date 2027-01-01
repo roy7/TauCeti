@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.MulAction.Basic
+import TauCeti.Topology.Algebra.MulAction.Basic
 import TauCeti.GroupTheory.GroupAction.Orbit.Basic
 import TauCeti.Topology.Algebra.GroupAction.Covering
 import TauCeti.Topology.Algebra.GroupAction.Stabilizer
+public import Mathlib.Topology.Algebra.MulAction
 
 /-!
 # Intersections of closed subgroup orbits

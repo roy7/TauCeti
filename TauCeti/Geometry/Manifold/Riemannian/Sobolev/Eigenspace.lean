@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.Basic
 public import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Regularity.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Regularity.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H1
 
 /-!
 # Weak eigenfunctions of the Laplacian on a closed manifold

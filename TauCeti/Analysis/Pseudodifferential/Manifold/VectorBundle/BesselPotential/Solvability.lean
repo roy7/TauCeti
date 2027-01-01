@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.BesselPotential.BundleDistribution
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.BesselPotential.KernelProjection
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.BesselPotential.KernelProjection
 import TauCeti.Analysis.Fredholm.Compatibility
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.SquareChartPartition
@@ -16,6 +16,16 @@ import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Lp
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Rellich
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Transpose
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.IntegralInner
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.BesselPotential.Fredholm
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.IntegralInner
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.BesselPotential.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Cokernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+import TauCeti.Algebra.Module.LinearMap.Index
+import TauCeti.Algebra.Module.Equiv.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Solvability of elliptic equations on the `H^{s,p}` scale

@@ -13,6 +13,7 @@ import TauCeti.RingTheory.Perfection
 import Mathlib.LinearAlgebra.SModEq.Pow
 import Mathlib.Topology.Algebra.IsUniformGroup.Basic
 import Mathlib.Topology.UniformSpace.UniformApproximation
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 /-!
 # The tilt of a complete uniform Tate ring

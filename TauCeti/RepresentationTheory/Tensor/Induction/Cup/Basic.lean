@@ -7,7 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Graded.Resolution
-public import TauCeti.LinearAlgebra.PiTensorProduct.Pairing
+import TauCeti.LinearAlgebra.PiTensorProduct.Pairing
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The cup pairing on tensor-induced resolutions

@@ -12,6 +12,16 @@ public import TauCeti.RingTheory.DedekindDomain.SInteger.ClassGroup
 public import TauCeti.RingTheory.DedekindDomain.SInteger.Primitive
 
 import TauCeti.NumberTheory.Height.NumberField
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+import TauCeti.RingTheory.DedekindDomain.SInteger.Factorization
+import TauCeti.RingTheory.ClassGroup.HeightOneSpectrum
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
+import TauCeti.RingTheory.DedekindDomain.SelmerGroup
+import TauCeti.RingTheory.DedekindDomain.ValuationOfNeZero
+import TauCeti.GroupTheory.Finiteness
+import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 
 /-!
 # The height of a point through finitely many places

@@ -7,11 +7,11 @@ module
 
 public import Mathlib.Probability.ProductMeasure
 public import TauCeti.Data.Nat.RevPrefix
-public import TauCeti.Probability.IndependentSeries.PartialSum
+import TauCeti.Probability.IndependentSeries.PartialSum
 public import TauCeti.Probability.MarkovChain.RandomWalk
-public import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.Kernel.Composition.Power
 public import TauCeti.Probability.Process.Filtration.Draw
-public import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Process.PathLaw.Shift
 import Mathlib.Algebra.Order.Interval.Set.SuccPred
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Probability.ProductMeasure

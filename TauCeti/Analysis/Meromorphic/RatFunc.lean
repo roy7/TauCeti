@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Algebra.Polynomial.Laurent.RatFunc
 public import TauCeti.Analysis.Meromorphic.Rescale
-public import TauCeti.RingTheory.LaurentSeries.RatFunc
+import TauCeti.RingTheory.LaurentSeries.RatFunc
+public import TauCeti.FieldTheory.RatFunc.Mobius
+public import TauCeti.RingTheory.LaurentSeries.LaurentPolynomial
+import TauCeti.FieldTheory.RatFunc.Automorphism
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Rational functions and Laurent polynomials in the local coordinate

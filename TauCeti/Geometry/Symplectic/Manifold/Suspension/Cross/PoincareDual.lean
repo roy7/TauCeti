@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.AddCircle.IntersectionForm
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle.IntersectionForm
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Period
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.EmbeddedTorus
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.EmbeddedTorus
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Poincaré duals of pulled-back classes in a symplectic suspension

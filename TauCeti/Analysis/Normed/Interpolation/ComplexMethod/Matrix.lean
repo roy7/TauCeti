@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.PiLp
+import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.PiLp
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 import TauCeti.Analysis.Normed.Interpolation.CompatibleCouple.Map
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
@@ -13,6 +13,8 @@ import TauCeti.MeasureTheory.Function.Lp.PiLp
 import TauCeti.Analysis.Normed.Lp.PiLp.Matrix.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.ENorm
 import TauCeti.Data.ENNReal.InterpolatedExponent
+public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Basic
+import TauCeti.Analysis.Complex.VerticalStrip.Basic
 
 /-!
 # Scalar matrices on finite `ℓ^q` sums of the complex interpolation space

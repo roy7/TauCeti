@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.ClosedAnnulus
-public import TauCeti.Topology.CWComplex.Classical.Circle
-public import TauCeti.Topology.CWComplex.Classical.ClosedBall
-public import TauCeti.Topology.CWComplex.Classical.Product
+import TauCeti.Topology.CWComplex.Classical.Circle
+import TauCeti.Topology.CWComplex.Classical.ClosedBall
+import TauCeti.Topology.CWComplex.Classical.Product
+public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Closed annuli have finite CW type

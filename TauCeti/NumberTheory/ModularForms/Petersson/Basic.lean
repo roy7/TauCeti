@@ -7,8 +7,12 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Defs
 public import Mathlib.NumberTheory.ModularForms.Bounds
-public import TauCeti.NumberTheory.Modular
+import TauCeti.NumberTheory.Modular
 import TauCeti.NumberTheory.Modular.Orbits
+import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The Petersson inner product

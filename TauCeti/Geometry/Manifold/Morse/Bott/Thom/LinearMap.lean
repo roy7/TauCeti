@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Pair
+import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Pair
 public import TauCeti.Topology.VectorBundle.Thom.FiberwiseEquiv
 import TauCeti.Geometry.Manifold.Morse.Bott.NegativeDisc
 import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Automorphism
+import TauCeti.Topology.VectorBundle.Determinant.Endomorphism
+public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.CharacteristicMap
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # A Morse–Bott normal form composed with a fibrewise linear map, across a level

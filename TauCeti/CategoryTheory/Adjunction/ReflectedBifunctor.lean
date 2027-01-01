@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Adjunction.FullyFaithful
-public import TauCeti.CategoryTheory.Functor.Whiskering
+import TauCeti.CategoryTheory.Functor.Whiskering
 
 /-!
 # Bifunctors on a reflective subcategory

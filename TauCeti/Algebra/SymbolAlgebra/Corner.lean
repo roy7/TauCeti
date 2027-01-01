@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.SymbolAlgebra.MatrixCorner
-public import TauCeti.RingTheory.Idempotents.Matrix
+import TauCeti.RingTheory.Idempotents.Matrix
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+public import TauCeti.RingTheory.Idempotents.Corner.Basic
 
 /-!
 # The selected corner of a symbol algebra

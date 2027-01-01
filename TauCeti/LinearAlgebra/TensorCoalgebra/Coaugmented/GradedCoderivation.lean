@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Internal
-public import TauCeti.Algebra.Ring.NegOnePow
+import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.Algebra.Ring.NegOnePow
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Basic
 public import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoderivation
 import Mathlib.LinearAlgebra.PiTensorProduct.Generators

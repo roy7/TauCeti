@@ -12,6 +12,8 @@ import TauCeti.MeasureTheory.Integral.Bochner.Fatou
 import TauCeti.Probability.Process.Poisson.JumpTimes
 import TauCeti.Probability.Process.Poisson.Martingale
 import TauCeti.Probability.Process.Stopping
+import TauCeti.Probability.Process.Poisson.Regularization
+import TauCeti.Probability.Process.HittingTime
 
 /-!
 # The arrival times of a Poisson process cannot be announced

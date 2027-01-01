@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
-public import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Smooth
+import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Smooth
 public import TauCeti.Geometry.Symplectic.SymplecticTransport
-public import TauCeti.Geometry.Symplectic.Transport
+import TauCeti.Geometry.Symplectic.Transport
 import TauCeti.Algebra.Group.Semiconj
 import TauCeti.Analysis.Normed.Operator.ContinuousLinearEquiv.Conj
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
@@ -19,6 +19,12 @@ import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 import TauCeti.Geometry.Symplectic.CompatibleMetric
 import TauCeti.Geometry.Symplectic.PolarCompatible
 import TauCeti.Geometry.Symplectic.WittExtension
+public import TauCeti.Geometry.Symplectic.AlmostComplex.ContinuousLinearMap
+public import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The canonical unitary frame of a compatible complex structure

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.AssociatedGraded
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
-public import TauCeti.Algebra.WordFiltration.Functoriality
+import TauCeti.Algebra.WordFiltration.Functoriality
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
 
 /-!

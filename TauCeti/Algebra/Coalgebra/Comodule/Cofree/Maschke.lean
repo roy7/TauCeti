@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Integral
-public import TauCeti.Algebra.Coalgebra.Comodule.RestrictScalars
+import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Integral
+import TauCeti.Algebra.Coalgebra.Comodule.RestrictScalars
+public import TauCeti.Algebra.HopfAlgebra.Integral
+public import TauCeti.Algebra.Coalgebra.Comodule.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Maschke's theorem for comodules over a scalar extension

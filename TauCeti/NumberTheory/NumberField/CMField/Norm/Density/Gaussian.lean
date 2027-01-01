@@ -13,6 +13,10 @@ import TauCeti.Algebra.Group.AddChar.Basic
 import TauCeti.Analysis.Complex.Circle.BigOperators
 import TauCeti.Analysis.SpecialFunctions.Gaussian.NormDensity
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
+import TauCeti.Topology.Algebra.Star.SelfAdjoint
+import TauCeti.NumberTheory.NumberField.Countable
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.RingTheory.DedekindDomain.Countable
 
 /-!
 # The Gaussian at the infinite places against the norm density

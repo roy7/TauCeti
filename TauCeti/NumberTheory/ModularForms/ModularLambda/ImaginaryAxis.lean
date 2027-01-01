@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ModularLambda.Theta
+import TauCeti.NumberTheory.ModularForms.ModularLambda.Theta
 import TauCeti.Analysis.Complex.ReImTopology
 import TauCeti.Analysis.SpecialFunctions.JacobiTheta.ImaginaryAxis
+public import TauCeti.NumberTheory.ModularForms.ModularLambda.Basic
+import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Modular lambda on the imaginary axis

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Module.Lattice
 public import TauCeti.Algebra.Module.Submodule.Saturation
-public import TauCeti.RingTheory.Ideal.Quotient.Semilocal
+import TauCeti.RingTheory.Ideal.Quotient.Semilocal
 public import Mathlib.Algebra.Module.Lattice.Full
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Reconstructing a lattice from its localizations on an affine curve

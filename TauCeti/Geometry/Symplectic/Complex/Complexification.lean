@@ -7,11 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 public import Mathlib.LinearAlgebra.Complex.Module
-public import TauCeti.Geometry.Symplectic.AlmostComplex
+import TauCeti.Geometry.Symplectic.AlmostComplex
 public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 public import TauCeti.LinearAlgebra.Complex.Conjugation
-public import TauCeti.LinearAlgebra.Eigenspace.ComplexStructure
-public import TauCeti.LinearAlgebra.Eigenspace.TensorProduct.Basic
+import TauCeti.LinearAlgebra.Eigenspace.ComplexStructure
+import TauCeti.LinearAlgebra.Eigenspace.TensorProduct.Basic
 
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module

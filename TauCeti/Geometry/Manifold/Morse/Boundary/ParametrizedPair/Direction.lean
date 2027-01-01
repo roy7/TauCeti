@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.SourceBroken
-public import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.TargetBroken
+import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.SourceBroken
+import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.TargetBroken
 import TauCeti.Analysis.Normed.Operator.Sign
+public import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.Orientation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The direction of the orientation at the broken ends of a family of pairs

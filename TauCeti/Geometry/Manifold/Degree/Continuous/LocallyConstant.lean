@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Degree.Continuous
 import TauCeti.Geometry.Manifold.MappingSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The mapping degree is locally constant on the space of continuous maps

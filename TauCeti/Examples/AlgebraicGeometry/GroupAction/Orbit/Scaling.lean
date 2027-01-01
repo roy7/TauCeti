@@ -17,6 +17,7 @@ import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.AdjoinRoot
 import TauCeti.AlgebraicGeometry.GroupAction.LocallyClosed
 import TauCeti.AlgebraicGeometry.GroupScheme.RootsOfUnity.Points
 import TauCeti.RingTheory.PrincipalIdealDomain.Basic
+import TauCeti.AlgebraicGeometry.Over
 
 /-!
 # Orbits of `1` on the affine line under scaling

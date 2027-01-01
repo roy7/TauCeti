@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.L2.Covariance
+import TauCeti.Probability.Exchangeability.L2.Covariance
 import TauCeti.Probability.Exchangeability.Map
+public import TauCeti.Probability.Exchangeability.Basic
+public import Mathlib.Probability.Moments.Variance
 
 /-!
 # Bounded observables of contractable processes in L²

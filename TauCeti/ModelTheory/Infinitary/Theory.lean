@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Infinitary.CodedConnectives
-public import TauCeti.ModelTheory.Infinitary.Equiv
-public import TauCeti.ModelTheory.Infinitary.LanguageMap
+import TauCeti.ModelTheory.Infinitary.CodedConnectives
+import TauCeti.ModelTheory.Infinitary.Equiv
+import TauCeti.ModelTheory.Infinitary.LanguageMap
 public import TauCeti.ModelTheory.Infinitary.ConstantSupport
 public import Mathlib.Data.Set.Countable
 

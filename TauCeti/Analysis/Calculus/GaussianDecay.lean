@@ -8,7 +8,8 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.Bounds
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 public import Mathlib.Analysis.SpecialFunctions.Exp
-public import TauCeti.Analysis.Calculus.Deriv.RescaledProfile
+import TauCeti.Analysis.Calculus.Deriv.RescaledProfile
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Functions with Gaussian decay

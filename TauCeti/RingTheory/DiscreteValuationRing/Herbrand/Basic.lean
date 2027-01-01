@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DiscreteValuationRing.Inertia
-public import TauCeti.RingTheory.DiscreteValuationRing.LowerIndex
+import TauCeti.RingTheory.DiscreteValuationRing.Inertia
+import TauCeti.RingTheory.DiscreteValuationRing.LowerIndex
 public import TauCeti.RingTheory.LocalRing.Herbrand.Jump
 import TauCeti.Algebra.Group.Subgroup.Finite
 import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.RingTheory.LocalRing.FixedPoints.ResidueField
+public import TauCeti.RingTheory.DiscreteValuationRing.Invariant
+import TauCeti.RingTheory.Invariant.Basic
+public import Mathlib.RingTheory.Invariant.Basic
 
 /-!
 # Herbrand's theorem and tower transitivity over discrete valuation rings

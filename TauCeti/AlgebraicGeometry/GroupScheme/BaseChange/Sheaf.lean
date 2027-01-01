@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 public import Mathlib.CategoryTheory.Sites.SubcanonicalOver
-public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
+import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
 public import TauCeti.CategoryTheory.Comma.Over.IteratedSlice
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.GrpObj
 

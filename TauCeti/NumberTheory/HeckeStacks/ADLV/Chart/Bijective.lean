@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Chart.Basic
 import TauCeti.NumberTheory.HeckeStacks.ADLV.StratumNonempty
+import TauCeti.RingTheory.Valuation.AddValuation
 
 /-!
 # The chart of a stratum of superbasic lattices is bijective

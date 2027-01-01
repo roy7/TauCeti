@@ -10,6 +10,9 @@ public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
 import TauCeti.RingTheory.Flat.TensorProduct
 import TauCeti.RingTheory.Localization.Away.LinearMap
+import Mathlib.RingTheory.Smooth.Flat
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Integral models of `SLₙ` recognized on their generic and special fibres

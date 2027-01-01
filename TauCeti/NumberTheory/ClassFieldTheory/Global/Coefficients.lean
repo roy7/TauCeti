@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Colimit.DirectLimit
-public import TauCeti.FieldTheory.Galois.GaloisClosure
+import TauCeti.Algebra.Colimit.DirectLimit
+import TauCeti.FieldTheory.Galois.GaloisClosure
 public import TauCeti.FieldTheory.IntermediateField.ScalarTower
-public import TauCeti.Algebra.GroupAction.QuotientAddGroup
-public import TauCeti.Algebra.GroupAction.TypeTags
+import TauCeti.Algebra.GroupAction.QuotientAddGroup
+import TauCeti.Algebra.GroupAction.TypeTags
 public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
 public import TauCeti.NumberTheory.NumberField.FiniteGaloisIntermediateField
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.GaloisAction

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.InvariantWord.Trace
-public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Pseudocharacter
+import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Pseudocharacter
 public import TauCeti.RingTheory.PolynomialLaw.Determinant.OfPseudocharacter
 import Mathlib.Data.Nat.Factorial.NatCast
 import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
@@ -14,6 +14,15 @@ import TauCeti.Algebra.Algebra.Hom
 import TauCeti.RepresentationTheory.Character.TraceIdentities
 import TauCeti.RingTheory.PolynomialLaw.Determinant.Reconstruction
 import TauCeti.RingTheory.Pseudocharacter.MonoidAlgebra
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.Pseudocharacter.Basic
+public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.PointInvariants
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Excursion characters of the general linear group are pseudocharacters

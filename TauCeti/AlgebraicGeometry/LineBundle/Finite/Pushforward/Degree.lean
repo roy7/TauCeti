@@ -6,8 +6,13 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Finite.Pushforward.Determinant
-public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Degree
+import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Degree
 import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Affine
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+public import TauCeti.AlgebraicGeometry.Curves.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Degree of the determinant of a finite direct image

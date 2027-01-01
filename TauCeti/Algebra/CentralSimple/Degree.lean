@@ -28,6 +28,12 @@ import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Algebra.Central.BaseChange
 import TauCeti.Algebra.Central.Quaternion
 import TauCeti.Algebra.Matrix.BaseChange
+public import Mathlib.FieldTheory.IsSepClosed
+public import Mathlib.Algebra.Central.Defs
+import TauCeti.Algebra.CentralSimple.Wedderburn
+import TauCeti.Algebra.Central.Matrix
+import TauCeti.Algebra.Central.TensorProduct
+import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # The degree of a central simple algebra

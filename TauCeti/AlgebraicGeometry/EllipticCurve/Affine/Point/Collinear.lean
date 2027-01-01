@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.AddPolynomial
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.AddPolynomial
 
 /-!
 # Three points on a line

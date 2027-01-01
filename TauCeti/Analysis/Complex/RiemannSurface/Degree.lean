@@ -10,12 +10,15 @@ import TauCeti.Analysis.Complex.RiemannSurface.IdentityTheorem
 import TauCeti.Analysis.Complex.RiemannSurface.OpenMapping
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
-public import TauCeti.Analysis.Complex.RiemannSurface.LocalDegree
+import TauCeti.Analysis.Complex.RiemannSurface.LocalDegree
 public import TauCeti.Topology.ConnectedComponents
 public import Mathlib.Geometry.Manifold.Diffeomorph
 public import Mathlib.Order.Lattice.Nat
 public import Mathlib.Topology.Maps.Proper.Basic
 public import Mathlib.Topology.LocallyConstant.Basic
+public import TauCeti.Analysis.Complex.RiemannSurface.LocalMultiplicity
+import TauCeti.Geometry.Manifold.Complex.Chart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The degree of a proper holomorphic map between Riemann surfaces

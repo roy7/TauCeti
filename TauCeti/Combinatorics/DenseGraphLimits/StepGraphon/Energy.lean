@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.Kernel.L2
 public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Average
-public import TauCeti.MeasureTheory.Integral.Finpartition
+import TauCeti.MeasureTheory.Integral.Finpartition
 import TauCeti.MeasureTheory.MeasurableSpace.Finpartition
 
 /-!

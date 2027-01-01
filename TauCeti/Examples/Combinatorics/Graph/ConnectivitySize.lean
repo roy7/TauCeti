@@ -7,6 +7,7 @@ module
 
 import TauCeti.Combinatorics.Graph.Connectivity.EdgeConnectivity
 import TauCeti.Combinatorics.Graph.Connectivity.VertexConnectivity
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Small examples of multigraph connectivity

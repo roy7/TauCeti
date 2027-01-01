@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.Derivation.Matrix.Basic
 public import TauCeti.RingTheory.Derivation.PCurvature.Basic
-public import TauCeti.RingTheory.Derivation.PCurvature.RankOne
+import TauCeti.RingTheory.Derivation.PCurvature.RankOne
 
 /-!
 # The `p`-curvature of a connection on a free module

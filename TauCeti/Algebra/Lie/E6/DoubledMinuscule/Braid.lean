@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.IntegralMatrix
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.IntegralMatrix
+public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.GroupScheme
 
 /-!
 # Braid relations in the doubled minuscule E₆ carrier

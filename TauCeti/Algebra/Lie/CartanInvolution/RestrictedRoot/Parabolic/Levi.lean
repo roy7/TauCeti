@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Parabolic.Basi
 public import TauCeti.Algebra.Lie.Nilradical
 import TauCeti.Algebra.Lie.CartanInvolution.Reductive.Subalgebra
 import TauCeti.Algebra.Lie.Killing.NilpotentIdeal
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Decomposition
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Langlands decomposition and the nilradical of a standard parabolic subalgebra

@@ -7,10 +7,12 @@ module
 
 public import TauCeti.RingTheory.FormalGroup.Module.Height.Basic
 public import TauCeti.RingTheory.FormalGroup.Height.Basic
-public import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.NumberTheory.RamificationInertia.Tower
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
+import TauCeti.RingTheory.FormalGroup.NSMul.BaseChange
+public import Mathlib.NumberTheory.Padics.PadicIntegers
 
 /-!
 # Restriction of scalars and formal-module height

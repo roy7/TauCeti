@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Hom
-public import TauCeti.CategoryTheory.Linear.FullyFaithful
+import TauCeti.CategoryTheory.Linear.FullyFaithful
 public import TauCeti.CategoryTheory.Linear.Mat
 public import TauCeti.CategoryTheory.Monoidal.Envelope.Basic
 public import TauCeti.CategoryTheory.Monoidal.ListTensor
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # Clasped web spaces

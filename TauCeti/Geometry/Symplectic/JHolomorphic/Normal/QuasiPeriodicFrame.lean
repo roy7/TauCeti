@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.ZLattice.Basic
-public import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
+import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.TwistedKernel
 public import TauCeti.Topology.Algebra.Module.Submodule
 import TauCeti.Algebra.Module.ZLattice.Basic
@@ -14,6 +14,7 @@ import TauCeti.Analysis.Complex.Circle.Torsion
 import TauCeti.Analysis.Complex.QuasiPeriodic.Basic
 import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.PhaseFrame
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 
 /-!
 # Twisted kernels in a quasi-periodic holomorphic frame

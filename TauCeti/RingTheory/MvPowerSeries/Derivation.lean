@@ -7,11 +7,12 @@ module
 
 public import Mathlib.RingTheory.MvPowerSeries.Derivative
 public import Mathlib.RingTheory.Unramified.Basic
-public import TauCeti.RingTheory.MvPowerSeries.Ideal.Basic
+import TauCeti.RingTheory.MvPowerSeries.Ideal.Basic
 
 import Mathlib.RingTheory.MvPowerSeries.Trunc
 import TauCeti.RingTheory.Derivation.FormallyEtale
 import TauCeti.RingTheory.Derivation.Ideal
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # Derivations of multivariate formal power series

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.GroupScheme
+import TauCeti.Algebra.GroupWithZero.Units.Basic
 
 /-!
 # The centralizer of the doubled type-E₆ minuscule weight torus

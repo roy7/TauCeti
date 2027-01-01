@@ -5,8 +5,9 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.MvPolynomialZeroLocus
+import TauCeti.MeasureTheory.Measure.MvPolynomialZeroLocus
 public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Lebesgue
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Singular symmetric matrices are Lebesgue-null

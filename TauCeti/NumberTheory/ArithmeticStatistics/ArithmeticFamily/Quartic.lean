@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.ArithmeticStatistics.ArithmeticFamily.LocalIn
 public import TauCeti.NumberTheory.BinaryQuartic.Family
 public import TauCeti.NumberTheory.BinaryQuartic.OrbitWeight
 import TauCeti.NumberTheory.BinaryQuartic.LocalTranslates
+import TauCeti.NumberTheory.Padics.RingHoms
 
 /-!
 # Soluble quartics of an elliptic family

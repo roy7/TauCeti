@@ -9,6 +9,7 @@ public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Hopf
 
 import TauCeti.QuantumGroups.HalfAlgebra.Serre.Comparison
 import TauCeti.QuantumGroups.HalfAlgebra.Serre.Pairing
+import TauCeti.LinearAlgebra.Matrix.Cartan.RootForm
 
 /-!
 # Degrees of primitive elements of the Serre half algebra

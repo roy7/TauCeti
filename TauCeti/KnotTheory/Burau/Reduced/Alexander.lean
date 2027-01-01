@@ -7,7 +7,7 @@ module
 
 public import TauCeti.KnotTheory.Burau.Alexander
 public import TauCeti.KnotTheory.Burau.Reduced.Basic
-public import TauCeti.LinearAlgebra.Matrix.InvariantReduction
+import TauCeti.LinearAlgebra.Matrix.InvariantReduction
 import Mathlib.Tactic.DSimpPercent
 
 /-!

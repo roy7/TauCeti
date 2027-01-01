@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.FactorialLoss
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.PartnerLoss
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.PartnerLoss
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.NearPairs.Basic
 import Mathlib.Algebra.Order.Floor.Semifield
 import TauCeti.Analysis.SpecificLimits.Basic
+public import TauCeti.NumberTheory.ComplexMultiplication.NumbersAtPrime
 
 /-!
 # Partner losses off the near pairs

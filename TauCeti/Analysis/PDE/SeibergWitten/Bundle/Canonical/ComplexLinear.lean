@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothCanonicalSpinor
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothCanonicalSpinor
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Linearization.ComplexLinear
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.NegativeHalfSpinor
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Spinor
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The linearization at Taubes's canonical solution is joined to a complex-linear operator

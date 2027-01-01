@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Bordered.TypeA.Associativity
+import TauCeti.LowDimTopology.Bordered.TypeA.Associativity
+public import TauCeti.LowDimTopology.Bordered.TypeDA.LeftBounded
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Boundedness of box tensor products with a left bounded bimodule

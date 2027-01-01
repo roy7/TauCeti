@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Data.ZMod.TrivialAction
 public import TauCeti.Examples.GroupTheory.Complement.CyclicFour
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression.Character
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCyclic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression.Character
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCyclic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression.FactorSet
+public import Mathlib.Topology.Instances.ZMod
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks: extending characters through the transgression

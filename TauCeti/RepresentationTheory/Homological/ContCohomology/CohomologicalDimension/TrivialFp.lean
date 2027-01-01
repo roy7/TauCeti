@@ -8,8 +8,9 @@ module
 public import Mathlib.Order.SuccPred.ENat
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.RestrictScalars
+import TauCeti.RepresentationTheory.Homological.ContCohomology.RestrictScalars
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cohomological dimension and trivial `𝔽_p` coefficients

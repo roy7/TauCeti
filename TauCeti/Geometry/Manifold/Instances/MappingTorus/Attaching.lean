@@ -6,6 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Monodromy in prescribed attaching coordinates

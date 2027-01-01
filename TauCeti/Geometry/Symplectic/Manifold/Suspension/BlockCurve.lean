@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Orientation
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Orientation
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Seam.Family
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Leaf
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Horizontal
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Curves of zero vertical area for the descended block structures of a symplectic suspension

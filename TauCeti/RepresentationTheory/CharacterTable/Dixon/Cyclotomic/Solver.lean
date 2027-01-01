@@ -8,10 +8,14 @@ module
 -- Lean requires this public import to compile the executable solver through its private helpers.
 public import Mathlib.Data.FinEnum
 import Mathlib.Data.List.NodupEquivFin
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.CentralCharacterCount
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.CentralCharacterCount
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Rows
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.PowerMap
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Lift
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.PowerMap
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Lift
+public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.Checker
+public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Prime
+public import TauCeti.RingTheory.Cyclotomic.Lift
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
 
 /-!
 # The assembled cyclotomic Dixon--Schneider solver

@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Algebra.Algebra.RestrictScalars
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Unit
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Pi
-public import TauCeti.LinearAlgebra.Matrix.Idempotent.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Pi
+import TauCeti.LinearAlgebra.Matrix.Idempotent.Basic
 
 import TauCeti.Algebra.Module.LinearMap.CompHom
 import TauCeti.Algebra.Module.Projective.Semilinear
 import TauCeti.LinearAlgebra.Matrix.Idempotent.RightRange
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Finsupp
+public import TauCeti.LinearAlgebra.Matrix.Range
+import TauCeti.Data.Matrix.Mul
 
 /-!
 # Extension of scalars along a ring homomorphism of noncommutative rings

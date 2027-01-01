@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Lazard.Valuation
-public import TauCeti.Topology.Algebra.MvPolynomial.OrderAt
+import TauCeti.Topology.Algebra.MvPolynomial.OrderAt
+import TauCeti.Topology.LocallyConstant.Preconnected
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Constant Lazard valuation passes to polynomial factors

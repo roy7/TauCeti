@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.PlaceData.Gauge
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Unipotent
+import TauCeti.LinearAlgebra.Matrix.GramSize.StableProducts
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bounds for positions from a gauge

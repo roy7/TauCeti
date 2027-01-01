@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors, Wentao Li
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Ideal
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Ideal
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Grading
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.Ideal
 
 /-!
 # Graded vertex projectives of the componentwise zigzag algebra

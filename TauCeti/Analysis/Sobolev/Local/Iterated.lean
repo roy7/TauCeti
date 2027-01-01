@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Local.FirstOrder
-public import TauCeti.Topology.Sets.Opens
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Local Sobolev classes of arbitrary order

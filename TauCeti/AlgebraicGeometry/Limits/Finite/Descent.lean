@@ -7,12 +7,13 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
-public import TauCeti.AlgebraicGeometry.Limits.Descent
+import TauCeti.AlgebraicGeometry.Limits.Descent
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
 import TauCeti.AlgebraicGeometry.Limits.BaseChange
 import TauCeti.AlgebraicGeometry.Limits.Finite.Basic
 import TauCeti.AlgebraicGeometry.Limits.MorphismProperty
 import TauCeti.CategoryTheory.MorphismProperty.Limits
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Cofiltered
 
 /-!
 # Finite morphisms descend along cofiltered limits

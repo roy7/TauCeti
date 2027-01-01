@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Graded
-public import TauCeti.Algebra.DirectSum.Internal
-public import TauCeti.Algebra.MonoidAlgebra.MonomialDerivation
+import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.MonoidAlgebra.MonomialDerivation
 public import TauCeti.Algebra.PositiveDegrees.Grading
 public import TauCeti.LinearAlgebra.Dual.Basic
 import TauCeti.Algebra.Lie.Basic
-import TauCeti.Algebra.Lie.RestrictScalars
+public import TauCeti.Algebra.Lie.RestrictScalars
+public import TauCeti.Algebra.Lie.CharacterBracket
+public import Mathlib.RingTheory.Derivation.Lie
 
 /-!
 # The tropical vertex Lie algebra

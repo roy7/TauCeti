@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Cyclic.Action
 import TauCeti.AlgebraicGeometry.ModularCurve.Gamma.Zero.Diamond
-public import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.AlgebraicGeometry.ResidueField
 
 /-!
 # Geometric fibres of the forgetful map from simultaneous level structures

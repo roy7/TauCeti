@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.Algebra.Homology.HomologicalComplex
 public import TauCeti.Algebra.Homology.DG.Module.Right.Hom.Basic
+import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # The Hom complex of differential graded right modules

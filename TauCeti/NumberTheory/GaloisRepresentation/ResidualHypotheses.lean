@@ -16,6 +16,8 @@ import TauCeti.RepresentationTheory.Invariants
 import TauCeti.RepresentationTheory.LinearCharacter.Semisimplification
 import TauCeti.RepresentationTheory.LinearCharacter.WeightSpace
 import TauCeti.RepresentationTheory.Quotient
+import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Residual and image hypotheses of the cyclotomic main conjectures

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Pushforward
+import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Pushforward
 public import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Linear
+public import TauCeti.AlgebraicGeometry.Cohomology.Leray
 
 /-!
 # The Leray edge map and Mayer–Vietoris classes

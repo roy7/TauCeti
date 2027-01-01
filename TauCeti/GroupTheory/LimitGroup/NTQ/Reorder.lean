@@ -8,6 +8,10 @@ module
 public import TauCeti.GroupTheory.GroupAlgGeom.FreeVariables
 public import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Standard.Map
 public import TauCeti.GroupTheory.LimitGroup.NTQ.Regular
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Reordering the levels of a regular NTQ system

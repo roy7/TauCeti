@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Dynamics.Ergodic.Function
-public import TauCeti.Analysis.Normed.Operator.LinearIsometry.Eigenspace
-public import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
-public import TauCeti.MeasureTheory.Function.Lp.Const
+import TauCeti.Analysis.Normed.Operator.LinearIsometry.Eigenspace
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import TauCeti.MeasureTheory.Function.Lp.Const
 import TauCeti.MeasureTheory.Function.Lp.Basic
+public import Mathlib.MeasureTheory.Function.LpSpace.Indicator
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Eigenfunctions of the Koopman operator of an ergodic map

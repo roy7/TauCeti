@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Morita.Basic
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Morita
 public import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
-public import TauCeti.RingTheory.Morita.SingleObj
+import TauCeti.RingTheory.Morita.SingleObj
+import TauCeti.CategoryTheory.Linear.LinearFunctor
+public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Modules over the category of finitely generated projective modules

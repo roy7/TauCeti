@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.FinitePresentation
-public import TauCeti.RingTheory.FittingIdeal.Generators
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import TauCeti.RingTheory.FittingIdeal.Generators
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
 import TauCeti.LinearAlgebra.Matrix.ToLin
+public import TauCeti.RingTheory.FittingIdeal.Basic
+import TauCeti.LinearAlgebra.Determinant.Basic
+public import Mathlib.LinearAlgebra.Dual.Basis
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 
 /-!
 # Matrix minors and characteristic coefficients

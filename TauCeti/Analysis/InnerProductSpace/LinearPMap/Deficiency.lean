@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
-public import TauCeti.Analysis.InnerProductSpace.Projection.DualNorm
-public import TauCeti.Analysis.InnerProductSpace.Projection.Acute.Isometry
-public import TauCeti.Analysis.RCLike.Convex
+import TauCeti.Analysis.InnerProductSpace.Projection.DualNorm
+import TauCeti.Analysis.InnerProductSpace.Projection.Acute.Isometry
+import TauCeti.Analysis.RCLike.Convex
+public import TauCeti.Analysis.InnerProductSpace.Projection.Gap.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Deficiency subspaces of a symmetric operator on half-planes

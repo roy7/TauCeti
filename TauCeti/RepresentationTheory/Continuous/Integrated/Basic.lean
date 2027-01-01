@@ -8,14 +8,16 @@ module
 public import Mathlib.Analysis.Convolution
 public import Mathlib.MeasureTheory.Function.L2Space
 public import Mathlib.MeasureTheory.Function.LpSpace.ContinuousCompMeasurePreserving
-public import TauCeti.MeasureTheory.Integral.PeakFunction
-public import TauCeti.Order.Filter.SmallSets
+import TauCeti.MeasureTheory.Integral.PeakFunction
+import TauCeti.Order.Filter.SmallSets
 public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
-public import TauCeti.MeasureTheory.Integral.Bochner.Orbit
+import TauCeti.MeasureTheory.Integral.Bochner.Orbit
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Lp
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.InnerRegular
+import TauCeti.Order.Filter.Basic
+import TauCeti.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The integrated form of a strongly continuous representation

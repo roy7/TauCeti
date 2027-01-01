@@ -10,7 +10,7 @@ public import Mathlib.Data.Set.Card
 
 import Mathlib.Dynamics.PeriodicPts.Lemmas
 import Mathlib.GroupTheory.Perm.Cycle.Basic
-import TauCeti.Combinatorics.Enumerative.PerfectMatching
+public import TauCeti.Combinatorics.Enumerative.PerfectMatching
 
 /-!
 # Circuits through the components of 2-regular Serre graphs

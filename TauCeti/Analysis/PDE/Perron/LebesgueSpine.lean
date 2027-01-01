@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Perron.Regular
+import TauCeti.Analysis.PDE.Perron.Regular
 import Mathlib.MeasureTheory.Constructions.UnitInterval
 import TauCeti.Analysis.Convex.Segment.Basic
 import TauCeti.Analysis.Convex.Topology
@@ -14,6 +14,11 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.ParametricIntegral
 import TauCeti.Analysis.InnerProductSpace.NormPow
 import TauCeti.Analysis.PDE.Perron.ExteriorCone
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
+public import TauCeti.Analysis.PDE.Perron.Barrier
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Lebesgue's spine: an irregular boundary point in three dimensions

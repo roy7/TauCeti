@@ -9,6 +9,8 @@ public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Basic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Order.Interval.Set.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Examples: the triangular truncation of the constant kernel on `[0, 1]`

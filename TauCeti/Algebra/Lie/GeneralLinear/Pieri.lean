@@ -12,6 +12,8 @@ import TauCeti.Algebra.Lie.GeneralLinear.CompleteReducibility
 import TauCeti.Algebra.Lie.GeneralLinear.DualTensorProduct
 import TauCeti.Algebra.Lie.GeneralLinear.Isotypic
 import TauCeti.Algebra.Lie.Matrix.Single
+import TauCeti.Algebra.Lie.GeneralLinear.Uniqueness
+import TauCeti.Algebra.Lie.Submodule.Atom
 
 /-!
 # The dual-standard Pieri rule for `gl n`

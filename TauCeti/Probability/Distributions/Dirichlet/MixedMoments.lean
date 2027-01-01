@@ -5,7 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Dirichlet.Density
+import TauCeti.Probability.Distributions.Dirichlet.Density
+public import TauCeti.Probability.Distributions.Dirichlet.Basic
+import TauCeti.MeasureTheory.Measure.WithDensity
 
 /-!
 # Mixed power moments of the Dirichlet distribution

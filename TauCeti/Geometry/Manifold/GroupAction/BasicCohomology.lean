@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
 public import TauCeti.Geometry.Manifold.DeRham.Subcomplex
 public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Coadjoint
 public import TauCeti.Geometry.Manifold.Diffeomorph.Equivariant
 public import TauCeti.Geometry.Manifold.GroupAction.InvariantForm
 import TauCeti.Geometry.Lie.Interior
-import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+public import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.LinearAlgebra.Alternating.Curry
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
 
 /-!
 # Basic forms and basic cohomology of a Lie group action

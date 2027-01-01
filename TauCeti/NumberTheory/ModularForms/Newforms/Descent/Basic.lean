@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ModularForms.Newforms.QSupport
 
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Descent along a `q`-support condition

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.Ideal
-public import TauCeti.Algebra.Group.Submonoid.Saturation
+import TauCeti.Algebra.Group.Submonoid.Saturation
+public import Mathlib.Algebra.Group.Submonoid.Saturation
 
 /-!
 # Prime ideals and faces of additive monoids

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Cover.Nondegenerate
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Realization
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Realization
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Topology
-public import TauCeti.Geometry.Symplectic.Manifold.Flat
+import TauCeti.Geometry.Symplectic.Manifold.Flat
 import Mathlib.Topology.Algebra.Module.Cardinality
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Cover.Generic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Compatible structures whose tori are nondegenerate on all finite covers

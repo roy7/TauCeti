@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Analysis.Fourier.FourierTransform
 public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
-public import TauCeti.Analysis.Bochner.CharFun.PositiveDefinite
+import TauCeti.Analysis.Bochner.CharFun.PositiveDefinite
 public import TauCeti.Analysis.PositiveDefinite.FourierAtom
-public import TauCeti.Analysis.PositiveDefinite.Pullback
+import TauCeti.Analysis.PositiveDefinite.Pullback
+import TauCeti.Analysis.Bochner.CharFun.PosDef
+import TauCeti.Analysis.Bochner.CharFun.Basic
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 
 /-!
 # Fourier-convention characteristic functions

@@ -8,7 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Bott.Filtration.Component
 public import TauCeti.Algebra.Homology.Embedding.Restriction.Sequence
 import TauCeti.Algebra.Homology.SpectralSequence.Filtered.FirstPage
-public import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # The first differential of the critical-value spectral sequence of the Bott complex

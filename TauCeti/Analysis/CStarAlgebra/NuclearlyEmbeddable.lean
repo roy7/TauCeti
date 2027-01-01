@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear
-public import TauCeti.Analysis.CStarAlgebra.Representation.GNS
+import TauCeti.Analysis.CStarAlgebra.Representation.GNS
 
 /-!
 # Nuclearly embeddable C⋆-algebras

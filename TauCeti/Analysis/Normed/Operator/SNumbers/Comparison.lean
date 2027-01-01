@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.Normed.Operator.SNumbers.Bernstein
 public import TauCeti.Analysis.Normed.Operator.SNumbers.Kolmogorov
-public import TauCeti.Analysis.Normed.Operator.SNumbers.MaxDifference
-public import TauCeti.Analysis.Normed.Operator.SNumbers.Uniqueness
+import TauCeti.Analysis.Normed.Operator.SNumbers.MaxDifference
+import TauCeti.Analysis.Normed.Operator.SNumbers.Uniqueness
+import TauCeti.Analysis.Normed.Operator.SNumbers.Approximation
+public import TauCeti.Analysis.Normed.Operator.SNumbers.Hilbert
 
 /-!
 # Any two s-number sequences are equivalent up to `e (n + 1)`

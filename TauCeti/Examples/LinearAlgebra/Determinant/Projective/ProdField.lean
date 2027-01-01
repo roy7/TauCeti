@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.RingTheory.Idempotents.Projective
-public import TauCeti.LinearAlgebra.Determinant.Projective.Basic
+import TauCeti.LinearAlgebra.Determinant.Projective.Basic
 
 /-!
 # Checks: the determinant of an endomorphism of a projective module of non-constant rank

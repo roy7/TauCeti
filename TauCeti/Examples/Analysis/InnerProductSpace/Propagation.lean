@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Propagation
+import TauCeti.Analysis.InnerProductSpace.Propagation
 import TauCeti.Analysis.Normed.Lp.Basic
+public import TauCeti.Analysis.Normed.Lp.Propagation
+public import Mathlib.Analysis.InnerProductSpace.l2Space
 
 /-!
 # A projection of infinite propagation on the integers

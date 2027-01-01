@@ -9,7 +9,7 @@ public import Mathlib.Algebra.BigOperators.Field
 public import Mathlib.NumberTheory.LSeries.Convergence
 public import Mathlib.Topology.Algebra.InfiniteSum.Real
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Weight
-public import TauCeti.NumberTheory.LSeries.Conjugate
+import TauCeti.NumberTheory.LSeries.Conjugate
 
 /-!
 # Regrouping an ideal-indexed Dirichlet series by absolute norm

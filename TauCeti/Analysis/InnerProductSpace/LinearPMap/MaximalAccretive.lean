@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Defs
-public import TauCeti.Analysis.Normed.Operator.Resolvent.LowerBound
+import TauCeti.Analysis.Normed.Operator.Resolvent.LowerBound
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 import TauCeti.Analysis.Normed.Operator.Resolvent.Unbounded
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+import TauCeti.Analysis.Normed.Operator.LinearPMap.SmulSub
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Characterization
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
+public import Mathlib.Topology.Algebra.Module.LinearPMap
+public import Mathlib.Analysis.Normed.Operator.Basic
 
 /-!
 # Maximal accretive partial linear operators

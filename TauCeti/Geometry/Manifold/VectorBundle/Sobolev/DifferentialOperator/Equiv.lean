@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bundle isomorphisms acting on Sobolev spaces

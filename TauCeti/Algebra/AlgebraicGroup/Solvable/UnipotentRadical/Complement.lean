@@ -35,6 +35,12 @@ import TauCeti.Algebra.Bialgebra.Primitive
 import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Noetherian
 import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Reduction
 import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.Lift
+import TauCeti.Algebra.AlgebraicGroup.Connected.AlgebraicallyClosed
+import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Complements of the unipotent radical of a solvable group

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.ConditionalProbability
 public import Mathlib.Probability.Distributions.Bernoulli
-public import TauCeti.Probability.GaltonWatson.FixedPoint
+import TauCeti.Probability.GaltonWatson.FixedPoint
 public import TauCeti.Probability.GaltonWatson.Process
 import Mathlib.Analysis.Convex.Deriv
 import TauCeti.MeasureTheory.Measure.Typeclasses.Probability

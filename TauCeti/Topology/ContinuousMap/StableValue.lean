@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.ContinuousMap.Compact
 public import TauCeti.Analysis.Normed.Module.Ball.Retraction
-import TauCeti.Analysis.Normed.Module.Normalize
+public import TauCeti.Analysis.Normed.Module.Normalize
 
 /-!
 # Stable values and essential maps

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.FourierType.Torus
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Kwapien
+import TauCeti.Analysis.Normed.Module.TypeCotype.Kwapien
 public import TauCeti.Analysis.Normed.Operator.RBounded.Translation
 import TauCeti.Probability.RandomSums.Bochner
 import TauCeti.Probability.RandomSums.Norm.Map
 import TauCeti.Probability.RandomSums.Norm.Symmetric
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Fourier type two characterizes Hilbert spaces

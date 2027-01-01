@@ -9,6 +9,10 @@ public import Mathlib.LinearAlgebra.UnitaryGroup
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+public import Mathlib.LinearAlgebra.Matrix.IsDiag
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Unitary upper triangular matrices are diagonal

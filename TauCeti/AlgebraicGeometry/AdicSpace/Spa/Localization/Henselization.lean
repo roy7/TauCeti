@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.UniversalProperty.Pair
-public import TauCeti.RingTheory.Huber.Pair.Category
+import TauCeti.RingTheory.Huber.Pair.Category
 public import TauCeti.RingTheory.Huber.Pair.Henselization
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Surjective
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The henselization of a Huber pair along a rational subset

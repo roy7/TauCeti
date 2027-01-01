@@ -8,13 +8,14 @@ module
 public import Mathlib.Data.Nat.ModEq
 public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 public import TauCeti.Algebra.ContinuedFractions.Euclidean
-public import TauCeti.Algebra.Order.Floor.Div
+import TauCeti.Algebra.Order.Floor.Div
 
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Zify
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import Mathlib.Algebra.Order.Floor.Div
 
 /-!
 # Hirzebruch–Jung continued fractions of rational numbers

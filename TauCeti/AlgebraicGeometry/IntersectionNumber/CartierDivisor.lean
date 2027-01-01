@@ -8,6 +8,11 @@ module
 public import TauCeti.AlgebraicGeometry.CartierDivisor.BaseChange
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Trivial
 import TauCeti.AlgebraicGeometry.Curves.Normalization
+import TauCeti.AlgebraicGeometry.Fibers.Composition
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The curve pairing of Cartier, `ℚ`-Cartier and `ℝ`-Cartier divisors

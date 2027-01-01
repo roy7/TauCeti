@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.RealTree.CodedTree
+import TauCeti.Topology.MetricSpace.RealTree.CodedTree
 public import TauCeti.Topology.UnitInterval.Basic
 import TauCeti.Topology.UnitInterval.Distance
 import TauCeti.Topology.UnitInterval.Quarter
+import TauCeti.Topology.MetricSpace.RealTree.FourPoint
+public import TauCeti.Topology.MetricSpace.CodedTree
 
 /-!
 # Examples of real trees coded by functions

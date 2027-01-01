@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.Basic
+import TauCeti.NumberTheory.NumberField.CMField.Basic
 public import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 public import Mathlib.RingTheory.RamificationInertia.Inertia
 import TauCeti.NumberTheory.NumberField.CMField.Frobenius
@@ -18,6 +18,7 @@ import TauCeti.NumberTheory.NumberField.PrimeIdeal
 import TauCeti.NumberTheory.RamificationInertia.Tower
 import TauCeti.RingTheory.Frobenius
 import TauCeti.RingTheory.Ideal.LiesOver
+public import Mathlib.NumberTheory.NumberField.CMField
 
 /-!
 # The inert-prime congruence in a cyclotomic compositum

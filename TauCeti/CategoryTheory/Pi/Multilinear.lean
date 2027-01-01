@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Linear.LinearFunctor
 public import Mathlib.CategoryTheory.Pi.Basic
 public import Mathlib.LinearAlgebra.Multilinear.Basic
-public import TauCeti.CategoryTheory.Pi.Basic
+import TauCeti.CategoryTheory.Pi.Basic
 
 /-!
 # Multilinear functors out of a product of categories

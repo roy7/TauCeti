@@ -10,10 +10,11 @@ public import Mathlib.RingTheory.Bialgebra.GroupLike
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
 public import Mathlib.FieldTheory.Galois.Basic
 public import TauCeti.Algebra.Bialgebra.GroupLike.Map
-public import TauCeti.Algebra.Bialgebra.GroupLike.ScalarAut
+import TauCeti.Algebra.Bialgebra.GroupLike.ScalarAut
 import TauCeti.Algebra.Bialgebra.GaloisDescent
 import TauCeti.Algebra.Bialgebra.GroupLike.BaseChange
 import TauCeti.Algebra.Bialgebra.GroupLike.Lift
+public import TauCeti.Algebra.Coalgebra.GroupLike.ScalarAut
 
 /-!
 # Descent of homomorphisms between bialgebras spanned by group-like elements

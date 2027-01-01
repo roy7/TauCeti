@@ -9,6 +9,7 @@ public import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.Basic
 public import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
 public import TauCeti.Topology.PathSpace.Moore.Between.Basic
 public import Mathlib.Topology.Connected.PathConnected
+import TauCeti.Topology.UnitInterval.NNReal
 
 /-!
 # Comparing path spaces with constrained endpoints

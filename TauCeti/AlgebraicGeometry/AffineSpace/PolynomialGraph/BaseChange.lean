@@ -8,6 +8,13 @@ module
 public import TauCeti.AlgebraicGeometry.AffineSpace.PolynomialGraph.MarkedComponent
 import TauCeti.AlgebraicGeometry.Pullback.SpecMap
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+public import TauCeti.AlgebraicGeometry.AffineSpace.PolynomialGraph.Basic
+import TauCeti.AlgebraicGeometry.Restrict
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Base change of the projections of a marked component

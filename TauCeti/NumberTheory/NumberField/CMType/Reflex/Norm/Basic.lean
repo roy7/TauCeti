@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Unramified.Field
-public import TauCeti.Algebra.Module.LinearMap.CompHom
+import TauCeti.Algebra.Module.LinearMap.CompHom
 public import TauCeti.LinearAlgebra.Determinant.SMul
-public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Representation
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.Representation
 import TauCeti.Algebra.Algebra.Tower
 import TauCeti.LinearAlgebra.Determinant.SMul.BaseChange.Norm
 import TauCeti.NumberTheory.NumberField.CMType.Reflex.Representation.Quotient
+public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Basic
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The reflex norm on rational points

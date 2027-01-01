@@ -10,6 +10,31 @@ public import TauCeti.RepresentationTheory.LSPath.PartialInverse
 public import TauCeti.RepresentationTheory.LSPath.StringLength
 import TauCeti.Logic.Relation
 import Mathlib.Algebra.Order.Archimedean.Basic
+public import TauCeti.RepresentationTheory.LSPath.Distinguished
+import TauCeti.RepresentationTheory.LSPath.LinearMap
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Ray
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Barycenter
+import TauCeti.Data.Option.Iterate
+import TauCeti.LinearAlgebra.Ray
+import TauCeti.LinearAlgebra.RootSystem.BraidRelation
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.Classification
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.GroupTheory.Coxeter.Length
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.GroupTheory.Coxeter.Matrix
+import TauCeti.LinearAlgebra.Reflection
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+import TauCeti.RingTheory.Polynomial.Chebyshev.Growth
 
 /-!
 # Bounds on words of path root operators

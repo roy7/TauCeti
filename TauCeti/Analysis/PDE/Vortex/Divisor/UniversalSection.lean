@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Local.ZeroClass
+import TauCeti.AlgebraicTopology.Cohomology.Local.ZeroClass
 public import TauCeti.Analysis.PDE.Vortex.Divisor.JointSmooth
-public import TauCeti.Analysis.Polynomial.Monic.UniversalSection.ZeroCharge
+import TauCeti.Analysis.Polynomial.Monic.UniversalSection.ZeroCharge
 import TauCeti.Analysis.Polynomial.Monic.OfCoeff
+public import TauCeti.Analysis.Polynomial.Monic.UniversalSection
+public import TauCeti.Geometry.Symplectic.Manifold.ZeroCharge
 
 /-!
 # The universal plane vortex section and the universal divisor

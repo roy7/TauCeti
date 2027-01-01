@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Cyclotomic.Tower
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Splitting
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Splitting
 public import Mathlib.NumberTheory.NumberField.Basic
 import TauCeti.Data.ZMod.OrderOf
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Finrank

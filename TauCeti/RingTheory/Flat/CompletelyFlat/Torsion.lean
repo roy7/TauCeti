@@ -18,6 +18,7 @@ import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 import TauCeti.Algebra.Module.Torsion.QuotientLinearMap
 import TauCeti.CategoryTheory.Monoidal.Tor.Basic
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Tor.Basic
 
 /-!
 # Complete flatness and power torsion modules

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.Estimate
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.KernelProjection
+import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.Estimate
+import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.KernelProjection
 import TauCeti.Geometry.Manifold.Sobolev.BesselPotential
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.Basic
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Schwartz
 
 /-!
 # The elliptic estimate on `H^{s,p}` without lower-order term

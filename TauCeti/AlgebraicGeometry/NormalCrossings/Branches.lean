@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.Limits.Coproduct.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Colimits
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Ordered branches of strict normal crossings data

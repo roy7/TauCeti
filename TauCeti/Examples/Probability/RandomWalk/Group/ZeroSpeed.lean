@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Probability.RandomWalk.Group.FundamentalInequality
+import TauCeti.Examples.Probability.RandomWalk.Group.FundamentalInequality
 public import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Basic
 public import TauCeti.Probability.MarkovChain.Harmonic
 public import TauCeti.Probability.MarkovChain.RandomWalk
@@ -13,6 +13,9 @@ import TauCeti.Algebra.Group.TypeTags.Countable
 import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Communication
 import TauCeti.Probability.RandomWalk.Group.Drift
 import TauCeti.Probability.RandomWalk.Group.Liouville
+public import TauCeti.Probability.RandomWalk.Group.Speed
+public import Mathlib.Geometry.Group.WordMetric
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Speed and bounded harmonic functions without symmetry or irreducibility

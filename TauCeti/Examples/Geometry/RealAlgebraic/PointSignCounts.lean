@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.RealAlgebraic.SignDetermination.FiniteAlgebra
 import TauCeti.FieldTheory.RealClosure.Basic
 import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.FourthRootsOfUnity
+import TauCeti.RingTheory.MvPolynomial.ZeroLocus
 
 /-!
 # Sign counts at the points of three plane ideals

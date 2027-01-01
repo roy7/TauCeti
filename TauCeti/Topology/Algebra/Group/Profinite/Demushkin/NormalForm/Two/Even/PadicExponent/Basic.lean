@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Procyclic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Procyclic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
 
 /-!
 # The even-rank dyadic normal-form word with a `2`-adic exponent

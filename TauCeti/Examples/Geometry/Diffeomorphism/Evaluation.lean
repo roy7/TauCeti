@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Instances.Sphere
-public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
-public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.FundamentalGroup.Basic
-public import TauCeti.Geometry.Diffeomorphism.Discrete
-public import TauCeti.Geometry.Diffeomorphism.Homogeneity
-public import TauCeti.Geometry.Diffeomorphism.LieGroup
-public import TauCeti.Geometry.Diffeomorphism.LocalSection
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.FundamentalGroup.Basic
+import TauCeti.Geometry.Diffeomorphism.Discrete
+import TauCeti.Geometry.Diffeomorphism.Homogeneity
+import TauCeti.Geometry.Diffeomorphism.LieGroup
+import TauCeti.Geometry.Diffeomorphism.LocalSection
 public import TauCeti.Geometry.Manifold.Instances.RealProjectiveSpace
+import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.Geometry.Diffeomorphism.Action
 
 /-!
 # Evaluation on diffeomorphism groups: the circle, two points, and a sphere beside `ℝP²`

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.Reduction
+import TauCeti.RingTheory.Ideal.Reduction
 public import Mathlib.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.AdicCompletion.Flat.Basic
 import TauCeti.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.Ideal.IntegralClosure.LinearBound
+public import TauCeti.RingTheory.Ideal.IntegralClosure
 
 /-!
 # Integral closures of ideals and adic completion

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.CategoryOfOperators.SymmetricMonoidal
-public import TauCeti.CategoryTheory.Monoidal.ListTensor.MorphismProperty
+import TauCeti.CategoryTheory.Monoidal.ListTensor.MorphismProperty
+public import Mathlib.CategoryTheory.Localization.Monoidal.Basic
 
 /-!
 # Families of maps of a class in the category of operators

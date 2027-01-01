@@ -7,13 +7,16 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
-public import TauCeti.MeasureTheory.Measure.Restrict
-public import TauCeti.MeasureTheory.Measure.Support
-public import TauCeti.Topology.FiberBundle.Countable
-public import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.Topology.FiberBundle.Countable
+import TauCeti.Topology.FiberBundle.Separation
 public import TauCeti.Topology.VectorBundle.GrassmannBundle.Basic
 import Mathlib.Topology.Metrizable.Urysohn
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Varifolds on the Grassmann bundle

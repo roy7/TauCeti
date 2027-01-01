@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Analysis.Normed.Group.AddCircle
 public import TauCeti.AlgebraicTopology.AlexanderSpanier.Circle
-public import TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Commutativity
-public import TauCeti.AlgebraicTopology.AlexanderSpanier.Cube
+import TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Commutativity
+import TauCeti.AlgebraicTopology.AlexanderSpanier.Cube
 public import TauCeti.Geometry.Symplectic.Annulus.PairDeformation
+public import TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Relative
+public import Mathlib.Topology.Homotopy.HomotopyGroup
 
 /-!
 # The shifted cup module of the closing block of a chain of twist maps

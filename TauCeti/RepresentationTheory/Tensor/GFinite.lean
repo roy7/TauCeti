@@ -8,6 +8,10 @@ module
 public import TauCeti.RepresentationTheory.GFinite
 import Mathlib.RingTheory.TensorProduct.Finite
 import TauCeti.RepresentationTheory.Intertwining.Tprod
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite orbit spans in a tensor product

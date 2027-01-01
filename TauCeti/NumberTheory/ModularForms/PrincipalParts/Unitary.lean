@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.ModularForms.PrincipalParts.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.NumberTheory.ModularForms.LevelOne.MaximumModulus
 import TauCeti.NumberTheory.ModularForms.VectorValued.Slash
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Uniqueness from nonpositive exponents for unitary representations

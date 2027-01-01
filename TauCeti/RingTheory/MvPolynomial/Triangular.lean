@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Supported
 public import Mathlib.RingTheory.AlgebraicIndependent.Defs
-public import TauCeti.RingTheory.MvPolynomial.Ideal
-public import TauCeti.RingTheory.MvPolynomial.RegularSequence
+import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.RingTheory.MvPolynomial.RegularSequence
 public import Mathlib.RingTheory.RingHom.Flat
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 import Mathlib.RingTheory.AlgebraicIndependent.Basic
 import Mathlib.RingTheory.Regular.Flat
 import TauCeti.Algebra.MvPolynomial.Units
+public import Mathlib.RingTheory.MvPolynomial.Ideal
+public import Mathlib.RingTheory.Regular.RegularSequence
 
 /-!
 # Triangular polynomial substitutions and variable elimination

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Fiber.Hom.Transport
 public import TauCeti.CategoryTheory.Sites.Descent.PresheafHomMap
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Transport of the fibre morphism sheaves along isomorphisms of both endpoints

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.VonMangoldtCoeff
-public import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Orthogonality
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.VonMangoldtCoeff
+import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Orthogonality
 public import TauCeti.NumberTheory.Chebotarev.PrimeCounting.VonMangoldt
+public import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Weight
+public import TauCeti.GroupTheory.FiniteAbelian.CharacterOrthogonality
 
 /-!
 # The Frobenius von Mangoldt series as a character sum of logarithmic derivatives

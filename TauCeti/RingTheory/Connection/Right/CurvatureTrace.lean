@@ -8,7 +8,7 @@ module
 public import TauCeti.RingTheory.Connection.Right.Grassmann
 public import TauCeti.RingTheory.CyclicCohomology.Derivation
 public import TauCeti.RingTheory.CyclicCohomology.Matrix
-public import TauCeti.LinearAlgebra.Matrix.ToLin
+import TauCeti.LinearAlgebra.Matrix.ToLin
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.LinearAlgebra.End.Idempotent
 

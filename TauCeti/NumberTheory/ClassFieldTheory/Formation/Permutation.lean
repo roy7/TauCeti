@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ClassFormation
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Orbits
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Orbits
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Permutation modules with formation coefficients

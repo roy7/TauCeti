@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.LaurentSeries.LaurentPolynomial
 public import TauCeti.RingTheory.NovikovSeries.Multiplication
 public import TauCeti.RingTheory.NovikovSeries.Topology
+import TauCeti.RingTheory.LaurentSeries.Convergence
+import TauCeti.RingTheory.HahnSeries.EventualCoeff
 
 /-!
 # Novikov series on the integers are Laurent series

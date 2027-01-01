@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Conormal.Tower
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Conormal.Tower
 public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
 import TauCeti.AlgebraicGeometry.Modules.Differentials.Cotangent.Sequence
 import TauCeti.AlgebraicGeometry.VectorBundle.ShortExact
+public import TauCeti.AlgebraicGeometry.NormalCone.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # The rank of the conormal sheaf in a smooth tower

@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Cluster.BasedChart.Basic
 public import TauCeti.Algebra.Cluster.ExponentLattice
 public import TauCeti.Algebra.Polynomial.Laurent.Basic
-public import TauCeti.RingTheory.AlgebraTower
+import TauCeti.RingTheory.AlgebraTower
 public import Mathlib.Algebra.Group.Submonoid.Units
 public import Mathlib.Algebra.Order.Monoid.Submonoid
 public import Mathlib.Algebra.Ring.Action.ConjAct

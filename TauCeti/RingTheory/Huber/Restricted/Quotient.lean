@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.Basic
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Kernel
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.OpenQuotient
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Kernel
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.OpenQuotient
 public import TauCeti.Topology.Algebra.Nonarchimedean.Quotient
 import TauCeti.RingTheory.Huber.OpenMapping
 import TauCeti.Topology.Algebra.Nonarchimedean.Pi
 import TauCeti.Topology.LiftTendstoCofinite
 import Mathlib.Data.Finsupp.Encodable
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Surjective
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Map
 
 /-!
 # Restricted power series over a quotient ring

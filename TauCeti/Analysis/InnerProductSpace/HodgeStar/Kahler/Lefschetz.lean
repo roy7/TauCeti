@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Contraction
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Contraction
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
 import TauCeti.LinearAlgebra.CliffordAlgebra.Contraction
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 import TauCeti.LinearAlgebra.ExteriorPower.NumberOperator
 import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+public import TauCeti.RingTheory.KoszulComplex.Basic
 
 /-!
 # The Lefschetz operator and its adjoint

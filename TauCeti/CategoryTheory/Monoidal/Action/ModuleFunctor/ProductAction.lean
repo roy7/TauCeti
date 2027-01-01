@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.Action.ModuleFunctor.Basic
 public import TauCeti.CategoryTheory.Monoidal.Action.Product.Commute.Basic
+import TauCeti.CategoryTheory.Monoidal.Action.Coherence
 
 /-!
 # The product action of `C` and of the module endofunctors

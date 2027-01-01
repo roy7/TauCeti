@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Flat.IsBaseChange
-public import TauCeti.Algebra.Group.Idempotent
-public import TauCeti.RingTheory.Adjoin.EqLocus
-public import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.Algebra.Group.Idempotent
+import TauCeti.RingTheory.Adjoin.EqLocus
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 import TauCeti.RingTheory.Flat.Equalizer
 
 import Mathlib.LinearAlgebra.Basis.VectorSpace

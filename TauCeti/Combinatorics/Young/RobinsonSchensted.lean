@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.Schensted.Basic
+import TauCeti.Data.List.GetD
+import Mathlib.Tactic.SetLike
 
 /-!
 # The Robinson--Schensted correspondence for words

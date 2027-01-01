@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
 public import TauCeti.Analysis.Convex.Subdifferential.Basic
 public import Mathlib.Analysis.Calculus.Gradient.Basic
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
-public import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Analysis.Convex.Differentiability
 import TauCeti.Analysis.Convex.Function.Basic
 import TauCeti.Analysis.Convex.Separation
@@ -19,6 +19,9 @@ import Mathlib.Analysis.Convex.Continuous
 import TauCeti.Analysis.Convex.Subdifferential.Intrinsic
 import TauCeti.Analysis.Convex.SupportFunction
 import TauCeti.Topology.Frontier
+import TauCeti.Analysis.InnerProductSpace.Continuous
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Compactness of subgradient images of convex functions

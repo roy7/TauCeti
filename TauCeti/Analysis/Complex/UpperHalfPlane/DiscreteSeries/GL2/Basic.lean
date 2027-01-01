@@ -14,6 +14,7 @@ public import TauCeti.RepresentationTheory.Continuous.Unitary.Induced
 import TauCeti.Analysis.Complex.UpperHalfPlane.Bergman.Nonzero
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.GLPos.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The discrete series representations `D_n(μ)` of `GL(2, ℝ)`

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
-public import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Algebra.ConstMulAction
+public import Mathlib.Topology.Algebra.ConstMulAction
 
 /-!
 # Balls separated from their translates outside the stabilizer

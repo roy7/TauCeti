@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Convolution
 public import TauCeti.Analysis.PositiveDefinite.AddGroup
 import Mathlib.MeasureTheory.Group.Integral
 import TauCeti.MeasureTheory.Integral.PosSemidef
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Positive definiteness of autocorrelations

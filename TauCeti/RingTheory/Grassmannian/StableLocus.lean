@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.Invariant
-public import TauCeti.RingTheory.FittingIdeal.Content
+import TauCeti.LinearAlgebra.TensorProduct.Invariant
+import TauCeti.RingTheory.FittingIdeal.Content
 public import TauCeti.RingTheory.Grassmannian.Incidence
 
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-!
 # The locus of submodules stable under an endomorphism

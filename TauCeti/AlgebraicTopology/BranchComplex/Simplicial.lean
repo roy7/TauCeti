@@ -8,10 +8,11 @@ module
 public import TauCeti.AlgebraicTopology.BranchComplex.DualComplex
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Dimension
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Maps
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Maps
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
 import TauCeti.Data.Finset.Equiv
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Branch complexes and dual complexes of abstract simplicial complexes

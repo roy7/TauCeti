@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAlgGeom.Separated
-public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
+import TauCeti.GroupTheory.GroupAlgGeom.Separated
+import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
 public import TauCeti.GroupTheory.LimitGroup.ResiduallyFree
 import TauCeti.GroupTheory.GroupAlgGeom.FreeDiscrimination
 import TauCeti.GroupTheory.GroupAlgGeom.FreeGGroup
 import TauCeti.GroupTheory.GroupAlgGeom.SolutionImage
 import TauCeti.Topology.NoetherianSpace.Decomposition
+import TauCeti.GroupTheory.GroupAlgGeom.Irreducible.Basic
+public import TauCeti.GroupTheory.GroupAlgGeom.Zariski
+public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Basic
+import TauCeti.GroupTheory.FreeGroup.BigPowers
+public import TauCeti.GroupTheory.GroupAlgGeom.CoordGroup
+import TauCeti.GroupTheory.FreeGroup.CSA
+import Mathlib.GroupTheory.FreeGroup.Center
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # The centralizer of a generator, commuting pairs, and the union of two centralizers

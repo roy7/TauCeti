@@ -7,8 +7,17 @@ module
 
 public import TauCeti.LinearAlgebra.Graded.Shift
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Grading
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Radical
-public import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Radical
+import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+public import TauCeti.RingTheory.Idempotents.Primitive.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 
 /-!
 # Vertex projectives of a zigzag algebra

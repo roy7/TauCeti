@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.EilenbergMacLane
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.MapsToAspherical
-public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.CWComplex
-public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Desc
+import TauCeti.AlgebraicTopology.ClassifyingSpace.EilenbergMacLane
+import TauCeti.AlgebraicTopology.ClassifyingSpace.MapsToAspherical
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.CWComplex
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Desc
 public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Edge.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Existence
-public import TauCeti.Geometry.Convex.ConvexSpace.LocallyPathConnectedSpaceStdSimplex
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Existence
+import TauCeti.Geometry.Convex.ConvexSpace.LocallyPathConnectedSpaceStdSimplex
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Basic
+import TauCeti.Geometry.Convex.ConvexSpace.PathConnectedSpaceStdSimplex
+import TauCeti.Geometry.Convex.ConvexSpace.ContractibleSpaceStdSimplex
+public import Mathlib.Topology.Homotopy.Lifting
 
 /-!
 # Edge loops generate the fundamental group of a geometric realization

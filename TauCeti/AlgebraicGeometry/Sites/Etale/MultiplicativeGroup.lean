@@ -8,9 +8,11 @@ module
 public import Mathlib.AlgebraicGeometry.Sites.AffineEtale
 public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
 public import TauCeti.AlgebraicGeometry.Sites.Big.GmGrp
-public import TauCeti.AlgebraicGeometry.Sites.Big.StructureSheaf
+import TauCeti.AlgebraicGeometry.Sites.Big.StructureSheaf
 public import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Subcanonical
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
 
 /-!
 # The sheaves `𝔾_m` and `μ_n` on the small étale site

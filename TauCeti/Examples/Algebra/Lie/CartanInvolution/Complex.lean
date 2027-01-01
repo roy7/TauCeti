@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.Complex
+import TauCeti.Algebra.Lie.CartanInvolution.Complex
 public import TauCeti.Algebra.Lie.RestrictScalars
 public import Mathlib.Algebra.Lie.Classical
 import TauCeti.Algebra.Lie.Sl2.Killing
 import TauCeti.Algebra.Lie.SpecialLinear.ConjTranspose
 import TauCeti.LinearAlgebra.Matrix.Trace.Positive
+public import TauCeti.Algebra.Lie.CartanInvolution.Basic
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # The Cartan involution `X ↦ -X*` of `𝔰𝔩₂(ℂ)` viewed as real

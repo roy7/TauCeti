@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.PowerSeries.Weierstrass.DivMod
 public import Mathlib.RingTheory.Polynomial.DegreeLT
 public import Mathlib.RingTheory.PowerBasis
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coordinates on Weierstrass quotients

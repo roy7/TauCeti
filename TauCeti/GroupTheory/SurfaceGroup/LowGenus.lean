@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.GroupTheory.SurfaceGroup.Free
+import TauCeti.GroupTheory.SurfaceGroup.Free
 import Mathlib.Tactic.Group
+public import TauCeti.GroupTheory.SurfaceGroup.Basic
+public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
 
 /-!
 # Surface groups of small genus

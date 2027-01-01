@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.RepresentationRing.Restriction
-public import TauCeti.RepresentationTheory.FDRep.External
+import TauCeti.RepresentationTheory.FDRep.External
+public import TauCeti.RepresentationTheory.Tensor.External
 
 /-!
 # The external tensor product of representation rings

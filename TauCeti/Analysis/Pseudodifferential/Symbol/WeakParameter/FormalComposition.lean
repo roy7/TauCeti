@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
+import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Deriv
+public import TauCeti.Analysis.Pseudodifferential.Composition.SharpTerm
 
 /-!
 # The terms of the composition expansion of weakly parameter-dependent symbols

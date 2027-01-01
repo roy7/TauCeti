@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Injective.Envelope.ModuleCat
+import TauCeti.Algebra.Module.Injective.Envelope.ModuleCat
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Basic
-public import TauCeti.RingTheory.SimpleModule.Essential
+import TauCeti.RingTheory.SimpleModule.Essential
 public import Mathlib.Algebra.Category.ModuleCat.Simple
 import TauCeti.Algebra.Module.Cotrace.Support
 import TauCeti.CategoryTheory.Abelian.Injective.SimpleSocle
+public import TauCeti.CategoryTheory.Injective.Envelope
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+import TauCeti.Algebra.Module.Submodule.Essential
+public import TauCeti.RingTheory.SimpleModule.Socle
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 
 /-!
 # Costandard modules inside essential extensions

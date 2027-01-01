@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.DividedPowers.IntegralForm
 public import Mathlib.RingTheory.DividedPowerAlgebra.Init
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.RingTheory.TensorProduct.Maps
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The rank-one divided power algebra

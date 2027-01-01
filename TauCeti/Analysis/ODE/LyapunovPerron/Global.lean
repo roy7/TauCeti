@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.LyapunovPerron.Smooth
+import TauCeti.Analysis.ODE.LyapunovPerron.Smooth
 public import TauCeti.Dynamics.Flow.OfLipschitz
 import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Extension
 import TauCeti.Analysis.Calculus.FDeriv.Remainder
+import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import Mathlib.Analysis.Normed.Algebra.Exponential
 
 /-!
 # A globally defined model of a vector field near a hyperbolic zero

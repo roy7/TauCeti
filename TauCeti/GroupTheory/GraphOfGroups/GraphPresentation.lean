@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GraphOfGroups.PathGroup
-public import TauCeti.GroupTheory.PresentedGroup
+import TauCeti.GroupTheory.PresentedGroup
+public import Mathlib.GroupTheory.PresentedGroup
 
 /-!
 # The fundamental group of a graph as a presented group

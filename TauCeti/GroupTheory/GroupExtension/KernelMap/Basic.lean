@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupExtension.Basic
+import TauCeti.GroupTheory.GroupExtension.Basic
+public import Mathlib.GroupTheory.GroupExtension.Defs
 
 /-!
 # Restricting homomorphisms of extensions to their kernels

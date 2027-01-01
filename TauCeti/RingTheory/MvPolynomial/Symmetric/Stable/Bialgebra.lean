@@ -9,8 +9,12 @@ public import Mathlib.RingTheory.Bialgebra.Basic
 public import Mathlib.RingTheory.TensorProduct.MvPolynomial
 public import TauCeti.Algebra.Bialgebra.NatAntidiagonal
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Generators
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Sum
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Sum
 import Mathlib.RingTheory.Flat.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Tactic.Continuity
 
 /-!
 # The bialgebra of symmetric functions

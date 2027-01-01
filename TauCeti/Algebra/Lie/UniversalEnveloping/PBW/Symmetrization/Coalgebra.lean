@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Map
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Bialgebra
 public import Mathlib.RingTheory.Bialgebra.SymmetricAlgebra
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Powers
+import TauCeti.Algebra.Bialgebra.Primitive
 
 /-!
 # PBW symmetrization preserves the coalgebra structure

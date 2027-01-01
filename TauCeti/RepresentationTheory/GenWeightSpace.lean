@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Eigenspace.PrimaryComponent
-public import TauCeti.RepresentationTheory.BaseChange.AsModule
+import TauCeti.RepresentationTheory.BaseChange.AsModule
 public import TauCeti.RepresentationTheory.WeightSpace
 import TauCeti.Algebra.MonoidAlgebra.Adjoin
 import TauCeti.LinearAlgebra.Eigenspace.GeneralLinearGroup
@@ -14,6 +14,8 @@ import TauCeti.LinearAlgebra.TensorProduct.Tower
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.Basic
 import TauCeti.RingTheory.Ideal.KerRingEquiv
+public import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Generalized weight spaces of a commutative group

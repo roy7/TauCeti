@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Group.Action.Defs
 public import Mathlib.Topology.Covering.Quotient
 public import Mathlib.Topology.FiberBundle.Constructions
-public import TauCeti.Topology.Constructions.Basic
+import TauCeti.Topology.Constructions.Basic
 
 /-!
 # Pullbacks of fibre bundles

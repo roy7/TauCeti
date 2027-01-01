@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Algebra.Homology.Embedding.ExtendHomotopy
 public import Mathlib.Algebra.Homology.HomologicalComplexLimits
-public import TauCeti.Algebra.Homology.TotalComplex.Additive
-public import TauCeti.Algebra.Homology.TotalComplex.Homotopy
+import TauCeti.Algebra.Homology.TotalComplex.Additive
+import TauCeti.Algebra.Homology.TotalComplex.Homotopy
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
 
 import TauCeti.Algebra.Homology.Embedding.MapExtend
+public import Mathlib.Algebra.Homology.TotalComplex
 
 /-!
 # Total Čech complexes and refinement homotopies

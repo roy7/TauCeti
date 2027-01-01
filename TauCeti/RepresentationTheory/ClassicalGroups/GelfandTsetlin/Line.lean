@@ -5,10 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.DirectSum.Sigma
-public import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical
+import TauCeti.Algebra.DirectSum.Sigma
+import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Canonical
 import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Dimension
 import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Dimension
+import TauCeti.RepresentationTheory.ClassicalGroups.Branching.Decomposition
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Count
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Succ
+import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The Gelfand–Tsetlin lines of a rational Weyl module

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.Places.Weight.Pullback
 public import TauCeti.NumberTheory.NumberField.Global.Places.Weight.Reduction
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Extension of global weights

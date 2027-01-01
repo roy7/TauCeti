@@ -10,6 +10,8 @@ import TauCeti.Algebra.Module.Submodule.LinearMap.Basic
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.LinearIndependent.Fin
 import TauCeti.RingTheory.PicardGroup.Contraction
+import TauCeti.RingTheory.Finiteness.Finsupp
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # Associativity of the composition law of determinant lines

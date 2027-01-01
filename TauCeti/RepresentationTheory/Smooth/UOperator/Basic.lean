@@ -11,6 +11,9 @@ import TauCeti.RepresentationTheory.Stabilizer
 import TauCeti.Algebra.Module.NatInt
 import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.Topology.Algebra.Group.Subgroup
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The operators `U_t = e_C ∘ ρ(t)` at a compact subgroup

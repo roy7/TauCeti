@@ -15,6 +15,8 @@ public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Basic
 import TauCeti.Analysis.Complex.Cardinality
 import TauCeti.Analysis.Meromorphic.DifferenceEquation.Admissible.Choice
 import TauCeti.Topology.Sets.OpenCover
+import TauCeti.Analysis.Meromorphic.DifferenceEquation.Block.Equation
+import TauCeti.CategoryTheory.Sites.CoversTop
 
 /-! # Stokes torsors and pointed cohomology classes
 

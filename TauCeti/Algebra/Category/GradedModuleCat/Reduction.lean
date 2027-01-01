@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import TauCeti.Algebra.Category.GradedModuleCat.Abelian
 import TauCeti.LinearAlgebra.Quotient.Basic
 import TauCeti.Algebra.Module.GradedModule.Nakayama.Map
 import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.Algebra.Module.GradedModule.Nakayama.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.Basic
+public import Mathlib.CategoryTheory.Preadditive.Projective.Basic
 
 /-!
 # Detecting graded isomorphisms modulo positive-degree scalars

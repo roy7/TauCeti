@@ -8,6 +8,8 @@ module
 public import TauCeti.Dynamics.Ergodic.Action.Koopman
 public import TauCeti.MeasureTheory.Measure.AddCircle
 import TauCeti.Analysis.Fourier.AddCircle
+public import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Checks: the Koopman group

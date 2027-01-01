@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ThetaLift.Direction.Matrices
-public import TauCeti.Algebra.Order.WithTop.Nsmul
+import TauCeti.NumberTheory.ThetaLift.Direction.Matrices
+import TauCeti.Algebra.Order.WithTop.Nsmul
 import Mathlib.Algebra.BigOperators.WithTop
+public import TauCeti.NumberTheory.ThetaLift.Direction.Congruences
+import TauCeti.RingTheory.Valuation.AddValuation
 
 /-!
 # The finite valuation budget for changes of theta directions

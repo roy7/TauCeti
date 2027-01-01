@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
-public import TauCeti.Algebra.Coalgebra.Comodule.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Corestriction preserves monomorphisms

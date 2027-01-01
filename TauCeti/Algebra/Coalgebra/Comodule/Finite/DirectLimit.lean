@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Filtered.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.DirectLimit
+import TauCeti.Algebra.Coalgebra.Comodule.DirectLimit
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Comp
 public import TauCeti.CategoryTheory.Bicategory.Functor.FilteredTwoColimit.Desc
+public import TauCeti.Algebra.Coalgebra.DirectLimit
+public import Mathlib.Algebra.Module.FinitePresentation
 
 /-!
 # Finite comodules over a directed colimit are a 2-colimit

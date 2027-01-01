@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RepresentationTheory.Rep.Res
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
-public import TauCeti.RepresentationTheory.Smooth.Abelian
+import TauCeti.RepresentationTheory.Smooth.Abelian
 public import TauCeti.RepresentationTheory.Smooth.Category
 import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
 

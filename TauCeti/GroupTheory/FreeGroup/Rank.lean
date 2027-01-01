@@ -9,7 +9,7 @@ public import Mathlib.GroupTheory.Rank
 public import Mathlib.GroupTheory.Abelianization.Defs
 public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
 public import Mathlib.LinearAlgebra.Dimension.Finrank
-public import TauCeti.GroupTheory.FreeGroup.Abelianization.Basic
+import TauCeti.GroupTheory.FreeGroup.Abelianization.Basic
 import TauCeti.GroupTheory.FreeGroup.Basis
 import Mathlib.Algebra.Group.TypeTags.Finite
 import Mathlib.Data.Fintype.Prod

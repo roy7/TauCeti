@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Ring.Action.ConjAct
-public import TauCeti.Algebra.Module.LocalizedModule.Submodule
+import TauCeti.Algebra.Module.LocalizedModule.Submodule
 public import TauCeti.Algebra.Ring.Subgroup
 public import TauCeti.RingTheory.IntegralOrder.Basic
 

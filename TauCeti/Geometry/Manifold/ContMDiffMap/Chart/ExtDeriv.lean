@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Jet
 public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Chart derivatives of a function and of its differential

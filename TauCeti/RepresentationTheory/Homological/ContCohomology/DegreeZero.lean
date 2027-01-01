@@ -9,6 +9,7 @@ public import Mathlib.RepresentationTheory.Homological.ContCohomology.LowDegree
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Degree zero of continuous cohomology, and compatible pairs

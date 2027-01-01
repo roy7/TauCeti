@@ -12,6 +12,8 @@ import TauCeti.Probability.Distributions.Gaussian.Planar.PerimeterGap
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Local
 import TauCeti.Analysis.Convex.Quasiconvex
 import Mathlib.Analysis.Convex.Continuous
+import TauCeti.Probability.Distributions.Gaussian.Basic
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Planar Gaussian perimeter comparison for narrow hypographs

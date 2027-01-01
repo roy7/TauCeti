@@ -12,6 +12,7 @@ import TauCeti.Analysis.Complex.NormSq
 import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Orientation
 import TauCeti.Analysis.Complex.UpperHalfPlane.IdealRegion
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Hyperbolic triangles and the Gauss–Bonnet formula

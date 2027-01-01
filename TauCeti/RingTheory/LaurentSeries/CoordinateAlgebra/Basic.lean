@@ -9,17 +9,18 @@ public import Mathlib.Data.Fintype.Order
 public import Mathlib.RingTheory.AlgebraicIndependent.Defs
 public import Mathlib.RingTheory.Derivation.Basic
 public import Mathlib.RingTheory.LaurentSeries
-public import TauCeti.Algebra.MvPolynomial.Rename
+import TauCeti.Algebra.MvPolynomial.Rename
 public import Mathlib.Topology.Algebra.Algebra.Equiv
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Basic
 public import TauCeti.RingTheory.MvPolynomial.Rescale
-public import TauCeti.RingTheory.TowerLimit.Topology
+import TauCeti.RingTheory.TowerLimit.Topology
 import Mathlib.Algebra.MvPolynomial.Funext
 import TauCeti.Order.Filter.AtTopBot.Group
 import TauCeti.RingTheory.Derivation.Topology
 import TauCeti.RingTheory.HahnSeries.Map
 import TauCeti.RingTheory.MvPolynomial.Ideal
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Extend
+public import TauCeti.RingTheory.TowerLimit
 
 /-!
 # The coordinate algebra of tuples of Laurent series

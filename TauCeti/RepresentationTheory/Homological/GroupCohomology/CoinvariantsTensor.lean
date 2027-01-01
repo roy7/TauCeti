@@ -9,6 +9,8 @@ public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic
 public import Mathlib.RepresentationTheory.Homological.GroupHomology.Basic
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.ChangeOfGroups
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.ChangeOfGroups
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Resolution
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Resolution
 
 /-!
 # Duals of tensor coinvariants and group cohomology with coefficients in an internal hom

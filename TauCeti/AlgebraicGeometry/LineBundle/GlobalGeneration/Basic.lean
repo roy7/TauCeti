@@ -8,8 +8,10 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Generators
 public import Mathlib.Topology.JacobsonSpace
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
-public import TauCeti.AlgebraicGeometry.Modules.Sections
+import TauCeti.AlgebraicGeometry.Modules.Sections
 public import TauCeti.AlgebraicGeometry.Modules.Skyscraper
+import TauCeti.AlgebraicGeometry.LineBundle.Stalk
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Global generation of line bundles

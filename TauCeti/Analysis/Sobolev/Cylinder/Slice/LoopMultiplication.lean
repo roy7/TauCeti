@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.Circle.LoopMultiplication
 public import TauCeti.Analysis.Sobolev.Cylinder.Slice.Fourier
 import TauCeti.Analysis.Sobolev.Circle.VectorLp.LoopMultiplication
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Slicing commutes with multiplication by a path of loops

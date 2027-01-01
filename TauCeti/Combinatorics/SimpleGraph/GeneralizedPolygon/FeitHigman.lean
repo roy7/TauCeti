@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Spectrum
+import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Spectrum
 public import TauCeti.Combinatorics.SimpleGraph.GeneralizedPolygon.Basic
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import Mathlib.NumberTheory.Niven
@@ -14,6 +14,8 @@ import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.CosSinCombination
 import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Multiplicity
 import TauCeti.Combinatorics.SimpleGraph.GeneralizedPolygon.DistanceRegular
+public import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Basic
+public import TauCeti.Combinatorics.SimpleGraph.Spectrum
 
 /-!
 # The Feit–Higman theorem

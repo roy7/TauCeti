@@ -10,7 +10,7 @@ public import Mathlib.FieldTheory.IsPerfectClosure
 public import Mathlib.FieldTheory.PerfectClosure
 public import Mathlib.RingTheory.MvPolynomial.Basic
 public import Mathlib.RingTheory.RingHom.Flat
-public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 
 import Mathlib.Algebra.Category.ModuleCat.ProjectiveDimension
 import Mathlib.Algebra.CharP.Algebra
@@ -24,6 +24,9 @@ import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.Perfect.PerfectClosure
 import TauCeti.RingTheory.Perfect.Tor
 import TauCeti.RingTheory.RegularLocalRing.Frobenius
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Projective dimension over perfect closures and perfect quotients

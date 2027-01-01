@@ -8,9 +8,11 @@ module
 public import TauCeti.CategoryTheory.Groupoid.Mass.Extended
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.ClassNumber
 public import TauCeti.FieldTheory.FunctionField.Zeta.TorsionMass
-public import TauCeti.RingTheory.PowerSeries.ENNReal
+import TauCeti.RingTheory.PowerSeries.ENNReal
 import TauCeti.Data.ENNReal.NatCastDiv
 import TauCeti.GroupTheory.Coset.Fiber
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Values of the zeta function of a function field, and the mass of torsion sheaves

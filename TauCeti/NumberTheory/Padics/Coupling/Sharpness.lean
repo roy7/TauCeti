@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Coupling.SelectedCoefficient
+import TauCeti.NumberTheory.Padics.Coupling.SelectedCoefficient
 public import TauCeti.NumberTheory.Padics.Coupling.Substitution
-public import TauCeti.RingTheory.PowerSeries.Exp.Ultra.Coefficient
+import TauCeti.RingTheory.PowerSeries.Exp.Ultra.Coefficient
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.RingTheory.MvPowerSeries.Rescale
+public import TauCeti.NumberTheory.Padics.Coupling.Degrees
+public import TauCeti.NumberTheory.Padics.Coupling.NormalForm
+public import TauCeti.NumberTheory.Padics.Coupling.SelectedExponents
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The sharp coefficient of a coupling family

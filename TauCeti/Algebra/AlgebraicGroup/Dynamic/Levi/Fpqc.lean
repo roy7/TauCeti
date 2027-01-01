@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Sheaf
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.PointwiseQuotient
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.Subcanonical
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Sheaf
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.PointwiseQuotient
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.Subcanonical
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Limit
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Presheaf
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.Basic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The pointwise quotient of the dynamic parabolic on the affine fpqc site

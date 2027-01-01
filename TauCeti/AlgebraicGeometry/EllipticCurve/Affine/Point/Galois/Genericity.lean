@@ -19,6 +19,7 @@ import TauCeti.LinearAlgebra.SpecialLinearGroup
 import TauCeti.NumberTheory.GaloisRepresentation.Genericity.LargeImage
 import TauCeti.NumberTheory.GaloisRepresentation.Irreducibility.Restriction
 import TauCeti.RepresentationTheory.Dual
+import TauCeti.Algebra.Module.Projective.LinearMap
 
 /-!
 # Genericity of the torsion of an elliptic curve with large image

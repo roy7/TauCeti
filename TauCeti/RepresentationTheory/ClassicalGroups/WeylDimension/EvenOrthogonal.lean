@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Vandermonde
+import TauCeti.LinearAlgebra.Vandermonde
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylDimension.Orthogonal
-public import TauCeti.RingTheory.Polynomial.Pochhammer
+import TauCeti.RingTheory.Polynomial.Pochhammer
 import Mathlib.Tactic.LinearCombination
+import TauCeti.Combinatorics.Young.Diagram
+public import Mathlib.Order.Interval.Finset.Nat
+public import Mathlib.Data.Rat.Defs
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 
 /-!
 # The Weyl dimension formula for `SO (2n)`

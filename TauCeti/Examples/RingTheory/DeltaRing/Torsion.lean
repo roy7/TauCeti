@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.TrivSqZeroExt.Basic
-public import TauCeti.Algebra.MonoidAlgebra.Reduced
-public import TauCeti.RingTheory.DeltaRing.MonoidAlgebra
-public import TauCeti.RingTheory.DeltaRing.PadicInt
-public import TauCeti.RingTheory.DeltaRing.Torsion
+import TauCeti.Algebra.MonoidAlgebra.Reduced
+import TauCeti.RingTheory.DeltaRing.MonoidAlgebra
+import TauCeti.RingTheory.DeltaRing.PadicInt
+import TauCeti.RingTheory.DeltaRing.Torsion
+public import TauCeti.RingTheory.DeltaRing.Basic
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks for `p`-torsion in `δ`-rings

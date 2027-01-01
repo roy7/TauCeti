@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.Energy
+import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.Energy
 public import TauCeti.Analysis.PDE.Vortex.Divisor.JointSmooth
 import TauCeti.Analysis.PDE.Vortex.Divisor.Kernel.Metric
 import TauCeti.Analysis.PDE.Vortex.Divisor.SpectralGap
@@ -13,6 +13,8 @@ import TauCeti.Analysis.PDE.Vortex.FramedGauge.WindowBound
 import TauCeti.Analysis.Calculus.FDeriv.Integrable.Basic
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Lp.Slice
+public import TauCeti.Analysis.PDE.Vortex.WeakKernel
+public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.Basic
 
 /-!
 # Coercivity of the normal model modulo the moving kernel along a moving divisor

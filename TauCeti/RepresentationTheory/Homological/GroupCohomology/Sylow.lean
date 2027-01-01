@@ -6,7 +6,11 @@ Authors: Claude
 module
 
 public import Mathlib.GroupTheory.Sylow
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
+public import Mathlib.RepresentationTheory.Coinduced
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import Mathlib.Algebra.Torsor.Defs
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Torsion of group cohomology and restriction to Sylow subgroups

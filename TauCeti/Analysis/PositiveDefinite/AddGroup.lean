@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PositiveDefinite.Continuity
-public import TauCeti.Analysis.PositiveDefinite.Function.Closure
-public import TauCeti.Analysis.PositiveDefinite.Function.Kernel
-public import TauCeti.Analysis.PositiveDefinite.Limits
-public import TauCeti.Analysis.PositiveDefinite.Normalize
+import TauCeti.Analysis.PositiveDefinite.Continuity
+import TauCeti.Analysis.PositiveDefinite.Function.Closure
+import TauCeti.Analysis.PositiveDefinite.Function.Kernel
+import TauCeti.Analysis.PositiveDefinite.Limits
+import TauCeti.Analysis.PositiveDefinite.Normalize
+public import TauCeti.Analysis.PositiveDefinite.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Positive-definite functions on an additive commutative group

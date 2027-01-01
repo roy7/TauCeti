@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Module.Rat
 public import Mathlib.Algebra.Order.Module.Defs
 public import Mathlib.Topology.Algebra.OpenSubgroup
 public import TauCeti.GroupTheory.DoubleCoset.Mass
-public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
+import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
 import Mathlib.Data.Rat.BigOperators
 import Mathlib.Tactic.Group
 import TauCeti.Algebra.Module.Rat
@@ -17,6 +17,16 @@ import TauCeti.GroupTheory.DoubleCoset.Finite
 public import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.GroupTheory.DoubleCoset.Basic
+import TauCeti.Data.Setoid.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Bound
+import Mathlib.Analysis.Normed.Field.Lemmas
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # Weighted class sums and class integrals

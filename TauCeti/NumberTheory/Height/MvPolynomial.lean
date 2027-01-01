@@ -6,19 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Height.Polynomial.Basic
-public import TauCeti.Algebra.Polynomial.Coeff.ToMvPolynomial
-public import TauCeti.Algebra.MvPolynomial.Rename
-public import TauCeti.Algebra.MvPolynomial.Variables
+import TauCeti.Algebra.Polynomial.Coeff.ToMvPolynomial
+import TauCeti.Algebra.MvPolynomial.Rename
+import TauCeti.Algebra.MvPolynomial.Variables
 public import Mathlib.NumberTheory.Height.NumberField
 public import Mathlib.NumberTheory.NumberField.House
-public import TauCeti.RingTheory.MvPolynomial.Abv.Coeff
-public import TauCeti.Algebra.MvPolynomial.HasseDeriv.Basic
+import TauCeti.RingTheory.MvPolynomial.Abv.Coeff
+import TauCeti.Algebra.MvPolynomial.HasseDeriv.Basic
 public import TauCeti.RingTheory.MvPolynomial.Box
 public import TauCeti.NumberTheory.Height.Arakelov.Basic
 import TauCeti.Algebra.MvPolynomial.Division
 import TauCeti.NumberTheory.Height.Basic
 import TauCeti.NumberTheory.Height.Arakelov.Comparison
 import TauCeti.NumberTheory.Height.NumberField
+import TauCeti.NumberTheory.Height.Finsupp
+public import Mathlib.Algebra.MvPolynomial.Division
+import TauCeti.Data.Finsupp.Filter
 
 /-!
 # Projective coefficient heights of multivariate polynomials

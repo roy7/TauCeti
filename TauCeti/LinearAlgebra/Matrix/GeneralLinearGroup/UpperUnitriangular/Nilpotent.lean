@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Nilpotent
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.WeightShift
 public import TauCeti.LinearAlgebra.Matrix.Triangular.VanishesBelow
 import Mathlib.Algebra.Order.Group.Pointwise.Interval
 import Mathlib.Tactic.NoncommRing
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Nilpotence of upper-unitriangular matrix groups

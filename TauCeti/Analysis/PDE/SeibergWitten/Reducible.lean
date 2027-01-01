@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic.PrescribedSelfDualPart
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.PrescribedSelfDualPart
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic.SelfDual.Projection
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central
 import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Energy
 import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Reducible solutions of the Seiberg–Witten equations and the wall

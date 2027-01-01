@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
 public import Mathlib.NumberTheory.NumberField.CanonicalEmbedding.NormLeOne
-public import TauCeti.NumberTheory.NumberField.Units.Dirichlet
-public import TauCeti.Topology.Frontier
+import TauCeti.NumberTheory.NumberField.Units.Dirichlet
+import TauCeti.Topology.Frontier
 public import TauCeti.Topology.MetricSpace.Lipschitz.Parametrizable
 
 /-!

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Basic
-public import TauCeti.Topology.Covering.Quotient.Lift
+import TauCeti.Topology.Covering.Quotient.Lift
 public import TauCeti.Topology.Sheaves.LocallyConstant.Group
 import TauCeti.Topology.SeparatedMap
+import TauCeti.CategoryTheory.Limits.Types.Sections
+public import Mathlib.Topology.Covering.Quotient
 
 /-!
 # The torsor of sections of a quotient covering

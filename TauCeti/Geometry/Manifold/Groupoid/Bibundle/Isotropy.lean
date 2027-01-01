@@ -8,6 +8,8 @@ module
 public import TauCeti.CategoryTheory.Groupoid.Bibundle.Morita
 public import TauCeti.Geometry.Manifold.Groupoid.Bibundle
 public import TauCeti.Geometry.Manifold.Groupoid.Isotropy.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Isotropy Lie groups of a smooth biprincipal bibundle

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
+import TauCeti.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
 public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.RingTheory.Polynomial.Vieta

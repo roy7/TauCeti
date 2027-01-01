@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Euclidean.Triangle
 public import TauCeti.Analysis.Normed.Affine.Simplex
-public import TauCeti.LinearAlgebra.AffineSpace.Triangle.Basic
+import TauCeti.LinearAlgebra.AffineSpace.Triangle.Basic
 import TauCeti.LinearAlgebra.Complex.AffineIndependent
 
 /-!

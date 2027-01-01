@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.ExteriorAlgebra.Power
-public import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorAlgebra.BaseChange
+public import Mathlib.LinearAlgebra.ExteriorAlgebra.BaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.Algebra.PointsAction
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 
 /-!
 # Point actions on exterior powers and scalar extension

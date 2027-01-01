@@ -13,6 +13,9 @@ import TauCeti.Geometry.Lie.Functor
 import TauCeti.Geometry.Lie.MaurerCartan.Circle
 import TauCeti.Geometry.Lie.Tangent.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.Geometry.Lie.AutomaticSmoothness
+import Mathlib.RingTheory.Flat.TorsionFree
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # The centre of the Lie algebra of the unitary group `U(n)`

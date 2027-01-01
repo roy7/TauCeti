@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.Tower
+import TauCeti.Algebra.TemperleyLieb.Tower
+public import TauCeti.Algebra.TemperleyLieb.Basic
 
 /-!
 # Abstract Markov traces

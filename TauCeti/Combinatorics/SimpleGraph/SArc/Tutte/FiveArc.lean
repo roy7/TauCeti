@@ -17,6 +17,8 @@ import TauCeti.Combinatorics.SimpleGraph.Degree
 import Mathlib.GroupTheory.GroupAction.FixingSubgroup
 import Mathlib.GroupTheory.PGroup
 import Mathlib.GroupTheory.Subgroup.Centralizer
+import Mathlib.Data.Rat.Floor
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Tutte's 5-arc theorem

@@ -11,11 +11,12 @@ public import Mathlib.GroupTheory.GroupAction.Quotient
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.LinearAlgebra.Projection
-public import TauCeti.LinearAlgebra.End.Invariant
-public import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
+import TauCeti.LinearAlgebra.End.Invariant
+import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
 import Mathlib.GroupTheory.Index
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
+public import TauCeti.LinearAlgebra.Prod.Shear
 
 /-!
 # The action of `GL(V)` on the subspaces of `V`

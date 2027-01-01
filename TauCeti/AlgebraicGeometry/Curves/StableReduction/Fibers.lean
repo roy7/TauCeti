@@ -7,9 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.Family
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Basic
-public import TauCeti.AlgebraicGeometry.Fibers.SchematicDensity
+import TauCeti.AlgebraicGeometry.Fibers.SchematicDensity
 public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Components
+import TauCeti.AlgebraicGeometry.SpecialFiber.Components
 public import TauCeti.RingTheory.Nagata
 
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
@@ -18,6 +18,11 @@ import TauCeti.AlgebraicGeometry.Morphisms.Flat.NonZeroDivisors
 import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
 import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Basic
 import TauCeti.RingTheory.UniversallyJapanese
+import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Generic fibres of models over a discrete valuation ring

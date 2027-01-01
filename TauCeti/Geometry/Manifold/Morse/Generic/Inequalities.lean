@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Cell.Band
-public import TauCeti.Geometry.Manifold.Morse.Generic.Strong
-public import TauCeti.Geometry.Manifold.Morse.Inequalities
+import TauCeti.Geometry.Manifold.Morse.Cell.Band
+import TauCeti.Geometry.Manifold.Morse.Generic.Strong
+import TauCeti.Geometry.Manifold.Morse.Inequalities
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
 import TauCeti.Topology.Maps.Proper.Basic
 import TauCeti.Topology.Maps.Proper.LocallyCompact
 import TauCeti.Topology.Maps.Proper.Metric
+import TauCeti.AlgebraicTopology.Singular.Sublevel
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Strong
+public import TauCeti.AlgebraicTopology.Singular.Triple
+import TauCeti.AlgebraicTopology.Singular.Empty
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # The band inequalities of a smooth function

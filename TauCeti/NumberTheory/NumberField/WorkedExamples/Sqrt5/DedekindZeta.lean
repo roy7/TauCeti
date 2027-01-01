@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.DedekindZeta
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.Invariants
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.Units
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.Invariants
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.Units
+public import Mathlib.NumberTheory.Real.GoldenRatio
 
 /-!
 # The residue of the Dedekind zeta function of `ℚ(√5)`

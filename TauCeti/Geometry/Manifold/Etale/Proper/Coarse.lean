@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Etale.Proper.Basic
+import TauCeti.Topology.CategoryTheory.IsomorphismClasses
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The coarse space of a proper étale Lie groupoid

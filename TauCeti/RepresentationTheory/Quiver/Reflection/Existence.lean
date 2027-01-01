@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Reflection.PositiveRoot
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Source.Composite
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Uniqueness
+import TauCeti.RepresentationTheory.Quiver.Reflection.PositiveRoot
+import TauCeti.RepresentationTheory.Quiver.Reflection.Source.Composite
+import TauCeti.RepresentationTheory.Quiver.Reflection.Uniqueness
+import TauCeti.RepresentationTheory.Quiver.Reflection.Root
+import TauCeti.RepresentationTheory.Quiver.Acyclic.TitsForm
+public import TauCeti.RepresentationTheory.Quiver.Reflection.Coxeter
+public import TauCeti.RepresentationTheory.Quiver.Reflection.Admissible
+import TauCeti.RepresentationTheory.Quiver.Representation.Simple
+public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
 
 /-!
 # Every positive root is the dimension vector of an indecomposable representation

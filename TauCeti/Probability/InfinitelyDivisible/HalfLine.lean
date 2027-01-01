@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.InfinitelyDivisible.LogLaplace.Basic
+import TauCeti.Probability.InfinitelyDivisible.LogLaplace.Basic
 import TauCeti.Probability.InfinitelyDivisible.Existence
 import TauCeti.Probability.InfinitelyDivisible.LogLaplace.Growth
 import TauCeti.Probability.InfinitelyDivisible.LogLaplace.RightInverse
 import TauCeti.Probability.InfinitelyDivisible.ScaledRoot
+public import TauCeti.Probability.InfinitelyDivisible.Exponent
+public import TauCeti.Probability.InfinitelyDivisible.LaplaceExponent
 
 /-!
 # Infinitely divisible laws on the half-line

@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.LaurentSeries.Level.Kummer
 public import Mathlib.FieldTheory.Galois.Basic
 import TauCeti.Analysis.Analytic.OfScalars
 import TauCeti.RingTheory.RootsOfUnity.PowFiber
+import TauCeti.Algebra.Algebra.Equiv
 
 /-!
 # Ramification of meromorphic germs

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.Profinite
+import TauCeti.FieldTheory.Galois.Profinite
 public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Inertia
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.InnerConjugation
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Localisation maps of `G_{K,S}` at finite places

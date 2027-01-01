@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Maximal
 public import TauCeti.Algebra.AlgebraicGroup.Torus.StronglyRegular
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Strongly regular diagonal matrices

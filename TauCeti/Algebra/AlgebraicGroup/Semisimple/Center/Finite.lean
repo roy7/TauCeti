@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Center.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
+import TauCeti.Algebra.AlgebraicGroup.Semisimple.Center.Basic
 import TauCeti.Algebra.AlgebraicGroup.Center.Connected
 import TauCeti.Algebra.AlgebraicGroup.Center.Finite
 import TauCeti.Algebra.AlgebraicGroup.Center.Descent
 import TauCeti.Algebra.AlgebraicGroup.Center.GeometricPoints
 import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The center of a semisimple group is finite

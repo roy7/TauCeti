@@ -13,6 +13,7 @@ import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
 import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
 import TauCeti.RepresentationTheory.Continuous.Intertwining
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Schur orthogonality for multi-place dual Weyl modules

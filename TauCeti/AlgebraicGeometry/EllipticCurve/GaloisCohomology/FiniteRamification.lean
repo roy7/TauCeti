@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Unramified
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.AlmostEverywhere
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.AlmostEverywhere
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # A finite ramification set for Selmer classes

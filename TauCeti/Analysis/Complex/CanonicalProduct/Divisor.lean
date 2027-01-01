@@ -5,10 +5,14 @@ Authors: OpenAI Codex
 -/
 module
 
-public import TauCeti.Analysis.Complex.CanonicalProduct.LogDeriv
-public import TauCeti.Analysis.Complex.CanonicalProduct.Weighted
-public import TauCeti.Analysis.Meromorphic.Divisor
+import TauCeti.Analysis.Complex.CanonicalProduct.LogDeriv
+import TauCeti.Analysis.Complex.CanonicalProduct.Weighted
+import TauCeti.Analysis.Meromorphic.Divisor
 import TauCeti.Analysis.Complex.Basic
+import TauCeti.Analysis.Complex.CanonicalProduct.Convergence
+public import TauCeti.Analysis.Complex.CanonicalProduct.ElementaryFactor
+public import Mathlib.Analysis.Meromorphic.Divisor
+public import Mathlib.Topology.Algebra.InfiniteSum.UniformOn
 
 /-!
 # The genus-one product of a native zero divisor

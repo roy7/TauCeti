@@ -7,11 +7,13 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.OneLoop.PolynomialModule
 public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
-public import TauCeti.Algebra.Category.ModuleCat.Indecomposable
-public import TauCeti.Algebra.Module.PID
+import TauCeti.Algebra.Category.ModuleCat.Indecomposable
+import TauCeti.Algebra.Module.PID
 public import Mathlib.Algebra.Polynomial.Module.FiniteDimensional
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.AdjoinRoot.Basic
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Cyclic primary models for indecomposable loop representations

@@ -8,6 +8,9 @@ module
 public import Mathlib.CategoryTheory.CodiscreteCategory
 import Mathlib.CategoryTheory.FiberedCategory.HasFibers
 public import TauCeti.CategoryTheory.FiberedCategory.Fibered.Equivalence.Basic
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
+import Mathlib.Tactic.SetLike
 
 /-!
 # Sharpness examples for isofibrations and fibered equivalences

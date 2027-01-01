@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.Basic
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeYoneda
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeYoneda
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
 public import Mathlib.Topology.Sheaves.Abelian
 public import Mathlib.Topology.Sheaves.Flasque
 public import Mathlib.Topology.Sheaves.Skyscraper
 public import TauCeti.Topology.Sheaves.Cohomology.Instances
 import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
 
 /-!
 # Flasque sheaves are acyclic

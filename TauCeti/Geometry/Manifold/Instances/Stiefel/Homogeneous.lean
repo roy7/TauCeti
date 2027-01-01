@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Gram.Rigidity
+import TauCeti.Analysis.InnerProductSpace.Gram.Rigidity
 public import TauCeti.Geometry.Manifold.Instances.Stiefel
-public import TauCeti.Geometry.Sphere.LinearIsometry
+import TauCeti.Geometry.Sphere.LinearIsometry
 public import TauCeti.Analysis.Matrix.EuclideanLin
 public import TauCeti.Topology.Grassmannian.Orthonormal
 

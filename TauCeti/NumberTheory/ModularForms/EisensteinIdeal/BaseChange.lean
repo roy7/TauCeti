@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.ModularForms.EisensteinIdeal.Basic
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.TensorProduct.Basic
 import TauCeti.RingTheory.Ideal.TensorProduct
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Base change of Eisenstein ideals

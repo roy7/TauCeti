@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.DiscontinuousCoefficient
-public import TauCeti.Analysis.Sobolev.W1p.VanishingBoundary
+import TauCeti.Analysis.PDE.Regularity.Hessian.DiscontinuousCoefficient
+import TauCeti.Analysis.Sobolev.W1p.VanishingBoundary
 import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.DiscontinuousCoefficient
 import TauCeti.Analysis.Sobolev.Wkp.NormRpow
+public import TauCeti.Analysis.PDE.Ellipticity.RadialCoefficient
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Cordes' threshold is sharp for the radial coefficient

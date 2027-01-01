@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Quotient.Torsion
+import TauCeti.Algebra.Module.ZLattice.Quotient.Torsion
 public import TauCeti.Topology.Algebra.Module.Submodule
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Immersion
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.Group
@@ -19,6 +19,10 @@ import TauCeti.Topology.Algebra.Module.DiscreteSubgroup
 import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
 import TauCeti.Topology.Algebra.PointTopology.Scheme.Separation
 import TauCeti.Topology.Algebra.PointTopology.Scheme.TopologicalGroup
+public import Mathlib.Algebra.Module.ZLattice.Basic
+import Mathlib.RingTheory.Valuation.ValuationRing
+import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Uniformisations of a group scheme

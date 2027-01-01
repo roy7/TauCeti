@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SymmetricPower.Basis
-public import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.LinearAlgebra.SymmetricPower.Basis
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
 public import TauCeti.RepresentationTheory.SymmetricPower
+public import Mathlib.RepresentationTheory.Semisimple
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Symmetric powers of semisimple representations of commutative monoids

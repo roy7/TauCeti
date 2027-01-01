@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Bundle.Complex.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The trivial complex line bundle and the normal topology

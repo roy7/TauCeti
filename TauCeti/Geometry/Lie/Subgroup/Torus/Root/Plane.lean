@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Coadjoint.RootPlane
+import TauCeti.Algebra.Lie.Coadjoint.RootPlane
 public import TauCeti.Geometry.Lie.Subgroup.Torus
 public import TauCeti.Algebra.Lie.Coadjoint.Height
-public import TauCeti.Geometry.Lie.Tangent.LieEquiv
+import TauCeti.Geometry.Lie.Tangent.LieEquiv
 import TauCeti.Algebra.Lie.InvariantForm.RootPlane
 -- Proof-only: root-plane decompositions of maximal abelian subspaces.
 import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Decomposition
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The real root planes of a maximal torus

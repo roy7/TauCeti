@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.GroupWithZero.Units.Basic
+import TauCeti.Algebra.Group.Subgroup.Centralizer
 
 /-!
 # The centralizer of the type-B spin weight torus

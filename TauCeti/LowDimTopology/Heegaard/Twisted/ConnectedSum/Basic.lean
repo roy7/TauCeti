@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SquareZero
+import TauCeti.Algebra.Homology.SquareZero
 public import TauCeti.LowDimTopology.Heegaard.ConnectedSum.Basic
-public import TauCeti.LowDimTopology.Heegaard.Nice
+import TauCeti.LowDimTopology.Heegaard.Nice
 public import TauCeti.LowDimTopology.Heegaard.Twisted.Basic
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
@@ -17,6 +17,7 @@ import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.Algebra.MonoidAlgebra.Exactness
 import TauCeti.LinearAlgebra.Finsupp.BaseChange
 import TauCeti.LinearAlgebra.Finsupp.MapRange
+import TauCeti.Algebra.Group.UniqueProds.Submonoid
 
 /-!
 # The twisted hat complex of a connected sum with `S¹ × S²`

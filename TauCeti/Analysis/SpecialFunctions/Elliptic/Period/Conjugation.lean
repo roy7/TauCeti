@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapAlong
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapAlong
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Lattice
+import TauCeti.AlgebraicGeometry.EllipticCurve.NormalForms
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Complex conjugation of period lattices

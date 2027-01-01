@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.Calculus.ContDiff.SymbolClass.Infinity
 public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Flux
-public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Coordinate.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Coordinate.Basic
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Tactic.NoncommRing
 import TauCeti.Analysis.Calculus.ContDiff.SymbolClass.Matrix
@@ -23,6 +23,7 @@ import TauCeti.Geometry.Euclidean.Volume.Divergence
 import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Decay
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.Topology.MetricSpace.Bounded
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The ADM flux under a change of coordinates close to the identity

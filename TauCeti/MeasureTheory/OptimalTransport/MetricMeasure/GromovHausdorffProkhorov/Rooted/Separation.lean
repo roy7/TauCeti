@@ -7,6 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Rooted.Distance
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Separation
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Separation of the rooted Gromov–Hausdorff–Prokhorov distance

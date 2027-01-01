@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Exchangeability.MixedIID.Basic
+import TauCeti.MeasureTheory.Measure.ProductKernel
 
 /-!
 # Conditionally i.i.d. families

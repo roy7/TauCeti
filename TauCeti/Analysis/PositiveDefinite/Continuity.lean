@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.PositiveDefinite.Basic
 public import Mathlib.Topology.MetricSpace.Basic
 public import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Continuity of positive-definite functions

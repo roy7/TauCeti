@@ -6,7 +6,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.MonoidScheme.Represented
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.RepresentableTransport
+import TauCeti.CategoryTheory.Monoidal.Cartesian.RepresentableTransport
 
 /-!
 # Base change of represented translation-invariant Picard functors

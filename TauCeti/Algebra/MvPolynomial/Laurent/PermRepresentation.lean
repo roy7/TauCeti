@@ -6,13 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Character.Relabel
-public import TauCeti.Algebra.Algebra.Subalgebra.Lattice
-public import TauCeti.Algebra.MonoidAlgebra.Adjoin
-public import TauCeti.Algebra.MvPolynomial.Laurent.IndependentRenaming
-public import TauCeti.GroupTheory.SemidirectProduct.Closure
+import TauCeti.Algebra.Algebra.Subalgebra.Lattice
+import TauCeti.Algebra.MonoidAlgebra.Adjoin
+import TauCeti.Algebra.MvPolynomial.Laurent.IndependentRenaming
+import TauCeti.GroupTheory.SemidirectProduct.Closure
 public import Mathlib.GroupTheory.SemidirectProduct
 public import Mathlib.RepresentationTheory.Basic
 public import Mathlib.RingTheory.AlgebraTower
+public import TauCeti.Algebra.MvPolynomial.Laurent.Basic
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The lattice-permutation representation on Laurent polynomials

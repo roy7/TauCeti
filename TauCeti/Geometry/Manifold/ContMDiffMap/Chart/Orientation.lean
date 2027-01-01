@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Differential
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Differential
 public import TauCeti.Geometry.Manifold.Orientation.Preserving
 import TauCeti.Analysis.Normed.Module.Orientation
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Preserving orientation at a point is an open condition on `C^n` maps

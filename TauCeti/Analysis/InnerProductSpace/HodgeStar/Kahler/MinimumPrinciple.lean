@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Hermitian
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.LowerEnvelope
+import TauCeti.Analysis.InnerProductSpace.Laplacian.LowerEnvelope
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The minimum principle for the Hermitian part of a field of two-forms

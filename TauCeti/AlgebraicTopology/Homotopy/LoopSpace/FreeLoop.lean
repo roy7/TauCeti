@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
-public import TauCeti.Topology.MappingSpace.HomotopyGroup
+import TauCeti.Topology.MappingSpace.HomotopyGroup
 public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
-public import TauCeti.Topology.Homotopy.HomotopyGroup.PathComponent
+import TauCeti.Topology.Homotopy.HomotopyGroup.PathComponent
 public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
-public import TauCeti.Topology.MappingSpace.Fibration
+import TauCeti.Topology.MappingSpace.Fibration
+public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+public import TauCeti.Topology.MappingSpace.Evaluation
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Homotopy groups of free loop spaces

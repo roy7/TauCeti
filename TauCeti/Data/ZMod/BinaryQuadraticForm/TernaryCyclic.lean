@@ -5,13 +5,18 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.Data.ZMod.BinaryQuadraticForm
+import TauCeti.Data.ZMod.BinaryQuadraticForm
 public import Mathlib.Data.Int.ModEq
 
 import TauCeti.Data.ZMod.Two
 import TauCeti.Data.ZMod.Units
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+public import Mathlib.Data.ZMod.Defs
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+public import Mathlib.Algebra.Ring.Parity
 
 /-!
 # Binary complements in dyadic ternary cyclic norms

@@ -5,7 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Concentration
+import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Concentration
+public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Finite
+public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Finite
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Summable tails for sampled homomorphism densities

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Grassmannian.Basic
+import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # The ideal cut out by a point of the Grassmannian at a point of `Spec H`

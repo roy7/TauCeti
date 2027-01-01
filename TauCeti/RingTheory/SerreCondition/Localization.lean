@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.SerreCondition.Basic
 import Mathlib.RingTheory.Localization.BaseChange
 import TauCeti.RingTheory.KrullDimension.Module
+import TauCeti.RingTheory.Depth.Basic
 
 /-!
 # Localization of Serre's condition for modules

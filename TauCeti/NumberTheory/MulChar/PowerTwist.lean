@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.MulChar.Basic
+import TauCeti.NumberTheory.MulChar.Basic
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.Algebra.GroupWithZero.Units.Fintype
 import TauCeti.Algebra.Group.Units.PowEq
 import TauCeti.NumberTheory.MulChar.Real
+public import Mathlib.NumberTheory.MulChar.Basic
 
 /-!
 # Recovering a character sum from twisted power equations

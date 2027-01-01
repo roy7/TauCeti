@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.Array
-public import TauCeti.Probability.Process.IIDMixture.Coding
+import TauCeti.Probability.Process.IIDMixture.Coding
 import TauCeti.MeasureTheory.Measure.Measurability
 import TauCeti.MeasureTheory.Measure.Mixture.Injective
+public import TauCeti.Probability.Process.PathLaw.Mixture
+public import TauCeti.Probability.Process.IIDMixture.Basic
+import TauCeti.MeasureTheory.Measure.ProductKernel
+public import TauCeti.Probability.Kernel.Randomization
 
 /-!
 # Sampling array rows from a random path law

@@ -10,10 +10,12 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IntermediateRing.F
 -- Private: the intermediate-ring rank API is used only inside the proof of
 -- `pushClassMonoidHom_id`; no exported statement here mentions it.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IntermediateRing.Rank
-public import TauCeti.RingTheory.ClassGroup.ExtendedRelNorm
+import TauCeti.RingTheory.ClassGroup.ExtendedRelNorm
 -- Public: `isDedekindDomain_coordinateRing_of_isIntegrallyClosed` turns target normality into the
 -- Dedekind instance, and `pushClassMonoidHom_mk0` also uses it for the source inside its statement.
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.FunctionField
+public import TauCeti.RingTheory.ClassGroup.RelNorm
 
 /-!
 # The class-group map induced by an isogeny

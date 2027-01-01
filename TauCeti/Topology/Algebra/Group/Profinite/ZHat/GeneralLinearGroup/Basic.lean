@@ -8,12 +8,15 @@ module
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import Mathlib.Topology.Algebra.OpenSubgroup
-public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Units
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Units
 import TauCeti.Data.ZMod.ChineseRemainder
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Lift
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
-import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+public import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
 import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Multiples
+public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.ZMod
+public import Mathlib.Data.PNat.Prime
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The general linear groups over the profinite integers

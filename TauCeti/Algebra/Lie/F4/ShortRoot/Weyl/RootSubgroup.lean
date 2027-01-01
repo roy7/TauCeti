@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.RootDatum
+import TauCeti.Algebra.Lie.F4.ShortRoot.RootDatum
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Weyl.Basic
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.Weyl.RootSubgroup
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Root subgroups at every root of the short-root F₄ carrier

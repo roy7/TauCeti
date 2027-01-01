@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Computability.SAT.WitnessSearch
 public import TauCeti.Computability.PolyTime
+import TauCeti.Computability.BinaryNumeral
 
 /-!
 # Checking a CNF under a certificate assignment

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
-public import TauCeti.AlgebraicGeometry.Blowup.AwayFromCenter
+import TauCeti.AlgebraicGeometry.Blowup.AwayFromCenter
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Regular
 import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
 import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
 import TauCeti.RingTheory.Regular.RegularSequence
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ReesAlgebra
+import TauCeti.AlgebraicGeometry.Restrict
 
 /-!
 # Restricting a blowup away from its centre

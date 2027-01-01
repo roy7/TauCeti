@@ -8,12 +8,19 @@ module
 public import Mathlib.LinearAlgebra.Dimension.RankNullity
 public import Mathlib.LinearAlgebra.Isomorphisms
 public import Mathlib.RingTheory.Finiteness.Finsupp
-public import TauCeti.FieldTheory.FunctionField.ConstantField
+import TauCeti.FieldTheory.FunctionField.ConstantField
 public import TauCeti.FieldTheory.FunctionField.Divisor.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Existence
-public import TauCeti.FieldTheory.FunctionField.Place.Filtration
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import TauCeti.FieldTheory.FunctionField.Place.Filtration
 import Mathlib.Algebra.Module.Submodule.Union
 import TauCeti.LinearAlgebra.Dimension.Submodule
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+public import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import TauCeti.FieldTheory.AlgebraicClosure
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Riemann–Roch spaces

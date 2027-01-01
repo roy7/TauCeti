@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 public import Mathlib.CategoryTheory.Abelian.Basic
-public import TauCeti.Algebra.Homology.ShortComplex.Basic
+import TauCeti.Algebra.Homology.ShortComplex.Basic
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!

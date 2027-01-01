@@ -7,9 +7,13 @@ module
 
 public import Mathlib.AlgebraicGeometry.QuasiAffine
 public import TauCeti.AlgebraicGeometry.AffineScheme.Basic
-public import TauCeti.AlgebraicGeometry.Descent.Affine
-public import TauCeti.AlgebraicGeometry.Descent.Gluing
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.StructureSheaf
+import TauCeti.AlgebraicGeometry.Descent.Affine
+import TauCeti.AlgebraicGeometry.Descent.Gluing
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.StructureSheaf
+public import TauCeti.AlgebraicGeometry.Descent.Open
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Effective descent for quasi-affine schemes

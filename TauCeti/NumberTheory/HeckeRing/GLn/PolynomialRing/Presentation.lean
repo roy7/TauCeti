@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GLn.LeadingCoefficient
+import TauCeti.NumberTheory.HeckeRing.GLn.LeadingCoefficient
 public import TauCeti.NumberTheory.HeckeRing.GLn.PolynomialRing.LeadingExponent
-public import TauCeti.NumberTheory.HeckeRing.GLn.ProductSupport
+import TauCeti.NumberTheory.HeckeRing.GLn.ProductSupport
 import TauCeti.Algebra.Order.BigOperators.Dominance
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The `p`-local Hecke ring of `GL_n` is a polynomial ring

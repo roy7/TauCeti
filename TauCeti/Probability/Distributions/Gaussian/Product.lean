@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Affine
-public import TauCeti.MeasureTheory.Constructions.Pi
+import TauCeti.Probability.Distributions.Gaussian.Affine
+import TauCeti.MeasureTheory.Constructions.Pi
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Products of standard Gaussian vectors

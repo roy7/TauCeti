@@ -8,6 +8,7 @@ module
 import TauCeti.Examples.Probability.Process.SkorokhodSpace.Unit.Evaluation
 import TauCeti.MeasureTheory.MeasurableSpace.Comap
 import TauCeti.Probability.Process.SkorokhodSpace.Unit.Measurable
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks: evaluations and the Borel σ-algebra on the unit interval

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.Perfect
-public import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Cycles
-public import TauCeti.CategoryTheory.Triangulated.FullSubcategory
+import TauCeti.Algebra.Homology.DerivedCategory.Perfect
+import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Cycles
+import TauCeti.CategoryTheory.Triangulated.FullSubcategory
+import TauCeti.Algebra.Homology.DerivedCategory.ProjectiveResolution
+public import TauCeti.Algebra.Homology.DerivedCategory.Singularity.Basic
+public import TauCeti.CategoryTheory.ObjectProperty.Syzygy
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # Objects of the singularity category are shifted syzygies

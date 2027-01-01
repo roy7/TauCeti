@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Torus
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Torus
 public import TauCeti.Topology.CWComplex.Classical.ClosedAnnulus
+import TauCeti.Topology.CWComplex.Classical.ClosedBall
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Product
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
 
 /-!
 # The Euler characteristic of a closed annulus

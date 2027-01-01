@@ -13,6 +13,8 @@ import Mathlib.LinearAlgebra.FreeModule.Finite.CardQuotient
 import Mathlib.NumberTheory.ModularForms.EisensteinSeries.Defs
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Cosecant.Strip
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The period lattice of a point of the upper half-plane

@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Data.Nat.Prime.Defs
 public import Mathlib.RingTheory.Ideal.Span
-public import TauCeti.RingTheory.MvPowerSeries.Order
+import TauCeti.RingTheory.MvPowerSeries.Order
 import Mathlib.Algebra.CharP.Defs
 import Mathlib.Data.Nat.Choose.Factorization
 import TauCeti.RingTheory.MvPowerSeries.Basic
+public import Mathlib.RingTheory.MvPowerSeries.Basic
 
 /-!
 # Power series in two variables whose `q`-th power lies in `(X ^ q, Y ^ q)`

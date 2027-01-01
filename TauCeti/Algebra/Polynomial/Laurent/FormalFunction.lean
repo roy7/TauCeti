@@ -5,8 +5,9 @@ Authors: Fedor K. Popov, Jin-Cheng Guu
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.PointwiseSMul
+import TauCeti.Algebra.MonoidAlgebra.PointwiseSMul
 public import TauCeti.Algebra.Polynomial.Laurent.Derivative
+public import Mathlib.Algebra.MonoidAlgebra.PointwiseSMul
 
 /-!
 # Laurent-polynomial action on arbitrary coefficient families

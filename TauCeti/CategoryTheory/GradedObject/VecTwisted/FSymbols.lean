@@ -9,6 +9,8 @@ public import TauCeti.CategoryTheory.GradedObject.VecTwisted.Free
 public import TauCeti.CategoryTheory.GradedObject.VecTwisted.Homogeneous
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Cocycle
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Reconstruction.Monoidal
+import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # F-symbols of `Vec^ω_G`

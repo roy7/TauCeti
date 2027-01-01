@@ -5,13 +5,13 @@ Authors: Claude, Codex
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Quotient
+import TauCeti.Algebra.Category.ModuleCat.Quotient
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Basic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.LowDegree
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.NegativeCorestriction
-public import TauCeti.RepresentationTheory.RelativeNorm
+import TauCeti.RepresentationTheory.RelativeNorm
 import Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup
 import TauCeti.RepresentationTheory.Coinvariants
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic

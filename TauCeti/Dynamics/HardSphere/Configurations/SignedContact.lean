@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import TauCeti.Dynamics.HardSphere.Configurations.Contact.Basic
 public import TauCeti.Dynamics.HardSphere.Configurations.Contact.Normal
-public import TauCeti.Dynamics.HardSphere.Configurations.CollisionNull
+import TauCeti.Dynamics.HardSphere.Configurations.CollisionNull
 
 /-!
 # Signed single-contact pieces

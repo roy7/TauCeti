@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.ModelExistence.ModelExistence
-public import TauCeti.ModelTheory.SequentCalculus.ConsistencyProperty
-public import TauCeti.ModelTheory.SequentCalculus.LanguageMap
-public import TauCeti.ModelTheory.SequentCalculus.Soundness
-public import TauCeti.ModelTheory.Sublanguage
+import TauCeti.ModelTheory.ModelExistence.ModelExistence
+import TauCeti.ModelTheory.SequentCalculus.ConsistencyProperty
+import TauCeti.ModelTheory.SequentCalculus.LanguageMap
+import TauCeti.ModelTheory.SequentCalculus.Soundness
+import TauCeti.ModelTheory.Sublanguage
+import TauCeti.ModelTheory.SequentCalculus.Structural
+public import TauCeti.ModelTheory.SequentCalculus.Derivation
+public import TauCeti.ModelTheory.SequentCalculus.Valid
+import TauCeti.ModelTheory.Semantics
+import TauCeti.ModelTheory.Basic
 
 /-!
 # Completeness of the cut-free sequent calculus

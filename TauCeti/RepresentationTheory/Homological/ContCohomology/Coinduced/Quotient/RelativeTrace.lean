@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Quotient.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.RelativeTrace
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The relative trace between cokernels of units of coinduction

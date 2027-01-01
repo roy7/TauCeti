@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.WeakLimits.WeakKernels
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
 public import TauCeti.Algebra.Category.ModuleCat.FreeFinite
+public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
 
 /-!
 # Weak kernels of finitely generated projective modules over a Noetherian ring

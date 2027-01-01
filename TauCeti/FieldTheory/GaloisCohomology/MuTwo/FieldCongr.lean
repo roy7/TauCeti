@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.Congr
-public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Cup
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.MapEquiv
+import TauCeti.FieldTheory.GaloisCohomology.Congr
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Cup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.MapEquiv
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2.MapDegreeOne
+public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Basic
+public import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Congr
 
 /-!
 # Mod-two Kummer classes of isomorphic fields

@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Completion
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
 import TauCeti.RingTheory.Perfectoid.PrimitiveUntilt.OverTilt
 import TauCeti.RingTheory.Perfectoid.RationalLocalization.CharP
 import TauCeti.RingTheory.Perfectoid.RationalLocalization.TiltComparison
 import TauCeti.RingTheory.Perfectoid.UniformTilt.Equiv
 import TauCeti.RingTheory.Perfectoid.UniformTilt.OfHom
 import TauCeti.Topology.UniformSpace.Completion.Basic
+public import TauCeti.RingTheory.Perfectoid.UniformTilt.Basic
+public import TauCeti.RingTheory.Perfectoid.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Rational localizations at sharps of perfectoid Tate rings and their tilts

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.PolynomialCompleteness
+import TauCeti.Analysis.InnerProductSpace.PolynomialCompleteness
 public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Basic
-public import TauCeti.Analysis.SpecialFunctions.Hermite.Orthogonality
-public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
-public import TauCeti.Probability.Distributions.Gaussian.Basic
+import TauCeti.Analysis.SpecialFunctions.Hermite.Orthogonality
+import TauCeti.MeasureTheory.Function.Lp.CastMeasure
+import TauCeti.Probability.Distributions.Gaussian.Basic
 public import TauCeti.RingTheory.Polynomial.Hermite.Real
 import TauCeti.MeasureTheory.Measure.WithDensity
+public import TauCeti.MeasureTheory.Function.WeightL2Isometry
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import Mathlib.Analysis.InnerProductSpace.l2Space
 
 /-!
 # The Hermite polynomials as a Hilbert basis of `L²(γ)`

@@ -10,9 +10,9 @@ public import Mathlib.Analysis.Matrix.Spectrum
 public import Mathlib.Analysis.Matrix.PosDef
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
 public import Mathlib.MeasureTheory.Measure.ResolventTransform
-public import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
+import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
 public import TauCeti.Analysis.Matrix.Resolvent.NormalizedTrace
-public import TauCeti.Analysis.Matrix.Spectrum
+import TauCeti.Analysis.Matrix.Spectrum
 public import TauCeti.LinearAlgebra.Matrix.Charpoly.Roots
 public import TauCeti.Probability.Process.EmpiricalMeasure
 import TauCeti.Analysis.Matrix.Eigenvalues.OperatorNorm
@@ -20,6 +20,8 @@ import TauCeti.LinearAlgebra.Matrix.Charpoly.Diagonal
 import TauCeti.MeasureTheory.Measure.Dirac
 
 import Mathlib.LinearAlgebra.Matrix.Trace
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+public import Mathlib.Analysis.Matrix.MeasurableSpace
 
 /-!
 # Empirical spectral measures of matrices

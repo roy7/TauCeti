@@ -10,6 +10,11 @@ public import TauCeti.Combinatorics.Words.Primitive
 import TauCeti.Data.List.Commutation
 import TauCeti.Data.List.Rotate
 import Mathlib.Data.Fintype.Lattice
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Primitive necklaces and Lyndon words

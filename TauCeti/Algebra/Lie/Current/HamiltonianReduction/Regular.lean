@@ -9,6 +9,12 @@ public import TauCeti.Algebra.Lie.Current.HamiltonianReduction.DrinfeldSokolov
 public import TauCeti.RingTheory.Poisson.Conormal
 import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.Topology.Algebra.Ring.Ideal
+import TauCeti.Algebra.Lie.Current.HamiltonianReduction.Invariance
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+import TauCeti.Algebra.Lie.BaseChange.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The coisotropic locus of regular opers

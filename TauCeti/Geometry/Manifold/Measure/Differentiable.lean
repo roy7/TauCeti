@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Measure
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.MeasureTheory.Measure.Haar.Differentiable
+import TauCeti.Geometry.Manifold.Boundary.Basic
 
 /-!
 # Differentiable images of null sets on manifolds

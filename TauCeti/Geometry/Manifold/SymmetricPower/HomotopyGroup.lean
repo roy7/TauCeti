@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Generator
-public import TauCeti.Geometry.Manifold.SymmetricPower.ProjectiveLine
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Generator
+import TauCeti.Geometry.Manifold.SymmetricPower.ProjectiveLine
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
 import TauCeti.Algebra.Polynomial.Binomial
 import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Projectivization
 import TauCeti.Topology.Sym.Basic
+public import TauCeti.RingTheory.Polynomial.SymmetricPower.ProjectiveLine
+public import TauCeti.Geometry.Manifold.SymmetricPower
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Exact
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Basic
+public import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
+public import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # The second homotopy group of a symmetric power of the Riemann sphere

@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.TensorProduct.Basis
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.SchwartzBruhat.LatticeSum
 import TauCeti.Topology.Algebra.Module.Equiv.SMul
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.NumberTheory.NumberField.Global.Adeles.AdeleTensor.Basic
 
 /-!
 # Uniform convergence and continuity of lattice sums on adelic vector spaces

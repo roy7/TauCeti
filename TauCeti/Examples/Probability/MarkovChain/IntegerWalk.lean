@@ -8,6 +8,54 @@ module
 public import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Classification
 public import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Invariant
 public import TauCeti.Topology.UnitInterval.Half
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Basic.Real.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import TauCeti.MeasureTheory.Measure.IntegerHarmonic
+import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.ReturnMean
+import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Recurrence
+import TauCeti.Probability.MarkovChain.Occupation
+import TauCeti.Probability.MarkovChain.EntranceLimits
+import TauCeti.Probability.MarkovChain.ReturnGaps
+import TauCeti.Probability.Process.Occupation
+import TauCeti.Probability.Process.ReturnGapRenewal
+import TauCeti.Probability.Renewal.StrongLaw
+import TauCeti.Probability.Kernel.ClosedClass.Invariance
+import TauCeti.Probability.MarkovChain.ClosedClass
+import TauCeti.Probability.MarkovChain.FiniteEntrance
+import TauCeti.Analysis.SpecificLimits.HarmonicSequence
+import TauCeti.Analysis.SpecificLimits.CentralBinomial
+import TauCeti.Probability.Process.HittingTime.Orbit
+import TauCeti.Probability.MarkovChain.Visits
+import TauCeti.Probability.MarkovChain.StrongMarkov.Basic
+import TauCeti.Probability.MarkovChain.StrongMarkov.Process
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.SuccessorArray
+import TauCeti.Data.Nat.Nth
+import TauCeti.MeasureTheory.MeasurableSpace.Eval
+import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.MarkovChain.Reachability
+import TauCeti.Probability.Kernel.IonescuTulcea.Traj
+import TauCeti.Probability.Process.PathLaw.FiniteMarginals
+import TauCeti.Probability.Kernel.IonescuTulcea.Maps
+import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.StrongLaw
+import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.MeasureTheory.Integral.Bind
+import TauCeti.Probability.Independence.ConvolutionPower
+import TauCeti.Probability.Distributions.Binomial.Basic
+import TauCeti.MeasureTheory.Group.Convolution.LIntegral
+import TauCeti.MeasureTheory.Integral.Lebesgue.Encard
+import TauCeti.Data.Set.Countable
+import TauCeti.NumberTheory.FrobeniusNumber
+import TauCeti.Analysis.Analytic.OfScalars
+import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
+import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+import TauCeti.Data.List.Zip
 
 /-!
 # Examples: the nearest-neighbour walk on the integers

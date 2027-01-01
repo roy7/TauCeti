@@ -13,6 +13,7 @@ import TauCeti.Data.Finset.Sort
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 import TauCeti.LinearAlgebra.Matrix.Adjugate.UpdateCol
 import TauCeti.LinearAlgebra.Matrix.Determinant.Jacobi
+public import Mathlib.LinearAlgebra.Matrix.Adjugate
 
 /-!
 # Desnanot–Jacobi identity

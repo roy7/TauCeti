@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.UnitPure
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.UnitPure
 public import Mathlib.CategoryTheory.Bicategory.LocallyDiscrete
 public import Mathlib.Tactic.CategoryTheory.Bicategory.Basic
+public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.LooseArrow.Basic
 
 /-!
 # The tight 2-category of a pseudo double category

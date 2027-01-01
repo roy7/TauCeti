@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Polar
+import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Polar
+public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Radial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Connected levels of planar central forces

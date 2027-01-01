@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Space
-public import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Derivation
+import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Derivation
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Exhaustion of adjoint weights by the named G₂ roots

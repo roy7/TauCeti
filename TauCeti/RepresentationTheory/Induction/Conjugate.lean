@@ -8,7 +8,12 @@ module
 public import Mathlib.CategoryTheory.Skeletal
 public import TauCeti.Algebra.Group.Action.End
 public import TauCeti.Algebra.Group.Subgroup.Pointwise
-public import TauCeti.RepresentationTheory.Induction.Restriction
+import TauCeti.RepresentationTheory.Induction.Restriction
+import TauCeti.CategoryTheory.Action.Restriction
+public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+public import Mathlib.RepresentationTheory.Character
+public import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Conjugate representations

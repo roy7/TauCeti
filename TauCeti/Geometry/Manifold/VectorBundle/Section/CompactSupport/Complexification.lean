@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.CompactSupport.ChartTopology
+import TauCeti.Geometry.Manifold.VectorBundle.Section.CompactSupport.ChartTopology
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CompactSupport.Complexification.Basic
-public import TauCeti.Analysis.Distribution.TestFunction.Postcomp
+import TauCeti.Analysis.Distribution.TestFunction.Postcomp
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.CompactSupport.Topology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Real and complex compactly supported bundle tests

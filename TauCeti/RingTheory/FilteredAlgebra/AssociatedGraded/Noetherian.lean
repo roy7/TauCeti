@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.ShiftedFree
+import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.ShiftedFree
+public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Basic
+public import TauCeti.LinearAlgebra.Submodule.CompleteFiltration
+public import Mathlib.RingTheory.Noetherian.Defs
 
 /-!
 # Complete filtrations with a noetherian associated graded ring

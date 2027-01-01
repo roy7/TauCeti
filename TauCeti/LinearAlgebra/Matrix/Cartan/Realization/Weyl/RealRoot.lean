@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Weyl.Coxeter
+import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Weyl.Coxeter
 import Mathlib.Algebra.Group.Pointwise.Set.Card
 import TauCeti.GroupTheory.Coxeter.Length
+public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Weyl.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Real roots and inversion sets of a Cartan realization

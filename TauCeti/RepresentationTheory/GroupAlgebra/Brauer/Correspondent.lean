@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Group.NormalizerQuotient.Conjugation
 public import TauCeti.Algebra.Group.Subgroup.Normalizer
 public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Basic
 import TauCeti.GroupTheory.Subgroup.Centralizer
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The Brauer correspondent of a block idempotent

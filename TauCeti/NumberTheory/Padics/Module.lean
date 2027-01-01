@@ -18,9 +18,9 @@ public import Mathlib.LinearAlgebra.Dual.Defs
 public import Mathlib.LinearAlgebra.Basis.Submodule
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 public import Mathlib.LinearAlgebra.Quotient.Basic
-public import TauCeti.Algebra.Module.LocalizedModule.Basic
+import TauCeti.Algebra.Module.LocalizedModule.Basic
 public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
-public import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.NumberTheory.Padics.Basic
 import Mathlib.Algebra.Group.Equiv.TypeTags
 import Mathlib.Algebra.Module.Rat
 import Mathlib.LinearAlgebra.Dimension.Constructions

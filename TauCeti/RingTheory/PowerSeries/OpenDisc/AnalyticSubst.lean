@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Substitution
-public import TauCeti.RingTheory.PowerSeries.OpenDisc.Eval
+import TauCeti.RingTheory.PowerSeries.OpenDisc.Eval
+public import TauCeti.RingTheory.PowerSeries.OpenDisc.Topology
 
 /-!
 # Analytic substitution on open discs

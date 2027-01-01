@@ -7,12 +7,14 @@ module
 
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.CurveCone
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Nef.Pullback
-public import TauCeti.AlgebraicGeometry.ResidueDegree
-public import TauCeti.LinearAlgebra.SesquilinearForm.NumericalQuotient.Functoriality
+import TauCeti.AlgebraicGeometry.ResidueDegree
+import TauCeti.LinearAlgebra.SesquilinearForm.NumericalQuotient.Functoriality
 import TauCeti.AlgebraicGeometry.Curves.Image.Basic
 import TauCeti.AlgebraicGeometry.Curves.Lift
 import TauCeti.AlgebraicGeometry.IntersectionNumber.CurveImage
 import TauCeti.AlgebraicGeometry.IntersectionNumber.ProjectionFormula
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Pushforward of curve classes

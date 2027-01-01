@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ReadsAt
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.SchwartzBruhat.Residue.PiIntegers
-public import TauCeti.Topology.Instances.Matrix.LocallyConstant
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ReadsAt
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.SchwartzBruhat.Residue.PiIntegers
+import TauCeti.Topology.Instances.Matrix.LocallyConstant
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.PiIntegers.Quotient
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.SchwartzBruhat.Residue
+public import TauCeti.LinearAlgebra.Matrix.SubringLift
+public import TauCeti.Topology.LocallyConstant.CompactSupport
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Functions of matrices modulo an ideal, lifted to the completions at a set of places

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Subspace
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.UnitInterval
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.UnitInterval
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Circles on a sphere tangent to a direction

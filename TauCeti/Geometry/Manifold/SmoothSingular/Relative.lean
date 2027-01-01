@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.SmoothSingular.Smoothing
 
 import TauCeti.Algebra.Homology.DerivedCategory.KProjective
 import TauCeti.Algebra.Homology.Homotopy
+public import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The smoothing theorem for open pairs

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.OperatorNorm
-public import TauCeti.Analysis.Distribution.TestFunction.Postcomp
+import TauCeti.Analysis.Distribution.TestFunction.Postcomp
 import TauCeti.Analysis.Distribution.ContDiffMapSupportedIn
+public import Mathlib.Analysis.Distribution.TestFunction
 
 /-!
 # Complexifying bilinear maps on test functions

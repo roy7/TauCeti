@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Units.Decomposition
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
 public import Mathlib.GroupTheory.ResiduallyFinite
+import TauCeti.NumberTheory.LocalField.Teichmuller
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The multiplicative group of a nonarchimedean local field

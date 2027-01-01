@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Contractible
+import TauCeti.AlgebraicTopology.Singular.ModuleChains.Contractible
 import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.AlgebraicTopology.Singular.Relative
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import Mathlib.Topology.Homotopy.Contractible
 
 /-!
 # Singular chains supported in a subset

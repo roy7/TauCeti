@@ -14,6 +14,7 @@ import TauCeti.Geometry.Symplectic.Floer.Continuation.Connecting.Sobolev
 import TauCeti.Geometry.Symplectic.Floer.Linearization.Truncation
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Section
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.ZeroSet
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuation cylinders as the zeros of a section

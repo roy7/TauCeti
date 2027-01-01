@@ -8,10 +8,11 @@ module
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import Mathlib.RingTheory.PowerSeries.WeierstrassPreparation
-public import TauCeti.RingTheory.Localization.Away.Units
-public import TauCeti.RingTheory.PowerSeries.Dvd
+import TauCeti.RingTheory.Localization.Away.Units
+import TauCeti.RingTheory.PowerSeries.Dvd
 
 import TauCeti.RingTheory.PowerSeries.Ideal
+public import Mathlib.RingTheory.Localization.Away.Basic
 
 /-!
 # Weierstrass preparation with a uniformiser power over a discrete valuation ring

@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.MvPolynomial.DiagonalForm
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.RingTheory.Ideal.Cotangent.LinearIndependent
 import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Square
 
 /-!
 # Anisotropic forms over regular local rings

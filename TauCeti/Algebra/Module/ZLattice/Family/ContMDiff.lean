@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.Family.Basic
-public import TauCeti.Geometry.Manifold.ContMDiff.Basis
+import TauCeti.Geometry.Manifold.ContMDiff.Basis
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
 
 /-!
 # Smooth dependence of the period frame

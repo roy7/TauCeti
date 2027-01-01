@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Lie.BaseChange
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.BaseChange
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
 public import TauCeti.RingTheory.Derivation.BaseChange
-import TauCeti.LinearAlgebra.Dual.BaseChange
+public import TauCeti.LinearAlgebra.Dual.BaseChange
 import TauCeti.RingTheory.Derivation.Basic
 
 /-!

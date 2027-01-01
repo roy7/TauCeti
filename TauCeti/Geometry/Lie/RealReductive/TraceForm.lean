@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Units.TraceForm
+import TauCeti.Geometry.Lie.Adjoint.Units.TraceForm
 public import TauCeti.Geometry.Lie.RealReductive.InvariantForm
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
 import TauCeti.Geometry.Lie.Adjoint.Units.StarInverse
 import TauCeti.LinearAlgebra.Matrix.Trace.Positive
 

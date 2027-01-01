@@ -8,6 +8,7 @@ module
 public import Mathlib.NumberTheory.Chebyshev
 import TauCeti.NumberTheory.AbelSummation
 import TauCeti.NumberTheory.PrimeCounting
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Abel summation against the Chebyshev function

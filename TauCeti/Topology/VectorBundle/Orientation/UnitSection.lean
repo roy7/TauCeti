@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Topology.VectorBundle.Orientation.OrientedFrame
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Reduction.Lift
-public import TauCeti.Topology.VectorBundle.OrthonormalFrame.UnitSection
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.UnitSection
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Positively oriented frames adapted to a unit section

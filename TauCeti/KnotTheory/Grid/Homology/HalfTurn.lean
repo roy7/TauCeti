@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Grading.Unblocked.HalfTurn
+import TauCeti.KnotTheory.Grid.Grading.Unblocked.HalfTurn
 public import TauCeti.KnotTheory.Grid.Homology.Bigraded.Relation
+public import TauCeti.KnotTheory.Grid.Differential.HalfTurn
 
 /-!
 # The half-turn on unblocked grid homology

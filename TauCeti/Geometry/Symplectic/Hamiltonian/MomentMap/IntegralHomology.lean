@@ -5,8 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.CWModel.Cohomology
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Perfect
+import TauCeti.Geometry.Manifold.Morse.CWModel.Cohomology
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Perfect
+import TauCeti.Geometry.Manifold.Morse.CWModel.Lacunary
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.MorseBott
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import TauCeti.Geometry.Manifold.Morse.Index
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+public import TauCeti.AlgebraicTopology.Singular.BettiNumber
+public import TauCeti.Geometry.Lie.Subgroup.OneParameter
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import TauCeti.Algebra.Category.ModuleCat.Products
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The integral homology and cohomology of a Hamiltonian torus manifold with isolated fixed points

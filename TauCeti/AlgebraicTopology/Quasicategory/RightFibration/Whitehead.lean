@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.Fiberwise
-public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.PushoutProduct
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.Fiberwise
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.PushoutProduct
+import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
 public import TauCeti.AlgebraicTopology.SimplicialSet.Fiber.HomotopyEquivalence
 import TauCeti.AlgebraicTopology.SimplicialSet.GraphFactorization
+import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.KanComplex
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Fibrewise Whitehead theorems for right and left fibrations

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.PiTensorProduct.Restricted.ChangeReference
 public import TauCeti.RepresentationTheory.Smooth.Basic
-public import TauCeti.Topology.Algebra.RestrictedProduct.Basic
+import TauCeti.Topology.Algebra.RestrictedProduct.Basic
+public import Mathlib.Topology.Algebra.RestrictedProduct.TopologicalSpace
 
 /-!
 # The representation of a restricted product on a restricted tensor product

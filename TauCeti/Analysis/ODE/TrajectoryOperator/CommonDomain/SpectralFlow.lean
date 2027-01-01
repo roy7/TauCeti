@@ -5,16 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.EnergyEstimate.SpectralFlow
-public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.IndexLocalization
-public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Prod
-public import TauCeti.Analysis.Fredholm.Spectral.CommonDomain.Prod
+import TauCeti.Analysis.ODE.EnergyEstimate.SpectralFlow
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.IndexLocalization
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Prod
+import TauCeti.Analysis.Fredholm.Spectral.CommonDomain.Prod
 import TauCeti.Analysis.Fredholm.Spectral.CommonDomain.Conjugation
 import TauCeti.Analysis.Normed.Group.Bounded
 import TauCeti.Analysis.Normed.Operator.Spectrum
 import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Conjugation
 import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Identity
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Fredholm
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+public import TauCeti.Analysis.Fredholm.Spectral.CommonDomain
+public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
+public import TauCeti.Analysis.Normed.Lp.ProdLp
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The index of the trajectory operator over a common domain and the spectral flow

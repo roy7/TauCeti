@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.Basic
 
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite Frobenius products of the cyclotomic period

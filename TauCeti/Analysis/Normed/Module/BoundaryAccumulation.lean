@@ -6,9 +6,10 @@ Authors: Claude Code
 module
 
 public import Mathlib.Topology.DiscreteSubset
-public import TauCeti.Analysis.Normed.Module.Exhaustion
+import TauCeti.Analysis.Normed.Module.Exhaustion
 import Mathlib.Analysis.Convex.PathConnected
 import Mathlib.Analysis.Normed.Module.Convex
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # Relatively discrete sets accumulating in every boundary branch

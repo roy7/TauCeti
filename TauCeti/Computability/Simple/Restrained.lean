@@ -15,6 +15,7 @@ import TauCeti.Computability.Primrec.List
 import TauCeti.Data.Set.Card
 import Mathlib.Order.Filter.AtTopBot.Basic
 import Mathlib.Order.Filter.Finite
+import TauCeti.Data.Nat.Bit.Indices.Basic
 
 /-!
 # Simple sets built under negative restraints

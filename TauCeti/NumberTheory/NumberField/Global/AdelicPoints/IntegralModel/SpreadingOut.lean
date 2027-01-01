@@ -10,6 +10,7 @@ import TauCeti.Algebra.AlgebraicGroup.IntegralModel.GenericFiber
 import TauCeti.RingTheory.DedekindDomain.SInteger.FiniteSupport
 import TauCeti.RingTheory.Flat.Localization
 import TauCeti.RingTheory.Spectrum.Prime.GenericFreeness
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Uniqueness of integral models after enlarging the set of places

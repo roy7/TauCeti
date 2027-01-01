@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.OrderTwoForm.Doubling
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Duplication
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.WeierstrassModel
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Duplication
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.WeierstrassModel
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedTheta.Basic
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedCoordinates
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Quartic doubling forms on `θ²` and `σ²` for a normalised pointed lattice

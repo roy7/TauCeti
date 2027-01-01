@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Regularity
-public import TauCeti.Geometry.Manifold.ContMDiff.LineMap
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Atlas
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Exponent
+import TauCeti.Analysis.Fredholm.DeterminantLine.Regularity
+import TauCeti.Geometry.Manifold.ContMDiff.LineMap
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Atlas
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Exponent
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Orientation
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.ComplexReference
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.FrameChange
 import Mathlib.Analysis.Calculus.Deriv.AffineMap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The determinant sign of the normal operator of a torus

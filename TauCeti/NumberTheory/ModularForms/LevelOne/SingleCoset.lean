@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.ModularForms.LevelOne.Eigenbasis
 
 import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.LevelOneCosets
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Independence
+import TauCeti.NumberTheory.ModularForms.SturmBound
 
 /-!
 # The single double coset `SL(2, ℤ) diag(1, n) SL(2, ℤ)`

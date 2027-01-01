@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.Vacuum.Basic
-public import TauCeti.Algebra.Lie.Current.SmoothAction
+import TauCeti.Algebra.Lie.Current.SmoothAction
 
 /-!
 # Linear maps out of the vacuum module from families of modes

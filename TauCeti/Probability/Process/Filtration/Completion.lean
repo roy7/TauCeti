@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.Process.LocalProperty
 public import Mathlib.Probability.Process.Predictable
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Completion
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.Completion
 
 /-!
 # Raw filtrations on completed ambient spaces

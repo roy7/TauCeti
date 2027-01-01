@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.KFlat.Resolution
-public import TauCeti.Algebra.Homology.Monoidal.Braiding
+import TauCeti.Algebra.Homology.ModuleCat.KFlat.Resolution
+import TauCeti.Algebra.Homology.Monoidal.Braiding
 public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
 public import Mathlib.Algebra.Algebra.ZMod
 public import Mathlib.Algebra.Homology.HomotopyCategory.KInjective
-public import TauCeti.Algebra.Module.ZMod.Injective
+import TauCeti.Algebra.Module.ZMod.Injective
 import TauCeti.Algebra.Homology.Homotopy
 import Mathlib.RingTheory.Flat.Basic
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.Basic
+import TauCeti.Algebra.Homology.Bifunctor.TwoTermSupport
+import TauCeti.Algebra.Homology.Bifunctor.Single
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
+public import Mathlib.CategoryTheory.Monoidal.Limits.Preserves
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # An unbounded acyclic complex that is neither K-flat nor K-injective

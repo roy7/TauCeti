@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors, Claude
 module
 
 public import Mathlib.Analysis.Normed.Module.Basic
-public import TauCeti.Analysis.Complex.GridCover
+import TauCeti.Analysis.Complex.GridCover
 public import TauCeti.Combinatorics.Additive.GeneralizedProgression
 
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.Order.Ring.GeomSum
 import Mathlib.Data.Fintype.Lattice
 import TauCeti.Analysis.Complex.Basic
+public import Mathlib.Analysis.Complex.Norm
 
 /-!
 # Lacunary sequences and symmetric progressions

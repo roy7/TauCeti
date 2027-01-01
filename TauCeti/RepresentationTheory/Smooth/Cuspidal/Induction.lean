@@ -10,6 +10,12 @@ public import TauCeti.RepresentationTheory.Smooth.Cuspidal.Basic
 public import TauCeti.RepresentationTheory.Smooth.Induction.Parabolic
 public import TauCeti.RepresentationTheory.Smooth.Jacquet.Basic
 import TauCeti.RepresentationTheory.Smooth.Induction.Coinvariants
+import TauCeti.RepresentationTheory.Coinvariants
+public import TauCeti.Topology.Algebra.PointTopology.Group
+public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Quasi-cuspidal representations, Jacquet modules and parabolic induction

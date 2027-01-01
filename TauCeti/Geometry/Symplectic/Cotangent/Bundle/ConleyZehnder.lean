@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
-public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder
+import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder
 public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder.Cylinder
 public import TauCeti.Topology.FiberBundle.Separation
 public import TauCeti.Topology.VectorBundle.Orientation.Cover.Character.Basic
@@ -18,6 +18,9 @@ import TauCeti.LinearAlgebra.Prod.LowerTriangular
 import TauCeti.Topology.VectorBundle.Contractible
 import TauCeti.Topology.UnitInterval.Contractible
 import TauCeti.Topology.VectorBundle.Frame.Periodic
+import TauCeti.Geometry.Manifold.VectorBundle.Submersion
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Conley–Zehnder index in vertical frames of a cotangent bundle

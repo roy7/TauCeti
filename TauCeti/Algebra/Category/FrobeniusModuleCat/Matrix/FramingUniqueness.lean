@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.TimeTransport
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Bitorsor
 public import TauCeti.FieldTheory.RatFunc.Matrix
 import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
+import TauCeti.Algebra.Group.AutomorphyFactor.WordTransport
+import TauCeti.GroupTheory.GroupAction.Orbit.Units
 
 /-!
 # Framing uniqueness for rational q-difference systems

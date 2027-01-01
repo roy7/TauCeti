@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Polynomial.Laurent
 public import Mathlib.LinearAlgebra.DirectSum.Finsupp
 public import Mathlib.RingTheory.TensorProduct.Basic
-public import TauCeti.Algebra.TensorProduct.Mul
+import TauCeti.Algebra.TensorProduct.Mul
 public import TauCeti.RingTheory.TensorProduct.MonoidAlgebra
 
 /-!

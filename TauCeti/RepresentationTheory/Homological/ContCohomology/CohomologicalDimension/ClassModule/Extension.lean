@@ -7,7 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Basic
 public import TauCeti.Topology.Algebra.GroupExtension.Profinite
-import TauCeti.GroupTheory.GroupExtension.Of.Surjective
+public import TauCeti.GroupTheory.GroupExtension.Of.Surjective
+public import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The profinite extension associated with a pro-p class module

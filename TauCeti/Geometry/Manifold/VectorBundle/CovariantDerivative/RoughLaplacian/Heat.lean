@@ -5,11 +5,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Generation.LumerPhillips
+import TauCeti.Analysis.Semigroups.Generation.LumerPhillips
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.SelfAdjoint
 import TauCeti.Analysis.Semigroups.CauchyProblem.Eigenbasis
 import TauCeti.Analysis.Semigroups.Dissipative.Hilbert
 import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Shift
+import TauCeti.Analysis.Semigroups.CauchyProblem.Uniqueness
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Heat evolution for the rough Laplacian

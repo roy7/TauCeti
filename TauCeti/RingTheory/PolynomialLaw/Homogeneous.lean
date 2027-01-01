@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.PolynomialLaw.Basic
 import TauCeti.Algebra.MvPolynomial.AevalConstX
 import TauCeti.LinearAlgebra.End.ScalarExtension
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
+import TauCeti.LinearAlgebra.TensorProduct.Tower
 
 /-!
 # Homogeneous polynomial laws

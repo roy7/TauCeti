@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Horizontal.Family
+import TauCeti.Algebra.Group.Action.Opposite
 
 /-!
 # Horizontally constant extensions of holonomy-invariant functions

@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Basic
 public import Mathlib.NumberTheory.NumberField.Basic
 import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Independence
+import TauCeti.NumberTheory.Multiquadratic.Degree
 
 /-!
 # Degree of the candidate genus field

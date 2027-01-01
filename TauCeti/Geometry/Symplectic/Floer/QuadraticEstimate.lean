@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
 public import Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality
-public import TauCeti.Analysis.Sobolev.Cylinder.Morrey
+import TauCeti.Analysis.Sobolev.Cylinder.Morrey
 import TauCeti.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.Analysis.Calculus.FDeriv.Remainder
+public import TauCeti.Analysis.Sobolev.Strip.Jet
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The quadratic estimate for the Floer operator

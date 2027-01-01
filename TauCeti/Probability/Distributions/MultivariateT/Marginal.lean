@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Affine
+import TauCeti.Probability.Distributions.Affine
 public import TauCeti.Probability.Distributions.MultivariateT.Basic
-public import TauCeti.Probability.Distributions.StudentT.ChiSquared
+import TauCeti.Probability.Distributions.StudentT.ChiSquared
 import TauCeti.MeasureTheory.Constructions.PiLp
 import TauCeti.Probability.Distributions.Gaussian.Transforms
+public import TauCeti.Probability.Distributions.StudentT.Basic
+import TauCeti.Analysis.Normed.Lp.PiLp.Topology
+import TauCeti.Analysis.Matrix.EuclideanLin
+public import TauCeti.Probability.Quantile
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Linear marginals of multivariate t laws

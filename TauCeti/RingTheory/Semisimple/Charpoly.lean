@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.ProdPow
-public import TauCeti.LinearAlgebra.Charpoly.Pi
-public import TauCeti.LinearAlgebra.Charpoly.Trace
-public import TauCeti.RingTheory.Semisimple.Trace.Basic
+import TauCeti.Algebra.Polynomial.ProdPow
+import TauCeti.LinearAlgebra.Charpoly.Pi
+import TauCeti.LinearAlgebra.Charpoly.Trace
+import TauCeti.RingTheory.Semisimple.Trace.Basic
 
 import TauCeti.LinearAlgebra.Pi
+import TauCeti.RingTheory.Semisimple.Multiplicity
+import TauCeti.RingTheory.SimpleModule.Isotypic
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
+import TauCeti.RingTheory.SimpleModule.Basic
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # Brauer–Nesbitt: semisimple modules are determined by characteristic polynomials

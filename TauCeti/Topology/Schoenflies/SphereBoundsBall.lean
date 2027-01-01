@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Irreducible
-public import TauCeti.Topology.Schoenflies.NormedSpace
+import TauCeti.Topology.Schoenflies.NormedSpace
 import Mathlib.Geometry.Manifold.Instances.Sphere
 import TauCeti.AlgebraicTopology.Disk
 import TauCeti.AlgebraicTopology.Sphere.Contractible
 import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.Topology.Schoenflies.LocallyFlat
+import TauCeti.Geometry.Manifold.LocallyFlat.Brown
+import TauCeti.AlgebraicTopology.Singular.JordanBrouwer
+public import TauCeti.Topology.FilledHull
+import TauCeti.Analysis.Complex.Circle.Basic
+public import Mathlib.Analysis.Complex.Circle
 
 /-!
 # Alexander's theorem and 3-manifold irreducibility instances

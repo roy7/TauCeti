@@ -18,6 +18,7 @@ import TauCeti.MeasureTheory.Measure.ProductKernel
 import TauCeti.Probability.Kernel.Randomization
 import TauCeti.Probability.ProductMeasure
 import TauCeti.Probability.Process.SkorokhodSpace.Complete
+import TauCeti.Probability.Process.SkorokhodSpace.Separable
 
 /-!
 # The system law of a growth-fragmentation

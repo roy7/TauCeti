@@ -12,6 +12,7 @@ import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import Mathlib.Topology.UnitInterval
+public import Mathlib.Order.Interval.Set.ProjIcc
 
 /-!
 # Top regularity over a coarse polyad from nearly equal fine densities

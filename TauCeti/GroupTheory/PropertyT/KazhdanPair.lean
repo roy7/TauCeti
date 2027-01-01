@@ -7,9 +7,9 @@ module
 
 import TauCeti.Algebra.Group.Subgroup.Closure
 public import TauCeti.GroupTheory.PropertyT.Basic
-public import TauCeti.RepresentationTheory.Continuous.InvariantComplement
-public import TauCeti.RepresentationTheory.Continuous.Invariants
-public import TauCeti.RepresentationTheory.Continuous.Unitary.HilbertSum
+import TauCeti.RepresentationTheory.Continuous.InvariantComplement
+import TauCeti.RepresentationTheory.Continuous.Invariants
+import TauCeti.RepresentationTheory.Continuous.Unitary.HilbertSum
 
 /-!
 # Kazhdan pairs for relative property (T)

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.Multiplier
-public import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Basic
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Basic
+public import Mathlib.Analysis.CStarAlgebra.ApproximateUnit
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Coefficient approximate units on the convolution algebra

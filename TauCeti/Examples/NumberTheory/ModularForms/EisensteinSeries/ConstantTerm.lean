@@ -11,6 +11,8 @@ import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightOne.ConstantTerm
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Basic
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Normalized
 import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.Data.Int.Notation
 
 /-!
 # Checks for the normalizations and constant terms of Eisenstein series

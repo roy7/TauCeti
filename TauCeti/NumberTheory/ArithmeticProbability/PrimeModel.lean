@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Nat.Choose.Multinomial
+import TauCeti.Data.Nat.Choose.Multinomial
 public import Mathlib.Basic.Real.Basic
 import Mathlib.Data.Nat.Cast.Order.Field
+public import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The finite centered prime model

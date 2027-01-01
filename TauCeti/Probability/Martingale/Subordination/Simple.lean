@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Burkholder.Support
-public import TauCeti.Probability.Martingale.Difference.Hilbert
+import TauCeti.Analysis.InnerProductSpace.Burkholder.Support
+import TauCeti.Probability.Martingale.Difference.Hilbert
 import Mathlib.MeasureTheory.SpecificCodomains.Pi
 import TauCeti.MeasureTheory.Function.SimpleFunc.Basic
 import TauCeti.Probability.Martingale.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.SpecialFunctions.Pow.Burkholder.Majorization
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Differential subordination for finite-range Hilbert-valued martingales

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
+import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
 import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Orbits
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Orbits
+public import Mathlib.RepresentationTheory.Coinduced
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.FieldTheory.Galois.Notation
 
 /-!
 # Hilbert 90 for permutation modules

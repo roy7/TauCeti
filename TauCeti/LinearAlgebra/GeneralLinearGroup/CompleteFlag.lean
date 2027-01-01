@@ -9,9 +9,10 @@ public import Mathlib.Algebra.Module.Submodule.Pointwise
 public import Mathlib.LinearAlgebra.Matrix.Block
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import TauCeti.Algebra.Order.Group.Action.Flag
-public import TauCeti.LinearAlgebra.Submodule.Flag.Basic
+import TauCeti.LinearAlgebra.Submodule.Flag.Basic
 import TauCeti.LinearAlgebra.Basis.Triangular
 import TauCeti.LinearAlgebra.GeneralLinearGroup.SubmoduleOrbit
+public import Mathlib.LinearAlgebra.Basis.Flag
 
 /-!
 # The action of `GL(V)` on complete flags

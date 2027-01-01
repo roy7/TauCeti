@@ -5,8 +5,9 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Constant
+import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Constant
 public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.FiniteGraph.Basic
+public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Distance
 
 /-!
 # Cut distance of a finite graphon

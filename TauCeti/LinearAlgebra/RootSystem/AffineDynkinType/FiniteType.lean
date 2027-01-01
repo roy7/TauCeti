@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Basic
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimpleGraph
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimpleGraph
 import TauCeti.Combinatorics.SimpleGraph.CoefficientGame
 
 /-!

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Coinvariants
+import TauCeti.AlgebraicTopology.Singular.Coinvariants
 public import TauCeti.AlgebraicTopology.Singular.Transfer.Relative
 public import TauCeti.Topology.Category.TopPair.Action
+import TauCeti.AlgebraicTopology.Singular.Transfer.Degree
+import TauCeti.CategoryTheory.Limits.Shapes.SingleObj
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # The transfer identifies the homology of the base of a finite quotient covering with invariants

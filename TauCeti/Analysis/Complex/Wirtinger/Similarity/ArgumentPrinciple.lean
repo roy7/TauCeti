@@ -20,6 +20,7 @@ import TauCeti.Analysis.Calculus.FDeriv.CircleMap
 import TauCeti.Analysis.Contour.Argument.PowerSum
 import TauCeti.MeasureTheory.Integral.Circle.IntegrationByParts
 import Mathlib.Analysis.Complex.CauchyIntegral
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weighted argument principle for `bar∂α = a α`

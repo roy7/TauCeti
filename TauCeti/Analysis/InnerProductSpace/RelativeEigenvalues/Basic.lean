@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Trace
-public import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
 public import TauCeti.Analysis.InnerProductSpace.SesquilinearForm
-public import TauCeti.Analysis.InnerProductSpace.Spectrum
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import TauCeti.Analysis.InnerProductSpace.Spectrum
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 
 /-!
 # Eigenvalues of a Hermitian form relative to an inner product

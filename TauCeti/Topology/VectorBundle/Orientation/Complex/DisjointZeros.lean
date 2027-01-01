@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
-public import TauCeti.Topology.VectorBundle.Orientation.DisjointZeros
+import TauCeti.Topology.VectorBundle.Orientation.DisjointZeros
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+import TauCeti.Topology.VectorBundle.RestrictScalars
+public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Additivity of the first Chern class from sections with disjoint zero sets

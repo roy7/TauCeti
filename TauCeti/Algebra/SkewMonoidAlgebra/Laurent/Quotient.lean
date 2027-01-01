@@ -8,11 +8,12 @@ module
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import Mathlib.LinearAlgebra.Quotient.Basic
 public import Mathlib.RingTheory.Ideal.Span
-public import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Division
+import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Division
 public import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Support
 import Mathlib.Algebra.Group.TypeTags.Finite
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.Data.Finsupp.Single
+public import TauCeti.Algebra.SkewMonoidAlgebra.Basic
 
 /-!
 # Cyclic quotients of skew Laurent operators

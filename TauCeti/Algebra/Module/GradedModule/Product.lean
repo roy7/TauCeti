@@ -6,7 +6,7 @@ Authors: Wentao Li
 module
 
 public import TauCeti.Algebra.Module.GradedModule.Internal
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Internal
 public import Mathlib.Algebra.GradedMulAction
 
 /-!

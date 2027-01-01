@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.ComponentAut
-public import TauCeti.Geometry.Diffeomorphism.RelativeCongr
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.FixingSubgroup
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.ComponentAut
+import TauCeti.Geometry.Diffeomorphism.RelativeCongr
+import TauCeti.Geometry.Manifold.Instances.OnePoint.FixingSubgroup
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.AuxiliaryMarks
+public import Mathlib.Geometry.Manifold.Algebra.SMul
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Unstable rational and elliptic components

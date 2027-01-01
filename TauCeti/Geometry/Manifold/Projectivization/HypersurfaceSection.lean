@@ -5,11 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Projectivization.Lefschetz
-public import TauCeti.Geometry.Manifold.Projectivization.TransverseSection
+import TauCeti.Geometry.Manifold.Projectivization.Lefschetz
+import TauCeti.Geometry.Manifold.Projectivization.TransverseSection
 
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.Projectivization.Veronese
+import TauCeti.Geometry.Manifold.Morse.Cell.Connectivity
+import TauCeti.Geometry.Manifold.Projectivization.MFDeriv
+import TauCeti.Topology.Algebra.Projectivization.ZeroLocus
+public import TauCeti.LinearAlgebra.Projectivization.ZeroLocus
+public import Mathlib.Topology.Algebra.Projectivization
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import TauCeti.AlgebraicTopology.Singular.Relative
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Lefschetz theorems for a transverse hypersurface section

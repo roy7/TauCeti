@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Analytic.Order
 public import Mathlib.Analysis.Meromorphic.Divisor
 public import Mathlib.NumberTheory.LSeries.DirichletContinuation
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
 import Mathlib.NumberTheory.LSeries.Nonvanishing
 import TauCeti.Analysis.Complex.JensenFormula
 import TauCeti.Analysis.Complex.LocalLogDeriv
@@ -16,6 +16,7 @@ import TauCeti.Analysis.Meromorphic.Divisor
 import TauCeti.Analysis.Meromorphic.FactorizedRational
 import TauCeti.Analysis.SpecialFunctions.Log.GrowthScale
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.PoleClearedGrowth
+public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 
 /-!
 # The level-uniform local expansion of `L′/L(s, χ)`

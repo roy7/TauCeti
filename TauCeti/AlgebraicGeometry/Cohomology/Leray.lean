@@ -11,6 +11,8 @@ public import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.FiveTerm.Basic
 public import TauCeti.Topology.Sheaves.Functors
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Stalk
+import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+public import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # The five-term exact sequence of the Leray spectral sequence of a morphism of schemes

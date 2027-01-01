@@ -8,7 +8,7 @@ module
 public import Mathlib.Topology.Gluing
 public import Mathlib.Topology.Bases
 public import Mathlib.Topology.Connected.Basic
-public import TauCeti.Topology.Compactness.LocallyCompact
+import TauCeti.Topology.Compactness.LocallyCompact
 
 /-!
 # Separation, countability, local compactness, and connectedness of glued spaces

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Comma.Over.Pullback
 public import Mathlib.CategoryTheory.MorphismProperty.LiftingProperty
-public import TauCeti.CategoryTheory.Comma.Over
+import TauCeti.CategoryTheory.Comma.Over
 import Mathlib.CategoryTheory.LiftingProperties.Adjunction
 
 /-!

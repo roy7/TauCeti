@@ -16,6 +16,7 @@ import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Algebra.Star.Projection.Commute
 import TauCeti.Analysis.Matrix.Eigenvalues.CommutingProjection
 import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.LinearAlgebra.Matrix.Rank
 
 /-!
 # Critical points of the square loss of a linear autoencoder

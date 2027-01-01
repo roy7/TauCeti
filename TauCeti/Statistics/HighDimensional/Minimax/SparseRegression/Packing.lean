@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Statistics.HighDimensional.Toolkit.SparsePacking
+import TauCeti.Statistics.HighDimensional.Toolkit.SparsePacking
 import Mathlib.Tactic.Positivity
+import TauCeti.InformationTheory.Hamming
+public import Mathlib.InformationTheory.Hamming
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Sparse regression packings

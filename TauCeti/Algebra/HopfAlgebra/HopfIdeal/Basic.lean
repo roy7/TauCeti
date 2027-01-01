@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.DFinsupp
 public import Mathlib.RingTheory.HopfAlgebra.Quotient
 public import TauCeti.Algebra.TensorProduct.Ideal
 import TauCeti.Algebra.HopfAlgebra.TensorShear
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Hopf ideals

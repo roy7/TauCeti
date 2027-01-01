@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.Spectrum
-public import TauCeti.Probability.RandomMatrix.Wigner.Truncation.OperatorNorm
+import TauCeti.Probability.RandomMatrix.Wigner.Truncation.OperatorNorm
 import TauCeti.Probability.RandomMatrix.Wigner.SemicircleLaw
 import TauCeti.Probability.RandomMatrix.Wigner.Diagonal.OperatorNorm
 import TauCeti.Probability.RandomMatrix.SpectralMoment.Extremes
@@ -15,6 +15,12 @@ import TauCeti.Analysis.Matrix.SpectralMeasure.ExtremeEigenvalues
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Probability.RandomMatrix.Wigner.Trace.Bound
+public import TauCeti.Probability.RandomMatrix.Wigner.Basic
+public import TauCeti.Probability.Moments.CenteredTruncation
+import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
+import Mathlib.Combinatorics.Enumerative.DyckWord
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Edge limits of Wigner matrices

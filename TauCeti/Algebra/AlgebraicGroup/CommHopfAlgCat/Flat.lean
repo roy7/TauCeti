@@ -5,10 +5,20 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Translation
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Surjective
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Translation
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Surjective
 import TauCeti.RingTheory.Spectrum.Prime.GenericFreeness
 import TauCeti.RingTheory.RingHom.Flat
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+import TauCeti.AlgebraicGeometry.AugmentationPoint.Dense
+import TauCeti.RingTheory.Spectrum.Prime.Topology
+public import Mathlib.RingTheory.RingHom.FaithfullyFlat
+public import Mathlib.Algebra.Category.CommHopfAlgCat
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Flatness of affine group morphisms

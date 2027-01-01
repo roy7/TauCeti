@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.Stack.Delineation
-public import TauCeti.Analysis.Polynomial.MultipleRoots.Submanifold
-public import TauCeti.Analysis.Analytic.Submanifold.Graph
+import TauCeti.Analysis.Polynomial.MultipleRoots.Submanifold
+import TauCeti.Analysis.Analytic.Submanifold.Graph
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Analytic root sections of delineations

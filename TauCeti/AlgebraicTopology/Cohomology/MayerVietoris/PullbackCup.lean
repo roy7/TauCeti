@@ -7,11 +7,16 @@ module
 
 public import Mathlib.Algebra.FiveLemma
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Pullback
-public import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Basic
+import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Cup
-public import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Pair
+import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Pair
 
 import TauCeti.CategoryTheory.Limits.ConcreteCategory.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Mayer–Vietoris for the cup product with a pulled-back relative class

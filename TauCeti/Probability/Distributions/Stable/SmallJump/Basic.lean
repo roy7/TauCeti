@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.Distributions.Stable.LevyMeasure.Basic
 import TauCeti.MeasureTheory.Integral.NormRpow
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Small-jump moments of stable Lévy measures

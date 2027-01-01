@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Factorization
+import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Factorization
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Submodule
-public import TauCeti.CategoryTheory.Preadditive.VonNeumannRegular
+import TauCeti.CategoryTheory.Preadditive.VonNeumannRegular
 
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.Preadditive.ModCat.Proj
 import TauCeti.CategoryTheory.Preadditive.ModCat.Projective.Basic
 import TauCeti.CategoryTheory.Projective.Images
+public import TauCeti.CategoryTheory.VonNeumannRegular
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Basic
 
 /-!
 # Modules over von Neumann regular categories

@@ -7,8 +7,15 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.GradedTensorSum
-public import TauCeti.MeasureTheory.Function.LpSection.Action.GradedTensorSum
-public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.GradedTensorSum
+import TauCeti.MeasureTheory.Function.LpSection.Action.GradedTensorSum
+import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.GradedTensorSum
+public import TauCeti.MeasureTheory.Function.LpSection.Action.ExternalTensor
+public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.EvenToOdd
+public import TauCeti.RepresentationTheory.Continuous.TensorProduct.GradedTensorSum
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HermitianDilation
+public import TauCeti.Analysis.InnerProductSpace.Spectral.BlockSum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
 
 /-!
 # The equivariant index of `D_P ⊗ 1 + Γ ⊗ D_Q` for two equivariant elliptic operators

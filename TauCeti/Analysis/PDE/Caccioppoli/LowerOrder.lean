@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Young
-public import TauCeti.Analysis.PDE.Caccioppoli.Truncation
-public import TauCeti.Analysis.PDE.EnergyForm.Restriction
+import TauCeti.Analysis.InnerProductSpace.Young
+import TauCeti.Analysis.PDE.Caccioppoli.Truncation
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.PDE.Caccioppoli.Basic
+import TauCeti.Analysis.PDE.EnergyForm.LowerOrder
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.W1p.ChainRule
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Caccioppoli inequality with lower-order terms

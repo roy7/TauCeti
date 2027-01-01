@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
-public import TauCeti.Algebra.Polynomial.CommonXPower
+import TauCeti.Algebra.Polynomial.CommonXPower
 public import TauCeti.FieldTheory.FunctionField.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Adic
-public import TauCeti.RingTheory.Valuation.Polynomial.Basic
-public import TauCeti.RingTheory.Valuation.Polynomial.LocalSubring
+import TauCeti.FieldTheory.FunctionField.Place.Adic
+import TauCeti.RingTheory.Valuation.Polynomial.Basic
+import TauCeti.RingTheory.Valuation.Polynomial.LocalSubring
+public import TauCeti.FieldTheory.FunctionField.Place.Basic
 
 /-!
 # Valuation rings of an algebraic function field are the rings of places

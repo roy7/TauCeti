@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Sheaves.Flasque.Locality
-public import TauCeti.CategoryTheory.Limits.FunctorCategory.Shapes.Products
-public import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.Topology.Sheaves.Flasque.Locality
+import TauCeti.CategoryTheory.Limits.FunctorCategory.Shapes.Products
+import TauCeti.CategoryTheory.Limits.Shapes.Products
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 public import Mathlib.CategoryTheory.Limits.Shapes.Biproducts
 public import Mathlib.Topology.Sheaves.Limits
+public import Mathlib.Topology.Sheaves.Flasque
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Products of flasque sheaves and local twists

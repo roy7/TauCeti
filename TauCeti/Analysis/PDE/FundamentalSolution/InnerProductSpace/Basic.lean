@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.LogNorm
-public import TauCeti.Analysis.InnerProductSpace.NormPow
+import TauCeti.Analysis.InnerProductSpace.Harmonic.LogNorm
+import TauCeti.Analysis.InnerProductSpace.NormPow
 public import TauCeti.Analysis.PDE.FundamentalSolution.Divergence.Kernel
 public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Basic
 public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Basic
-public import TauCeti.Geometry.Euclidean.Volume.Sphere
+import TauCeti.Geometry.Euclidean.Volume.Sphere
 import TauCeti.Analysis.SpecialFunctions.Pow.Holder
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The fundamental solution of the Laplace equation on an inner product space

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.StrictHenselization.Local
-public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+import TauCeti.RingTheory.StrictHenselization.Local
+import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 public import Mathlib.RingTheory.Henselian
+public import TauCeti.RingTheory.StrictHenselization.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Henselianity of the pointed étale colimit

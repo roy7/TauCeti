@@ -12,6 +12,7 @@ import Mathlib.RingTheory.PowerSeries.Order
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Dvd
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
+import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 
 /-!
 # The canonical submonoid of a power series ring

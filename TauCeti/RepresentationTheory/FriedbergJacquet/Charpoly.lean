@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Separable.Expand
-public import TauCeti.LinearAlgebra.Charpoly.CyclicBlock
+import TauCeti.FieldTheory.Separable.Expand
+import TauCeti.LinearAlgebra.Charpoly.CyclicBlock
 public import TauCeti.RepresentationTheory.FriedbergJacquet.SymmetricRepresentation
 
 import TauCeti.LinearAlgebra.Charpoly.Inverse
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # The characteristic polynomial of the off-diagonal block

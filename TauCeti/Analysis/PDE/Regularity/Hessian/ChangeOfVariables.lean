@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
+import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
 public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Hessian
-public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation.ChangeOfVariables
+import TauCeti.MeasureTheory.Function.BoundedMeanOscillation.ChangeOfVariables
 import Mathlib.Analysis.InnerProductSpace.Trace
 import TauCeti.Analysis.Holder.Jet.Bounds
 import TauCeti.Analysis.InnerProductSpace.Trace.Free
 import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
 import TauCeti.MeasureTheory.Function.BoundedMeanOscillation.Bilinear
 import TauCeti.Topology.EMetricSpace.Lipschitz
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
+import TauCeti.MeasureTheory.Measure.QuasiMeasurePreserving
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 /-!
 # Non-divergence-form equations under a change of variables

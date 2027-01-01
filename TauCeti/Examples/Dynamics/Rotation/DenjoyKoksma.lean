@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Discrepancy.DenjoyKoksma
+import TauCeti.NumberTheory.Discrepancy.DenjoyKoksma
 public import Mathlib.NumberTheory.Real.GoldenRatio
 import TauCeti.Analysis.Real.Sqrt.DecimalBounds
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Indicator
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.Topology.EMetricSpace.BoundedVariation
+public import Mathlib.Topology.EMetricSpace.BoundedVariation
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+import Mathlib.Tactic.ENatToNat
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The hypotheses of the Denjoy–Koksma inequality are needed

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.FinitePresentation
-public import TauCeti.RingTheory.FittingIdeal.Basic
+import TauCeti.RingTheory.FittingIdeal.Basic
 
 import Mathlib.RingTheory.Noetherian.Nilpotent
 import TauCeti.RingTheory.FittingIdeal.Determinant
 import TauCeti.RingTheory.FittingIdeal.Matrix
+public import Mathlib.RingTheory.Nilpotent.Lemmas
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Nilpotent annihilators of finitely presented modules

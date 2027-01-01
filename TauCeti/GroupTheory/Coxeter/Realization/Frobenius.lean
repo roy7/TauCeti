@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Basic
-public import TauCeti.Algebra.Algebra.Frobenius.Precomp
+import TauCeti.Algebra.Algebra.Frobenius.Precomp
 public import TauCeti.GroupTheory.Coxeter.Realization.Demazure
 import TauCeti.LinearAlgebra.Dimension.BaseChange
 import TauCeti.LinearAlgebra.PerfectPairing.Basis
 import TauCeti.LinearAlgebra.SymmetricAlgebra.NonZeroDivisors
+import Mathlib.LinearAlgebra.SymmetricAlgebra.Grading
+public import TauCeti.Algebra.Module.LinearMap.Precomp
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Frobenius extension `R^s ⊂ R` of a realization

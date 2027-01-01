@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.CommutingProjection
-public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Flux
+import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Flux
 import TauCeti.NumericalAnalysis.FiniteElement.ShapeRegularity
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.MeasureTheory.Integral.Average
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Jumps of cell averages and the Raviart–Thomas divergence

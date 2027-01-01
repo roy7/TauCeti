@@ -9,6 +9,8 @@ public import Mathlib.CategoryTheory.Adjunction.Restrict
 public import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 public import TauCeti.Algebra.Category.ModuleCat.Smooth.Pretorsion.Basic
 import Mathlib.CategoryTheory.Adjunction.Mates
+public import TauCeti.Algebra.Category.ModuleCat.Smooth.Coinduction
+import TauCeti.CategoryTheory.ObjectProperty.FiniteLimits
 
 /-!
 # Coinduction between hereditary pretorsion classes of modules

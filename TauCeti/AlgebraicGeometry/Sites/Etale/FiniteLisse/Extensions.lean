@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Extensions
-public import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.Kernels
-public import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.Products
+import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.Kernels
+import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.Products
 import TauCeti.CategoryTheory.ObjectProperty.Extensions
 import TauCeti.CategoryTheory.Sites.ConstantSheaf
 import TauCeti.CategoryTheory.Sites.Grothendieck
+import TauCeti.CategoryTheory.Sites.LocallyConstant.FiniteProducts
+public import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
+import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Basic
+import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
+import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.CategoryTheory.Sites.Limits
+import Mathlib.CategoryTheory.Sites.EpiMono
 
 /-!
 # Extensions of finite lisse étale sheaves

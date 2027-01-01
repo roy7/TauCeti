@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.FrechetSubdifferential
-public import TauCeti.MeasureTheory.OptimalTransport.Twist.Loeper.Sufficiency
+import TauCeti.MeasureTheory.OptimalTransport.Twist.Loeper.Sufficiency
 import TauCeti.Analysis.Calculus.FrechetSubdifferential.Danskin
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod
 import TauCeti.Analysis.Calculus.ParametricFDeriv
 import TauCeti.Analysis.Convex.Topology
 import TauCeti.Analysis.Normed.Operator.FiniteDimensional
+public import TauCeti.MeasureTheory.OptimalTransport.Twist.Loeper.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 
 /-!
 # Loeper's theorem: connected and convex `c`-subdifferentials

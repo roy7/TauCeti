@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.FiniteOverCenter
+import TauCeti.Algebra.Lie.UniversalEnveloping.FiniteOverCenter
+public import Mathlib.Algebra.Lie.UniversalEnveloping
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.Algebra.CharP.Defs
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The center of an enveloping algebra in positive characteristic

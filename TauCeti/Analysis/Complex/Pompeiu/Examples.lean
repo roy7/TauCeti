@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Pompeiu.Basic
-public import TauCeti.Analysis.Complex.Pompeiu.Laplacian
+import TauCeti.Analysis.Complex.Pompeiu.Laplacian
 import TauCeti.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Normalisation checks for the Cauchy transform and divergence-form Laplace regularity

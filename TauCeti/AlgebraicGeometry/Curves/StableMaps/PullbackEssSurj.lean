@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.PointedPrestable.PullbackEssSurj
 public import TauCeti.AlgebraicGeometry.Curves.StableMaps.PullbackIso
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Base change of prestable maps along an isomorphism is essentially surjective

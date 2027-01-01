@@ -7,8 +7,9 @@ module
 
 public import TauCeti.RingTheory.DividedPowerAlgebra.BaseChange
 public import TauCeti.RingTheory.DividedPowerAlgebra.SymmetricTensor
-public import TauCeti.RingTheory.PolynomialLaw.TensorProduct
+import TauCeti.RingTheory.PolynomialLaw.TensorProduct
 import Mathlib.LinearAlgebra.TensorProduct.Lift
+import TauCeti.RingTheory.DividedPowerAlgebra.Representability
 
 /-!
 # The homogeneous divided-power coproduct

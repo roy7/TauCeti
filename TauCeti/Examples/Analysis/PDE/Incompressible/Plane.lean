@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Linear
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Linear
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.InnerProductSpace.Calculus
@@ -13,6 +13,7 @@ import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.TwoDim
 import TauCeti.Analysis.Sobolev.WeakDeriv.Hyperplane
 import TauCeti.MeasureTheory.Measure.Haar.Disintegration
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Basic
 
 /-!
 # Solenoidal fields in the plane

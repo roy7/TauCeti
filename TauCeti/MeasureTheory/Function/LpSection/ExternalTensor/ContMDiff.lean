@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.Function.LpSection.Dense
 public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor
 import TauCeti.Topology.Algebra.Module.Span
+public import TauCeti.Topology.VectorBundle.RestrictScalars
 
 /-!
 # Classes of smooth pure tensors in `L²` sections of an external tensor product

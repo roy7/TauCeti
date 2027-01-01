@@ -8,6 +8,7 @@ module
 public import TauCeti.SecondOrderArithmetic.Coding.Product
 import TauCeti.ModelTheory.Semantics
 import TauCeti.SecondOrderArithmetic.Subsystems.Induction
+import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
 
 /-!
 # Coded functions and minimization in models of `RCA₀`

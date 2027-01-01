@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Completion
-public import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Map
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Fibre.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Map
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Fibre.Basic
 
 import TauCeti.RingTheory.Huber.TensorProduct.Fraction
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Points
+public import TauCeti.RingTheory.Huber.TensorProduct.Pair
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The fibre of an affinoid adic spectrum over a point

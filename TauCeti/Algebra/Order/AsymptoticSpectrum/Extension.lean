@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.AsymptoticSpectrum.Cancellation
+import TauCeti.Algebra.Order.AsymptoticSpectrum.Cancellation
+public import TauCeti.Algebra.Order.AsymptoticSpectrum.AsymptoticPreorder
 
 /-!
 # Extending a Strassen preorder by one inequality

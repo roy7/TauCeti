@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Section
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Section
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Group
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Automorphism
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Identity
+import TauCeti.GroupTheory.ConjugationTransfer
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.Congruence
+public import TauCeti.NumberTheory.Padics.PrincipalUnits
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The dyadic peripheral system

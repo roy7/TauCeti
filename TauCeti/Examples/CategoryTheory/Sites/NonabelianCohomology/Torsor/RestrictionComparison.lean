@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.RestrictionComparison
 public import Mathlib.CategoryTheory.Sites.Over
+public import Mathlib.Algebra.Category.Grp.Basic
 
 /-!
 # Extension and restriction on slice sites

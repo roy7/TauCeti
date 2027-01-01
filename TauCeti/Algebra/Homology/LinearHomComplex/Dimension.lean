@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.LinearHomComplex.Sewing
+import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
 
 /-!
 # The dimension of a complex of modules and lines of even degree

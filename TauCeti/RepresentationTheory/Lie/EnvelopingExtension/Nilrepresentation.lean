@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Lie.EnvelopingExtension.Nilpotent
-public import TauCeti.RepresentationTheory.Lie.CofiniteKernel
-public import TauCeti.Algebra.Lie.UniversalEnveloping.CofiniteRefinement
+import TauCeti.RepresentationTheory.Lie.EnvelopingExtension.Nilpotent
+import TauCeti.RepresentationTheory.Lie.CofiniteKernel
+import TauCeti.Algebra.Lie.UniversalEnveloping.CofiniteRefinement
+import TauCeti.Algebra.Lie.Derivation.Solvable
+public import TauCeti.Algebra.Lie.Nilradical
+public import TauCeti.Algebra.Lie.SemiDirect.Basic
 
 /-!
 # Extending nilrepresentations across split ideal extensions

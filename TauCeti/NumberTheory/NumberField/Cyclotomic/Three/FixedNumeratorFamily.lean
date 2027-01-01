@@ -7,9 +7,10 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.Basic
-public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.RayClass
+import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.RayClass
 public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Sextic
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Basic
 
 /-!
 # Finite families of sextic fixed-numerator characters over `ℚ(ω)`

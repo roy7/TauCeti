@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Homotopy.Relative.Pair.FreeClass
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Basic
 public import TauCeti.Topology.Homotopy.Cube.SquareSweep
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The relative homotopy class of a singular cube with boundary in a subspace

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Jacobian.ImageBound
+import TauCeti.MeasureTheory.Function.Jacobian.ImageBound
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Null images of sets under differentiable maps

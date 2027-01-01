@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Analysis.InnerProductSpace.Spectral.KyFan.Kernel
 import TauCeti.Analysis.Matrix.EuclideanLin
+public import Mathlib.Analysis.Matrix.Spectrum
+import Mathlib.Analysis.InnerProductSpace.Positive
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Minimum energy orthogonal to a kernel vector

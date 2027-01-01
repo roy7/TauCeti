@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Filtration.Progressive
-public import TauCeti.Probability.Process.Stopping
+import TauCeti.Probability.Process.Filtration.Progressive
+import TauCeti.Probability.Process.Stopping
 import Mathlib.Topology.Metrizable.Urysohn
 import TauCeti.Order.CompleteLattice.Basic
 import TauCeti.Probability.Process.Debut
 import TauCeti.Probability.Process.Progressive
 import TauCeti.Topology.Order.LeftRight
 import TauCeti.Topology.Order.WithTop
+public import Mathlib.Probability.Process.Predictable
+public import Mathlib.Probability.Process.Stopping
 
 /-!
 # The supremum process of a progressive process

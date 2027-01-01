@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Homology.HomotopyCategory.Acyclic
 public import Mathlib.Algebra.Homology.HomotopyCategory.Pretriangulated
-public import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Basic
-public import TauCeti.Algebra.Homology.HomotopyCofiber
+import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Basic
+import TauCeti.Algebra.Homology.HomotopyCofiber
 public import TauCeti.Algebra.Homology.Homotopy
 
 /-!

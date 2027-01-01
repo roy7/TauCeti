@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.SimpleModule.Basic
 
 import TauCeti.LinearAlgebra.DirectSum.LinearMap
 import TauCeti.RingTheory.Semisimple.Schur
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # The multiplicity of a simple module in an infinite direct sum

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Deformation.Schur
+import TauCeti.RingTheory.Deformation.Schur
 
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 import TauCeti.RingTheory.Deformation.Complete.StrictClass
+public import TauCeti.RepresentationTheory.Matrix.Schur
+public import TauCeti.RingTheory.Deformation.Lift
 
 /-!
 # Stabilizers of lifts of Schur representations

@@ -7,11 +7,16 @@ module
 
 public import Mathlib.LinearAlgebra.AffineSpace.AffineMap
 public import Mathlib.Topology.Path
-public import TauCeti.Analysis.Complex.Conformal.Crosscut.EndpointLimit
+import TauCeti.Analysis.Complex.Conformal.Crosscut.EndpointLimit
 import TauCeti.Analysis.Complex.Conformal.Crosscut.Endpoints
 import TauCeti.Analysis.Complex.Conformal.ClusterSet
 import TauCeti.Order.Interval.Set.Injective
 import TauCeti.Topology.Path.Extend.Ioo
+public import TauCeti.Analysis.Complex.Conformal.LengthArea
+import TauCeti.Analysis.Complex.Conformal.Crosscut.Image
+import TauCeti.Analysis.Complex.Conformal.ImageSimplyConnected
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A finite-length image crosscut as a path

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Restrict
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.DotNilpotence
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Basic
+public import TauCeti.RepresentationTheory.KLR.Parameters.Restrict
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Nilpotence of fixed-content cyclotomic dots

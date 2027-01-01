@@ -8,6 +8,8 @@ module
 public import TauCeti.Topology.VectorBundle.Orientation.Comap
 public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
 public import TauCeti.Topology.VectorBundle.Thom.FiberwiseEquiv
+import TauCeti.AlgebraicTopology.Cohomology.Local.Linear
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Thom and Euler classes of isomorphic oriented bundles

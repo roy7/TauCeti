@@ -10,13 +10,15 @@ public import Mathlib.NumberTheory.NumberField.Basic
 public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
 public import Mathlib.RingTheory.Frobenius
 public import Mathlib.RingTheory.Ideal.Int
-public import TauCeti.NumberTheory.RamificationInertia.Galois
-public import TauCeti.NumberTheory.RamificationInertia.Splitting
+import TauCeti.NumberTheory.RamificationInertia.Galois
+import TauCeti.NumberTheory.RamificationInertia.Splitting
 import TauCeti.NumberTheory.NumberField.Ideal.DegreeOne
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Completion
 import TauCeti.RingTheory.Ideal.LiesOver
 import TauCeti.RingTheory.Ideal.PrimesOver.Transport
+public import Mathlib.NumberTheory.RamificationInertia.Galois
+public import TauCeti.NumberTheory.NumberField.AutomorphismAction
 
 /-!
 # Complete splitting in number fields

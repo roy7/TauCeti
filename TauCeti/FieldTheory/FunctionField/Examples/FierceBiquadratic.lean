@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.ZMod
-public import TauCeti.FieldTheory.RatFunc.PIndependent
+import TauCeti.FieldTheory.RatFunc.PIndependent
 public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 public import TauCeti.RingTheory.DiscreteValuationRing.FierceBiquadratic.Basic
 

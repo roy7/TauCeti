@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Gauge
 import TauCeti.Analysis.InnerProductSpace.EigenvalueInequalities.Lidskii.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Lidskii–Mirsky inequalities in unitarily invariant seminorms

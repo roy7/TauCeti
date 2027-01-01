@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.NumberTheory.NumberField.CMType.NonGaloisQuartic.ReflexiveClosure
+import TauCeti.Examples.NumberTheory.NumberField.CMType.NonGaloisQuartic.ReflexiveClosure
 public import TauCeti.NumberTheory.NumberField.Ideal.SpecialInert.VerySpecial
 import Mathlib.Tactic.NormNum.Prime
 import TauCeti.Algebra.Field.Basic
@@ -16,6 +16,7 @@ import TauCeti.NumberTheory.NumberField.IntegralSqrt
 import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt2.Ramification
 import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt2.SpecialInert
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+public import TauCeti.Examples.NumberTheory.NumberField.CMType.NonGaloisQuartic.Basic
 
 /-!
 # Very special inert primes of a non-Galois quartic CM field

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Finite.Basic
-public import TauCeti.Algebra.QuadraticAlgebra.DualNumber
-public import TauCeti.Algebra.QuadraticAlgebra.Split
+import TauCeti.Algebra.QuadraticAlgebra.DualNumber
+import TauCeti.Algebra.QuadraticAlgebra.Split
 import Mathlib.RingTheory.Nilpotent.Basic
+public import Mathlib.Algebra.QuadraticAlgebra.Defs
+import TauCeti.Algebra.DualNumber.Basic
+public import Mathlib.Algebra.DualNumber
 
 /-!
 # The trichotomy for quadratic algebras over a field

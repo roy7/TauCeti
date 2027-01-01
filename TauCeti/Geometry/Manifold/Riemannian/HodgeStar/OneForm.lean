@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
+import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
 public import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Bundle
 public import TauCeti.Geometry.Manifold.Riemannian.Orientation.AlmostComplex
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
+import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.TwoDim
-import TauCeti.Geometry.Manifold.DifferentialForm.DegreeTwo
+public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeTwo
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trace
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Hodge star on bundle-valued one-forms over an oriented surface

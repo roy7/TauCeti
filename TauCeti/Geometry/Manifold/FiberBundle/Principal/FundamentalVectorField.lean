@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.Lie.FundamentalVectorField.Right
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Equivariant
-public import TauCeti.Geometry.Manifold.FiberBundle.Pullback.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Pullback.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Principal
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 
 /-!
 # Fundamental vector fields on smooth principal bundles

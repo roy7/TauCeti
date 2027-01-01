@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Amenable.Discrete
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+public import Mathlib.Topology.Maps.Strict.Basic
+import Mathlib.Data.Nat.Totient
+public import Mathlib.GroupTheory.QuotientGroup.Basic
 
 /-!
 # Quotients and images of amenable groups

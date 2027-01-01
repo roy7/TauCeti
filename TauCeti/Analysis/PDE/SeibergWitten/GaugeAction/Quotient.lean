@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.GaugeAction.Proper
+import TauCeti.Analysis.PDE.SeibergWitten.GaugeAction.Proper
 public import Mathlib.Topology.Algebra.ProperAction.Basic
 import TauCeti.Geometry.Symplectic.AlmostComplex
 import TauCeti.Topology.Algebra.ProperAction.Basic
+public import TauCeti.Analysis.PDE.SeibergWitten.GaugeAction.Group
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Seiberg–Witten configurations of Sobolev class modulo gauge

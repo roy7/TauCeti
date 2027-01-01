@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Summands
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Action
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The reverse map on fixed-content cyclotomic presentations

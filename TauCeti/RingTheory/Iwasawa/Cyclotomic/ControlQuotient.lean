@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.SignedControl.Reciprocal
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
+import TauCeti.RingTheory.Polynomial.Cyclotomic.SignedControl.Reciprocal
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.QuotSMulTop.Free
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.SignedControl.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # Quotients of the Iwasawa algebra by the signed control elements

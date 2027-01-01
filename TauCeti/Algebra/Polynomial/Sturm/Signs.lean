@@ -5,8 +5,13 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.RealClosed.Sign
+import TauCeti.Algebra.Polynomial.RealClosed.Sign
 public import TauCeti.Data.List.SignVariations.Basic
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.Algebra.Polynomial.Eval.Sign
+import Mathlib.Tactic.NormNum.GCD
 
 /-! # Sign bookkeeping for abstract Sturm chains
 

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.PolynomialPath.JointWeights
+import TauCeti.LinearAlgebra.Matrix.PolynomialPath.JointWeights
+import TauCeti.LinearAlgebra.Matrix.PolynomialPath.CompactPowers
+public import TauCeti.Analysis.Polynomial.Tail
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Selecting a noncontracting split factor

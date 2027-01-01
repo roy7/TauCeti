@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic.Signature
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.Signature
 import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Duality
 import TauCeti.Geometry.Manifold.Riemannian.L2Form.Adjoint
 import TauCeti.LinearAlgebra.BilinearForm.HodgeIndex
 import TauCeti.LinearAlgebra.QuadraticForm.LightCone
+public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.IntersectionForm
+public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Pairings with a closed self-dual form when `b⁺ = 1`

@@ -8,13 +8,18 @@ module
 public import TauCeti.Dynamics.Annulus.InvariantRegion.Verticals
 public import TauCeti.Dynamics.NonwanderingSet
 public import TauCeti.Dynamics.TwistMap.DeviatesRight
-public import TauCeti.Topology.Instances.AddCircle.Annulus
+import TauCeti.Topology.Instances.AddCircle.Annulus
 import TauCeti.Dynamics.Annulus.InvariantRegion.HalfOpenAnnulus
 import TauCeti.Dynamics.Annulus.InvariantRegion.Twist
 import TauCeti.Logic.Equiv.Set
 import TauCeti.Order.Hom.OrdConnected
 import TauCeti.Topology.Instances.AddCircle.BoundaryCircle
 import TauCeti.Topology.Order.LocalExtr
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Birkhoff–Fathi theorem on invariant regions

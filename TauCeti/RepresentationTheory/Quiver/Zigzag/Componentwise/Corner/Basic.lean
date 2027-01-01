@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
 public import TauCeti.RingTheory.Idempotents.Corner.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Decomposition
 
 /-!
 # Corners of the componentwise zigzag algebra

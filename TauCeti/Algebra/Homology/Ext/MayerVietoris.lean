@@ -12,6 +12,7 @@ public import TauCeti.Algebra.Homology.Ext.EquivFor.Basic
 public import TauCeti.CategoryTheory.Preorder.CommSq
 
 import TauCeti.Algebra.Homology.Ext.Preorder
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Mayer–Vietoris gluing for `Ext` classes over a distributive lattice

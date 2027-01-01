@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.PoissonIntegral.Ball
-public import TauCeti.MeasureTheory.VectorMeasure.WithDensity
+import TauCeti.MeasureTheory.VectorMeasure.WithDensity
 import TauCeti.Analysis.InnerProductSpace.Laplacian.ParametricIntegral
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.MeasureTheory.VectorMeasure.Uniqueness
+import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
+public import Mathlib.MeasureTheory.VectorMeasure.Integral
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.MeasureTheory.VectorMeasure.Decomposition.Jordan
+public import Mathlib.MeasureTheory.VectorMeasure.WithDensity
+import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Poisson integral of a signed measure on the unit sphere

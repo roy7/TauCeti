@@ -10,6 +10,7 @@ public import TauCeti.Probability.Renewal.Bernoulli.Measure
 public import TauCeti.Topology.UnitInterval.Half
 import Mathlib.Algebra.Order.Floor.Semifield
 import Mathlib.Tactic.NormNum
+public import Mathlib.Basic.NNReal.Basic
 
 /-!
 # Examples: renewal processes with increments `0` or `a`

@@ -11,7 +11,7 @@ public import Mathlib.Algebra.Ring.Prod
 public import Mathlib.Algebra.Ring.PUnit
 import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
 import Mathlib.Algebra.Order.Ring.NNRat
-public import TauCeti.Algebra.Group.UniqueProds.TorsionFree
+import TauCeti.Algebra.Group.UniqueProds.TorsionFree
 
 /-!
 # Coefficient semifields

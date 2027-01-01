@@ -8,11 +8,15 @@ module
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Monotonicity
 public import Mathlib.MeasureTheory.Function.LocallyIntegrable
 public import TauCeti.Analysis.Calculus.DifferentialForm.SliceMoment
-public import TauCeti.Analysis.Complex.Wirtinger.MixedMoment
-public import TauCeti.Analysis.Polynomial.PrescribedPowerSums
-public import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+import TauCeti.Analysis.Complex.Wirtinger.MixedMoment
+import TauCeti.Analysis.Polynomial.PrescribedPowerSums
+import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Analysis.Normed.Module.Alternating.Basic
+public import TauCeti.RingTheory.Polynomial.PrescribedPowerSums
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Newton combination of the moment defects of a closed two-form

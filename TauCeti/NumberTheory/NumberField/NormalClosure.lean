@@ -7,8 +7,8 @@ module
 
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import Mathlib.NumberTheory.NumberField.Basic
-public import TauCeti.FieldTheory.Galois.SubfieldDictionary
-public import TauCeti.FieldTheory.Normal.Embeddings
+import TauCeti.FieldTheory.Galois.SubfieldDictionary
+import TauCeti.FieldTheory.Normal.Embeddings
 import TauCeti.FieldTheory.IntermediateField.Lift
 
 /-!

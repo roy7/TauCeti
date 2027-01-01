@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.RibbonGraph.EulerCharacteristic
+import TauCeti.Combinatorics.RibbonGraph.EulerCharacteristic
+public import TauCeti.Combinatorics.RibbonGraph.OfPermutationTriple
+public import TauCeti.Combinatorics.RibbonGraph.ToPermutationTriple
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Genus of a bipartite ribbon graph

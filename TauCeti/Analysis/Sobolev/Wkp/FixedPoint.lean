@@ -9,6 +9,7 @@ public import Mathlib.Topology.MetricSpace.Contracting
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.Analysis.Normed.Operator.MethodOfContinuity
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Fixed points of contractions of Sobolev spaces at two exponents

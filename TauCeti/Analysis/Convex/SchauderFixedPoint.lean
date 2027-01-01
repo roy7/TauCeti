@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.BrouwerFixedPoint
-public import TauCeti.Analysis.Normed.Module.Ball.Retraction
+import TauCeti.AlgebraicTopology.Singular.BrouwerFixedPoint
+import TauCeti.Analysis.Normed.Module.Ball.Retraction
 public import TauCeti.Analysis.Normed.Operator.Compact.Nonlinear
 import TauCeti.Analysis.Convex.StdSimplex.ProbabilitySimplex
 import TauCeti.Topology.Compactness.Compact
 import Mathlib.Analysis.Convex.PartitionOfUnity
 import Mathlib.Topology.EMetricSpace.Paracompact
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Schauder's fixed-point theorem

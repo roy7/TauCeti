@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Uniform.Space
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip
-public import TauCeti.Geometry.Symplectic.Floer.Transversality.WeakCokernel
+import TauCeti.Geometry.Symplectic.Floer.Transversality.WeakCokernel
 import Mathlib.Analysis.InnerProductSpace.Convex
 import TauCeti.LinearAlgebra.Submodule.Quotient
 import TauCeti.MeasureTheory.Function.Lp.Dual.SupSpan
 import TauCeti.Topology.Algebra.Order.Floor
+import TauCeti.Geometry.Symplectic.Floer.Perturbation.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The universal linearized Floer operator on the cylinder and on the strip is onto

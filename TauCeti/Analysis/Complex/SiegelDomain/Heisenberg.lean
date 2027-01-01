@@ -8,7 +8,11 @@ module
 public import TauCeti.Analysis.Complex.SiegelDomain
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 public import TauCeti.Topology.Algebra.Group.Heisenberg.Basic
-public import TauCeti.Topology.Algebra.Group.Heisenberg.Bilinear
+import TauCeti.Topology.Algebra.Group.Heisenberg.Bilinear
+public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Bilinear
+public import TauCeti.Topology.Algebra.GroupExtension.FactorSet
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Heisenberg translations of the Siegel domain

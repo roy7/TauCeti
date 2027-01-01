@@ -12,6 +12,7 @@ import Mathlib.MeasureTheory.Function.StronglyMeasurable.Inner
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Analysis.Sobolev.LipschitzDomain.C2Domain.NormalEstimate
 import TauCeti.Analysis.Sobolev.LipschitzDomain.SurfaceMeasure.Growth
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The integral of the double-layer kernel over a `C²` boundary is bounded

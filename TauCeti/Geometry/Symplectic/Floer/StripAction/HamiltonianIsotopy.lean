@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.StripAction.Asymptotic
+import TauCeti.Geometry.Symplectic.Floer.StripAction.Asymptotic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.HoferNorm
-public import TauCeti.Geometry.Symplectic.Lagrangian.Hamiltonian
-public import TauCeti.Geometry.Manifold.Instances.Icc.Curve.Basic
+import TauCeti.Geometry.Symplectic.Lagrangian.Hamiltonian
+import TauCeti.Geometry.Manifold.Instances.Icc.Curve.Basic
 import TauCeti.Geometry.Manifold.Instances.Icc.Curve.Integral
 import TauCeti.Geometry.Symplectic.Floer.CylinderAction
+public import TauCeti.Geometry.Symplectic.Floer.StripAction
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Velocity.Form
+public import TauCeti.Geometry.Symplectic.Flux.Hamiltonian
+public import TauCeti.Geometry.Symplectic.Lagrangian.Exact
+import TauCeti.Topology.Semicontinuity.CompactInfimum
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Continuation strips with boundary on a Hamiltonian isotopy

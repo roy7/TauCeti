@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
+import Mathlib.Data.EReal.Inv
 
 /-!
 # When the restriction of a first cohomology class vanishes

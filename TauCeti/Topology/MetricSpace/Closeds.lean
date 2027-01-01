@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.Closeds
-public import TauCeti.Topology.MetricSpace.SetConvergence
+import TauCeti.Topology.MetricSpace.SetConvergence
 
 import Mathlib.Topology.MetricSpace.Thickening
+public import TauCeti.Topology.Sets.KuratowskiLimit
 
 /-!
 # Hausdorff and Kuratowski limits of closed sets in a metric space

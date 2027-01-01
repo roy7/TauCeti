@@ -7,6 +7,7 @@ module
 
 public import TauCeti.KnotTheory.PDCode.Oriented.Component
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Three.Basic
+import Mathlib.LinearAlgebra.Matrix.Notation
 
 /-!
 # Labelled components under the third Reidemeister move

@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Gibbs.Potential.Specification
 import TauCeti.Probability.Gibbs.Potential.Boundary
 import TauCeti.Probability.Gibbs.Potential.FiniteRange
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Homogeneous nearest-neighbour potentials on `ℤ`

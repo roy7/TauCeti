@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Manifold
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Isometry
+import TauCeti.Analysis.Complex.UpperHalfPlane.Isometry
 import Mathlib.FieldTheory.IsRealClosed.Real
 import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Manifold
 import TauCeti.LinearAlgebra.Complex.Determinant
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.SignDet
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The orientation-preserving isometries of the upper half-plane are `PSL(2, ℝ)`

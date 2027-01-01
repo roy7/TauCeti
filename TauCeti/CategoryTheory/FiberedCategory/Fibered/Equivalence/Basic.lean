@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-import Mathlib.CategoryTheory.Adjunction.Basic
+public import Mathlib.CategoryTheory.Adjunction.Basic
 import Mathlib.CategoryTheory.FiberedCategory.HasFibers
 public import TauCeti.CategoryTheory.FiberedCategory.Fiber
 public import TauCeti.CategoryTheory.FiberedCategory.Isofibration
 import TauCeti.CategoryTheory.Equivalence.Trans
+import TauCeti.CategoryTheory.FiberedCategory.Opposite
+import TauCeti.CategoryTheory.FiberedCategory.Cartesian.Basic
+import TauCeti.CategoryTheory.FiberedCategory.Fibered.Basic
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
+import Mathlib.Tactic.SetLike
 
 /-!
 # Fiberwise equivalence criterion and equivalences of fibered categories

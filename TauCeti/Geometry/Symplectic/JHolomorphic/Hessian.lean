@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.InteriorEstimate
+import TauCeti.Geometry.Symplectic.JHolomorphic.InteriorEstimate
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Line
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Interior Hessian estimates for the Cauchy–Riemann equation

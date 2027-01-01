@@ -7,6 +7,14 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.Field
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.Localization
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.QuadraticConjugate
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.Stabilizer
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.QuadraticPoint
+public import TauCeti.NumberTheory.QuadraticOrder.LevelMatrix.Quotient
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.GeneralLinear
+import TauCeti.FieldTheory.IsAlgClosed.Automorphism
+import TauCeti.FieldTheory.IntermediateField.ScalarTower
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The Galois group of a modular value field as multiplication matrices

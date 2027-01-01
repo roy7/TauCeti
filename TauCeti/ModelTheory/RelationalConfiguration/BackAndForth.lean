@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.RelationalConfiguration.Isomorphism
-public import TauCeti.ModelTheory.BackAndForth.AllLevels
-public import TauCeti.ModelTheory.BackAndForth.ChainLimit
-public import TauCeti.ModelTheory.BackAndForth.ExtensionSpectrum
+import TauCeti.ModelTheory.BackAndForth.AllLevels
+import TauCeti.ModelTheory.BackAndForth.ChainLimit
+import TauCeti.ModelTheory.BackAndForth.ExtensionSpectrum
+import TauCeti.ModelTheory.BackAndForth.Countable
+public import TauCeti.ModelTheory.BackAndForth.Equivalence
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Back-and-forth levels of relational configurations

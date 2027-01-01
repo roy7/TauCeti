@@ -8,6 +8,10 @@ module
 import Mathlib.Data.Finset.Sort
 import Mathlib.Logic.Equiv.Fintype
 import TauCeti.ModelTheory.RelationalConfiguration.BinRel
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Regression examples: binary relations, linear orders and orbit closures

@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.AlgebraicTopology.Singular.Reduced
 public import TauCeti.Geometry.Manifold.LocallyContractible
 public import TauCeti.Topology.VectorBundle.Moebius
-public import TauCeti.Topology.VectorBundle.Orientation.OfThomClass
+import TauCeti.Topology.VectorBundle.Orientation.OfThomClass
 public import TauCeti.Topology.VectorBundle.Thom.LineBundle
 import TauCeti.RingTheory.Ideal.Quotient.LinearEquiv
 

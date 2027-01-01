@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Semilinear.PowerNonlinearity.Basic
-public import TauCeti.Analysis.PDE.Wave.Uniqueness
+import TauCeti.Analysis.PDE.Wave.Uniqueness
 public import TauCeti.Analysis.Sobolev.Homogeneous.Basic
 import TauCeti.Analysis.Distribution.SchwartzSpace.Lp
+public import TauCeti.Analysis.PDE.Wave.Duhamel.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Energy-class solutions of semilinear wave and Klein–Gordon equations

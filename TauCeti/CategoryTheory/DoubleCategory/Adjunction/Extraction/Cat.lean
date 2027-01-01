@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Bicategory.Adjunction.Cat
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Extraction.Basic
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Extraction.Basic
+public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Strict
+public import TauCeti.CategoryTheory.DoubleCategory.Extraction.Functor
 
 /-!
 # Extracted double mates in `Cat`

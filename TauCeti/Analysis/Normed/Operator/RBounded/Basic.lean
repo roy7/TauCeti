@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Rademacher.Realization
+import TauCeti.Probability.Distributions.Rademacher.Realization
 public import TauCeti.Probability.RandomSums.CoefficientLaw
-public import TauCeti.Probability.RandomSums.Norm.Index
-public import TauCeti.Probability.RandomSums.UnitRandomization
+import TauCeti.Probability.RandomSums.Norm.Index
+import TauCeti.Probability.RandomSums.UnitRandomization
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
+import TauCeti.MeasureTheory.Function.Lp.Iterated
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Finite tests for R-bounds of operator families

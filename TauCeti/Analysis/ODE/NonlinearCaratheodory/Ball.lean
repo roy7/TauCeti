@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.NonlinearCaratheodory.Basic
+import TauCeti.Analysis.ODE.NonlinearCaratheodory.Basic
 import TauCeti.Analysis.Normed.Module.Ball.Retraction
+public import Mathlib.Analysis.ODE.PicardLindelof
 
 /-!
 # The nonlinear Carathéodory theorem on a ball

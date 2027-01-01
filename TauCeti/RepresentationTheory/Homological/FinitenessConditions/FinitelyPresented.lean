@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.FinitelyPresentedGroup
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.PresentedGroupResolution
+import TauCeti.AlgebraicTopology.ClassifyingSpace.PresentedGroupResolution
 public import TauCeti.RepresentationTheory.Homological.FinitenessConditions.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Finitely presented groups are of type `FP_2`

@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Action
 public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The automorphism group acting on the divisors of a function field

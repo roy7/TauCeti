@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.Fin.Tuple.Embedding
 public import Mathlib.GroupTheory.GroupAction.MultipleTransitivity
 public import Mathlib.RepresentationTheory.Coinvariants
-public import TauCeti.Algebra.Homology.ChainComplex.Exact
+import TauCeti.Algebra.Homology.ChainComplex.Exact
 public import TauCeti.Algebra.Homology.ModuleCat.Basic
 public import TauCeti.RepresentationTheory.Augmentation.Basic
 import Mathlib.SetTheory.Cardinal.Embedding
@@ -16,6 +16,9 @@ import TauCeti.Algebra.BigOperators.AlternatingSum
 import TauCeti.Algebra.Homology.Augment
 import TauCeti.RepresentationTheory.OfMulAction.Coinvariants
 import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+public import Mathlib.Algebra.Homology.SingleHomology
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
 
 /-!
 # The complex of ordered configurations

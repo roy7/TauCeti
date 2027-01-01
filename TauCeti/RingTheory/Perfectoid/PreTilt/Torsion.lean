@@ -11,6 +11,8 @@ import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.AdicCompletion.Finite
 import TauCeti.RingTheory.Perfect.Basic
+import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.Algebra.GroupWithZero.Basic
 
 /-!
 # Power torsion in the tilt

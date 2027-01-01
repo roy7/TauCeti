@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Fintype.Perm
-public import TauCeti.Combinatorics.Enumerative.Composition
-public import TauCeti.Data.Nat.Choose.Multinomial
+import TauCeti.Combinatorics.Enumerative.Composition
+import TauCeti.Data.Nat.Choose.Multinomial
 public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Combinatorics.Enumerative.Eulerian
 import TauCeti.Combinatorics.Enumerative.Inversion
 import TauCeti.GroupTheory.Perm.Parabolic.Poincare
+public import TauCeti.Combinatorics.Enumerative.Descent
+public import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Combinatorics.Enumerative.Composition
 
 /-!
 # Descent classes of permutations: the numbers `α_n(S)` and `β_n(S)`

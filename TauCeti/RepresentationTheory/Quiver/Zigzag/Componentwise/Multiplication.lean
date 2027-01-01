@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Decomposition
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # Multiplication in the componentwise zigzag algebra

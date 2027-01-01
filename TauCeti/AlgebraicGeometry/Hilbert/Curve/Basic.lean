@@ -5,8 +5,13 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Hilbert.Representability
-public import TauCeti.AlgebraicGeometry.Curves.AffineCover.FiniteSet
+import TauCeti.AlgebraicGeometry.Hilbert.Representability
+import TauCeti.AlgebraicGeometry.Curves.AffineCover.FiniteSet
+public import TauCeti.AlgebraicGeometry.Hilbert.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Representability of the Hilbert functor of a smooth proper curve

@@ -9,6 +9,8 @@ public import TauCeti.Analysis.ODE.PeriodicOrbitLimit
 public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Square integrability at a nondegenerate end

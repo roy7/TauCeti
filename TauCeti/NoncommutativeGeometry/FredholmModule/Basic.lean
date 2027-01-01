@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Star.SelfAdjoint
-public import TauCeti.Analysis.Normed.Operator.Compact.Basic
-public import TauCeti.Analysis.Normed.Operator.Compact.HilbertAdjoint
-public import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.Algebra.Star.SelfAdjoint
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
+import TauCeti.Analysis.Normed.Operator.Compact.HilbertAdjoint
+import TauCeti.LinearAlgebra.Complex.Module
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Fredholm modules

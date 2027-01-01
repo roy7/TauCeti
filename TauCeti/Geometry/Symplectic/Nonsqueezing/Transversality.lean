@@ -5,10 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Relative
-public import TauCeti.Geometry.Symplectic.Nonsqueezing.MinimalArea
+import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Relative
+import TauCeti.Geometry.Symplectic.Nonsqueezing.MinimalArea
 import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.Sphere
 import TauCeti.Geometry.Symplectic.JHolomorphic.InjectivePointExhaustion
+import TauCeti.Geometry.Symplectic.Nonsqueezing.Embedding
+public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Universal
+public import TauCeti.Geometry.Symplectic.Manifold.Torus.Basic
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.FubiniStudy
+public import TauCeti.Geometry.Symplectic.Manifold.Prod
+public import TauCeti.Geometry.Manifold.Degree.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The universal linearized operator at the class-`A` spheres of `S²(a) × T` is onto

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Filter.SmallSets
-public import TauCeti.Order.Filter.Basic
+import TauCeti.Order.Filter.Basic
 
 /-!
 # Indexing a net by the members of a filter

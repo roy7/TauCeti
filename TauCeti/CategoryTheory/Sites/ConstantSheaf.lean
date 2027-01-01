@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Sites.ConstantSheaf
 public import Mathlib.CategoryTheory.Sites.PreservesSheafification
 public import Mathlib.CategoryTheory.Sites.Pullback
-public import TauCeti.CategoryTheory.Limits.Final
+import TauCeti.CategoryTheory.Limits.Final
 
 /-!
 # Constant sheaves: restriction, vanishing, pullback and change of coefficients

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Normed.Module.UMD.Basic
 import TauCeti.Probability.Martingale.PaleyWalsh.ScalarField
 import Mathlib.Analysis.Normed.Ring.Int
+import TauCeti.Probability.Martingale.PaleyWalsh.Cube
 
 /-!
 # Real and complex optimal UMD cube constants

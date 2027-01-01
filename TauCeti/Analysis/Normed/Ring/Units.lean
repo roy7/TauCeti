@@ -8,11 +8,13 @@ module
 public import Mathlib.Algebra.Group.Commutator
 public import Mathlib.Analysis.Normed.Ring.Units
 public import Mathlib.Topology.Algebra.Group.Units
-public import TauCeti.Topology.Algebra.Group.Connected
-public import TauCeti.Topology.Algebra.IsOpenUnits
+import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.IsOpenUnits
 import Mathlib.Analysis.Normed.Module.Convex
 import Mathlib.Tactic.Linarith
 import TauCeti.Algebra.Ring.Commutator
+public import Mathlib.Topology.Algebra.IsOpenUnits
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Units of normed rings

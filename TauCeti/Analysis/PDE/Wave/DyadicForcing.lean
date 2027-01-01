@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.TemperedDistribution.HomogeneousLittlewoodPaley
-public import TauCeti.Analysis.PDE.Wave.InhomogeneousStrichartz
+import TauCeti.Analysis.PDE.Wave.InhomogeneousStrichartz
 import Mathlib.Order.Filter.AtTopBot.Interval
 import TauCeti.Analysis.Fourier.LittlewoodPaley
 import TauCeti.Analysis.Fourier.LittlewoodPaley.Reconstruction
@@ -14,6 +14,8 @@ import TauCeti.Analysis.SpecificLimits.DyadicSum
 import TauCeti.Analysis.PDE.Wave.WeakSolution
 import TauCeti.MeasureTheory.Function.Lp.InfiniteSum
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm.Series
+import TauCeti.Analysis.PDE.Wave.Retarded
+public import TauCeti.Analysis.PDE.Wave.Propagator
 
 /-!
 # The retarded wave integral of a forcing term given by its dyadic blocks

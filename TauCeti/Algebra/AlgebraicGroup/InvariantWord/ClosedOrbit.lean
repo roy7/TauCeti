@@ -16,6 +16,8 @@ import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Extremal
 import TauCeti.AlgebraicGeometry.Quotient.ClosedOrbit
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver.Sections
 import TauCeti.GroupTheory.CrossedCocycle.FinitePresentation
+import TauCeti.AlgebraicGeometry.GroupAction.LocallyClosed
+import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Invariants and crossed cocycles with closed gauge orbits

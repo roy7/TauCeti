@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.InductiveLimit.Basic
-public import TauCeti.Analysis.VonNeumannAlgebra.Bicommutant
+import TauCeti.Analysis.VonNeumannAlgebra.Bicommutant
 import TauCeti.Algebra.Star.Subalgebra
+public import TauCeti.Analysis.VonNeumannAlgebra.Adjoin
+public import Mathlib.Analysis.LocallyConvex.WeakOperatorTopology
 
 /-!
 # Weak closure of a represented C⋆-inductive limit

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Brauer.Generator
-public import TauCeti.Combinatorics.NoncrossingPartition.PerfectMatching
+import TauCeti.Combinatorics.Brauer.Generator
+import TauCeti.Combinatorics.NoncrossingPartition.PerfectMatching
 public import TauCeti.Combinatorics.PlanarMatching.TLDiagram
-public import TauCeti.Data.Finset.Sum
-public import TauCeti.Logic.Equiv.Fin.Basic
+import TauCeti.Data.Finset.Sum
+import TauCeti.Logic.Equiv.Fin.Basic
+public import TauCeti.Combinatorics.Brauer.Flip
 
 /-!
 # Planar Brauer diagrams and Temperley–Lieb diagrams

@@ -11,6 +11,7 @@ public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Image.Bound
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.MeasureTheory.Constructions.HaarToSphere
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Integration on a metric ball via nonterminal minimizing vectors

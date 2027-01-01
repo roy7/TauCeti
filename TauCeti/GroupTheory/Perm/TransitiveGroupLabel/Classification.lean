@@ -7,11 +7,12 @@ module
 
 public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Basic
 public import Mathlib.GroupTheory.Sylow
-public import TauCeti.GroupTheory.Perm.SylowFive
+import TauCeti.GroupTheory.Perm.SylowFive
 import TauCeti.GroupTheory.GroupAction.Transitive
 import TauCeti.GroupTheory.Perm.FinFour.Matching
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Cyclic
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.KleinFour
+import TauCeti.GroupTheory.Perm.Recognition
 
 /-!
 # Transitive subgroups of `S₃`, `S₄` and `S₅`

@@ -13,6 +13,7 @@ import TauCeti.Analysis.Meromorphic.NormalForm
 import TauCeti.Analysis.Meromorphic.TrailingCoefficient
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Order
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Even elliptic functions with poles on the period lattice

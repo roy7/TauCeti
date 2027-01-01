@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.QuaternionicProjectiveSpace.Hopf.LoopSpace
-public import TauCeti.AlgebraicTopology.Singular.Kunneth.Sphere
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Sphere.Basic
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+import TauCeti.Topology.QuaternionicProjectiveSpace.Hopf.LoopSpace
+import TauCeti.AlgebraicTopology.Singular.Kunneth.Sphere
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Sphere.Basic
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+public import TauCeti.Topology.QuaternionicProjectiveSpace.Basic
+public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+import TauCeti.Analysis.Quaternion.Basic
 
 /-!
 # The homology of the loop space of `HPⁿ`

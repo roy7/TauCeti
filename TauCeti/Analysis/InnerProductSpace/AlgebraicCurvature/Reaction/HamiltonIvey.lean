@@ -11,6 +11,9 @@ public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.ThreeDimensi
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.ODE.ScalarComparison
 import TauCeti.Topology.Order.IntermediateValue
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Hamilton–Ivey estimate for the three-dimensional reaction system

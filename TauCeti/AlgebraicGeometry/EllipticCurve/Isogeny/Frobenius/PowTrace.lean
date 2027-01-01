@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.BaseChange
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Torsion
 public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
 -- Proof-only: `deg (1 - π ^ n)` is the point count over an extension of degree `n`.
@@ -21,6 +21,11 @@ import TauCeti.FieldTheory.Finite.Card
 import TauCeti.LinearAlgebra.Matrix.Charpoly.FinTwo
 -- Proof-only: the Cayley–Hamilton recurrence for traces of powers of a `2 × 2` matrix.
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Determinant
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The traces of the powers of Frobenius

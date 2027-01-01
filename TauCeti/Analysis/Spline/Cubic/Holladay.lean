@@ -12,6 +12,8 @@ import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Calculus.LocalExtr.Rolle
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+import TauCeti.Analysis.Calculus.IteratedDeriv.Within
+import TauCeti.Order.Fin.Basic
 
 /-!
 # Holladay's identity and the minimum curvature of cubic splines

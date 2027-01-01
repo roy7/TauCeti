@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.SpecialOrthogonal
 public import TauCeti.Topology.VectorBundle.Orientation.OrthonormalFrame
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Reduction.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # The oriented orthonormal frame bundle

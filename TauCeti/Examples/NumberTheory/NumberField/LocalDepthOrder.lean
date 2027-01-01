@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.LocalDepthOrder.Cyclotomic
+public import Mathlib.Data.Rat.Init
 
 /-!
 # Examples of the local-depth order

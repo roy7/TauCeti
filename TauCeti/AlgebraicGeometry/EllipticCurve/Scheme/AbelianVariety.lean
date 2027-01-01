@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.BaseChange
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.BaseChange
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Iso
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Product
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.GroupLaw
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Integral
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Smooth.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Integral
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Smooth.Basic
 
 /-!
 # Elliptic curves as abelian varieties

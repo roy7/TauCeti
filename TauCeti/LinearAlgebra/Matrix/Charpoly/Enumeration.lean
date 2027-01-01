@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Roots
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Roots
+public import TauCeti.RingTheory.Polynomial.RootEnumeration
 
 /-!
 # Eigenvalue enumerations of square matrices

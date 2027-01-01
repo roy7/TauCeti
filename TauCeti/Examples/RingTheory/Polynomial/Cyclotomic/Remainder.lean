@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.XPow.SubOne
+import TauCeti.Algebra.Polynomial.XPow.SubOne
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Remainder
 import TauCeti.Examples.RingTheory.Polynomial.Resultant.Remainder
 

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.Remainder
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.Remainder
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.FiniteDifference
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.VonMangoldt
+import TauCeti.NumberTheory.Chebyshev.RieszRemainder
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Basic
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # Truncation of a Dirichlet logarithmic derivative at one

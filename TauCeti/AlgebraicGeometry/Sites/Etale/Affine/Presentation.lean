@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Affine.HomLimit
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Affine.Limit
+import TauCeti.AlgebraicGeometry.Sites.Etale.Affine.HomLimit
+import TauCeti.AlgebraicGeometry.Sites.Etale.Affine.Limit
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Affine.Pseudofunctor
 
 /-!
 # Common stage presentations of affine étale objects

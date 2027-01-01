@@ -10,6 +10,12 @@ public import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.Narro
 import TauCeti.NumberTheory.BinaryQuadraticForm.PositiveRepresentative
 import TauCeti.NumberTheory.NumberField.Quadratic.CoefficientIdeal
 import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.NarrowClassGroup
+import TauCeti.NumberTheory.BinaryQuadraticForm.CoprimeValue
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.InfinitePlace
+public import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Form genus characters as narrow ideal genus characters

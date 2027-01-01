@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.BettiNumber
 public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Class
-public import TauCeti.Geometry.Manifold.Morse.Generic.Inequalities
+import TauCeti.Geometry.Manifold.Morse.Generic.Inequalities
 import Mathlib.Order.Interval.Set.Union
 import TauCeti.Algebra.Category.ModuleCat.Finrank
 import TauCeti.Algebra.Order.BigOperators.Sum.Range.Shift
@@ -16,6 +16,14 @@ import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Pair
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
 import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Metric
 import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+import TauCeti.Topology.VectorBundle.Thom.Homology
+import TauCeti.Algebra.Homology.EulerCharacteristic.MorseInequalities
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Morse–Bott inequalities

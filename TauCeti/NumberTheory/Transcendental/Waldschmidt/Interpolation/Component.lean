@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Nullstellensatz
-public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Coset
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Coset
 public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.HilbertFunction
 public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Stabilizer
 import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
@@ -15,6 +15,9 @@ import TauCeti.RingTheory.KrullDimension.FiniteType
 import TauCeti.RingTheory.KrullDimension.IdealChain
 import TauCeti.RingTheory.MvPolynomial.Ideal.Away
 import TauCeti.RingTheory.Nullstellensatz
+import TauCeti.RingTheory.KrullDimension.Quotient
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Analysis.Complex.Trigonometric
 
 /-!
 # A component of largest dimension and the cosets of its stabilizer

@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.Immersion.ModelChange
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Parametrization
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Embedded submanifolds with a condition on their tangent spaces

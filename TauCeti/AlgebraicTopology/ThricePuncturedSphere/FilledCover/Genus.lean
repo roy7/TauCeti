@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.AnalyticBelyiPair.Basic
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.TopBranchedCover.Genus
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.TopBranchedCover.Genus
 public import TauCeti.Analysis.Complex.RiemannSurface.BelyiPair.Genus
 public import TauCeti.Combinatorics.PermutationTriple.ClassInvariants
 
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
 import TauCeti.Analysis.Complex.RiemannSurface.Branch.Sphere
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.Ramification
+import TauCeti.Analysis.Complex.RiemannSurface.Branch.EulerCharacteristic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Genus and Riemann–Hurwitz for three-point covers

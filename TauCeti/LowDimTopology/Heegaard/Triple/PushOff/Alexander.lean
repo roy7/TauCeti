@@ -8,8 +8,11 @@ module
 public import TauCeti.LowDimTopology.Heegaard.AlexanderGrading
 public import TauCeti.LowDimTopology.Heegaard.Triple.Alexander
 public import TauCeti.LowDimTopology.Heegaard.Triple.KnotMinus
-public import TauCeti.LowDimTopology.Heegaard.Triple.PushOff.SmallTriangle
-public import TauCeti.LowDimTopology.Heegaard.Triple.PushOff.TriangleMap
+import TauCeti.LowDimTopology.Heegaard.Triple.PushOff.SmallTriangle
+import TauCeti.LowDimTopology.Heegaard.Triple.PushOff.TriangleMap
+public import TauCeti.LowDimTopology.Heegaard.Triple.PushOff.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Alexander filtration of the push-off triangle map

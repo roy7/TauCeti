@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Prod.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Prod.Basic
 public import Mathlib.LinearAlgebra.CliffordAlgebra.EvenEquiv
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Prod
 public import Mathlib.Basic.Real.Basic
@@ -14,6 +14,7 @@ public import Mathlib.LinearAlgebra.CliffordAlgebra.Star
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.GradedAlgebra.AlgHom
 import TauCeti.LinearAlgebra.CliffordAlgebra.Vectors.Basic
+public import Mathlib.LinearAlgebra.ExteriorAlgebra.Basic
 
 /-!
 # Functoriality of Clifford algebras

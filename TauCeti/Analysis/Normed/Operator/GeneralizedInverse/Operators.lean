@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Defs
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
-public import TauCeti.Analysis.Normed.Module.ContinuousInverse
+import TauCeti.Analysis.Normed.Module.ContinuousInverse
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.GeneralizedInverse
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.Analysis.Fredholm.Basic
 import TauCeti.Analysis.Normed.Operator.GeneralizedInverse.Characterization
 import TauCeti.LinearAlgebra.LinearMap.PseudoInverse
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Operators with a generalized inverse

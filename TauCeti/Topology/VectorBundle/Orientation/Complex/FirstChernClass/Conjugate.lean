@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Determinant.Conjugate
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.Conjugate
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Slant
+import TauCeti.Topology.VectorBundle.Determinant.Conjugate
+import TauCeti.Topology.VectorBundle.Orientation.Complex.Conjugate
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Slant
+public import TauCeti.Topology.VectorBundle.Conjugate
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+public import TauCeti.AlgebraicTopology.Cohomology.Slant
+public import TauCeti.CategoryTheory.Linear.Int
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern class of a conjugate bundle

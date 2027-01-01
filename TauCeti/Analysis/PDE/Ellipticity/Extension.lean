@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Analysis.PDE.Ellipticity.Basic
 public import TauCeti.Analysis.Calculus.ContDiff.BoundedDerivatives
-public import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
-public import TauCeti.Analysis.Normed.Operator.Holder
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import TauCeti.Analysis.Normed.Operator.Holder
 public import Mathlib.Analysis.Calculus.ContDiff.RCLike
 public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 public import Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable

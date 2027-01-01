@@ -8,10 +8,10 @@ module
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
 public import Mathlib.Analysis.Complex.UnitDisc.Basic
 public import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
-public import TauCeti.Algebra.Field.LinearFractional
-public import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.Algebra.Field.LinearFractional
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 public import TauCeti.Analysis.Complex.UpperHalfPlane.SmulDeriv
-public import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 import TauCeti.Analysis.Complex.UpperLogContinuity
 
 /-!

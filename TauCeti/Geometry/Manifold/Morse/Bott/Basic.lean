@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Quotient.Bilinear
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 public import TauCeti.Geometry.Manifold.Morse.Hessian
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.Geometry.Manifold.Morse.Prod
+public import TauCeti.Geometry.Manifold.Immersion.NormalSpace.Basic
+import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Morse–Bott critical submanifolds and the normal Hessian

@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Real.Sqrt
-public import TauCeti.FieldTheory.Separable.Comp
+import TauCeti.FieldTheory.Separable.Comp
 import Mathlib.Algebra.QuadraticDiscriminant
 import TauCeti.Algebra.Polynomial.Squarefree.Basic
 import TauCeti.FieldTheory.Finite.Stepanov.Kummer
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # The discriminant model for the untwisted Kloosterman curve

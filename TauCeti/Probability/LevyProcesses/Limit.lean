@@ -19,6 +19,7 @@ import TauCeti.Topology.Order.Cadlag.UniformLimit
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import Mathlib.MeasureTheory.Measure.LevyConvergence
 import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
+import TauCeti.Probability.LevyProcesses.CharFun
 
 /-!
 # Limits of Lévy processes

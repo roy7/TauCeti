@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.FullyFaithful
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.FullyFaithful
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.Gerbe
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.Equivalence
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
 
 /-!
 # 2-morphisms and equivalences between quotient stacks

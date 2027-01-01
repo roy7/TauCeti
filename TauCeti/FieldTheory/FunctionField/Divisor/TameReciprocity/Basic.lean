@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
 public import TauCeti.FieldTheory.FunctionField.Place.TameValue
-public import TauCeti.RingTheory.Norm.Units
+import TauCeti.RingTheory.Norm.Units
 import TauCeti.Algebra.BigOperators.ZPow
+import TauCeti.FieldTheory.FunctionField.Place.Zeros
+public import TauCeti.FieldTheory.FunctionField.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The product of the normed tame values of two functions

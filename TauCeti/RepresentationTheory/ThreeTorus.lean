@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
-public import TauCeti.RepresentationTheory.SurfaceGroup.SpecialUnitary.GenusOne
+import TauCeti.RepresentationTheory.SurfaceGroup.SpecialUnitary.GenusOne
 import TauCeti.RepresentationTheory.SU2.Adjoint
 import TauCeti.LinearAlgebra.Matrix.SpecialUnitaryGroup.Center
+public import TauCeti.RepresentationTheory.SurfaceGroup.SpecialUnitary
+public import TauCeti.RepresentationTheory.SU2.BinaryDihedral
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Projective holonomies on the three-torus

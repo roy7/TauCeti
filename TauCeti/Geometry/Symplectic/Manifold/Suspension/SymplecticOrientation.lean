@@ -7,11 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Orientation
 public import TauCeti.Geometry.Manifold.Orientation.AddCircle
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Metric
-public import TauCeti.Geometry.Symplectic.Manifold.Orientation
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Metric
+import TauCeti.Geometry.Symplectic.Manifold.Orientation
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.AlmostComplex
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Basic
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Basic
 import TauCeti.Geometry.Symplectic.Plane
+public import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The symplectic orientation of a symplectic suspension

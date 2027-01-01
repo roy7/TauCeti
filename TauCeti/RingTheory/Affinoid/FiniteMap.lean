@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.Continuity
+import TauCeti.RingTheory.Affinoid.Continuity
 public import Mathlib.RingTheory.Finiteness.Defs
 public import Mathlib.Topology.Maps.Strict.Basic
 
 import TauCeti.RingTheory.Huber.Normed
 import TauCeti.RingTheory.Huber.StrictMorphism
+public import TauCeti.RingTheory.Affinoid.Basic
+import TauCeti.RingTheory.Huber.ClosedSubmodule
 
 /-!
 # Finite maps into affinoid algebras

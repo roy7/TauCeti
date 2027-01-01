@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Syntomic.StandardSyntomic
-public import TauCeti.RingTheory.CohenMacaulay.Flat
-public import TauCeti.RingTheory.CohenMacaulay.Presentation
+import TauCeti.RingTheory.CohenMacaulay.Flat
+import TauCeti.RingTheory.CohenMacaulay.Presentation
+public import TauCeti.RingTheory.CohenMacaulay.Ring
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Cohen–Macaulay standard syntomic algebras

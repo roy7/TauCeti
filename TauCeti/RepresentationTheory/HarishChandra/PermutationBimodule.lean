@@ -12,7 +12,8 @@ public import TauCeti.RepresentationTheory.Intertwining
 public import TauCeti.RepresentationTheory.OfMulAction.Biset.Tensor
 import TauCeti.GroupTheory.GroupAction.Quotient.Basic
 import TauCeti.RepresentationTheory.Induction.Transitivity
-import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
+public import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Harish-Chandra induction as tensoring with a permutation bimodule

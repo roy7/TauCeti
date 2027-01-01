@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Torsion
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Cohomology
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
 
 import TauCeti.Algebra.Module.ZMod.Dual
 import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Restriction
@@ -16,6 +16,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Kernel.WeilPairing
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Separability
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
 import TauCeti.Topology.Algebra.GroupAction.InternalHom.DoubleDual
+import TauCeti.Algebra.Algebra.NatCast
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The Weil pairing of an isogeny on Galois coefficient modules

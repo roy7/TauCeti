@@ -10,7 +10,7 @@ public import TauCeti.Algebra.Category.ModuleCat.AB
 public import TauCeti.Algebra.Homology.MixedComplex.Cyclic.OfCochainComplex
 public import TauCeti.RingTheory.CyclicCohomology.Normalized.HKR.Mixed
 public import TauCeti.RingTheory.CyclicCohomology.Normalized.MixedComplex
-public import TauCeti.RingTheory.DeRham.Pullback
+import TauCeti.RingTheory.DeRham.Pullback
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 import TauCeti.Algebra.Homology.MixedComplex.Cyclic.QuasiIso
 import TauCeti.Algebra.Homology.ModuleCat.Basic

@@ -8,9 +8,11 @@ module
 public import Mathlib.Topology.Algebra.Group.Units
 public import Mathlib.Topology.Instances.Int
 public import TauCeti.GroupTheory.Index.Indicator
-public import TauCeti.RingTheory.Norm.Equiv
+import TauCeti.RingTheory.Norm.Equiv
 import TauCeti.Algebra.Ring.Int.Units.MonoidHom
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+public import TauCeti.RingTheory.Norm.Units
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The norm character of an algebra

@@ -7,11 +7,16 @@ module
 
 public import Mathlib.Order.Filter.Extr
 public import Mathlib.Topology.Order.LocalExtr
-public import TauCeti.Geometry.Neuromanifold.LinearAutoencoder.CriticalPoint
+import TauCeti.Geometry.Neuromanifold.LinearAutoencoder.CriticalPoint
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import TauCeti.Analysis.Matrix.Frobenius.Projection
 import TauCeti.Analysis.Matrix.RangeFinder
 import TauCeti.Data.Matrix.DotProduct
+public import TauCeti.Geometry.Neuromanifold.LinearAutoencoder.Loss
+public import TauCeti.Analysis.Matrix.Frobenius
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.Matrix.Rank
 
 /-!
 # Local minima of the square loss of a linear autoencoder are global

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge.TensorProduct
+import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge.TensorProduct
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Tate
+import Mathlib.Topology.Sheaves.Presheaf
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hodge components of Tate twists

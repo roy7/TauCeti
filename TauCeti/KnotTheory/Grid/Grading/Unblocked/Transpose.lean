@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Grid.Differential.Transpose
 public import TauCeti.KnotTheory.Grid.Grading.Unblocked.Collapsed
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The diagonal reflection preserves the bigrading of the unblocked grid complex

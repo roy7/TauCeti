@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Polynomial.Roots
 public import Mathlib.Algebra.Squarefree.Basic
-public import TauCeti.Algebra.ContinuedFractions.Denominators
+import TauCeti.Algebra.ContinuedFractions.Denominators
 public import TauCeti.Order.Interval.Set.UnorderedInterval
 import Mathlib.FieldTheory.Perfect
 import TauCeti.Order.Interval.Finite
+public import Mathlib.Algebra.ContinuedFractions.Basic
+public import Mathlib.Algebra.Order.Archimedean.Defs
 
 /-!
 # Root isolation between consecutive convergents

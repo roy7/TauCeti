@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.RBounded.TypeCotype
-public import TauCeti.Probability.RandomSums.Norm.Gaussian
+import TauCeti.Analysis.Normed.Operator.RBounded.TypeCotype
+import TauCeti.Probability.RandomSums.Norm.Gaussian
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import Mathlib.Analysis.Normed.Module.RCLike.Real
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
+import TauCeti.Probability.RandomSums.Norm.Index
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Gaussian bounds of rank-one and operator balls

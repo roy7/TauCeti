@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.L2.Cesaro.ToCondExp
+import TauCeti.Probability.Exchangeability.L2.Cesaro.ToCondExp
 public import TauCeti.Probability.Process.Tail.ConditionalLaw.Basic
+public import TauCeti.Probability.Process.BlockAverage.Basic
+public import TauCeti.Probability.Exchangeability.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Block averages of an indicator converge to the directing measure

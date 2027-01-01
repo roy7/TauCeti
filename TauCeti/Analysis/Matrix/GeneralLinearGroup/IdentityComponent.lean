@@ -8,8 +8,13 @@ module
 public import Mathlib.Analysis.Matrix.Normed
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.Analysis.Normed.Algebra.Exponential.IdentityComponent
+import TauCeti.Analysis.Normed.Algebra.Exponential.IdentityComponent
 import TauCeti.Analysis.Matrix.Normed
+import TauCeti.Analysis.Normed.Ring.Units
+import TauCeti.Topology.Algebra.IsOpenUnits
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The identity component of the general linear group over a Banach algebra

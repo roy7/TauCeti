@@ -8,7 +8,9 @@ module
 public import TauCeti.RingTheory.Kaehler.MapSemilinear
 public import TauCeti.RingTheory.LaurentSeries.Puiseux.KaehlerDifferential.Basic
 public import TauCeti.RingTheory.LaurentSeries.Puiseux.Residue
-public import TauCeti.RingTheory.LaurentSeries.Puiseux.Substitution
+import TauCeti.RingTheory.LaurentSeries.Puiseux.Substitution
+import TauCeti.RingTheory.LaurentSeries.Puiseux.ContinuousDerivation
+public import Mathlib.Topology.Algebra.Algebra.Equiv
 
 /-!
 # Pullback of continuous Puiseux differentials

@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.Real
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.LowRank
 import TauCeti.Algebra.Order.Ring.Square
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The real Pin groups in rank one

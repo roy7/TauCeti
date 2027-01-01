@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Class
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Class
 public import TauCeti.Topology.Algebra.Group.OpenSubgroup.IndexTwo
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2.Character
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The cohomology class of an index-two character

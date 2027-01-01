@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Projection
-public import TauCeti.NumericalAnalysis.Galerkin.Stokes
+import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Projection
+import TauCeti.NumericalAnalysis.Galerkin.Stokes
+public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Divergence.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pressure error for the Stokes equations

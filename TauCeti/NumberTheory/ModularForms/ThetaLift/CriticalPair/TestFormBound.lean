@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Field.Pigeonhole
-public import TauCeti.GroupTheory.FiniteAbelian.UltrametricFourier
+import TauCeti.Analysis.Normed.Field.Pigeonhole
+import TauCeti.GroupTheory.FiniteAbelian.UltrametricFourier
 import Mathlib.Analysis.Normed.Ring.Ultra
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+public import Mathlib.Basic.Complex.Basic
+public import Mathlib.Analysis.Normed.Field.Basic
 
 /-!
 # A test form whose pairing with the lift has a large absolute value

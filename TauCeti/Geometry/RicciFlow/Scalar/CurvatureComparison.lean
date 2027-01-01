@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.QuadraticReaction
+import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.QuadraticReaction
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The scalar curvature lower bound for three-dimensional Ricci flow

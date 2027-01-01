@@ -9,7 +9,7 @@ public import TauCeti.LinearAlgebra.Monomial
 public import Mathlib.Algebra.Module.ZMod
 public import Mathlib.Data.Int.Order.Units
 public import Mathlib.LinearAlgebra.Dimension.Finrank
-public import TauCeti.InformationTheory.Hamming
+import TauCeti.InformationTheory.Hamming
 public import TauCeti.InformationTheory.Coding.MinimumDistance.Basic
 public import TauCeti.GroupTheory.Perm.WreathProduct.Basic
 

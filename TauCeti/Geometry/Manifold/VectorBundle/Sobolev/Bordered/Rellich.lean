@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Atlas.Equiv
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Atlas.Equiv
 import TauCeti.Analysis.Sobolev.Local.Compactness
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Atlas.Transfer
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rellich compactness for Sobolev sections over a surface with boundary

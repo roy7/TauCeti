@@ -7,10 +7,12 @@ module
 
 public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Minuscule
 public import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.Basic
-public import TauCeti.RepresentationTheory.HeckeAlgebra.Spherical.LinearCharacter
+import TauCeti.RepresentationTheory.HeckeAlgebra.Spherical.LinearCharacter
 public import TauCeti.RingTheory.DiscreteValuationRing.Basic
 
 import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.GaussianBinomial
+public import TauCeti.RepresentationTheory.HeckeAlgebra.Spherical.Character
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 
 /-!
 # The Hecke polynomial of `μ ∘ det` on `GL_n`

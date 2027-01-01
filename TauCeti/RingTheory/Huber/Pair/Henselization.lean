@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.Huber.Henselian.Henselization
 import TauCeti.RingTheory.Henselization.Residue
 import TauCeti.RingTheory.Subring.Basic
+public import TauCeti.RingTheory.Huber.Pair
+import TauCeti.Topology.Algebra.Ring.Subring
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The henselization of a Huber pair

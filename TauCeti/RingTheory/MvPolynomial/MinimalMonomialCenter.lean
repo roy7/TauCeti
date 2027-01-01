@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.Ideal.AffineBlowup.Coordinates
 public import TauCeti.RingTheory.MvPolynomial.OrderAt
 import TauCeti.Algebra.MvPolynomial.Monomial
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Minimal monomial centres and the decrease of monomial order

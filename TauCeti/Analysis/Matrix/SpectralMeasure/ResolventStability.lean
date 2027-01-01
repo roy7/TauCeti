@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Resolvent.Stability
+import TauCeti.Analysis.Matrix.Resolvent.Stability
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
-public import TauCeti.Analysis.Matrix.HoffmanWielandt
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
-public import TauCeti.Analysis.Matrix.Resolvent.RankBound
+import TauCeti.Analysis.Matrix.HoffmanWielandt
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+import TauCeti.Analysis.Matrix.Resolvent.RankBound
 import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import TauCeti.Analysis.Matrix.L2OpNorm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Stability of spectral-measure resolvent transforms

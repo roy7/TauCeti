@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.Normed
+import TauCeti.Algebra.Category.ModuleCat.Tower.Normed
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Analysis.Normed.Module.Finite.Projective
+import TauCeti.Analysis.Normed.Module.Finite.Projective
 import TauCeti.Topology.Algebra.Module.Span
+public import TauCeti.Algebra.Category.ModuleCat.Tower.AddCommGroup
 
 /-!
 # Vanishing of lim¹ for finite projective modules over varying rings

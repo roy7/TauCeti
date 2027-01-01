@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.CoprimeValue
+import TauCeti.NumberTheory.BinaryQuadraticForm.CoprimeValue
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Content
 
 /-!
 # United representatives of pairs of primitive forms

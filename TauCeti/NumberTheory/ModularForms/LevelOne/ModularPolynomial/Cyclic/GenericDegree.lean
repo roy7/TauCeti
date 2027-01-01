@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Cyclic.GeometricPoints
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Cyclic.GeometricPoints
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 public import Mathlib.RingTheory.Localization.FractionRing
 public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
@@ -16,6 +16,14 @@ import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
 import TauCeti.RingTheory.Flat.OpenSpectrum
 import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Cyclic.Forgetful
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.LevelOne.Points
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Flatness and degree of the cyclic forgetful map

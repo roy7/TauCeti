@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Nilpotent.Exp.Basic
-public import TauCeti.Algebra.Polynomial.Eval.AlgebraMap
-public import TauCeti.RingTheory.Polynomial.Nilpotent
+import TauCeti.RingTheory.Nilpotent.Exp.Basic
+import TauCeti.Algebra.Polynomial.Eval.AlgebraMap
+import TauCeti.RingTheory.Polynomial.Nilpotent
+public import TauCeti.RingTheory.DividedPowers.Associative
+public import Mathlib.RingTheory.Nilpotent.Exp
 
 /-!
 # Polynomial exponential paths of nilpotent elements

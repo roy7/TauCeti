@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Gluing.BoxCrossing
-public import TauCeti.Geometry.Manifold.Morse.Gluing.TransverseDisc
-public import TauCeti.Geometry.Manifold.Morse.Stable.Gluing
-public import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
+import TauCeti.Geometry.Manifold.Morse.Gluing.BoxCrossing
+import TauCeti.Geometry.Manifold.Morse.Gluing.TransverseDisc
+import TauCeti.Geometry.Manifold.Morse.Stable.Gluing
+import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
 import TauCeti.Analysis.Calculus.Morse.Gluing.Centre
 import TauCeti.Analysis.Normed.Group.Lipschitz
 import Mathlib.Geometry.Manifold.Metrizable
@@ -16,6 +16,14 @@ import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.PullbackGroupoid
 import TauCeti.Data.Set.Function
 import TauCeti.Analysis.Normed.Lp.ProdLp.Congr
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Passage
+public import TauCeti.Geometry.Manifold.Morse.Stable.Transversality
+import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
+import TauCeti.Analysis.Calculus.Morse.Gluing.TransverseDisc
+public import TauCeti.Analysis.Calculus.Morse.Gluing.Compactification
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gluing at a broken trajectory

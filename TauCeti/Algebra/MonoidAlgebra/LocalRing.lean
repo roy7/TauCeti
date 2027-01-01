@@ -10,7 +10,7 @@ public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import Mathlib.RingTheory.Nakayama
 public import Mathlib.RingTheory.FiniteType
 public import Mathlib.RingTheory.Flat.Basic
-public import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.Algebra.MonoidAlgebra.Basic
 public import TauCeti.Algebra.MonoidAlgebra.Augmentation.Basic
 import Mathlib.Algebra.CharP.Lemmas
 import TauCeti.Algebra.CharP.LocalRing
@@ -24,6 +24,8 @@ import Mathlib.RingTheory.SimpleModule.Basic
 import TauCeti.RepresentationTheory.OfModule
 import TauCeti.RepresentationTheory.PGroupInvariants
 import TauCeti.RingTheory.LocalRing.Retraction
+public import Mathlib.RepresentationTheory.Basic
+public import Mathlib.RingTheory.Artinian.Defs
 
 /-!
 # Monoid algebras over a local ring

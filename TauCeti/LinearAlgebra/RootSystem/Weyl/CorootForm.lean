@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
 import TauCeti.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
 import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Hom
+import Mathlib.LinearAlgebra.RootSystem.WeylGroup
 
 /-!
 # The coroot form is invariant under the Weyl group

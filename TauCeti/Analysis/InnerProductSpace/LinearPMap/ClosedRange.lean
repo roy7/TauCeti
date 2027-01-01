@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
-public import TauCeti.Analysis.Normed.Operator.LinearPMap.GraphSpace
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.Analysis.Normed.Operator.LinearPMap.GraphSpace
+import TauCeti.Topology.Algebra.Module.LinearPMap.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
+import TauCeti.LinearAlgebra.LinearPMap.Basic
 
 /-!
 # Closed range and the Poincaré inequality

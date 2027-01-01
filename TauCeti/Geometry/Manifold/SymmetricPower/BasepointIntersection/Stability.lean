@@ -13,6 +13,8 @@ import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.MetricSpace.SeparatedBalls
 import TauCeti.Topology.Sym.Cons
 import TauCeti.Topology.UniformSpace.HeineCantor
+import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Connected
+import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
 
 /-!
 # Stability of the basepoint intersection number in families

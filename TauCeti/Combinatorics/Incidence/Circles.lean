@@ -6,7 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Combinatorics.Incidence.Basic
-public import TauCeti.Geometry.Sphere.Intersection
+import TauCeti.Geometry.Sphere.Intersection
+public import Mathlib.Analysis.InnerProductSpace.Defs
+public import Mathlib.Analysis.Normed.Group.AddTorsor
 
 /-!
 # Degrees of freedom for circles

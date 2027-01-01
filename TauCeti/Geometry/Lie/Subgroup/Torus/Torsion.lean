@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Lie.Subgroup.Torus
 import TauCeti.Analysis.Complex.Circle.Torsion
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Points of finite order are dense in a torus

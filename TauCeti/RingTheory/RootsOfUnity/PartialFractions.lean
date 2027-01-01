@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
 public import Mathlib.Algebra.BigOperators.Field
 import TauCeti.RingTheory.RootsOfUnity.Orthogonality
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # Partial fractions over roots of unity

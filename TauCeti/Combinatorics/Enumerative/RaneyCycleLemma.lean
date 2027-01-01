@@ -15,6 +15,7 @@ import Mathlib.Data.Finset.Max
 import Mathlib.Data.List.GetD
 import Mathlib.Tactic.Linarith
 import TauCeti.Combinatorics.Enumerative.CycleLemma
+import Mathlib.Algebra.CharP.Defs
 
 /-!
 # Raney's cycle lemma

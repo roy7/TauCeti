@@ -9,6 +9,9 @@ public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.CommutingPro
 import TauCeti.NumericalAnalysis.FiniteElement.JumpPoincare
 import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Divergence.Lift
 import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.PressureJump
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Stability of the Raviart–Thomas divergence

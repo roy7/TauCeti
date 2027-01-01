@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Sign
+import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Sign
 public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Invariant
+public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.CanonicalExtension.Basic
+import Mathlib.RepresentationTheory.Maschke
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Glauberman's cyclic correspondence

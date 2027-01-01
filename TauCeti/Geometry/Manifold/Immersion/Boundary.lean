@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.Boundary.Orientation
 import TauCeti.Geometry.Manifold.Boundary.Seeley
 import TauCeti.Geometry.Manifold.IsManifold.RangePreserving
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Immersions at boundary points

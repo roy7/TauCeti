@@ -14,6 +14,7 @@ import TauCeti.Analysis.SpecificLimits.Normed
 import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.AbsoluteValue
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Iterative refinement for linear systems

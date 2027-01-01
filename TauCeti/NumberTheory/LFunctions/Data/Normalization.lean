@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Data.Basic
 import TauCeti.NumberTheory.LSeries.Twist
+import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 
 /-!
 # Arithmetic and analytic normalizations of completed L-functions

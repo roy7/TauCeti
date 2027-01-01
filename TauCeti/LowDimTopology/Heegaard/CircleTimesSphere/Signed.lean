@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.QuotientRing
-public import TauCeti.Algebra.Homology.SquareZero.Cone
-public import TauCeti.LowDimTopology.Heegaard.CircleTimesSphere
-public import TauCeti.LowDimTopology.Heegaard.CoherentSigns
+import TauCeti.Algebra.Homology.SquareZero.Cone
+import TauCeti.LowDimTopology.Heegaard.CircleTimesSphere
+import TauCeti.LowDimTopology.Heegaard.CoherentSigns
 public import TauCeti.LowDimTopology.Heegaard.Flavor.Signed.LongExactSequence
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The integral hat homology of `S¹ × S²` and its two orientation systems

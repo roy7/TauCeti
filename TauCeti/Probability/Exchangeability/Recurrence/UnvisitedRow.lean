@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.IID
+import TauCeti.Probability.Exchangeability.IID
 public import TauCeti.Probability.Exchangeability.MarkovExchangeable
-public import TauCeti.Probability.Exchangeability.Recurrence.Basic
+import TauCeti.Probability.Exchangeability.Recurrence.Basic
 public import TauCeti.Probability.Exchangeability.RowExchangeable
 public import TauCeti.Probability.Process.SuccessorArray
 public import Mathlib.Probability.Distributions.Uniform
 public import Mathlib.Probability.Independence.InfinitePi
+public import TauCeti.Probability.Recurrent.Basic
+public import Mathlib.Probability.IdentDistrib
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # A recurrent Markov exchangeable process whose successor array is not row exchangeable

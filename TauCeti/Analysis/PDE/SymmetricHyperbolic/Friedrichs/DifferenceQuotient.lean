@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Friedrichs.Scheme
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Leibniz
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Norm
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Leibniz
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Norm
 import Mathlib.Algebra.Order.Sub.Prod
+public import TauCeti.Algebra.BigOperators.MultiIndexChoose
 
 /-!
 # Difference quotients of Friedrichs' scheme

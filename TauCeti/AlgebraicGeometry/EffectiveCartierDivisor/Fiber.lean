@@ -18,6 +18,15 @@ import TauCeti.RingTheory.Flat.PrincipalQuotient
 import TauCeti.RingTheory.Flat.Fiber.FinitePresentation
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.Localization.Ideal
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Basic
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The fibre criterion for relative effective Cartier divisors

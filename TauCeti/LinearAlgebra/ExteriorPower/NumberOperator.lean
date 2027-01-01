@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.KoszulComplex.Basic
 import Mathlib.Data.Finset.Prod
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 
 /-!
 # Number operators on exterior powers

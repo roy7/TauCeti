@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
 import Mathlib.CategoryTheory.Category.Preorder
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The prime-power torsion tower

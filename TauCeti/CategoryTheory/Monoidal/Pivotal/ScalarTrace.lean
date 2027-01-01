@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
-public import TauCeti.CategoryTheory.Monoidal.Scalar
+import TauCeti.CategoryTheory.Monoidal.Scalar
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Tensor
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # Traces on objects with scalar endomorphisms

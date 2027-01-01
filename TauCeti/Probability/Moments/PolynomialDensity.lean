@@ -11,6 +11,7 @@ import TauCeti.MeasureTheory.Function.WeightL2Isometry
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Inversion
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.Topology.Instances.ENNReal
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
 
 /-!
 # Density of polynomials and moment determinacy

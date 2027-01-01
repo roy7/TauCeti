@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.Perm.FirstReturn
 public import TauCeti.LowDimTopology.Bordered.Domain
 import TauCeti.GroupTheory.Perm.SumCongr
 import TauCeti.GroupTheory.Perm.SwapFactors
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Gluing two bordered Heegaard diagrams into a closed one

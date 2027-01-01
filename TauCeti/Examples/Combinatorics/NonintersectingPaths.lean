@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AdjoinRoot
-public import TauCeti.Combinatorics.NonintersectingPaths.LindstromGesselViennot
+import TauCeti.Combinatorics.NonintersectingPaths.LindstromGesselViennot
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Combinatorics.Quiver.BoundedPaths
 import TauCeti.Combinatorics.Quiver.Path.Power
 import TauCeti.Combinatorics.Quiver.Path.Weight
+public import TauCeti.Combinatorics.NonintersectingPaths.Basic
 
 /-!
 # Why the Lindström–Gessel–Viennot lemma needs finite path sets

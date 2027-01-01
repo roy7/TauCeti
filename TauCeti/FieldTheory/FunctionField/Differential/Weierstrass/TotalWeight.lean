@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Differential.Independence
-public import TauCeti.FieldTheory.FunctionField.Differential.Weierstrass.Weight
+import TauCeti.FieldTheory.FunctionField.Differential.Independence
+import TauCeti.FieldTheory.FunctionField.Differential.Weierstrass.Weight
 import TauCeti.FieldTheory.FunctionField.Frobenius
 import TauCeti.FieldTheory.FunctionField.Place.Approximation
 import TauCeti.FieldTheory.FunctionField.SeparablyGenerated
+import TauCeti.FieldTheory.FunctionField.Differential.Wronskian
+public import TauCeti.RingTheory.Derivation.Wronskian.Basic
+public import TauCeti.FieldTheory.FunctionField.Differential.Comparison
+public import TauCeti.FieldTheory.FunctionField.Consequences.WeierstrassGaps
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The total Weierstrass weight is `g³ - g`

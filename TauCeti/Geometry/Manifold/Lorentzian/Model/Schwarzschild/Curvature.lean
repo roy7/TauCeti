@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Lorentzian.Model.Schwarzschild
 public import TauCeti.Geometry.Manifold.Lorentzian.Model.Schwarzschild.Plane
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Curvature.Einstein
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Regularity
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Schwarzschild exterior is Ricci flat

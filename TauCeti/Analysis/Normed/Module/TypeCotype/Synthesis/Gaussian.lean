@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.Function.Lp.Synthesis
 import TauCeti.Probability.RandomSums.Norm.Sign
 import TauCeti.Topology.Instances.ENNReal
 import TauCeti.Topology.Instances.ENNReal.Approximation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian bounds for scalar synthesis in L²

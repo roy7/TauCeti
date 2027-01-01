@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.FunctionalSpaces.BesselPotentialSpace
-public import TauCeti.Analysis.PDE.Schrodinger.MixedNorm
+import TauCeti.Analysis.PDE.Schrodinger.MixedNorm
 public import TauCeti.Analysis.PDE.Schrodinger.TemperedDistribution
 import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
 import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
+public import TauCeti.Analysis.PDE.Schrodinger.Duhamel
 
 /-!
 # The Schrödinger equation with data in `H^s`

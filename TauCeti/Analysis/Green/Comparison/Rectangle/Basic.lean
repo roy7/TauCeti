@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.RectangleComparison
-public import TauCeti.Analysis.Green.Comparison.ExteriorDerivative
+import TauCeti.Analysis.Green.RectangleComparison
+import TauCeti.Analysis.Green.Comparison.ExteriorDerivative
 import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Operations
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Rectangle
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Interval.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Rectangle
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Interval.Basic
+public import TauCeti.Analysis.Green.Division.Rectangle
+public import TauCeti.Analysis.Green.DifferentialForm
+public import TauCeti.Geometry.Manifold.Orientation.Interval
+public import TauCeti.Analysis.Green.Comparison.Area.Basic
+import TauCeti.Analysis.InnerProductSpace.TwoDim
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.Orientation.Prod
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rectangle faces and the actual manifold integral

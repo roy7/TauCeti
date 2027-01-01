@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Ring.Ordering.Basic
-public import TauCeti.Algebra.Ring.Subsemiring.Basic
+import TauCeti.Algebra.Order.Ring.Ordering.Basic
+import TauCeti.Algebra.Ring.Subsemiring.Basic
 public import Mathlib.Algebra.Order.Ring.Cone
 public import Mathlib.Algebra.Order.Hom.Monoid
 public import Mathlib.RingTheory.SimpleRing.Basic
+public import Mathlib.Algebra.Order.Ring.Ordering.Basic
+public import Mathlib.RingTheory.Ideal.Maps
 
 /-! # Restriction and transport of ring preorderings
 

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.PL
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Sequence
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Map
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.PL
+import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Sequence
+import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Map
 import TauCeti.AlgebraicTopology.SimplicialComplex.Restriction
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.PL.Basic
+public import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Collapsible triangulations of polyhedra

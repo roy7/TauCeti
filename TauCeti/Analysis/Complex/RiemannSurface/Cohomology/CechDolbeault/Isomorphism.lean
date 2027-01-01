@@ -6,6 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.CechDolbeault.Basic
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Cech
+import TauCeti.Topology.Sheaves.Cech.Cocycle.Class
+public import TauCeti.Topology.Sheaves.Cech.Cofinal
+import TauCeti.Topology.Sets.OpenCover
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Dolbeault isomorphism for a holomorphic vector bundle on a Riemann surface

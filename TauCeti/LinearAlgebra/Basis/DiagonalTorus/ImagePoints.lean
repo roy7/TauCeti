@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Quotient
+import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Quotient
 public import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.Algebra.Group.FreeAbelianCharacter
 import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.LinearAlgebra.Submodule.Primitive
+public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
 
 /-!
 # Image points and relation characters of a split torus

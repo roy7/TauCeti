@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.InducedTrivial
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.SemidirectProduct
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.InducedTrivial
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.SemidirectProduct
+public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Trivial.Subalgebra
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SemidirectProduct
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Coinvariants
 
 /-!
 # Induction from the normal factor of a semidirect product

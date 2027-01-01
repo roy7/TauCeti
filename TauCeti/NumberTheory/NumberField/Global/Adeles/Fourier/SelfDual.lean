@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Dilation
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Dilation
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.SchwartzBruhat.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.SelfDualHaar
 import TauCeti.Analysis.Fourier.Dilation

@@ -6,9 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.LKJ.Basic
-public import TauCeti.Probability.Distributions.LKJ.Determinant
+import TauCeti.Probability.Distributions.LKJ.Determinant
 import TauCeti.Probability.Distributions.LKJ.PartialCorrelation
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+import TauCeti.Analysis.Matrix.PosDef.Measurable
 
 /-!
 # Determinant moments of the LKJ law

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Embedded
+import TauCeti.Geometry.Lie.Subgroup.Embedded
 import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 
 /-!
 # Torsion in compact commutative Lie groups

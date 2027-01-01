@@ -7,10 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.PoleRelation
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
-public import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
+import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
 import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.Germ
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
+public import TauCeti.AlgebraicGeometry.LineBundle.Power
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Weighted sections of a line bundle in the plane cubic linear system

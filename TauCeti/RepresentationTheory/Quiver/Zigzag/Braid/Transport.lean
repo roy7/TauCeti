@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors, Wentao Li
 -/
 module
 
-public import TauCeti.CategoryTheory.Equivalence.Artin
+import TauCeti.CategoryTheory.Equivalence.Artin
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Action
+public import TauCeti.CategoryTheory.Equivalence.Transport
 
 /-!
 # Transfer of the zigzag Artin action through a supplied equivalence

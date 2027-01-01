@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.VectorBundle.SpinStructure.FirstChernClass
 import TauCeti.Topology.VectorBundle.Associated.Extension
 import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # The determinant line of a `Spinᶜ` structure induced by a lift

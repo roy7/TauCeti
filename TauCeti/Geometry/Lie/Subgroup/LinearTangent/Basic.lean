@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Lie.Subgroup.Units
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Topology.Algebra.Group.Subgroup
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tangent spaces of subgroups in a linear representation

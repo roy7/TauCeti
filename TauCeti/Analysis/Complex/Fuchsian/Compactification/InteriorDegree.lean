@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Elliptic.LocalMultiplicity
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Elliptic.LocalMultiplicity
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.Fiber
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Map
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+import TauCeti.GroupTheory.DoubleCoset.Fiber
 
 /-!
 # Degree of a finite-index quotient map over an interior point

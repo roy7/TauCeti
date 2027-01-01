@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.Bounds.Singleton
+import TauCeti.InformationTheory.Coding.Bounds.Singleton
 public import TauCeti.InformationTheory.Coding.EuclideanDual
 public import TauCeti.InformationTheory.Coding.InformationSet
 import TauCeti.InformationTheory.Hamming

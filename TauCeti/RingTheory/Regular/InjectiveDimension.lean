@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
 public import Mathlib.RingTheory.Regular.IsSMulRegular
-public import TauCeti.Algebra.Category.ModuleCat.Injective.Torsion
+import TauCeti.Algebra.Category.ModuleCat.Injective.Torsion
 import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact

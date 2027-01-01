@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Attach.Filtration
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Attach.Relative
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Attach.Filtration
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Attach.Relative
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Basic
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.PositiveCell
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.ZeroCell
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.ZeroCell
 public import TauCeti.Topology.CWComplex.Classical.PathComponent
-public import TauCeti.Topology.PathSpace.Moore.Comparison.Between
+import TauCeti.Topology.PathSpace.Moore.Comparison.Between
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Bimodule
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.From
 
 /-!
 # Brown's semi-free model of the chains on the based path space of a CW complex

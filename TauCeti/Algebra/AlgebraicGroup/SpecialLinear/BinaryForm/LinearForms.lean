@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Basic
 
 /-!
 # The standard representation of `SL₂` and the linear forms

@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Cylinder.W1p
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Isolation
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Isolation
 import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.Analysis.Calculus.ContDiff.Translation
 import TauCeti.Geometry.Symplectic.Floer.Translation.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Decay
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The infinitesimal translation of a connecting trajectory in `W^{1,q}`

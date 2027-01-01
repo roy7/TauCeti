@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.Padics.UnitsDecomposition.Arithmetic
 public import TauCeti.NumberTheory.Padics.WeightSpace.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Changing the principal generator of weight coordinates

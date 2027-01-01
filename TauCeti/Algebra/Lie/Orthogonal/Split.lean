@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Split
-public import TauCeti.Algebra.Lie.Orthogonal.Cartan
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Split
+import TauCeti.Algebra.Lie.Orthogonal.Cartan
 import TauCeti.Data.Matrix.Basis
 import TauCeti.LinearAlgebra.Basis.Basic
+public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Basic
+import TauCeti.Algebra.Lie.CartanInvolution.Matrix
+public import TauCeti.Algebra.Lie.Matrix.NegConjTranspose
+public import TauCeti.Algebra.Lie.Orthogonal.Basic
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # `𝔰𝔬(n, n)` and `𝔰𝔬(n, n + 1)` are split, `𝔰𝔬(p, p + k)` for `k ≥ 2` has `𝔪 ≠ 0`

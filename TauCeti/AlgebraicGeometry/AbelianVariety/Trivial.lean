@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.MorphismGroup
-public import TauCeti.AlgebraicGeometry.Morphisms.OverTensorUnit
+import TauCeti.AlgebraicGeometry.Morphisms.OverTensorUnit
 import Mathlib.RingTheory.KrullDimension.Field
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 

@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Basic
 public import TauCeti.Probability.MarkovChain.Recurrence
-public import TauCeti.Analysis.SpecificLimits.CentralBinomial
+import TauCeti.Analysis.SpecificLimits.CentralBinomial
+import TauCeti.Probability.MarkovChain.Visits
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Recurrence of nearest-neighbor integer walks

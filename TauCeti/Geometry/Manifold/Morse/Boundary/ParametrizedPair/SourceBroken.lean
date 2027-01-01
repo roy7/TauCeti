@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.Orientation
-public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Frame
-public import TauCeti.LinearAlgebra.Orientation.Breaking
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Frame
+import TauCeti.LinearAlgebra.Orientation.Breaking
 import TauCeti.Analysis.Normed.Module.Orientation
 import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Chart
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Crossing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Comparison maps of a family of pairs near a configuration broken at the source

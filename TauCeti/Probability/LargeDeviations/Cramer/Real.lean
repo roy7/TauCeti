@@ -11,6 +11,7 @@ import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.Basic
 import TauCeti.Probability.LargeDeviations.Chernoff
 import TauCeti.Probability.LargeDeviations.Cramer.LowerBound
 import TauCeti.Probability.LargeDeviations.Cramer.UpperBound
+import TauCeti.Data.EReal.Operations
 
 /-!
 # Cramér's theorem on the real line and the tail limit

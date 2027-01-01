@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.HeightOneSpectrum
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
 
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Norm
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Completions of a number field of local degree one over `ℚ_p`

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Bicategory.Functor.Prelax
+import TauCeti.CategoryTheory.Bicategory.Functor.Prelax
 public import TauCeti.CategoryTheory.DoubleCategory.Implicit.TwoCategory
-public import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Adjunction
-public import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Biequivalence
+import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Adjunction
+import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Biequivalence
+public import TauCeti.CategoryTheory.DoubleCategory.Representation.Path.Comparison
+public import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Bicategory
+public import TauCeti.CategoryTheory.DoubleCategory.Representation.Adjunction
+public import TauCeti.CategoryTheory.Bicategory.FunctorBicategory.Postcomposition
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 
 /-!
 # Represented implicit 2-functors and isomorphisms

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Conformal
-public import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
+import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
 public import TauCeti.MeasureTheory.Function.Lp.PointReflection
 -- The add-Haar instance of the Lebesgue measure of the plane, and its negation invariance.
 public import Mathlib.Analysis.SpecialFunctions.PolarCoord

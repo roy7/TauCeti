@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.AdjoinRoot
 public import Mathlib.RingTheory.QuadraticAlgebra
-public import TauCeti.Algebra.QuadraticAlgebra.Basic
+import TauCeti.Algebra.QuadraticAlgebra.Basic
 
 /-!
 # Polynomial presentation of quadratic algebras

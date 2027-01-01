@@ -7,8 +7,10 @@ module
 
 public import TauCeti.NumberTheory.LocalField.Haar.LeviModulus
 public import TauCeti.RepresentationTheory.Smooth.Induction.Normalized
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.LeviProjection
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.LeviProjection
 import TauCeti.NumberTheory.LocalField.ParabolicQuotient
+import TauCeti.RepresentationTheory.Smooth.Induction.Exact
+public import TauCeti.NumberTheory.LocalField.Haar.ParabolicModulus
 
 /-!
 # Normalized parabolic induction for the standard parabolic subgroups of `GL m F`

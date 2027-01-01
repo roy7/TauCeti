@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.ExchangeMatrix.Diagram.Orientation
+import TauCeti.Algebra.Cluster.ExchangeMatrix.Diagram.Orientation
 import Mathlib.Data.Fin.VecNotation
+public import TauCeti.Algebra.Cluster.ExchangeMatrix.Diagram.Basic
+import TauCeti.Combinatorics.SimpleGraph.Acyclic
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # Two-step bounds and degree-two contraction for 2-finite exchange diagrams

@@ -6,14 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.SimpleModule.InjectiveProjective
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.RightRigid
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Dual
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.RightRigid
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Dual
 public import TauCeti.Algebra.HopfAlgebra.InverseAntipode
 import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Dualizable
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiberFunctor
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
 import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
 import TauCeti.RingTheory.SimpleModule.InjectiveProjective
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Monoidal
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
+import TauCeti.Algebra.Coalgebra.Subcomodule.Comap
 
 /-!
 # Detecting bijectivity of the antipode by left duals

@@ -13,6 +13,8 @@ import Mathlib.Data.Nat.Factorial.NatCast
 import TauCeti.Algebra.Regular.Basic
 import TauCeti.Algebra.Regular.NatCast
 import TauCeti.Data.Nat.Cast.IsUnit
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The graded Taylor map and the rational Taylor isomorphism

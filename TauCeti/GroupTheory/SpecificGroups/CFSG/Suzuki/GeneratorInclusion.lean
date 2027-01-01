@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Generated
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.MatrixEquations
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.MatrixEquations
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Basic
 
 /-!
 # Standard generators inside the Suzuki fixed points

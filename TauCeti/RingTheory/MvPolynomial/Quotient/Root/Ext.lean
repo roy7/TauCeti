@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Frobenius.Hypersurface
+import TauCeti.RingTheory.Frobenius.Hypersurface
 public import TauCeti.RingTheory.MvPolynomial.Quotient.Root.Trace
 import Mathlib.RingTheory.RegularLocalRing.Polynomial
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # Higher Ext of the root stages of a normal-crossing hypersurface

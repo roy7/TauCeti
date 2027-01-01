@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.ResidueKernel
+import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.ResidueKernel
 public import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.GroupTheory.GroupAction.Orbit.Card
@@ -16,6 +16,8 @@ import TauCeti.NumberTheory.HeckeRing.Degree
 import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Parahoric
 import TauCeti.NumberTheory.HeckeRing.Multiplicity.Equiv
 import TauCeti.NumberTheory.HeckeRing.Multiplicity.Support
+public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Minuscule
+public import TauCeti.NumberTheory.HeckeRing.Associativity
 
 /-!
 # The quadratic relation in the local Hecke ring of `GL_n`

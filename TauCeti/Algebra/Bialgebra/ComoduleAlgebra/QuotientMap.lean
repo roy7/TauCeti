@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.GeometricallyReductive
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Stable.Core
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.GeometricallyReductive
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Stable.Core
 import TauCeti.RingTheory.TensorProduct.Basic
 import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.BaseChange.Coinvariants
 import TauCeti.RingTheory.Spectrum.Prime.Basic
 import TauCeti.RingTheory.Spectrum.Prime.TensorProduct
+public import TauCeti.Algebra.Bialgebra.GeometricallyReductive
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # The topology of the affine quotient by a geometrically reductive group

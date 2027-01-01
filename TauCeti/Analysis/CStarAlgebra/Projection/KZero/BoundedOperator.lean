@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Cancellation
-public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.UnitalComparison
+import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.UnitalComparison
 import Mathlib.LinearAlgebra.Trace
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.HilbertSum
 import TauCeti.Analysis.InnerProductSpace.HilbertSum
 import TauCeti.Analysis.Normed.Lp.Shift
 import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Swindle
 import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.TracePairing
+public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic
+import TauCeti.Analysis.Normed.Lp.Basic
 
 /-!
 # The projection monoid and K₀ of bounded operators

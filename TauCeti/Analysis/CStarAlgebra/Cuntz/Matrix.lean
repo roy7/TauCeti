@@ -8,12 +8,13 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Cuntz.Subequivalence
 public import TauCeti.Analysis.CStarAlgebra.CStarMatrix.ExtendByZero
 public import TauCeti.Analysis.CStarAlgebra.Matrix.MatrixUnit.Basic
-public import TauCeti.Analysis.CStarAlgebra.Matrix.Pinching
+import TauCeti.Analysis.CStarAlgebra.Matrix.Pinching
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Orthogonal
 import Mathlib.Topology.Instances.Matrix
 import TauCeti.Analysis.CStarAlgebra.CStarMatrix
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Sqrt.Basic
 import TauCeti.LinearAlgebra.Matrix.RowCol
+public import TauCeti.Analysis.CStarAlgebra.Matrix.Order
 
 /-!
 # Cuntz comparison of matrix representatives

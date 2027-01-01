@@ -7,11 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.Action.Concrete
 public import Mathlib.FieldTheory.KrullTopology
-public import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
-public import TauCeti.AlgebraicGeometry.RationalPoint.Geometric
-public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
-public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
+import TauCeti.AlgebraicGeometry.RationalPoint.Geometric
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 public import TauCeti.AlgebraicGeometry.Sites.Etale.GeometricPoint
+import TauCeti.CategoryTheory.Sites.Point.Category
+public import TauCeti.CategoryTheory.Sites.Point.Basic
 
 /-!
 # The Galois action on stalks at a field-valued point

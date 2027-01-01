@@ -18,6 +18,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.HasseBound
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.PowTrace
 -- Proof-only: two powers of a number with sum `2q + 2`.
 import TauCeti.Data.Nat.Pow
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The point group of an elliptic curve over a quadratic extension

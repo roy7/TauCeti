@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Coadjoint.Height.TangentModel
-public import TauCeti.Geometry.Symplectic.AlmostComplex.Pi
+import TauCeti.Geometry.Symplectic.AlmostComplex.Pi
 public import TauCeti.Geometry.Symplectic.Coadjoint
 public import TauCeti.Geometry.Symplectic.Orientation
-public import TauCeti.Geometry.Symplectic.Transport
+import TauCeti.Geometry.Symplectic.Transport
 import TauCeti.Data.SignType.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Kirillov–Kostant–Souriau orientation at a torus point

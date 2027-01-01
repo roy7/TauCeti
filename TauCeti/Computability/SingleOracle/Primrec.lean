@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.SingleOracle.Evaln
-public import TauCeti.Computability.Primrec.FiniteSet
+import TauCeti.Computability.Primrec.FiniteSet
+public import Mathlib.Combinatorics.Colex
 
 /-!
 # Bounded evaluation of oracle programs is primitive recursive

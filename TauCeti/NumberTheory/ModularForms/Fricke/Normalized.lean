@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Algebra.Module.Equiv.Basic
-public import TauCeti.LinearAlgebra.Eigenspace.Separation
+import TauCeti.LinearAlgebra.Eigenspace.Separation
 public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Normalizer
-public import TauCeti.NumberTheory.ModularForms.Fricke.CharacterSpace
+import TauCeti.NumberTheory.ModularForms.Fricke.CharacterSpace
+public import TauCeti.NumberTheory.ModularForms.Fricke.Involution
 
 /-!
 # The normalized Fricke operator `𝒲_N`

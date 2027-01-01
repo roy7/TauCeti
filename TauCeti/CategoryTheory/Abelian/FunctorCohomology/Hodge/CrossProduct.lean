@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.Grp.FunctorTensor.ModuleCoeff
 public import TauCeti.Algebra.Category.CommAlgCat.HodgePair.MulPairing
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.ExternalProduct
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.ExternalProduct
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.Raised
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.UliftCoeff.Tensor
 

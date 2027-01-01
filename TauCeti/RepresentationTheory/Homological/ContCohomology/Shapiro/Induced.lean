@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Induced
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Algebraic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Continuous Shapiro on induced coefficients

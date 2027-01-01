@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Torsor
 public import TauCeti.AlgebraicGeometry.Sites.Etale.ConstantSheaf
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Trivial
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Torsors under a constant group over a field

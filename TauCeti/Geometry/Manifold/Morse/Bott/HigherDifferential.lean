@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.FirstDifferential
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Page
-public import TauCeti.Algebra.Homology.Embedding.Restriction.Sequence
-public import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Page
+import TauCeti.Algebra.Homology.Embedding.Restriction.Sequence
+import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Kernels
 
 /-!

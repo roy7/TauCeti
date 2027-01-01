@@ -9,9 +9,12 @@ public import Mathlib.Analysis.Normed.Operator.LinearIsometry
 public import Mathlib.Analysis.Normed.Group.BallSphere
 public import Mathlib.Analysis.Normed.Module.Basic
 public import Mathlib.Topology.MetricSpace.IsometricSMul
-public import TauCeti.Analysis.InnerProductSpace.Reflection
-public import TauCeti.Analysis.Normed.Module.Ball.Action
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import TauCeti.Analysis.Normed.Module.Ball.Action
 import TauCeti.Analysis.InnerProductSpace.OrthogonalSpanSingleton
+public import Mathlib.Analysis.Normed.Module.Ball.Action
+public import Mathlib.Analysis.InnerProductSpace.Defs
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Linear isometries of the unit sphere

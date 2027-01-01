@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.Morphisms.Smooth.EtaleCoordinates
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.SeparablePoint
 import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.RingTheory.Etale.FieldPoint
+import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Étale quasi-sections of smooth morphisms

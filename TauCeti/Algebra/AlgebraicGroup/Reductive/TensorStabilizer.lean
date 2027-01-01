@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 public import TauCeti.LinearAlgebra.TensorAlgebra.MixedTensor
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.LinearlyReductive.Basic
 import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
@@ -16,6 +16,12 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Coordinate
 import TauCeti.Algebra.AlgebraicGroup.Representation.MixedTensorStabilizer
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Coordinate
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.MixedTensor
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Reductive groups as pointwise stabilizers of finitely many mixed tensors

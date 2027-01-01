@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Topology
-public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.RestrictedProduct
-public import TauCeti.Topology.Algebra.RestrictedProduct.Congr.Right
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Topology
+import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.RestrictedProduct
+import TauCeti.Topology.Algebra.RestrictedProduct.Congr.Right
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Units
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
+public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.IntegralModel
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.GeneralLinearGroup
+public import TauCeti.Topology.Algebra.RestrictedProduct.Basic
+public import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
+import TauCeti.Algebra.HopfAlgebra.Basic
 
 /-!
 # The finite adelic points of `GLₙ` as a restricted product

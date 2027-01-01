@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Basic
 public import TauCeti.Analysis.InnerProductSpace.Modulus
 public import TauCeti.Analysis.OperatorIdeal.Family.Carrier
+import TauCeti.Analysis.InnerProductSpace.Gram.Factor
 
 /-!
 # Operator-ideal gauges of moduli, adjoints, and Jordan–Cartesian parts

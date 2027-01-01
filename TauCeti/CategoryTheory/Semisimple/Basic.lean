@@ -9,13 +9,14 @@ public import Mathlib.CategoryTheory.Abelian.Basic
 public import Mathlib.CategoryTheory.Adjunction.Limits
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
 public import Mathlib.CategoryTheory.Preadditive.Schur
-public import TauCeti.CategoryTheory.Abelian.Injective.Basic
-public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
-public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Iso
-public import TauCeti.CategoryTheory.ObjectProperty.Biproducts
-public import TauCeti.CategoryTheory.Simple.Basic
+import TauCeti.CategoryTheory.Abelian.Injective.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Iso
+import TauCeti.CategoryTheory.ObjectProperty.Biproducts
+import TauCeti.CategoryTheory.Simple.Basic
 import TauCeti.CategoryTheory.IrreducibleMorphism
 import TauCeti.CategoryTheory.Simple.Biproduct
+public import Mathlib.CategoryTheory.Preadditive.Injective.Basic
 
 /-!
 # Semisimple objects and finite semisimple categories

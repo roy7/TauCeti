@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Product
+import TauCeti.Algebra.AlgebraicGroup.Product
 import TauCeti.Algebra.Group.Prod
+public import TauCeti.Algebra.Bialgebra.Tensor.Product
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Homomorphisms out of a product of affine groups

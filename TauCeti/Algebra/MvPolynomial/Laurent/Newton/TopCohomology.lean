@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Laurent.Newton.RegularSequence
+import TauCeti.Algebra.MvPolynomial.Laurent.Newton.RegularSequence
 public import TauCeti.Algebra.MvPolynomial.Laurent.TwistedDeRham
 import TauCeti.LinearAlgebra.Quotient.Basic
 import TauCeti.LinearAlgebra.Submodule.ISupMap
 import TauCeti.RingTheory.GradedAlgebra.Basic
 import TauCeti.RingTheory.KoszulComplex.Regular
 import TauCeti.RingTheory.Regular.RegularSequence
+public import TauCeti.Algebra.MvPolynomial.Laurent.Newton.Graded
+import TauCeti.Algebra.MvPolynomial.Laurent.LatticeCount
+public import Mathlib.RingTheory.Regular.RegularSequence
 
 /-!
 # The top cohomology of the Newton complex

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
-public import TauCeti.Topology.VectorBundle.Thom.PoincareDual
+import TauCeti.Topology.VectorBundle.Thom.PoincareDual
 public import TauCeti.Topology.VectorBundle.Thom.IntegralCoefficients
-public import TauCeti.Topology.VectorBundle.Thom.Tube.Intersection
+import TauCeti.Topology.VectorBundle.Thom.Tube.Intersection
+public import TauCeti.AlgebraicTopology.Cohomology.LocalEvaluation
 
 /-!
 # Integral intersection numbers with the core of a tube

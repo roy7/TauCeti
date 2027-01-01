@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Polyhedron
-public import TauCeti.Analysis.Normed.Affine.Simplex
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Polyhedron
+import TauCeti.Analysis.Normed.Affine.Simplex
 import TauCeti.LinearAlgebra.AffineSpace.Simplex.AffineBasis
 import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Lipschitz domains of full-dimensional simplices

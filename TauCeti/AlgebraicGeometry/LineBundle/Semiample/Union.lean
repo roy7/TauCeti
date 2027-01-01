@@ -24,6 +24,14 @@ import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.Scheme.ToSpecZMod
 import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace.ZeroSection
 import TauCeti.Topology.Category.TopCat.Pushout
+import TauCeti.AlgebraicGeometry.Morphisms.UniversallyInjective.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import TauCeti.AlgebraicGeometry.IdealSheaf.Product
+import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
+import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Gluing semiample line bundles along a union in positive characteristic

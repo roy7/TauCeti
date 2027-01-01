@@ -13,6 +13,7 @@ import TauCeti.Analysis.Complex.Sector.Bounds
 import TauCeti.Analysis.LaplaceTransform.BinomialKernel.Basic
 import TauCeti.Analysis.SpecialFunctions.Bessel.K.Laplace
 import TauCeti.Analysis.SpecialFunctions.Bessel.K.Schlafli
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Hankel's expansion of `K_ν` for large argument

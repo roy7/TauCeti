@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.DegreeZero
-public import TauCeti.Geometry.Manifold.DeRham.StarConvex
+import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.DegreeZero
+import TauCeti.Geometry.Manifold.DeRham.StarConvex
+public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
 
 /-!
 # Poincaré duality on star-shaped open subsets of `ℝⁿ`

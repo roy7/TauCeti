@@ -9,6 +9,10 @@ public import TauCeti.RepresentationTheory.Smooth.Jacquet.Basic
 import TauCeti.Algebra.MonoidAlgebra.Augmentation.Basic
 import TauCeti.RepresentationTheory.Coinvariants
 import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 
 /-!
 # Examples of Jacquet modules

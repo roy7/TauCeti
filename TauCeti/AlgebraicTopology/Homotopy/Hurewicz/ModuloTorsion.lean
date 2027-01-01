@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
 public import TauCeti.AlgebraicTopology.Singular.Coefficients.FlatBaseChange
 import TauCeti.Algebra.Module.Torsion.Int
 import TauCeti.AlgebraicTopology.EilenbergMacLane.Torsion
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.SerreClass
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Module.Torsion.Localization
 
 /-!
 # The Hurewicz theorem modulo localization torsion

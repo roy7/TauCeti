@@ -7,13 +7,16 @@ module
 
 public import Mathlib.Data.Set.Card
 public import Mathlib.Topology.UniformSpace.HeineCantor
-public import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Basic
-public import TauCeti.Analysis.Calculus.InverseFunctionTheorem.Family
-public import TauCeti.Topology.Compactness.Compact
+import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Basic
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem.Family
+import TauCeti.Topology.Compactness.Compact
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Data.Set.Card
 import TauCeti.Data.Set.Pairwise
 import TauCeti.Logic.Equiv.Set
+public import TauCeti.Analysis.Calculus.ContDiff.TendstoAt
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Persistence and count of nondegenerate zeros

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Normalize
-public import TauCeti.MeasureTheory.Constructions.HaarToSphere
+import TauCeti.MeasureTheory.Constructions.HaarToSphere
 import TauCeti.Analysis.Normed.Module.Normalize.Measurable
 import TauCeti.Analysis.Normed.MulAction
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.Topology.MetricSpace.Annulus
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 
 /-!
 # Slicing a spherical shell by spheres

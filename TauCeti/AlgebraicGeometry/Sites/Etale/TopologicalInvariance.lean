@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Etale.UniversalHomeomorphism
-public import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.UniversalHomeomorphism
+import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
+public import TauCeti.AlgebraicGeometry.Morphisms.UniversalHomeomorphism
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
 
 /-!
 # Base change of étale schemes along a universal homeomorphism

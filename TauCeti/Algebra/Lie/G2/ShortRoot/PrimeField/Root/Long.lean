@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Positive
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Positive
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Basic
 import Mathlib.Tactic.ReduceModChar
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.Borel.Candidate
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Smooth
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Space
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.Pinning.Basic
 
 /-!
 # Positive long root spaces of the short-root G₂ carrier

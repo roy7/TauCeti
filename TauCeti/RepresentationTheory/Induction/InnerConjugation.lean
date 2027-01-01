@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Induction.Basic
 public import TauCeti.RepresentationTheory.Induction.Conjugate
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Induction along conjugate homomorphisms

@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Rel
-public import TauCeti.Geometry.Manifold.MFDeriv.Prod
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
-public import TauCeti.Geometry.Manifold.Submersion.Descent
+import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+import TauCeti.Geometry.Manifold.Submersion.Descent
+import TauCeti.Geometry.Manifold.Submersion.Basic
+public import Mathlib.Geometry.Manifold.Submersion
+public import Mathlib.Geometry.Manifold.Immersion
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Clean composites of smooth correspondences

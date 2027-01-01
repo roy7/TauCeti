@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Liouville
-public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Plane
+import TauCeti.Analysis.Complex.Liouville
+import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Plane
 public import TauCeti.Geometry.Manifold.Projectivization.ProjectiveLine
+public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The projective line has no holomorphic one-forms

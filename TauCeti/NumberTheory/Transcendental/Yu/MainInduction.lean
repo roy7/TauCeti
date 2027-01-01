@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Transcendental.Yu.FinalStage
-public import TauCeti.NumberTheory.Transcendental.Yu.InductiveStep
+import TauCeti.NumberTheory.Transcendental.Yu.FinalStage
+import TauCeti.NumberTheory.Transcendental.Yu.InductiveStep
 
 import TauCeti.Data.Int.Digits
+import TauCeti.NumberTheory.Padics.Exp.Disc
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
+public import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Yu's main inductive argument

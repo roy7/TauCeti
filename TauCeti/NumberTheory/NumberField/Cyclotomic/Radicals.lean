@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Cyclotomic.Basic
-public import TauCeti.FieldTheory.Galois.CompatibleRoots
+import TauCeti.FieldTheory.Galois.CompatibleRoots
 import Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.FieldTheory.Kummer.Extension
 import TauCeti.NumberTheory.Cyclotomic.Adjoin
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Ramification
 import TauCeti.NumberTheory.NumberField.PrimeIdeal
+public import TauCeti.Algebra.Group.Hom.CompatibleRoots
 
 /-!
 # Compatible radicals of primes over cyclotomic fields

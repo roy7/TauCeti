@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.RingTheory.FiniteLength
-public import TauCeti.CategoryTheory.Semisimple.Object
+import TauCeti.CategoryTheory.Semisimple.Object
 
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.Algebra.Category.ModuleCat.Subobject
 import TauCeti.Algebra.Category.ModuleCat.Injective.Semisimple
 import TauCeti.Algebra.Category.ModuleCat.Length
 import TauCeti.CategoryTheory.Abelian.Injective.Basic
+public import TauCeti.CategoryTheory.Semisimple.Basic
 
 /-!
 # Semisimple objects in the category of modules

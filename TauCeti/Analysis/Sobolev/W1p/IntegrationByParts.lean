@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.MeyersSerrin
-public import TauCeti.Analysis.Calculus.LineDeriv.IntegrationByParts
-public import TauCeti.Analysis.Calculus.LineDeriv.Basic
+import TauCeti.Analysis.Sobolev.Wkp.MeyersSerrin
+import TauCeti.Analysis.Calculus.LineDeriv.IntegrationByParts
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
 public import Mathlib.Analysis.Calculus.Rademacher
 import TauCeti.MeasureTheory.Function.Holder
+public import TauCeti.Analysis.Sobolev.W1p.Zero
 
 /-!
 # Integration by parts in `W^{1,p}`

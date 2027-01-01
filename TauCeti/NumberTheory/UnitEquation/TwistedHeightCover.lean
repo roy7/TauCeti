@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.UnitEquation.LargeSolutions
 
 import TauCeti.NumberTheory.NumberField.SUnits.LogarithmicCover
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A finite family of twisted-height systems for large unit-equation solutions

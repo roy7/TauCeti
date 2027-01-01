@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.AuslanderReiten.DualPresentation
-public import TauCeti.Algebra.Module.AuslanderReiten.Torsionfree
-public import TauCeti.Algebra.Homology.Ext.Equivalence
-public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import TauCeti.Algebra.Module.AuslanderReiten.Torsionfree
+import TauCeti.Algebra.Homology.Ext.Equivalence
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+public import TauCeti.CategoryTheory.ObjectProperty.Syzygy
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # `k`-torsionfree right modules are `k`-th syzygies

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Height
+import TauCeti.LinearAlgebra.RootSystem.Height
+public import Mathlib.LinearAlgebra.RootSystem.Base
 
 /-!
 # Lowering positive roots by simple reflections

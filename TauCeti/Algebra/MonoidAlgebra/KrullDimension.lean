@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.GroupCompletion
-public import TauCeti.RingTheory.KrullDimension.FiniteType
-public import TauCeti.Algebra.Group.UniqueProds.TorsionFree
-public import TauCeti.Algebra.Group.UniqueProds.Submonoid
+import TauCeti.Algebra.MonoidAlgebra.GroupCompletion
+import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.Algebra.Group.UniqueProds.TorsionFree
+import TauCeti.Algebra.Group.UniqueProds.Submonoid
 import Mathlib.LinearAlgebra.FreeModule.PID
 import TauCeti.LinearAlgebra.Basis.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.KrullDimension.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Krull dimension of semigroup algebras

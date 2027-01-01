@@ -5,18 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Hadamard.OrderOne
+import TauCeti.Analysis.Complex.Hadamard.OrderOne
 public import TauCeti.Analysis.SpecialFunctions.Gamma.LogDeriv.Bound
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
 
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Growth
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.LogDeriv
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Zeros
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Hadamard
-public import TauCeti.Analysis.Complex.Hadamard.RealPart
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Growth
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.LogDeriv
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Zeros
+import TauCeti.Analysis.Complex.Hadamard.RealPart
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Growth
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.LogDeriv
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Zeros
+public import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
+public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Basic
+public import TauCeti.Analysis.Complex.CanonicalProduct.ElementaryFactor
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+public import Mathlib.Topology.Algebra.InfiniteSum.UniformOn
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Hadamard factorization and retained-zero inequalities for Dirichlet L-functions

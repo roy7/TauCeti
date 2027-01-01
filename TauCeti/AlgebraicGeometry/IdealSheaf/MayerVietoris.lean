@@ -7,12 +7,15 @@ module
 
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Sequence
 public import TauCeti.AlgebraicGeometry.Limits.GeometricPushout
-public import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.AlgebraicGeometry.Scheme.Opens
 public import Mathlib.CategoryTheory.Abelian.Refinements
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
 import TauCeti.AlgebraicGeometry.Gluing.AffinePushout.Recognition
 import Mathlib.CategoryTheory.Limits.Types.Pullbacks
+import Mathlib.AlgebraicGeometry.Morphisms.Finite
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The Mayer–Vietoris sequence of two closed subschemes

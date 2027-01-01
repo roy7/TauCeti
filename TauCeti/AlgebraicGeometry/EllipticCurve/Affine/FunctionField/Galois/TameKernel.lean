@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Point
 public import TauCeti.FieldTheory.FunctionField.TameKernel.GaloisDescent
 import TauCeti.RepresentationTheory.Invariants
 import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Galois descent for the tame kernel of an elliptic curve

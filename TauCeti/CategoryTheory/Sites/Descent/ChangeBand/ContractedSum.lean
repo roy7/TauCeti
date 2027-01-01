@@ -8,6 +8,9 @@ module
 public import TauCeti.CategoryTheory.Sites.Descent.Banding.Product
 public import TauCeti.CategoryTheory.Sites.Descent.ChangeBand.Functoriality
 public import TauCeti.CategoryTheory.Sites.Descent.Gerbe.Product
+import TauCeti.CategoryTheory.Sites.Descent.Gerbe.Equivalence
+import TauCeti.CategoryTheory.Sites.Continuous
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # The contracted sum of banded gerbes

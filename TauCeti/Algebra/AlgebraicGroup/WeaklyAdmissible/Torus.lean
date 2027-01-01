@@ -17,6 +17,12 @@ import TauCeti.LinearAlgebra.Basis.LinearMap
 import TauCeti.LinearAlgebra.Contraction.FractionRing
 import TauCeti.RingTheory.Isocrystal.WeaklyAdmissible.DegreeSum
 import TauCeti.RingTheory.Isocrystal.WeaklyAdmissible.WeightBasis
+import TauCeti.Algebra.Coalgebra.Comodule.Weight.ScalarAut
+public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Weakly admissible pairs for tori

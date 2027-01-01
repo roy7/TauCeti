@@ -11,6 +11,8 @@ public import TauCeti.Analysis.PDE.Vortex.Symmetry
 public import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.AffineIsometry
 import TauCeti.MeasureTheory.Integral.Bochner.MeasurePreserving
 import Mathlib.Analysis.Calculus.AddTorsor.AffineMap
+import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rigid motions of the weak solutions and the weak right inverse of the vortex operator

@@ -7,10 +7,15 @@ module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
 public import TauCeti.Geometry.Manifold.Morse.Bott.Count
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.MorseBott.Basic
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.MorseBott.Basic
 import TauCeti.Geometry.Lie.Subgroup.Torus.Stabilizer
 import TauCeti.Geometry.Manifold.Morse.CWModel
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Perfect
+public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Degenerate
+import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
+import TauCeti.Geometry.Lie.Subgroup.Weyl.Finite
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The critical orbits of a height form a Morse–Bott family

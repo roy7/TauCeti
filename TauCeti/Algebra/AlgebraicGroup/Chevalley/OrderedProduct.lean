@@ -11,6 +11,7 @@ import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Scheme
 import TauCeti.Algebra.Group.Hom.Rational
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.OrderedProduct
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.WeightDegree
+import Mathlib.Combinatorics.SimpleGraph.Basic
 
 /-!
 # Uniqueness and integral recovery of ordered root products for a Chevalley datum

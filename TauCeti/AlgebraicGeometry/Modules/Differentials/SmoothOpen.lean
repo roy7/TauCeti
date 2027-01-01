@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Pullback
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFree
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Pullback
+import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFree
 public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.OfDim
-public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
+import TauCeti.AlgebraicGeometry.VectorBundle.Rank
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Relative differentials on a smooth open subscheme

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Points.Stack
-public import TauCeti.AlgebraicGeometry.Stack.Yoneda
+import TauCeti.AlgebraicGeometry.Stack.Yoneda
 import TauCeti.AlgebraicGeometry.ResidueField
+public import TauCeti.CategoryTheory.Sites.Descent.Yoneda
 
 /-!
 # The map on points of a morphism from a scheme to a stack

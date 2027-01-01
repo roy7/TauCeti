@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Topology.Algebra.Module.Compact
 public import TauCeti.LinearAlgebra.Quotient.Pi.SpanSingleton
-public import TauCeti.RingTheory.Valuation.FinsetDvd
-public import TauCeti.Topology.Algebra.Module.PiSpanSingleton
+import TauCeti.RingTheory.Valuation.FinsetDvd
+import TauCeti.Topology.Algebra.Module.PiSpanSingleton
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Abelianization
 import TauCeti.Topology.Algebra.Group.Profinite.Free.ElementaryAutomorphism
 public import TauCeti.Topology.Algebra.Group.Profinite.Presentation.Basic
-public import TauCeti.Topology.Separation.TypeTags
+import TauCeti.Topology.Separation.TypeTags
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
 
 /-!
 # The abelianization of a presented pro-`p` group, and the one-relator structure theorem

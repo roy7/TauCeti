@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Highest
 public import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Joint harmonics on the Fock module

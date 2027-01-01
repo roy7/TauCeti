@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Fintype.Pi
 public import Mathlib.RingTheory.Trace.Defs
-public import TauCeti.LinearAlgebra.QuadraticForm.CharTwo
+import TauCeti.LinearAlgebra.QuadraticForm.CharTwo
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.FieldTheory.Perfect
 import Mathlib.NumberTheory.AddCharacter.Trace
@@ -19,6 +19,8 @@ import TauCeti.LinearAlgebra.QuadraticForm.Hyperbolic
 import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 import TauCeti.LinearAlgebra.QuadraticForm.Prod
 import TauCeti.LinearAlgebra.Trace.RestrictScalars
+public import TauCeti.LinearAlgebra.QuadraticForm.Binary.Basic
+public import Mathlib.LinearAlgebra.SymplecticGroup
 
 /-!
 # The absolute-trace Gauss sum and Arf invariant over a finite field of characteristic two

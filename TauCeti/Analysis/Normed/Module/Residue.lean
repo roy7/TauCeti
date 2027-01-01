@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 public import TauCeti.Analysis.Normed.Ring.UnitBall
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The unit ball and the residue module of an ultrametric normed module

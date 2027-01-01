@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Nagata.Descent
-public import TauCeti.RingTheory.Nagata.Local
+import TauCeti.RingTheory.Nagata.Descent
+import TauCeti.RingTheory.Nagata.Local
 public import TauCeti.RingTheory.RegularLocalRing.Excellent
-public import TauCeti.RingTheory.RegularLocalRing.RegularAlgebraMap.Reduced
+import TauCeti.RingTheory.RegularLocalRing.RegularAlgebraMap.Reduced
 
 import TauCeti.RingTheory.AdicCompletion.Flat.Basic
 import TauCeti.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.Nagata.CompleteLocal
 import TauCeti.RingTheory.RegularLocalRing.Normal
+public import TauCeti.RingTheory.Nagata
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Local criteria for Nagata rings

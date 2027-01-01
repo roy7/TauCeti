@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.Integer
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Integer
 import Mathlib.RingTheory.Polynomial.Resultant.Basic
 import TauCeti.Analysis.Normed.Algebra.ScaleRoots
 import TauCeti.RingTheory.AdicCompletion.Newton
@@ -16,6 +16,9 @@ import TauCeti.RingTheory.Perfectoid.PreTilt.ApproximateRoot
 import TauCeti.RingTheory.Perfectoid.PreTilt.ValuationRing
 import TauCeti.RingTheory.Polynomial.ScaleRoots
 import TauCeti.Topology.Algebra.Valued.Integer
+public import TauCeti.RingTheory.Perfectoid.UniformTilt.Field
+import Mathlib.RingTheory.WittVector.IsPoly
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The tilt of an algebraically closed field is algebraically closed

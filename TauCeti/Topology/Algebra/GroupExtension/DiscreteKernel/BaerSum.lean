@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupExtension.Pullback
+import TauCeti.GroupTheory.GroupExtension.Pullback
 public import TauCeti.Topology.Algebra.GroupExtension.DiscreteKernel
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The Baer sum of extensions of topological groups with discrete kernel

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Infinitary.FirstOrderImage
-public import TauCeti.ModelTheory.ModelExistence.CountableModel
+import TauCeti.ModelTheory.ModelExistence.CountableModel
 public import TauCeti.ModelTheory.ModelExistence.Types
-public import TauCeti.ModelTheory.Semantics
+import TauCeti.ModelTheory.Semantics
+public import TauCeti.ModelTheory.Infinitary.Satisfiability
 
 /-!
 # Isolation of partial types over an `L_{ω₁ω}` theory

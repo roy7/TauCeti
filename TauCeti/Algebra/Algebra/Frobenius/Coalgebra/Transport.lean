@@ -11,7 +11,8 @@ public import Mathlib.RingTheory.Coalgebra.Equiv
 public import Mathlib.RingTheory.Coalgebra.TensorProduct
 public import Mathlib.RingTheory.TensorProduct.Finite
 public import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Handle
-public import TauCeti.Algebra.Coalgebra.BaseChange
+import TauCeti.Algebra.Coalgebra.BaseChange
+public import Mathlib.LinearAlgebra.Dual.BaseChange
 
 /-!
 # Transport, tensor products, and scalar extension of Frobenius coalgebras

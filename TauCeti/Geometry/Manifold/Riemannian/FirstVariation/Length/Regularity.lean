@@ -5,8 +5,12 @@ Authors: Otis Chodosh
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.Length.Basic
+import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.Length.Basic
 public import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
+import TauCeti.Geometry.Manifold.Riemannian.ArcLength
+public import Mathlib.Geometry.Manifold.Riemannian.PathELength
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+public import TauCeti.Geometry.Manifold.MFDeriv.Curve
 
 /-!
 # Smooth dependence of the length of regular curves

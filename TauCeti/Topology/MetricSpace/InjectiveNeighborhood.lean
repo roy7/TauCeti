@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.ContinuousRadius
+import TauCeti.Topology.MetricSpace.ContinuousRadius
 public import Mathlib.Topology.IsLocalHomeomorph
 import TauCeti.Topology.IsLocalHomeomorph.Basic
+public import Mathlib.Topology.Metrizable.Basic
 
 /-!
 # Injective neighbourhoods of a retraction section

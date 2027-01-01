@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Basic
-import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
+public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
 import TauCeti.LinearAlgebra.LinearIndependent.Sequence
 import TauCeti.Probability.Distributions.Uniform.Sphere.AlmostEuclidean
 import TauCeti.Probability.Distributions.Uniform.Sphere.JohnPosition
+public import TauCeti.Probability.Distributions.Uniform.Sphere.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Dvoretzky's theorem

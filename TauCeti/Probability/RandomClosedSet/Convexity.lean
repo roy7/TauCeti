@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Hit
+import TauCeti.Analysis.Convex.Hit
 public import TauCeti.Geometry.Euclidean.IntegralGeometry.IntrinsicVolume
 public import TauCeti.Probability.RandomClosedSet.Capacity
 import Mathlib.MeasureTheory.Measure.Support

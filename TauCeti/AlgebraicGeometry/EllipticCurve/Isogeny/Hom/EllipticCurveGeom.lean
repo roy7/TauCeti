@@ -13,6 +13,14 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.ProjModel.BaseChange
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.ProjModel.Degree
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.ProjModel.PointMap
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Hom.Pointed
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Isogeny
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FieldPoints.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Kernel
+import TauCeti.AlgebraicGeometry.Morphisms.Contraction.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Integral
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Isogenies of Weierstrass curves are isogenies of elliptic curves over `Spec K`

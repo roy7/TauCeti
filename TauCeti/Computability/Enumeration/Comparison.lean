@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Combinatorics.Colex
 public import TauCeti.Computability.Enumeration.Stage
-public import TauCeti.Computability.RecursiveIn
+import TauCeti.Computability.RecursiveIn
 import TauCeti.Computability.Primrec.Bitwise
+public import Mathlib.Computability.RecursiveIn
+import TauCeti.Data.Nat.Bit.Indices.Basic
 
 /-!
 # Uniform stage comparison for finite-stage enumerations

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.BifunctorFlip
 public import TauCeti.Algebra.Homology.Bifunctor.Augmentation
-public import TauCeti.CategoryTheory.Abelian.LeftDerived
+import TauCeti.CategoryTheory.Abelian.LeftDerived
 public import TauCeti.CategoryTheory.Abelian.LeftDerived.Additive
 public import TauCeti.CategoryTheory.Preadditive.FunctorCategory
 

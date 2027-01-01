@@ -14,6 +14,8 @@ import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteI
 import TauCeti.RepresentationTheory.Homological.ContCohomology.GroupCohomologyIso.CoeffMap
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Trace.DegreeTwo
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Shapiro.Basic
+import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # Comparing degree-two corestriction for finite groups

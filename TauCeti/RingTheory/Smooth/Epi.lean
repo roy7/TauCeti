@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.DedekindDomain.Basic
 public import Mathlib.RingTheory.Smooth.Basic
-public import TauCeti.Algebra.Algebra.Epi
+import TauCeti.Algebra.Algebra.Epi
 import Mathlib.LinearAlgebra.FreeModule.PID
 import Mathlib.RingTheory.DedekindDomain.Dvr
 import Mathlib.RingTheory.Ideal.Quotient.PowTransition
@@ -17,6 +17,7 @@ import Mathlib.RingTheory.Smooth.Flat
 import TauCeti.Algebra.Module.Injective.PrincipalIdealRing
 import TauCeti.RingTheory.Flat.Epi
 import TauCeti.RingTheory.Unramified.Epi
+public import Mathlib.Algebra.Algebra.Epi
 
 /-!
 # Formally smooth epi algebras over a Dedekind domain

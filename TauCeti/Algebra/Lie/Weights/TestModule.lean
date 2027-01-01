@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Weights.WeightLattice
 public import TauCeti.LinearAlgebra.RootSystem.HalfIntegral.TestNode
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Test modules for half-integral points

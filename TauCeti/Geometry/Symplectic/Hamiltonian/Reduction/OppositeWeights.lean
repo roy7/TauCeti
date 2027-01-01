@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Orbit
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Orbit
 
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Analysis.SpecialFunctions.Complex.Arg
 import Mathlib.Topology.Maps.Proper.CompactlyGenerated
 import Mathlib.Topology.MetricSpace.ProperSpace
+public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Singular reduction of `ℂ²` by the circle with weights `1` and `-1`

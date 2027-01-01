@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.Discriminant
-public import TauCeti.Analysis.SpecialFunctions.QPochhammer
+import TauCeti.Analysis.SpecialFunctions.QPochhammer
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.Analysis.Complex.Periodic.Basic
 import TauCeti.Basic.Complex.Basic
+import TauCeti.Algebra.Ring.Parity
 
 /-!
 # Product identities for the Dedekind eta function

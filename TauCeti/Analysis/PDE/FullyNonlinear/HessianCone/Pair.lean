@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone
+import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone
 import Mathlib.Analysis.Analytic.Polynomial
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
@@ -13,6 +13,15 @@ import TauCeti.Analysis.MvPolynomial.ElementarySymmetric
 import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone.Concave
 import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone.Derivative
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import TauCeti.Analysis.MvPolynomial.Hyperbolic.Concave
+public import TauCeti.Analysis.MvPolynomial.NewtonMaclaurin
+public import TauCeti.Analysis.PDE.FullyNonlinear.AdmissiblePair
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The Hessian pair `(σ_k^{1/k}, Γ_k)`

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Unipotent.Approximation
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Unipotent.Approximation
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Bessel.Group
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Strong approximation for the unipotent Bessel group

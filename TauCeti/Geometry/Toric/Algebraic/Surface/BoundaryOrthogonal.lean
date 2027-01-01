@@ -7,12 +7,12 @@ module
 
 public import TauCeti.Data.ZMod.Torsor
 public import TauCeti.Geometry.Toric.Algebraic.Surface.RayCycle
-public import TauCeti.LinearAlgebra.BilinearMap.Multilinear
+import TauCeti.LinearAlgebra.BilinearMap.Multilinear
 public import TauCeti.LinearAlgebra.IntegralLattice.OrderedForm
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
-public import TauCeti.LinearAlgebra.IntegralLattice.PrimitiveEmbedding
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
+import TauCeti.LinearAlgebra.IntegralLattice.PrimitiveEmbedding
 public import TauCeti.LinearAlgebra.IntegralLattice.Restriction
-public import TauCeti.LinearAlgebra.IntegralLattice.Scaling
+import TauCeti.LinearAlgebra.IntegralLattice.Scaling
 public import TauCeti.LinearAlgebra.IntegralLattice.Unit
 
 import TauCeti.LinearAlgebra.BilinearForm.Basic
@@ -20,6 +20,8 @@ import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination.Ker
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 import TauCeti.LinearAlgebra.Quotient.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Toric coordinates on the orthogonal complement of the boundary

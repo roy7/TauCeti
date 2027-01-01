@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.OneDimensional
+import TauCeti.Geometry.Manifold.Boundary.OneDimensional
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Compactification
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Differential
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
@@ -14,6 +14,10 @@ import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Confinement
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.ExponentIndependence
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Finite
 import TauCeti.Geometry.Symplectic.Hamiltonian.NormSq.PeriodicOrbit
+import TauCeti.Geometry.Symplectic.CompatibleMetric
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+public import Mathlib.Geometry.Manifold.Instances.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The mod-two Floer differential squares to zero

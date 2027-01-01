@@ -11,10 +11,14 @@ public import TauCeti.Geometry.Symplectic.JHolomorphic.GeneralizedTangent.Comple
 import TauCeti.Geometry.Symplectic.JHolomorphic.GeneralizedTangent.Projection
 import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
 import TauCeti.Analysis.InnerProductSpace.Projection.Complement
-public import TauCeti.Topology.VectorBundle.Complex.Structure.Prod
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Additive
+import TauCeti.Topology.VectorBundle.Complex.Structure.Prod
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Additive
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CompatibleMetric
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The first Chern class of the generalized normal bundle

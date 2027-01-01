@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.AdjointAction.Derivation
-public import TauCeti.Algebra.Lie.Derivation.Ideal
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+import TauCeti.Algebra.Lie.Derivation.Ideal
+import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
 -- Private: the dual numbers appear only in the construction below, never in a statement.
 import Mathlib.Algebra.DualNumber
 import TauCeti.RingTheory.Derivation.TwistedLeibniz
+public import TauCeti.Algebra.Lie.Derivation.Basic
 
 /-!
 # Lifting a Lie derivation to the enveloping algebra

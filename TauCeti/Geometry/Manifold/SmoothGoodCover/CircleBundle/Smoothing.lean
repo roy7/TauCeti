@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Continuous
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Continuous
 public import TauCeti.Geometry.Manifold.SmoothGoodCover.CircleBundle
 public import TauCeti.Topology.FiberBundle.Principal.Trivialization.Basic
 import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.PartitionOfUnity.CechSplitting
 import TauCeti.Geometry.Manifold.Topology
 import TauCeti.Topology.Covering.LiftOn
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Topological and smooth principal circle bundles agree

@@ -7,11 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 public import Mathlib.CategoryTheory.Localization.CalculusOfFractions
-public import TauCeti.CategoryTheory.MorphismProperty.Colimits
+import TauCeti.CategoryTheory.MorphismProperty.Colimits
 import Mathlib.CategoryTheory.Limits.Preserves.Opposites
 import Mathlib.CategoryTheory.Limits.Shapes.Opposites.Products
 import Mathlib.CategoryTheory.Localization.CalculusOfFractions.Fractions
 import Mathlib.CategoryTheory.Localization.Opposite
+public import Mathlib.CategoryTheory.MorphismProperty.Limits
 
 /-!
 # Coproducts and products in a localization with a calculus of fractions

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Basic
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.DirectSum
 public import TauCeti.AlgebraicGeometry.RelativeSpec.PullbackAlgebra
-public import TauCeti.CategoryTheory.Monoidal.EqToHom
+import TauCeti.CategoryTheory.Monoidal.EqToHom
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Identity
+import TauCeti.CategoryTheory.EqToHom
 
 /-!
 # Pullback of graded quasicoherent algebras

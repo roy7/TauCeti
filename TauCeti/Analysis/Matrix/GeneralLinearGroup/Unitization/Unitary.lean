@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Polar
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.Polar
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitization
+public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.StableComponent.Basic
+public import Mathlib.Analysis.CStarAlgebra.Unitization
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Unitary representatives of `K₁` of a nonunital C⋆-algebra

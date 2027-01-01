@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.Coquasitriangular
+import TauCeti.Algebra.Coalgebra.Convolution
 
 /-!
 # The antipode formulas for coquasitriangular structures

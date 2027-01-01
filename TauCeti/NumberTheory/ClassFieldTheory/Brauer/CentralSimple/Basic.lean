@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.CrossedProduct.Comparison
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Basic
 import TauCeti.Algebra.CrossedProduct.Comap
+public import TauCeti.Algebra.CrossedProduct.Cohomology
 
 /-!
 # The cohomological Brauer group is the Brauer group of central simple algebras

@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Lie.Functor
 public import Mathlib.Algebra.Lie.Abelian
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
 import TauCeti.Geometry.Lie.Exponential.Generation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Commuting Lie algebras integrate to commuting images

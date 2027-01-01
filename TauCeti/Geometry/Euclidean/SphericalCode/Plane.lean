@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Euclidean.SphericalCode.LinearProgramming
+import TauCeti.Geometry.Euclidean.SphericalCode.LinearProgramming
+public import TauCeti.Geometry.Euclidean.SphericalCode.Basic
+import TauCeti.Analysis.SpecialFunctions.Zonal.Fischer
+public import Mathlib.RingTheory.Polynomial.Chebyshev
 
 /-!
 # The kissing number of the plane

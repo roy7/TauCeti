@@ -6,7 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LocalEquality
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LocalEquality
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Unimodular
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Naturality
 
 /-!
 # Zariski-local fibers of projective orbit morphisms

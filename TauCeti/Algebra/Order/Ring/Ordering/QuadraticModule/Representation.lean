@@ -10,6 +10,16 @@ import Mathlib.Algebra.Order.Archimedean.Basic
 import Mathlib.LinearAlgebra.SesquilinearForm.Basic
 import TauCeti.Algebra.Algebra.Basic
 import TauCeti.Algebra.Algebra.NatCast
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Field.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Pure states are characters, and the representation theorem

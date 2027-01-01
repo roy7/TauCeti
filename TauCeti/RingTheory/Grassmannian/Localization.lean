@@ -11,9 +11,10 @@ public import Mathlib.RingTheory.Flat.Localization
 public import Mathlib.RingTheory.LocalProperties.FinitePresentation
 public import Mathlib.RingTheory.Localization.BaseChange
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
-public import TauCeti.Algebra.Module.LocalizedModule.Submodule
-public import TauCeti.LinearAlgebra.TensorProduct.Tower
-public import TauCeti.RingTheory.Grassmannian.Basic
+import TauCeti.Algebra.Module.LocalizedModule.Submodule
+import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.RingTheory.Grassmannian.Basic
+public import Mathlib.RingTheory.Grassmannian
 
 /-!
 # Points of the Grassmannian are Zariski-local

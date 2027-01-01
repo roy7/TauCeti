@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 public import TauCeti.Geometry.Manifold.MFDeriv.Basic
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 
 /-!
 # The metric induced by an immersion into a Riemannian manifold

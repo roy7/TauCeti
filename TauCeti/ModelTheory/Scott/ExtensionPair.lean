@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.BackAndForth.ExtensionPair
+import TauCeti.ModelTheory.BackAndForth.ExtensionPair
 public import TauCeti.ModelTheory.Scott.Rank
+public import Mathlib.ModelTheory.PartialEquiv
 
 /-!
 # Internal Scott rank of structures with the self-extension property

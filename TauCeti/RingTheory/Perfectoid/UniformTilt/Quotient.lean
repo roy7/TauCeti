@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.Complete
+import TauCeti.RingTheory.Perfectoid.Complete
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Plus
 import Mathlib.Algebra.CharP.Basic
+public import TauCeti.RingTheory.Perfectoid.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Quotients of the integral tilt

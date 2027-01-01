@@ -14,6 +14,7 @@ import TauCeti.FieldTheory.Finite.Irreducible
 import TauCeti.FieldTheory.Finite.PowerSums
 import TauCeti.FieldTheory.RatFunc.Basic
 import Mathlib.Tactic.LinearCombination
+import TauCeti.RingTheory.Polynomial.DegreeLT
 
 /-!
 # Depth-one power sums over monic polynomials

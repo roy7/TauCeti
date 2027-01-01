@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Product.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
-public import TauCeti.Data.Finsupp.OrderedCoupling.Uniqueness
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
+import TauCeti.Data.Finsupp.OrderedCoupling.Uniqueness
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Coordinate projections of a realized ordered product

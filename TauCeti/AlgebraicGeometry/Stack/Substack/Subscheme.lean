@@ -9,6 +9,7 @@ public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 public import Mathlib.CategoryTheory.Subobject.Basic
 public import TauCeti.AlgebraicGeometry.Stack.Substack.Subsheaf
 import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Substacks and invariant subschemes of an atlas

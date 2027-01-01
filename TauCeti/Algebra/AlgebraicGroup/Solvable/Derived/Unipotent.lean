@@ -5,13 +5,18 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.CharacterKernel
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Character
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Connected
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Solvable.CharacterKernel
+import TauCeti.Algebra.AlgebraicGroup.Derived.Character
+import TauCeti.Algebra.AlgebraicGroup.Derived.Connected
+import TauCeti.Algebra.AlgebraicGroup.Derived.Smooth
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.ClosedSubgroup
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Reduced
+public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.GroupTheory.Solvable
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The derived subgroup of a connected solvable group is unipotent

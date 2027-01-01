@@ -7,6 +7,7 @@ module
 
 public import TauCeti.ModelTheory.Infinitary.ConstantInstances
 public import TauCeti.ModelTheory.Infinitary.Satisfiability
+import TauCeti.ModelTheory.Term.Constants
 
 /-!
 # Consistency properties

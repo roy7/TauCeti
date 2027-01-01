@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Opens
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Opens
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Christoffel.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Geodesic equations on open subsets of normed spaces

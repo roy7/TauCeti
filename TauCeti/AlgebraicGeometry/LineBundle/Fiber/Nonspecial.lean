@@ -5,7 +5,7 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.BaseChange.Canonical
+import TauCeti.AlgebraicGeometry.Cohomology.BaseChange.Canonical
 public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
 public import TauCeti.AlgebraicGeometry.LineBundle.BaseIdeal.Basic
 import TauCeti.AlgebraicGeometry.Cohomology.Fiber.Semicontinuity
@@ -17,6 +17,8 @@ import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
 import TauCeti.AlgebraicGeometry.Modules.BaseStalk
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.RingTheory.LocalProperties.Fiber
+import TauCeti.AlgebraicGeometry.LineBundle.Stalk
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The rank-one nonspecial locus of a line bundle on a family

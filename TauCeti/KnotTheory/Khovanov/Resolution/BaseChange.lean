@@ -8,6 +8,9 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 public import TauCeti.KnotTheory.Khovanov.BaseChange
 public import TauCeti.KnotTheory.Khovanov.Resolution.Cube
+public import TauCeti.CategoryTheory.Functor.OfCubeEdges
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Coefficient change for the Khovanov cube of resolutions

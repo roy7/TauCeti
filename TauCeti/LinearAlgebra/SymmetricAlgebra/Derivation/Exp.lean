@@ -9,6 +9,8 @@ public import Mathlib.RingTheory.Nilpotent.Exp
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.OfEnd
 public import TauCeti.RingTheory.Derivation.TaylorExp
 import TauCeti.RingTheory.Derivation.LocallyNilpotent
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import TauCeti.RingTheory.Derivation.Basic
 
 /-!
 # Exponentials of nilpotent endomorphisms on a symmetric algebra

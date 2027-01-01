@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Brown
-public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Face
+import TauCeti.Geometry.Manifold.Boundary.Collar.Brown
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Face
 import TauCeti.Dynamics.Flow.Basic
 import TauCeti.Geometry.Manifold.Morse.Stable.OneDimensional
 import TauCeti.Order.Interval.Set.Basic
 import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Face.Basic
+public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Basic
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Collars of the boundaries of the Latour cells

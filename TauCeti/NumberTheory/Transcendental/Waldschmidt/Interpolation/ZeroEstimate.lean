@@ -7,11 +7,17 @@ module
 
 public import TauCeti.Algebra.Module.Submodule.Saturation
 public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Component
-public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Coordinates
-public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Stabilizer.Dimension
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Coordinates
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Stabilizer.Dimension
 import TauCeti.Data.Set.Card
 import TauCeti.LinearAlgebra.Quotient.IntPointCard
 import TauCeti.RingTheory.Nullstellensatz
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Obstruction
+public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Residual
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Degree
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Orbit
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.VanishingIdeal
+import TauCeti.RingTheory.Derivation.Ideal
 
 /-!
 # Philippon's inequality at a component, and the zero estimate of the rank argument

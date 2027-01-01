@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
 public import TauCeti.Topology.PathSpace.Moore.Pullback
 public import TauCeti.Topology.PathSpace.Moore.Replacement.Basic
 import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv

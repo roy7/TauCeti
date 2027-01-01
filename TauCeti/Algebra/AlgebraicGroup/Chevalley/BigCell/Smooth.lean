@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Isomorphism
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Isomorphism
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Dense
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Open
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Blocks
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.WeightDegree
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Smoothness of the integral big cell

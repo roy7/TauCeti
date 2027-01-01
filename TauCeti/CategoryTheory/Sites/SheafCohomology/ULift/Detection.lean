@@ -9,14 +9,19 @@ public import Mathlib.Algebra.Homology.DerivedCategory.Ext.MapAdjunction
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
 public import Mathlib.CategoryTheory.Sites.Equivalence
 public import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Detection
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Equivalence
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.FreeYoneda
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Detection
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Equivalence
+import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.FreeYoneda
 
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Functor
 import TauCeti.CategoryTheory.Sites.SheafCohomology.DisjointSections
 import TauCeti.CategoryTheory.Sites.SheafCohomology.LocalVanishing
 import TauCeti.CategoryTheory.Yoneda
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeYoneda
+import TauCeti.Algebra.Homology.Ext.Basic
+public import TauCeti.CategoryTheory.Sites.Preadditive
+public import Mathlib.CategoryTheory.Sites.CoversTop.Basic
 
 /-!
 # Detecting cohomology classes with universe-lifted coefficients

@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Algebra.Equiv
 public import Mathlib.CategoryTheory.Monoidal.Linear
 public import Mathlib.CategoryTheory.Monoidal.Transport
-public import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Linear.Endomorphism
+public import Mathlib.CategoryTheory.HomCongr
 
 /-!
 # Objects of a category placed in a degree

@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.Field
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.QuadraticConjugate
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.Conjugate
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Weber
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Division values generate the modular value field

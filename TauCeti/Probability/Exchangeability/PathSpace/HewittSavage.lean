@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Exchangeability.PathSpace.Exchangeable.Sigma
-public import TauCeti.Probability.Exchangeability.PathSpace.Law.Bridge
-public import TauCeti.Probability.Exchangeability.IID
+import TauCeti.Probability.Exchangeability.PathSpace.Law.Bridge
+import TauCeti.Probability.Exchangeability.IID
 -- Public: `cylinder` appears in the hypothesis of `measure_eq_zero_or_one_of_exchangeableSigma`.
 public import Mathlib.MeasureTheory.Constructions.Cylinders
 -- Non-public: used only inside proofs.
@@ -15,6 +15,9 @@ import TauCeti.MeasureTheory.Constructions.Cylinder.Approximation
 import TauCeti.Algebra.GroupAction.FiniteSupportPerm
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.MeasureTheory.Measure.ZeroOne
+public import TauCeti.Probability.Exchangeability.PathSpace.Law.Basic
+public import Mathlib.Probability.IdentDistrib
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Hewitt–Savage zero-one law

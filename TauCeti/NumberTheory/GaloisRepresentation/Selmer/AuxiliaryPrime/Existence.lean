@@ -5,17 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.ContinuousExistence
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.ContinuousExistence
 public import TauCeti.NumberTheory.GaloisRepresentation.Selmer.AuxiliaryPrime.Basic
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Chebotarev
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Cyclotomic
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Root
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Chebotarev
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Cyclotomic
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Root
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Above.Basic
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Tame.Artin.Symbol
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Tame.Existence
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CharacterExtension
-public import TauCeti.RingTheory.Valuation.Discrete.DiscreteLog
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Tame.Artin.Symbol
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Tame.Existence
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CharacterExtension
+import TauCeti.RingTheory.Valuation.Discrete.DiscreteLog
 
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.FieldTheory.Kummer.Degree
@@ -23,6 +23,10 @@ import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Kummer
 import TauCeti.NumberTheory.NumberField.CMField.Split.PlaceAvoidance
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 import TauCeti.RingTheory.DedekindDomain.SInteger.Rank
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.RingTheory.Frobenius
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Auxiliary primes with a prescribed Frobenius element

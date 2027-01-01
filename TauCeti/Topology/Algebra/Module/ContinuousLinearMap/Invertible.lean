@@ -10,7 +10,7 @@ public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 public import Mathlib.Topology.Algebra.Module.Equiv.Prod
 public import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Restrict
-public import TauCeti.Topology.Algebra.Module.Equiv.SMul
+import TauCeti.Topology.Algebra.Module.Equiv.SMul
 import Mathlib.LinearAlgebra.Dimension.Finite
 import Mathlib.LinearAlgebra.StdBasis
 import Mathlib.Tactic.Abel

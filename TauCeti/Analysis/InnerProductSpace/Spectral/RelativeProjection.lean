@@ -7,13 +7,20 @@ module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.Signature
 public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
-public import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Smooth
-public import TauCeti.Analysis.InnerProductSpace.Spectral.Projection
-public import TauCeti.Analysis.InnerProductSpace.Spectral.Relative
+import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Smooth
+import TauCeti.Analysis.InnerProductSpace.Spectral.Projection
+import TauCeti.Analysis.InnerProductSpace.Spectral.Relative
 import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
 import TauCeti.Analysis.Normed.Operator.Bilinear
 import TauCeti.Topology.Algebra.Module.BilinearForm
+public import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Basic
+public import TauCeti.LinearAlgebra.BilinearForm.RelativeEigenspace
+import TauCeti.Analysis.InnerProductSpace.Dual
+import TauCeti.Analysis.Calculus.Bilinear
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Negative spectral projections of a form relative to a metric

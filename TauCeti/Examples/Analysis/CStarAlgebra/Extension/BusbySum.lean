@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Extension.Busby.Sum
-public import TauCeti.Analysis.CStarAlgebra.Multiplier.CompactOperator.Basic
+import TauCeti.Analysis.CStarAlgebra.Multiplier.CompactOperator.Basic
 import TauCeti.Analysis.CStarAlgebra.Multiplier.CompactOperator.CuntzFamily
+public import TauCeti.Analysis.Normed.Operator.Compact.Calkin
 
 /-!
 # Sums of Busby invariants along incomplete pairs of isometries

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.JamesReducedProduct.Basic
 public import TauCeti.Topology.Category.TopPair.FatWedge
-public import TauCeti.Topology.Category.TopPair.Quotient
+import TauCeti.Topology.Category.TopPair.Quotient
 import TauCeti.Topology.Homeomorph.SetCongr
 
 /-!

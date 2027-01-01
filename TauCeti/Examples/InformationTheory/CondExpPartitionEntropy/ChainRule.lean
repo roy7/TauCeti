@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.CondExpPartitionEntropy.ChainRule
+import TauCeti.InformationTheory.CondExpPartitionEntropy.ChainRule
 public import Mathlib.MeasureTheory.Measure.Count
+public import TauCeti.InformationTheory.CondExpPartitionEntropy
 
 /-!
 # Worked examples: the conditional chain rule

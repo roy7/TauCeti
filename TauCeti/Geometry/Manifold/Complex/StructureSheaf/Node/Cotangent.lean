@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.Ideal.Cotangent.LocalRing
 import TauCeti.LinearAlgebra.Basis.Semilinear
 import TauCeti.Analysis.Normed.Module.FiniteDimension
 import Mathlib.RingTheory.Finiteness.Prod
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # The cotangent space of an analytic node

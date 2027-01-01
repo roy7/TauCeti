@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.FundamentalDiscriminant
-public import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.GenusCharGroup
-public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Real.FixedField
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.MaximalRealSubfield
+import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.FundamentalDiscriminant
+import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.GenusCharGroup
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Real.FixedField
+import TauCeti.NumberTheory.NumberField.Cyclotomic.MaximalRealSubfield
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.MaximalRealSubfield
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Real.Basic
+public import TauCeti.NumberTheory.DirichletCharacter.Even
+public import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Dirichlet.Group
+public import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
 
 /-!
 # The candidate genus field as a cyclotomic character subfield

@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Scheme.Henselization
 public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.Henselian
+import TauCeti.AlgebraicGeometry.ResidueField
 
 /-!
 # Nisnevich coverings and henselizations of local rings

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.ODE.Basic
-public import TauCeti.Analysis.ODE.OneStep.Convergence
+import TauCeti.Analysis.ODE.OneStep.Convergence
 import Mathlib.Topology.UniformSpace.HeineCantor
 import TauCeti.Analysis.Calculus.MeanValue
+public import TauCeti.Analysis.ODE.OneStep.Basic
+import TauCeti.Analysis.ODE.Gronwall.Discrete
 
 /-!
 # Consistency implies convergence

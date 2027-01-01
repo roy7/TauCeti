@@ -9,6 +9,7 @@ public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import TauCeti.Analysis.InnerProductSpace.BorelCalculus.DiagonalMeasure
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Vector
 import TauCeti.Probability.Moments.CompactDeterminacy
+import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-!
 # The scalar spectral measure of a matrix as a diagonal measure

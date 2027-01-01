@@ -13,6 +13,7 @@ import TauCeti.NumberTheory.NumberField.NormResidueSymbol.ProductFormula
 import TauCeti.NumberTheory.NumberField.NormResidueSymbol.Tame
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Basic
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The general power reciprocity law

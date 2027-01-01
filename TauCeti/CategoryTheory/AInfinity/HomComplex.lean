@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.GradedCochainComplex
+import TauCeti.Algebra.Homology.GradedCochainComplex
 public import TauCeti.CategoryTheory.AInfinity.Basic
+public import Mathlib.Algebra.Homology.HomologicalComplex
 
 /-!
 # The Hom complexes of an `A∞` category

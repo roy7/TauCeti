@@ -14,6 +14,7 @@ import TauCeti.Analysis.InnerProductSpace.GramSchmidt.Unitriangular
 import TauCeti.Analysis.Normed.MulAction
 import TauCeti.Data.Fin.Basic
 import TauCeti.LinearAlgebra.Span.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Size reduction and the existence of LLL-reduced bases

@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CosetExpansion
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CosetExpansion
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalCoset
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
-public import TauCeti.Topology.Algebra.RestrictedProduct.Finprod
-public import TauCeti.Topology.Algebra.RestrictedProduct.Pi
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+import TauCeti.Topology.Algebra.RestrictedProduct.Finprod
+import TauCeti.Topology.Algebra.RestrictedProduct.Pi
 
 /-!
 # Factorisation of test functions on the finite adeles over the places

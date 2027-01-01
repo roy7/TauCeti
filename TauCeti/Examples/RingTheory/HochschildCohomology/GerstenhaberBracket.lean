@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Polynomial.Derivation
 public import TauCeti.RingTheory.HochschildCohomology.CupProduct.Derivations
-public import TauCeti.RingTheory.HochschildCohomology.GerstenhaberBracket
+import TauCeti.RingTheory.HochschildCohomology.GerstenhaberBracket
+public import TauCeti.LinearAlgebra.Multilinear.Comp.Gerstenhaber
 
 /-!
 # The Gerstenhaber bracket in low degrees

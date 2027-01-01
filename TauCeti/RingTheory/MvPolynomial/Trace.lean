@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.LinearSubst
-public import TauCeti.RingTheory.Polynomial.Dickson
+import TauCeti.RingTheory.Polynomial.Dickson
 public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.Algebra.Group.Conj
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
@@ -16,6 +16,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugacy.TriangularFinTw
 import Mathlib.Algebra.Group.Units.Opposite
 import Mathlib.RingTheory.Localization.FractionRing
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import Mathlib.RingTheory.Polynomial.Dickson
 
 /-!
 # Traces of linear substitution on binary forms

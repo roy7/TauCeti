@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Representations that are indecomposable modules

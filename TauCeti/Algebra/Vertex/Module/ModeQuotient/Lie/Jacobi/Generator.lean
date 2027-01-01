@@ -5,9 +5,12 @@ Authors: Fedor K. Popov, jcguu95
 -/
 module
 
-public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Jacobi.Expansion
+import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Jacobi.Expansion
 import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Jacobi.Depth
 import TauCeti.Algebra.BigOperators.Finset.Range
+public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Bracket
+import TauCeti.Algebra.Vertex.Truncation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Leibniz identity on mode generators

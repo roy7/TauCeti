@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Tower.SmoothEquivalence.CentralCharacter.Twist
-public import TauCeti.Algebra.Lie.Current.CompletedCoordinateAction
+import TauCeti.Algebra.Lie.Current.CompletedCoordinateAction
 public import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.Basic
 public import TauCeti.Algebra.Lie.Current.MaurerCartan.Action
 

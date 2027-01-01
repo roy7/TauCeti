@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.EuclideanLin
-public import TauCeti.Topology.Algebra.OrthogonalGroup
+import TauCeti.Topology.Algebra.OrthogonalGroup
 public import TauCeti.Topology.Grassmannian.SphereBundle.Basic
 import TauCeti.Geometry.Sphere.Equator
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Orbit maps of the rotation group on the sphere

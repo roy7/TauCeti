@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Homotopy.Basic
 public import TauCeti.Topology.CWComplex.Classical.CWType
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
 public import TauCeti.Topology.Constructions.ReducedSuspension
 public import TauCeti.Topology.Homotopy.Extension.Basic
 import TauCeti.AlgebraicTopology.Homotopy.CWType.Polyhedron

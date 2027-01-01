@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Holomorphic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Holomorphic
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The twisted slash sum of a holomorphic function is holomorphic

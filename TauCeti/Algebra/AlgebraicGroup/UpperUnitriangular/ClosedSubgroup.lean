@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.ValuePoints
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.ValuePoints
 public import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.Exponential
 public import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.Tangent
+import TauCeti.LinearAlgebra.Matrix.Exponential.UpperTriangular
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Closed subgroups of the upper-unitriangular group in exponential coordinates

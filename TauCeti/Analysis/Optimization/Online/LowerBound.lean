@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.Optimization.Online.Regret
 public import Mathlib.Analysis.Real.Sqrt
-public import TauCeti.Analysis.Normed.Module.RademacherSum.SimpleRandomWalk
+import TauCeti.Analysis.Normed.Module.RademacherSum.SimpleRandomWalk
 import Mathlib.Algebra.Order.Module.Basic
+import TauCeti.Analysis.Normed.Module.RademacherSum.Signs
+public import Mathlib.Algebra.GroupWithZero.Units.Fintype
 
 /-!
 # A lower bound on the regret of online linear optimization

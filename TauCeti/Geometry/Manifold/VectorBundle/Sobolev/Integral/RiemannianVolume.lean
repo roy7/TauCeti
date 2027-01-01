@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.DualDensity
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Trivial
 import TauCeti.Topology.Algebra.Module.Complement
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The integral of Sobolev functions on a compact Riemannian manifold

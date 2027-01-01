@@ -9,12 +9,12 @@ public import Mathlib.Algebra.Homology.GrothendieckAbelian
 public import Mathlib.Algebra.Homology.HomotopyCategory.HomComplex
 public import Mathlib.Algebra.Homology.HomotopyCategory.KInjective
 public import Mathlib.CategoryTheory.MorphismProperty.TransfiniteComposition
-public import TauCeti.Algebra.Homology.CochainComplex.AcyclicSubcomplex
+import TauCeti.Algebra.Homology.CochainComplex.AcyclicSubcomplex
 public import TauCeti.CategoryTheory.MorphismProperty.Cokernel
 
 import Mathlib.Algebra.Homology.ShortComplex.Pullback
 import Mathlib.CategoryTheory.SmallObject.TransfiniteCompositionLifting
-import Mathlib.Order.TransfiniteIteration
+public import Mathlib.Order.TransfiniteIteration
 import TauCeti.Algebra.Homology.HomologicalComplex.Colimits
 import TauCeti.Algebra.Homology.HomologySequenceLemmas
 import TauCeti.Algebra.Homology.ModelCategory.Injective

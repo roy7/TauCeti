@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Blowup.Tower.Basic
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Pullback
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Pullback
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 import TauCeti.AlgebraicGeometry.Blowup.Modification
@@ -16,6 +16,13 @@ import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Affine
 import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
 import TauCeti.AlgebraicGeometry.VectorBundle.Functoriality
+import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Pullback
+import TauCeti.AlgebraicGeometry.Blowup.Cohomology
+public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Basic
+import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Towers of blowups at regular points of surfaces

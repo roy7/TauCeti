@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Combinatorics.Matroid.Loop
 public import TauCeti.Geometry.Toric.Algebraic.Lattice.QuotientByConstants
-public import TauCeti.Geometry.Toric.Algebraic.Ray.Face
+import TauCeti.Geometry.Toric.Algebraic.Ray.Face
 import TauCeti.LinearAlgebra.Basis.ChainIndicator
+public import TauCeti.Geometry.Toric.Algebraic.Regular
+import TauCeti.Geometry.Convex.Cone.Face.Simplicial
 
 /-!
 # Cones of matroid order filters

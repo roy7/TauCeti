@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ChainSystem.Gauge
-public import TauCeti.Geometry.Manifold.Morse.DG.Representing
+import TauCeti.Geometry.Manifold.Morse.DG.Representing
+public import TauCeti.Geometry.Manifold.Morse.DG.TwistedComplex
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The DG Morse complex under a gauge transformation of the chain system

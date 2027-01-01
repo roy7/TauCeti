@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Algebra.PointsAction
-public import TauCeti.Algebra.Coalgebra.Comodule.Eigenvalue
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
-public import TauCeti.LinearAlgebra.Eigenspace.AlgHom
+import TauCeti.Algebra.Coalgebra.Comodule.Algebra.PointsAction
+import TauCeti.Algebra.Coalgebra.Comodule.Eigenvalue
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
+import TauCeti.LinearAlgebra.Eigenspace.AlgHom
 import TauCeti.LinearAlgebra.Eigenspace.Separation
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Dual
+public import Mathlib.LinearAlgebra.Charpoly.Basic
+public import Mathlib.RingTheory.TensorProduct.Free
 
 /-!
 # Eigenvalues of points in faithful representations

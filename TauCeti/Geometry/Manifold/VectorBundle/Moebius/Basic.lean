@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Moebius
-public import TauCeti.Topology.VectorBundle.Coordinates
-public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Topology.VectorBundle.Coordinates
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import TauCeti.Analysis.Complex.Circle.Basic
 
 /-!
 # The smooth Möbius line bundle

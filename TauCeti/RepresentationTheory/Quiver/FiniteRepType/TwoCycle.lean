@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Embedding
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Embedding
 import TauCeti.RepresentationTheory.Quiver.OneLoop.FiniteRepType
+public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.RingTheory.Polynomial.Truncated.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Opposite arrows obstruct finite representation type

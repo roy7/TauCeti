@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
 import TauCeti.Analysis.Complex.Beltrami.Isothermal
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Tactic.NormNum
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples: smooth isothermal comparisons

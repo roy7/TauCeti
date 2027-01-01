@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Hardy.Radial.Sharp
+import TauCeti.Analysis.Calculus.Hardy.Radial.Sharp
 public import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.Analysis.Calculus.Deriv.Mul
+import TauCeti.Analysis.Calculus.Hardy.Radial.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Stability of polar quadratic forms

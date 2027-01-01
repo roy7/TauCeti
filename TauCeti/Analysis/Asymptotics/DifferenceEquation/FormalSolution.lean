@@ -13,6 +13,7 @@ public import TauCeti.Analysis.Asymptotics.Expansion.Basic
 import TauCeti.Analysis.Asymptotics.TruncatedPowerSeries
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.RingTheory.PowerSeries.Trunc
+import Mathlib.Analysis.LocallyConvex.WithSeminorms
 
 /-!
 # Formal solutions of second-order linear difference equations

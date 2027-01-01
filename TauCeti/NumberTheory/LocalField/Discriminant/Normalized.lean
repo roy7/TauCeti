@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LocalField.Discriminant.Basic
 import TauCeti.NumberTheory.LocalField.Different.Tower
+import TauCeti.NumberTheory.LocalField.Different.AlgEquiv
 
 /-!
 # The normalized different of a local extension

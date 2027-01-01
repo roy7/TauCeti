@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.KrullDimension
-public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
 import Mathlib.Algebra.Ring.GeomSum
 import Mathlib.Algebra.BigOperators.Pi
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Units
 import TauCeti.Order.KrullDimension
+public import Mathlib.Combinatorics.Enumerative.IncidenceAlgebra
 
 /-!
 # Finite geometric inversion in an incidence algebra

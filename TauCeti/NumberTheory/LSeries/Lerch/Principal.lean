@@ -5,11 +5,13 @@ Authors: Tau Ceti
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.Lerch.Differential
+import TauCeti.NumberTheory.LSeries.Lerch.Differential
 public import TauCeti.NumberTheory.LSeries.Lerch.Integral
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
+public import TauCeti.Analysis.SpecialFunctions.Eulerian
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # The principal branch of the Lerch transcendent

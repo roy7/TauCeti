@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Chamber
-public import TauCeti.LinearAlgebra.RootSystem.DualAction.BaseChange
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Chamber
+import TauCeti.LinearAlgebra.RootSystem.DualAction.BaseChange
 public import TauCeti.LinearAlgebra.RootSystem.DualAction.Smooth
 public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Integrality
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.DominantRepresentative
@@ -17,6 +17,9 @@ import TauCeti.GroupTheory.Perm.Basic
 import TauCeti.LinearAlgebra.RootSystem.DualAction.LeviKernel
 import TauCeti.LinearAlgebra.RootSystem.Indivisible
 import TauCeti.RepresentationTheory.Coinvariants.Quotient
+public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Hom
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.RepresentationTheory.Coinvariants
 
 /-!
 # The Hodge invariants of a cocharacter

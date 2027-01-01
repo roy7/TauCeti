@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.FiniteSum
-public import TauCeti.Analysis.Green.WindingWeight.Cycle
+import TauCeti.Analysis.Green.FiniteSum
+import TauCeti.Analysis.Green.WindingWeight.Cycle
 import TauCeti.Analysis.Green.AbsolutelyContinuous
 import TauCeti.Analysis.Contour.Winding.Number.Reparam
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Reparam
 import TauCeti.Analysis.Convex.Segment.Basic
+public import TauCeti.Analysis.Green.Basic
+public import TauCeti.Analysis.Contour.Cycle.Winding
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Winding-weighted Green for contour cycles

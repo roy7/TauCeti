@@ -7,7 +7,10 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.OrderAt
 public import Mathlib.Topology.Algebra.MvPolynomial
-public import TauCeti.Topology.LocallyConstant.Preconnected
+import TauCeti.Topology.LocallyConstant.Preconnected
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Constant ambient order passes to polynomial factors

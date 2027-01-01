@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.FractionField
-public import TauCeti.RingTheory.Huber.Padic.Basic
+import TauCeti.RingTheory.Huber.Padic.Basic
 public import TauCeti.RingTheory.WittVector.IntervalRing.Subinterval
 public import TauCeti.RingTheory.WittVector.PadicInt
 

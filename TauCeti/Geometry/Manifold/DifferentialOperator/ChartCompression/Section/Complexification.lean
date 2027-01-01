@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 public import TauCeti.Geometry.Manifold.ContMDiffMap.CompLeftLinearMap
 public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Section
 public import TauCeti.Geometry.Manifold.VectorBundle.Complexification
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sections of a complexified vector bundle, read in a chart and a frame

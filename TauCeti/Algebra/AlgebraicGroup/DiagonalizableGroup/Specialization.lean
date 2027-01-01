@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 import TauCeti.Algebra.Bialgebra.BaseChange
@@ -13,6 +13,7 @@ import TauCeti.Algebra.MonoidAlgebra.SubalgebraCoefficients
 import TauCeti.RingTheory.FiniteType.PointSeparation
 import TauCeti.RingTheory.TensorProduct.DirectLimitFG
 import TauCeti.RingTheory.TensorProduct.Maps
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.FiniteType
 
 /-!
 # Specializing split diagonalizable subgroups to an algebraically closed field

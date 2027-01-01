@@ -8,6 +8,10 @@ module
 public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.FiniteGraph
 import Mathlib.Probability.Distributions.Bernoulli
 import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Pullback.Basic
+import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Constant
+import TauCeti.Combinatorics.DenseGraphLimits.Graphon.OfMatrix
+import TauCeti.Combinatorics.DenseGraphLimits.AEEqFun.Basic
+import TauCeti.Combinatorics.SimpleGraph.Counting
 
 /-!
 # Atomic regressions for the map form of the cut distance

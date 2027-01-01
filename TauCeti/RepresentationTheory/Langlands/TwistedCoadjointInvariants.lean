@@ -12,6 +12,9 @@ public import TauCeti.NumberTheory.GaloisRepresentation.Unramified.WeilCharacter
 public import TauCeti.RepresentationTheory.Character.Twist
 import TauCeti.Algebra.Regular.NatCast
 import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Coadjoint.Scaled
+import TauCeti.RepresentationTheory.Dual
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Nilpotence of the twisted coadjoint invariants of Langlands parameters

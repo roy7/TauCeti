@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
+import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
 public import TauCeti.MeasureTheory.Function.Lp.Linfty.Sigma
+public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Basic
+import TauCeti.MeasureTheory.Measure.Restrict
 
 /-!
 # Restriction of complex interpolation norms to a support

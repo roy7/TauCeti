@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Induction
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Permutation.Augmentation
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Permutation.Augmentation
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
 public import TauCeti.RepresentationTheory.Symmetric.Standard
 import TauCeti.GroupTheory.GroupAction.Transitive
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The natural permutation class of a symmetric group

@@ -7,6 +7,9 @@ module
 
 import TauCeti.Algebra.Group.Semiconj
 public import TauCeti.Analysis.InnerProductSpace.Modular.BorelPhase
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.ExpGroup
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The spectral group of the modular ratio

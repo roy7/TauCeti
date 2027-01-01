@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.BooleanCube.Noise.Basic
+import TauCeti.Analysis.Fourier.BooleanCube.Noise.Basic
 public import TauCeti.Analysis.Fourier.BooleanCube.Noise.Stability
 import TauCeti.Algebra.BigOperators.Expect
 import TauCeti.Analysis.SpecialFunctions.Pow.Real

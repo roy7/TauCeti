@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CombinatorialMap.Mobile
-public import TauCeti.Combinatorics.CombinatorialMap.SuccessorClosure.Distance
-public import TauCeti.Examples.Combinatorics.CombinatorialMap.SuccessorClosure.Successor
+import TauCeti.Combinatorics.CombinatorialMap.Mobile
+import TauCeti.Combinatorics.CombinatorialMap.SuccessorClosure.Distance
+import TauCeti.Examples.Combinatorics.CombinatorialMap.SuccessorClosure.Successor
 import TauCeti.Combinatorics.SimpleGraph.Metric
+public import TauCeti.Examples.Combinatorics.CombinatorialMap.ContourMap
+public import TauCeti.Combinatorics.CombinatorialMap.LabelledTree
 
 /-!
 # Examples of lower bounds for distances in the closure of labelled corners

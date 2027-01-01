@@ -6,15 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.Module
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.BilinMap
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.BilinMap
 public import Mathlib.Algebra.Lie.Abelian
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Bilinear
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Bilinear
 public import TauCeti.Topology.VectorBundle.Associated.Metric
 import Mathlib.Analysis.Calculus.ContDiff.Basic
 import TauCeti.Analysis.InnerProductSpace.IsometricSMul
 import TauCeti.Geometry.Lie.Subgroup.Commutative
 import TauCeti.Topology.Algebra.Lie.Bracket
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 
 /-!
 # The adjoint bundle of a principal bundle

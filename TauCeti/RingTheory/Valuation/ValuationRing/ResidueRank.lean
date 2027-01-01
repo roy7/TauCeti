@@ -7,13 +7,14 @@ module
 
 public import Mathlib.LinearAlgebra.Dimension.Localization
 public import Mathlib.RingTheory.Valuation.ValuationRing
-public import TauCeti.RingTheory.Flat.ResidueBasis
+import TauCeti.RingTheory.Flat.ResidueBasis
 
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.RingTheory.LocalRing.Module
 import TauCeti.RingTheory.Flat.TorsionFree
 import TauCeti.RingTheory.Valuation.ValuationRing.Free
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 
 /-!
 # Residue dimension of torsion-free modules over a valuation ring

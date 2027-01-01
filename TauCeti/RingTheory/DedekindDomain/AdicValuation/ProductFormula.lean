@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.RingTheory.DedekindDomain.Factorization
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import Mathlib.Algebra.FiniteSupport.Basic
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # The finite-place product formula for normalized absolute values on adic completions

@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Subalgebra.Basic
-public import TauCeti.Algebra.Cluster.Seed.Reindex
+import TauCeti.Algebra.Algebra.Subalgebra.Basic
+import TauCeti.Algebra.Cluster.Seed.Reindex
 public import TauCeti.Algebra.Cluster.Seed.UpperBound.Basic
-public import TauCeti.Algebra.Cluster.Seed.Word
-public import TauCeti.RingTheory.Localization.Subalgebra.AdjoinInv
+import TauCeti.Algebra.Cluster.Seed.Word
+import TauCeti.RingTheory.Localization.Subalgebra.AdjoinInv
 
 /-!
 # Cluster algebras and upper cluster algebras of realized seeds

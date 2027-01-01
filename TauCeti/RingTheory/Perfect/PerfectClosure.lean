@@ -14,6 +14,7 @@ import TauCeti.Algebra.CharP.Frobenius.Flat
 import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.Perfect.IsPRadical.Basic
 import TauCeti.RingTheory.RingHom.Flat
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Perfect closures of flat algebras over a perfect ring

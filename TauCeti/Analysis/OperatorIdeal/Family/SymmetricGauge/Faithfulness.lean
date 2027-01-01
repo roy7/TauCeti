@@ -9,6 +9,8 @@ import TauCeti.Analysis.InnerProductSpace.Small
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Diagonal
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Isometry
 public import TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge
+import TauCeti.Data.Finsupp.Antitone
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Faithfulness of induced symmetric operator-ideal families

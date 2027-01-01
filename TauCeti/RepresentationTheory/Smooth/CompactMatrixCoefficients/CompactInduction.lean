@@ -9,6 +9,9 @@ public import TauCeti.RepresentationTheory.Smooth.CompactInduction
 public import TauCeti.RepresentationTheory.Smooth.CompactMatrixCoefficients
 import TauCeti.RepresentationTheory.Smooth.CompactInduction.Sections
 import TauCeti.Topology.Algebra.Group.Quotient.Compact
+import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Admissible compactly induced representations are compact modulo the centre

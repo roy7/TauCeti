@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.LevelOne
 public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.ModularInvariant
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Meromorphic
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Meromorphic
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+public import TauCeti.Analysis.Complex.RiemannSurface.Meromorphic
+import TauCeti.Geometry.Manifold.Complex.Chart
 
 /-!
 # The modular invariant on the compactified level-one quotient

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Map
+import TauCeti.Geometry.Manifold.DeRham.Map
 public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.RiemannSphere
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.RiemannSphere
 import TauCeti.AlgebraicTopology.Cohomology.Sphere.SelfProduct
 import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Equiv
 import TauCeti.Topology.Compactification.OnePoint.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import TauCeti.Geometry.Manifold.Complex.Orientation
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The second de Rham cohomology of `S² × S²` and its ruling periods

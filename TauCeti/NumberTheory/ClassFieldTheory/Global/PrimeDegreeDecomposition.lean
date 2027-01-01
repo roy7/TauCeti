@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassField
+import TauCeti.NumberTheory.ClassFieldTheory.ClassField
 public import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 import TauCeti.NumberTheory.ClassFieldTheory.Global.FrobeniusGeneration
 import TauCeti.NumberTheory.NumberField.LocalGlobal.AbsoluteGaloisGroup
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.FieldTheory.IntermediateField.ScalarTower
+public import TauCeti.FieldTheory.IsSepClosed
+public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A place of full local degree in a prime-degree Galois extension

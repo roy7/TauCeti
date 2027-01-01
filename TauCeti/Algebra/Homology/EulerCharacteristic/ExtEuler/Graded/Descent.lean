@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Additivity
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Additivity
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Basic
+public import TauCeti.CategoryTheory.GrothendieckGroup.Exact
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Preliminary exact-K₀ descent of the graded Ext-Euler characteristic

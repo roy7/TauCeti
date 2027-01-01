@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.QuasiPeriodic.ShiftedSeries
+import TauCeti.Analysis.Complex.QuasiPeriodic.ShiftedSeries
 public import Mathlib.Data.Matrix.Mul
 import TauCeti.Analysis.Complex.UpperHalfPlane.InversionBounds
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 import TauCeti.Analysis.Normed.Group.Basic
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # A horocycle bound from automorphy under `S` and retained coefficients

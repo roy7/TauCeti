@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.PolyhedralComplex.Chamber
-public import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Germ
+import TauCeti.Geometry.Convex.PolyhedralComplex.Chamber
+import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Germ
 import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Word
 import TauCeti.Geometry.ScatteringDiagram.Path.Meridian
 import TauCeti.Geometry.ScatteringDiagram.WallSubcomplex
 import Mathlib.Algebra.Module.LinearMap.DivisionRing
+public import TauCeti.Geometry.ScatteringDiagram.Path.Basic
+public import TauCeti.Geometry.Convex.PolyhedralComplex.Basic
 
 /-!
 # Paths in polyhedral complexes

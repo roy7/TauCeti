@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Cosphere.Symplectization
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Domain
-public import TauCeti.Geometry.Symplectic.Liouville.Graph.ContactForm
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Cosphere.Symplectization
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Domain
+import TauCeti.Geometry.Symplectic.Liouville.Graph.ContactForm
 public import TauCeti.Geometry.Symplectic.Liouville.Graph.Level
 public import TauCeti.Geometry.Symplectic.Liouville.Graph.Region
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.EulerField
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Codisc
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import TauCeti.Topology.FiberBundle.Separation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Liouville graphs over the unit cosphere bundle

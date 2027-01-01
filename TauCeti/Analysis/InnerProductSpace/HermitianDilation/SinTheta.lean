@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HermitianDilation.Norm
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.SinTheta.Pairwise
+import TauCeti.Analysis.InnerProductSpace.HermitianDilation.Norm
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.SinTheta.Pairwise
+public import TauCeti.Analysis.InnerProductSpace.Projection.PrincipalAngle
+public import TauCeti.Analysis.InnerProductSpace.HermitianDilation.Basic
+public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The pairwise `π / 2` `sin Θ` theorem for Hermitian dilations

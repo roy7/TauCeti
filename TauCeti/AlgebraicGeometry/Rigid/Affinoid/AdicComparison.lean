@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.MaximalIdealPoint
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.AddCommGrp
 public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Site
-public import TauCeti.RingTheory.Affinoid.Subdomain.Rational.Basic
+import TauCeti.RingTheory.Affinoid.Subdomain.Rational.Basic
 public import TauCeti.RingTheory.Affinoid.TopologicallyFiniteType
 import Mathlib.CategoryTheory.Limits.Preserves.Lattice
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
@@ -16,6 +16,7 @@ import TauCeti.AlgebraicGeometry.AdicSpace.Spa.MaximalIdealPoint.Dense
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.GlobalSections
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.Basic
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Functor
+import TauCeti.RingTheory.Huber.Normed
 
 /-!
 # Classical and adic Čech complexes of rational covers

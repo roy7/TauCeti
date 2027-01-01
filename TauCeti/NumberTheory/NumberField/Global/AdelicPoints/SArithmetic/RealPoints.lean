@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.SArithmetic
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.Group.Connected
 public import TauCeti.Topology.Algebra.PointTopology.Group
 import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
 import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Topology
@@ -18,6 +18,7 @@ import TauCeti.Topology.Algebra.Group.CompactOpenSubgroup
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteComponents
 import TauCeti.Topology.Algebra.PointTopology.RealComponents
 import TauCeti.Topology.Algebra.PointTopology.Separation
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
 
 /-!
 # Arithmetic subgroups in the real points

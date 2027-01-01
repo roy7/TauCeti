@@ -13,6 +13,7 @@ import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 import TauCeti.RepresentationTheory.GroupAlgebra.Split.EnoughRootsOfUnity
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import TauCeti.RingTheory.RootsOfUnity.LocalRing
+import Mathlib.RingTheory.Henselian
 
 /-!
 # The residue fields of the completions of a number field split a finite group

@@ -20,6 +20,7 @@ import TauCeti.Topology.Algebra.Group.LocallyConstant.Transgression
 import TauCeti.Topology.Algebra.Group.OpenKerHom.Character
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
 import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Groups free on their abelianization

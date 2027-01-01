@@ -7,6 +7,10 @@ module
 
 import TauCeti.Combinatorics.Regularity.Graphon.CutDiscrepancy
 import Mathlib.Tactic.NormNum
+import TauCeti.Combinatorics.Regularity.Graphon.Energy
+import TauCeti.MeasureTheory.Integral.Finpartition
+import TauCeti.Combinatorics.SimpleGraph.Counting
+import TauCeti.Algebra.BigOperators.Finset.WeightedCauchySchwarz
 
 /-!
 # Regression examples: graphon cut norm of finite-graph block averages

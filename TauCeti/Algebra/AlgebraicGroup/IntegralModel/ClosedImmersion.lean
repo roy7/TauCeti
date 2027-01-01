@@ -10,6 +10,9 @@ public import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Reductive
 public import TauCeti.Algebra.Module.ProjectiveLattice
 public import TauCeti.RingTheory.Ideal.SchematicClosure
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Faithful representations of smooth integral models

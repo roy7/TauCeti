@@ -6,11 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Basic
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Based.HomotopyClass
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Based.Retraction
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.AlgebraicTopology.Singular.Cubical.Based.HomotopyClass
+import TauCeti.AlgebraicTopology.Singular.Cubical.Based.Retraction
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
 
 import TauCeti.AlgebraicTopology.Singular.Cubical.Coefficients
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cubical Hurewicz isomorphism

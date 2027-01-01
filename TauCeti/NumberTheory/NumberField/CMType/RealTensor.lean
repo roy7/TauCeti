@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.Basic
-public import TauCeti.Algebra.Algebra.Hom.Rat
+import TauCeti.Algebra.Algebra.Hom.Rat
 public import TauCeti.NumberTheory.NumberField.CMType.Basic
 import TauCeti.RingTheory.Etale.Galois
 import TauCeti.RingTheory.Etale.Reduced

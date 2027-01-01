@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.Universally.Topologically
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Universally closed morphisms of adic spaces

@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.PowerMap
-public import TauCeti.Analysis.Complex.RiemannSurface.SomewhereInjective
+import TauCeti.Analysis.Complex.RiemannSurface.PowerMap
+import TauCeti.Analysis.Complex.RiemannSurface.SomewhereInjective
 public import TauCeti.Examples.Geometry.Manifold.Projectivization.SimpleSphere
-public import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.Sphere
+import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.Sphere
 import TauCeti.Data.Set.Image
+public import TauCeti.Geometry.Manifold.MFDeriv.InjectivePoint
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Checks of the injective-point hypothesis of transversality

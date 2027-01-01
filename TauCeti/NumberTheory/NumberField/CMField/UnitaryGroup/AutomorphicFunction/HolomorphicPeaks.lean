@@ -9,10 +9,11 @@ public import TauCeti.Analysis.Normed.Group.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FockUnitary
-public import TauCeti.RepresentationTheory.DiscreteSeries.TransvectionBound
+import TauCeti.RepresentationTheory.DiscreteSeries.TransvectionBound
 import Mathlib.Analysis.Real.Pi.Bounds
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ShortIsotropic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.UnitaryTransvection
+public import TauCeti.RepresentationTheory.DiscreteSeries.HolomorphicWeight
 
 /-!
 # Peaks of bounded holomorphic forms lie away from the cusps

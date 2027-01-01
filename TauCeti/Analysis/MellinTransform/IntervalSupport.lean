@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MellinTransform.Basic
+import TauCeti.Analysis.MellinTransform.Basic
 public import TauCeti.MeasureTheory.Measure.Haar.MultHaar
 import TauCeti.Algebra.Notation.Support
 import TauCeti.MeasureTheory.Function.LocallyIntegrable

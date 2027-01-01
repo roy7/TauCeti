@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Kolchin
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Kolchin
 import Mathlib.RepresentationTheory.Invariants
+public import Mathlib.RepresentationTheory.Basic
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Eigenvectors modulo a unipotent normal subgroup

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Basic
-public import TauCeti.Analysis.Sobolev.BesselPotential.RealInterpolation
+import TauCeti.Analysis.Sobolev.BesselPotential.RealInterpolation
 import Mathlib.Analysis.Normed.Operator.Extend
 import TauCeti.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Sobolev.BesselPotential.Duality
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
+public import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
 
 /-!
 # Complex interpolation of the Hilbert scale of Bessel-potential spaces

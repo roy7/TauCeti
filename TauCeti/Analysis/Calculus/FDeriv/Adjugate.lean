@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
 import TauCeti.Algebra.BigOperators.Finset.OffDiagonal
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.LinearAlgebra.Matrix.Adjugate
 
 /-!
 # The Piola identity for a curl-free matrix field

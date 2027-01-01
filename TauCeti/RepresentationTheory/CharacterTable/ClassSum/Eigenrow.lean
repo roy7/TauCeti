@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Multiplicatio
 import TauCeti.Algebra.Algebra.Pi
 import Mathlib.Algebra.Algebra.Bilinear
 import Mathlib.LinearAlgebra.Basis.Bilinear
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Common eigenrows of the class-multiplication matrices

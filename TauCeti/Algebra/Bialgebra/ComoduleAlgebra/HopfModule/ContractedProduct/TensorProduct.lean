@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule.ContractedProduct
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.TensorProduct
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.TensorProduct
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule
 
 /-!
 # The contracted product and tensor products

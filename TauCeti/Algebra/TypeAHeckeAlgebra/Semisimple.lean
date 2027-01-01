@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Regular.Form
-public import TauCeti.RingTheory.Semisimple.Star.Basic
+import TauCeti.Algebra.TypeAHeckeAlgebra.Regular.Form
+import TauCeti.RingTheory.Semisimple.Star.Basic
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Finite
+import TauCeti.GroupTheory.Perm.Coxeter
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Analysis.RCLike.Basic
+import Mathlib.Data.Nat.Totient
+public import Mathlib.RingTheory.SimpleModule.Basic
+import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Semisimplicity for real Hecke parameters

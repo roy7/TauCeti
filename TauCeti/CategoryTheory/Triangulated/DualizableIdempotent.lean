@@ -11,6 +11,9 @@ import TauCeti.CategoryTheory.Monoidal.Rigid.ZeroTensor
 import TauCeti.CategoryTheory.Triangulated.HomExact
 import TauCeti.CategoryTheory.Triangulated.Triangle.Tensor
 import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+import Mathlib.CategoryTheory.ObjectProperty.EpiMono
+import Mathlib.Tactic.NormNum.Inv
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Dualizable idempotents split the tensor unit

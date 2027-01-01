@@ -9,6 +9,7 @@ import TauCeti.Topology.Compactification.OnePoint.Basic
 import TauCeti.Topology.Spectral.LocallySpectral
 import TauCeti.Topology.Spectral.PatchCriterion
 import Mathlib.Analysis.SpecificLimits.Basic
+import TauCeti.Topology.Spectral.SpectralMap
 
 /-!
 # Worked examples: locally spectral spaces and maps

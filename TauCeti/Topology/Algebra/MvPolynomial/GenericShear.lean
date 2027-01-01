@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.GenericShear
-public import TauCeti.Topology.Algebra.MvPolynomial.Nonvanishing
+import TauCeti.RingTheory.MvPolynomial.GenericShear
+import TauCeti.Topology.Algebra.MvPolynomial.Nonvanishing
 public import Mathlib.Topology.Algebra.MvPolynomial
+public import Mathlib.Topology.Perfect
+import TauCeti.RingTheory.MvPolynomial.Dehomogenization
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # Generic shears have constant nonzero leading coefficients

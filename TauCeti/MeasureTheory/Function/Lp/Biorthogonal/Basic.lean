@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Lp.Integral.Basic
 import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
 import TauCeti.MeasureTheory.Function.Lp.Restriction
+public import Mathlib.MeasureTheory.Function.Holder
 
 /-!
 # Biorthogonal tests and linear independence in `Lᵖ`

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.Action.Quotient.TwoCartesian
+import TauCeti.CategoryTheory.Sites.Descent.Action.Quotient.TwoCartesian
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.GrpObj
+public import TauCeti.CategoryTheory.Sites.Descent.Action.Quotient.Cartesian
 
 /-!
 # Quotient stacks of actions of representable groups

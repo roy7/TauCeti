@@ -7,11 +7,16 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.Node.Relative
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
-public import TauCeti.RingTheory.Node.Cotangent.Relative
+import TauCeti.RingTheory.Node.Cotangent.Relative
 import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Smooth
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Stalk
 import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Fiber
+import TauCeti.RingTheory.Node.Cotangent.Basic
+import TauCeti.RingTheory.Unramified.LocalRing
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # The differentials of a nodal curve along its singular locus

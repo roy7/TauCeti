@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.CentralPoint
+import TauCeti.Algebra.AlgebraicGroup.Hopf.CentralPoint
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.TwistedConj.Product
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Rank.Basic
 public import TauCeti.NumberTheory.LocalField.Unramified.KottwitzSet

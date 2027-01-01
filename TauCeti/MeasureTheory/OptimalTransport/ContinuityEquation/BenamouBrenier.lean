@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.ContinuityEquation.PlanInterpolation
+import TauCeti.MeasureTheory.OptimalTransport.ContinuityEquation.PlanInterpolation
 import TauCeti.Analysis.PDE.HopfLax.Integrable
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Map
 import TauCeti.MeasureTheory.OptimalTransport.ContinuityEquation.Subsolution
 import TauCeti.MeasureTheory.OptimalTransport.Duality.LowerSemicontinuous
 import TauCeti.Topology.Order.Interval.Basic
+import TauCeti.MeasureTheory.OptimalTransport.ContinuityEquation.Endpoint
+public import TauCeti.MeasureTheory.OptimalTransport.ContinuityEquation.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Existence.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Benamou–Brenier formula

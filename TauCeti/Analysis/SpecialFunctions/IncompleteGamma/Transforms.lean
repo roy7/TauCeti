@@ -19,6 +19,9 @@ import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.KummerLaplace
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Elementary
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Gauss
+import TauCeti.Analysis.MellinTransform.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # Laplace and Mellin transforms of the incomplete Gamma functions

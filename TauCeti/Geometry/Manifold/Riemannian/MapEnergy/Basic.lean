@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Manifold.Riemannian.MapEnergy.Density
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.InnerProductSpace
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The energy of a map between Riemannian manifolds

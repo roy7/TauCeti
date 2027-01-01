@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.AlexanderSpanier.Circle
-public import TauCeti.AlgebraicTopology.AlexanderSpanier.Flow
-public import TauCeti.Dynamics.Flow.ExitTime.Cohomology
+import TauCeti.AlgebraicTopology.AlexanderSpanier.Flow
+import TauCeti.Dynamics.Flow.ExitTime.Cohomology
 import TauCeti.Dynamics.Flow.OmegaLimit
+public import TauCeti.Dynamics.Flow.ExitTime
+public import TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Relative
 
 /-!
 # Counting rest points in an isolating block by cup length

@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Module.Basic
 public import TauCeti.RingTheory.DeltaRing.Completion
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Extension
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # `δ`-maps from an adic completion to a derived complete `δ`-ring

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Hom
-public import TauCeti.CategoryTheory.Filtration.Comparison
+import TauCeti.CategoryTheory.Filtration.Comparison
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # The comparison theorem for weakly converging spectral sequences

@@ -7,6 +7,37 @@ module
 
 import TauCeti.ModelTheory.RelationalConfiguration.GraphClass
 import TauCeti.ModelTheory.RelationalConfiguration.PermSpace
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import TauCeti.ModelTheory.RelationalConfiguration.Universal
+import TauCeti.SetTheory.Descriptive.BorelAction
+import TauCeti.ModelTheory.RelationalConfiguration.IncidenceGraph
+import TauCeti.ModelTheory.RelationalConfiguration.ClassIso
+import TauCeti.ModelTheory.Infinitary.SmallPresentation
+import TauCeti.ModelTheory.LanguageMap
+import TauCeti.MeasureTheory.Constructions.Polish.Perfect
+import TauCeti.Combinatorics.SimpleGraph.Clique.Tag
+import TauCeti.ModelTheory.Semantics
+import TauCeti.ModelTheory.Infinitary.Equiv
+import TauCeti.MeasureTheory.Constructions.Polish.Analytic
+import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
+import TauCeti.ModelTheory.Syntax
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Neighborhood
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.GroupTheory.GroupAction.Hom
+import TauCeti.Algebra.Group.Prod
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Regression examples: characterisations of Borel completeness

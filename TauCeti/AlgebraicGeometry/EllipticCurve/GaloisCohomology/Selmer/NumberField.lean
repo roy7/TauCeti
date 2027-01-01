@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.EmbeddingIndependence
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.EmbeddingIndependence
 public import TauCeti.NumberTheory.NumberField.Global.Places.Completion
 -- Proof-only: finiteness of the Selmer group cut out at the finite places.
 import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Selmer.Finite
 import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.FinitelyGenerated
+public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Selmer.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Shafarevich–Tate group of an elliptic curve over a number field

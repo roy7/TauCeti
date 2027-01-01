@@ -15,6 +15,8 @@ import TauCeti.Analysis.Complex.IsolatedZero
 import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Cauchy
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Basic
 import TauCeti.Analysis.InnerProductSpace.Reproducing
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The reproducing kernel of a de Branges space

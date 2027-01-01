@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.NormDet
+import TauCeti.Analysis.InnerProductSpace.ExteriorPower.NormDet
 public import TauCeti.Analysis.Distribution.Rectifiable.Integer.Basic
 public import TauCeti.Analysis.Distribution.Mass.Measure
 import Mathlib.Analysis.Calculus.Rademacher
@@ -16,6 +16,8 @@ import TauCeti.Analysis.Holder.Jet.Bounds
 import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Plane.Basic
 import TauCeti.MeasureTheory.Function.AreaFormula.Integral
 import TauCeti.MeasureTheory.Function.AreaFormula.Lipschitz
+import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+import TauCeti.Topology.MetricSpace.Antilipschitz.Basic
 
 /-!
 # Integer-rectifiable currents of bi-Lipschitz patches

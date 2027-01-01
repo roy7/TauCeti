@@ -5,16 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Category.TopCat.ClosedEmbedding
-public import TauCeti.Topology.Category.TopCat.Compact
-public import TauCeti.Topology.Category.TopCat.DisjointOpens
-public import TauCeti.Topology.Category.TopCat.Limits.Basic
-public import TauCeti.Topology.CWComplex.Classical.Image
-public import TauCeti.Topology.CWComplex.Classical.Tower.Union
-public import TauCeti.Topology.Homotopy.Extension.CWComplex
-public import TauCeti.Topology.Homotopy.Extension.Tower
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+import TauCeti.Topology.Category.TopCat.Compact
+import TauCeti.Topology.Category.TopCat.DisjointOpens
+import TauCeti.Topology.Category.TopCat.Limits.Basic
+import TauCeti.Topology.CWComplex.Classical.Image
+import TauCeti.Topology.CWComplex.Classical.Tower.Union
+import TauCeti.Topology.Homotopy.Extension.CWComplex
+import TauCeti.Topology.Homotopy.Extension.Tower
 import TauCeti.Topology.Coherent
 import TauCeti.Topology.Homeomorph.SetCongr
+public import Mathlib.Topology.CWComplex.Classical.Subcomplex
+public import TauCeti.Topology.Homotopy.Extension.Basic
+public import Mathlib.Topology.Category.TopCat.Basic
+public import Mathlib.CategoryTheory.Category.Preorder
+public import Mathlib.CategoryTheory.Limits.IsLimit
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Sequential colimits of CW complexes

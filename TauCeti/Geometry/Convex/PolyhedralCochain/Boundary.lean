@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Convex.PolyhedralCochain.Basic
-public import TauCeti.Analysis.Convex.Polyhedron.Rational.Face
+import TauCeti.Analysis.Convex.Polyhedron.Rational.Face
 public import TauCeti.Geometry.Convex.PolyhedralComplex.Basic
 public import TauCeti.LinearAlgebra.Alternating.Conormal.Wedge
 import TauCeti.Analysis.Convex.Polyhedron.Facet
+import TauCeti.Analysis.Convex.Polyhedron.Face
+public import TauCeti.Analysis.Convex.Exposed
 
 /-!
 # Signed boundary facets of polyhedral cells

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Trivialization
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Leray
-public import TauCeti.Topology.Sheaves.Cohomology.Restriction
-public import TauCeti.Topology.Sheaves.Leray.Colimit
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Trivialization
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Leray
+import TauCeti.Topology.Sheaves.Cohomology.Restriction
+import TauCeti.Topology.Sheaves.Leray.Colimit
+public import TauCeti.Topology.Sheaves.Cech.Cofinal
+public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Sheaf
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
+public import TauCeti.Algebra.Category.Grp.FilteredColimits
+public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
 
 /-!
 # Acyclic coordinate covers for divisor sheaves

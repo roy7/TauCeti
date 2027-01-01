@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.Radical.Multiplicity
-public import TauCeti.RingTheory.LocalRing.Residue
+import TauCeti.CategoryTheory.Preadditive.Radical.Multiplicity
+import TauCeti.RingTheory.LocalRing.Residue
 -- Non-public: the left-right symmetry of the Jacobson radical and the dimension theory of
 -- products and of one-dimensional spaces are used only inside proofs.
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import TauCeti.LinearAlgebra.Dimension.Pi
 import TauCeti.RingTheory.Jacobson.MulOpposite
+public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.LinearAlgebra.DFinsupp
+public import Mathlib.LinearAlgebra.Quotient.Basic
 
 /-!
 # Morphisms modulo the radical as modules over the residue rings

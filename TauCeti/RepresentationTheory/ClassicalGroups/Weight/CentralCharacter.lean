@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Decomposition
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Decomposition
+import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.RepresentationTheory.ClassicalGroups.Rational
+public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basic
+import TauCeti.Algebra.GroupWithZero.Units.Basic
 
 /-!
 # Integral central characters of rational irreducible representations

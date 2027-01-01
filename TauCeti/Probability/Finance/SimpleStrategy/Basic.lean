@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-public import TauCeti.Probability.Process.Predictable.Basic
-public import TauCeti.Probability.Martingale.Basic
-public import TauCeti.Order.Interval.Set.Subdivision
+import TauCeti.Probability.Process.Predictable.Basic
+import TauCeti.Probability.Martingale.Basic
+import TauCeti.Order.Interval.Set.Subdivision
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Simple trading strategies and the self-financing formula

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Basis.Root
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Generation
+import TauCeti.Algebra.Lie.Basis.Root
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Generation
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.CartanBasis
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Generators
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.SimpleRoots
+public import Mathlib.Algebra.Lie.Basis.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # A Lie algebra basis for the split even orthogonal Lie algebra

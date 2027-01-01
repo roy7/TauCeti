@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.SymmetricChainDecomposition.Divisors
-public import TauCeti.Order.SymmetricChainDecomposition.Hansel
+import TauCeti.Order.SymmetricChainDecomposition.Divisors
+import TauCeti.Order.SymmetricChainDecomposition.Hansel
 
 import Mathlib.Tactic.Simproc.Factors
 import TauCeti.Order.Peck.Basic
+public import TauCeti.Order.SymmetricChainDecomposition.Basic
+public import Mathlib.Data.Finset.Grade
 
 /-!
 # Examples of symmetric chain decompositions

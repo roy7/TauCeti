@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lagrangian.CechClass
-public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.ShortExact
+import TauCeti.Geometry.Manifold.DifferentialForm.Closed.ShortExact
+public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.ShortExact
+public import TauCeti.Topology.Sheaves.Cech.LongExactSequence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Lagrangian class under the connecting map `H¹(B; Z¹/Λ) → H²(B; Λ)`

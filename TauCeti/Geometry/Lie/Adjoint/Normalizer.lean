@@ -13,6 +13,7 @@ import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
 import TauCeti.Geometry.Lie.Subgroup.Commutative
 import TauCeti.LinearAlgebra.Eigenspace.Transport
 import TauCeti.LinearAlgebra.FiniteDimensional.Stabilizer
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The normalizer in a Lie group of a subspace of its Lie algebra

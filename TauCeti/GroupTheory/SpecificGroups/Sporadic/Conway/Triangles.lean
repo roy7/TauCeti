@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.MinimalVectors
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.MinimalVectors
 import TauCeti.Algebra.Ring.Int.Units
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.One
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Minimum
+import TauCeti.Data.ZMod.Two
+import TauCeti.InformationTheory.Hamming
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # `Co₀` on pairs of minimal vectors of the Leech lattice

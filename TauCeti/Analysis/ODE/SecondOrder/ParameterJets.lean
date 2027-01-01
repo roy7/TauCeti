@@ -5,8 +5,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.ODE.ParameterJets
+import TauCeti.Analysis.ODE.ParameterJets
 import Mathlib.Analysis.Normed.Operator.Prod
+public import TauCeti.Analysis.Calculus.ParametricFDeriv
 
 /-!
 # Parameter-jet estimates for second-order linear equations

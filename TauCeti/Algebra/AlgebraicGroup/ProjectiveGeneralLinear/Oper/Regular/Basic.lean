@@ -9,6 +9,11 @@ public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Basic
 public import TauCeti.RingTheory.PowerSeries.Trigonometric
 import Mathlib.Tactic.LinearCombination
 import TauCeti.RingTheory.PowerSeries.Matrix.Gauge
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Gauge.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Distinct regular `PGL₂`-opers with isomorphic connections

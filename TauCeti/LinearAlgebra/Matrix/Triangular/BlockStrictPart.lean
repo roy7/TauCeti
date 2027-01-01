@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Block
 public import Mathlib.LinearAlgebra.Matrix.Trace
-public import TauCeti.Order.OrderDual
+import TauCeti.Order.OrderDual
 
 /-!
 # Strict triangular parts inside blocks

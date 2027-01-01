@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Relabel.Basic
-public import TauCeti.RepresentationTheory.KLR.Sequence
-public import TauCeti.RingTheory.Idempotents.Combination
-public import TauCeti.RingTheory.Idempotents.Corner.Basic
+import TauCeti.RepresentationTheory.KLR.Sequence
+import TauCeti.RingTheory.Idempotents.Combination
+import TauCeti.RingTheory.Idempotents.Corner.Basic
 public import Mathlib.Data.Finsupp.Multiset
 public import Mathlib.Data.Finsupp.Weight
 
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.Data.Fintype.Fiber.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Fixed-content summands of quiver Hecke algebras

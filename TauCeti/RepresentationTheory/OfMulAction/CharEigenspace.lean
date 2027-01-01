@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Augmentation.Basic
 public import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
 public import TauCeti.RepresentationTheory.OfMulAction.CharTwist
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Character eigensubmodules of permutation representations

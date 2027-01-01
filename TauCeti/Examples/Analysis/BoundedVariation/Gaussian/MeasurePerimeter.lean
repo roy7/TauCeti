@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+import TauCeti.Analysis.BoundedVariation.Weighted.Basic
 public import Mathlib.Probability.Distributions.Gaussian.Real
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Probability.Distributions.Gaussian.IntegrationByParts.Basic
 import TauCeti.Probability.Distributions.Gaussian.Moments
+public import TauCeti.Analysis.BoundedVariation.Perimeter
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # The perimeter against the Gaussian measure is not the Gaussian perimeter

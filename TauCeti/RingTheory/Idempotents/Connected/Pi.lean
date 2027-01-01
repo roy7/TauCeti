@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Algebra.Pi
 public import Mathlib.RingTheory.TotallySplit
-public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 import TauCeti.Algebra.Algebra.Pi
 
 /-!

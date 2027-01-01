@@ -7,6 +7,22 @@ module
 
 import Mathlib.FieldTheory.Finite.Polynomial
 import TauCeti.RingTheory.WittVector.Primitive.Torsion
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.AdicCompletion.Topology
+import TauCeti.RingTheory.WittVector.Complete
+import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.RingTheory.WittVector.Units
+import TauCeti.Topology.Algebra.Valued.NormedValued
+import TauCeti.RingTheory.Valuation.Integers
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.Ideal.Maps
 
 /-!
 # Checks for `p`-power torsion modulo a distinguished Witt vector

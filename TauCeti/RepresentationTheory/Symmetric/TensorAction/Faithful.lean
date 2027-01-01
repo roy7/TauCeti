@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SubgroupCharSum
+import TauCeti.RepresentationTheory.SubgroupCharSum
 public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
 public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
+public import TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum
 
 /-!
 # How faithfully the symmetric group acts on a tensor power

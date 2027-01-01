@@ -7,15 +7,18 @@ module
 
 public import Mathlib.RingTheory.IntegralDomain
 public import Mathlib.RingTheory.SimpleModule.Basic
-public import TauCeti.Algebra.Ring.SquareZero
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Prime
-public import TauCeti.RepresentationTheory.Dual
+import TauCeti.Algebra.Ring.SquareZero
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Prime
+import TauCeti.RepresentationTheory.Dual
 public import TauCeti.RepresentationTheory.Pseudoreflection
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
-public import TauCeti.RingTheory.Ideal.Inertia
+import TauCeti.RingTheory.Ideal.Inertia
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.RingTheory.Invariant.Basic
 import TauCeti.RingTheory.KrullDimension.Integral
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+public import Mathlib.RingTheory.Ideal.Height
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Inertia groups of codimension-one primes of a symmetric algebra

@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.MaximumPrinciple
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
-public import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
+import TauCeti.Geometry.Symplectic.JHolomorphic.MaximumPrinciple
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
+import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 public import TauCeti.Geometry.Manifold.TangentCone.Basic
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.Defs
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.NeumannMaximumPrinciple
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
+import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakMaximumPrinciple
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Basic
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import TauCeti.Analysis.Calculus.TangentCone.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The maximum principle for `J`-holomorphic curves in an almost complex manifold

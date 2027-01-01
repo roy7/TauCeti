@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.ConstantSpeed
-public import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
-public import TauCeti.MeasureTheory.Integral.CurveIntegral.Reparam
+import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
+import TauCeti.MeasureTheory.Integral.CurveIntegral.Reparam
 import TauCeti.Analysis.Contour.Cauchy.PrincipalValue.Reparam
 import TauCeti.Analysis.Contour.Winding.Number.Reverse
 import TauCeti.MeasureTheory.Function.MetricDerivative.ConstantSpeed
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Winding numbers under absolutely continuous reparametrizations

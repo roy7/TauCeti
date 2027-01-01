@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Lp
+import TauCeti.Analysis.Pseudodifferential.Manifold.Lp
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Basic
 public import TauCeti.MeasureTheory.Function.LpSection.Dense
 import Mathlib.Analysis.Normed.Operator.Extend
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `Lᵖ` boundedness of pseudodifferential operators of order at most `0` between vector bundles

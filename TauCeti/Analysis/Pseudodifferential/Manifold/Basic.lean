@@ -6,7 +6,7 @@ Authors: Tau Ceti
 module
 
 public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Basic
-public import TauCeti.Analysis.Pseudodifferential.Symbol.ChartCompression
+import TauCeti.Analysis.Pseudodifferential.Symbol.ChartCompression
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 public import TauCeti.Geometry.Manifold.ContMDiffMap.LocallyFiniteSum
 public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Basic
@@ -16,6 +16,7 @@ import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
 import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Complex
 import TauCeti.Topology.LocallyFinite.Basic
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
 
 /-!
 # Classical pseudodifferential operators on a manifold

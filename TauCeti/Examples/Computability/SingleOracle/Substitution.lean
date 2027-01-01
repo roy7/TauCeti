@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.SingleOracle.Substitution.Bounded
+import TauCeti.Computability.SingleOracle.Substitution.Bounded
+public import TauCeti.Computability.SingleOracle.Substitution.Basic
+public import TauCeti.Computability.SingleOracle.Evaln
 
 /-!
 # Bounded substitution in a two-step oracle search

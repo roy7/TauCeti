@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.WordSeries.Matrix
+import TauCeti.RingTheory.WordSeries.Matrix
 public import TauCeti.RingTheory.WordSeries.Rational.Basic
+public import Mathlib.Data.Matrix.Mul
 
 /-!
 # Linear systems of rational word series

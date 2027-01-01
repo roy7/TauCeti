@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.PosUpperTriangular.Immersed
+import TauCeti.Geometry.Lie.Subgroup.PosUpperTriangular.Immersed
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.UpperTriangular.Positive
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Positive
+public import TauCeti.Geometry.Lie.Exponential.Basic
+public import TauCeti.Geometry.Lie.Interior
+public import TauCeti.Analysis.Matrix.Normed
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lie groups immersed in `GL_n` through the positive triangular group

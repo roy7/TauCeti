@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Comparison.Weighted
-public import TauCeti.Analysis.Green.Cycle
+import TauCeti.Analysis.Green.Comparison.Weighted
+import TauCeti.Analysis.Green.Cycle
+public import TauCeti.Analysis.Green.DifferentialForm
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Analysis.Contour.Cycle.Winding
+public import Mathlib.LinearAlgebra.Complex.Orientation
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Existing contour cycles as canonical manifold integrals

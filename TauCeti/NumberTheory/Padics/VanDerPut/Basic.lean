@@ -10,6 +10,7 @@ public import Mathlib.Topology.MetricSpace.Ultra.ContinuousMaps
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
 import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
 import TauCeti.NumberTheory.Padics.RingHoms
+public import Mathlib.Analysis.Normed.Group.Ultra
 
 /-!
 # The van der Put basis of continuous functions on `ℤ_p`

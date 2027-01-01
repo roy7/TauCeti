@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.FiveLemma
-public import TauCeti.Algebra.Module.ZMod.Extend
+import TauCeti.Algebra.Module.ZMod.Extend
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Tate's duality maps along a short exact sequence

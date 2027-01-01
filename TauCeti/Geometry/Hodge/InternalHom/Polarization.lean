@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Hodge.InternalHom.Basic
-public import TauCeti.Geometry.Hodge.SelfDuality
-public import TauCeti.Geometry.Hodge.TensorProduct.Polarization
+import TauCeti.Geometry.Hodge.SelfDuality
+import TauCeti.Geometry.Hodge.TensorProduct.Polarization
+import TauCeti.Geometry.Hodge.Tate.Twist
+import TauCeti.LinearAlgebra.Dimension.BaseChange
 
 /-!
 # Polarizability of internal homs

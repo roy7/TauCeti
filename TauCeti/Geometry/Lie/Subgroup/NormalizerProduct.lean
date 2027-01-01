@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.AdjointPeriods
+import TauCeti.Geometry.Lie.Subgroup.AdjointPeriods
 import TauCeti.LinearAlgebra.Submodule.InfSup
+public import TauCeti.Geometry.Lie.Subgroup.Units
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Inverse
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A local factor for a normalizing subgroup

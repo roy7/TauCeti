@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
 public import TauCeti.Geometry.Lie.ContinuousFunctor
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
 import TauCeti.Geometry.Lie.Exponential.Classification
+public import TauCeti.Geometry.Lie.Adjoint.Derivation
 
 /-!
 # Lie maps and the adjoint action

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Move.Components
-public import TauCeti.KnotTheory.Grid.Stabilization.Transpose
+import TauCeti.KnotTheory.Grid.Stabilization.Transpose
 
 /-!
 # Transposition on grid links

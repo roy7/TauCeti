@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
 public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+import TauCeti.AlgebraicGeometry.Restrict
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Regularity and the isomorphism locus

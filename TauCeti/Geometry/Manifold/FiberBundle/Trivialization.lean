@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.VectorField.Pullback
 public import Mathlib.Topology.FiberBundle.Trivialization
-public import TauCeti.Geometry.Manifold.IsManifold.Prod
+import TauCeti.Geometry.Manifold.IsManifold.Prod
 public import TauCeti.Geometry.Manifold.RegularValue
 public import TauCeti.Geometry.Manifold.VectorField.Prod
 import Mathlib.Geometry.Manifold.PartitionOfUnity

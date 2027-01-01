@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Projective.Ext
+import TauCeti.CategoryTheory.Abelian.Projective.Ext
 public import TauCeti.RingTheory.HochschildCohomology.Bar
 import TauCeti.LinearAlgebra.LinearMap.Ker
 

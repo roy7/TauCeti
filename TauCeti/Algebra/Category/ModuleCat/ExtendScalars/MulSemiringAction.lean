@@ -8,7 +8,7 @@ module
 public import Mathlib.RepresentationTheory.Invariants
 public import Mathlib.RingTheory.Invariant.Defs
 public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
-public import TauCeti.RepresentationTheory.Intertwining.Transport
+import TauCeti.RepresentationTheory.Intertwining.Transport
 import TauCeti.Algebra.Algebra.SMulDistribClass
 import TauCeti.Algebra.TensorProduct.Galois
 import TauCeti.LinearAlgebra.TensorProduct.SMulDistribClass

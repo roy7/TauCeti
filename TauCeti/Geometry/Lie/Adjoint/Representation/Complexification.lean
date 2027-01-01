@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.BaseChange.Hom
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
-public import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.LieHom
 public import Mathlib.LinearAlgebra.Complex.Module
+public import TauCeti.Geometry.Lie.Adjoint.Basic
+public import TauCeti.Geometry.Lie.Basic
 
 /-!
 # The adjoint action on the complexified Lie algebra

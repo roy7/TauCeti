@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Limits.Coproduct.Basic
+import TauCeti.AlgebraicGeometry.Limits.Coproduct.Basic
 import TauCeti.AlgebraicGeometry.Limits.Coproduct.Constant
+public import Mathlib.AlgebraicGeometry.Gluing
 
 /-!
 # Points of a pullback presented by a coproduct

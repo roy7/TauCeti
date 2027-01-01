@@ -5,10 +5,13 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.FrobeniusCoset.Splitting
+import TauCeti.NumberTheory.DirichletCharacter.FrobeniusCoset.Splitting
 public import TauCeti.NumberTheory.FrobeniusRiesz.AdmissiblePair
 public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Character
 import TauCeti.NumberTheory.DirichletCharacter.Primitive
+public import TauCeti.NumberTheory.DirichletCharacter.FrobeniusCoset
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Split ramification on a cyclic host

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Norming
+import TauCeti.Analysis.Normed.Operator.Norming
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
+public import Mathlib.Analysis.Normed.Operator.Basic
 
 /-!
 # Measurability of the norm of an operator field

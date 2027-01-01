@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.VectorField.PrescribedHessian
-public import TauCeti.Geometry.Contact.VectorField.TimeDependent
+import TauCeti.Geometry.Contact.VectorField.PrescribedHessian
+import TauCeti.Geometry.Contact.VectorField.TimeDependent
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.Geometry.Manifold.MFDeriv.Opens
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.LinearEquation
+public import TauCeti.Geometry.Contact.ConformalSymplecticNormal
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Contact flows of a contact structure with a prescribed linearization along a submanifold

@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Module.Injective
 public import Mathlib.Algebra.Module.LocalizedModule.IsLocalization
-public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 import TauCeti.Algebra.Module.Torsion.ArtinRees
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # Injective modules over a Noetherian ring

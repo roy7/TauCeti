@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.HigherPole.SmoothedModel
+import TauCeti.NumberTheory.LSeries.HigherPole.SmoothedModel
 import TauCeti.Dynamics.Flow.Translation
+public import TauCeti.NumberTheory.LSeries.HigherPole.DelangeWeight
+public import TauCeti.NumberTheory.LSeries.HigherPole.SquaredSinc
 
 /-!
 # Bounded bandwidths do not suffice for monotone unsmoothing

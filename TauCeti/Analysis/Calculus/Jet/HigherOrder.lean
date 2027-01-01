@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 public import Mathlib.Analysis.RCLike.Basic
-public import TauCeti.Analysis.Calculus.ContDiff.FaaDiBruno
+import TauCeti.Analysis.Calculus.ContDiff.FaaDiBruno
 public import TauCeti.Analysis.Calculus.Jet.Nonlinear
 import TauCeti.Analysis.Calculus.ContDiff.FTaylorSeries
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Calculus.IteratedFDeriv.DirectionList
+import TauCeti.Analysis.Calculus.FormalMultilinearSeries
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Nonlinear higher-order jet coordinate changes

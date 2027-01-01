@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.MeasureTheory.Varifold.Bundle.FirstVariation.Basic
 import TauCeti.MeasureTheory.Integral.InnerSection
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Locally bounded first variation on a Riemannian manifold

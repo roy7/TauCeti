@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Perfectoid.AMax.GaloisAdmissible.LinearFrobeniu
 
 import TauCeti.RingTheory.Perfectoid.AMax.GaloisAdmissible.Functoriality
 import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Inertia.Subgroup
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Local conditions on `ℓ`-adic Galois representations at a place of `Ω`

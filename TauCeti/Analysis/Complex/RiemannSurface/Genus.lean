@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
 public import TauCeti.Analysis.Complex.RiemannSurface.Branch.EulerCharacteristic
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.GenusZero
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.GenusZero
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.RiemannRoch
-public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+import TauCeti.Geometry.Manifold.Complex.FiniteCWType
 import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 import TauCeti.Analysis.Complex.RiemannSurface.Branch.Sphere
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
@@ -17,6 +17,10 @@ import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.Complex.FundamentalClass
 import TauCeti.Geometry.Manifold.PullbackGroupoid
 import TauCeti.Topology.Instances.Shrink
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.EulerCharacteristic
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The genus of a Riemann surface

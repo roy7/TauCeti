@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Singular.BettiNumber
 public import TauCeti.Geometry.Manifold.Morse.Bott.Family
 import TauCeti.Topology.Clopen
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The Betti numbers of the critical set of a Morse–Bott function

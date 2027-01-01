@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.Category.Dagger
-public import TauCeti.Algebra.TemperleyLieb.Category.Monoidal
-public import TauCeti.CategoryTheory.Dagger.Functor
+import TauCeti.Algebra.TemperleyLieb.Category.Monoidal
+import TauCeti.CategoryTheory.Dagger.Functor
 
 /-!
 # Base change for the linear Temperley–Lieb category

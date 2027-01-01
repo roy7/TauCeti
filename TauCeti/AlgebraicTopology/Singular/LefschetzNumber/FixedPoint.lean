@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Simplicial
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Simplicial
+public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.InducedChainMap
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.SimplicialApproximation
+import TauCeti.Algebra.Category.ModuleCat.End
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The Lefschetz fixed point theorem for finite polyhedra

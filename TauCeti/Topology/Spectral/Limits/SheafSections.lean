@@ -7,12 +7,16 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected
 public import TauCeti.Topology.Sheaves.PushforwardPullback
-public import TauCeti.Topology.Spectral.Limits.Descent
+import TauCeti.Topology.Spectral.Limits.Descent
 import TauCeti.Topology.Sheaves.Presheaf
 import TauCeti.Topology.Spectral.Limits.Detection
 import Mathlib.CategoryTheory.Filtered.Final
 import Mathlib.CategoryTheory.Limits.Types.Filtered
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
+import TauCeti.Topology.Spectral.Limits.Basic
+import TauCeti.Topology.Sheaves.Stalks
+public import Mathlib.Topology.Spectral.Basic
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Sections of inverse image sheaves on limits of spectral spaces

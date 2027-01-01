@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ExternalProduct.Basic
 import TauCeti.Analysis.InnerProductSpace.ExternalProductBlock.LinearMap
 import TauCeti.LinearAlgebra.LinearMap.Segment
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Segments between cut-off external products of homotopic factors

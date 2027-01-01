@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Idempotent
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.RadicalAverage
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.RadicalAverage
 import TauCeti.Algebra.MonoidAlgebra.FactorAverage
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.GreenTau.Basic
+public import TauCeti.RingTheory.Idempotents.Radical
+public import TauCeti.LinearAlgebra.Matrix.Idempotent.Basic
 
 /-!
 # Radical sums of label idempotents of irreducible labels

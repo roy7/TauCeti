@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Exact.ExactStructure
 import TauCeti.CategoryTheory.Exact.Split
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Rank functions on an exact category

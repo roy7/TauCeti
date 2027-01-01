@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Evaluation.BoundedDegree
+import TauCeti.RingTheory.MvPolynomial.Evaluation.BoundedDegree
 public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
 import Mathlib.RingTheory.Noetherian.Basic
 import TauCeti.RepresentationTheory.FunLeft

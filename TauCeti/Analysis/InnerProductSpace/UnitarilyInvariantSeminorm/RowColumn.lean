@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Schatten
 import TauCeti.Analysis.InnerProductSpace.FanDominance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Row and column Schatten norms of finite families of operators

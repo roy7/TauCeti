@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.FourLemma
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.FourLemma
 
 import Mathlib.Data.FunLike.Fintype
 import Mathlib.Topology.Algebra.Group.Quotient
 import TauCeti.Algebra.Module.ZMod.Dual
 import TauCeti.Algebra.Module.ZMod.Injective
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Tate's duality maps on modules with trivial action

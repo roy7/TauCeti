@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Ext.TorEquivalence
+import TauCeti.Algebra.Category.GradedModuleCat.Ext.TorEquivalence
 public import TauCeti.Algebra.SteenrodAlgebra.ModTwo.Singer.Graded
 import Mathlib.Algebra.Field.ZMod
 import TauCeti.Algebra.Category.GradedModuleCat.Ext.Colimit
 import TauCeti.Algebra.Category.GradedModuleCat.LocallyFinite
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 import TauCeti.Algebra.SteenrodAlgebra.ModTwo.Singer.Tor
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+public import TauCeti.Algebra.Homology.Ext.EquivFor.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # The Singer augmentation is an `Ext`-equivalence

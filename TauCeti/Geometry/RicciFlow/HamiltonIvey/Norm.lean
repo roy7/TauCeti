@@ -5,9 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Spectrum
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Spectrum
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import TauCeti.Geometry.RicciFlow.HamiltonIvey
+public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Sectional
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.FourTensor.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Norm.Basic
 
 /-!
 # Full curvature bounds from Hamilton–Ivey pinching

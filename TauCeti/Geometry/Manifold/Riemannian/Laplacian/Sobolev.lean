@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trivial
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.FormalAdjoint
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.RoughLaplacian
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.Trivial
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trivial
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.FormalAdjoint
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.RoughLaplacian
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.Trivial
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic
 import Mathlib.Analysis.Normed.Module.Complemented
 import Mathlib.Topology.Algebra.Module.Equiv.Submodule
 import Mathlib.Topology.Maps.Strict.Module
@@ -20,6 +20,12 @@ import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
 import TauCeti.MeasureTheory.Integral.ConnectedComponent
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.InnerProduct
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Integral.RiemannianVolume
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.BesselPotential
+import TauCeti.Geometry.Manifold.Riemannian.DivergenceTheorem.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Laplacian on Sobolev functions

@@ -7,12 +7,15 @@ module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth.Lift.Derivation.Sheaf
 public import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth.Lift.Sheaf
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.SheafH.Basic
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.SheafH.Basic
 public import Mathlib.Algebra.Category.Grp.AB
 public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
 public import Mathlib.Topology.Sheaves.Abelian
 import TauCeti.AlgebraicGeometry.Scheme.Opens
+public import TauCeti.CategoryTheory.Sites.AbelianSheafToGrpSheaf
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Basic
 
 /-!
 # The obstruction class of a lift along a first-order thickening

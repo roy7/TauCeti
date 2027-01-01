@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Chow.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 import TauCeti.Topology.LocallyFinite.Basic
 import TauCeti.Topology.LocallyFinsupp.Comap
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.Basic
 
 /-!
 # Pushforward of Chow groups along closed immersions

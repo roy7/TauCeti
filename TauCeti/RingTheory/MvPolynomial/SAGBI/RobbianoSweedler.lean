@@ -6,6 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.SAGBI.Completion
+import TauCeti.RingTheory.MvPolynomial.SAGBI.Finite
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Robbiano–Sweedler infinite SAGBI completion counterexample

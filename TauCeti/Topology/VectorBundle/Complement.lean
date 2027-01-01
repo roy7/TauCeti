@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Topology.VectorBundle.Constructions
 public import TauCeti.LinearAlgebra.Prod
-public import TauCeti.Topology.FiberBundle.Prod
-public import TauCeti.Topology.FiberBundle.TotalSpace
+import TauCeti.Topology.FiberBundle.Prod
+import TauCeti.Topology.FiberBundle.TotalSpace
 public import TauCeti.Topology.VectorBundle.IdempotentRange
-public import TauCeti.Topology.VectorBundle.Hom
-public import TauCeti.Analysis.InnerProductSpace.RangeProjection
+import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Analysis.InnerProductSpace.RangeProjection
+public import Mathlib.Topology.VectorBundle.FiniteDimensional
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # Orthogonal complements of bundle embeddings

@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Extend
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
-public import TauCeti.Analysis.Normed.Module.NonUnitalSubalgebra
-public import TauCeti.Analysis.CStarAlgebra.SpatialNorm.Independence
+import TauCeti.Analysis.Normed.Module.NonUnitalSubalgebra
+import TauCeti.Analysis.CStarAlgebra.SpatialNorm.Independence
+public import TauCeti.Analysis.CStarAlgebra.SpatialNorm
+public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 
 /-!
 # Functoriality of the spatial tensor product

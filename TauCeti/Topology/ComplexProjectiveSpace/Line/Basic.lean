@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
 public import TauCeti.Topology.ComplexProjectiveSpace.Sphere2
 public import TauCeti.Topology.Grassmannian.ForgetLast
 public import TauCeti.Topology.MappingSpace.Evaluation

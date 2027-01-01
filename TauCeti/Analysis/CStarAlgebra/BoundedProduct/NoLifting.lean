@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.Analysis.CStarAlgebra.BoundedProduct
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap
 import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order
 import TauCeti.Analysis.CStarAlgebra.Hom
 import TauCeti.Analysis.Normed.Lp.C0Ideal.NotComplemented
+public import Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap
 
 /-!
 # The identity of `ℓ^∞/c₀` does not lift to `ℓ^∞`

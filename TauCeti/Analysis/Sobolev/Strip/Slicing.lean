@@ -8,8 +8,8 @@ module
 public import TauCeti.Analysis.ODE.BoundaryValue.Sobolev
 public import TauCeti.Analysis.Sobolev.GraphStep.Basic
 public import TauCeti.Analysis.Sobolev.Strip.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Curry
-public import TauCeti.MeasureTheory.Function.Lp.Submodule
+import TauCeti.MeasureTheory.Function.Lp.Curry
+import TauCeti.MeasureTheory.Function.Lp.Submodule
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import TauCeti.Analysis.Distribution.TestFunction.Lp
@@ -20,6 +20,7 @@ import TauCeti.MeasureTheory.Function.Lp.CastMeasure
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Measure.Interval
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 
 /-!
 # Sections of `W^{1,2}` of the strip as paths of paths on the segment

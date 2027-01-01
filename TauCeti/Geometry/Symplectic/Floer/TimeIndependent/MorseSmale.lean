@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Fredholm
-public import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Index
+import TauCeti.Analysis.Calculus.Morse.MorseSmale.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Index
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Geometry.Symplectic.Hamiltonian.Hessian
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+import TauCeti.Analysis.Calculus.Morse.LinearizedTransversality
+import TauCeti.Analysis.Calculus.Morse.Fredholm
+public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Basic
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regularity of time-independent Floer cylinders and the Morse–Smale condition

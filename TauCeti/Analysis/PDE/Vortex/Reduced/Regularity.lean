@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Reduced.Functional
+import TauCeti.Analysis.PDE.Vortex.Reduced.Functional
 public import TauCeti.Analysis.PDE.Vortex.Variational
-public import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
+import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.PDE.Schrodinger.Stationary
 import TauCeti.Analysis.Sobolev.W1p.Exponential
 import TauCeti.Analysis.Sobolev.WeakDeriv.Laplacian
+import TauCeti.Analysis.Sobolev.BesselPotential.Basic
+public import TauCeti.Analysis.Distribution.Sobolev
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # `H²` regularity of weak solutions of the reduced vortex equation

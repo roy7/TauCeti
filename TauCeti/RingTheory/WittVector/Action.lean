@@ -7,10 +7,11 @@ module
 
 public import Mathlib.GroupTheory.NoncommCoprod
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import TauCeti.RingTheory.WittVector.Frobenius.Basic
 public import TauCeti.RingTheory.WittVector.PadicConstants
 
 import TauCeti.RingTheory.WittVector.MapEquiv
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Group actions on Witt vectors

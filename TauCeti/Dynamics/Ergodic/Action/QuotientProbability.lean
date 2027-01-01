@@ -17,6 +17,8 @@ import TauCeti.MeasureTheory.Measure.Comap
 import TauCeti.Dynamics.Ergodic.Action.ConnectedOrbit
 import TauCeti.Dynamics.Ergodic.Action.Map
 import TauCeti.GroupTheory.GroupAction.Quotient.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Invariant measures on stabilizer quotients

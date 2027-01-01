@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Exp.Negative
+import TauCeti.Analysis.SpecialFunctions.Exp.Negative
 public import TauCeti.Probability.InfinitelyDivisible.Exponent
 public import TauCeti.Probability.PointProcess.Poisson.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.Truncation

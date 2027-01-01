@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.ConjugateFields
+import TauCeti.FieldTheory.Galois.ConjugateFields
 public import TauCeti.FieldTheory.GaloisGroups.Embeddings
 import Mathlib.FieldTheory.Galois.Infinite
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
+public import TauCeti.FieldTheory.IntermediateField.ConjugateFields
+import TauCeti.FieldTheory.GaloisGroups.Stabilizer
+import TauCeti.FieldTheory.Normal.Closure
+import TauCeti.Algebra.Group.Subgroup.Conjugates
+import TauCeti.Algebra.Group.Subgroup.Map
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Conjugate fields of a polynomial root

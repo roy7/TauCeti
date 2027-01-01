@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.ODE.CenterEquation.WeightedSpace
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
+import TauCeti.Analysis.ODE.CenterEquation.Longitudinal.Projection
 
 /-!
 # The weighted spaces at two degenerate ends

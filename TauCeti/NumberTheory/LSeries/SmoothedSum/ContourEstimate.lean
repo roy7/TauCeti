@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.SmoothedSum.Contour
+import TauCeti.NumberTheory.LSeries.SmoothedSum.Contour
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.Analysis.MellinTransform.EdgeBounds
 import TauCeti.NumberTheory.LSeries.LogBoundedCoeff
+public import TauCeti.Analysis.MellinTransform.SmoothCutoff
+public import Mathlib.NumberTheory.LSeries.Basic
+import Mathlib.NumberTheory.Chebyshev
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The smoothed coefficient sum near a simple pole

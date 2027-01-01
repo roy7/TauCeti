@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Etale.Effective
 public import TauCeti.Geometry.Manifold.Groupoid.WeightedIntegral.Basic
-public import TauCeti.Topology.CategoryTheory.Groupoid.Effective.Cutoff
+import TauCeti.Topology.CategoryTheory.Groupoid.Effective.Cutoff
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ChangeOfVariables
 
 /-!
 # Weighted integrals over the effective quotient

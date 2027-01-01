@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.AffineGrassmannian.ChartDiagram
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.IndScheme.Basic
 
 import TauCeti.CategoryTheory.Subfunctor.DirectedUnion
+import TauCeti.AlgebraicGeometry.Grassmannian.StableLocus.Projective
 
 /-!
 # The ind-projective presentation of the Laurent-series lattice functor

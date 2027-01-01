@@ -7,7 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.PiTensorProduct.SumSplit
 public import TauCeti.RepresentationTheory.Tensor.Pi.Resolution
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Contraction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Contraction
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Graded.Contraction
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
+import TauCeti.LinearAlgebra.PiTensorProduct.Map
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cup products of classes on tensor products of contracted resolutions

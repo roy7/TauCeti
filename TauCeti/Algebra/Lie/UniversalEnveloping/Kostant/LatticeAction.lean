@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Exponential
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Exponential
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Orbit
+import TauCeti.RingTheory.Nilpotent.Exp.Basic
+public import Mathlib.RingTheory.Nilpotent.Exp
 
 /-!
 # Integral exponential actions on Kostant-stable additive subgroups

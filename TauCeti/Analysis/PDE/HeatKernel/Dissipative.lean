@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.HeatKernel.Generator
-public import TauCeti.Analysis.Semigroups.Generation.LumerPhillips
+import TauCeti.Analysis.PDE.HeatKernel.Generator
+import TauCeti.Analysis.Semigroups.Generation.LumerPhillips
 import TauCeti.Analysis.Semigroups.Dissipative.Lp
+public import TauCeti.Analysis.Semigroups.Generation.LimitSemigroup
+public import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakLaplacianLp
+public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
+import TauCeti.Analysis.Semigroups.Generator.Uniqueness
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Laplacian is m-dissipative on `Lᵖ`

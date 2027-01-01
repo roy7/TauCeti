@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.OrderOfVanishing.Basic
-public import TauCeti.AlgebraicGeometry.ResidueDegree
+import TauCeti.AlgebraicGeometry.ResidueDegree
 public import Mathlib.RingTheory.Norm.Defs
 public import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 import TauCeti.AlgebraicGeometry.AffineScheme.PrimesOver
 import TauCeti.AlgebraicGeometry.Morphisms.CodimensionOne.Basic
 import TauCeti.RingTheory.Length.Norm.PrimesOver
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import Mathlib.RingTheory.Norm.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The order of a norm at a point of codimension one

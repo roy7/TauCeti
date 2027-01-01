@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Degree.Basic
 public import TauCeti.Geometry.Manifold.Orientation.Boundaryless
 public import TauCeti.Geometry.Manifold.Orientation.LinearEquiv
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Invariance of smooth mapping degree under source model changes

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors, jcguu95
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Hessian
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.Family
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Family
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Hessian
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.Family
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Family
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.Topology.Algebra.Module.BilinearForm
 import TauCeti.Topology.VectorBundle.Bilinear
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Riemannian
+public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Strict convexity of the boundary in a family of metrics

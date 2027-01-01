@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.Compact.RegularRepresentation
 public import TauCeti.RepresentationTheory.Continuous.RightRegular
 import Mathlib.MeasureTheory.Function.LpSpace.ContinuousCompMeasurePreserving
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 /-!
 # The biregular representation of a compact group on `L²(G)`

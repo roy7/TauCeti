@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.NegativeBinomial.Basic
-public import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.Support
 import TauCeti.MeasureTheory.Measure.Dirac
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Topological support of negative-binomial laws

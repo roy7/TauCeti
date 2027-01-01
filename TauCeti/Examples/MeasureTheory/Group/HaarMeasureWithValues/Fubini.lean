@@ -6,6 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Fubini
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.Normed.Group.Basic
+import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Integral
+import TauCeti.Topology.Sets.Compacts
+import TauCeti.Topology.Algebra.Support
+import TauCeti.GroupTheory.QuotientGroup.Index
+import TauCeti.GroupTheory.QuotientGroup.ThirdIso
+import TauCeti.Topology.Sets.Opens
+import TauCeti.Topology.Algebra.Nonarchimedean.OpenSubgroupBasis
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import TauCeti.Topology.LocallyConstant.Basic
+import TauCeti.Topology.LocallyConstant.Compact
+import TauCeti.Algebra.Algebra.NatCast
 
 /-!
 # Examples of Fubini's theorem for Haar measures with values in a ring

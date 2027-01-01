@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.Analysis.Polynomial.SymmetricPower.Pair
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.CornerFrame.Holomorphic
+import TauCeti.Analysis.Polynomial.SymmetricPower.Pair
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.CornerFrame.Holomorphic
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.CornerFrame.IndexOne
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.MovingBoundary
-public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
-public import TauCeti.RingTheory.Polynomial.SymmetricPower
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.MovingBoundary
+import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import TauCeti.RingTheory.Polynomial.SymmetricPower
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Complex.CauchyIntegral
@@ -20,6 +20,7 @@ import TauCeti.Analysis.Convex.SimplyConnected
 import TauCeti.Analysis.Normed.Field.SquareRoot
 import TauCeti.Data.Sym.Pair
 import TauCeti.RingTheory.Polynomial.SymmetricPower.Pair
+public import TauCeti.Analysis.Polynomial.SymmetricPower.Torus
 
 /-!
 # Regularity of holomorphic rectangles in the symmetric square of `ℂ`

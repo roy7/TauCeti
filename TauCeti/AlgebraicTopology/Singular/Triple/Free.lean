@@ -8,8 +8,12 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.AlgebraicTopology.Singular.Triple
-public import TauCeti.LinearAlgebra.FreeModule.PID
+import TauCeti.AlgebraicTopology.Singular.Triple
+import TauCeti.LinearAlgebra.FreeModule.PID
+public import TauCeti.Topology.Category.TopTriple
+public import TauCeti.AlgebraicTopology.Singular.Relative
+public import Mathlib.Algebra.Module.Projective
+public import Mathlib.RingTheory.Ideal.Span
 
 /-!
 # Freeness of relative homology along the long exact sequence of a triple

@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.NumberField.Cyclotomic.Real.Subfield
 import TauCeti.Algebra.GroupWithZero.Divisibility
 import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RootsOfUnity
 import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.Tower
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.FieldTheory.Galois.FixedField
 
 /-!
 # Rational ray fields without the real place

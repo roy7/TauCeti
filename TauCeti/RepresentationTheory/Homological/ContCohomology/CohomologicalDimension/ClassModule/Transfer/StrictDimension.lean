@@ -12,7 +12,15 @@ import TauCeti.RepresentationTheory.Homological.ContCohomology.Bockstein.Integra
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Corestriction
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Transfer
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Character.Separation
-import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import TauCeti.Topology.Algebra.Group.Transfer
+import TauCeti.GroupTheory.Transfer.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import Mathlib.Topology.MetricSpace.Polish
+import Mathlib.Topology.Separation.Connected
+public import TauCeti.Data.ZMod.MulCastHom
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The transfer to the pro-p class module in strict cohomological dimension two

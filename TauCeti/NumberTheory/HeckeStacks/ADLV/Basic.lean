@@ -7,9 +7,11 @@ module
 
 public import Mathlib.GroupTheory.GroupAction.Quotient
 public import TauCeti.Algebra.Group.Subgroup.Map
-public import TauCeti.GroupTheory.DoubleCoset.TwistedConj
+import TauCeti.GroupTheory.DoubleCoset.TwistedConj
 
 import TauCeti.GroupTheory.DoubleCoset.RelPosition
+public import TauCeti.Algebra.Group.Action.TwistedConj
+public import Mathlib.GroupTheory.DoubleCoset
 
 /-!
 # Affine Deligne–Lusztig point loci

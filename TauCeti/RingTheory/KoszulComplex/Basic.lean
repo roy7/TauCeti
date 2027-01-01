@@ -8,12 +8,14 @@ module
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.RingTheory.Ideal.Quotient.Defs
 public import TauCeti.Algebra.Homology.Homotopy
-public import TauCeti.Algebra.Homology.Linear
-public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
-public import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+import TauCeti.Algebra.Homology.Linear
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 public import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+public import Mathlib.LinearAlgebra.CliffordAlgebra.Contraction
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # The Koszul complex of a linear functional

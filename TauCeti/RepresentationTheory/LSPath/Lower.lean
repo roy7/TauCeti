@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.LSPath.Integrality
-public import TauCeti.RepresentationTheory.LSPath.Linked
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.ReflectedChain
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Ray
+import TauCeti.RepresentationTheory.LSPath.Integrality
+import TauCeti.RepresentationTheory.LSPath.Linked
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ReflectedChain
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Ray
+public import TauCeti.RepresentationTheory.LSPath.RootOperator
+public import TauCeti.RepresentationTheory.LSPath.Basic
 
 /-!
 # Littelmann's lowering operator preserves Lakshmibai–Seshadri paths

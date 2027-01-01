@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.HopfAlgebra.Basic
+import TauCeti.Algebra.HopfAlgebra.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.HopfAlgebra
 
 /-!

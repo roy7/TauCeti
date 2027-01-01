@@ -7,15 +7,18 @@ module
 
 public import TauCeti.Analysis.Calculus.Morse.Index
 public import TauCeti.Analysis.Calculus.Morse.Linearization
-public import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Projection
-public import TauCeti.Analysis.InnerProductSpace.FunctionalCalculusComparison
+import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Projection
+import TauCeti.Analysis.InnerProductSpace.FunctionalCalculusComparison
 public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
-public import TauCeti.Analysis.InnerProductSpace.Symmetric.Signature
+import TauCeti.Analysis.InnerProductSpace.Symmetric.Signature
 import Mathlib.Analysis.InnerProductSpace.Calculus
 -- Private: used only to turn the finite-dimensional algebraic splitting into a continuous
 -- projection; the public API exposes the resulting continuous linear map.
 import Mathlib.Analysis.Normed.Module.Complemented
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Idempotent
+public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Spectral splitting at a Morse critical point

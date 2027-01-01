@@ -14,6 +14,8 @@ import Mathlib.Tactic.NormNum
 import TauCeti.Analysis.Normed.Algebra.NilpotentExponential
 import TauCeti.Geometry.Lie.RealReductive.Quotient
 import TauCeti.Geometry.Lie.Subgroup.Countable.Basic
+import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+import TauCeti.Algebra.Lie.Sl2.Basic
 
 /-!
 # The Iwasawa decompositions of `SL₂(ℝ)`

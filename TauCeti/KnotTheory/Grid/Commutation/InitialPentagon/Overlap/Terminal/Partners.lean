@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Terminal.Basic
+import TauCeti.KnotTheory.Grid.Differential.Square.OverlapOrder
+import TauCeti.KnotTheory.Grid.Rectangle.Swap
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Geometric characterization of initial-side terminal-overlap partners

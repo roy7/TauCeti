@@ -10,8 +10,8 @@ public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Lower.Sp
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Host.FrameUnit
 public import TauCeti.NumberTheory.NumberField.CMField.IntegralAdeleNorm
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Neg
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SignedSpace
 import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.NumberTheory.ModularForms.ThetaLift.Grid.Signature

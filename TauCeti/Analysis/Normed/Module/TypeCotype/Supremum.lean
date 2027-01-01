@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.RademacherSum.Basic
-public import TauCeti.Analysis.Normed.Lp.PiLp.Matrix.Basic
+import TauCeti.Analysis.Normed.Module.RademacherSum.Basic
+import TauCeti.Analysis.Normed.Lp.PiLp.Matrix.Basic
 public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
 import TauCeti.Analysis.Normed.Lp.PiLp.ExponentComparison
 import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
 import TauCeti.Probability.Distributions.Steinhaus.Moment
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Sharp cotype estimates for finite supremum-norm spaces

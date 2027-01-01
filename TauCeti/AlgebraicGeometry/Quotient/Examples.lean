@@ -10,9 +10,9 @@ public import Mathlib.NumberTheory.Padics.RingHoms
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation.Coaction
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.MvPolynomial
 public import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Basic
-public import TauCeti.Algebra.Polynomial.EvenComp
-public import TauCeti.Data.ZMod.MonoidHomEquiv
-public import TauCeti.Data.ZMod.Two
+import TauCeti.Algebra.Polynomial.EvenComp
+import TauCeti.Data.ZMod.MonoidHomEquiv
+import TauCeti.Data.ZMod.Two
 
 /-!
 # Examples of invariant quotients

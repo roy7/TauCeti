@@ -10,6 +10,13 @@ import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Data.Fintype.BigOperators
 import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.Trick
 import TauCeti.RepresentationTheory.Rep.DirectSum.Decomposition
+import TauCeti.RepresentationTheory.Rep.DirectSum.Character
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Multiplicities in a rational representation are coordinates of its torus character

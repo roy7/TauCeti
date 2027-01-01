@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.DotProduct
-public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
-public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.FinTwo.Cyclic
+import TauCeti.LinearAlgebra.Matrix.DotProduct
+import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.FinTwo.Cyclic
 public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Frame
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
+import TauCeti.FieldTheory.IsAlgClosed.AlgebraicClosure
+import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Basic
 
 /-!
 # Stabilizers of vectors in `SO(3)`

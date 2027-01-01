@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Gradient.Basic
-public import TauCeti.Analysis.Calculus.GraphFlattening.Volume
-public import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
+import TauCeti.Analysis.Calculus.GraphFlattening.Volume
+import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
 import Mathlib.Analysis.Calculus.Rademacher
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 import TauCeti.Analysis.Calculus.Gradient.Prod
 import TauCeti.Analysis.Normed.Lp.ProdLp.Lipschitz
+public import TauCeti.Analysis.Calculus.GraphFlattening.Direction
+public import TauCeti.Analysis.Calculus.GraphFlattening.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Basic
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev functions under Lipschitz shears

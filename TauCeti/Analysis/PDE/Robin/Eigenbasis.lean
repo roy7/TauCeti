@@ -18,6 +18,7 @@ import TauCeti.MeasureTheory.Function.L2Space.Integral
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Robin eigenbases of an interval

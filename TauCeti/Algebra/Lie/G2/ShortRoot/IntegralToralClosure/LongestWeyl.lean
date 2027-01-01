@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Braid
-public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.SimpleWeylPoint
+import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Braid
+import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.SimpleWeylPoint
+public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Weyl
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Group.Subgroup.Normalizer
 
 /-!
 # The longest Weyl representative in the integral short-root G₂ carrier

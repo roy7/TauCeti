@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Root.Pullback
-public import TauCeti.AlgebraicGeometry.LineBundle.Endomorphisms
-public import TauCeti.CategoryTheory.Aut.Conjugation
+import TauCeti.AlgebraicGeometry.LineBundle.Endomorphisms
+import TauCeti.CategoryTheory.Aut.Conjugation
 public import Mathlib.RingTheory.RootsOfUnity.Basic
+import TauCeti.CategoryTheory.Comma.StructuredArrow.Automorphisms
 
 /-!
 # Scalar automorphisms of roots of line bundles

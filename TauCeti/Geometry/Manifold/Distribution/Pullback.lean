@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Distribution.Submersion
-public import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame.Pullback
 
 /-!
 # Pulling back the coordinate frames of a submersion kernel

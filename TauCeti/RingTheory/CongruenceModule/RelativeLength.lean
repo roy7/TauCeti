@@ -13,6 +13,8 @@ public import TauCeti.Algebra.Algebra.Subalgebra.Pi
 public import TauCeti.RingTheory.CongruenceModule.Basic
 import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.DedekindDomain.Length
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Length of a relative congruence module

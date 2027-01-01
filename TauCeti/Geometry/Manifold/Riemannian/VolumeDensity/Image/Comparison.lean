@@ -5,10 +5,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Comparison
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Restriction
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Comparison
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Restriction
 import TauCeti.Geometry.Manifold.Immersion.Family
 import TauCeti.Geometry.Manifold.MFDeriv.Opens
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.WithMetric
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.Basic
 
 /-!
 # Riemannian volume distortion under a local immersion

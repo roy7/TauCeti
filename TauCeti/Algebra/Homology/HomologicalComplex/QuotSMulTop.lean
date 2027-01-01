@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.Category.Grp.Abelian
 public import Mathlib.Algebra.Homology.ShortComplex.Ab
 public import Mathlib.RingTheory.QuotSMulTop
-public import TauCeti.Algebra.Homology.AddCommGrpCat.Basic
-public import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.Algebra.Homology.AddCommGrpCat.Basic
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+public import Mathlib.Algebra.Homology.QuasiIso
 
 /-!
 # The reduction of a complex of abelian groups modulo a natural number

@@ -7,10 +7,16 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.InternalHom
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Shapiro
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ProjectionFormula
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Shapiro
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ProjectionFormula
 
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Restriction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
+import TauCeti.Algebra.Group.Hom.Instances
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The evaluation pairings and an open subgroup: restriction, corestriction and Shapiro

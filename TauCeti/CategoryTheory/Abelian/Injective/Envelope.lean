@@ -10,7 +10,7 @@ public import Mathlib.CategoryTheory.Abelian.Basic
 public import Mathlib.CategoryTheory.Preadditive.Injective.Basic
 public import Mathlib.CategoryTheory.Simple
 public import TauCeti.CategoryTheory.Injective.Envelope
-public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 import Mathlib.CategoryTheory.Preadditive.Schur
 
 /-!

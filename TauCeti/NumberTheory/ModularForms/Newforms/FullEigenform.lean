@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.BadPrime.Eigenvector
-public import TauCeti.NumberTheory.ModularForms.Newforms.Decomposition
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.BadPrime.Eigenvector
+import TauCeti.NumberTheory.ModularForms.Newforms.Decomposition
 public import TauCeti.NumberTheory.ModularForms.Newforms.Eigenform
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.BadPrime.Basic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Eigenvector
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Basic
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.AtkinLehner
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Newforms are full Hecke eigenforms

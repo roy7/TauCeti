@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
 public import TauCeti.Algebra.Homology.ShortComplex.Splice
-public import TauCeti.LinearAlgebra.Exact
+import TauCeti.LinearAlgebra.Exact
 
 /-!
 # Complete resolutions from syzygies and cosyzygies

@@ -8,7 +8,10 @@ module
 public import TauCeti.Combinatorics.Young.Durfee
 public import TauCeti.Combinatorics.Young.HookLength.Basic
 public import TauCeti.Combinatorics.Young.Interlacing
-public import TauCeti.GroupTheory.Perm.Inversion
+import TauCeti.GroupTheory.Perm.Inversion
+import TauCeti.Combinatorics.Young.Partitions
+public import TauCeti.Data.Finset.Inversions
+public import Mathlib.GroupTheory.Perm.Sign
 
 /-!
 # Frobenius coordinates and hook diagrams

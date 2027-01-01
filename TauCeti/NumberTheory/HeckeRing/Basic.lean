@@ -11,8 +11,8 @@ public import Mathlib.Data.Finsupp.SMul
 public import Mathlib.LinearAlgebra.Finsupp.LSum
 public import Mathlib.NumberTheory.HeckeRing.Defs
 public import Mathlib.GroupTheory.Index
-public import TauCeti.Algebra.Group.Subgroup.Map
-public import TauCeti.GroupTheory.DoubleCoset.RightCoset
+import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.GroupTheory.DoubleCoset.RightCoset
 import Mathlib.Tactic.Group
 import TauCeti.GroupTheory.Coset.RightCosetFamily
 import TauCeti.GroupTheory.DoubleCoset.Basic

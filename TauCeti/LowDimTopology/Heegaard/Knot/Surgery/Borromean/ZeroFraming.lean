@@ -18,6 +18,7 @@ import TauCeti.LinearAlgebra.FixedSubmodule.Permutation
 import TauCeti.LinearAlgebra.Pi.Map
 import TauCeti.RingTheory.MvPowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.ProdOneSubXPow
+import Mathlib.RingTheory.PiTensorProduct
 
 /-!
 # The homology of the surgery cone of the Borromean knots, for framing zero

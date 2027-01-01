@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.RectangularLattice.FundamentalClass
+import TauCeti.Geometry.Manifold.Instances.AddCircle.RectangularLattice.FundamentalClass
 public import TauCeti.Geometry.Symplectic.Manifold.Torus.RiemannSurface
+public import TauCeti.AlgebraicTopology.Singular.AddCircle
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The class of an embedded pseudoholomorphic torus

@@ -8,11 +8,14 @@ module
 public import TauCeti.Dynamics.HyperbolicSet.Basic
 public import TauCeti.Dynamics.HyperbolicSet.Flow.Basic
 public import TauCeti.Geometry.Manifold.Diffeomorph.Regularity
-public import TauCeti.Geometry.Manifold.VectorField.MappingTorus
+import TauCeti.Geometry.Manifold.VectorField.MappingTorus
 import TauCeti.Analysis.SpecialFunctions.Pow.Geometric
 import TauCeti.Dynamics.HyperbolicSet.Flow.Uniqueness
 import TauCeti.Geometry.Manifold.Instances.MappingTorus.Fiber.Norm
 import TauCeti.Geometry.Manifold.VectorField.MappingTorus.Linearization
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The suspension of an Anosov diffeomorphism is an Anosov flow

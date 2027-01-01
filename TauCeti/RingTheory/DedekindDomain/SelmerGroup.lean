@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.DedekindDomain.SelmerGroup
 public import TauCeti.GroupTheory.QuotientGroup.PowMonoidHom
-public import TauCeti.RingTheory.DedekindDomain.ValuationOfNeZero
+import TauCeti.RingTheory.DedekindDomain.ValuationOfNeZero
 public import TauCeti.RingTheory.Valuation.Discrete.Order
 
 import Mathlib.RingTheory.DedekindDomain.FiniteAdeleRing

@@ -5,13 +5,14 @@ Authors: Tau Ceti
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Kernel
-public import TauCeti.Analysis.Pseudodifferential.Manifold.SmoothKernel
+import TauCeti.Analysis.Pseudodifferential.Kernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.SmoothKernel
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Geometry.Manifold.ContMDiff.Chart.Cutoff
 import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Splitting
 import TauCeti.Geometry.Manifold.Measure.Chart.Basic
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Smoothing
 
 /-!
 # Operators of order `-∞` have smooth kernels

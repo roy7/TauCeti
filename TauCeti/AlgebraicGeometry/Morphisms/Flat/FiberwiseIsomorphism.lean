@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Fiber
-public import TauCeti.AlgebraicGeometry.Morphisms.Finite.ClosedFiber
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Fiber
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.ClosedFiber
 import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import TauCeti.AlgebraicGeometry.Fibers.Composition
 import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.AlgebraicGeometry.Fiber
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-!
 # Recognizing isomorphisms in proper families

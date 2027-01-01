@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.RootSubgroup.Torus
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Scheme
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.Basic
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.RootSubgroup.Torus
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Scheme
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.Basic
+public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.DiagonalTorus.Basic
+public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.RootSubgroup.Basic
 
 /-!
 # Coroot morphisms of the projective general linear group

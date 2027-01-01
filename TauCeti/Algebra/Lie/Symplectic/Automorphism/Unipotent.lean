@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Symplectic.Automorphism.Uniqueness
-public import TauCeti.LinearAlgebra.Eigenspace.Unipotent
+import TauCeti.Algebra.Lie.Symplectic.Automorphism.Uniqueness
+import TauCeti.LinearAlgebra.Eigenspace.Unipotent
 import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
+public import TauCeti.LinearAlgebra.GeneralLinearGroup.Unipotent
+public import Mathlib.Algebra.Lie.SkewAdjoint
 
 /-!
 # Conjugation actions of unipotent automorphisms

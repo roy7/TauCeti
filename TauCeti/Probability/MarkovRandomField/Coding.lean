@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Pi
+import TauCeti.MeasureTheory.Integral.Pi
 public import TauCeti.Probability.MarkovRandomField.Block
 import TauCeti.Analysis.SpecialFunctions.Pow.Integral
 import TauCeti.Data.Finset.Update

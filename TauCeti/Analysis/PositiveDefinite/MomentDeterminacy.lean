@@ -9,6 +9,9 @@ public import TauCeti.Analysis.PositiveDefinite.CircleMoment
 import TauCeti.Algebra.Polynomial.OfFn
 import TauCeti.MeasureTheory.Group.Circle
 import TauCeti.Probability.Moments.CompactDeterminacy
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Determinacy of the truncated moment problem on the circle for singular sections

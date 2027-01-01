@@ -12,6 +12,7 @@ public import TauCeti.NumberTheory.Padics.Complex.TateTwist
 import Mathlib.Tactic.Ring
 import TauCeti.NumberTheory.Padics.Complex.FixedPoints
 import TauCeti.RingTheory.LocalRing.Basic
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 
 /-!
 # Galois invariants of de Rham-type discrete valuation rings

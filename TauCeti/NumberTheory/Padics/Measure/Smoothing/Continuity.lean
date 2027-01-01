@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Measure.Smoothing.Numerator
-public import TauCeti.NumberTheory.Padics.Measure.Topology.Amice
+import TauCeti.NumberTheory.Padics.Measure.Topology.Amice
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the smoothed Bernoulli measures in the smoothing unit

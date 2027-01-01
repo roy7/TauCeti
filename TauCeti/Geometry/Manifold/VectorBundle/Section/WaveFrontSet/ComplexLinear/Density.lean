@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.ConstSMul
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ComplexValued
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.ConstSMul
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ComplexValued
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundleMap
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet
+public import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM.Complex
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.CompactSupport
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The complex wave front set of a functional on the tests of a complex bundle

@@ -8,10 +8,15 @@ module
 public import TauCeti.AlgebraicTopology.Cohomology.BaseChange
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
-public import TauCeti.Topology.VectorBundle.Projectivization.StiefelWhitney.Exact
-public import TauCeti.Topology.VectorBundle.Pullback
+import TauCeti.Topology.VectorBundle.Projectivization.StiefelWhitney.Exact
+import TauCeti.Topology.VectorBundle.Pullback
 import TauCeti.Topology.VectorBundle.Projectivization.Realification.FiberMetric
 import TauCeti.Topology.VectorBundle.Riemannian.Existence
+import TauCeti.Topology.VectorBundle.Projectivization.Isomorphism
+public import TauCeti.Topology.VectorBundle.Projectivization.StiefelWhitney
+public import TauCeti.Topology.VectorBundle.Riemannian.WithFiberMetric
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The second Stiefel–Whitney class of an extension by a complex bundle, along a map

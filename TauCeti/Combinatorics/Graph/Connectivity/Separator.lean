@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
-public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Maps
-public import TauCeti.Combinatorics.Graph.Delete
+import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
+import TauCeti.Combinatorics.Graph.Connectivity.Walk.Maps
+import TauCeti.Combinatorics.Graph.Delete
+public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Basic
+public import Mathlib.Combinatorics.Graph.Connected.EdgeCut
+public import Mathlib.Order.ConditionallyCompleteLattice.Basic
 
 /-!
 # Separators in multigraphs

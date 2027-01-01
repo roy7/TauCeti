@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Cartan.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.Milgram
-public import TauCeti.LinearAlgebra.IntegralLattice.StandardCoordinates
+import TauCeti.LinearAlgebra.IntegralLattice.Milgram
+import TauCeti.LinearAlgebra.IntegralLattice.StandardCoordinates
 import TauCeti.LinearAlgebra.Matrix.PosDef.Kronecker
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
+public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
 
 /-!
 # Ranks of positive definite even unimodular lattices

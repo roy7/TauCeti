@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Action
-public import TauCeti.Geometry.Symplectic.Floer.Energy
+import TauCeti.Geometry.Symplectic.Floer.Energy
 public import Mathlib.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.Analysis.Calculus.FDeriv.Prod

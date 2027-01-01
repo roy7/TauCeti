@@ -7,7 +7,10 @@ module
 
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.ClosedImmersion
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Borel
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Borel
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.GroupWithZero.Units.Basic
 
 /-!
 # Distinctness and trivial intersection of root subgroups of a Chevalley datum

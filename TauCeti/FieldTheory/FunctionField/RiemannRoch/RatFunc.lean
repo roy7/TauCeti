@@ -6,10 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Polynomial.DegreeLT
-public import TauCeti.FieldTheory.FunctionField.Divisor.RatFunc
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.AffineClassNumber
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.DegreeZero
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import TauCeti.FieldTheory.FunctionField.Divisor.RatFunc
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.AffineClassNumber
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.DegreeZero
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+public import TauCeti.FieldTheory.FunctionField.Divisor.AffineModel
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.ClassNumber
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+import TauCeti.FieldTheory.RatFunc.Transcendental
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Riemann–Roch spaces and the genus of the rational function field

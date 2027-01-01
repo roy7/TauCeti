@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DividedPowers.RootString.G2.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Integral structure constants in G₂ straightening

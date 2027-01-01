@@ -6,7 +6,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Hilbert.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+public import TauCeti.RingTheory.RingHom.FiniteLocallyFree
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite locally free closed subschemes on affine schemes

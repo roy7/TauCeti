@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.QuotientGroup.Basic
-public import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-!
 # Images of base-ring units modulo powers of a unit

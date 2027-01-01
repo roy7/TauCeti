@@ -12,6 +12,7 @@ import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Dimension
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
 import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 
 /-!
 # Dimension of the smooth closed filtration

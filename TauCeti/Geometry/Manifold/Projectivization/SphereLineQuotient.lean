@@ -8,13 +8,16 @@ module
 public import TauCeti.Geometry.Manifold.Instances.RealProjectiveSpace
 public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 public import TauCeti.Geometry.Manifold.Instances.Sphere.LineQuotient
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Sphere.LineInvolution
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Sphere.LineInvolution
 import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
 import TauCeti.Geometry.Manifold.Instances.Cylinder
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Fiber.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Group
 
 /-!
 # The antipodal sphere-line quotient as punctured projective space

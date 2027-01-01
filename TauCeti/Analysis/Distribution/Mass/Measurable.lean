@@ -13,6 +13,7 @@ import TauCeti.Analysis.Distribution.TestFunction.Separable
 import TauCeti.Analysis.Normed.Module.Alternating.SecondCountable
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Topology.Compactness.SigmaCompact
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Measurable families of currents

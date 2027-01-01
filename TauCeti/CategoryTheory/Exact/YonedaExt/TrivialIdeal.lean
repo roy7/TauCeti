@@ -10,6 +10,7 @@ public import TauCeti.CategoryTheory.Exact.Stable.Basic
 public import TauCeti.CategoryTheory.Exact.Stable.Injective
 import TauCeti.CategoryTheory.Linear.FullyFaithful
 import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+import TauCeti.CategoryTheory.Quotient.Basic
 
 /-!
 # The Ext-trivial ideals of an exact category

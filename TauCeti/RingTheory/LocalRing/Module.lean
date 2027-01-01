@@ -14,9 +14,9 @@ public import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
 public import Mathlib.RingTheory.LocalRing.Module
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
-public import TauCeti.LinearAlgebra.Dual.Lemmas
-public import TauCeti.LinearAlgebra.Unimodular
-public import TauCeti.RingTheory.LocalRing.Residue
+import TauCeti.LinearAlgebra.Dual.Lemmas
+import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.RingTheory.LocalRing.Residue
 import Mathlib.Algebra.Module.Shrink
 import Mathlib.Algebra.Module.SpanRankOperations
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
@@ -29,6 +29,8 @@ import TauCeti.LinearAlgebra.Span.Pi
 import TauCeti.RingTheory.Ideal.IsPrincipal
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.Jacobson.MulOpposite
+public import Mathlib.LinearAlgebra.Unimodular
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Generators of modules over a local ring

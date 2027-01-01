@@ -7,8 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Representation
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Independence
-public import TauCeti.RepresentationTheory.KLR.Spanning
-public import TauCeti.RingTheory.MvPolynomial.Basic
+import TauCeti.RepresentationTheory.KLR.Spanning
+import TauCeti.RingTheory.MvPolynomial.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The quiver Hecke basis theorem

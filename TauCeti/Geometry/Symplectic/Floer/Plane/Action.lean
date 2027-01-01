@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Action
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
 import TauCeti.Analysis.Calculus.LineDeriv.IntegrationByParts
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
@@ -14,6 +14,9 @@ import TauCeti.Geometry.Symplectic.Area.PuncturedDisc
 import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature.Pointwise
 import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+public import TauCeti.Analysis.Complex.RealChart
 
 /-!
 # The energy of a PSS plane in terms of the action of its end

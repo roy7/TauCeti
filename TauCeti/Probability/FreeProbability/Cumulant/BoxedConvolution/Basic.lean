@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.NoncrossingPartition.BoxedConvolution
-public import TauCeti.Probability.FreeProbability.Cumulant.Kreweras
+import TauCeti.Probability.FreeProbability.Cumulant.Kreweras
 public import TauCeti.Probability.FreeProbability.Cumulant.Series
+import TauCeti.Combinatorics.NoncrossingPartition.Mobius
 
 /-!
 # Boxed convolution of moment and free cumulant series

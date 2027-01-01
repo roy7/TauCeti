@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Denominator
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Denominator
 import TauCeti.Algebra.MvPolynomial.Polynomial
 import TauCeti.Algebra.Polynomial.Degree.Operations
 import TauCeti.RingTheory.Subring.Basic
+public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Matrix
+import TauCeti.NumberTheory.Transcendental.Baker.Delta
+public import Mathlib.RingTheory.Binomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The delta-polynomial rows of Waldschmidt's interpolation matrix

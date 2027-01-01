@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.CommAlgCat.FinitePresentation
+import TauCeti.Algebra.Category.CommAlgCat.FinitePresentation
 public import TauCeti.Condensed.AffinePoints
-public import TauCeti.CategoryTheory.Sites.Coherent.Colimits
+import TauCeti.CategoryTheory.Sites.Coherent.Colimits
+import TauCeti.Algebra.Category.CommAlgCat.FilteredColimits
+public import Mathlib.RingTheory.FinitePresentation
 
 /-!
 # Condensed points of finitely presented affine schemes and filtered colimits

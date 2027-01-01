@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.AffineHyperplane
+import TauCeti.Analysis.Analytic.AffineHyperplane
 public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Factor
-public import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
+import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
 import TauCeti.Analysis.Calculus.FDeriv.Comp
+public import TauCeti.Geometry.Manifold.SymmetricPower
+public import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # The intersection order of a curve with the basepoint divisor

@@ -7,10 +7,11 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.Banding.Stackification
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.HomGroupoid
-public import TauCeti.CategoryTheory.Sites.Descent.ChangeBand.Lift
-public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Universal
+import TauCeti.CategoryTheory.Sites.Descent.ChangeBand.Lift
+import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.Universal
+public import TauCeti.CategoryTheory.Sites.Descent.ChangeBand.Prestack
 
 /-!
 # Change of band of an abelian gerbe

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Field.GeneratorPerturbation
+import TauCeti.Analysis.Normed.Field.GeneratorPerturbation
+public import TauCeti.Analysis.Normed.Field.AlgebraicRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Temkin's primitive perturbation

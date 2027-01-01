@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecificLimits.Normed
-public import TauCeti.Probability.Moments.Basic
+import TauCeti.Probability.Moments.Basic
 public import TauCeti.Probability.Renewal.Basic
+public import Mathlib.Probability.Moments.Basic
 
 /-!
 # Finite moments of the renewal counts

@@ -9,6 +9,11 @@ public import TauCeti.Analysis.Complex.UpperHalfPlane.MarkedTorus
 public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 public import TauCeti.Geometry.Manifold.Complex.Orientation
 import TauCeti.Geometry.Manifold.Algebra.Quotient
+import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Change
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.ContMDiff.Defs
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Smooth period markings of complex tori

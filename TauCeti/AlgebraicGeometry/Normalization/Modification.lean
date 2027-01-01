@@ -8,9 +8,10 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.AlgebraicGeometry.Normalization
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
-public import TauCeti.AlgebraicGeometry.Normalization.Finite
-public import TauCeti.AlgebraicGeometry.Normalization.IsIso
+import TauCeti.AlgebraicGeometry.Normalization.Finite
+import TauCeti.AlgebraicGeometry.Normalization.IsIso
 import TauCeti.AlgebraicGeometry.Scheme.IntegrallyClosed
+public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
 
 /-!
 # The finite normalization of an integral scheme is a modification

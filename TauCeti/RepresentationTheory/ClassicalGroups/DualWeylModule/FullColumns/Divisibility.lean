@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.FullColumns.Basis
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.FullColumns.Basis
 import TauCeti.Combinatorics.Young.OfRowLens
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.LeadingTerm
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Basic
 
 /-!
 # Dual Weyl polynomials with full columns are divisible by the leading minor

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Characters.Height
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Height
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters.Height.Brauer
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Characters.Height
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Height
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters.Height.Brauer
+public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters.Height
+public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectZero.Ordinary
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectGroup.Principal
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift
+import TauCeti.NumberTheory.Padics.RingHoms
 
 /-!
 # Checks of the relations between heights and defects

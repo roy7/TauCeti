@@ -6,13 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.AddCircle
-public import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyCross
+import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyCross
 public import TauCeti.Geometry.Manifold.DeRham.Wedge
 public import TauCeti.Geometry.Manifold.DifferentialForm.HomotopyOperator
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
 public import TauCeti.Geometry.Manifold.SmoothSingular.Period
-public import TauCeti.Geometry.Manifold.SmoothSingular.Prism
+import TauCeti.Geometry.Manifold.SmoothSingular.Prism
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.HomotopyOperator
+public import TauCeti.Geometry.Manifold.SmoothSingular.Homotopy
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+import TauCeti.Topology.Instances.AddCircle.Loops
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvariance
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Homology.Homotopy
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Periods on the cross product of a class with a loop

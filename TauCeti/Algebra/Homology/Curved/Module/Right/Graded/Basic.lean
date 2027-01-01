@@ -6,7 +6,8 @@ Authors: Wentao Li
 module
 
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Shift
-public import TauCeti.Algebra.Category.GradedModuleCat.Shift
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
+public import TauCeti.Algebra.Category.GradedModuleCat.Basic
 
 /-!
 # Forgetting the differential of curved right modules

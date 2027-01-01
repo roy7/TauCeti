@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.FlatQuotient
-public import TauCeti.RingTheory.Spectrum.Prime.Grauert
+import TauCeti.Algebra.Homology.ModuleCat.FlatQuotient
+import TauCeti.RingTheory.Spectrum.Prime.Grauert
 
 import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Kernel
 import TauCeti.Algebra.Homology.ModuleCat.Semicontinuity
 import TauCeti.RingTheory.Flat.Reduced.Basic
+import TauCeti.RingTheory.Spectrum.Prime.Semicontinuity
+public import TauCeti.Algebra.Homology.ModuleCat.BaseChange.Canonical
+import TauCeti.Algebra.Homology.ModuleCat.BaseChange.KernelQuotient
 
 /-!
 # Grauert's theorem for a complex of modules

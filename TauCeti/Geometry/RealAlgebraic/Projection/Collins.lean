@@ -7,11 +7,12 @@ module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import TauCeti.Algebra.MvPolynomial.Equiv
-public import TauCeti.RingTheory.Polynomial.Reductum
-public import TauCeti.RingTheory.Polynomial.Subresultant.GCD
+import TauCeti.RingTheory.Polynomial.Reductum
+import TauCeti.RingTheory.Polynomial.Subresultant.GCD
 import TauCeti.Algebra.Polynomial.Degree.Map
 import TauCeti.Algebra.Polynomial.Derivative
 import TauCeti.RingTheory.Polynomial.Roots
+public import TauCeti.RingTheory.Polynomial.Subresultant.Basic
 
 /-!
 # The Collins projection set

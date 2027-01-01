@@ -7,8 +7,10 @@ module
 
 public import TauCeti.NumberTheory.WeilNumber.Weight.Array
 public import TauCeti.RepresentationTheory.WeilDeligne.Pure
-public import TauCeti.RepresentationTheory.WeilDeligne.Subquotient
+import TauCeti.RepresentationTheory.WeilDeligne.Subquotient
 import TauCeti.RepresentationTheory.WeilDeligne.Special
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The weight array of a filtered Weil–Deligne parameter

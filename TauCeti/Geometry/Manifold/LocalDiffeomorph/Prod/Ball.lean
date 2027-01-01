@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
-public import TauCeti.Topology.MetricSpace.Pseudo.Prod
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+import TauCeti.Topology.MetricSpace.Pseudo.Prod
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Gluing fibre-preserving local diffeomorphisms along nested balls

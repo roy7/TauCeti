@@ -6,8 +6,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Topology.MetricSpace.AsymptoticCone.Measure
-public import TauCeti.Topology.MetricSpace.AsymptoticCone.UniformDistance
-public import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+import TauCeti.Topology.MetricSpace.AsymptoticCone.UniformDistance
+import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Hausdorff volume of the asymptotic cone

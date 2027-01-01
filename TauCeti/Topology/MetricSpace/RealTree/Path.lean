@@ -9,6 +9,8 @@ public import TauCeti.Topology.MetricSpace.RealTree.Basic
 import TauCeti.Topology.Arc.Basic
 import TauCeti.Topology.Path.Reparametrization
 import TauCeti.Topology.UnitInterval.OrderIso
+public import TauCeti.Topology.MetricSpace.Isometry.Path
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Injective paths in a real tree

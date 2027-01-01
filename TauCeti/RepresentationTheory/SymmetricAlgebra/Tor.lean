@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Projective
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Tor.Basic
-public import TauCeti.CategoryTheory.Monoidal.Tor.Basic
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Tor.Basic
+import TauCeti.CategoryTheory.Monoidal.Tor.Basic
 public import TauCeti.RepresentationTheory.Invariants
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.DividedDifference
+public import Mathlib.CategoryTheory.Monoidal.Tor
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Invariants of `Tor'` over the polynomial invariants

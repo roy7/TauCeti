@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ShortComplex.Opposite
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.FirstDifferential
+import TauCeti.Algebra.Homology.ShortComplex.Opposite
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.FirstDifferential
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.SpectralSequence
 
 /-!
 # The second page of the Čech-to-cohomology spectral sequence

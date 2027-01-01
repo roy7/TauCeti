@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
 public import TauCeti.Topology.CWComplex.Classical.Sphere.Basic
-public import TauCeti.Topology.CWComplex.Comparison
+import TauCeti.Topology.CWComplex.Comparison
 
 /-!
 # The CW structure on the sphere as a space

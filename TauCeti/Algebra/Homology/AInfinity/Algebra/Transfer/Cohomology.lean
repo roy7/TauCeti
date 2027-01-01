@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Transfer.Basic
-public import TauCeti.Algebra.Homology.Contraction.Linear.Homology.Basic
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Transfer.Basic
+import TauCeti.Algebra.Homology.Contraction.Linear.Homology.Basic
+public import TauCeti.Algebra.Homology.Contraction.Linear.Basic
+public import TauCeti.Algebra.Homology.AInfinity.Algebra.Minimal
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The minimal A-infinity model on cohomology

@@ -8,6 +8,10 @@ module
 import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Relational.Basic
 import TauCeti.MeasureTheory.Measure.RelationalConfiguration
 import Mathlib.Logic.Equiv.Fintype
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Regression examples: exchangeable relational laws

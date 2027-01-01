@@ -11,9 +11,11 @@ public import TauCeti.LinearAlgebra.RootSystem.CoweightLattice.Coinvariants
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
 public import TauCeti.LinearAlgebra.RootSystem.Dominance.LeastDominant
 public import TauCeti.LinearAlgebra.RootSystem.HodgeInvariants
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 import TauCeti.LinearAlgebra.RootSystem.Dominance.Majorant
 import TauCeti.LinearAlgebra.RootSystem.Flip
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Transport
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The double-flat coweight

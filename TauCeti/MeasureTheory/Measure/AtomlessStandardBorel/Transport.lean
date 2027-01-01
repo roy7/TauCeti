@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel
-public import TauCeti.MeasureTheory.Measure.UnitIntervalMap
+import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel
+import TauCeti.MeasureTheory.Measure.UnitIntervalMap
 public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!

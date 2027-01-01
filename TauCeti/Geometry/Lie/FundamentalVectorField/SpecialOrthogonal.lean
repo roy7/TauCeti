@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.FundamentalVectorField.OrbitMap
+import TauCeti.Geometry.Lie.FundamentalVectorField.OrbitMap
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.SpecialOrthogonal
-public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 public import TauCeti.Geometry.Manifold.Instances.Unitary.Sphere.Action
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Fundamental vector fields and orbit maps of the rotations of `ℝⁿ` and of the sphere

@@ -8,6 +8,9 @@ module
 import Mathlib.LinearAlgebra.PiTensorProduct.Finite
 import TauCeti.RingTheory.Etale.PiTensorProduct
 import TauCeti.RingTheory.Etale.Idempotent
+import TauCeti.RingTheory.PiTensorProduct.Equiv
+import TauCeti.RingTheory.Idempotents.BaseChange
+import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
 
 /-!
 # Checks for étale indexed tensor products

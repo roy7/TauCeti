@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Comp.
 public import TauCeti.AlgebraicGeometry.Cohomology.Support.Adjunction
 public import TauCeti.AlgebraicGeometry.Cohomology.Support.RightDerived
 public import TauCeti.AlgebraicGeometry.Modules.Derived.GlobalSections
+import TauCeti.Algebra.Homology.HomotopyCategory.Functor
 
 /-!
 # Derived sections with supports

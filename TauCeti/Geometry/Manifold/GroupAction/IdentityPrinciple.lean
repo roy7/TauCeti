@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.FundamentalVectorField.Isotropy
-public import TauCeti.Geometry.Manifold.Riemannian.Invariant
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Ext
+import TauCeti.Geometry.Manifold.Riemannian.Invariant
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Ext
+import TauCeti.Geometry.Lie.FundamentalVectorField.Linearization
 
 /-!
 # The identity principle for smooth actions of compact groups

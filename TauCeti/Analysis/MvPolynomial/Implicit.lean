@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.OpenPartialHomeomorph.Basic
-public import TauCeti.Analysis.MvPolynomial.Jacobian
+import TauCeti.Analysis.MvPolynomial.Jacobian
 import TauCeti.Analysis.Calculus.ImplicitFunction.Data
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem
 import TauCeti.LinearAlgebra.Matrix.MaximalMinor
+public import TauCeti.RingTheory.MvPolynomial.Jacobian.Basic
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+public import Mathlib.Analysis.Analytic.Basic
 
 /-!
 # Implicit function charts for polynomial equations

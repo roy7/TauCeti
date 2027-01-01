@@ -10,8 +10,9 @@ public import Mathlib.Algebra.Category.FGModuleCat.Colimits
 public import Mathlib.Algebra.Category.FGModuleCat.EssentiallySmall
 public import Mathlib.RepresentationTheory.FDRep
 public import Mathlib.RingTheory.Flat.CategoryTheory
-public import TauCeti.CategoryTheory.Action.EssentiallySmall
-public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Exact
+import TauCeti.CategoryTheory.Action.EssentiallySmall
+import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Exact
+public import TauCeti.CategoryTheory.Exact.Monoidal
 
 /-!
 # The Grothendieck ring of finite-dimensional representations

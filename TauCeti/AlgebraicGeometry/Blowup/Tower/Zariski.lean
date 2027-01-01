@@ -10,10 +10,10 @@ import TauCeti.RingTheory.Valuation.ValuationSubring
 
 public import TauCeti.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 
-public import TauCeti.AlgebraicGeometry.Blowup.Modification
+import TauCeti.AlgebraicGeometry.Blowup.Modification
 public import TauCeti.AlgebraicGeometry.Blowup.Tower.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.FunctionField
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.DivisorialValuation
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.DivisorialValuation
 import TauCeti.RingTheory.Subring.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.Stalk.DivisorialValuation
 public import TauCeti.RingTheory.Valuation.Discrete.IteratedDivision
@@ -28,6 +28,7 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.FinitePresentation
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
 import TauCeti.RingTheory.Ideal.AffineBlowup.Basic
+public import Mathlib.AlgebraicGeometry.OrderOfVanishing.Basic
 
 /-!
 # Zariski's lemma for divisorial valuations

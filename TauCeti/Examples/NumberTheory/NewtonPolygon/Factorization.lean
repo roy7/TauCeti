@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.Factorization
+import TauCeti.NumberTheory.NewtonPolygon.Factorization
 public import TauCeti.NumberTheory.Padics.LogGauge
 import TauCeti.Algebra.Polynomial.Degree.Operations
 import TauCeti.NumberTheory.NewtonPolygon.Irreducible
 import Mathlib.Algebra.Polynomial.UnitTrinomial
+import TauCeti.NumberTheory.NewtonPolygon.Roots
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Explicit Newton slope factorisations over `ℚ_[p]`

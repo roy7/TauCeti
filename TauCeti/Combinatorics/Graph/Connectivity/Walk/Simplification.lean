@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.Walk.OfSimpleGraph
-public import TauCeti.Combinatorics.Graph.Simple
+import TauCeti.Combinatorics.Graph.Simple
 
 /-!
 # Projecting multigraph paths to the underlying simple graph

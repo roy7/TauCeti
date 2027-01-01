@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory
-public import TauCeti.AlgebraicTopology.Quasicategory.MappingSpace.TerminalVertex
+import TauCeti.AlgebraicTopology.Quasicategory.MappingSpace.TerminalVertex
+public import TauCeti.AlgebraicTopology.Quasicategory.ZeroVertex
 
 /-!
 # Initial, terminal and zero vertices in full subcategories

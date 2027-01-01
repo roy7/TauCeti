@@ -8,6 +8,8 @@ module
 public import Mathlib.Topology.OpenPartialHomeomorph.Defs
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.GaugeExponential
 import TauCeti.Analysis.Calculus.LocalSlice
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The nonlinear Coulomb slice for one-forms of Sobolev class

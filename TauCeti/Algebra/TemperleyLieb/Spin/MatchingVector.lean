@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Algebra.TemperleyLieb.MarkovTrace
 public import TauCeti.Combinatorics.Enumerative.PerfectMatching.Weight
-public import TauCeti.Combinatorics.PlanarMatching.DyckWord
+import TauCeti.Combinatorics.PlanarMatching.DyckWord
 public import TauCeti.LinearAlgebra.Matrix.Kronecker.Power
 public import Mathlib.Order.PiLex
 import TauCeti.Algebra.TemperleyLieb.Spin.CupDet
 import TauCeti.Combinatorics.Enumerative.PerfectMatching.ArcProduct
 import TauCeti.LinearAlgebra.Basis.OfTriangular
+public import TauCeti.Combinatorics.Enumerative.PerfectMatching.OpeningWord
+public import TauCeti.Combinatorics.PlanarMatching.Basic
 
 /-!
 # The vectors of perfect matchings in tensor powers of the plane

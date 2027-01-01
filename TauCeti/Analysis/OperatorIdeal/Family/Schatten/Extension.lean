@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Density
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Density
 public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.MapNorm
 import Mathlib.Analysis.Normed.Operator.Extend
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Extending maps on finite-rank operators in Schatten norm

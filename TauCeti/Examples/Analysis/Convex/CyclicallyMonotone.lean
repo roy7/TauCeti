@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Analysis.Convex.Subdifferential.MaximalMonotone
+import TauCeti.Analysis.Convex.Subdifferential.MaximalMonotone
 
 import TauCeti.Analysis.InnerProductSpace.Minty
+import TauCeti.MeasureTheory.OptimalTransport.CTransform.Rockafellar
+public import TauCeti.MeasureTheory.OptimalTransport.Cost.Pairing
+public import TauCeti.Analysis.Convex.Subdifferential.Basic
 
 /-!
 # Checks: monotone and cyclically monotone sets on the line and in the plane

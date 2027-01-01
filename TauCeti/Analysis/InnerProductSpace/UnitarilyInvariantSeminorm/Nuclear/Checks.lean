@@ -7,6 +7,36 @@ module
 
 import Mathlib.Algebra.Order.Star.Real
 import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Nuclear.Maximizers
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Nuclear.Basic
+import TauCeti.Analysis.InnerProductSpace.Polar.Norm
+import TauCeti.Analysis.InnerProductSpace.Polar.Frobenius
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Trace
+import TauCeti.Analysis.InnerProductSpace.Symmetric.Projection
+import TauCeti.Analysis.Normed.Operator.Extend
+import TauCeti.Analysis.InnerProductSpace.Trace.Free
+import TauCeti.Analysis.InnerProductSpace.Trace.Projection
+import TauCeti.Algebra.Order.BigOperators.Majorization.AddSingle
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.RangeProjection
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Data.Finsupp.Antitone
+import TauCeti.Data.Finsupp.Card
+import TauCeti.LinearAlgebra.Eigenspace.Comp
+import TauCeti.Analysis.InnerProductSpace.Spectrum
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+import TauCeti.Data.Fin.Tuple.Sort
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
+import TauCeti.LinearAlgebra.Complex.Realification.Index
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import TauCeti.Analysis.InnerProductSpace.Positive.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.LinearAlgebra.Dimension.Submodule
+import TauCeti.LinearAlgebra.Eigenspace.Anticommute
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import TauCeti.Algebra.Star.PartialIsometry
+import TauCeti.LinearAlgebra.Trace.Basic
 
 /-!
 # Examples of nuclear-norm trace maximizers

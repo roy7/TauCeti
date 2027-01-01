@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.BlockCut.Basic
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.ArrowWalk
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # The block--cut forest

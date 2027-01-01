@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.CyclicCover.AffineChart
+import TauCeti.AlgebraicGeometry.CyclicCover.AffineChart
 public import TauCeti.AlgebraicGeometry.CyclicCover.Point
-public import TauCeti.FieldTheory.FunctionField.Divisor.Transport
+import TauCeti.FieldTheory.FunctionField.Divisor.Transport
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+public import TauCeti.AlgebraicGeometry.CyclicCover.FunctionField
+public import TauCeti.FieldTheory.FunctionField.Divisor.AffineModel
+public import TauCeti.FieldTheory.FunctionField.Divisor.Equiv
+public import Mathlib.RingTheory.ClassGroup.ExtendedHom
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Degree-zero divisor classes on a cyclic cover

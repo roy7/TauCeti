@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.StationaryProcess.Atoms
-public import TauCeti.Probability.StationaryProcess.SecondOrder
+import TauCeti.Probability.StationaryProcess.Atoms
+import TauCeti.Probability.StationaryProcess.SecondOrder
+public import TauCeti.Probability.RandomField.MeanSquareContinuity
+import TauCeti.Probability.StationaryProcess.WienerKhinchin
+public import TauCeti.Probability.StationaryProcess.Periodogram
 
 /-!
 # The expected periodogram of a stationary process

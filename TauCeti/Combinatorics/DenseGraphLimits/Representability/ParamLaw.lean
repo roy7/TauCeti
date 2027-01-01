@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.DenseGraphLimits.Representability.Moebius
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Dissociated
 public import Mathlib.MeasureTheory.Measure.Dirac.Basic
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # The exchangeable graph law of a graph parameter

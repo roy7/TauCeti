@@ -9,6 +9,7 @@ public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import TauCeti.Geometry.Lie.Subgroup.Units
 import Mathlib.Topology.Instances.RealVectorSpace
 import TauCeti.Algebra.Group.Units.Prod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The differential of a continuous real character of a subgroup of units

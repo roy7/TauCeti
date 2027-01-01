@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.WittVector.Ramified.RobbaRing.PuncturedDisc.Basic
 
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+import TauCeti.RingTheory.Huber.Completion.Basic
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Integral functions on a punctured relative period disc

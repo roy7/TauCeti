@@ -13,6 +13,9 @@ import TauCeti.Analysis.Calculus.DerivativeTest
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Geometry.Manifold.ExtChartAt
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Morse index on a smooth manifold

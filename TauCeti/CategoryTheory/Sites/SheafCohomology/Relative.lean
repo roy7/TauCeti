@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExactSequences
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeYoneda
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Relative.Sections
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Relative sheaf cohomology of a morphism of a site

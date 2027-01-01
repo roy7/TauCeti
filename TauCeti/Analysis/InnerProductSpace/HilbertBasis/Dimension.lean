@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Prod
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Reindex
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Basic
-public import TauCeti.Analysis.Normed.Lp.Basic
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Prod
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Reindex
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Basic
+import TauCeti.Analysis.Normed.Lp.Basic
 import Mathlib.Analysis.InnerProductSpace.Completion
 import Mathlib.Analysis.Real.Cardinality
 import TauCeti.LinearAlgebra.LinearIndependent.SpanEq
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 /-!
 # Hilbert dimension and unitary classification of Hilbert spaces

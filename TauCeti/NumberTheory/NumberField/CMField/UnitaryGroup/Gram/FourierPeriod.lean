@@ -8,6 +8,8 @@ module
 import TauCeti.Data.Matrix.Countable
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RationalFramePeriod
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.MatrixQuotient
+import TauCeti.NumberTheory.NumberField.Countable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Nondegenerate Fourier coefficients as rational frame periods

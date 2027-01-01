@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Spectral.Normalization
-public import TauCeti.Geometry.Manifold.Morse.Bott.Coordinates
+import TauCeti.Analysis.InnerProductSpace.Spectral.Normalization
+import TauCeti.Geometry.Manifold.Morse.Bott.Coordinates
 public import TauCeti.Geometry.Manifold.Morse.Bott.Splitting
 import TauCeti.LinearAlgebra.Projection
 import TauCeti.Topology.Algebra.Module.BilinearForm
 import TauCeti.Topology.VectorBundle.Trivialization
+public import TauCeti.Analysis.InnerProductSpace.Spectral.RelativeProjection
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Basic
+import TauCeti.Analysis.InnerProductSpace.Spectral.Relative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Local negative normal projections and normal forms of a Morse–Bott submanifold

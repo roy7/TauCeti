@@ -5,15 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Subgroup
-public import TauCeti.Topology.Algebra.Group.MatrixCoordinates
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Subgroup
+import TauCeti.Topology.Algebra.Group.MatrixCoordinates
 import Mathlib.Analysis.Matrix.Normed
 import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 import TauCeti.Geometry.Lie.Subgroup.IdentityComponent
 import TauCeti.Geometry.RealAlgebraic.CAD.Existence
 import TauCeti.Topology.Algebra.Group.FiniteCosets
 import TauCeti.Topology.Algebra.MvPolynomial.AlgebraicSet
+public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
+public import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Algebra.Group.Units
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Semialgebraic pieces of a matrix group

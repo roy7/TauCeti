@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz
 import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Lipschitz
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.Remainder
+import TauCeti.NumberTheory.Chebyshev.RieszRemainder
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Scale bounds for primitive Dirichlet Riesz remainders

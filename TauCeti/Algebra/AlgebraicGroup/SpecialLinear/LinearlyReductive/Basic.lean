@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.CompleteReducibility
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Connected
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Cotangent
+import TauCeti.Algebra.AlgebraicGroup.Representation.CompleteReducibility
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Connected
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Cotangent
 public import Mathlib.Algebra.Lie.CartanCriterion
 public import Mathlib.Algebra.Lie.Killing
 import TauCeti.Algebra.Lie.GeneralLinear.Radical
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Cotangent
+public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Algebra.Lie.GeneralLinear.Finrank
 
 /-!
 # Complete reducibility for special linear groups in characteristic zero

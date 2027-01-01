@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.Padics.Measure.Smoothing.PadicUnit
 public import TauCeti.NumberTheory.Padics.Measure.Units.Basic
 import TauCeti.NumberTheory.Padics.Measure.CharacterIntegral
 import TauCeti.NumberTheory.Padics.Measure.Smoothing.UnitRestriction
+import TauCeti.NumberTheory.Padics.Measure.AmiceOperators
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The numerators of the smoothed Bernoulli measures of `p`-adic units

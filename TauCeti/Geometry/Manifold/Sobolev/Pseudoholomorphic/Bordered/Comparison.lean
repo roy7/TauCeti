@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Bordered
-public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
+import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
 import TauCeti.Analysis.Complex.ReImTopology
 import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Geometry.Manifold.ContMDiff.Atlas
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Weak pseudoholomorphic maps up to the boundary of class `C¹` are pseudoholomorphic

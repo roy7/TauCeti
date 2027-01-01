@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.DoubleCoset.ClassSum
-public import TauCeti.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Coinduced
 public import TauCeti.RepresentationTheory.InvariantForm.Hermitian
 public import TauCeti.RepresentationTheory.Smooth.Basic
+public import Mathlib.RepresentationTheory.Coinduced
+public import Mathlib.Analysis.RCLike.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The class-integral pairing of smooth coinduced functions

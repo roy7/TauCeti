@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.AreaWindow
-public import TauCeti.Geometry.Symplectic.JHolomorphic.ConfigurationCount
+import TauCeti.Geometry.Symplectic.JHolomorphic.ConfigurationCount
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Finitely many component types of curves below an area bound

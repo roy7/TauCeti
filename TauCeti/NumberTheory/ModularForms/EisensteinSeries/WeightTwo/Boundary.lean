@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Independence
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.ConstantTerm
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.ConstantTerm
 import TauCeti.NumberTheory.GCDMatrix
 import Mathlib.LinearAlgebra.AffineSpace.Independent
+public import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm
+import TauCeti.NumberTheory.Divisors
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Independence of the boundary values of corrected Eisenstein series

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Darboux.Basis
+import TauCeti.Geometry.Symplectic.Darboux.Basis
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Quadratic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The hyperbolic blocks

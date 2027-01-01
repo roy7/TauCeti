@@ -13,6 +13,9 @@ import Mathlib.LinearAlgebra.Basis.Basic
 import Mathlib.Algebra.Module.Submodule.Equiv
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The ideal attached to an integral binary quadratic form

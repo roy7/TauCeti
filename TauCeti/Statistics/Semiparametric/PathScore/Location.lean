@@ -11,6 +11,8 @@ public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Sqrt
 import TauCeti.MeasureTheory.Function.Lp.Convolution.Interval
 import TauCeti.MeasureTheory.Function.Lp.Translation
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 /-!
 # Quadratic mean differentiability of location families from the right

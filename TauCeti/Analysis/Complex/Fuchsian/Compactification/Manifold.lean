@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.Chart
 public import TauCeti.Analysis.Complex.Fuchsian.CoarseQuotient
-public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Extension
+import TauCeti.Analysis.Complex.Fuchsian.Cusp.Extension
 public import TauCeti.Analysis.Complex.RiemannSurface.LocalMultiplicity
 import Mathlib.Analysis.Complex.RemovableSingularity
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Analysis.Complex.Fuchsian.Ramification
 import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
+public import TauCeti.Analysis.Complex.Fuchsian.ProperAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Manifold
 
 /-!
 # The compactified quotient of a Fuchsian group is a Riemann surface

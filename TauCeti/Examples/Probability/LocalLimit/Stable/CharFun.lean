@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LocalLimit.MaximalSpan.Basic
-public import TauCeti.Probability.LocalLimit.Stable.CharFun
+import TauCeti.Probability.LocalLimit.MaximalSpan.Basic
+import TauCeti.Probability.LocalLimit.Stable.CharFun
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Int
 import TauCeti.Probability.Distributions.Cauchy.Basic
 import TauCeti.Probability.Distributions.Stable.Classification

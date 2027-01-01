@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.CountablyGenerated
-public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.SubSigmaAlgebra
+import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.CountablyGenerated
+import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.SubSigmaAlgebra
 import Mathlib.MeasureTheory.Measure.WithDensityFinite
+public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Basic
 
 /-!
 # Universality of the unit interval for the Radon–Nikodým property

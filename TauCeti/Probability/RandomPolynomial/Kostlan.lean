@@ -10,11 +10,13 @@ public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 public import TauCeti.Analysis.Calculus.ContDiff.MultiIndexMonomial
 public import TauCeti.Analysis.InnerProductSpace.FubiniStudy.Chart
-public import TauCeti.Data.Nat.Choose.Multinomial
+import TauCeti.Data.Nat.Choose.Multinomial
 public import TauCeti.Probability.RandomPolynomial.FubiniStudy
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 import TauCeti.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Probability.RandomPolynomial.Nonvanishing
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The covariance kernel of Kostlan polynomials

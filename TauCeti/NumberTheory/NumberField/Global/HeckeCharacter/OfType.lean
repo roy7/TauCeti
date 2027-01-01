@@ -7,15 +7,16 @@ module
 
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.InfinityType
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.InfinityType
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.InfinityType
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Radial
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Radial
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Restriction
-public import TauCeti.NumberTheory.NumberField.Global.InfinityType.Basic
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IdealCharacter
+import TauCeti.NumberTheory.NumberField.Global.InfinityType.Basic
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IdealCharacter
 import TauCeti.Analysis.SpecialFunctions.Complex.ArchimedeanCharacter
 import TauCeti.NumberTheory.NumberField.Global.Ideles.PrincipalPower
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Descent
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Splitting
 
 /-!
 # Hecke characters of type `n` on the finite ideles

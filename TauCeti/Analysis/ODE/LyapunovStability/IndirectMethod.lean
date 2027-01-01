@@ -21,6 +21,8 @@ import TauCeti.Analysis.ODE.LyapunovStability.DirectMethod
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.LinearAlgebra.Matrix.PosDef.CoordinateBound
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 
 /-!
 # Lyapunov's indirect method: stability and instability from the linearization

@@ -12,6 +12,7 @@ import TauCeti.Geometry.Lie.Subgroup.Units.Inclusion
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Extension.Basic
 import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth functions on a linear group as restrictions of smooth functions

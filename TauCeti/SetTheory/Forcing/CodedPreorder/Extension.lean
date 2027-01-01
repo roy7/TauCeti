@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.SetTheory.Forcing.CodedPreorder.Name
+import TauCeti.ModelTheory.SetTheory.Recursion
+import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.Definability.Basic
+import TauCeti.SetTheory.ZFC.Basic
 
 /-!
 # Minimality of the generic extension

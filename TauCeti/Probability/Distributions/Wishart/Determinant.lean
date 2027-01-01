@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Wishart.Bartlett
+import TauCeti.Probability.Distributions.Wishart.Bartlett
 
 import TauCeti.Probability.Distributions.Wishart.Congruence
+public import TauCeti.Probability.Distributions.Wishart.Nonsingular
+import TauCeti.Analysis.Matrix.MeasurableSpace
+public import TauCeti.Probability.Distributions.ChiSquared.Basic
 
 /-!
 # The determinant of a Wishart matrix

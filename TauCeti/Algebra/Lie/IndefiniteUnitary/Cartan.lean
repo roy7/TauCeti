@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.Matrix
+import TauCeti.Algebra.Lie.CartanInvolution.Matrix
 public import TauCeti.Algebra.Lie.IndefiniteUnitary
+public import TauCeti.Algebra.Lie.CartanInvolution.Basic
+public import TauCeti.Algebra.Lie.Matrix.NegConjTranspose
 
 /-!
 # The Cartan involution of the special indefinite unitary Lie algebras

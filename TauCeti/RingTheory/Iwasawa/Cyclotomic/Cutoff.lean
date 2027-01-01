@@ -24,6 +24,9 @@ import TauCeti.RingTheory.PowerSeries.Adic.Complete
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Norm
 import TauCeti.RingTheory.QuotSMulTop
 import TauCeti.RingTheory.RegularLocalRing.PowerSeries
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
+import TauCeti.RingTheory.Polynomial.Distinguished
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The cyclotomic cutoff for transition quotients of an Iwasawa module

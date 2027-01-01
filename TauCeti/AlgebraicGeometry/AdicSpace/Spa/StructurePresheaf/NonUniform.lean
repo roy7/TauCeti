@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StronglyNoetherian
-public import TauCeti.RingTheory.Huber.Restricted.Noetherian
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.NonUniform
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StronglyNoetherian
+import TauCeti.RingTheory.Huber.Restricted.Noetherian
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.NonUniform
 
 import TauCeti.RingTheory.Huber.Normed
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.FirstCountable
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.UnitWeight
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.SheafyRing
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A sheafy Tate ring that is not uniform

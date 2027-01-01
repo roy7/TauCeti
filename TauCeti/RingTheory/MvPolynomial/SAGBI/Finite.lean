@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.FiniteType
-public import TauCeti.RingTheory.MvPolynomial.SAGBI.Monic
+import TauCeti.RingTheory.MvPolynomial.SAGBI.Monic
 import TauCeti.RingTheory.Adjoin.FG
+public import TauCeti.RingTheory.MvPolynomial.SAGBI.Basic
+public import Mathlib.Algebra.EuclideanDomain.Field
 
 /-!
 # Finite SAGBI bases and finite generation of initial algebras

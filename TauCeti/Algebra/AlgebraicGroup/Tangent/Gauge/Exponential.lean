@@ -8,12 +8,22 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Nilpotent
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Infinitesimal
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Logarithm
-public import TauCeti.Algebra.Lie.Derivation.Gauge.Slice
+import TauCeti.Algebra.Lie.Derivation.Gauge.Slice
 import TauCeti.Algebra.Coalgebra.Convolution.BaseChange
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.WithConv
 import TauCeti.RingTheory.Derivation.Logarithmic
 import TauCeti.RingTheory.Nilpotent.Exp.Basic
+public import TauCeti.Algebra.Lie.Derivation.Gauge.Basic
+import TauCeti.Algebra.Lie.Filtration.Operations
+import TauCeti.Algebra.Lie.RestrictScalars
+import TauCeti.Algebra.Coalgebra.BaseChange
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The gauge action of exponential points

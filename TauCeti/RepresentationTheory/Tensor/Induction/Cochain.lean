@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.Resolution
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Cochain
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Cochain
 import Mathlib.RingTheory.Ideal.Int
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Diagonal classes of homogeneous cocycles

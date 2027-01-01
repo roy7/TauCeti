@@ -12,6 +12,8 @@ public import TauCeti.RingTheory.Ideal.PrincipalUnitGroup
 import Mathlib.RingTheory.AdicCompletion.Topology
 import Mathlib.RingTheory.Jacobson.Ideal
 import TauCeti.Topology.Algebra.TopologicallyNilpotent.ExpLog
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Logarithms in adically complete rational algebras

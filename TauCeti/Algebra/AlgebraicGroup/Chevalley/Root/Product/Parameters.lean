@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Product.Basic
 public import Mathlib.Algebra.MvPolynomial.Eval
 import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Polynomial coordinates on root-product parameters

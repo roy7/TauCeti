@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.DeRham.Map
 public import TauCeti.Geometry.Manifold.GroupAction.Quotient.Descent
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Level.Flow
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.ReducedClass
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Level.Flow
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.ReducedClass
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.Connection
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Duistermaat–Heckman variation on the reduced spaces

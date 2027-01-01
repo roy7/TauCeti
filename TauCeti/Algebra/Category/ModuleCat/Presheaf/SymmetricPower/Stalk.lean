@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.Presheaf.SymmetricPower.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Stalk
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Symmetric powers commute with stalks

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Reflection
 public import TauCeti.Algebra.Lie.Coadjoint.RootPlane
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
+import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
 public import TauCeti.Geometry.Lie.Subgroup.Torus
 public import TauCeti.Geometry.Lie.Subgroup.Weyl.Group
 import TauCeti.Algebra.Lie.InvariantForm.RankOne
@@ -16,6 +16,9 @@ import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
 import TauCeti.Geometry.Lie.Subgroup.Torus.Root.Plane
 import TauCeti.Geometry.Lie.Subgroup.Weyl.Faithful
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+public import Mathlib.RepresentationTheory.Stabilizer
 
 /-!
 # Rank-one representatives of root reflections

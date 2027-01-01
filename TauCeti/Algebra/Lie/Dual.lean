@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Algebra.Lie.InvariantForm
 public import Mathlib.LinearAlgebra.Dual.Lemmas
-public import TauCeti.Algebra.Lie.Schur
+import TauCeti.Algebra.Lie.Schur
 import TauCeti.LinearAlgebra.BilinearForm.Basic
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
+import Mathlib.Algebra.Lie.Semisimple.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The dual of a Lie module and invariant bilinear forms

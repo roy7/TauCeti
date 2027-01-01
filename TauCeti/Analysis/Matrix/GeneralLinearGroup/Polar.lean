@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.CStarMatrix
-public import TauCeti.Analysis.CStarAlgebra.Unitary.Polar
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Connected
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.IdentityComponent
-public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cartan
+import TauCeti.Analysis.CStarAlgebra.CStarMatrix
+import TauCeti.Analysis.CStarAlgebra.Unitary.Polar
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.Connected
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.IdentityComponent
+import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cartan
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.StableComponent.Basic
+import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.Topology.Algebra.Group.Connected
 
 /-!
 # Unitary representatives of the stable component group

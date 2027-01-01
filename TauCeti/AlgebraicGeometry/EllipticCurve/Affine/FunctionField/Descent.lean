@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Map.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Descent of Weierstrass function-field maps

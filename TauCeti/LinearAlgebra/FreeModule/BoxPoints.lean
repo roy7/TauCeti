@@ -15,7 +15,7 @@ public import Mathlib.LinearAlgebra.Dimension.Localization
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import Mathlib.LinearAlgebra.FreeModule.PID
 public import Mathlib.RingTheory.PrincipalIdealDomain
-public import TauCeti.Algebra.Order.Group.Pointwise.Interval
+import TauCeti.Algebra.Order.Group.Pointwise.Interval
 
 /-!
 # Points of a rank-one subgroup of `ℤ^m` in a box

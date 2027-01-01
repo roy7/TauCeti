@@ -8,6 +8,11 @@ module
 public import TauCeti.GroupTheory.GroupExtension.Transfer.Hom
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.WeilGroup.Relative
 import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Inflation
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SecondInequality
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Galois.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The transition maps between relative Weil groups

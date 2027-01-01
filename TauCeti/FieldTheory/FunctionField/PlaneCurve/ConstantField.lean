@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Fin.Two
-public import TauCeti.FieldTheory.AlgebraicClosure
-public import TauCeti.FieldTheory.FunctionField.ConstantField
+import TauCeti.Algebra.MvPolynomial.Fin.Two
+import TauCeti.FieldTheory.AlgebraicClosure
+import TauCeti.FieldTheory.FunctionField.ConstantField
 import TauCeti.Algebra.Polynomial.Bivariate.Basic
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
@@ -16,6 +16,9 @@ import Mathlib.RingTheory.TensorProduct.MvPolynomial
 import TauCeti.Algebra.MvPolynomial.Units
 import TauCeti.FieldTheory.RatFunc.Transcendental
 import TauCeti.RingTheory.TensorProduct.IsDomain
+public import Mathlib.Algebra.Polynomial.Bivariate
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # The constant field of a plane curve

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Basic
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Basic
 public import TauCeti.AlgebraicTopology.Singular.Twisted.CompactSupport.DirectedUnion
-public import TauCeti.CategoryTheory.Limits.Constructions.EventuallyConstant
-public import TauCeti.Topology.CWComplex.Classical.CompactSupport
+import TauCeti.CategoryTheory.Limits.Constructions.EventuallyConstant
+import TauCeti.Topology.CWComplex.Classical.CompactSupport
+public import TauCeti.AlgebraicTopology.Cellular.Chains
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Twisted homology of a CW complex from its skeleta

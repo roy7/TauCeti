@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Grid.Stabilization.Level
 public import TauCeti.KnotTheory.Grid.Stabilization.Cone
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The generator matching for `X`-stabilization

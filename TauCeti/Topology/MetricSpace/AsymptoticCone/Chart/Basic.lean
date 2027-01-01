@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.Topology.OpenPartialHomeomorph.IsImage
-public import TauCeti.Topology.MetricSpace.AsymptoticCone.Topology
+import TauCeti.Topology.MetricSpace.AsymptoticCone.Topology
 import TauCeti.Analysis.InnerProductSpace.CompleteSquare
+public import TauCeti.Topology.MetricSpace.AsymptoticCone.Basic
 
 /-!
 # Isometric Euclidean charts of the asymptotic cone

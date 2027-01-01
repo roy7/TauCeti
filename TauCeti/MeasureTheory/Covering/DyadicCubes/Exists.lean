@@ -8,6 +8,8 @@ module
 public import TauCeti.MeasureTheory.Covering.DyadicCubes.Basic
 public import TauCeti.MeasureTheory.Measure.Doubling
 import TauCeti.MeasureTheory.Covering.DyadicCubes.SmallBoundary
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Existence of dyadic systems on doubling pseudometric measure spaces

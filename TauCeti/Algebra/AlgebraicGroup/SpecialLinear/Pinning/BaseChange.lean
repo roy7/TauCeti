@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Pinning.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Pinning.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.Borel
 
 /-!
 # Base change of the standard special-linear pinning

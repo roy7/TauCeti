@@ -6,15 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
-public import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.NumberTheory.Padics.Basic
 import Mathlib.NumberTheory.Padics.ProperSpace
 import Mathlib.Topology.Instances.Matrix
 import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.Hyperbolic
 import TauCeti.LinearAlgebra.Basis.RangeSpan
 import TauCeti.LinearAlgebra.TensorProduct.Basis
 import TauCeti.NumberTheory.Padics.RatCast
+public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
+import TauCeti.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Integral orthogonal subgroups in a basis

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Compact
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Compact
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ExitTime.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Non-trapping manifolds

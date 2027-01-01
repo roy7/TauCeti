@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
-public import TauCeti.NumberTheory.Cyclotomic.Kolyvagin.Derivative.Sum
-public import TauCeti.NumberTheory.Cyclotomic.Kolyvagin.Exponent
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
+import TauCeti.NumberTheory.Cyclotomic.Kolyvagin.Derivative.Sum
+import TauCeti.NumberTheory.Cyclotomic.Kolyvagin.Exponent
 public import TauCeti.NumberTheory.DirichletCharacter.GaloisCharacter.CyclotomicPow
-public import TauCeti.NumberTheory.GaussSum.JacobiTypeQuotient.Family
+import TauCeti.NumberTheory.GaussSum.JacobiTypeQuotient.Family
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Above.Basic
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Basic
 public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
@@ -22,6 +22,10 @@ import TauCeti.NumberTheory.Cyclotomic.Place.Decomposition
 import TauCeti.NumberTheory.Cyclotomic.Place.Frobenius
 import TauCeti.RingTheory.Valuation.Basic
 import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Inertia.Subgroup
+import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.PrincipalUnits
+public import TauCeti.RingTheory.RootsOfUnity.ZMod
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Algebra.AddCircle.FloorDiff
 
 /-!
 # Kolyvagin's derivative cocycles from Gauss sums

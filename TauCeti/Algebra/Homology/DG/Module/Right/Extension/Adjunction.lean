@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Module
+import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Module
 public import TauCeti.Algebra.Homology.DG.Module.Right.Extension.Basic
 public import TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Functor
 

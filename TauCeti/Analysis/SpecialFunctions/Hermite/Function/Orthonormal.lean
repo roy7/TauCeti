@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Orthonormal
 public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Lp
-public import TauCeti.Analysis.SpecialFunctions.Hermite.Orthogonality
+import TauCeti.Analysis.SpecialFunctions.Hermite.Orthogonality
 
 /-!
 # Orthonormality of the Hermite functions

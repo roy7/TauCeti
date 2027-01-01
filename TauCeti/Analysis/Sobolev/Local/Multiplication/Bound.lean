@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Multiplication
+import TauCeti.Analysis.Sobolev.Local.Multiplication
 public import TauCeti.Analysis.Sobolev.Local.Norm
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.Data.ENNReal.Mul
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import TauCeti.Analysis.Sobolev.W1p.Mixed.Leibniz
+import TauCeti.Analysis.Sobolev.W1p.Mixed.Multiplication
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local bounds for mixed-exponent products on planar domains

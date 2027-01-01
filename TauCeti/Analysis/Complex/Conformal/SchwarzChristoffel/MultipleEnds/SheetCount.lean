@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds
 import TauCeti.Data.Set.Restrict
 import TauCeti.Topology.Homotopy.Monodromy.Basic
 import Mathlib.Topology.Connected.LocallyPathConnected
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.Covering
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Covering
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Image
 
 /-!
 # Finite sheet count of the Schwarz--Christoffel primitive

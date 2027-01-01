@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ResidueDegree
+import TauCeti.AlgebraicGeometry.ResidueDegree
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Basic
 public import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
-public import TauCeti.Data.Finsupp.Multiset
+import TauCeti.Data.Finsupp.Multiset
 
 /-!
 # Relative degrees of scheme-theoretic Weil divisors

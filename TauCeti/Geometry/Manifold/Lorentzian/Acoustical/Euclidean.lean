@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Lorentzian.Acoustical
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.TimeSpace
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.TimeSpace
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Acoustical metrics of sound-cone fields on Euclidean space

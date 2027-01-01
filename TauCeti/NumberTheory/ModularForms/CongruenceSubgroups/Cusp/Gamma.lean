@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Degree
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Degree
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Regular
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Fuchsian
 import TauCeti.Analysis.Complex.Fuchsian.Cusp.Tower
 import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Cusp
 import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Degree
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.LocalMultiplicity
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Map
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The cusps of `Γ(N)`

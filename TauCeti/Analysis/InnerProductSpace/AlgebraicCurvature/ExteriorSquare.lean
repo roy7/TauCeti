@@ -8,13 +8,15 @@ module
 public import Mathlib.Algebra.CharP.Invertible
 public import Mathlib.Analysis.InnerProductSpace.ExteriorPower
 public import Mathlib.Analysis.InnerProductSpace.Symmetric
-public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Dimension
-public import TauCeti.Analysis.InnerProductSpace.BilinearForm.End
+import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Dimension
+import TauCeti.Analysis.InnerProductSpace.BilinearForm.End
 public import TauCeti.LinearAlgebra.ExteriorPower.SymmetricProduct.Basic
 import Mathlib.Tactic.Ring
 import TauCeti.Analysis.InnerProductSpace.ExteriorPower.SymmetricProduct
 import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Trace
-import TauCeti.LinearAlgebra.ExteriorPower.Bilinear
+public import TauCeti.LinearAlgebra.ExteriorPower.Bilinear
+import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.BivectorForm
+public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Basic
 
 /-!
 # Algebraic curvature tensors as operators on bivectors

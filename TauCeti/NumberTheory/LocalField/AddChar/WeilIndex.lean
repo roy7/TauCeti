@@ -6,15 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
-public import TauCeti.Analysis.Fourier.QuadraticCharacter
-public import TauCeti.NumberTheory.LocalField.AddChar.CoordinateSpace
+import TauCeti.Analysis.Fourier.QuadraticCharacter
+import TauCeti.NumberTheory.LocalField.AddChar.CoordinateSpace
 public import TauCeti.NumberTheory.LocalField.CoordinateBox
-public import TauCeti.NumberTheory.LocalField.NormalizedValuation
+import TauCeti.NumberTheory.LocalField.NormalizedValuation
 import TauCeti.NumberTheory.LocalField.Haar.Module
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.Topology.Algebra.Group.CharacterAnnihilator
 import TauCeti.Topology.Algebra.QuadraticForm.Continuity
+public import TauCeti.NumberTheory.LocalField.AddChar.SelfDualMeasure
+import TauCeti.Topology.Algebra.AddChar
+public import TauCeti.Algebra.Group.AddSubgroup.CharacterAnnihilator
+public import Mathlib.LinearAlgebra.QuadraticForm.IsometryEquiv
+import TauCeti.RingTheory.Valuation.Basic
 
 /-!
 # The Weil index of a quadratic form over a nonarchimedean local field

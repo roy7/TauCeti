@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Taylor.Polynomial
-public import TauCeti.Analysis.Distribution.OfFun
+import TauCeti.Analysis.Distribution.OfFun
 public import TauCeti.Analysis.Distribution.RenormalizedExtension.Cutoff
 public import TauCeti.Analysis.Distribution.Restriction
 import TauCeti.Analysis.Distribution.PointSupport

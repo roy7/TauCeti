@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.PDE.Ellipticity.Complex
 public import TauCeti.Analysis.Sobolev.W1p.Complex
 import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The sesquilinear form of a complex divergence-form operator

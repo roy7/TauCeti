@@ -9,6 +9,11 @@ public import TauCeti.NumberTheory.Padics.Measure.PhiPsi
 public import Mathlib.RingTheory.PowerSeries.PiTopology
 import TauCeti.NumberTheory.Padics.Measure.Norm
 import Mathlib.Topology.UniformSpace.UniformApproximation
+import TauCeti.NumberTheory.Padics.Measure.Pushforward
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The weak topology in Amice coordinates

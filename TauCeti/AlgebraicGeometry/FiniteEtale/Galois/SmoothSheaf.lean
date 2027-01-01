@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Conservative
+import TauCeti.AlgebraicGeometry.FiniteEtale.Conservative
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.FieldSheaf
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.FundamentalGroup
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.FundamentalGroup
 public import TauCeti.CategoryTheory.Galois.Sheaf
-public import TauCeti.CategoryTheory.Sites.JointlySurjective
+import TauCeti.CategoryTheory.Sites.JointlySurjective
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Étale sheaves on a field as continuous discrete Galois sets

@@ -8,7 +8,7 @@ module
 public import TauCeti.CategoryTheory.Bicategory.LocallyInduced.Basic
 public import TauCeti.CategoryTheory.DoubleCategory.Representation.Basic
 public import TauCeti.CategoryTheory.DoubleCategory.Bicategory
-public import TauCeti.CategoryTheory.DoubleCategory.Globular.Pasting
+import TauCeti.CategoryTheory.DoubleCategory.Globular.Pasting
 
 /-!
 # The bicategory of represented generators

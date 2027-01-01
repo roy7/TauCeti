@@ -8,9 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Over
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Base
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.AbsoluteRootData.Split
-import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Reductive.Basic
-import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Adjoint
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Reductive.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Adjoint
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.WeylGroup
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The absolute root datum of the general linear group

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.GeneralizedGlobalField.Extension.NumberField
+import TauCeti.NumberTheory.Height.GeneralizedGlobalField.Extension.NumberField
 public import TauCeti.NumberTheory.Height.GeneralizedGlobalField.NormalizedHeight
 import TauCeti.FieldTheory.IntermediateField.Algebraic
+public import TauCeti.NumberTheory.Height.GeneralizedGlobalField.Extension.GeneralizedGlobalField
 
 /-!
 # Normalized heights under a finite extension of the base field

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.HodgeLaplacian
+import TauCeti.Analysis.Calculus.DifferentialForm.HodgeLaplacian
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.Calculus.Gradient
+public import TauCeti.Analysis.Calculus.DifferentialForm.Codifferential
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The codifferential of a function multiple of the Kähler form

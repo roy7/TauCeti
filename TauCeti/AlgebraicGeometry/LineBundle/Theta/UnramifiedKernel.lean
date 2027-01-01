@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianScheme.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.Theta.TranslationKernel
+import TauCeti.AlgebraicGeometry.LineBundle.Theta.TranslationKernel
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.AbelianScheme.UnramifiedTorsion
 import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Structure
+public import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Kernel
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Sections in the pairing kernel of a theta structure over a local ring

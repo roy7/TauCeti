@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Current.Vacuum.Center
+import TauCeti.Algebra.Lie.Current.Vacuum.Center
 public import TauCeti.Algebra.Lie.Current.Vacuum.StateField
 public import TauCeti.Algebra.Lie.Current.NormalOrder.Basic
 import TauCeti.Algebra.Lie.Current.NormalOrder.Field
+public import TauCeti.Algebra.Vertex.Center
+public import TauCeti.Algebra.Lie.Current.Center
 
 /-!
 # Modes of vacuum states in the completed enveloping algebra

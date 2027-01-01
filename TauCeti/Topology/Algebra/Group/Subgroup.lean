@@ -10,9 +10,9 @@ public import Mathlib.GroupTheory.Commutator.Basic
 public import Mathlib.Topology.Algebra.MulAction
 public import Mathlib.Topology.Algebra.Group.Subgroup
 public import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
-public import TauCeti.Topology.Algebra.Group.Basic
-public import TauCeti.Topology.Algebra.Group.Neighborhood
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Neighborhood
 public import TauCeti.Topology.Homeomorph.Pi
 import Mathlib.Algebra.Group.Submonoid.Finite
 import Mathlib.Algebra.Group.Submonoid.Membership
@@ -25,6 +25,9 @@ import TauCeti.GroupTheory.QuotientGroup.Basic
 import TauCeti.Topology.Algebra.Group.DenseRange
 import TauCeti.Topology.Algebra.IsUniformGroup.Defs
 import TauCeti.GroupTheory.Commutator.Basic
+import Mathlib.Data.EReal.Inv
+import TauCeti.Algebra.Group.Subgroup.Map
+public import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Subgroups and topological closure

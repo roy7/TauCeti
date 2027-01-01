@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Bending.Cylinder
-public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Bending.Reparametrization
+import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Bending.Cylinder
+import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Bending.Reparametrization
+public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Bending.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.CompTime
+public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Bending a metric which satisfies the tube estimates

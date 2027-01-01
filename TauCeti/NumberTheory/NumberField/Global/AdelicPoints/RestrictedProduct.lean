@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Topology.Algebra.RestrictedProduct.TopologicalSpace
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.IntegralModel
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 import TauCeti.RingTheory.TensorProduct.Generators
+import TauCeti.Topology.Algebra.PointTopology.Group
 
 /-!
 # Finite adelic points as a restricted product of local points

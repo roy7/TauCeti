@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.IntegerHarmonic
+import TauCeti.MeasureTheory.Measure.IntegerHarmonic
 public import Mathlib.Probability.Kernel.Invariance
 public import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Basic
 import TauCeti.Probability.Kernel.Invariance
 import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Classification
 import TauCeti.Probability.MarkovChain.Invariant
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Invariant measures of nearest-neighbor integer walks

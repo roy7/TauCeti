@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.GenericRank
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FinitePresentation
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
 import TauCeti.AlgebraicGeometry.Modules.Localization
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Stalk
 import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
 import Mathlib.LinearAlgebra.Dimension.Localization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Coherent sheaves on integral schemes are generically free

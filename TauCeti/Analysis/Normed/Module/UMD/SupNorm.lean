@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.DirectSum
-public import TauCeti.Analysis.Normed.Module.UMD.Hilbert.Basic
+import TauCeti.Analysis.Normed.Module.UMD.DirectSum
+import TauCeti.Analysis.Normed.Module.UMD.Hilbert.Basic
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Analysis.Normed.Lp.PiLp.LpEquiv
 import TauCeti.Analysis.Normed.Module.UMD.ChangeExponent.Binary
 import Mathlib.Analysis.Complex.ExponentialBounds
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Upper UMD bounds for finite supremum-norm products

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.PlanePartition.Merge
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Symmetric plane partitions as reverse semistandard tableaux

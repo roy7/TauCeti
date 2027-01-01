@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.MapsInfinity
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Place
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Place
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Degree
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
@@ -33,6 +33,10 @@ import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
 -- separably closed field.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Separability
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Unramified
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The place of a point restricts along `[n]` to the place of its multiple

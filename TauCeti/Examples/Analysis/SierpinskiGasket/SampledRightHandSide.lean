@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SierpinskiGasket.Sampling
+import TauCeti.Analysis.SierpinskiGasket.Sampling
 import TauCeti.Analysis.SierpinskiGasket.PoissonEquation
+import TauCeti.Analysis.SierpinskiGasket.Poisson
+public import TauCeti.Analysis.SierpinskiGasket.TentFunction
+public import TauCeti.Analysis.SierpinskiGasket.Laplacian
 
 /-!
 # Sampled right-hand sides for Poisson's equation on the Sierpiński gasket

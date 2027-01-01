@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Covolume
+import TauCeti.Algebra.Module.ZLattice.Covolume
 import TauCeti.Data.Fin.Tuple.Basic
+public import TauCeti.Algebra.Module.ZLattice.Dual
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-!
 # The hexagonal lattice and its reciprocal vectors

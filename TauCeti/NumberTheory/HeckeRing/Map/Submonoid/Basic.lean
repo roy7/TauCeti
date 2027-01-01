@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Finsupp.Defs
-public import TauCeti.NumberTheory.HeckeRing.Associativity
+import TauCeti.NumberTheory.HeckeRing.Associativity
 public import TauCeti.NumberTheory.HeckeRing.Degree
-public import TauCeti.NumberTheory.HeckeRing.Multiplicity.Equiv
+import TauCeti.NumberTheory.HeckeRing.Multiplicity.Equiv
 
 import TauCeti.NumberTheory.HeckeRing.LinearExtension
+import TauCeti.NumberTheory.HeckeRing.Multiplicity.Support
 
 /-!
 # Enlarging the ambient submonoid of a Hecke coset module

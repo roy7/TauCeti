@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Cell.HandlePushout
+import TauCeti.Geometry.Manifold.Morse.Cell.HandlePushout
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 import TauCeti.AlgebraicTopology.Disk
 import TauCeti.Geometry.Manifold.Morse.Examples.QuadraticWell
 import TauCeti.Topology.Algebra.Polynomial.Basic
+public import Mathlib.Topology.Category.TopCat.Sphere
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
 
 /-!
 # Handle attachments in examples

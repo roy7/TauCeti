@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.TitsSystem.NormalSubgroup
-public import TauCeti.GroupTheory.TitsSystem.Comap
+import TauCeti.GroupTheory.TitsSystem.NormalSubgroup
+import TauCeti.GroupTheory.TitsSystem.Comap
 public import TauCeti.GroupTheory.DerivedCentralQuotient
 import TauCeti.GroupTheory.Commutator.Basic
 import TauCeti.Algebra.Group.Subgroup.Normalizer
 import TauCeti.GroupTheory.QuotientGroup.Basic
 import TauCeti.GroupTheory.QuotientGroup.Simple
 import TauCeti.GroupTheory.TitsSystem.Parabolic.Normalizer
+public import TauCeti.GroupTheory.TitsSystem.Coxeter
 
 /-!
 # Tits's simplicity criterion for the normal closure of a split unipotent subgroup

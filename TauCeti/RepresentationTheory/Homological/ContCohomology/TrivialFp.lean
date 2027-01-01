@@ -8,9 +8,11 @@ module
 public import Mathlib.RepresentationTheory.Homological.ContCohomology.LowDegree
 public import Mathlib.Topology.Instances.ZMod
 public import Mathlib.Topology.Algebra.Algebra
-public import TauCeti.RepresentationTheory.Continuous.Restriction
+import TauCeti.RepresentationTheory.Continuous.Restriction
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
+import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Trivial `ZMod p` coefficients for continuous cohomology

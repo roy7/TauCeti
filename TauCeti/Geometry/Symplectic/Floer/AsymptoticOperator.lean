@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DysonSeries
+import TauCeti.Analysis.ODE.DysonSeries
 public import TauCeti.Analysis.ODE.FrameTrivialization
-public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 public import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
@@ -21,6 +21,9 @@ import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 import TauCeti.Geometry.Symplectic.Transport
 import TauCeti.MeasureTheory.Integral.Rectangle
 import TauCeti.Topology.Instances.AddCircle.Coe
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import TauCeti.Geometry.Symplectic.Duality
+import TauCeti.Dynamics.Flow.Variational
 
 /-!
 # The asymptotic operator of a Hamiltonian orbit

@@ -5,9 +5,20 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Orbit
-public import TauCeti.Algebra.AlgebraicGroup.Parabolic.Projectivity
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Orbit
+import TauCeti.Algebra.AlgebraicGroup.Parabolic.Projectivity
 import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Iso
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Projectivity
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Stabilizer
+import TauCeti.Algebra.AlgebraicGroup.Parabolic.ProjectiveOrbit
+public import TauCeti.Algebra.AlgebraicGroup.Parabolic.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Equivariant
+public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Stabilizers of proper homogeneous varieties

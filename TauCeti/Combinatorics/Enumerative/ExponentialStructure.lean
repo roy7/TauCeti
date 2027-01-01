@@ -8,12 +8,13 @@ module
 public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 public import Mathlib.Data.Set.Card
 public import Mathlib.Order.Preorder.Chain
-public import TauCeti.Order.Partition.Finpartition
+import TauCeti.Order.Partition.Finpartition
 
 import TauCeti.Order.Interval.Set.Pi
 import TauCeti.Order.Partition.Fin
 import TauCeti.Order.Partition.MaxChain
 import TauCeti.Order.Pi
+public import Mathlib.Order.Partition.Finpartition
 
 /-!
 # Exponential structures

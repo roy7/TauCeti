@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Beta.Quantile
+import TauCeti.Probability.Distributions.Beta.Quantile
 public import TauCeti.Probability.Distributions.FisherSnedecor.Basic
 import TauCeti.Probability.Distributions.FisherSnedecor.Cdf
 import TauCeti.Probability.Quantile.Map
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
+import TauCeti.Probability.Distributions.Beta.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of Fisher's F laws

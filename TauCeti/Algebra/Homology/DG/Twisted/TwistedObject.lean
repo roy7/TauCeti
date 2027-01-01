@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Module.Right.Defs
+import TauCeti.Algebra.Homology.DG.Module.Right.Defs
 public import TauCeti.Algebra.Homology.DG.Twisted.Complex
 public import TauCeti.CategoryTheory.DG.ShiftClosure.SingleObj
 public import TauCeti.CategoryTheory.DG.Twisted.OneSided

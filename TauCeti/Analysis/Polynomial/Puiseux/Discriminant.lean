@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.Complexification.Preparation
-public import TauCeti.Analysis.Polynomial.Puiseux.Monic
-public import TauCeti.Analysis.Polynomial.Puiseux.RealRoots
+import TauCeti.Analysis.MvPolynomial.Complexification.Preparation
+import TauCeti.Analysis.Polynomial.Puiseux.Monic
+import TauCeti.Analysis.Polynomial.Puiseux.RealRoots
 import Mathlib.Analysis.Convex.Contractible
 import TauCeti.Analysis.Polynomial.RealRoots.Reciprocal
 import TauCeti.RingTheory.Polynomial.Resultant.RootCoordinates
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.Analysis.Analytic.Polynomial
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Ramified splittings and real roots from constant discriminant order

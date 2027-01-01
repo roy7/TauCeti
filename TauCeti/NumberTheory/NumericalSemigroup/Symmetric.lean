@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumericalSemigroup.Apery
 public import Mathlib.Data.Nat.Nth
 import Mathlib.Tactic.IntervalCases
+import TauCeti.Algebra.Group.Submonoid.Membership
 
 /-!
 # Symmetric numerical semigroups

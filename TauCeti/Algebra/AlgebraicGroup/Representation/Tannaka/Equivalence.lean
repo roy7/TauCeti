@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Reconstruction
 import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Basic
+import TauCeti.Algebra.Coalgebra.Subcomodule.Noetherian
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
 
 /-!
 # Pointwise Tannakian reconstruction over a noetherian ring

@@ -15,6 +15,8 @@ import TauCeti.Probability.Distributions.Gaussian.HilbertEmbedding
 import TauCeti.Probability.Distributions.Stable.LinearCombination
 import TauCeti.Probability.Distributions.Stable.Moments
 import TauCeti.Probability.Independence.Atomless
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sequence spaces `ℓ^q` inside `Lᵖ` through stable variables

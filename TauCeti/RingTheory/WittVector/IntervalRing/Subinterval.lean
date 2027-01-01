@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.WittVector.IntervalRing.Presentation
+import TauCeti.RingTheory.WittVector.IntervalRing.Presentation
 public import TauCeti.Topology.MetricSpace.Ultra.Completion
+public import TauCeti.RingTheory.WittVector.IntervalRing.Radius
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Eval
+import TauCeti.Analysis.Normed.Ring.Completion
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Interval rings of subintervals

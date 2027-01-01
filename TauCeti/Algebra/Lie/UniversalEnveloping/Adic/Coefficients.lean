@@ -12,6 +12,7 @@ public import TauCeti.RingTheory.AdicCompletion.Orthonormalizable
 
 import TauCeti.LinearAlgebra.Basis.ExtendedIdeal
 import TauCeti.LinearAlgebra.FreeModule.LinearOrder
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Adic.PBW
 
 /-!
 # PBW series in the integral completed enveloping algebra

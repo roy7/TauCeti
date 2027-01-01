@@ -10,6 +10,7 @@ public import TauCeti.FieldTheory.GaloisGroups.Label
 import TauCeti.NumberTheory.Multiquadratic.Galois.Group
 import TauCeti.NumberTheory.Multiquadratic.Prime.Radicands
 import TauCeti.NumberTheory.Multiquadratic.Three.Basic
+import TauCeti.FieldTheory.GaloisGroups.Orbits
 
 /-!
 # Non-examples: inseparable and reducible polynomials

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.SelmerGroupA
+import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.SelmerGroupA
+public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.BadPrimes
 
 /-!
 # The weak Mordell–Weil theorem: `E(K)/2E(K)` is finite

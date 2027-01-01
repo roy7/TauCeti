@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Real
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Realization
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Real
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Realization
 public import TauCeti.NumberTheory.QuadraticForm.Global.Invariants
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.NumberTheory.HilbertSymbol.Archimedean
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Hasse
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
 
 /-!
 # Local forms attached to an admissible system of invariants

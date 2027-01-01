@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Groebner.Localization
-public import TauCeti.RingTheory.MvPolynomial.Quotient.Fiber.BasicCondition
+import TauCeti.RingTheory.MvPolynomial.Groebner.Localization
+import TauCeti.RingTheory.MvPolynomial.Quotient.Fiber.BasicCondition
 import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
 import TauCeti.Order.Disjoint
 import TauCeti.RingTheory.Ideal.MinimalPrime.Finite
 import TauCeti.RingTheory.Localization.Ideal
+public import TauCeti.RingTheory.Spectrum.Prime.BasicCondition
+public import TauCeti.RingTheory.MvPolynomial.Quotient.Fiber.Basic
+import TauCeti.RingTheory.MvPolynomial.Groebner.Map
+public import TauCeti.RingTheory.MvPolynomial.Groebner.Reduced
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # Comprehensive Gröbner systems

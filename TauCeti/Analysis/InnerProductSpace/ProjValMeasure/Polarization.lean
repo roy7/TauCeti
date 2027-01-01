@@ -6,8 +6,11 @@ Authors: Jon Crall, GPT-6
 module
 
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Basic
-public import TauCeti.Analysis.InnerProductSpace.PolarizedMeasure
+import TauCeti.Analysis.InnerProductSpace.PolarizedMeasure
 import TauCeti.MeasureTheory.VectorMeasure.Operations
+import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
+public import Mathlib.MeasureTheory.Measure.Complex
+public import Mathlib.MeasureTheory.VectorMeasure.WithDensity
 
 /-!
 # Polarized complex measures of a projection-valued measure

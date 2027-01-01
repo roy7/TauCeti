@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.MultiMarginal.Barycenter
+import TauCeti.MeasureTheory.OptimalTransport.MultiMarginal.Barycenter
 import TauCeti.Data.ENNReal.Weights
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.MeasureTheory.Measure.FrechetMean.Selection
@@ -18,6 +18,9 @@ import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Kernel.Basic
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Kernel.Moment
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Separable
 import TauCeti.Probability.Kernel.ProbabilityMeasure
+public import TauCeti.MeasureTheory.Measure.FrechetMean.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Existence of population Wasserstein barycenters

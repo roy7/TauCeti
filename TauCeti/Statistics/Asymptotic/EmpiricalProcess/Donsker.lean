@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Constructions.Pi
-public import TauCeti.Analysis.Normed.Lp.Basic
-public import TauCeti.Analysis.Normed.Lp.Infty
+import TauCeti.Analysis.Normed.Lp.Basic
+import TauCeti.Analysis.Normed.Lp.Infty
 public import TauCeti.MeasureTheory.Integral.OuterIntegral.WeakConvergence
 public import TauCeti.Statistics.Asymptotic.EmpiricalProcess.BrownianBridge
 import TauCeti.Analysis.Real.Sqrt

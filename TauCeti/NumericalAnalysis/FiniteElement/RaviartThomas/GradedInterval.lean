@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Simplex
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Simplex
 public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.CommutingProjection
 import TauCeti.Analysis.BoundedVariation.Simplex
 import TauCeti.Analysis.InnerProductSpace.PiL2
@@ -15,9 +15,13 @@ import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.Support
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
-import TauCeti.NumericalAnalysis.FiniteElement.Cell.Interval
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Interval
 import TauCeti.NumericalAnalysis.FiniteElement.HDivConformity
 import TauCeti.NumericalAnalysis.FiniteElement.InverseEstimate
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # An obstruction to bounded commuting projections on interval meshes

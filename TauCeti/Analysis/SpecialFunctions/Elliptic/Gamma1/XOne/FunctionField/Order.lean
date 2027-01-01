@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Place
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Place
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Place
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.XOne.FunctionField.Scheme
 import Mathlib.AlgebraicGeometry.OrderOfVanishing.DVR
 import TauCeti.AlgebraicGeometry.Scheme.Regular
+public import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.Place.Basic
+public import Mathlib.AlgebraicGeometry.OrderOfVanishing.Basic
 
 /-!
 # Algebraic and analytic orders on `Y₁(N)`

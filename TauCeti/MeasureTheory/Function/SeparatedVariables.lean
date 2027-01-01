@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Average
-public import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
+import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
 import TauCeti.MeasureTheory.Function.Lp.Iterated
+public import TauCeti.Analysis.InnerProductSpace.PiL2
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Functions of separated variables on `ℝⁿ⁺¹ = ℝ × ℝⁿ`

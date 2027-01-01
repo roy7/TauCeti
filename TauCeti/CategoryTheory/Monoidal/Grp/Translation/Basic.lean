@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Endomorphism
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Basic
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Basic
 
 /-!
 # Translation by a point of a group object

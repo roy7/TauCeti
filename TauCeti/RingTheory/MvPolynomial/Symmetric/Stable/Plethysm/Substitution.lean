@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.ToMultiplicative
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Bialgebra
+import TauCeti.Algebra.MonoidAlgebra.ToMultiplicative
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Bialgebra
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Monomial
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.PrincipalSpecialization
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Substitution of alphabets of monomials

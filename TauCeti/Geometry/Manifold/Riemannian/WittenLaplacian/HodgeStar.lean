@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian
 import TauCeti.Algebra.Ring.NegOnePow
+import TauCeti.Geometry.Manifold.DifferentialForm.Tensoriality
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Hodge duality of the Witten Laplacian

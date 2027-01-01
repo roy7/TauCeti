@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Basic
 public import TauCeti.AlgebraicTopology.Singular.CrossProduct
-public import TauCeti.Algebra.Homology.PrincipalIdealRing
+import TauCeti.Algebra.Homology.PrincipalIdealRing
 public import Mathlib.LinearAlgebra.DirectSum.Basis
 public import Mathlib.LinearAlgebra.DirectSum.Finite
 public import Mathlib.RingTheory.TensorProduct.Finite
 public import Mathlib.LinearAlgebra.Dimension.Constructions
+import TauCeti.Algebra.Homology.Semisimple
+import TauCeti.Algebra.Homology.Split
 
 /-!
 # The Künneth theorem for singular homology over a field and with projective homology

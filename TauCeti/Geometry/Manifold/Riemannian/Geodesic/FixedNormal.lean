@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearIsometry.FixedVector
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ParallelFrame
+import TauCeti.Analysis.InnerProductSpace.LinearIsometry.FixedVector
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ParallelFrame
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Holonomy
 public import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift
 public import Mathlib.LinearAlgebra.Determinant
 import TauCeti.Analysis.InnerProductSpace.SpecialOrthogonal
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.AlongCurve
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Smoothness
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Fixed normal parallel fields from holonomy

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.InwardFlow
-public import TauCeti.Geometry.Manifold.IntegralCurve.Interval
+import TauCeti.Geometry.Manifold.Boundary.InwardFlow
+import TauCeti.Geometry.Manifold.IntegralCurve.Interval
+public import TauCeti.Geometry.Manifold.Boundary.Orientation
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The inward flow of the whole boundary

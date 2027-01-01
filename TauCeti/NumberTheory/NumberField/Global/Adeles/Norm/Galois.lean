@@ -7,9 +7,11 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.GaloisAction
 public import Mathlib.GroupTheory.OrderOfElement
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Continuity
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Continuity
 import TauCeti.Algebra.Algebra.Equiv
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 
 /-!
 # The adele norm as a product of conjugates

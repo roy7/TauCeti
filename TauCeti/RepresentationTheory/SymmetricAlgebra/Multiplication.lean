@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.IsBaseChangeFree
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Free
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Free
 import Mathlib.LinearAlgebra.Projection
 import TauCeti.LinearAlgebra.DirectSum.Basis
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Flat
+public import TauCeti.RepresentationTheory.Pseudoreflection
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.HilbertIdeal
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Multiplication by a homogeneous coinvariant complement

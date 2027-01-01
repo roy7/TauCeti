@@ -7,11 +7,13 @@ module
 
 public import Mathlib.NumberTheory.Padics.AddChar
 public import Mathlib.Topology.Algebra.Monoid.AddChar
-public import TauCeti.NumberTheory.Padics.BinomialSeries
-public import TauCeti.RingTheory.Huber.Padic.Basic
-public import TauCeti.RingTheory.PowerSeries.Evaluation
+import TauCeti.NumberTheory.Padics.BinomialSeries
+import TauCeti.RingTheory.Huber.Padic.Basic
+import TauCeti.RingTheory.PowerSeries.Evaluation
 import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
 import TauCeti.NumberTheory.Padics.RingHoms
+public import Mathlib.RingTheory.PowerSeries.Binomial
+public import Mathlib.RingTheory.PowerSeries.Evaluation
 
 /-!
 # Additive characters of `ℤ_p` in linearly topologised rings

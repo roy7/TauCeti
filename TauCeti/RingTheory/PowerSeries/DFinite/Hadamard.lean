@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.DFinite.PRecursive
+import TauCeti.RingTheory.PowerSeries.DFinite.PRecursive
 public import TauCeti.RingTheory.PowerSeries.Hadamard
+public import TauCeti.RingTheory.PowerSeries.DFinite.Basic
 
 /-!
 # Hadamard products of D-finite series

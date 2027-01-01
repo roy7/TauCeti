@@ -6,7 +6,10 @@ Authors: Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.Floor.Semiring
-public import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Degree and rank bounds for a chain of theta lifts

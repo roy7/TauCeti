@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Boundary.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Boundary.Basic
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Complex.Convex
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.Analysis.Complex.ParametricIntegralHolomorphy
 import TauCeti.Analysis.Complex.RealDeriv
 import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Multiplier
-import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Function
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Function
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Cauchy formula for `H²(ℂ₊)`

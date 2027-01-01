@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Mul
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Opens
 
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import TauCeti.Topology.VectorBundle.Dual
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
 
 /-!
 # The cotangent bundle of a normed space

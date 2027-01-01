@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.CharPowerSeries.Continuity
-public import TauCeti.RingTheory.PowerSeries.GaussNorm
+import TauCeti.Analysis.Matrix.CharPowerSeries.Continuity
+import TauCeti.RingTheory.PowerSeries.GaussNorm
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+import TauCeti.Analysis.SpecificLimits.ProductMajorant
+public import Mathlib.RingTheory.PowerSeries.GaussNorm
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Gauss convergence of principal-minor series

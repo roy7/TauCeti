@@ -7,12 +7,14 @@ module
 
 public import Mathlib.RingTheory.Norm.Defs
 public import TauCeti.Algebra.TemperleyLieb.CubicTorus.Star
-public import TauCeti.KnotTheory.TemperleyLieb
+import TauCeti.KnotTheory.TemperleyLieb
 
 -- Private: roots of unity and `√3` arithmetic are used only inside proofs.
 import Mathlib.RingTheory.RootsOfUnity.Basic
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
+public import TauCeti.Algebra.TemperleyLieb.JonesDelta
+public import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
 
 /-!
 # Gaussian braid generators in the cubic quantum torus at `δ = √3`

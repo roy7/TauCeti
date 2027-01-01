@@ -15,6 +15,8 @@ import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.ZeroLocalization
 import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Localization
 import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple.ExponentialDecay
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.LogNorm
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Exponential decay away from the zeros on a closed symplectic four-manifold

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Henselian.NonUnitalSubring
+import TauCeti.RingTheory.Henselian.NonUnitalSubring
 import Mathlib.NumberTheory.Padics.PadicIntegers
 
 /-!

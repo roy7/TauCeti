@@ -7,12 +7,12 @@ module
 
 public import Mathlib.Algebra.Module.LinearMap.Index
 public import Mathlib.Algebra.Module.SnakeLemma
-public import TauCeti.LinearAlgebra.Exact
+import TauCeti.LinearAlgebra.Exact
 public import TauCeti.LinearAlgebra.LinearMap.Ker
-public import TauCeti.LinearAlgebra.LinearMap.Range
+import TauCeti.LinearAlgebra.LinearMap.Range
 public import TauCeti.LinearAlgebra.LinearMap.RegularRestriction
-public import TauCeti.LinearAlgebra.Prod
-public import TauCeti.LinearAlgebra.Quotient.Basic
+import TauCeti.LinearAlgebra.Prod
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 import Mathlib.Algebra.Exact.Sequence
 import TauCeti.Algebra.Exact.Ladder

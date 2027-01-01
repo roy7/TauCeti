@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.NormalForm.Torus
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.NormalForm.Torus
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+public import TauCeti.Analysis.Convex.LocalToGlobal
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Convexity of moment maps of proper torus actions

@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Idele
+import TauCeti.AlgebraicGeometry.LineBundle.Idele
 public import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.Basic
 import TauCeti.FieldTheory.FunctionField.Place.PrincipalLattice
 import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
 import TauCeti.Topology.Sheaves.Stalks.FiniteFamilies
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+import TauCeti.AlgebraicGeometry.LineBundle.RationalTrivialization
+public import TauCeti.AlgebraicGeometry.Modules.RationalEmbedding
+public import TauCeti.AlgebraicGeometry.Scheme.Place.Basic
+public import TauCeti.FieldTheory.FunctionField.Divisor.Basic
+public import TauCeti.AlgebraicGeometry.Curves.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Local lattices of line bundles

@@ -5,10 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.GoodReduction
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.PotentialGoodReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.GoodReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.PotentialGoodReduction
 -- Proof-only: a natural number nonzero in `𝓀[K]` is nonzero in `K`.
 import TauCeti.Algebra.CharP.LocalRing
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Unramified
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Inertia
+public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.DivisionField
+public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.PotentialGoodReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Good reduction from unramified torsion at potential good reduction

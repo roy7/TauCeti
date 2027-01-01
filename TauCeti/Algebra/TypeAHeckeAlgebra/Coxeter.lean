@@ -7,7 +7,12 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Finite
 public import TauCeti.GroupTheory.Coxeter.Hecke.Basic
-public import TauCeti.GroupTheory.Coxeter.Matrix
+import TauCeti.GroupTheory.Coxeter.Matrix
+import TauCeti.GroupTheory.Coxeter.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The type-A Hecke algebra is the Hecke algebra of the type-A Coxeter matrix

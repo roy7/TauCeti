@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.Analysis.Real.Sqrt
-public import TauCeti.Analysis.Optimization.GradientDescent.StrongConvex
+import TauCeti.Analysis.Optimization.GradientDescent.StrongConvex
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Analysis.Optimization.ConvexSmooth
+public import TauCeti.Analysis.Optimization.GradientDescent.Basic
+public import Mathlib.Analysis.Convex.Strong.Basic
 
 /-!
 # FISTA with constant momentum

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.XCoordinate
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.XCoordinate
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Strata
 import TauCeti.Analysis.Normed.Field.ZPowers
 import TauCeti.Analysis.Normed.Group.Ultra
@@ -15,6 +15,10 @@ import TauCeti.Analysis.SpecificLimits.Normed
 import TauCeti.Data.Int.MulPred
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.Tactic.LinearCombination
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Theta.Product
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Theta.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Theta.Coefficients
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Parameter
 
 /-!
 # Lines through three points of the Tate curve

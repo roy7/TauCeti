@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.NilHecke.Endomorphisms
-public import TauCeti.Algebra.NilHecke.Polynomial.Grading
+import TauCeti.Algebra.NilHecke.Polynomial.Grading
+public import TauCeti.Algebra.NilHecke.Grading
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Degrees in the Artin matrix model of the nilHecke algebra

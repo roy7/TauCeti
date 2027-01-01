@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DirectSum
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DirectSum
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Quantization
 import TauCeti.Topology.VectorBundle.Prod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth homogeneous symbols between direct sums of vector bundles

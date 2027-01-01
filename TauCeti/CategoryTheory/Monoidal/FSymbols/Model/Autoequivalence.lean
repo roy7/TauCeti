@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Autoequivalence
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.Classification
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.FusionBasis.Automorphism
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.FusionBasis.Functor.Natural
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.Reconstruction.FusionBasis
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Classification
+import TauCeti.CategoryTheory.Monoidal.FSymbols.FusionBasis.Automorphism
+import TauCeti.CategoryTheory.Monoidal.FSymbols.FusionBasis.Functor.Natural
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Reconstruction.FusionBasis
+public import TauCeti.CategoryTheory.Monoidal.FSymbols.Gauge.Coboundary
+import TauCeti.CategoryTheory.Monoidal.FSymbols.FusionBasis.Functor.Extraction
+public import TauCeti.CategoryTheory.Monoidal.FSymbols.FusionBasis.Functor.Basic
+public import TauCeti.CategoryTheory.Monoidal.FSymbols.Gauge.Extraction
+public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.FusionBasis
+import Mathlib.CategoryTheory.HomCongr
 
 /-!
 # Autoequivalences of the model of F-symbols

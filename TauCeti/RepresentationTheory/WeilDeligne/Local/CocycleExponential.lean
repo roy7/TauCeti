@@ -10,6 +10,8 @@ public import TauCeti.RepresentationTheory.WeilDeligne.CocycleExponential
 public import TauCeti.RepresentationTheory.WeilDeligne.Local.Crossed
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.GroupTheory.CrossedCocycle.Cyclic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Weil–Deligne parameters of a local field and `ℓ`-adic crossed cocycles

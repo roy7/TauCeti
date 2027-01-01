@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
-public import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.RingTheory.Localization.Away.Basic
 public import TauCeti.RingTheory.WittVector.FractionRing
 public import TauCeti.RingTheory.WittVector.Ramified.StrictLift.PTypical
 public import TauCeti.RingTheory.WittVector.ResidueField
@@ -14,6 +14,7 @@ public import TauCeti.RingTheory.WittVector.ResidueField
 import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
 import TauCeti.RingTheory.WittVector.FiniteField
 import TauCeti.RingTheory.WittVector.TotallyRamified
+public import TauCeti.NumberTheory.LocalField.Unramified.ResidueField
 
 /-!
 # The completed maximal unramified extension as a ring of Witt vectors

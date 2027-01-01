@@ -5,8 +5,11 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Algebra.Ring.Commutator.G2
-public import TauCeti.RingTheory.DividedPowers.RootString.Basic
+import TauCeti.Algebra.Ring.Commutator.G2
+import TauCeti.RingTheory.DividedPowers.RootString.Basic
+import TauCeti.RingTheory.DividedPowers.NormalOrdering
+public import TauCeti.RingTheory.DividedPowers.Associative
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Normal ordering divided powers along the type-`G₂` root string

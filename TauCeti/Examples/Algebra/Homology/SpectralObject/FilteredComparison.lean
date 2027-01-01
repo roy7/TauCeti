@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralObject.ConvergingComparison
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Comparison
+import TauCeti.Algebra.Homology.SpectralObject.ConvergingComparison
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Comparison
+public import TauCeti.Algebra.Homology.SpectralObject.FilteredAbutment
+public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.SpectralObject
 
 /-!
 # Check: the comparison theorem for finitely filtered complexes

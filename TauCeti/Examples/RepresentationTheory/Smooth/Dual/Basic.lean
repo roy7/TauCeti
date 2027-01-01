@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Smooth.Dual.Basic
 public import Mathlib.NumberTheory.Padics.PadicIntegers
 import Mathlib.LinearAlgebra.Dimension.Finite
 import Mathlib.NumberTheory.Padics.ProperSpace
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Examples of smooth duals

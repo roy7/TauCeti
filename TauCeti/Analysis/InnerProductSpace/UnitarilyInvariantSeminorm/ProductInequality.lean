@@ -11,6 +11,7 @@ import Mathlib.Analysis.Normed.Lp.Matrix
 import TauCeti.Analysis.InnerProductSpace.Positive.SquareRoot
 import TauCeti.Analysis.InnerProductSpace.SingularValues.ArithmeticGeometricMean
 import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Heinz
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The product inequality `4 ‖A B‖ ≤ ‖(A + B)²‖`

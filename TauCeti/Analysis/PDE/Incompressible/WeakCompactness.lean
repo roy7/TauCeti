@@ -15,6 +15,8 @@ import TauCeti.Analysis.Normed.Module.Dual.Reflexive.WeakCompact
 import TauCeti.MeasureTheory.Function.Lp.ProdLp
 import TauCeti.MeasureTheory.Function.Lp.UniformConvex
 import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Weak compactness in `Lᵖ(ν; W^{1,q}_σ)`

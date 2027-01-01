@@ -5,12 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Multiplication.Lp.Forcing
+import TauCeti.Analysis.Semigroups.Multiplication.Lp.Forcing
 import Mathlib.Analysis.Normed.Group.Tannery
 import TauCeti.Analysis.Normed.Lp.L2Norm
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Function.Lp.SequenceValued
 import TauCeti.MeasureTheory.Function.Lp.SequenceValued.Integral
+public import TauCeti.Analysis.Semigroups.CauchyProblem.Inhomogeneous
+public import TauCeti.Analysis.Semigroups.Multiplication.Lp.Basic
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # The half-generator trace of forced diagonal heat in ℓ²

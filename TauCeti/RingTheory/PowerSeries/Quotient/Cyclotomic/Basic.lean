@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.PrimePow
-public import TauCeti.RingTheory.PowerSeries.Quotient.DiscreteValuationRing
+import TauCeti.RingTheory.Polynomial.Cyclotomic.PrimePow
+import TauCeti.RingTheory.PowerSeries.Quotient.DiscreteValuationRing
 
 import Mathlib.RingTheory.Ideal.Int
 import TauCeti.RingTheory.Ideal.Quotient.ChineseRemainder
@@ -14,6 +14,8 @@ import TauCeti.RingTheory.Ideal.Span.Comap
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Comaximal
 import TauCeti.RingTheory.PowerSeries.Evaluation
 import TauCeti.RingTheory.PowerSeries.Jacobson
+public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
+public import Mathlib.RingTheory.PowerSeries.Basic
 
 /-!
 # Quotients of power series rings by cyclotomic factors of `(1 + X) ^ p ^ r - 1`

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Bordered.BalancedTensor
-public import TauCeti.LowDimTopology.Bordered.TypeA.Basic
+import TauCeti.LowDimTopology.Bordered.TypeA.Basic
 public import TauCeti.LowDimTopology.Bordered.TypeA.Homology
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The type `A` box tensor product of a differential module

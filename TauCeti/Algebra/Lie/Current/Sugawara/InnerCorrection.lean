@@ -7,12 +7,15 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.LinearlyReductive.Basic
 public import TauCeti.Algebra.Lie.Current.AdjointLift.SpecialLinear
-public import TauCeti.Algebra.Lie.Current.MaurerCartan.OuterDerivation
+import TauCeti.Algebra.Lie.Current.MaurerCartan.OuterDerivation
 public import TauCeti.Algebra.Lie.Current.MaurerCartan.VectorField
-public import TauCeti.Algebra.Lie.Current.Sugawara.OuterDerivation
+import TauCeti.Algebra.Lie.Current.Sugawara.OuterDerivation
 
 import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Perfect
+public import TauCeti.Algebra.Lie.Current.MaurerCartan.LevelDeformation
+public import TauCeti.Algebra.Lie.Current.Sugawara.LevelDeformation
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The change of the deformed Segal--Sugawara modes under loops

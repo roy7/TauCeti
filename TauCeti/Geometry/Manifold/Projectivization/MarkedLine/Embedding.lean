@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Projectivization.MarkedLine.Evaluation
-public import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Geometry.Manifold.Projectivization.Map
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # A marked line depends continuously on its marked points

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Area
-public import TauCeti.MeasureTheory.Integral.Circle.LIntegral
+import TauCeti.Analysis.Complex.Conformal.Area
+import TauCeti.MeasureTheory.Integral.Circle.LIntegral
 import Mathlib.Algebra.Order.ToIntervalMod
 import TauCeti.Analysis.Complex.Conformal.LengthArea
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleMap
 import TauCeti.MeasureTheory.Integral.DominatedIncrement
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Radial limits of a holomorphic map of finite length–area

@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.Gluing.Boundary.Collar.Extension
 import TauCeti.Geometry.Manifold.Gluing.Boundary.Double.DefiningFunction
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Extension
+import TauCeti.Geometry.Manifold.Boundary.Invariance
 
 /-!
 # Riemannian manifolds with boundary as regular domains

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Fibers
-public import TauCeti.AlgebraicGeometry.Fibers.SchematicDensity
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Fibers
+import TauCeti.AlgebraicGeometry.Fibers.SchematicDensity
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Basic
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Uniqueness of morphisms to separated models

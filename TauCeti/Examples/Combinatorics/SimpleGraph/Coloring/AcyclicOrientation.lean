@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Coloring.ChromaticPolynomial.AcyclicOrientation
+import TauCeti.Combinatorics.SimpleGraph.Coloring.ChromaticPolynomial.AcyclicOrientation
 import TauCeti.Combinatorics.SimpleGraph.Coloring.ChromaticPolynomial.Cycle
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples of counts of acyclic orientations

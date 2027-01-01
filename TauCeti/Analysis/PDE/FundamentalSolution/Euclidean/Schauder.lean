@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Potential
+import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Potential
 public import Mathlib.Topology.MetricSpace.Holder
 import TauCeti.Analysis.Calculus.BumpFunction.HolderApproximation
 import TauCeti.Analysis.Holder.Jet.Bounds
 import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Laplacian
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.WholeSpace
+public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Basic
+public import TauCeti.Analysis.Holder.Iterated
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Convolution
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Newtonian potential of Hölder continuous data

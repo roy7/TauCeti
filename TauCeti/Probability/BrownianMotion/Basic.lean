@@ -12,6 +12,8 @@ import TauCeti.Probability.Distributions.Gaussian.Affine
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.Probability.Distributions.Gaussian.Moments
 import TauCeti.Probability.HasLaw
+import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Basic properties of real Brownian motion

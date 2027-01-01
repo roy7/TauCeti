@@ -16,6 +16,11 @@ import TauCeti.Data.Nat.Choose.Lucas
 import TauCeti.Data.Nat.Pow
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.MvPolynomial.CommRing
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Regular subgraphs of multigraphs

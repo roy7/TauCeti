@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
 public import TauCeti.Geometry.Manifold.Riemannian.WarpedProd
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+public import Mathlib.Geometry.Manifold.Algebra.Structures
 
 /-!
 # Products of Riemannian manifolds

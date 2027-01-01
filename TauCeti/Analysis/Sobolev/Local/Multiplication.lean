@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Basic
-public import TauCeti.Analysis.Sobolev.W1p.Mixed.Leibniz
+import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Sobolev.W1p.Mixed.Leibniz
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Mixed-exponent products of local Sobolev maps on planar domains

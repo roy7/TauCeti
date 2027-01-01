@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
-public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Moments.Facet
+import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Moments.Facet
 import TauCeti.Analysis.Sobolev.Wkp.Polynomial
+import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Moments.Basic
+import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Simplex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The averaged Lagrange projection

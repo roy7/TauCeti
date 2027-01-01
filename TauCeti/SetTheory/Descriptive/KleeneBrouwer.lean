@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.List.KleeneBrouwerKey
+import TauCeti.Data.List.KleeneBrouwerKey
 public import TauCeti.SetTheory.Descriptive.WellFoundedTree
 
 /-!

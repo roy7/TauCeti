@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Multiplier.Basic
-public import TauCeti.Analysis.Fourier.Torus.Projection
+import TauCeti.Analysis.Fourier.Torus.Projection
 public import Mathlib.MeasureTheory.Integral.Average
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
@@ -15,6 +15,8 @@ import TauCeti.Analysis.Fourier.Multiplier.AffineChangeOfVariables
 import TauCeti.Analysis.Fourier.Torus.Averaging.Continuous
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.MeasureTheory.Covering.Affine
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.IntegerPoints
+public import Mathlib.Analysis.Fourier.AddCircleMulti
 
 /-!
 # Restricting Euclidean Fourier multipliers to the torus

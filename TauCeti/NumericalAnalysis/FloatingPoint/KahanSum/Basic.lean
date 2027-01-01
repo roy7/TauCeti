@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FloatingPoint.FastTwoSum
+import TauCeti.NumericalAnalysis.FloatingPoint.FastTwoSum
 import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.StandardModel
+import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.SumError
+public import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.Basic
 
 /-!
 # Kahan's compensated summation

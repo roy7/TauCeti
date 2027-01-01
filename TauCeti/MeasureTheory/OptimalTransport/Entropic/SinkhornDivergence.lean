@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PositiveDefinite.Kernel.MeanEmbedding
-public import TauCeti.MeasureTheory.OptimalTransport.Entropic.Continuity
-public import TauCeti.MeasureTheory.OptimalTransport.Entropic.Symmetric
+import TauCeti.Analysis.PositiveDefinite.Kernel.MeanEmbedding
+import TauCeti.MeasureTheory.OptimalTransport.Entropic.Continuity
+import TauCeti.MeasureTheory.OptimalTransport.Entropic.Symmetric
 import Mathlib.MeasureTheory.Measure.Prokhorov
 import TauCeti.Analysis.InnerProductSpace.CompleteSquare
+public import TauCeti.MeasureTheory.OptimalTransport.Entropic.Duality
+public import TauCeti.Analysis.PositiveDefinite.Kernel.Universal
+import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Sinkhorn divergences

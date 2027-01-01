@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.FiberProduct
+import TauCeti.Topology.Algebra.PointTopology.Scheme.FiberProduct
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
 
 /-!
 # The point functor to topological spaces

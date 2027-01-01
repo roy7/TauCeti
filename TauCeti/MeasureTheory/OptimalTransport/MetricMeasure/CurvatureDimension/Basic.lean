@@ -8,8 +8,10 @@ module
 public import Mathlib.Probability.ConditionalProbability
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.DistortionCoefficient
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.InternalEnergy.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.InternalEnergy.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.RenyiEntropy
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The curvature-dimension conditions `CD(K, ∞)` and `CD(K, N)`

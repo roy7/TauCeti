@@ -7,11 +7,14 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.AffineSubmodule
 public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
+import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
 public import TauCeti.AlgebraicGeometry.VectorBundle.Subbundle
 public import TauCeti.RingTheory.Grassmannian.Interval.BaseChange
 
 import TauCeti.AlgebraicGeometry.VectorBundle.ShortExact
+import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.Algebra.Module.Projective.Complement
 
 /-!
 # The bundle between two flag steps

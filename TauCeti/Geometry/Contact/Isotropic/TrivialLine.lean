@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Isotropic.Neighborhood
+import TauCeti.Geometry.Contact.Isotropic.Neighborhood
 public import TauCeti.Geometry.Contact.ConformalSymplecticNormal
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Annihilator
 import TauCeti.Geometry.Contact.Coorientation
@@ -15,6 +15,10 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.SmoothEmbedding.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.SmulRight
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Restriction
+import TauCeti.Geometry.Contact.Levi
+import TauCeti.Geometry.Contact.Flat
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Isotropic neighbourhoods of a contact structure with trivial contact line

@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Analysis.Normed.Lp.ProdLp
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
-public import TauCeti.Analysis.Calculus.FDeriv.Integrable.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Integrable.Basic
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Analysis.Calculus.FDeriv.WithLp
 import TauCeti.Analysis.Calculus.LineDeriv.IntegrationByParts
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The divergence theorem on a half-space of a Euclidean product

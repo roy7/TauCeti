@@ -16,6 +16,7 @@ import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Smooth
 import TauCeti.Algebra.Bialgebra.FaithfullyFlat
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
 import TauCeti.LinearAlgebra.QuadraticForm.FppfNormalForm
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Smoothness of the Dickson invariant and of the special orthogonal group scheme in even rank

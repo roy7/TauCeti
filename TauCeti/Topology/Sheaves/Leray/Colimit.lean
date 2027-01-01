@@ -9,10 +9,13 @@ public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.RingTheory.Finiteness.Defs
 public import TauCeti.Topology.Sheaves.Cech.Cofinal
 public import TauCeti.Topology.Sheaves.Cohomology.Instances
-public import TauCeti.Topology.Sheaves.Leray.One
+import TauCeti.Topology.Sheaves.Leray.One
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.RingTheory.Finiteness.Basic
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
+import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Degree one Čech cohomology from finite Leray covers

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.Sigma
+import TauCeti.Geometry.Manifold.Instances.Sigma
 public import TauCeti.LowDimTopology.SolidTorusNeighborhood.Exterior
 public import TauCeti.LowDimTopology.SolidTorusNeighborhood.Link.Basic
+import TauCeti.Geometry.Manifold.Instances.Torus
+import TauCeti.Geometry.Manifold.Boundary.BicollarSide
 
 /-!
 # Link exteriors from disjoint solid-torus neighbourhoods

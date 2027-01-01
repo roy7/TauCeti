@@ -10,6 +10,8 @@ public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Plus.Basic
 public import TauCeti.NumberTheory.IntegralLattice.Genus
 import TauCeti.LinearAlgebra.IntegralLattice.PosDef.RepresentationNumber
 import TauCeti.NumberTheory.IntegralLattice.Unimodular.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The genus of even unimodular lattices

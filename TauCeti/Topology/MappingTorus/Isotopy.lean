@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MappingTorus.Interval
+import TauCeti.Topology.MappingTorus.Interval
 public import TauCeti.Topology.MappingTorus.Section
 public import TauCeti.Topology.PathSpace.Seamed.Isotopy
 import TauCeti.Topology.Instances.AddCircle.UnitInterval

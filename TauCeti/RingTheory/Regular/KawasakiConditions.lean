@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.Algebra.Module.Torsion.Basic
 public import TauCeti.RingTheory.KrullDimension.Secant
 public import TauCeti.RingTheory.Regular.DSequence
 public import TauCeti.RingTheory.Regular.Prefix.Product

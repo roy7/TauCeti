@@ -10,6 +10,9 @@ public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.RankTwo.Basic
 import TauCeti.Data.ZMod.BinaryQuadraticForm
 import TauCeti.Data.ZMod.MonoidHomEquiv
 import TauCeti.Data.ZMod.Two
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Rank-two dyadic blocks are `u^{(2)}(2^k)` or `v^{(2)}(2^k)`

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Complex.SmoothDensity
+import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Complex.SmoothDensity
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.ComplexModule
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.FundamentalLemma
@@ -15,6 +15,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Pairing
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Pairing.Integral
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Transposes of differential operators between vector bundles

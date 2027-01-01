@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Cofinal
+import TauCeti.Order.Cofinal
 public import Mathlib.Order.Max
-public import TauCeti.Order.PFilter.Iic
+import TauCeti.Order.PFilter.Iic
 import TauCeti.SetTheory.Forcing.ChainCondition
+import TauCeti.Order.PFilter
+public import TauCeti.Order.PFilter.Generic
 
 /-!
 # Atomless preorders of forcing conditions

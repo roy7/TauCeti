@@ -11,6 +11,8 @@ import TauCeti.Algebra.Algebra.Hom
 import TauCeti.RingTheory.AdicCompletion.Extended
 import TauCeti.RingTheory.LambdaRing.Arithmetic.FrobeniusLift
 import TauCeti.RingTheory.Smooth.Epi
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The scalar embedding into an arithmetic Habiro ring

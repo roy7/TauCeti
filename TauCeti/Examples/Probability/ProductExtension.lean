@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-public import TauCeti.MeasureTheory.Measure.Dirac
-public import TauCeti.MeasureTheory.Measure.Prod.Diagonal
-public import TauCeti.MeasureTheory.Measure.Prod.Extension
+import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.Prod.Diagonal
+import TauCeti.MeasureTheory.Measure.Prod.Extension
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Examples: extending a probability space by a new coordinate

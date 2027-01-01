@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Basic
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint.Points
 public import TauCeti.RepresentationTheory.OfGL
 import Mathlib.Algebra.Lie.OfAssociative
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.CounitPoints
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Basic
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
 
 /-!
 # The adjoint representation of the points of `SLₙ`

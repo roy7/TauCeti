@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Analysis.Sobolev.W1p.Interval.Representative
 public import Mathlib.Analysis.InnerProductSpace.LinearMap
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.Basic
 public import TauCeti.Analysis.InnerProductSpace.Variational.Form.Eigenspace
 import TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov
 import TauCeti.Analysis.Sobolev.W1p.Interval.AbsolutelyContinuous
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Robin form on an interval

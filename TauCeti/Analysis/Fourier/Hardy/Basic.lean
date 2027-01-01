@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.AddCircle
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
+import TauCeti.Analysis.Fourier.AddCircle
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
+public import Mathlib.Analysis.Fourier.AddCircle
+public import Mathlib.Algebra.Module.LinearMap.FiniteRange
+public import Mathlib.MeasureTheory.Function.Holder
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The boundary Hardy Hilbert space

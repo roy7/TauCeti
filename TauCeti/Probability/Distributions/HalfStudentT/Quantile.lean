@@ -6,7 +6,11 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.HalfStudentT.Basic
-public import TauCeti.Probability.Distributions.StudentT.Quantile
+import TauCeti.Probability.Distributions.StudentT.Quantile
+import TauCeti.Probability.Distributions.StudentT.Cdf
+import TauCeti.Probability.Distributions.Affine
+public import TauCeti.Probability.Quantile
+import TauCeti.Probability.Cdf
 
 /-!
 # Cdfs and quantiles of half-Student t laws

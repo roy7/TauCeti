@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Constructions
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Constructions
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.PairShift
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.Relative.Bound
-public import TauCeti.Analysis.Normed.Operator.LinearPMap.Relative.Core
-public import TauCeti.Analysis.Normed.Operator.Surjective
+import TauCeti.Analysis.Normed.Operator.LinearPMap.Relative.Core
+import TauCeti.Analysis.Normed.Operator.Surjective
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 
 /-!
 # The Kato–Rellich theorem

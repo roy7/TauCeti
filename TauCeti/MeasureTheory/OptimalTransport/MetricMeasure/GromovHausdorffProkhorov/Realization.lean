@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Cost
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Compact realizations of finite metric couplings

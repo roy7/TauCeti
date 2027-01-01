@@ -7,6 +7,12 @@ module
 
 public import Mathlib.Algebra.Polynomial.Sturm.Sequence
 public import TauCeti.Algebra.Polynomial.Sturm.Signs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Variations of a Sturm sequence at a point

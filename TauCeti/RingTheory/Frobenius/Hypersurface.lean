@@ -10,13 +10,14 @@ public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 public import Mathlib.FieldTheory.Perfect
 public import Mathlib.RingTheory.FiniteType
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.Algebra.Homology.TotallyAcyclic.Ext
+import TauCeti.Algebra.Homology.TotallyAcyclic.Ext
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.RingTheory.Flat.EquationalCriterion
 import TauCeti.Algebra.CharP.Frobenius.Finite
 import TauCeti.Algebra.CharP.Frobenius.Flat
 import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Resolution
 import TauCeti.RingTheory.RegularLocalRing.Frobenius
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
 
 /-!
 # Higher Ext of Frobenius root modules on a hypersurface

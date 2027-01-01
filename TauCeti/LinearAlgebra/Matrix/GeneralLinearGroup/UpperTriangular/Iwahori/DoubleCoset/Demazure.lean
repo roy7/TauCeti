@@ -11,6 +11,8 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.TitsSyste
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
 import TauCeti.GroupTheory.TitsSystem.Bruhat.Demazure
 import TauCeti.GroupTheory.TitsSystem.Comap
+public import TauCeti.GroupTheory.TitsSystem.Bruhat.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Lift
 
 /-!
 # Iwahori double cosets of permutations and the Demazure product

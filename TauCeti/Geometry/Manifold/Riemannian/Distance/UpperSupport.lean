@@ -6,11 +6,16 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Analysis.Normed.Operator.Bilinear
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Laplacian
-public import TauCeti.Geometry.Manifold.Riemannian.Distance.Energy
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Laplacian
+import TauCeti.Geometry.Manifold.Riemannian.Distance.Energy
 import TauCeti.Analysis.InnerProductSpace.Laplacian.UpperSupport.Sqrt
 import TauCeti.Geometry.Manifold.Riemannian.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+public import TauCeti.Analysis.InnerProductSpace.Trace.Continuous
+public import TauCeti.Geometry.Manifold.Riemannian.Energy
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Intrinsic distance upper supports from approximate curve energies

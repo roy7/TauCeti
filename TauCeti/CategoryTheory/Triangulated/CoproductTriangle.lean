@@ -11,6 +11,8 @@ import TauCeti.CategoryTheory.ObjectProperty.ColimitsOfShape
 import TauCeti.CategoryTheory.Preadditive.Coproduct
 import TauCeti.Algebra.Exact.Pi
 import TauCeti.CategoryTheory.Triangulated.HomExact
+import Mathlib.Tactic.NormNum.Inv
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Coproducts of distinguished triangles

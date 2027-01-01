@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Involution
+import TauCeti.Analysis.Fredholm.Involution
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.GraphSpace
-public import TauCeti.LinearAlgebra.Eigenspace.Smul
+import TauCeti.LinearAlgebra.Eigenspace.Smul
 public import Mathlib.Topology.Algebra.Module.Equiv.Submodule
 public import TauCeti.LinearAlgebra.LinearPMap.Basic
 
 import TauCeti.Topology.Algebra.Module.Equiv.Submodule
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Involution
+import TauCeti.Analysis.Fredholm.Basic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
 
 /-!
 # The even-to-odd part of an odd partial linear map

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
+import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
 public import TauCeti.Geometry.Manifold.RegularValue
-public import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.Topology.LocallyConstant.Basic
 import TauCeti.Geometry.Manifold.RegularValue.Open
+import TauCeti.Geometry.Manifold.IsManifold.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Functions of a map near its regular points

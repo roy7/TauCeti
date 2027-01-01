@@ -5,12 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.SquarefreeBasis
-public import TauCeti.Geometry.RealAlgebraic.Projection.McCallum.Lifting
-public import TauCeti.Geometry.RealAlgebraic.Stack.Semialgebraic
+import TauCeti.Geometry.RealAlgebraic.SquarefreeBasis
+import TauCeti.Geometry.RealAlgebraic.Projection.McCallum.Lifting
+import TauCeti.Geometry.RealAlgebraic.Stack.Semialgebraic
 
 import TauCeti.Algebra.Squarefree
 import TauCeti.RingTheory.Derivation.Basic
+public import TauCeti.Geometry.RealAlgebraic.Projection.McCallum.Basic
+import TauCeti.Geometry.RealAlgebraic.Stack.Sectors
+import TauCeti.Geometry.RealAlgebraic.OrderInvariant
+import TauCeti.Analysis.Analytic.Submanifold.Polynomial
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
+public import TauCeti.Geometry.RealAlgebraic.CAD.Basic
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Sign-invariant McCallum lifting with nullified members

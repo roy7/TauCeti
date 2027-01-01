@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Orientation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Orientation
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Invariance
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
 
 /-!
 # Orientation transport along the associativity family where its configuration is fixed

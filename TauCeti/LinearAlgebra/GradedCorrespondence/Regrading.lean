@@ -5,7 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.LinearAlgebra.GradedCorrespondence.History
+import TauCeti.LinearAlgebra.GradedCorrespondence.History
+public import TauCeti.LinearAlgebra.Graded.History.Basic
+public import TauCeti.LinearAlgebra.GradedCorrespondence.Hom
 
 /-!
 # Regrading admissible transfer histories

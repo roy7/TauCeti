@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Composition.Basic
 public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.FreeParticle
+import TauCeti.Analysis.InnerProductSpace.Dual
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Composing the generating functions of free motion

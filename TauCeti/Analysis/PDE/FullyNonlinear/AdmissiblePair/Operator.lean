@@ -7,9 +7,13 @@ module
 
 public import TauCeti.Analysis.PDE.FullyNonlinear.AdmissiblePair
 public import TauCeti.Analysis.Matrix.Eigenvalues.SpectralGradient
-public import TauCeti.Analysis.Matrix.Eigenvalues.SpectralFunction.ContDiff
-public import TauCeti.Analysis.Convex.SpectralFunction
+import TauCeti.Analysis.Matrix.Eigenvalues.SpectralFunction.ContDiff
+import TauCeti.Analysis.Convex.SpectralFunction
 import TauCeti.Analysis.Calculus.FDeriv.Pi.Basic
+import TauCeti.Analysis.Matrix.Eigenvalues.SpectralFunction.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # The operator of an admissible pair

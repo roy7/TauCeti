@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Category.Grp.Basic
 public import TauCeti.Algebra.Cluster.CoefficientSemifield.Hom
 import Mathlib.CategoryTheory.Elementwise
+import Mathlib.Tactic.SetLike
 
 /-!
 # The category of coefficient semifields

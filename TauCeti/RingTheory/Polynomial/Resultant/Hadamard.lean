@@ -11,6 +11,7 @@ import Mathlib.Analysis.InnerProductSpace.PiL2
 import TauCeti.Algebra.Polynomial.Div
 import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
 import TauCeti.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Hadamard's bound for resultants and common factors modulo an integer

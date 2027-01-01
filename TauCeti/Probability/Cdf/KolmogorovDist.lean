@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Cdf
-public import TauCeti.Probability.Cdf.TotalVariation
+import TauCeti.Probability.Cdf
+import TauCeti.Probability.Cdf.TotalVariation
 import TauCeti.MeasureTheory.Measure.Interval
+public import Mathlib.Probability.CDF
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # The Kolmogorov distance

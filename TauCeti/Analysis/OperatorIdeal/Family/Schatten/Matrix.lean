@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
-public import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
+import TauCeti.Analysis.Matrix.L2OpNorm
 public import Mathlib.LinearAlgebra.Matrix.HadamardMatrix
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Projection
+public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
+import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Schatten gauges of matrices

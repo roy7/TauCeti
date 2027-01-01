@@ -8,10 +8,16 @@ module
 public import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Jordan.Basic
 public import TauCeti.Analysis.Green.Basic
 public import TauCeti.Analysis.Green.WindingWeight.Basic
-public import TauCeti.LinearAlgebra.Trace.Complex
+import TauCeti.LinearAlgebra.Trace.Complex
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.FDeriv.Add
 import TauCeti.Analysis.Green.Winding
+import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.UnboundedComponent
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.LinearAlgebra.Trace
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Green's theorem and flux for simple closed absolutely continuous curves

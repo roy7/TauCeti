@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.Free.Quotient
-public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Base
+import TauCeti.Algebra.Module.Torsion.Free.Quotient
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Base
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.Balanced.Finite
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Positive
+public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Basic
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Basic
+public import Mathlib.LinearAlgebra.RootSystem.Base
 
 /-!
 # The rational root system of a root datum

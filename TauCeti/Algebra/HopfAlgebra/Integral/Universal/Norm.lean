@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.HopfAlgebra.Integral.GNS
+import TauCeti.Algebra.HopfAlgebra.Integral.GNS
 public import TauCeti.Analysis.CStarAlgebra.UniversalSeminorm.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Norm
+import TauCeti.Algebra.HopfAlgebra.Integral.CompactType
+public import TauCeti.Algebra.HopfAlgebra.Integral.Haar
+public import TauCeti.Algebra.Coalgebra.Star
 
 /-!
 # The universal C*-norm of a Hopf star algebra of compact type

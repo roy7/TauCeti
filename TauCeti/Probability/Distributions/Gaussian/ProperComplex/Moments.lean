@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
 import Mathlib.Probability.Distributions.Gaussian.Fernique
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Covariance and pseudocovariance of proper complex Gaussians

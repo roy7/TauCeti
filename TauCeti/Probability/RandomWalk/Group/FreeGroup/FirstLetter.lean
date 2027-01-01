@@ -15,6 +15,7 @@ import TauCeti.GroupTheory.FreeGroup.StartsWith
 import TauCeti.Probability.MarkovChain.Reachability
 import TauCeti.Probability.MarkovChain.Returns
 import TauCeti.Probability.Process.Tail.ShiftInvariant
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The limiting first letter of the simple random walk on a free group

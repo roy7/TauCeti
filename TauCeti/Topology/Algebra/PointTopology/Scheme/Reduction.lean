@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
-public import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+public import Mathlib.Topology.Algebra.IsOpenUnits
+import TauCeti.Topology.Algebra.PointTopology.Functoriality
 
 /-!
 # Points of the reduction of a scheme

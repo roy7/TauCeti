@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Algebra.Group.TypeTags.Basic
 public import Mathlib.Algebra.Group.Finsupp
-public import TauCeti.Algebra.Order.Group.End
-public import TauCeti.GroupTheory.SpecificGroups.ThompsonF.Halves
+import TauCeti.Algebra.Order.Group.End
+import TauCeti.GroupTheory.SpecificGroups.ThompsonF.Halves
 import Mathlib.Data.Finsupp.Basic
 import Mathlib.LinearAlgebra.Finsupp.Pi
-import TauCeti.Algebra.Group.FreeAbelianCharacter
+public import TauCeti.Algebra.Group.FreeAbelianCharacter
 import TauCeti.Data.Finsupp.Nat
+public import TauCeti.GroupTheory.SpecificGroups.ThompsonF.Basic
 
 /-!
 # Free abelian subgroups of Thompson's group `F`

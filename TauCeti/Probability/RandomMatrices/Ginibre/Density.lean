@@ -8,6 +8,13 @@ module
 public import TauCeti.Probability.RandomMatrices.Ginibre.Basic
 public import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
 import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.PDF
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.MeasureTheory.Constructions.Pi
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The complex Ginibre density

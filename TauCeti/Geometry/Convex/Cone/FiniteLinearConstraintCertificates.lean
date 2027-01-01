@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.Cone.Farkas
+import TauCeti.Geometry.Convex.Cone.Farkas
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.Normed.Group.Defs
 public import Mathlib.Basic.Complex.Basic
@@ -15,6 +15,7 @@ public import Mathlib.Data.Int.Interval
 public import Mathlib.Data.Matrix.Mul
 public import Mathlib.Data.Pi.Interval
 public import Mathlib.GroupTheory.GroupAction.DomAct.Basic
+import Mathlib.Algebra.Order.Pi
 
 /-!
 # Finite rational witnesses, integer boxes, and actual-key coverage

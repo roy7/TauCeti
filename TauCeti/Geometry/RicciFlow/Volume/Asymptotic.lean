@@ -5,10 +5,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Volume.BallComparison
+import TauCeti.Geometry.RicciFlow.Volume.BallComparison
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Asymptotic
 import TauCeti.Topology.Instances.ENNReal
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.RicciBounds
+public import TauCeti.Geometry.RicciFlow.Equation
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Distance
 
 /-!
 # Upper asymptotic volume ratios under Ricci flow

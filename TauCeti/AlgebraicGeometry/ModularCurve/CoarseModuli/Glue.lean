@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.Quotient
+import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.Quotient
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Restrict
 import TauCeti.AlgebraicGeometry.Gluing.Pushout
 import TauCeti.AlgebraicGeometry.Morphisms.Affine.TargetLocal
 import TauCeti.AlgebraicGeometry.Restrict
 import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
 import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
+public import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.Basic
+public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Basic
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Coarse moduli schemes over an arbitrary base

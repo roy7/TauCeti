@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
-public import TauCeti.AlgebraicTopology.Singular.Acyclic.Extension
-import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.AlgebraicTopology.Singular.Acyclic.Extension
+public import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.AlgebraicTopology.FundamentalGroup.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Singular.Acyclic.FundamentalGroup
+public import TauCeti.AlgebraicTopology.Singular.Acyclic.Map
+public import TauCeti.Topology.CWComplex.Classical.CWType
+public import Mathlib.GroupTheory.IsPerfect
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Plus constructions and their universal property

@@ -10,6 +10,8 @@ public import Mathlib.Data.PNat.Defs
 import TauCeti.Data.Rat.NumDenDvd
 import TauCeti.LinearAlgebra.ExtendByZero
 import Mathlib.Tactic.FieldSimp
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Fourier indices for genus-two Siegel forms

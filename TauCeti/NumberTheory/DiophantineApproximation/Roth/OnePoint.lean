@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.AbsoluteValue.OnePoint
-public import TauCeti.NumberTheory.DiophantineApproximation.Roth.NumberField
+import TauCeti.NumberTheory.DiophantineApproximation.Roth.NumberField
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+public import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # Roth's theorem with targets at infinity

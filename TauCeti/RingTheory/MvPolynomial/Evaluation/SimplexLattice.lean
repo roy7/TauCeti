@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Fin.Tuple.NatAntidiagonal
-public import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
+import TauCeti.Data.Fin.Tuple.NatAntidiagonal
+import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
 import Mathlib.Combinatorics.Nullstellensatz
 import Mathlib.FieldTheory.Finite.Polynomial
+public import Mathlib.Data.Finsupp.Weight
+public import Mathlib.Data.Fin.Tuple.NatAntidiagonal
+public import Mathlib.RingTheory.MvPolynomial.Basic
 
 /-!
 # Polynomial interpolation on a simplex lattice

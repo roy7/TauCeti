@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.EnergyEstimate.Basic
+import TauCeti.Analysis.ODE.EnergyEstimate.Basic
 public import TauCeti.Analysis.ODE.TrajectoryOperator
-public import TauCeti.Analysis.Sobolev.GraphStep.Density
-public import TauCeti.Analysis.Sobolev.GraphStep.LocalCompactness
+import TauCeti.Analysis.Sobolev.GraphStep.Density
+import TauCeti.Analysis.Sobolev.GraphStep.LocalCompactness
 import TauCeti.MeasureTheory.Function.Lp.Norm
 
 /-!

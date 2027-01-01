@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Idempotent
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Idempotent
 public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # Fredholm series on split Banach modules

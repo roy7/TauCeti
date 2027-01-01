@@ -14,6 +14,7 @@ import TauCeti.Geometry.MeasureTheory.Rectifiable.Rademacher
 import TauCeti.MeasureTheory.Function.AreaFormula.Integral
 import TauCeti.MeasureTheory.Function.AreaFormula.Lipschitz
 import TauCeti.Topology.UniformSpace.Equicontinuity.CountablyGenerated
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Weak convergence of tangential derivatives on rectifiable sets

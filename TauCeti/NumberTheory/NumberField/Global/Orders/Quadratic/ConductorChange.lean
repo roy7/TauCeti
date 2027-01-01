@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Overorder
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.OrderOfConductor
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.Units
+import TauCeti.NumberTheory.NumberField.Global.Orders.Overorder
+import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.OrderOfConductor
+import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.Units
+import TauCeti.NumberTheory.NumberField.Global.Orders.ClassNumber
+public import TauCeti.NumberTheory.NumberField.Global.Orders.Functoriality
+public import TauCeti.NumberTheory.NumberField.Global.Orders.IntAddMulOrder
+public import Mathlib.NumberTheory.NumberField.QuadraticField.Basic
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Character
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Changing the conductor of a quadratic order

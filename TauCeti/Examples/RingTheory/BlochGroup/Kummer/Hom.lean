@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.BlochGroup.Kummer.Hom
+import TauCeti.RingTheory.BlochGroup.Kummer.Hom
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.Tactic.LinearCombination
 import TauCeti.FieldTheory.Finite.EulerCriterion
 import TauCeti.RingTheory.RootsOfUnity.Basic
+public import Mathlib.Data.Nat.Prime.Defs
 
 /-!
 # Kummer values at orders two and three

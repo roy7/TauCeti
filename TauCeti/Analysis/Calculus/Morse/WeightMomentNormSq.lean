@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.Dimension.Submodule
 import TauCeti.LinearAlgebra.ExtendByZero
 import TauCeti.LinearAlgebra.LinearMap.Comp
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Minimal degeneracy of the norm square of a weight moment map

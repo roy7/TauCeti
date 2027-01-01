@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Specialization
-public import TauCeti.QuantumGroups.QuantumInteger.CommutatorString
+import TauCeti.QuantumGroups.QuantumInteger.CommutatorString
 
 /-!
 # Relations between divided powers in the specialized integral form

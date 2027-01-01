@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.OpenPartialHomeomorph.Constructions
-public import TauCeti.Analysis.Calculus.Morse.NegativeDisc
-public import TauCeti.Analysis.InnerProductSpace.Polar.PiL2
+import TauCeti.Analysis.Calculus.Morse.NegativeDisc
+import TauCeti.Analysis.InnerProductSpace.Polar.PiL2
+public import TauCeti.Analysis.InnerProductSpace.Polar.Bounded
+public import TauCeti.Analysis.InnerProductSpace.PiL2
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Comparing the small negative discs of two Morse charts

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Statistics.DiscriminantAnalysis.Posterior
-public import TauCeti.Probability.Distributions.Bernoulli.Basic
+import TauCeti.Statistics.DiscriminantAnalysis.Posterior
+import TauCeti.Probability.Distributions.Bernoulli.Basic
+public import TauCeti.Statistics.DiscriminantAnalysis.Basic
+public import TauCeti.Statistics.Learning.Risk.RegressionFunction
+public import Mathlib.Probability.Distributions.Bernoulli
+public import Mathlib.Analysis.SpecialFunctions.Sigmoid
 
 /-!
 # Binary naive Bayes

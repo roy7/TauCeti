@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Ladder
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Ladder
 public import Mathlib.Analysis.Real.Pi.Wallis
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Order.Filter.AtTopBot.Parity
+public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Basic
 
 /-!
 # Hermite functions near the centre

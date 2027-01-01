@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Constructions
-public import TauCeti.QuantumGroups.HalfAlgebra.DegreeTwo
-public import TauCeti.QuantumGroups.HalfAlgebra.RankOne
-public import TauCeti.QuantumGroups.HalfAlgebra.Serre
+import TauCeti.QuantumGroups.HalfAlgebra.DegreeTwo
+import TauCeti.QuantumGroups.HalfAlgebra.RankOne
+import TauCeti.QuantumGroups.HalfAlgebra.Serre
 
 import Mathlib.Tactic
+public import TauCeti.QuantumGroups.HalfAlgebra.Pairing
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Generator
 
 /-!
 # The half quantum algebra: checks

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Atlas
-public import TauCeti.Geometry.Lie.Subgroup.Immersion
+import TauCeti.Geometry.Lie.Subgroup.Atlas
+import TauCeti.Geometry.Lie.Subgroup.Immersion
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Topology.Algebra.Group.Subgroup
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import TauCeti.Geometry.Lie.Subgroup.LieGroup
 
 /-!
 # Embedded Lie subgroups and the closed-subgroup theorem

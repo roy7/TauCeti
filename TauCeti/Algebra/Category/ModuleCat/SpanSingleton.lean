@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.Algebra.Module.ULift
-public import TauCeti.Algebra.Module.Equiv.SpanSingleton
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
+public import Mathlib.LinearAlgebra.Span.Basic
 
 /-!
 # Elements of modules as morphisms out of the base ring

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Homology.Unblocked
-public import TauCeti.KnotTheory.Grid.Stabilization.Comparison
+import TauCeti.KnotTheory.Grid.Stabilization.Comparison
+import TauCeti.KnotTheory.Grid.Stabilization.Map.Basic
+public import TauCeti.KnotTheory.Grid.Stabilization.XHomotopy
 
 /-!
 # Stabilization invariance of `GH⁻`

@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.Pseudoconvex.Morse
+import TauCeti.Geometry.Manifold.Complex.Pseudoconvex.Morse
 import TauCeti.Topology.Maps.Proper.Metric
+public import TauCeti.Geometry.Manifold.Complex.LeviForm
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.FDeriv.Pow
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples: relative Morse perturbation of a degenerate strictly plurisubharmonic exhaustion

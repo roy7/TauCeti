@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Complex
 public import TauCeti.Analysis.Sobolev.BesselPotential.Complexification
-public import TauCeti.Analysis.Sobolev.BesselPotential.FourierOperatorMultiplier
+import TauCeti.Analysis.Sobolev.BesselPotential.FourierOperatorMultiplier
 public import TauCeti.Analysis.Sobolev.BesselPotential.FourierTruncation
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.PDE.Incompressible.HelmholtzWeyl

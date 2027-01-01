@@ -5,8 +5,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.ODE.DysonSeries
+import TauCeti.Analysis.ODE.DysonSeries
 import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Linear transport preserving an evolving bilinear form

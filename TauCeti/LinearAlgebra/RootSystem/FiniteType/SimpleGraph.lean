@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.AdditiveFunction
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classification
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimplyLaced
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classification
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimplyLaced
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.ZMatrix
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Simple graphs of finite type

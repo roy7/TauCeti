@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.SimplicialComplex.Basic
-public import TauCeti.Analysis.Convex.SimplicialComplex.Glue
+import TauCeti.Analysis.Convex.SimplicialComplex.Glue
 public import TauCeti.Topology.Order.RegionBetween
 import TauCeti.Analysis.Convex.RegionBetween
+public import TauCeti.Analysis.Convex.SimplicialComplex.Restrict
 
 /-!
 # The staircase triangulation of a band over a simplex

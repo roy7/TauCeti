@@ -17,6 +17,8 @@ import TauCeti.Analysis.Fourier.ChangeOfVariables
 import TauCeti.Analysis.Fourier.Mollifier
 import TauCeti.MeasureTheory.Covering.DensityTheorem
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.Fourier.Continuous
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # The symbol norm is bounded by the Fourier multiplier norm

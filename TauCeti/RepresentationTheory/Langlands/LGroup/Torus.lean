@@ -8,8 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.WeilRestriction.CharacterLattice
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Cocharacter.DualBasis
 public import TauCeti.Algebra.AlgebraicGroup.Torus.DualAction
-public import TauCeti.RepresentationTheory.Langlands.LGroup.Diagonalizable
+import TauCeti.RepresentationTheory.Langlands.LGroup.Diagonalizable
 import Mathlib.Tactic.DSimpPercent
+public import TauCeti.RepresentationTheory.Langlands.LGroup.Basic
+public import TauCeti.GroupTheory.GroupAction.Involution
 
 /-!
 # L-groups of tori

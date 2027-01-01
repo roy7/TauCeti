@@ -8,8 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.Scheme.SectionValue
 public import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.BaseAlgebra
 public import TauCeti.AlgebraicGeometry.TangentSpace.Map
-public import TauCeti.RingTheory.LocalRing.DualNumber
+import TauCeti.RingTheory.LocalRing.DualNumber
 import TauCeti.RingTheory.TrivSqZeroExt
+public import Mathlib.RingTheory.DualNumber
 
 /-!
 # The tangent vector of a point with values in the dual numbers

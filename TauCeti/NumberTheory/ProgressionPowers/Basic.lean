@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Complex.Exponential
 public import TauCeti.Data.Int.Progression
-public import TauCeti.NumberTheory.Padics.PadicVal.Int
+import TauCeti.NumberTheory.Padics.PadicVal.Int
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.NumberTheory.Padics.PadicVal.Basic
 
 /-!
 # Perfect powers in primitive arithmetic progressions

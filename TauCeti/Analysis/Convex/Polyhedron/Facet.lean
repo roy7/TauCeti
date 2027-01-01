@@ -5,13 +5,18 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polyhedron.Direction
+import TauCeti.Analysis.Convex.Polyhedron.Direction
 public import Mathlib.Analysis.Convex.Intrinsic
 import TauCeti.Analysis.Convex.Polyhedron.Boundary
 import TauCeti.LinearAlgebra.AffineSpace.Span
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import Mathlib.Order.Minimal
 import TauCeti.LinearAlgebra.Dual.Lemmas
+import TauCeti.Analysis.Convex.Polyhedron.Face
+import TauCeti.Analysis.Convex.ZeroLocus
+import TauCeti.Analysis.Convex.Exposed
+public import Mathlib.Analysis.Convex.Exposed
+public import TauCeti.Analysis.Convex.Polyhedron.Basic
 
 /-!
 # Facet presentations and relative frontiers

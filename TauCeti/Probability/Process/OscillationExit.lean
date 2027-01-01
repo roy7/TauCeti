@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.Filtration.Ray
-public import TauCeti.Probability.Process.Progressive
+import TauCeti.Probability.Process.Progressive
 public import TauCeti.Topology.Order.Cadlag.OscillationExit
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
 import Mathlib.Topology.Metrizable.Urysohn

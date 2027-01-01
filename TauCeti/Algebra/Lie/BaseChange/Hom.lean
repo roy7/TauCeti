@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Lie.BaseChange
 public import Mathlib.RingTheory.Flat.Equalizer
-public import TauCeti.LinearAlgebra.TensorProduct.Kernel
-public import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.LinearAlgebra.TensorProduct.Kernel
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 import TauCeti.Algebra.Lie.BaseChange.Basic
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic

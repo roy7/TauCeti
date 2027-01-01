@@ -17,6 +17,7 @@ import TauCeti.Analysis.Calculus.LineDeriv.Bilinear
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.Analysis.Calculus.BumpFunction.Convolution
 import Mathlib.Analysis.Calculus.BumpFunction.Normed
+import TauCeti.MeasureTheory.Function.Lp.Restriction
 
 /-!
 # Weak bilinear product rules at Hölder exponents

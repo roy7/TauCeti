@@ -22,6 +22,8 @@ import TauCeti.Probability.Distributions.Gaussian.MeanVariance
 import TauCeti.Probability.Distributions.Gaussian.SmallBall
 import TauCeti.Probability.Moments.SubGaussian.ExponentialMoments
 import TauCeti.Topology.Order.Monotone.Convergence
+import TauCeti.Probability.Moments.SubGaussian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Borell–TIS inequality for Gaussian fields

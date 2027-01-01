@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Equivariant
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Uniqueness
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Equivariant
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Uniqueness
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.SmoothConjugate
-public import TauCeti.Topology.VectorBundle.SpinStructure.ChargeConjugation
+import TauCeti.Topology.VectorBundle.SpinStructure.ChargeConjugation
 import Mathlib.Analysis.Normed.Affine.MazurUlam
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Form
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative
 
 /-!
 # The `Spinᶜ` connection of the charge conjugate

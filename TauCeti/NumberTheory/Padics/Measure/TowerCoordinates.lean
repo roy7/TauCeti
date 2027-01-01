@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Measure.CompletedGroupAlgebra.Basic
-public import TauCeti.NumberTheory.Padics.PadicInt.Basic
-public import TauCeti.NumberTheory.Padics.QuotientTower
+import TauCeti.NumberTheory.Padics.Measure.CompletedGroupAlgebra.Basic
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.NumberTheory.Padics.QuotientTower
 import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Tower
+public import TauCeti.NumberTheory.Padics.Measure.FiniteProjection
+public import TauCeti.Topology.Algebra.Group.Profinite.QuotientTower
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import Mathlib.Analysis.Normed.Group.Ultra
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Measures in the coordinates of a tower of finite quotients

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Killing
-public import TauCeti.Algebra.Lie.TraceForm
+import TauCeti.Algebra.Lie.TraceForm
 -- Non-public: this appears only inside proofs, never in the type of an exported declaration.
 import TauCeti.Algebra.Lie.Killing.Basic
 

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
-public import TauCeti.Analysis.Normed.Module.Complexification
+import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
+import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
+import TauCeti.Analysis.Normed.Module.Complexification
 import TauCeti.Analysis.Distribution.TemperateGrowth
+public import Mathlib.Analysis.Distribution.FourierMultiplier
 
 /-!
 # The resolvent of the Laplacian on Schwartz space

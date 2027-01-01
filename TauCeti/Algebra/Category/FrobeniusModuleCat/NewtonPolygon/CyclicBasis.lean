@@ -6,7 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.NewtonPolygon.Basic
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.InvariantLattice
+import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.InvariantLattice
+import TauCeti.Algebra.SkewMonoidAlgebra.Valuation
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.InvariantLattice
+import TauCeti.Algebra.Category.FrobeniusModuleCat.CyclicVector
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Algebra.Module.Lattice
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Newton slopes and the cyclic lattice

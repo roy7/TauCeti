@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Roots
-public import TauCeti.FieldTheory.RatFunc.NumDenom
+import TauCeti.Algebra.Polynomial.Roots
+import TauCeti.FieldTheory.RatFunc.NumDenom
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 
 /-!
 # Counting zeros and poles of rational functions

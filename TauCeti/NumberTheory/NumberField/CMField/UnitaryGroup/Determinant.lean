@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.CM
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.CM
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
@@ -14,6 +14,7 @@ import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unique
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Projective
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Scalar
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
 
 /-!
 # The determinant of the adelic unitary groups as a norm-one idele

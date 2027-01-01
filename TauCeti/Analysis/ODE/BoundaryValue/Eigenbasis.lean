@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.l2Space
-public import TauCeti.Analysis.ODE.BoundaryValue.Rellich
-public import TauCeti.Analysis.ODE.BoundaryValue.Symmetric
+import TauCeti.Analysis.ODE.BoundaryValue.Rellich
+import TauCeti.Analysis.ODE.BoundaryValue.Symmetric
 import TauCeti.Analysis.InnerProductSpace.Spectrum
 import TauCeti.MeasureTheory.Function.Lp.ContinuousLinearEquiv
+public import TauCeti.Analysis.ODE.BoundaryValue.Sobolev
 
 /-!
 # The eigenbasis of the asymptotic operator of a chord

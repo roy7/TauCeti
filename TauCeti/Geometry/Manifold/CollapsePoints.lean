@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
-public import TauCeti.Topology.Homotopy.Homotopic.Rel
+import TauCeti.Topology.Homotopy.Homotopic.Rel
 import Mathlib.Geometry.Manifold.Instances.Real
 import Mathlib.Topology.Homotopy.Path
 import Mathlib.Topology.UrysohnsLemma
 import TauCeti.Geometry.Manifold.Diffeomorph.Extend.Basic
+public import Mathlib.Topology.Homotopy.Basic
 
 /-!
 # Moving finitely many points, or values of maps, on a manifold up to homotopy

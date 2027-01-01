@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Fourier.LpSpace
 import TauCeti.Analysis.Fourier.FourierCharDeriv
 import TauCeti.Analysis.Fourier.LpSpace.Conjugation
 import TauCeti.Analysis.Fourier.LpSpace.Modulation
+import TauCeti.Analysis.Fourier.LpSpace
 
 /-!
 # Convolution theorems for square-integrable functions

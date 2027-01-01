@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartCutoffs
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Pairing.Density
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution
+import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartCutoffs
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Pairing.Density
 import TauCeti.Analysis.Distribution.TestFunction.Integral
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import TauCeti.Geometry.Manifold.VectorBundle.Density.PreferredFrames
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocallyIntegrable
+public import TauCeti.Geometry.Manifold.Density.Integral
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.SmulLeft
+import TauCeti.Geometry.Manifold.ExtChartAt.PartialHomeomorph
 
 /-!
 # Distributional sections of locally integrable sections

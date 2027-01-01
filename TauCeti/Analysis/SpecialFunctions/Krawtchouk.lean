@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Pochhammer
+import TauCeti.RingTheory.Polynomial.Pochhammer
 public import Mathlib.Analysis.SpecialFunctions.OrdinaryHypergeometric
 import TauCeti.Algebra.Polynomial.Binomial
 import TauCeti.Analysis.SpecialFunctions.OrdinaryHypergeometric

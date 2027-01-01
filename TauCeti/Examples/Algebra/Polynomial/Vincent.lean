@@ -9,6 +9,26 @@ public import TauCeti.Algebra.Polynomial.RealClosed.Vincent
 public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.GoldenRatio
 import TauCeti.Algebra.Polynomial.Homogenize.SignVariations
 import TauCeti.Algebra.Polynomial.Reverse.SignVariations
+import TauCeti.NumberTheory.Real.GoldenRatio
+public import Mathlib.NumberTheory.Real.GoldenRatio
+import Mathlib.Algebra.ContinuedFractions.Computation.Translations
+public import Mathlib.Algebra.ContinuedFractions.Computation.Basic
+import Mathlib.Algebra.ContinuedFractions.Translations
+public import TauCeti.Algebra.Polynomial.Homogenize.Substitution
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Basic
+import TauCeti.Data.Rat.BoundedDen
+import TauCeti.Algebra.Polynomial.Coeff.SignVariations
+import TauCeti.Algebra.Polynomial.Coeff.List
+import TauCeti.Algebra.ContinuedFractions.Approximations
+import TauCeti.Algebra.Polynomial.Homogenize.Basic
+import TauCeti.Algebra.Polynomial.Homogenize.Evaluation
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.Algebra.MvPolynomial.PDeriv
+import TauCeti.Algebra.Polynomial.Degree.Operations
 
 /-!
 # Examples: Vincent's theorem

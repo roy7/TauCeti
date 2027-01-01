@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
 import Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace
 import Mathlib.Tactic.LinearCombination
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.Measure.ResolventTransform.Atoms
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Inversion
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Probability.Distributions.Cauchy.ApproximateIdentity
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
 
 /-!
 # Recovering a density from the resolvent transform

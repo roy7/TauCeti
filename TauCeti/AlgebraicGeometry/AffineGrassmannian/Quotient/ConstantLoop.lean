@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Quotient.Points
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Subfunctors of the loop Grassmannian stable under constant loops

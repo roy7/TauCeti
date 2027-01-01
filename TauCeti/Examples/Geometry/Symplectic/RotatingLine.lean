@@ -12,6 +12,13 @@ import TauCeti.Geometry.Symplectic.Liouville.Radial.Rotation
 import TauCeti.Topology.Maps.Proper.Basic
 import Mathlib.MeasureTheory.Integral.CircleIntegral
 import Mathlib.Topology.Maps.Proper.CompactlyGenerated
+import TauCeti.Geometry.Manifold.Flow.NormedSpace
+public import TauCeti.Geometry.Symplectic.Liouville.Radial.Basic
+import TauCeti.Geometry.Manifold.Instances.Icc
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Checks: rotating a line in the plane is positive or negative at infinity

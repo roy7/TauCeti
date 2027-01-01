@@ -10,6 +10,7 @@ public import TauCeti.InformationTheory.Hellinger.Integral
 import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
 import TauCeti.MeasureTheory.Measure.PiWithDensity
 import TauCeti.MeasureTheory.Measure.Prod
+import TauCeti.MeasureTheory.Integral.Pi
 
 /-!
 # The Hellinger integral of product measures

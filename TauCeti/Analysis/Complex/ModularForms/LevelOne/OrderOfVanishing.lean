@@ -8,6 +8,8 @@ module
 public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.Basic
 public import TauCeti.NumberTheory.ModularForms.Order.OfVanishing
 import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
+import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The orders of vanishing of `E₄` at `ρ` and of `E₆` at `i`

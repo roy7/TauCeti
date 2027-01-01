@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
-public import TauCeti.Topology.ContinuousMap.Interpolate
+import TauCeti.Topology.ContinuousMap.Interpolate
 public import TauCeti.Topology.ContinuousMap.Stopped
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 import TauCeti.Combinatorics.Tree.Plane.Interpolated.Path

@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.Energy.Surface
-public import TauCeti.Geometry.Symplectic.Wirtinger
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Symplectic.Wirtinger
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Orientation
+import TauCeti.Geometry.Manifold.TwoForm.Pullback
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Positivity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The metric area of a map from a surface

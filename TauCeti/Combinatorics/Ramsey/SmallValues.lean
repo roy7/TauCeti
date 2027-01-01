@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Ramsey.UpperBound
+import TauCeti.Combinatorics.Ramsey.UpperBound
 import Mathlib.Combinatorics.SimpleGraph.Circulant
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.ZMod.Defs
@@ -13,6 +13,7 @@ import Mathlib.Tactic.FinCases
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 import TauCeti.Combinatorics.SimpleGraph.Clique.Translation
 import TauCeti.Combinatorics.SimpleGraph.CycleGraph
+public import TauCeti.Combinatorics.Ramsey.Basic
 
 /-!
 # Small Ramsey numbers

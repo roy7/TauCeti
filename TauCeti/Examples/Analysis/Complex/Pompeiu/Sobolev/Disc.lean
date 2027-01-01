@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Pompeiu.Sobolev.Comparison
-public import TauCeti.Analysis.Complex.Pompeiu.Disc.Lp
+import TauCeti.Analysis.Complex.Pompeiu.Sobolev.Comparison
+import TauCeti.Analysis.Complex.Pompeiu.Disc.Lp
 public import Mathlib.Tactic.NormNum
+public import TauCeti.Analysis.Complex.Pompeiu.Sobolev.Basic
+import TauCeti.Analysis.Complex.Pompeiu.Disc.Regularity
+import TauCeti.Analysis.Complex.Pompeiu.Disc.Basic
+public import TauCeti.Analysis.Sobolev.GraphStep.ScalarProjection
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Disc indicators, product norms and degenerate Cauchy graphs

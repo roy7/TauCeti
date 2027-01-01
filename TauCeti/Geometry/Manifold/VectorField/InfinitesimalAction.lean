@@ -15,6 +15,8 @@ public import TauCeti.Geometry.Manifold.VectorField.Prod
 
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.VectorField.LieBracket
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # Infinitesimal actions of Lie algebras by vector fields

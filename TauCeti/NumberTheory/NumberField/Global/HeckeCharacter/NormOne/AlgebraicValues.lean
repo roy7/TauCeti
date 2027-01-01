@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.ConjugateNorm
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.ConjugateNorm
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.InfinityType
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.PadicNorm
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.PadicNorm
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Restriction
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FinitePart
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Values
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.PadicEmbedding
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Values of base changes of characters of the CM norm-one torus

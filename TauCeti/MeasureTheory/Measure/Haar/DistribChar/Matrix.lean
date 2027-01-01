@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Matrix.ElementaryRowOperations
 public import Mathlib.MeasureTheory.Constructions.Pi
 public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Kronecker
 public import TauCeti.Topology.Instances.Matrix
 import Mathlib.LinearAlgebra.Matrix.Transvection
@@ -16,6 +16,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Subalgebra
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar.FiniteProduct
 import Mathlib.MeasureTheory.Integral.Marginal
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar
 
 /-!
 # The Haar character of the general linear group

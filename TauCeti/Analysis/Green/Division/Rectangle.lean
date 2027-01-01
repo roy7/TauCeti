@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Division.Green
+import TauCeti.Analysis.Green.Division.Green
+public import TauCeti.Analysis.Green.Division.Basic
+public import TauCeti.Analysis.Green.BoundaryChain.Relations
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Rectangular divisions and their common boundary

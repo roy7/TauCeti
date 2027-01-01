@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Basis
-public import TauCeti.Algebra.Lie.Presentation.Serre.Injective
+import TauCeti.Algebra.Lie.Presentation.Serre.Injective
 import TauCeti.Algebra.Lie.Orthogonal.TypeB.Killing
+public import TauCeti.Algebra.Lie.Orthogonal.TypeB.Serre.Relations
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Serre presentation of the split odd orthogonal Lie algebra

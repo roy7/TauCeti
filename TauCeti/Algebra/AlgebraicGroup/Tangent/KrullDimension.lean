@@ -5,13 +5,20 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
-public import TauCeti.AlgebraicGeometry.TangentSpace.Dimension
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Translation
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
+import TauCeti.AlgebraicGeometry.TangentSpace.Dimension
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Translation
 import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
 import TauCeti.RingTheory.FiniteType.PointSeparation
 import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.AlgebraicGeometry.TangentSpace.Affine
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import TauCeti.Algebra.Bialgebra.Augmentation
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
+public import Mathlib.RingTheory.Ideal.Height
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Krull dimension and Lie dimension of an affine group

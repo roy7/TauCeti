@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Sites.SmallAffineZariski
-public import TauCeti.Algebra.Module.LocalizedModule.DirectSum
+import TauCeti.Algebra.Module.LocalizedModule.DirectSum
 public import TauCeti.AlgebraicGeometry.Modules.GradedAlgebra.Sections
 public import TauCeti.AlgebraicGeometry.Modules.Localization
 public import TauCeti.RingTheory.GradedAlgebra.Coarsen
 public import TauCeti.RingTheory.GradedAlgebra.Localization.Away
 import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
+public import TauCeti.RingTheory.GradedAlgebra.DirectSum
+import TauCeti.Algebra.GradedFunLike
 
 /-!
 # Graded rings of sections over basic opens

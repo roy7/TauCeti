@@ -17,6 +17,8 @@ import TauCeti.Analysis.Matrix.PrincipalMinorProd
 import TauCeti.MeasureTheory.Integral.Circle.Haar
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.Exp
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Circle means and reproducing formulas for holomorphic functions of a weight

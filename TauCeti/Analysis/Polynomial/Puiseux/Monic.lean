@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Puiseux.Branches
-public import TauCeti.Analysis.Polynomial.Puiseux.Extension
-public import TauCeti.Analysis.Polynomial.Puiseux.RootDifference.Global
+import TauCeti.Analysis.Polynomial.Puiseux.Branches
+import TauCeti.Analysis.Polynomial.Puiseux.Extension
+import TauCeti.Analysis.Polynomial.Puiseux.RootDifference.Global
 import Mathlib.Analysis.Convex.Contractible
 import Mathlib.Analysis.Normed.Module.FiniteDimension
+import TauCeti.Topology.Covering.PowerSubstitution
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Analytic.Constructions
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # Monic Puiseux factorization with parameters

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
-public import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
+import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz
+public import TauCeti.Analysis.Distribution.TestFunction.Divergence
+public import TauCeti.Analysis.InnerProductSpace.LinearIsometry
 
 /-!
 # Transverse divergence of line integrals

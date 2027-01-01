@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.IntegralLattice.LocalDensity.Smul
+import TauCeti.NumberTheory.IntegralLattice.LocalDensity.Smul
 import Mathlib.LinearAlgebra.Matrix.Unique
+public import TauCeti.NumberTheory.IntegralLattice.LocalDensity.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Dyadic local densities in rank one and for the hyperbolic plane

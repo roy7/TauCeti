@@ -6,9 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.Submonoid.Units
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Comodule
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Orbit
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Comodule
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Orbit
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Centralizer.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.RingTheory.PicardGroup
+public import TauCeti.LinearAlgebra.Unimodular
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Centralizers of matrices in the general linear group

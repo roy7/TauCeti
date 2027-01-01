@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Compactification.OnePoint.Sphere
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.BoundarySphere
-public import TauCeti.Topology.Triangulable.Vertices
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.BoundarySphere
+import TauCeti.Topology.Triangulable.Vertices
 import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+public import TauCeti.Topology.Triangulable.Basic
 
 /-!
 # Triangulations of spheres

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Generator.Closed
+import TauCeti.Analysis.Semigroups.Generator.Closed
 public import TauCeti.LinearAlgebra.LinearPMap.RestrictScalars
 public import Mathlib.Analysis.Complex.Basic
 import TauCeti.Topology.Algebra.Module.ComplexSmulI
 import TauCeti.Analysis.Semigroups.Generator.Invariance
 import TauCeti.Analysis.Semigroups.Generator.Similarity
+public import Mathlib.Topology.Algebra.Module.LinearPMap
+public import TauCeti.Analysis.Semigroups.Generator.Basic
 
 /-!
 # Complex-linear operators from real strongly continuous semigroups

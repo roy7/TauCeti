@@ -12,6 +12,8 @@ import TauCeti.Analysis.Matrix.Polar.Norm
 import TauCeti.Analysis.Matrix.Polar.Stiefel.Distance
 import TauCeti.Analysis.Matrix.Polar.Stiefel.NewtonSchulz
 import TauCeti.Analysis.Matrix.Polar.Stiefel.Remainder
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Pulling a smooth cost back through the Stiefel polar retraction

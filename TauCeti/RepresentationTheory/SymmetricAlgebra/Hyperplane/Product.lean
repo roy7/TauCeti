@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ReflectingHyperplane
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Hyperplane.Character
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Jacobian
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Hyperplane.Character
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Jacobian
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.RingTheory.Coprime.Lemmas
 import TauCeti.LinearAlgebra.SymmetricAlgebra.UniqueFactorization
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Inertia
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Prime
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Jacobian
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The reflecting-hyperplane product divides the invariant Jacobian

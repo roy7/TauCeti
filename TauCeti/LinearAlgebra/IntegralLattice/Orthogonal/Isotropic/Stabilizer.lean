@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isometry
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isometry
 import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isotropic.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isotropic.Quotient
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Transvection
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Isometries fixing an isotropic vector

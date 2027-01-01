@@ -9,6 +9,10 @@ public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.One
 public import TauCeti.LinearAlgebra.Matrix.PackedMatrix
 import TauCeti.Data.ZMod.IntCast
 import TauCeti.LinearAlgebra.IntegralLattice.Isometry.CoordinateMatrix
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Relations in `Co₀` checked on packed integer matrices

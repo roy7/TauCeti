@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.WithLp
-public import TauCeti.MeasureTheory.Function.AreaFormula.Integral
-public import TauCeti.MeasureTheory.Function.LusinN.Hausdorff
+import TauCeti.Analysis.Calculus.FDeriv.WithLp
+import TauCeti.MeasureTheory.Function.AreaFormula.Integral
+import TauCeti.MeasureTheory.Function.LusinN.Hausdorff
 public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 public import Mathlib.MeasureTheory.Measure.Support
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
@@ -16,6 +16,13 @@ import TauCeti.Analysis.Calculus.Rademacher
 import TauCeti.Analysis.Normed.Lp.ProdLp.Lipschitz
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.MeasureTheory.Function.AreaFormula.Lipschitz
+import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+public import TauCeti.MeasureTheory.Function.LusinN.Basic
+import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+public import TauCeti.Analysis.Normed.Lp.GraphDomain
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Surface measure on Lipschitz graphs

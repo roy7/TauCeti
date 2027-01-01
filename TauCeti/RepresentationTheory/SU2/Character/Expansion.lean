@@ -6,12 +6,16 @@ Authors: Bastiaan J Braams
 module
 
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-public import TauCeti.RepresentationTheory.Compact.Character.Expansion
+import TauCeti.RepresentationTheory.Compact.Character.Expansion
 public import TauCeti.RepresentationTheory.SU2.Completeness
-public import TauCeti.RepresentationTheory.SU2.UnitaryModel
+import TauCeti.RepresentationTheory.SU2.UnitaryModel
 
 import TauCeti.RepresentationTheory.SU2.Weyl.Character
 import TauCeti.RepresentationTheory.SU2.Weyl.Angle
+public import TauCeti.RepresentationTheory.SU2.Borel
+public import TauCeti.MeasureTheory.Group.Conjugation
+public import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Expansion of class functions on `SU(2)` in characters

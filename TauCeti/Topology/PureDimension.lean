@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.Topology.KrullDimension.Basic
+public import Mathlib.Topology.KrullDimension
 
 /-!
 # Pure-dimensional topological spaces

@@ -18,6 +18,7 @@ import TauCeti.MeasureTheory.Integral.Lipschitz
 import TauCeti.Probability.Concentration.Poincare.Gaussian.LogSobolev.Multivariate
 import TauCeti.Probability.Concentration.Poincare.RelativeEntropy
 import TauCeti.Probability.Distributions.Gaussian.Isotropic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # A Gaussian law tilted by a function with Lipschitz gradient

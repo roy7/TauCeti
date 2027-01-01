@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Comap
 public import TauCeti.RingTheory.Huber.TateGauge.Spectral.Topology
 import TauCeti.RingTheory.Huber.TateGauge.Spectral.Valuation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The adic spectrum of the spectral topology

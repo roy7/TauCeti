@@ -11,6 +11,9 @@ public import TauCeti.NumberTheory.Padics.PrincipalUnits
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.QuotientTower
 import TauCeti.Topology.ContinuousMap.LocallyConstant
+import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The congruence quotients of `ℤ_pˣ` and functions factoring through them

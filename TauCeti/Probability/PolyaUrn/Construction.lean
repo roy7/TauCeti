@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.ProductMeasure
-public import TauCeti.Geometry.Convex.ConvexSpace.Defs
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
 public import TauCeti.Probability.Distributions.Categorical.Basic
 public import TauCeti.Probability.Kernel.CountableSampler
 public import TauCeti.Probability.PolyaUrn.Predictive

@@ -7,14 +7,17 @@ module
 
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
-public import TauCeti.Data.Fin.Tuple.Standardize
-public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.PPartition.Fundamental
+import TauCeti.Data.Fin.Tuple.Standardize
+import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.PPartition.Fundamental
 import TauCeti.Algebra.BigOperators.Group.Finset.Piecewise
 import TauCeti.Data.Fin.Basic
 import TauCeti.Data.Finset.Card
 import TauCeti.Order.Preorder.Finite
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Adjacent
+public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Fundamental
+public import Mathlib.Data.Fintype.Perm
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Characteristic functions of attack sets

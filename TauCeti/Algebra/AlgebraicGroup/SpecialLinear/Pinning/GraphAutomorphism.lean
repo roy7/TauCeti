@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Pinning.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.GraphAutomorphism
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.GraphAutomorphism
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.GraphAutomorphism
 
 /-!
 # The type-A graph involution on the standard pinning's generators

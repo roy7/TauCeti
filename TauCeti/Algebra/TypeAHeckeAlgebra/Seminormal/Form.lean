@@ -12,6 +12,7 @@ import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.Combinatorics.Young.HookLength.Basic
 import TauCeti.Combinatorics.Young.StandardTableau.Swap
 import TauCeti.Data.Fin.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The invariant form of a seminormal representation

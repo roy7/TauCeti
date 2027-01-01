@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteOrder
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Weight.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Ideal weights of finite-order Hecke characters

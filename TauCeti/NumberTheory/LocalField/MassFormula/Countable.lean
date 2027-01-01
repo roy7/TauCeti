@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Basic
+import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Basic
 import TauCeti.NumberTheory.LocalField.RootCount.Basic
 import TauCeti.RingTheory.Polynomial.Approximation
+public import TauCeti.NumberTheory.LocalField.MassFormula.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Countability of totally ramified extensions of fixed degree

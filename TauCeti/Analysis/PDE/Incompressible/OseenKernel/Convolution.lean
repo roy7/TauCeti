@@ -13,6 +13,7 @@ import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Lp
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import TauCeti.MeasureTheory.Function.Lp.Young
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Convolution with the Oseen kernel as an operator from `Lᵖ` to `L^q`

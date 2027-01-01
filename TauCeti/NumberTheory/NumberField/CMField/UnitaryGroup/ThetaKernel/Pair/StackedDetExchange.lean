@@ -5,18 +5,29 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.DeterminantTransfer
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Level.DefiniteClassSum
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum.Definite
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.ModularIntegral
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Equivariance
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FockUnitary
+import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.DeterminantTransfer
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Level.DefiniteClassSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum.Definite
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.ModularIntegral
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Equivariance
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FockUnitary
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVolume
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.OrbitCutoff
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar.Unimodular
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Twist
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar.Product
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Integral
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
+public import TauCeti.GroupTheory.DoubleCoset.ClassSum
+import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.PosBlock
+public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.MatchedPoly
+public import TauCeti.Analysis.HeisenbergModel.Fock.PosBlockHom
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Moving an exchange identity to explicit products of determinants

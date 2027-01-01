@@ -7,8 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Hom
 public import Mathlib.Geometry.RingedSpace.SheafedSpace
-public import TauCeti.Geometry.RingedSpace.PresheafedSpace.MapPresheaf
+import TauCeti.Geometry.RingedSpace.PresheafedSpace.MapPresheaf
 public import TauCeti.Topology.Category.TopCommRingCat.CompleteSeparated.Limits
+public import TauCeti.Topology.Category.TopCommRingCat.Limits
 
 /-!
 # Pre-adic spaces with a sheaf of topological rings

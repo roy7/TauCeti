@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.Algebra.Group.Subgroup.Map
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.AllDegrees
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.Naturality
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.Naturality
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Restriction of the Evens norm along a single double coset, and conjugation

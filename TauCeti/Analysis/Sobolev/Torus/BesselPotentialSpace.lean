@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.Torus.Basic
 import TauCeti.Analysis.Fourier.Torus.Uniqueness
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Peetre
+public import TauCeti.Analysis.Fourier.Torus.FourierCoeff
 
 /-!
 # The periodic Bessel-potential space as a Banach space

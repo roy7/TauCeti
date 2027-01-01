@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Graph
 public import TauCeti.LinearAlgebra.IntegralLattice.PrimitiveEmbedding
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Primitive embeddings from discriminant gluing

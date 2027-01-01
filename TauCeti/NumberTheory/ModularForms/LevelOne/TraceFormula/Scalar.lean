@@ -7,9 +7,9 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.Basic
 public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.PeriodAction
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.DoubleCoset
-public import TauCeti.RingTheory.MvPolynomial.Finrank
-public import TauCeti.RingTheory.Polynomial.Dickson
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.DoubleCoset
+import TauCeti.RingTheory.MvPolynomial.Finrank
+import TauCeti.RingTheory.Polynomial.Dickson
 public import TauCeti.NumberTheory.HurwitzClassNumber
 public import Mathlib.LinearAlgebra.Trace
 

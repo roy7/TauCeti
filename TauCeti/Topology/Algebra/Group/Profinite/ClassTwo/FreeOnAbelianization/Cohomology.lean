@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 public import TauCeti.Topology.Algebra.Group.Profinite.ClassTwo.FreeOnAbelianization.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Groups free on their abelianization and inflation in continuous cohomology

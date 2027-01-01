@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.WeightedOrthogonalBasis
-public import TauCeti.Probability.Moments.VanishingMoments
+import TauCeti.Probability.Moments.VanishingMoments
 public import Mathlib.Algebra.Polynomial.Sequence
+import TauCeti.MeasureTheory.Function.PolynomialMemLp
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Completeness of an orthogonal polynomial system from moment determinacy

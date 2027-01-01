@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.GaussCode.PDCode.Basepoint
-public import TauCeti.KnotTheory.GaussCode.Polygon.Rotate
+import TauCeti.KnotTheory.GaussCode.PDCode.Basepoint
+import TauCeti.KnotTheory.GaussCode.Polygon.Rotate
+public import TauCeti.KnotTheory.GaussCode.Polygon.Basic
+public import TauCeti.KnotTheory.GaussCode.PDCode.Basic
+public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
 
 /-!
 # Relabelling a polygonal knot cyclically keeps its diagram up to Reidemeister equivalence

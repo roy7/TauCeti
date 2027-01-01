@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.PolarPart.SimplePole
-public import TauCeti.Analysis.Contour.Residue.SimplePole
+import TauCeti.Analysis.Contour.PolarPart.SimplePole
+import TauCeti.Analysis.Contour.Residue.SimplePole
 import Mathlib.Analysis.Complex.Liouville
 import Mathlib.Topology.DiscreteSubset
+public import TauCeti.Analysis.Contour.PolarPart.Decomposition
 
 /-!
 # Partial fractions for functions with finitely many poles

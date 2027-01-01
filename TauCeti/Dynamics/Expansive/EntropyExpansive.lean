@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Expansive
+import TauCeti.Dynamics.Expansive
 public import TauCeti.Dynamics.LocalProduct
 public import Mathlib.Dynamics.TopologicalEntropy.CoverEntropy
 import TauCeti.Dynamics.Entropy.Equicontinuous

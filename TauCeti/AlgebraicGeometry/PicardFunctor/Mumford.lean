@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange.Monoid
 public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Basic
 public import TauCeti.AlgebraicGeometry.PicardFunctor.BaseChange
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.MonHom
+import TauCeti.AlgebraicGeometry.LineBundle.Rigidified.Automorphisms
 
 /-!
 # The Mumford correspondence on Picard functors

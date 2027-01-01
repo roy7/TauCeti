@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
 import TauCeti.Topology.Connected.TotallyDisconnected
 import Mathlib.Algebra.Group.Shrink
 import Mathlib.Basic.Countable.Small
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # Free pro-`p` groups across universes

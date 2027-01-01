@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Finsupp.Single
+import TauCeti.Data.Finsupp.Single
 public import Mathlib.LinearAlgebra.Finsupp.LSum
 public import Mathlib.Topology.Algebra.InfiniteSum.Real
 import Mathlib.Algebra.Order.Group.Indicator
@@ -13,6 +13,7 @@ import Mathlib.Analysis.Normed.Ring.InfiniteSum
 import Mathlib.Data.Finsupp.Interval
 import Mathlib.Data.Finsupp.WellFounded
 import TauCeti.Topology.Algebra.InfiniteSum.Sigma
+public import Mathlib.Data.Finsupp.Order
 
 /-!
 # Summing over predecessors of multi-indices

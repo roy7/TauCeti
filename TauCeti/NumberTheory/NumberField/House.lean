@@ -8,9 +8,9 @@ module
 public import Mathlib.Analysis.Polynomial.Norm
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 public import Mathlib.NumberTheory.NumberField.House
-public import TauCeti.Analysis.Polynomial.L1Norm
-public import TauCeti.Analysis.Polynomial.SupNorm.Basic
-public import TauCeti.NumberTheory.NumberField.AdjoinPair
+import TauCeti.Analysis.Polynomial.L1Norm
+import TauCeti.Analysis.Polynomial.SupNorm.Basic
+import TauCeti.NumberTheory.NumberField.AdjoinPair
 
 import Mathlib.RingTheory.DedekindDomain.IntegralClosure
 import TauCeti.Analysis.Normed.Module.Basic

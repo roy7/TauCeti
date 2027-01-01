@@ -5,7 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Restriction.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Restriction.Basic
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Positive
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Basic
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Restricting a Tate cup product with a degree-zero class

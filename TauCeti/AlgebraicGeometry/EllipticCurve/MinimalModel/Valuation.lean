@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.LocalDiscriminant
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Valuation
+import TauCeti.AlgebraicGeometry.EllipticCurve.Valuation
 public import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
 import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+public import TauCeti.RingTheory.Valuation.Discrete.Order
 
 /-!
 # The valuation of the local minimal discriminant

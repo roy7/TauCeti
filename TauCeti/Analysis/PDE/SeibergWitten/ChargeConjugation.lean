@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.QuaternionicStructure
+import TauCeti.Analysis.InnerProductSpace.QuaternionicStructure
 public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
 import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
 import TauCeti.LinearAlgebra.Trace.Semilinear
+import TauCeti.Analysis.InnerProductSpace.Isometry
 
 /-!
 # Charge conjugation of the Seiberg–Witten quadratic map

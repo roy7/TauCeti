@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 public import TauCeti.FieldTheory.GaloisCohomology.DiscreteGalRep
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassField
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
-public import TauCeti.NumberTheory.LocalField.Kummer
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Finiteness
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.NumberTheory.LocalField.Kummer
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Finiteness
 public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 public import Mathlib.Topology.Algebra.ClopenNhdofOne
+import TauCeti.Algebra.Module.ZMod.SMulCommClass
+public import Mathlib.NumberTheory.LocalField.Basic
+import TauCeti.Topology.Algebra.MulAction.Discrete
 
 /-!
 # Finiteness of `H⁰` and `H¹` of a finite Galois module over a local field

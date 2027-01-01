@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Basic
-public import TauCeti.Probability.Process.LocalProperty
-public import TauCeti.Probability.Process.Stopping
+import TauCeti.Probability.Martingale.Basic
+import TauCeti.Probability.Process.LocalProperty
+import TauCeti.Probability.Process.Stopping
 import TauCeti.Probability.Process.StopIndicator
+public import Mathlib.Probability.Process.LocalProperty
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Centering local martingales at their initial values

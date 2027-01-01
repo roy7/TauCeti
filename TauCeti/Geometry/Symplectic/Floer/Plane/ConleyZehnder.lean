@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Index
+import TauCeti.Geometry.Symplectic.Floer.Plane.Index
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Algebra.Ring.Periodic
@@ -14,6 +14,14 @@ import TauCeti.Analysis.SpecialFunctions.SmoothSegmentPath
 import TauCeti.Geometry.Symplectic.Floer.Plane.Continuation.Index
 import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Catenation
+import TauCeti.Geometry.Symplectic.Floer.Plane.Invariance
+import TauCeti.Geometry.Symplectic.Floer.Plane.Quadratic
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of a PSS plane in terms of the Conley–Zehnder index of its orbit

@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CanonicalClass
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Adjunction
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Adjunction
 public import TauCeti.Geometry.Symplectic.Manifold.ExceptionalImage
 import TauCeti.Analysis.Complex.RiemannSurface.Genus
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Intersection
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Positivity
 import Mathlib.Topology.Compactification.OnePoint.Sphere
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.SelfIntersection
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Embedded pseudoholomorphic curves and the canonical class

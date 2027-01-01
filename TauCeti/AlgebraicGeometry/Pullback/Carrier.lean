@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.PullbackCarrier
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Diagonal
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Diagonal
 public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
 
 import Mathlib.RingTheory.Ideal.GoingUp

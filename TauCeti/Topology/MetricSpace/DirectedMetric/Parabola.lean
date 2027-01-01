@@ -13,6 +13,8 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 import Mathlib.Topology.Instances.EReal.Lemmas
 import TauCeti.Algebra.BigOperators.Fin
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Dirichlet length of the parabola

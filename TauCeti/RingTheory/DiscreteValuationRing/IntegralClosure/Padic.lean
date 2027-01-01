@@ -8,6 +8,7 @@ module
 public import Mathlib.NumberTheory.Padics.PadicIntegers
 public import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 import TauCeti.RingTheory.DiscreteValuationRing.IntegralClosure.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Discrete valuation rings of p-adic extensions

@@ -7,10 +7,13 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.AMax.AwayPeriod
 public import TauCeti.RingTheory.Perfectoid.AMax.BDeRham.Plus
-public import TauCeti.RingTheory.Perfectoid.BDeRham.Logarithm
+import TauCeti.RingTheory.Perfectoid.BDeRham.Logarithm
 
 import TauCeti.RingTheory.Perfectoid.AMax.CyclotomicLogarithm
 import TauCeti.RingTheory.Perfectoid.AMax.MuUnit
+public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Regular
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The map from `B_max` to `B_dR`

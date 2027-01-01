@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Conj
+import TauCeti.Analysis.Complex.Fuchsian.Conj
 public import TauCeti.Analysis.Complex.Fuchsian.LimitSet
 public import TauCeti.Analysis.Complex.UpperHalfPlane.ConvexHull
 import Mathlib.Topology.ContinuousMap.Basic
 import TauCeti.Topology.Homeomorph.SetCongr
+public import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Homeomorph.Quotient
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Topology.LocalAtTarget
 
 /-!
 # The Nielsen hull and its coarse quotient

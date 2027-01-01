@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Basic
-public import TauCeti.Analysis.Normed.Operator.LinearPMap.SmulSub
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Characterization
+import TauCeti.Analysis.Normed.Operator.LinearPMap.SmulSub
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Characterization
+import TauCeti.LinearAlgebra.LinearPMap.SmulSub
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 
 /-!
 # Resolvents from lower bounds

@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Coprime
-public import TauCeti.Algebra.Group.Subgroup.Map
-public import TauCeti.Algebra.Group.Subgroup.Normalizer
+import TauCeti.Algebra.Group.Coprime
+import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.Algebra.Group.Subgroup.Normalizer
 public import TauCeti.GroupTheory.OrderOfElement.PPart
-public import TauCeti.GroupTheory.PGroup.Basic
+import TauCeti.GroupTheory.PGroup.Basic
 public import Mathlib.Data.Nat.Factorization.Basic
 public import Mathlib.GroupTheory.Complement
 public import Mathlib.GroupTheory.Nilpotent

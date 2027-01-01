@@ -5,10 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Augmentation
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Augmentation
 public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Center.Basic
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Center.Basic
 import TauCeti.Algebra.Bialgebra.FaithfullyFlat
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
 
 /-!
 # Finite flatness of the center of the special linear group

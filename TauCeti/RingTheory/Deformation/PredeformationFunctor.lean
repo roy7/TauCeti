@@ -7,9 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Types.Pullbacks
 public import TauCeti.RingTheory.Deformation.ArtinLocalAlg
-public import TauCeti.RingTheory.Derivation.TrivSqZeroExt
+import TauCeti.RingTheory.Derivation.TrivSqZeroExt
 
 import Mathlib.CategoryTheory.Limits.Yoneda
+public import Mathlib.RingTheory.Derivation.Basic
 
 /-!
 # Predeformation functors and Schlessinger's conditions

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.EigenQuotient
-public import TauCeti.RingTheory.Perfectoid.AMax.GaloisAdmissible.Functoriality
+import TauCeti.RingTheory.Perfectoid.AMax.GaloisAdmissible.Functoriality
 
 import TauCeti.LinearAlgebra.Span.Range
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+public import TauCeti.RingTheory.Perfectoid.AMax.GaloisAdmissible.LinearFrobenius
 
 /-!
 # Frobenius polynomial relations on eigenquotients

@@ -9,6 +9,7 @@ public import TauCeti.Analysis.InnerProductSpace.OrientedJacobian
 public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
 import TauCeti.Algebra.Module.LinearMap.Defs
 import TauCeti.Analysis.Normed.Operator.FiniteDimensional
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
 
 /-!
 # Outer and inner distortion of a linear map

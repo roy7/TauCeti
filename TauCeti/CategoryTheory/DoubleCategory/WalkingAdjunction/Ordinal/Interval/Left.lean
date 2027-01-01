@@ -5,17 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.BotLeft
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.BotLeft
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Interval.Action
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Negative
-public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing
-public import TauCeti.AlgebraicTopology.SimplexCategory.CutDuality
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Negative
+import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing
+import TauCeti.AlgebraicTopology.SimplexCategory.CutDuality
 import TauCeti.Basic.Opposite
 import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Generation
 import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing.OrdinalSum
 import TauCeti.CategoryTheory.Bicategory.Strict.Basic
 import TauCeti.CategoryTheory.EqToHom
 import TauCeti.CategoryTheory.Functor.Const
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Faithful
 
 /-!
 # Interval gluing and negative left whiskering

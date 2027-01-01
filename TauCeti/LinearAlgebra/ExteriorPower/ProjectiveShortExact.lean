@@ -7,11 +7,15 @@ module
 
 public import Mathlib.RingTheory.Flat.Equalizer
 public import TauCeti.LinearAlgebra.ExteriorPower.FreeShortExact
-public import TauCeti.LinearAlgebra.ExteriorPower.Invertible
-public import TauCeti.LinearAlgebra.ExteriorPower.Prod.Top
+import TauCeti.LinearAlgebra.ExteriorPower.Invertible
+import TauCeti.LinearAlgebra.ExteriorPower.Prod.Top
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.Exact
 import TauCeti.LinearAlgebra.ExteriorPower.TensorProduct
+public import TauCeti.LinearAlgebra.ExteriorPower.Prod.Basic
+public import Mathlib.LinearAlgebra.ExteriorPower.BaseChange
+public import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-!
 # Determinants of exact sequences of finite projective modules

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivedTor.Zero
+import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivedTor.Zero
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.TorAmplitude
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.Resolution
+import TauCeti.Algebra.Homology.Embedding.StupidTrunc
 
 /-!
 # Tor amplitude and flat representatives

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.Homology
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.PathFibration
+import TauCeti.AlgebraicTopology.EilenbergMacLane.Homology
+import TauCeti.AlgebraicTopology.EilenbergMacLane.PathFibration
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import TauCeti.Algebra.Module.LocalizedModule.TwoDivisible
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Degree
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # Eilenberg--Mac Lane spaces of uniquely divisible groups

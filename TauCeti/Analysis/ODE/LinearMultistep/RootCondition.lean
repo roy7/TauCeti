@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.LinearMultistep.ZeroStability
-public import TauCeti.Algebra.Polynomial.FieldDivision
+import TauCeti.Algebra.Polynomial.FieldDivision
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.LinearRecurrence.NatShift
 import TauCeti.Analysis.Polynomial.PowerRemainder
+public import Mathlib.Algebra.Polynomial.FieldDivision
 
 /-!
 # The root criterion for zero-stability

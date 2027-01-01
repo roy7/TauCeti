@@ -7,13 +7,14 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.Basic
 public import Mathlib.RingTheory.Nilpotent.Defs
-public import TauCeti.Algebra.Category.ModuleCat.Subobject
+import TauCeti.Algebra.Category.ModuleCat.Subobject
 public import TauCeti.CategoryTheory.Subobject.Functor
 public import TauCeti.LinearAlgebra.End.MonodromyFiltration.Basic
 import Mathlib.CategoryTheory.Abelian.FreydMitchell
 import Mathlib.CategoryTheory.Functor.ReflectsIso.Balanced
 import TauCeti.Algebra.Category.ModuleCat.End
 import TauCeti.LinearAlgebra.End.MonodromyFiltration.Primitive
+public import Mathlib.Algebra.Category.ModuleCat.Subobject
 
 /-!
 # The monodromy filtration in an abelian category

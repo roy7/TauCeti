@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.ReducedSpace
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Lift
-public import TauCeti.Geometry.Lie.FundamentalVectorField.Translation
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.ReducedSpace
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Lift
+import TauCeti.Geometry.Lie.FundamentalVectorField.Translation
 public import TauCeti.Topology.Algebra.ProperAction.Submodule
 
 import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
 import TauCeti.Geometry.Manifold.Submersion.Split
 import TauCeti.LinearAlgebra.Pi.Coordinates
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.MomentMap
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Cotangent reduction of a vector space by translations along a subspace

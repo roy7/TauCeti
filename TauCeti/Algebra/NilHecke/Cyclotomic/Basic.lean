@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.NilHecke.DotConjugation
+import TauCeti.Algebra.NilHecke.DotConjugation
 public import Mathlib.RingTheory.TwoSidedIdeal.Operations
 public import Mathlib.RingTheory.TwoSidedIdeal.Kernel
 public import Mathlib.RingTheory.Congruence.Hom
 
 import TauCeti.Algebra.Polynomial.Semiconj
+public import TauCeti.Algebra.NilHecke.Basic
 
 /-!
 # Cyclotomic nilHecke quotients

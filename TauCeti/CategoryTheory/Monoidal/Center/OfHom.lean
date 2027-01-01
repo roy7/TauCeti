@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
-public import TauCeti.CategoryTheory.Monoidal.Center.Basic
+import TauCeti.CategoryTheory.Monoidal.Center.Basic
+public import Mathlib.CategoryTheory.Monoidal.Center
 
 /-!
 # Half-braidings in a left rigid category are automatically invertible

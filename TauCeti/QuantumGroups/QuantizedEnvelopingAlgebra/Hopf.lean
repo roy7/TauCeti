@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Antipode
-public import TauCeti.Algebra.HopfAlgebra.Antipode
+import TauCeti.Algebra.HopfAlgebra.Antipode
 public import Mathlib.RingTheory.Coalgebra.GroupLike
 import Mathlib.Tactic.Module
 import TauCeti.QuantumGroups.HalfAlgebra.Coproduct.Cartan
 import TauCeti.QuantumGroups.HalfAlgebra.Relations
+public import Mathlib.RingTheory.HopfAlgebra.Convolution
+import TauCeti.Algebra.FreeAlgebra
 
 /-!
 # The Hopf algebra structure on the quantized enveloping algebra

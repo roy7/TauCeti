@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Sequential
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Sequential
 public import TauCeti.Analysis.CStarAlgebra.Multiplier.Nondegenerate
 public import Mathlib.Analysis.CStarAlgebra.Unitization
-public import TauCeti.Algebra.Algebra.Unitization
+import TauCeti.Algebra.Algebra.Unitization
+public import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Basic
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # Approximate unitary equivalence with multiplier unitaries

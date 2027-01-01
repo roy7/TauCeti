@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 -- `Matrix.transvection` and its product law are the subject of this file.
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 -- `Matrix.GeneralLinearGroup.diagonal` occurs in the conjugation statement below.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 -- `TauCeti.permutationGL` occurs in the permutation-conjugation statement below.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
 -- `MonoidHom.noncommCoprod` packages products of commuting one-parameter subgroups.

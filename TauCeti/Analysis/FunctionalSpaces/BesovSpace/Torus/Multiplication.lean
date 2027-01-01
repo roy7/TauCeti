@@ -10,6 +10,8 @@ public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Torus
 import TauCeti.Analysis.Fourier.Torus.FourierCoeff
 import TauCeti.Analysis.Normed.Lp.Reindex
 import TauCeti.Analysis.SpecificLimits.DyadicSum
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Multiplication by smooth functions on periodic Besov spaces

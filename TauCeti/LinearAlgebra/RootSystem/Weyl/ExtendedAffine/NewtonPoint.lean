@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.AffineSpace.NewtonPoint
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.DominantRepresentative
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Dominant Newton points in the coweight space

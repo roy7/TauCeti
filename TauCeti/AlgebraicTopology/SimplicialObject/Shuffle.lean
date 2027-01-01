@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Homology.ComplexShape.Signs
 public import TauCeti.Algebra.Homology.Monoidal.Tensor.Symmetry
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.SimplicialObject
 public import TauCeti.AlgebraicTopology.SimplicialSet.Shuffle
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Pairing
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+import TauCeti.Algebra.Homology.Monoidal.Summand
 
 /-!
 # The shuffle map of simplicial objects

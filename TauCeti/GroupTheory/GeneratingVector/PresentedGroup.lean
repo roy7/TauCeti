@@ -8,6 +8,9 @@ module
 public import TauCeti.GroupTheory.GeneratingVector.Signature
 public import Mathlib.GroupTheory.PresentedGroup
 import Mathlib.GroupTheory.Commutator.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Presented signature groups

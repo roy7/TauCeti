@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.WarpedP
 public import TauCeti.Geometry.Manifold.VectorField.Prod
 import TauCeti.Geometry.Manifold.Riemannian.WarpedProd.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Koszul.WarpedProd
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Levi-Civita connection of a semi-Riemannian warped product

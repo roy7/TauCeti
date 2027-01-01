@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.MonoidAlgebra.QuotientCoefficients
-public import TauCeti.RingTheory.SimpleModule.CoefficientField.Basic
+import TauCeti.RingTheory.SimpleModule.CoefficientField.Basic
+public import Mathlib.RingTheory.SimpleModule.Basic
+public import Mathlib.Algebra.CharP.Defs
 
 /-!
 # Lifting a simple monoid-algebra module to its coefficient field

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Fibration.CellFiber
+import TauCeti.AlgebraicTopology.Cohomology.Fibration.CellFiber
 public import TauCeti.AlgebraicTopology.Cohomology.Fibration.Naturality
 public import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Sigma
-public import TauCeti.Topology.Category.TopCat.Pullback
-public import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.Topology.Category.TopCat.Pullback
+import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Cohomology.WeakHomotopyEquivalence
 
 /-!
 # The cohomological Serre spectral sequence over an arbitrary base

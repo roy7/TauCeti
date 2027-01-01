@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.Conformal.Poincare.Isometry.Equiv
 import TauCeti.Analysis.Complex.Conformal.Hyperbolic.ClosedForm
+import TauCeti.Analysis.SpecialFunctions.Artanh
+import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 
 /-!
 # The Poincaré disc is a geodesic metric space

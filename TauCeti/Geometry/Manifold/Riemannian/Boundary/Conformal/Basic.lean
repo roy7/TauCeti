@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.Conformal
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.Conformal
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Conformal
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary under a conformal change of metric

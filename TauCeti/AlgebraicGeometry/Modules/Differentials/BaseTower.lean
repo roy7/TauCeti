@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.Unramified.Basic
 import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Affine
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
 import TauCeti.AlgebraicGeometry.Morphisms.FormallyUnramified.Basic
+import TauCeti.AlgebraicGeometry.Modules.Sections
 
 /-!
 # Relative differentials over a formally unramified base extension

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
-public import TauCeti.LinearAlgebra.Submodule.DirectedUnion
+import TauCeti.LinearAlgebra.Submodule.DirectedUnion
 
 /-!
 # Linear maps out of directed unions of finite subcomodules

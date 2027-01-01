@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Alternating
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Alternating
 public import TauCeti.Geometry.Symplectic.AlmostComplex
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Complex
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
 import TauCeti.LinearAlgebra.Alternating.RestrictScalars
 import TauCeti.Topology.Algebra.Module.Alternating.AlmostComplexType
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Normed.Module.Alternating.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Orthonormal
 
 /-!
 # The comass of complex-linear forms on unitary frames

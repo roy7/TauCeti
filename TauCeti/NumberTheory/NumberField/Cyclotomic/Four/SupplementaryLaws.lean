@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupWithZero.Basic
+import TauCeti.Algebra.GroupWithZero.Basic
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Primary
 public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Ideal
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.RationalResidue
+public import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # The supplementary laws for `i` and `-1` in quartic reciprocity

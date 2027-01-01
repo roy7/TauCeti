@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocalUniqueness.Face
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocalUniqueness.Face
 import TauCeti.Geometry.Manifold.GroupAction.TangentCharacters
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Symplectic.Darboux.EuclideanBasis
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Stabilizer
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Reindex
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The isotropy representations of a symplectic toric manifold over a point of its polytope

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Deformation.PredeformationFunctor
-public import TauCeti.RingTheory.Deformation.SmallExtension
+import TauCeti.RingTheory.Deformation.SmallExtension
 
 /-!
 # Smooth morphisms of predeformation functors

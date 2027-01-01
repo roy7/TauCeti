@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Restricted.Comparison.Basic
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Quotient
+import TauCeti.RingTheory.Huber.Restricted.Comparison.Basic
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Quotient
 
 import TauCeti.Logic.Equiv.Basic
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Kernel
 import TauCeti.Topology.Algebra.GroupCompletion
+public import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Map
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Kernels and bounded lifts across the Huber–Gauss restricted-series comparison

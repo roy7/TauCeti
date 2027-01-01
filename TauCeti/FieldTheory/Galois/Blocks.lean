@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.GroupAction.Primitive
 public import Mathlib.FieldTheory.Galois.IsGaloisGroup
-public import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.FieldTheory.Galois.FixedField
 
 /-!
 # Blocks inside a Galois orbit

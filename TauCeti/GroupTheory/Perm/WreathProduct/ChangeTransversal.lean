@@ -7,6 +7,8 @@ module
 
 public import TauCeti.GroupTheory.Perm.WreathProduct.Monomial
 import Mathlib.Tactic.Group
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Changing the transversal in the monomial embedding

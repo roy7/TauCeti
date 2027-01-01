@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.JacobiTheta.DerivativeFormula
+import TauCeti.Analysis.SpecialFunctions.JacobiTheta.DerivativeFormula
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Product
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.SymmetricSineProd
+public import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Double products for the Jacobi theta functions

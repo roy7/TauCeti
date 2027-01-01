@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.SymmetricPower
-public import TauCeti.RingTheory.Polynomial.Roots
+import TauCeti.Analysis.Polynomial.SymmetricPower
+import TauCeti.RingTheory.Polynomial.Roots
 
 import TauCeti.Algebra.Polynomial.Roots
 import TauCeti.Topology.MetricSpace.SeparatedBalls
 import TauCeti.Topology.Algebra.Polynomial.Basic
 import TauCeti.Topology.Connected.FiniteFamily
 import TauCeti.Topology.Separation.Hausdorff
+import TauCeti.Data.Multiset.Rel
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.Analysis.Normed.Field.Basic
+public import Mathlib.Topology.MetricSpace.ProperSpace
 
 /-!
 # Continuity of the roots of a polynomial, with multiplicities

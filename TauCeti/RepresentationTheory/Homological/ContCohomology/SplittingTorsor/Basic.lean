@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Torsor.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
 public import TauCeti.Topology.Algebra.GroupAction.InternalHom.Pointwise
+import TauCeti.Topology.Discrete
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The splitting torsor of a short exact sequence of discrete modules

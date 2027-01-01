@@ -8,6 +8,11 @@ module
 public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.RepresentationTheory.Continuous.KFinite
 import Mathlib.LinearAlgebra.StdBasis
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.GroupTheory.SpecificGroups.Cyclic
+import Mathlib.Algebra.Group.TypeTags.Finite
 
 /-!
 # `K`-finite vectors: checks

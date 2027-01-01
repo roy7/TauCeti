@@ -15,6 +15,7 @@ import TauCeti.Analysis.Normed.Operator.RBounded.Moment
 import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
 import TauCeti.MeasureTheory.Function.Lp.Operator.Primitive
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # R-bounds of operator fields with integrable derivatives

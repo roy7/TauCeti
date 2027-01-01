@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.RootSystem.Flip
 public import TauCeti.LinearAlgebra.RootSystem.WeightAction
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.BasedAut
 import TauCeti.Algebra.Group.Subgroup.Finite
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The dual Galois action on a based root datum

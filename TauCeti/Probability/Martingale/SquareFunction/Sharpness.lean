@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.SquareFunction.Bounds
-public import TauCeti.Probability.Martingale.TypeCotype.LowerBound
+import TauCeti.Probability.Martingale.SquareFunction.Bounds
+import TauCeti.Probability.Martingale.TypeCotype.LowerBound
 import TauCeti.Basic.Real.ConjExponents
+public import TauCeti.Probability.Martingale.TypeCotype
 
 /-!
 # Sharp constants for martingale square functions

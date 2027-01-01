@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.PadicTest.FlatBaseChange
-public import TauCeti.RingTheory.Perfectoid.PadicTest.HomTilt
+import TauCeti.RingTheory.Perfectoid.PadicTest.FlatBaseChange
+import TauCeti.RingTheory.Perfectoid.PadicTest.HomTilt
+public import TauCeti.RingTheory.Perfectoid.PadicTest.Basic
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Flat base change for points in tilts of tests

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.BridgeTuple
+import TauCeti.Combinatorics.Enumerative.BridgeTuple
 import Mathlib.Tactic.NormNum
 
 /-!

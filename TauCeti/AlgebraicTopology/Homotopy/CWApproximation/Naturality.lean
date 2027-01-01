@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Basic
-public import TauCeti.AlgebraicTopology.Homotopy.Whitehead
+import TauCeti.AlgebraicTopology.Homotopy.Whitehead
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Naturality of CW approximation up to homotopy

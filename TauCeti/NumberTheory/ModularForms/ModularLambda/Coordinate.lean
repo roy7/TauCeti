@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Pentagonal.PowerSeries
+import TauCeti.Combinatorics.Enumerative.Pentagonal.PowerSeries
 public import TauCeti.RingTheory.PowerSeries.Coordinate.Basic
 public import Mathlib.RingTheory.PowerSeries.Expand
 public import Mathlib.RingTheory.PowerSeries.Inverse
+public import Mathlib.Combinatorics.Enumerative.Pentagonal.PowerSeries
 
 /-!
 # The integral formal coordinate of the modular lambda function

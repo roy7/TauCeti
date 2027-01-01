@@ -7,7 +7,12 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.Coefficients
 public import TauCeti.RingTheory.Perfectoid.PadicTest.NearZeros
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.PartitionDescent
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.PartitionDescent
+public import TauCeti.RingTheory.Perfectoid.PadicTest.Quotient
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Partitions
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Zariski descent and local support for tilted coefficients

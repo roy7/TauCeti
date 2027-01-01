@@ -7,6 +7,7 @@ module
 
 public import TauCeti.ModelTheory.SetTheory.Class
 import TauCeti.SetTheory.ZFC.Ordinal
+import TauCeti.ModelTheory.Semantics
 
 /-!
 # Inclusion, transitive sets, ordinals, and `ω` in the language of set theory

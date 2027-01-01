@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Manifold.VectorField.Zero.Index
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.VectorField.LocalDiffeomorph
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The zeros of an adapted pseudo-gradient

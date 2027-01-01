@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Subsystem
-public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Hom
+import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Hom
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.OrderedProduct
 import TauCeti.LinearAlgebra.RootSystem.Finite.LinearIndependent
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Basic
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.StructureConstant
+import Mathlib.Combinatorics.SimpleGraph.Basic
 
 /-!
 # The Heisenberg group of two roots whose sum is a root

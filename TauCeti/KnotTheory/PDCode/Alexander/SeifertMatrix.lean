@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.PDCode.Alexander.Reduced
-public import TauCeti.KnotTheory.SeifertMatrix.FittingIdeal
+import TauCeti.KnotTheory.SeifertMatrix.FittingIdeal
+public import TauCeti.KnotTheory.Alexander
+import Mathlib.Data.Nat.Totient
+public import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-!
 # Comparing diagram and Seifert Alexander ideals

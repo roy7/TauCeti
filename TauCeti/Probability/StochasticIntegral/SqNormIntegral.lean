@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Stieltjes.Basic
+import TauCeti.Probability.Process.Stieltjes.Basic
 import TauCeti.MeasureTheory.Integral.Lebesgue.Cumulative
+public import TauCeti.MeasureTheory.Measure.Stieltjes.Gaps
+public import Mathlib.Probability.Process.Adapted
 
 /-!
 # The integral of the squared norm of a process against an increasing process

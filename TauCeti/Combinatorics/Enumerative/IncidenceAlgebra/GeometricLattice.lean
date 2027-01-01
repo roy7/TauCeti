@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Semimodular
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Semimodular
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import TauCeti.Order.Atoms.Interval
 import TauCeti.Order.Interval.Finset.Basic
 import TauCeti.Order.ModularLattice.Atomistic
+public import Mathlib.Combinatorics.Enumerative.IncidenceAlgebra
+public import Mathlib.Order.Grade
+public import Mathlib.Order.Atoms
 
 /-!
 # The Möbius function of a geometric lattice

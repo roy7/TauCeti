@@ -15,6 +15,10 @@ import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.LinearlyReductive.Basic
 import TauCeti.Algebra.Lie.Current.AdjointLift.Center
 import TauCeti.Algebra.Lie.Current.MaurerCartan.Unipotent
 import TauCeti.Algebra.Subalgebra.Center.Basic
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Exponential
+import TauCeti.Algebra.Lie.Killing.Perfect
+import TauCeti.Algebra.Lie.InvariantForm.Basic
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The action of `SLₙ(R⸨t⸩)` on matrix currents

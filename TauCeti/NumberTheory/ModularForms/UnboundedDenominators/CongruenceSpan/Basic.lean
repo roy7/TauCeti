@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Basic
 public import TauCeti.NumberTheory.ModularForms.QExpansion.LinearDisjoint
 public import TauCeti.NumberTheory.ModularForms.UnboundedDenominators.BoundedDenominatorSpan
 import Mathlib.FieldTheory.PrimeField
@@ -16,6 +16,8 @@ import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Degre
 import TauCeti.NumberTheory.ModularForms.ModularLambda.WeakForm
 import TauCeti.NumberTheory.ModularForms.WeakForm.BoundedDenominators
 import TauCeti.NumberTheory.ModularForms.WeakForm.FunctionField
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Fuchsian
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # The congruence field `M₂N`

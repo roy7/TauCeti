@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Submodule.Essential
+import TauCeti.Algebra.Module.Submodule.Essential
 public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 
 /-!

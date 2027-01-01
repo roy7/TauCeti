@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Lie.TestFunction.Adelic.Idempotent
 public import TauCeti.Geometry.Lie.TestFunction.Adelic.Involution
+public import TauCeti.Topology.Algebra.Group.CompactOpens
+public import TauCeti.Topology.LocallyConstant.CompactSupport
+public import Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # Checks for adelic test functions

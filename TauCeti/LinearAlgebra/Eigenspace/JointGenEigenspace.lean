@@ -13,6 +13,9 @@ import TauCeti.LinearAlgebra.Eigenspace.Intertwining
 import TauCeti.LinearAlgebra.Eigenspace.Separation
 import TauCeti.LinearAlgebra.Eigenspace.Transport
 import TauCeti.RepresentationTheory.AsAlgebraHom
+import TauCeti.RepresentationTheory.Subrepresentation
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Joint generalized eigenspaces of a representation

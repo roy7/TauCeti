@@ -5,14 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Independence.ConvolutionPower
-public import TauCeti.Probability.Moments.Basic
+import TauCeti.Probability.Independence.ConvolutionPower
+import TauCeti.Probability.Moments.Basic
 public import Mathlib.MeasureTheory.Integral.Pi
 public import Mathlib.Probability.Moments.Covariance
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Group.Convolution.Subadditive
 import Mathlib.Analysis.MeanInequalities
 import Mathlib.Analysis.MeanInequalitiesPow
+public import TauCeti.MeasureTheory.Group.Convolution.Power
+import TauCeti.MeasureTheory.Group.Convolution.LIntegral
+public import Mathlib.Probability.Moments.Basic
 
 /-!
 # Moments of convolution powers

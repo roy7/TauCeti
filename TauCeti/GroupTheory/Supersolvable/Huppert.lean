@@ -17,6 +17,7 @@ import TauCeti.GroupTheory.SpecificGroups.Cyclic.Normal
 import TauCeti.GroupTheory.Subgroup.CyclicExtension
 import TauCeti.GroupTheory.Sylow.Basic
 import Mathlib.GroupTheory.SchurZassenhaus
+import TauCeti.GroupTheory.NormalSubgroup.MinimalNormal
 
 /-!
 # Huppert's criterion for supersolvability

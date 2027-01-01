@@ -11,12 +11,14 @@ public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.LinearAlgebra.Orientation
 public import Mathlib.LinearAlgebra.SpecialLinearGroup
 public import Mathlib.RingTheory.QuotSMulTop
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.OrthogonalGroup
+import TauCeti.LinearAlgebra.BilinearForm.Isometry
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.OrthogonalGroup
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.Algebra.Module.Torsion.Int
 import TauCeti.LinearAlgebra.Determinant.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.Norm
+public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
 
 /-!
 # The isometry group of an integral lattice

@@ -5,15 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Exact
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Image
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Image
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Equiv
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Exact
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Image
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Image
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Equiv
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.ElementaryAutomorphism
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CrossedHom
-public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.PadicModule
-public import TauCeti.NumberTheory.Padics.TwistedUnits
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CrossedHom
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.PadicModule
+import TauCeti.NumberTheory.Padics.TwistedUnits
 import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Labute.RelatorCharacter
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Approximation
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.GradedClass
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Prescription
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Criterion
+import TauCeti.NumberTheory.Padics.GeneratedClosedSubgroups
+public import TauCeti.NumberTheory.Padics.DyadicUnits
+import TauCeti.Algebra.Group.CrossedHom.LabuteComm
+public import TauCeti.Algebra.Group.CrossedHom
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Labute's normal form for the dyadic Demushkin groups of even rank with image `{±1} × U^(f)`

@@ -14,6 +14,8 @@ import Mathlib.Topology.Algebra.Group.Matrix
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 import TauCeti.NumberTheory.NumberField.Global.Places.Basic
+import TauCeti.NumberTheory.Height.Local.GeneralLinear
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # The height on `GL₂(𝔸)` over `ℚ`

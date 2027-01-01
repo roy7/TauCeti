@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.Ring.TestRing
 public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed.Splitting
-public import TauCeti.RingTheory.TestRing
+import TauCeti.RingTheory.TestRing
 
 import TauCeti.RingTheory.Valuation.Ideal.Map
 

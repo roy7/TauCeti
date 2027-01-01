@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Constructions.Pi
 public import Mathlib.Probability.Kernel.Composition.MeasureCompProd
-import TauCeti.Logic.Equiv.Set
+public import TauCeti.Logic.Equiv.Set
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 

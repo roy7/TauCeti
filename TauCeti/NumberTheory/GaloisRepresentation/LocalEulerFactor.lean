@@ -13,6 +13,8 @@ import TauCeti.LinearAlgebra.Charpoly.Semiconj
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
 import TauCeti.RepresentationTheory.Charpoly
 import TauCeti.RepresentationTheory.LinearCharacter.WeightSpace
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Local Euler factors of Galois representations

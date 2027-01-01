@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.MvPolynomial.Zariski.AffineMap
+import TauCeti.Topology.Algebra.MvPolynomial.Zariski.AffineMap
 public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Transvection.Basic
 import TauCeti.Algebra.CharZero.IntCast
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Translation
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.RankOne
+import TauCeti.LinearAlgebra.SymmetricAlgebra.RankOne
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.Tactic.Module
+public import TauCeti.Topology.Algebra.MvPolynomial.Zariski.Module
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Zariski closure of powers of a symplectic transvection

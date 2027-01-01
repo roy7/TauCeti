@@ -10,6 +10,7 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Borel.Basic
 
 import TauCeti.Algebra.Algebra.Subalgebra.Basic
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Borel.Triangular
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
 
 /-!
 # Each Borel subalgebra is linearly disjoint from the opposite half

@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Nondegenerate
 public import TauCeti.Analysis.CStarAlgebra.Module.InteriorTensor.Basic
-public import TauCeti.Analysis.CStarAlgebra.Module.Self
-public import TauCeti.Analysis.CStarAlgebra.Module.Unitary
+import TauCeti.Analysis.CStarAlgebra.Module.Self
+import TauCeti.Analysis.CStarAlgebra.Module.Unitary
 
 /-!
 # The left unit unitary `B ⊗_B F ≅ F`

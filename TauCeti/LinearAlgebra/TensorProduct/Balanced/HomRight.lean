@@ -7,6 +7,11 @@ module
 
 public import Mathlib.Algebra.Module.LinearMap.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Functor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # The right module `Hom_R(N, E)`

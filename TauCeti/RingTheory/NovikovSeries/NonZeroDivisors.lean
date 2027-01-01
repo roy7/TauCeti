@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.AffineMonoid.UniqueSums
 public import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
-public import TauCeti.GroupTheory.Finiteness
-public import TauCeti.RingTheory.Localization.Defs
-public import TauCeti.RingTheory.NovikovSeries.FiniteIndex
-public import TauCeti.RingTheory.NovikovSeries.LeadingTerm
+import TauCeti.GroupTheory.Finiteness
+import TauCeti.RingTheory.Localization.Defs
+import TauCeti.RingTheory.NovikovSeries.FiniteIndex
+import TauCeti.RingTheory.NovikovSeries.LeadingTerm
+public import TauCeti.RingTheory.NovikovSeries.Multiplication
 
 /-!
 # Non-zero-divisors of the group ring among Novikov series

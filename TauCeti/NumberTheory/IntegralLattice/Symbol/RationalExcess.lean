@@ -17,6 +17,10 @@ import TauCeti.LinearAlgebra.PerfectPairing.Basis
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.NumberTheory.QuadraticForm.Global.OddityFormula
 import TauCeti.RingTheory.Henselian.SquareClasses
+import TauCeti.NumberTheory.IntegralLattice.JordanSplitting
+import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.LinearAlgebra.Matrix.BilinearForm
+import TauCeti.LinearAlgebra.BilinearForm.Basic
 
 /-!
 # The excess of a `p`-adic symbol is the excess of the rational form

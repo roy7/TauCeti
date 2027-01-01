@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Analysis.Approximation.ApproximationScheme.NTerm
 public import TauCeti.Analysis.Normed.Module.Bases.Temlyakov
-public import TauCeti.Analysis.Normed.Module.Bases.Basic
+import TauCeti.Analysis.Normed.Module.Bases.Basic
 import Mathlib.Analysis.MeanInequalitiesPow
 import TauCeti.Analysis.MeanInequalities
 import TauCeti.Analysis.Normed.Module.Bases.Thresholding
 import TauCeti.Analysis.SpecialFunctions.Pow.Integral
 import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
+public import Mathlib.Analysis.Normed.Module.Bases
 
 /-!
 # `N`-term approximation from a basis

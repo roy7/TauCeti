@@ -7,11 +7,17 @@ module
 
 public import TauCeti.Geometry.Contact.Isotropic
 public import TauCeti.Geometry.Contact.Reeb
-public import TauCeti.Geometry.Manifold.VectorBundle.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.Prod
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Normal
 import TauCeti.Geometry.Contact.Levi
 import TauCeti.Geometry.Contact.Pullback
 import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Equiv
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The normal bundle of a Legendrian embedding

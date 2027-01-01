@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.ProjectionFamily.Basic
-public import TauCeti.Analysis.Normed.Module.BoundedCoefficients
+import TauCeti.Analysis.Normed.Module.BoundedCoefficients
 public import Mathlib.Analysis.Normed.Lp.lpSpace
 
 /-!

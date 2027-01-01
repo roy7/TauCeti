@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Ring.CayleyChart
-public import TauCeti.Topology.Algebra.IsOpenUnits
+import TauCeti.Topology.Algebra.IsOpenUnits
+public import Mathlib.Topology.Algebra.IsOpenUnits
 
 /-!
 # Continuity of Cayley coordinates

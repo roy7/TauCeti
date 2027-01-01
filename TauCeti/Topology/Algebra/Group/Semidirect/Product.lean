@@ -12,6 +12,11 @@ public import Mathlib.Topology.IsLocalHomeomorph
 import TauCeti.GroupTheory.SemidirectProduct
 import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.Topology.IsLocalHomeomorph.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Topology of semidirect products

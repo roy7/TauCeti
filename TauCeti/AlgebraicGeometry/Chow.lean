@@ -5,13 +5,21 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Products
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Immersion
-public import TauCeti.AlgebraicGeometry.Morphisms.Modification.GraphClosure
-public import TauCeti.AlgebraicGeometry.Scheme.DenseAffineCover
-public import TauCeti.AlgebraicGeometry.Noetherian
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Products
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Immersion
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.GraphClosure
+import TauCeti.AlgebraicGeometry.Scheme.DenseAffineCover
+import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.AlgebraicGeometry.Pullback.Immersion
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Proper
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Chow's lemma

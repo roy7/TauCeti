@@ -9,7 +9,8 @@ public import Mathlib.CategoryTheory.Sites.CoversTop.Basic
 public import Mathlib.CategoryTheory.Sites.Hypercover.One
 public import Mathlib.CategoryTheory.Sites.LocallySurjective
 public import TauCeti.AlgebraicTopology.SimplicialObject.Hypercover
-public import TauCeti.CategoryTheory.Sites.Limits
+import TauCeti.CategoryTheory.Sites.Limits
+public import Mathlib.CategoryTheory.Monoidal.Types.Basic
 
 /-!
 # The `1`-hypercover of a site given by a simplicial hypercover of sheaves

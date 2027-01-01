@@ -7,6 +7,15 @@ module
 
 import TauCeti.RingTheory.Invariant.ModuleDescent
 import TauCeti.RingTheory.Etale.Torsor.Basic
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.LinearAlgebra.TensorProduct.SMulDistribClass
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.Algebra.Algebra.SMulDistribClass
+import TauCeti.LinearAlgebra.Trace.Basic
 
 /-!
 # Tests for Galois descent of modules

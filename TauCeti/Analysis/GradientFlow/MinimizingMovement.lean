@@ -5,16 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.GradientFlow.MoreauYosida.Existence
+import TauCeti.Analysis.GradientFlow.MoreauYosida.Existence
 import TauCeti.Topology.EMetricSpace.Bounded
-public import TauCeti.Topology.EMetricSpace.Ascoli
-public import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Topology.EMetricSpace.Ascoli
+import TauCeti.Topology.MetricSpace.Holder
 import Mathlib.Algebra.Order.Chebyshev
 import TauCeti.Data.EReal.Operations
 import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.Analysis.SpecificLimits.DiscreteGronwall
 import TauCeti.Algebra.Order.Floor.Semifield
-public import TauCeti.MeasureTheory.Function.CurveAction.PiecewiseConstant
+import TauCeti.MeasureTheory.Function.CurveAction.PiecewiseConstant
+public import TauCeti.MeasureTheory.Function.CurveAction.Basic
+public import TauCeti.Analysis.GradientFlow.MoreauYosida.Basic
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Basic
+public import Mathlib.Topology.MetricSpace.Holder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Generalized minimizing movements

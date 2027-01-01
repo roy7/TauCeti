@@ -8,10 +8,12 @@ module
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
 public import Mathlib.FieldTheory.Normal.Closure
 public import Mathlib.RepresentationTheory.Basic
-public import TauCeti.Algebra.Module.Torsion.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapEquiv
+import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapEquiv
 
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Basic
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Galois actions on points of a Weierstrass curve

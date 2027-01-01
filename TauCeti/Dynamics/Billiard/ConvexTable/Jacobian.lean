@@ -11,6 +11,7 @@ import TauCeti.Dynamics.Billiard.ConvexTable.Smooth
 import TauCeti.Dynamics.Billiard.Measure
 import TauCeti.Dynamics.Billiard.Smooth
 import TauCeti.Topology.Algebra.Module.Determinant
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Jacobian of the billiard ball map of a convex table

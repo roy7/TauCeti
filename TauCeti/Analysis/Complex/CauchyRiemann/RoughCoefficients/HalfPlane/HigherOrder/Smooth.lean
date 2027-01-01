@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HalfPlane.HigherOrder.Basic
+import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HalfPlane.HigherOrder.Basic
 import TauCeti.Analysis.InnerProductSpace.LinearIsometry
 import TauCeti.Analysis.Sobolev.Local.HalfPlane
 import TauCeti.Analysis.Sobolev.Local.Morrey.HalfDisc.Higher
 import TauCeti.Data.ENNReal.Holder
+import TauCeti.Analysis.Sobolev.Local.Morrey.HalfDisc
+public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HalfPlane.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth representatives of weak Cauchy–Riemann solutions up to the real axis

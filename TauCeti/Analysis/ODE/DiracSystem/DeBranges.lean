@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.DeBranges.PaleyWiener
+import TauCeti.Analysis.Complex.DeBranges.PaleyWiener
 public import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Multiplier
 import TauCeti.Analysis.ODE.DiracSystem.ChristoffelDarboux
@@ -15,6 +15,10 @@ import TauCeti.Analysis.ODE.DiracSystem.Symmetry
 import TauCeti.Analysis.ODE.DiracSystem.ZeroFree
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
+public import TauCeti.Analysis.Fourier.PaleyWiener.Space
+public import TauCeti.Analysis.Complex.DeBranges.Kernel
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The de Branges spaces of a Dirac system

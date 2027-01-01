@@ -5,13 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.Irreducible
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Class
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.Irreducible
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Class
 public import TauCeti.LinearAlgebra.Projectivization.MarkedLine
-public import TauCeti.Topology.Compactification.OnePoint.MultipleTransitivity
+import TauCeti.Topology.Compactification.OnePoint.MultipleTransitivity
 
 import TauCeti.LinearAlgebra.Projectivization.Action
 import TauCeti.LinearAlgebra.Projectivization.OnePoint
+public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Class
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplectic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+public import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
+public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.SerreGraph
+public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Stable maps in the line class through a hyperplane and two points

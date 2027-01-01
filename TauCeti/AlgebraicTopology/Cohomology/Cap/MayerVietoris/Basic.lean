@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.MayerVietoris.Local
-public import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Compl
+import TauCeti.AlgebraicTopology.Cohomology.Cap.MayerVietoris.Local
+import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Compl
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.MayerVietoris
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-! # Poincaré duality and the signed Mayer–Vietoris connecting square
 

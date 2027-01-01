@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 import TauCeti.Geometry.Manifold.Topology
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Critical points in the path components of a compact manifold

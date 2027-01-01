@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Conjugation
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Levi.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Conjugation
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Levi.Basic
 import TauCeti.LinearAlgebra.RootSystem.Coxeter.BasedAut
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Basic
+public import TauCeti.LinearAlgebra.RootSystem.CoweightLattice.Automorphism
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.BasedAut
+public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
 
 /-!
 # The extended affine Weyl group of a standard Levi subgroup

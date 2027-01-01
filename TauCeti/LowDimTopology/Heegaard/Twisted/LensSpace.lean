@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.LensSpace.Diagram
 public import TauCeti.LowDimTopology.Heegaard.Twisted.AddBasepoint.CoefficientChange
-public import TauCeti.Algebra.Homology.SquareZero.Cone
+import TauCeti.Algebra.Homology.SquareZero.Cone
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.DirectSum.Finsupp

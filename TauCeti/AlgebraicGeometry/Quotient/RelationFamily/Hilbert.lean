@@ -6,7 +6,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Hilbert.UniversalFamily
-public import TauCeti.AlgebraicGeometry.Quotient.RelationFamily.Basic
+import TauCeti.AlgebraicGeometry.Quotient.RelationFamily.Basic
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.AlgebraicGeometry.Hilbert.Representability
 import TauCeti.AlgebraicGeometry.Hilbert.Separated
@@ -14,6 +14,9 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.AgreementLocus
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.FiberProduct
 import TauCeti.CategoryTheory.EquivalenceRelation
 import TauCeti.CategoryTheory.Sites.KernelPair
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
+public import Mathlib.CategoryTheory.EquivalenceRelation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite locally free equivalence relations and Hilbert schemes

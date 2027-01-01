@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.Huber.WeightedEval.Completion
 public import TauCeti.RingTheory.Huber.WeightedEval.UnitWeight
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Rename
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.BoundedEval
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Completed comparison and naturality for unit weights

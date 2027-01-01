@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
-public import TauCeti.Algebra.Quaternion.ReducedCharpoly
+import TauCeti.Algebra.Quaternion.ReducedCharpoly
 import Mathlib.FieldTheory.Minpoly.Field
 import Mathlib.RingTheory.Polynomial.IsIntegral
+public import TauCeti.Algebra.Quaternion.ReducedTrace
 
 /-!
 # Integral elements of a quaternion algebra

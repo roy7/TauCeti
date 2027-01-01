@@ -10,6 +10,8 @@ public import Mathlib.RingTheory.Localization.Away.Basic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.PadicInt.Multiplicity
 import TauCeti.RingTheory.Localization.Ideal
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Divisibility in `ℤ[1/Δ]` is detected in `ℤ_p` for the primes `p ∤ Δ`

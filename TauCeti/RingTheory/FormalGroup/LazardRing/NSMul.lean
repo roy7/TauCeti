@@ -9,6 +9,12 @@ public import TauCeti.RingTheory.FormalGroup.LazardRing.Hurewicz
 -- Proof-only: primes of `ℕ` are prime in `ℤ`, and multiplication series under base change.
 import Mathlib.Data.Nat.Prime.Int
 import TauCeti.RingTheory.FormalGroup.NSMul.BaseChange
+import TauCeti.RingTheory.FormalGroup.Rescale.Basic
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The multiplication series of the universal formal group law modulo decomposables

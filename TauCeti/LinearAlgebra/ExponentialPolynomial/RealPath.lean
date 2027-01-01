@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Algebra.ExponentialPolynomial.Characters
 public import TauCeti.LinearAlgebra.ExponentialPolynomial.MatrixFamily
-public import TauCeti.Topology.Algebra.Group.MatrixCoordinates
+import TauCeti.Topology.Algebra.Group.MatrixCoordinates
+public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Real paths in algebraic matrix groups

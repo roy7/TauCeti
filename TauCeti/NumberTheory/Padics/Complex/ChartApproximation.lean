@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Complex.FixedSubalgebra
-public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
-public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
-public import TauCeti.RingTheory.Perfectoid.Chart.Frobenius
+import TauCeti.NumberTheory.Padics.Complex.FixedSubalgebra
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
+import TauCeti.RingTheory.Perfectoid.Chart.Frobenius
 public import TauCeti.RingTheory.Perfectoid.Padic
-public import TauCeti.RingTheory.Perfectoid.ShiftedFontaineTheta
-public import TauCeti.RingTheory.WittVector.PadicInt
+import TauCeti.RingTheory.Perfectoid.ShiftedFontaineTheta
+import TauCeti.RingTheory.WittVector.PadicInt
 public import TauCeti.Topology.Algebra.Valued.NormedValued
 
 import TauCeti.RingTheory.Huber.ValuedField
@@ -19,6 +19,13 @@ import TauCeti.RingTheory.Perfectoid.Chart.AdicBasis
 import TauCeti.RingTheory.Perfectoid.Chart.ShiftedTheta
 import TauCeti.RingTheory.Perfectoid.Integral.Map
 import TauCeti.RingTheory.Perfectoid.Pair
+public import TauCeti.RingTheory.Perfectoid.Chart
+public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
+public import TauCeti.Topology.Algebra.UniformMulAction
+import TauCeti.RingTheory.Perfectoid.IsAlgClosed
+public import TauCeti.Topology.Algebra.Valued.Integer
+public import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.RingTheory.Perfectoid.Untilt
 
 /-!
 # Approximating Galois-fixed elements of the tilt by values on a chart

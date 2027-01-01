@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
-public import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.RingTheory.CompositionSeries.Additivity
+import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
+import TauCeti.RingTheory.CompositionSeries.Additivity
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-!
 # Multiplicative functions along a composition series

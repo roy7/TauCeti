@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.Coding.Binary.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Even
-public import TauCeti.LinearAlgebra.IntegralLattice.Index
-public import TauCeti.LinearAlgebra.IntegralLattice.Restriction
+import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Even
+import TauCeti.LinearAlgebra.IntegralLattice.Index
+import TauCeti.LinearAlgebra.IntegralLattice.Restriction
+public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Basic
+import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Construction B

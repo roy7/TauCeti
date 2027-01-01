@@ -8,12 +8,16 @@ module
 public import TauCeti.AlgebraicGeometry.NormalCrossings.BranchTuple
 public import TauCeti.AlgebraicGeometry.NormalCrossings.Relative
 public import TauCeti.Geometry.Toric.Algebraic.BaseChange.Boundary.Basic
-public import TauCeti.AlgebraicGeometry.Geometrically.Integral
+import TauCeti.AlgebraicGeometry.Geometrically.Integral
 public import TauCeti.Geometry.Toric.Algebraic.BaseChange.InvariantDivisor
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.AlgebraicGeometry.Limits.Coproduct.Basic
 import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
-public import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.Geometry.Toric.Algebraic.BaseChange.RegularChart
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 
 /-!
 # Toric boundary strata, relative strict normal crossings, and branch tuples

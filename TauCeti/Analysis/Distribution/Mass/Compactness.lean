@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Distribution.Mass.Normal
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import TauCeti.Analysis.Normed.Operator.Extend
 import Mathlib.Analysis.Normed.Module.WeakDual
+import TauCeti.Analysis.Distribution.Support
 
 /-!
 # Weak compactness under a mass bound

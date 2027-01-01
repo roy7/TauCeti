@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Sobolev.LocalMap.WeakDeriv.Basic
 import Mathlib.SetTheory.Cardinal.Order
 import TauCeti.Topology.Bases
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Gluing weak manifold differentials on open covers

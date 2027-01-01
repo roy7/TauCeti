@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.ContinuousMap.Algebra
 public import Mathlib.Topology.Homotopy.Path
-public import TauCeti.Topology.Connected.PathComponentOne
+import TauCeti.Topology.Connected.PathComponentOne
 
 /-!
 # The group of homotopy classes of maps into a topological group

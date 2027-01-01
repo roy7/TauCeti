@@ -9,7 +9,7 @@ public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.RingTheory.AlgebraicIndependent.Basic
 public import Mathlib.RingTheory.KrullDimension.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
-public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 import Mathlib.Algebra.Order.Floor.Semifield
 import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
@@ -18,6 +18,7 @@ import TauCeti.AlgebraicGeometry.LineBundle.Twisted.Sections
 import TauCeti.RingTheory.AlgebraicIndependent.Basic
 import TauCeti.RingTheory.KrullDimension.FiniteType
 import TauCeti.RingTheory.MvPolynomial.Quotient.Truncated
+import Mathlib.AlgebraicGeometry.Artinian
 
 /-!
 # Growth of the sections of tensor powers of a line bundle

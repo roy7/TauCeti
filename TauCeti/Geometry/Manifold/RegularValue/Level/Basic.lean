@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fredholm.Basic
-public import TauCeti.Geometry.Manifold.ModelTransport.Immersion
+import TauCeti.Geometry.Manifold.ModelTransport.Immersion
 public import TauCeti.Geometry.Manifold.RegularValue
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Manifold
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Manifold
 
 import TauCeti.Geometry.Manifold.Immersion.Basic
 import TauCeti.Geometry.Manifold.PullbackGroupoid
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import TauCeti.Analysis.Fredholm.LevelSet.Basic
+public import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Regular levels of maps into finite-dimensional spaces

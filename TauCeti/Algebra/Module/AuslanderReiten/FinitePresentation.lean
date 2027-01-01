@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.AuslanderReiten.Translate
-public import TauCeti.LinearAlgebra.Dual.FiniteProjective
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
 public import Mathlib.Algebra.Module.FinitePresentation
-public import TauCeti.RingTheory.Artinian.FiniteLength
+import TauCeti.RingTheory.Artinian.FiniteLength
 import TauCeti.RingTheory.Noetherian.LinearMap
 
 /-!

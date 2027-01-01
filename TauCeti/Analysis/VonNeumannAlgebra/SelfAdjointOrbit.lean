@@ -5,8 +5,9 @@ Authors: Bora Basa
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.LinearAlgebra.Complex.Module
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Closed self-adjoint orbits

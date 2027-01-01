@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.GroupTheory.Perm.Basic
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Commutation of adjacent transpositions

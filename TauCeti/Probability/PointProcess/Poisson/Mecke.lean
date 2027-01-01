@@ -17,6 +17,7 @@ import TauCeti.Probability.PointProcess.Poisson.Intensity
 import TauCeti.Probability.PointProcess.Poisson.Law
 import TauCeti.Probability.PointProcess.Poisson.Sampling.Counts
 import TauCeti.Probability.PointProcess.Poisson.Sampling.Mecke
+import Mathlib.Algebra.Order.Floor.Extended
 
 /-!
 # The Mecke equation for Poisson random measures

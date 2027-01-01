@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
 import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Ample
 import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Bidual
 import TauCeti.CategoryTheory.Functor.MapBijective
+import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.Basic
 
 /-!
 # Full faithfulness of completion on finite locally free sheaves

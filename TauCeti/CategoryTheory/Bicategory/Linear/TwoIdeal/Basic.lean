@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Bicategory.Linear.Functor
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Basic
+public import TauCeti.CategoryTheory.Bicategory.Linear.Basic
 
 /-!
 # 2-ideals of a locally preadditive bicategory

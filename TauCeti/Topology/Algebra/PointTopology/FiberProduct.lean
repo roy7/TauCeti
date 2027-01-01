@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.PointTopology.Functoriality
-public import TauCeti.RingTheory.TensorProduct.Compatible
+import TauCeti.Topology.Algebra.PointTopology.Functoriality
+import TauCeti.RingTheory.TensorProduct.Compatible
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+public import Mathlib.RingTheory.TensorProduct.Basic
 
 /-!
 # Points of affine fibre products

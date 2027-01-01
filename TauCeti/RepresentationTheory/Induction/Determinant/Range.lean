@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Determinant.Basic
+import TauCeti.RepresentationTheory.Induction.Determinant.Basic
 
 import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.RepresentationTheory.Coinduced
+public import Mathlib.RepresentationTheory.Coinduced
+public import TauCeti.GroupTheory.Index.Indicator
+public import TauCeti.RepresentationTheory.Charpoly
+public import Mathlib.GroupTheory.Transfer
 
 /-!
 # The determinant of a representation induced along an injective homomorphism

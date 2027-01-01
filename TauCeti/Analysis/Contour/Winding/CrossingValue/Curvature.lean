@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Winding.CrossingValue.Basic
+import TauCeti.Analysis.Contour.Winding.CrossingValue.Basic
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
@@ -17,6 +17,7 @@ import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.SpecialFunctions.NonIntegrable
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleMap
+public import TauCeti.Analysis.Contour.Winding.Integrand
 
 /-!
 # The crossing value of the real winding integrand for a twice-differentiable curve

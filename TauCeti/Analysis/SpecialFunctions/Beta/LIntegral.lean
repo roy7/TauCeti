@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Beta.Basic
+import TauCeti.Analysis.SpecialFunctions.Beta.Basic
 -- `TauCeti.Analysis.SpecialFunctions.Pow.Integral` is imported privately: it supplies the
 -- substitution `TauCeti.setLIntegral_comp_mul_left_mul_rpow`, used only inside the proof of
 -- `TauCeti.lintegral_ofReal_add_rpow_neg_mul_rpow`.
 import TauCeti.Analysis.SpecialFunctions.Pow.Integral
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # Beta integrals as lower integrals

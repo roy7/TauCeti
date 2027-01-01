@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Defect.Basic
-public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Principal
+import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Principal
+import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Kernel
+public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Principal
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The defect of the principal block

@@ -7,13 +7,17 @@ module
 
 public import Mathlib.Geometry.Manifold.GroupLieAlgebra
 public import TauCeti.Algebra.Lie.Cohomology.FiniteDimensional
-public import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 public import TauCeti.Geometry.Lie.Tangent.Differential
 public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Positivity
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Positivity
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.VectorField
 import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap.Comp
+public import TauCeti.Geometry.Manifold.Orientation.TopForm
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Lie.Basic
+import TauCeti.Data.Nat.Factorial.Basic
 
 /-!
 # Left-invariant differential forms on a Lie group

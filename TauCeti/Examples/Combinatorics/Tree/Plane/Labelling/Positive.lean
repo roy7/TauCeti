@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.Labelling.Positive
+import TauCeti.Combinatorics.Tree.Plane.Labelling.Positive
 
 /-!
 # Examples of counts of labelled plane trees with positive labels

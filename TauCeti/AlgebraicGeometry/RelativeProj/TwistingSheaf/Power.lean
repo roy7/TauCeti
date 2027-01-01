@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Power
 public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Unit
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Integer tensor powers of the twisting sheaf `𝒪(1)` of a relative `Proj`

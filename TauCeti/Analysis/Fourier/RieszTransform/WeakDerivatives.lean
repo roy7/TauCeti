@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.Basic
-public import TauCeti.Analysis.Fourier.HessianMultiplier.Real
-public import TauCeti.Analysis.Fourier.RieszTransform.Real
+import TauCeti.Analysis.Fourier.HessianMultiplier.Real
+import TauCeti.Analysis.Fourier.RieszTransform.Real
+import TauCeti.Analysis.Fourier.RieszTransform.Lp
+import TauCeti.Probability.Distributions.Gaussian.Complexification.Conjugation
+import TauCeti.Analysis.Fourier.HessianMultiplier.WeakDerivatives
+public import TauCeti.Probability.Distributions.Gaussian.Complexification.Space
+public import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakLaplacianLp
+import TauCeti.Analysis.Fourier.Multiplier.OperatorNorm
+public import TauCeti.Analysis.Fourier.Multiplier.Basic
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Iterated.Basic
 
 /-!
 # Weak second derivatives from bounded Riesz multipliers

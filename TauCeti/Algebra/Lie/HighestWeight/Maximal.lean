@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Module
-public import TauCeti.Algebra.Lie.Quotient
-public import TauCeti.Algebra.Lie.Submodule.Atom
+import TauCeti.Algebra.Lie.HighestWeight.Module
+import TauCeti.Algebra.Lie.Quotient
+import TauCeti.Algebra.Lie.Submodule.Atom
 import TauCeti.LinearAlgebra.Eigenspace.Separation
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The maximal submodule of a highest weight module, and its irreducible quotient

@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Differential.Kaehler
-public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Derivative
-public import TauCeti.RingTheory.Derivation.Wronskian.Rescale
+import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Derivative
+import TauCeti.RingTheory.Derivation.Wronskian.Rescale
 import TauCeti.FieldTheory.FunctionField.Place.Degree
 import TauCeti.LinearAlgebra.Vandermonde
+public import TauCeti.RingTheory.Derivation.Wronskian.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.Filtration
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Wronskians in function fields

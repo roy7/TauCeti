@@ -12,6 +12,7 @@ import TauCeti.NumberTheory.ArithmeticDirichletSeries.Convergence
 import TauCeti.NumberTheory.NumberField.Global.InfinityType.Units
 import TauCeti.NumberTheory.NumberField.Units.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.Subgroup.Orbit
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 
 /-!
 # Eisenstein series over unit orbits

@@ -17,6 +17,7 @@ import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Tricomi.Transform
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
 import TauCeti.Analysis.SpecialFunctions.Whittaker.Conjugation
 import TauCeti.Basic.Complex.Basic
+public import TauCeti.Analysis.SpecialFunctions.Whittaker.M
 
 /-!
 # Coulomb waves in Whittaker form

@@ -10,6 +10,9 @@ public import Mathlib.Topology.Algebra.Group.Subgroup
 import Mathlib.GroupTheory.Index
 import Mathlib.Topology.Algebra.OpenSubgroup
 import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
 
 /-!
 # Injective endomorphisms of compact locally connected groups

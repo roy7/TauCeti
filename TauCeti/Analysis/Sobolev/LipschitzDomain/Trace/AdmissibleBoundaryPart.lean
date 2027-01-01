@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.AdmissibleBoundaryPart
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.BoundaryPart
-public import TauCeti.Analysis.Sobolev.Trace.Epigraph.AdmissibleBoundaryPart
+import TauCeti.Analysis.Sobolev.LipschitzDomain.BoundaryPart
+import TauCeti.Analysis.Sobolev.Trace.Epigraph.AdmissibleBoundaryPart
 import TauCeti.Analysis.InnerProductSpace.OfLinearIsometry
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Localization
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Frontier
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The trace characterization of `W^{1,p}_Γ(Ω)` for admissible boundary parts

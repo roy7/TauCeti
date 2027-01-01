@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Sheaves.Cech.Cocycle.Class
+import TauCeti.Topology.Sheaves.Cech.Cocycle.Class
+public import TauCeti.Topology.Sheaves.Cech.Cocycle.Basic
+public import TauCeti.Topology.Sheaves.Cech.Colimit
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Degree one Čech cohomology of direct images

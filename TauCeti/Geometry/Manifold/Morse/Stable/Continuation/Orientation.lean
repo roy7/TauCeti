@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.Coordinate
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.ZeroDim.Cubical
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.SignedChainMap
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.Coordinate
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.ZeroDim.Cubical
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.SignedChainMap
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
 public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Collar
 public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Face
 public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.Orientation
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Orientations of the continuation spaces in dimensions zero and one

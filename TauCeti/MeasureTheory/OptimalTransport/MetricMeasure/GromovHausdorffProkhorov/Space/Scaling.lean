@@ -10,6 +10,8 @@ public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdor
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Map
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Parametrization
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Scaling
+import TauCeti.Topology.MetricSpace.Kuratowski
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Scaling in the Gromov–Hausdorff–Prokhorov space

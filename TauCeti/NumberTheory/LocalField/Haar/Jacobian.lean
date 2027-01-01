@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Jacobian.Ultrametric
-public import TauCeti.NumberTheory.LocalField.Haar.Module
+import TauCeti.MeasureTheory.Function.Jacobian.Ultrametric
+import TauCeti.NumberTheory.LocalField.Haar.Module
+public import TauCeti.NumberTheory.LocalField.NormalizedValuation
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Analytic change of variables over a nonarchimedean local field

@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.Partition.Multiplicity
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Monomial
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary.Monomial
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Monomial
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary.Monomial
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.HallInner
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.JacobiTrudi
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Monomial
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.PowerSum
 import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basis
+public import TauCeti.Combinatorics.Enumerative.Partition.NatMatrixCount
+public import TauCeti.Combinatorics.Enumerative.Partition.GaleRyser
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Complete
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.HsymmPart
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The multiplicative bases and the forgotten basis of the symmetric functions

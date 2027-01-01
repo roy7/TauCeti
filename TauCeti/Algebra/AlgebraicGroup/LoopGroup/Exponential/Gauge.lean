@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.CongruenceBCHGroup
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.CongruenceBCHGroup
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Exponential.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Exponential
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Exponential
 import TauCeti.Algebra.Lie.AdjointAction.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Infinitesimal
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Naturality
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The gauge action of the congruence subgroups

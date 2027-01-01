@@ -10,6 +10,7 @@ public import TauCeti.Analysis.PDE.GreenFunction.HalfSpace.Basic
 import TauCeti.Analysis.InnerProductSpace.OrthogonalLast
 import TauCeti.Analysis.PDE.PoissonIntegral.HalfSpace
 import TauCeti.MeasureTheory.Integral.Dilation
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Euclidean Poisson kernel on `ℝⁿ`

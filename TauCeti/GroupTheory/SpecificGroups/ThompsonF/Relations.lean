@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Group.Subgroup.Lattice
 public import TauCeti.Algebra.BigOperators.Finsupp.OrderedProd
-public import TauCeti.Data.Finsupp.Nat
+import TauCeti.Data.Finsupp.Nat
 import Mathlib.Algebra.Group.End
 import Mathlib.Algebra.Group.Subgroup.Pointwise
 import Mathlib.Algebra.Group.Submonoid.Membership

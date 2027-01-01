@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Dagger.DaggerAlgebra.Continuity
-public import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.RingTheory.Dagger.DaggerAlgebra.Continuity
+import TauCeti.Topology.Algebra.Module.ModuleTopology
 
 import Mathlib.Analysis.Normed.Group.Constructions
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
@@ -20,6 +20,12 @@ import TauCeti.RingTheory.Dagger.Noetherian
 import TauCeti.RingTheory.Huber.Normed
 import TauCeti.RingTheory.Huber.StrictMorphism
 import TauCeti.Topology.Algebra.Ring.Basic
+public import TauCeti.RingTheory.Dagger.DaggerAlgebra.Completion
+import TauCeti.RingTheory.Huber.FiniteModuleTopology
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import TauCeti.RingTheory.Huber.ClosedSubmodule
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
+public import Mathlib.Topology.Maps.Strict.Basic
 
 /-!
 # Canonical module topology over dagger algebras

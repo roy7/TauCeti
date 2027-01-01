@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.Ring.FilteredColimits
+import TauCeti.Algebra.Category.Ring.FilteredColimits
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Functor
+public import Mathlib.CategoryTheory.Limits.Preserves.Filtered
 
 /-!
 # Descent of invertible matrices through filtered colimits

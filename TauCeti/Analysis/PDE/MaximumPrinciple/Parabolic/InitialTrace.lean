@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.WholeSpace
+import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.WholeSpace
 public import Mathlib.Topology.UniformSpace.UniformConvergence
 import TauCeti.Analysis.Calculus.BumpFunction.Oscillation
 import TauCeti.Analysis.Matrix.Contraction
+import TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.Basic
+import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.Deriv.Add
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Uniform attainment of the initial data by a modulus of continuity

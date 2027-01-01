@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.ExchangeMatrix.Compatibility
-public import TauCeti.LinearAlgebra.Matrix.BilinearForm
-public import TauCeti.LinearAlgebra.Matrix.Diagonal
+import TauCeti.LinearAlgebra.Matrix.BilinearForm
+import TauCeti.LinearAlgebra.Matrix.Diagonal
 
 /-!
 # Principal compatible pairs with exchange degrees

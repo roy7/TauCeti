@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Torsor
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Torsor
 public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
 public import TauCeti.CategoryTheory.Comma.Over
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.GrpObj
@@ -15,6 +15,10 @@ import TauCeti.CategoryTheory.Monoidal.Cartesian.Action
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.InvariantAction
 import TauCeti.CategoryTheory.Monoidal.Grp.KernelPair
 import TauCeti.CategoryTheory.Sites.NonabelianCohomology.InvariantMorphism
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The projection onto a represented homogeneous quotient is a torsor

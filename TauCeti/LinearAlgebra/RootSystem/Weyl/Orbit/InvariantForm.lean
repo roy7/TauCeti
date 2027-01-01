@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+public import Mathlib.LinearAlgebra.RootSystem.Base
 
 /-!
 # Squared root lengths of an invariant form on the Weyl orbits of the simple roots

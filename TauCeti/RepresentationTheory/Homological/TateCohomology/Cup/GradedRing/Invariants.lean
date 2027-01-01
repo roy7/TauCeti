@@ -20,6 +20,7 @@ import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Automorphism
 import TauCeti.RepresentationTheory.Homological.TateCohomology.CyclicTrivial
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Linear
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.AllDegrees
+import Mathlib.GroupTheory.Nilpotent
 
 /-!
 # The invariant subring of the Tate cohomology ring of a cyclic group

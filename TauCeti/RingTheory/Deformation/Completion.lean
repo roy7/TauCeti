@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.AlgHom
-public import TauCeti.RingTheory.AdicCompletion.LocalRing
+import TauCeti.RingTheory.AdicCompletion.AlgHom
+import TauCeti.RingTheory.AdicCompletion.LocalRing
 public import TauCeti.RingTheory.Deformation.Hull
 import TauCeti.RingTheory.AdicCompletion.Algebra
+public import TauCeti.RingTheory.AdicCompletion.Noetherian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Completing an augmented algebra at its augmentation ideal

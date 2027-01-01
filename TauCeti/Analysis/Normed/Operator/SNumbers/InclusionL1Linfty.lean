@@ -13,6 +13,9 @@ import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.LpInclusion
 import TauCeti.Analysis.Normed.Lp.FiniteCodimension
 import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.HilbertSchmidt
 import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gelfand and Hilbert numbers of the inclusion `ℓ¹ → ℓ∞`

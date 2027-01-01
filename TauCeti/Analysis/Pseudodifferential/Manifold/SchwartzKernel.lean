@@ -5,16 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.BundleTest
+import TauCeti.Analysis.Pseudodifferential.Manifold.BundleTest
 public import TauCeti.Analysis.Pseudodifferential.Manifold.Conjugation
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Kernel
-public import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.ContinuousMap
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.Transpose
+import TauCeti.Analysis.Pseudodifferential.Manifold.Kernel
+import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.ContinuousMap
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.Transpose
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.Integrable.Complex
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.VectorBundle.Section.SmulLeft
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Pushforward
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Tensor
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial.BundleTest
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Smoothing
 
 /-!
 # The Schwartz kernel of a pseudodifferential operator on a compact manifold

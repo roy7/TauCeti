@@ -7,11 +7,12 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
+import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
 public import TauCeti.AlgebraicGeometry.Modules.Stalk
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.ClosedEmbedding
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Pushforward
 import TauCeti.LinearAlgebra.TensorProduct.Quotient
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
 
 /-!
 # Pulling back sections along a closed immersion

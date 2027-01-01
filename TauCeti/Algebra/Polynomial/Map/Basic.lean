@@ -12,7 +12,7 @@ public import Mathlib.RingTheory.Localization.FractionRing
 public import Mathlib.RingTheory.Multiplicity
 import Mathlib.Algebra.Polynomial.Eval.Coeff
 import Mathlib.Algebra.Polynomial.Roots
-import Mathlib.RingTheory.Localization.Integral
+public import Mathlib.RingTheory.Localization.Integral
 import Mathlib.RingTheory.Polynomial.Basic
 import Mathlib.Tactic.LinearCombination
 

@@ -5,10 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Uniqueness.LocalField
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Twist
-public import TauCeti.Topology.Algebra.Group.Heisenberg.Bilinear
+import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Uniqueness.LocalField
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.Twist
+import TauCeti.Topology.Algebra.Group.Heisenberg.Bilinear
 import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Uniqueness.Basic
+import TauCeti.NumberTheory.LocalField.AddChar.CharacterReflexive
+public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Basic
+public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Bilinear
+public import TauCeti.LinearAlgebra.BilinearForm.Polarization
+public import TauCeti.Topology.Algebra.GroupExtension.FactorSet
+public import TauCeti.Topology.Algebra.Group.CharacterAnnihilator
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.RingTheory.Henselian
+public import TauCeti.RepresentationTheory.Smooth.Basic
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Intertwiners between twists of the smooth Schrödinger model

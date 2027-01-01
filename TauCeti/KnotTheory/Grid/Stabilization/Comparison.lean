@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Stabilization.Map.Basic
-public import TauCeti.KnotTheory.Grid.Stabilization.Matching
+import TauCeti.KnotTheory.Grid.Stabilization.Map.Basic
+import TauCeti.KnotTheory.Grid.Stabilization.Matching
 public import TauCeti.KnotTheory.Grid.Stabilization.Reduction
 import TauCeti.Algebra.Homology.SquareZero.Contraction
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
 import TauCeti.KnotTheory.Grid.Rectangle.Count
+import TauCeti.KnotTheory.Grid.Stabilization.Unblocked
+import TauCeti.KnotTheory.Grid.Rectangle.Swap
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Stabilization invariance: the reduced comparison is a quasi-isomorphism

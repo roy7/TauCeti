@@ -12,6 +12,9 @@ import TauCeti.Analysis.Calculus.Deriv.Const
 import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Geometry.Manifold.IntegralCurve.Reparam
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Analysis.Calculus.Morse.IntervalBase.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # The large-constant continuation potential on a manifold

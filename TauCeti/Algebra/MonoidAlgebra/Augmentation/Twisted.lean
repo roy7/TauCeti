@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Algebra.MonoidAlgebra.Augmentation.Basic
 public import TauCeti.RepresentationTheory.Character.Twist
-public import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.Coinvariants
 public import Mathlib.Algebra.CharP.Defs
 public import Mathlib.LinearAlgebra.Quotient.Basic
 public import Mathlib.GroupTheory.Complement
 import TauCeti.Data.Finsupp.MapDomain
 import TauCeti.RepresentationTheory.Coinvariants.CharTwist
+public import Mathlib.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.OfMulAction
 
 /-!
 # Twisted augmentation ideals of a group algebra

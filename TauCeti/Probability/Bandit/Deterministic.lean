@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Bandit.Stochastic
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Dirac
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Dirac
+import TauCeti.Probability.Kernel.IonescuTulcea.Traj
 
 /-!
 # Deterministic policies in deterministic environments

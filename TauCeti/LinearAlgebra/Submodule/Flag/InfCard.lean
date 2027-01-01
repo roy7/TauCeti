@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Interval.Finset.Nat
-public import TauCeti.LinearAlgebra.Submodule.CardFinrank
+import TauCeti.LinearAlgebra.Submodule.CardFinrank
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.LinearAlgebra.Submodule.Basic
+public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Counting subspaces by their intersections with a flag

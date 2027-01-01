@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.VectorBundle.SpinStructure.AlmostComplex.Anticanonical
 public import TauCeti.Topology.VectorBundle.SpinStructure.AlmostComplex.ChargeConjugation
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The canonical line of an almost Hermitian rank-four bundle

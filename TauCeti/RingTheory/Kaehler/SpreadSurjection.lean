@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Etale.Kaehler
 public import Mathlib.RingTheory.Extension.Cotangent.Basic
 public import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
-public import TauCeti.RingTheory.Localization.Module
+import TauCeti.RingTheory.Localization.Module
 
 /-!
 # Spreading out surjections from Kähler differentials at a prime

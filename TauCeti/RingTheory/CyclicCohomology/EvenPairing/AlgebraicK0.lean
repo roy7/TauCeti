@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
-public import TauCeti.LinearAlgebra.Matrix.Idempotent.Basic
-public import TauCeti.RingTheory.CyclicCohomology.EvenPairing.Invariance
+import TauCeti.LinearAlgebra.Matrix.Idempotent.Basic
+import TauCeti.RingTheory.CyclicCohomology.EvenPairing.Invariance
+public import TauCeti.RingTheory.CyclicCohomology.EvenPairing.Basic
+import TauCeti.LinearAlgebra.Matrix.ToLin
 
 /-!
 # The even pairing on algebraic `K₀`

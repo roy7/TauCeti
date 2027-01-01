@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Normed.Module.SteinConstant
 import TauCeti.Probability.Martingale.FiniteConditioning
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.Topology.Instances.ENNReal
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Finite probability tests for Stein constants

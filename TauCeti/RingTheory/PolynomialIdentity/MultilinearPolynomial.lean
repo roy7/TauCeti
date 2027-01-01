@@ -12,6 +12,7 @@ public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 public import Mathlib.LinearAlgebra.Multilinear.Basic
 public import TauCeti.LinearAlgebra.FreeAlgebra.TotalDegree
 import TauCeti.Data.Fin.Basic
+import TauCeti.LinearAlgebra.FreeAlgebra
 
 /-!
 # Multilinear polynomials

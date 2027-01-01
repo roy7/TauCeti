@@ -8,14 +8,20 @@ module
 public import Mathlib.Geometry.Manifold.ContMDiff.Defs
 public import Mathlib.GroupTheory.Torsion
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.Analysis.Calculus.BochnerLinearization
+import TauCeti.Analysis.Calculus.BochnerLinearization
 public import TauCeti.Topology.Algebra.GroupAction.GermKernel
-public import TauCeti.Topology.Algebra.ProperAction.GermKernel
+import TauCeti.Topology.Algebra.ProperAction.GermKernel
 
 import Mathlib.Dynamics.FixedPoints.Topology
 import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.RepresentationTheory.InvariantForm.InnerProduct
+import TauCeti.Topology.Algebra.ProperAction.Slice
+public import Mathlib.RepresentationTheory.Continuous.Basic
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The germ kernel of a smooth finite-order action

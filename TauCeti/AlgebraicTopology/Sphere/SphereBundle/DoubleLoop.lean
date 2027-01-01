@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.ConnectedMap
-public import TauCeti.AlgebraicTopology.Sphere.DoubleTangentCircle
-public import TauCeti.Topology.MappingSpace.Sphere.ConnectedMap
-public import TauCeti.Topology.VectorBundle.SphereBundle.Fiber
+import TauCeti.AlgebraicTopology.Singular.Homotopy.ConnectedMap
+import TauCeti.AlgebraicTopology.Sphere.DoubleTangentCircle
+import TauCeti.Topology.MappingSpace.Sphere.ConnectedMap
+import TauCeti.Topology.VectorBundle.SphereBundle.Fiber
+public import TauCeti.AlgebraicTopology.Sphere.TwoFieldFamily
+public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
 
 /-!
 # Double loops of a sphere bundle over a highly connected base

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Dual.Opposite.Basic
+import TauCeti.LinearAlgebra.Dual.Opposite.Basic
 import Mathlib.LinearAlgebra.Dual.Lemmas
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
+public import Mathlib.RingTheory.Noetherian.Defs
+public import Mathlib.Algebra.Module.Projective
 
 /-!
 # Finite generation of the opposite dual

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Stabilization
-public import TauCeti.Geometry.Manifold.VectorBundle.Kernel
+import TauCeti.Analysis.Fredholm.Stabilization
+import TauCeti.Geometry.Manifold.VectorBundle.Kernel
 import TauCeti.Geometry.Manifold.ContMDiff.NormedSpace
+public import TauCeti.Topology.VectorBundle.Kernel
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 
 /-!
 # Local bundles of stabilized Fredholm kernels

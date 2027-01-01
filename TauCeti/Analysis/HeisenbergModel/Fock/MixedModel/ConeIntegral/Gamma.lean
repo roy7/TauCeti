@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.HeisenbergModel.Fock.MixedModel.ConeIntegral
 public import TauCeti.MeasureTheory.Measure.Haar.ArchimedeanMultHaar.Gamma
 import TauCeti.Analysis.SpecialFunctions.Complex.ArchimedeanCharacter
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Cone integrals with a Gaussian line term

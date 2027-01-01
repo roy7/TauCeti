@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.A.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Dimension
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.A.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Dimension
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational
 
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.A.Positive
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Roots and the Weyl dimension product in type A₂

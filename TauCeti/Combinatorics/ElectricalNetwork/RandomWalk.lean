@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.ElectricalNetwork.Harmonic
-public import TauCeti.Data.ENNReal.Weights
+import TauCeti.Data.ENNReal.Weights
 public import TauCeti.MeasureTheory.MeasurableSpace.Subtype
 public import TauCeti.Probability.Kernel.ClosedClass.Basic
-public import TauCeti.Probability.Kernel.Invariance
+import TauCeti.Probability.Kernel.Invariance
+public import Mathlib.Probability.ProbabilityMassFunction.Constructions
 
 /-!
 # The random walk of an electrical network

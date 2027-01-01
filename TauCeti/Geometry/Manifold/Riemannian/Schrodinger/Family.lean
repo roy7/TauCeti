@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Family
-public import TauCeti.Geometry.Manifold.Riemannian.Schrodinger.Relative
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Family
+import TauCeti.Geometry.Manifold.Riemannian.Schrodinger.Relative
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.DensityFamily
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+public import TauCeti.Geometry.Manifold.Riemannian.Schrodinger.Basic
 
 /-!
 # Continuity of scalar Schrödinger forms under changes of metric

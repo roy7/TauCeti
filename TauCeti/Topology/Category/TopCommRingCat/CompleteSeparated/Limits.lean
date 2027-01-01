@@ -6,7 +6,7 @@ Authors: Chris Birkbeck
 module
 
 public import TauCeti.Topology.Category.TopCommRingCat.CompleteSeparated.Basic
-public import TauCeti.Topology.Category.TopCommRingCat.Limits
+import TauCeti.Topology.Category.TopCommRingCat.Limits
 public import Mathlib.CategoryTheory.Limits.Constructions.LimitsOfProductsAndEqualizers
 public import Mathlib.CategoryTheory.Limits.FullSubcategory
 

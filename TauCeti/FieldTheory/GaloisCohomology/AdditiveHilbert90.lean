@@ -9,7 +9,7 @@ public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Hilbert90
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 public import TauCeti.FieldTheory.KrullTopology
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Colimit
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Colimit
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
 import TauCeti.Algebra.Algebra.SMulDistribClass
 import TauCeti.FieldTheory.Fixed
@@ -19,6 +19,7 @@ import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyCompari
 import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.DegreeTwoDescent
 import TauCeti.RepresentationTheory.Homological.ContCohomology.TraceHomotopy
 import TauCeti.RingTheory.Invariant.Free
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 
 /-!
 # The additive Hilbert 90

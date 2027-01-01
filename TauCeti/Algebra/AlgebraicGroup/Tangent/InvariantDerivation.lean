@@ -10,8 +10,8 @@ public import Mathlib.RingTheory.Derivation.Lie
 public import Mathlib.RingTheory.Nilpotent.Lemmas
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Algebra.AlgebraicGroup.Representation.ComoduleAlgebra
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
@@ -20,6 +20,7 @@ import TauCeti.LinearAlgebra.End.LocallyNilpotent
 import TauCeti.RingTheory.Derivation.Basic
 import TauCeti.RingTheory.Derivation.LocallyNilpotent
 import TauCeti.RingTheory.Derivation.Nilpotent
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Invariant derivations and nilpotent functions

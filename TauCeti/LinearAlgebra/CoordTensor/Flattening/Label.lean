@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Log.Base
 public import TauCeti.LinearAlgebra.CoordTensor.BlockFamily
-public import TauCeti.LinearAlgebra.CoordTensor.Flattening.Basic
+import TauCeti.LinearAlgebra.CoordTensor.Flattening.Basic
 import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Logic.Equiv.Fin.Basic
 import TauCeti.Logic.Equiv.Fin.Rotate

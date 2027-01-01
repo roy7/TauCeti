@@ -5,14 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Face.Action
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Toric
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Face.Action
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Toric
 public import TauCeti.Geometry.Toric.Delzant.Face.Quotient
 public import TauCeti.Topology.Algebra.GroupAction.Effective
 import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Quotient
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.AffineSpan
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Convexity
 import TauCeti.Geometry.Toric.Delzant.Face.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Face
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.EffectiveQuotient
+public import TauCeti.Geometry.Toric.Algebraic.Lattice.Measure
+public import TauCeti.Geometry.Lie.Subgroup.NormalQuotient
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
+public import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure
+public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
+public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The preimage of a face of a moment polytope as a symplectic toric manifold

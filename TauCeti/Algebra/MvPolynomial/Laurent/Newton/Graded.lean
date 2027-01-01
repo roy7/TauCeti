@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Ideal.Quotient.Operations
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Algebra.MonoidAlgebra.Ideal
 import TauCeti.RingTheory.GradedAlgebra.Basic
+import TauCeti.Analysis.Convex.Gauge.Hull
 
 /-!
 # The associated graded ring of the Newton filtration

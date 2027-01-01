@@ -11,9 +11,9 @@ public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Bloc
 public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
 public import TauCeti.Algebra.AlgebraicGroup.Representation.GrassmannianOrbit.Basic
-public import TauCeti.AlgebraicGeometry.Grassmannian.Points
+import TauCeti.AlgebraicGeometry.Grassmannian.Points
 public import TauCeti.RingTheory.Grassmannian.CoordinateSubspace
-public import TauCeti.Algebra.Category.CommAlgCat.Fppf
+import TauCeti.Algebra.Category.CommAlgCat.Fppf
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
 import Mathlib.RingTheory.Finiteness.FinitePresentationLocal
 import TauCeti.LinearAlgebra.Pi.Kernel
@@ -21,6 +21,8 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugation
 import TauCeti.Data.Matrix.Mul
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+import TauCeti.RingTheory.Grassmannian.Chart.Locus
+import TauCeti.RingTheory.Grassmannian.Localization
 
 /-!
 # `GL_N` modulo the stabilizer of a coordinate subspace is a Grassmannian

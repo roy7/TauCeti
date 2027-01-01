@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.IntermediateField.NormalSubfield.Basic
+import TauCeti.FieldTheory.IntermediateField.NormalSubfield.Basic
 public import TauCeti.NumberTheory.LocalField.MassFormula.Basic
-public import TauCeti.NumberTheory.LocalField.Unramified.Factorization
-public import TauCeti.NumberTheory.LocalField.Unramified.Maximal
+import TauCeti.NumberTheory.LocalField.Unramified.Factorization
+import TauCeti.NumberTheory.LocalField.Unramified.Maximal
 import TauCeti.FieldTheory.Galois.FixedField
+public import TauCeti.FieldTheory.IntermediateField.ScalarTower
 
 /-!
 # The unramified part of a finite subextension

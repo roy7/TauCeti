@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.Coding.DistanceDistribution
-public import TauCeti.InformationTheory.Coding.Krawtchouk.Kernel
+import TauCeti.InformationTheory.Coding.Krawtchouk.Kernel
 import Mathlib.Algebra.Order.Star.Int
 import TauCeti.LinearAlgebra.Matrix.PosSemidef
+public import TauCeti.InformationTheory.Coding.Krawtchouk.Basic
 
 /-!
 # Delsarte's inequalities and linear-programming bound

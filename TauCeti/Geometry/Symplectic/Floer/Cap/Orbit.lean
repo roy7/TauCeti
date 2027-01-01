@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.Periodic
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Action
+import TauCeti.Geometry.Manifold.Flow.Periodic
+import TauCeti.Geometry.Symplectic.Floer.Cap.Action
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Grading
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Smoothing
+import TauCeti.Geometry.Symplectic.Floer.Cap.Smoothing
 public import TauCeti.Geometry.Symplectic.Hamiltonian.LinearizedFlow
-public import TauCeti.Topology.Homotopy.AddCircle
+import TauCeti.Topology.Homotopy.AddCircle
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Regularity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Capped one-periodic orbits on a closed manifold

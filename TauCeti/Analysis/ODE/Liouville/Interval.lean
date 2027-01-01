@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.Liouville.Green
+import TauCeti.Analysis.ODE.Liouville.Green
 import TauCeti.Analysis.ODE.Liouville.Transformation
 import TauCeti.Order.Monotone.Basic
 import TauCeti.Topology.Order.OpenInterval
@@ -14,6 +14,10 @@ import Mathlib.Analysis.Calculus.Deriv.Shift
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.MeasureTheory.Function.JacobianOneDim
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The Liouville–Green theorem on an arbitrary open interval

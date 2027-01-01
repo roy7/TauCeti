@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RingTheory.Extension.Cotangent.Smooth
+import TauCeti.RingTheory.Extension.Cotangent.Smooth
 public import Mathlib.RingTheory.RingHom.Smooth
 
 /-!

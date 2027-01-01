@@ -7,11 +7,15 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Data.Matrix.Mul
-public import TauCeti.Algebra.MonoidAlgebra.CharEval.TorusCharacter
+import TauCeti.Algebra.MonoidAlgebra.CharEval.TorusCharacter
 
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.LinearAlgebra.LinearIndependent.Basic
 import TauCeti.Algebra.Group.Pow
+public import TauCeti.Algebra.MonoidAlgebra.CharEval.Basic
+public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Vanishing of Laurent coefficients of low level from decay along rays

@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.AdicSpace.RelativeDimension
 import Mathlib.Topology.LocalAtTarget
 import TauCeti.Data.Set.Image
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Pure dimension and pure relative dimension

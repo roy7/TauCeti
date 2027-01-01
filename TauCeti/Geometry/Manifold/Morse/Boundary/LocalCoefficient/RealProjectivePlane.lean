@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.LocalCoefficient.Covering
+import TauCeti.AlgebraicTopology.LocalCoefficient.Covering
 public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.SphereCover
-public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient
-public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.Cochain
+import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient
+import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.Cochain
 public import TauCeti.Geometry.Manifold.Morse.Boundary.RealProjectivePlane
 import TauCeti.Algebra.Homology.ModuleCat.HomologyOfDEqZero
+public import TauCeti.Geometry.Manifold.Morse.Boundary.OrientationSystem
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Diffeomorph
+import TauCeti.Geometry.Manifold.Projectivization.Map
+public import TauCeti.AlgebraicTopology.LocalCoefficient.Dual
+import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Morse boundary of `ℝℙ²` with coefficients in its double cover

@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.PPartition
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
 import TauCeti.Combinatorics.Young.CellPoset
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Schur polynomials as P-partition enumerators

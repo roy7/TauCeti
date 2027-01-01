@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.Action
 import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Joint continuity of the action on smooth vectors

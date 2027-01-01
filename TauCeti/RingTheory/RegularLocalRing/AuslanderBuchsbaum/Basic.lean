@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Depth.Basic
-public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 import Mathlib.RingTheory.IntegralDomain
 import TauCeti.RingTheory.Depth.AuslanderBuchsbaum
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
+import TauCeti.RingTheory.Depth.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Auslander–Buchsbaum over a regular local ring

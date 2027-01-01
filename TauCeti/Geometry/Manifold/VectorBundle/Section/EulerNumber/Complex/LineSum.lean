@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.DegreeTwo
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber.Complex
+import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber.Complex
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
 import TauCeti.Geometry.Manifold.VectorBundle.RestrictScalars
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization.Pi
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization.RestrictScalars
 import TauCeti.Topology.VectorBundle.Orientation.Complex.Whitney.Pi
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+public import TauCeti.Geometry.Manifold.Complex.Orientation
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Products of first Chern classes count common zeros

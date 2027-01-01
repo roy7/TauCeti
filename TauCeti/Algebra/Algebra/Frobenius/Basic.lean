@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Trace.Defs
-public import TauCeti.Algebra.Module.Injective.SelfInjective
-public import TauCeti.LinearAlgebra.Dual.RightAction
+import TauCeti.Algebra.Module.Injective.SelfInjective
+import TauCeti.LinearAlgebra.Dual.RightAction
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
+public import Mathlib.Algebra.Module.Injective
 
 /-!
 # Frobenius functionals

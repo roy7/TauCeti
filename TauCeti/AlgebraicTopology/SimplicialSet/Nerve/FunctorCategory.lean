@@ -11,6 +11,8 @@ public import Mathlib.CategoryTheory.Monoidal.Closed.FunctorToTypes
 public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.HeteroMap
 public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.NatTrans
 public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
+import TauCeti.CategoryTheory.Functor.Currying
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Nerves of functor categories

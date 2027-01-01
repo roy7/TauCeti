@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.ZMod.QuotientGroup
 public import Mathlib.GroupTheory.Complement
 public import Mathlib.GroupTheory.SpecificGroups.Dihedral
-public import TauCeti.Algebra.Group.Subgroup.ZPowers
+import TauCeti.Algebra.Group.Subgroup.ZPowers
 public import TauCeti.GroupTheory.Solvable.DerivedLength
 import Mathlib.Algebra.Group.TypeTags.Finite
 import Mathlib.RingTheory.Ideal.Span

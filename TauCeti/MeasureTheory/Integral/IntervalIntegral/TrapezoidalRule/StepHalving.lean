@@ -7,8 +7,9 @@ module
 
 public import TauCeti.MeasureTheory.Integral.IntervalIntegral.MidpointRule
 public import TauCeti.MeasureTheory.Integral.IntervalIntegral.SimpsonRule
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule.Basic
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule.Basic
 import TauCeti.Algebra.BigOperators.Finset.Range
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule
 
 /-!
 # Halving the step in the trapezoidal rule

@@ -5,8 +5,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.DivergenceTheorem.Cylinder
+import TauCeti.MeasureTheory.Integral.DivergenceTheorem.Cylinder
 public import TauCeti.Analysis.Calculus.Variational.WeightedDirichlet.Basic
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Weighted Dirichlet first variation on a periodic rectangle

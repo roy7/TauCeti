@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.ZMod.RingHoms
-public import TauCeti.NumberTheory.Padics.RingHoms
-public import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.Algebra.Module.Submodule.Map
 public import TauCeti.Data.ZMod.PiReduction
 import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.LinearAlgebra.Pi
+public import Mathlib.NumberTheory.Padics.RingHoms
+public import Mathlib.Topology.Instances.ZMod
 
 /-!
 # Integral and p-adic sublattices modulo a prime power

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.MatrixReciprocity.Basic
 public import TauCeti.NumberTheory.QuadraticOrder.LevelMatrix.Three
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Level-three unipotent multiplication-matrix reciprocity over the Hilbert class field

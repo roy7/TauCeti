@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SierpinskiGasket.Resistance
+import TauCeti.Analysis.SierpinskiGasket.Resistance
 import TauCeti.Analysis.SierpinskiGasket.Renormalisation
 import TauCeti.Combinatorics.ElectricalNetwork.ResistanceMetric
+public import TauCeti.Analysis.SierpinskiGasket.Network
 
 /-!
 # The effective resistances between the vertices of level `1` of the Sierpiński gasket

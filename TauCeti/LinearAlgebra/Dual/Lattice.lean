@@ -7,8 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Dual.Basis
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
-public import TauCeti.Algebra.Module.Lattice
-public import TauCeti.LinearAlgebra.Dual.Basis
+import TauCeti.Algebra.Module.Lattice
+import TauCeti.LinearAlgebra.Dual.Basis
+public import Mathlib.Algebra.Module.Lattice.Full
 
 /-!
 # Lattices in the linear dual

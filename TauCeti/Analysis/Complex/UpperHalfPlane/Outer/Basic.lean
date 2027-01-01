@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Exp
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Fatou.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Fatou.Basic
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Function
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Limit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Outer functions on the upper half-plane

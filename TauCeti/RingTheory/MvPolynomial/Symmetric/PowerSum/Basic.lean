@@ -10,8 +10,8 @@ public import Mathlib.GroupTheory.GroupAction.DomAct.Basic
 public import Mathlib.GroupTheory.Perm.Cycle.Type
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
-public import TauCeti.GroupTheory.Perm.Basic
-public import TauCeti.GroupTheory.Perm.FiberSubgroup
+import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.GroupTheory.Perm.FiberSubgroup
 public import TauCeti.GroupTheory.Perm.SumCongr
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
 import TauCeti.Algebra.MvPolynomial.Monomial
@@ -19,6 +19,7 @@ import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
 import TauCeti.GroupTheory.GroupAction.Burnside
 import TauCeti.GroupTheory.GroupAction.DomAct
 import TauCeti.GroupTheory.Perm.Partition
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Power sums over the cycle type of a permutation

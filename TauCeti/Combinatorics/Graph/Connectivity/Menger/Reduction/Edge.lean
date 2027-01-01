@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.Flow.Basic
-public import TauCeti.Combinatorics.Graph.Connectivity.Menger.Edge
+import TauCeti.Combinatorics.Graph.Connectivity.Flow.Basic
+import TauCeti.Combinatorics.Graph.Connectivity.Menger.Edge
 public import TauCeti.Combinatorics.Network.Menger.Reduction.Edge
+public import TauCeti.Combinatorics.Graph.Connectivity.Separator
+public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Bidirected
+public import Mathlib.Data.Set.Card
 
 /-!
 # The auxiliary-network reduction for edge Menger in multigraphs

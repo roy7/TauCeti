@@ -10,6 +10,9 @@ public import TauCeti.NumberTheory.NewtonPolygon.Multiplicity
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.RingTheory.Valuation.AddValuation
 import TauCeti.RingTheory.Valuation.NormNormalization
+import TauCeti.Analysis.Matrix.Ultra.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Exact coefficients of the principal-minor series from a dominant minor

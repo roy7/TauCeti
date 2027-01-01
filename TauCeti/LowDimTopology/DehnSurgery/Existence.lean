@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Data.Fintype.Shrink
 public import TauCeti.LowDimTopology.DehnSurgery.Link.Filling
-public import TauCeti.LowDimTopology.DehnSurgery.Uniqueness
-public import TauCeti.Topology.CWComplex.Abstract.Hausdorff
+import TauCeti.LowDimTopology.DehnSurgery.Uniqueness
+import TauCeti.Topology.CWComplex.Abstract.Hausdorff
+public import TauCeti.Topology.Circle.MatrixAction
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # Existence of Dehn fillings

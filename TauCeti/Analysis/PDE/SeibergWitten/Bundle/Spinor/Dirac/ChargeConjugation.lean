@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.DifferentialOperator
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.ConjugateDeterminant
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.ChargeConjugation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Charge conjugation intertwines the `Spinᶜ` Dirac operators

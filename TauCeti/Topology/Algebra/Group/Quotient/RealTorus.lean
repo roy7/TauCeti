@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
-public import TauCeti.Topology.Algebra.Group.Quotient.SimplyConnected
+import TauCeti.Topology.Algebra.Group.Quotient.SimplyConnected
 import Mathlib.Analysis.Convex.Contractible
 import Mathlib.Topology.Algebra.Module.LocallyConvex
 import TauCeti.Topology.Covering.Homeomorph

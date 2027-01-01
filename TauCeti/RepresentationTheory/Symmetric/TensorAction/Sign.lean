@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Character.Twist
-public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
-public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
+import TauCeti.RepresentationTheory.Character.Twist
+import TauCeti.RepresentationTheory.Symmetric.SignCharacter
+import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
+public import Mathlib.RepresentationTheory.Basic
+public import Mathlib.LinearAlgebra.PiTensorProduct.Basic
 
 /-!
 # The sign-twisted permutation action on a tensor power

@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
-public import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.FixingSubgroup
-public import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.Orbit
-public import TauCeti.LinearAlgebra.QuadraticForm.Witt.TotallyIsotropic
+import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
+import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.FixingSubgroup
+import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.Orbit
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.TotallyIsotropic
 public import TauCeti.LinearAlgebra.Span.Flag
 import TauCeti.Algebra.DirectSum.BaseChange
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
+public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Decomposition
+public import Mathlib.LinearAlgebra.QuadraticForm.TensorProduct
+public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 
 /-!
 # Orthogonal Bessel data

@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Calculus.Deriv.MeanValue
 public import Mathlib.Analysis.Convex.Deriv
 public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 public import Mathlib.Topology.Order.MonotoneConvergence
-public import TauCeti.Analysis.Calculus.IteratedDeriv.Within
+import TauCeti.Analysis.Calculus.IteratedDeriv.Within
 import TauCeti.Analysis.Convex.Function.Topology
 import TauCeti.Order.Monotone.Basic
 import TauCeti.Topology.Order.Monotone.Convergence

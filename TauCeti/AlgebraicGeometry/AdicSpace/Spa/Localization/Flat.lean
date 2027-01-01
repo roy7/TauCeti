@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.PresentationIndependence
-public import TauCeti.RingTheory.Huber.LocalizationTopology.Laurent.Flat
+import TauCeti.RingTheory.Huber.LocalizationTopology.Laurent.Flat
+public import TauCeti.RingTheory.Huber.StronglyNoetherian
 
 /-!
 # Flatness of the comparison maps between rational localisations

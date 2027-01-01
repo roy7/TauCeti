@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.FunLeft
-public import TauCeti.RepresentationTheory.HeckeOperator.Pullback
+import TauCeti.RepresentationTheory.HeckeOperator.Pullback
+public import TauCeti.RepresentationTheory.HeckeOperator.Basic
 
 /-!
 # Left-translation Hecke operators: right invariance and pullback

@@ -11,6 +11,8 @@ public import TauCeti.Geometry.MeasureTheory.Varifold.Bundle.FirstVariation.Mass
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Analysis.Calculus.BumpFunction.PrescribedDeriv
 import TauCeti.Geometry.Manifold.Riemannian.DivergenceTheorem.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Examples of total first variations on a manifold

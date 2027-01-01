@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
-public import TauCeti.Geometry.Symplectic.Standard.Compatible
+import TauCeti.Geometry.Symplectic.Standard.Compatible
 public import TauCeti.Geometry.Symplectic.StripShear
-public import TauCeti.Geometry.Symplectic.SymplecticTransport
+import TauCeti.Geometry.Symplectic.SymplecticTransport
 public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Unipotent
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Unipotent
 public import TauCeti.Geometry.Manifold.GroupAction.FixedTangentSubspace
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 public import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
@@ -21,6 +21,8 @@ public import Mathlib.Topology.VectorBundle.Riemannian
 import TauCeti.LinearAlgebra.FixedSubmodule
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Analysis.RCLike.Lemmas
 
 /-!
 # The symplectic shear of the plane

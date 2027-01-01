@@ -13,8 +13,8 @@ public import Mathlib.Data.List.Rotate
 public import Mathlib.Logic.Equiv.Fin.Rotate
 public import Mathlib.Order.Fin.Tuple
 public import Mathlib.Order.Interval.Finset.Nat
-public import TauCeti.Data.List.Sort
-public import TauCeti.Data.List.Zip
+import TauCeti.Data.List.Sort
+import TauCeti.Data.List.Zip
 public import TauCeti.Order.Shuffle
 import Mathlib.Data.Fintype.Fin
 import Mathlib.Data.List.Chain

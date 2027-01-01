@@ -5,7 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.AdaptedChart
+import TauCeti.Analysis.Calculus.AdaptedChart
+import TauCeti.Analysis.Calculus.NormalExtension.Chart
+public import TauCeti.Analysis.Calculus.NormalExtension.Basic
+public import TauCeti.Analysis.Calculus.FDeriv.PullbackEnd
+public import TauCeti.LinearAlgebra.TotallyReal.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Analysis.RCLike.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Adapted charts depending on a parameter

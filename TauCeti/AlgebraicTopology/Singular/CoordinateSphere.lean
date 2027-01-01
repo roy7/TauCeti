@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Triangulation.CoordinateClass
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Sphere
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Sphere
 
 import TauCeti.AlgebraicTopology.Disk.CubeBoundary
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
 import TauCeti.Topology.Homotopy.Contractible
 import TauCeti.Topology.Homotopy.Punctured.StarConvex
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 
 /-!
 # The coordinate sphere class

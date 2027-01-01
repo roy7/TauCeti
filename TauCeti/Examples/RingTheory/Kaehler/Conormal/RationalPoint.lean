@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Kaehler.Conormal
-public import TauCeti.RingTheory.Ideal.Cotangent.Span
+import TauCeti.RingTheory.Kaehler.Conormal
+import TauCeti.RingTheory.Ideal.Cotangent.Span
 public import Mathlib.RingTheory.MvPolynomial.Basic
 public import Mathlib.RingTheory.Polynomial.Ideal
+public import Mathlib.RingTheory.Kaehler.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.Localization.AtPrime.Basic
 
 /-!
 # Checks: the conormal map at a rational point needs no Noetherian hypothesis

@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Differential.LocalOrder
+import TauCeti.FieldTheory.FunctionField.Differential.LocalOrder
 public import TauCeti.FieldTheory.FunctionField.Repartition.Trace
-public import TauCeti.RingTheory.Trace.Dual
+import TauCeti.RingTheory.Trace.Dual
+public import TauCeti.FieldTheory.FunctionField.Differential.LocalComponent
+import TauCeti.FieldTheory.FunctionField.Different.Complementary
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+public import TauCeti.FieldTheory.FunctionField.Differential.CanonicalDivisor
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+public import Mathlib.RingTheory.PicardGroup
+import TauCeti.LinearAlgebra.Dual.Transfer
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The cotrace of Weil differentials

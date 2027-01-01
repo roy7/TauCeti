@@ -8,6 +8,7 @@ module
 public import Mathlib.GroupTheory.Torsion
 public import TauCeti.Algebra.Group.PowerClassGroup.Basic
 import TauCeti.GroupTheory.QuotientGroup.PowMonoidHom
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Power classes modulo torsion

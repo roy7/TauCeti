@@ -5,9 +5,14 @@ Authors: Riccardo Brasca
 -/
 module
 
-public import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Jacobian
+import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Jacobian
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import TauCeti.Geometry.MeasureTheory.Varifold.Euclidean
+import TauCeti.Topology.Grassmannian.StarProjection.NormDet
+public import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Basic
+import TauCeti.Analysis.InnerProductSpace.NormDet.Derivative
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # First variation under affine test deformations on an open domain

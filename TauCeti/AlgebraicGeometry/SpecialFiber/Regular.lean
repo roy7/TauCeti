@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Components
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Subscheme
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk.Regular
+import TauCeti.AlgebraicGeometry.SpecialFiber.Components
+import TauCeti.AlgebraicGeometry.SpecialFiber.Subscheme
+import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk.Regular
+public import TauCeti.AlgebraicGeometry.Fibers
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Regular points of the special fibre

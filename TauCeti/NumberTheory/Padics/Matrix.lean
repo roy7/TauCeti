@@ -16,6 +16,7 @@ import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RatCast
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.Topology.Instances.Matrix
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Matrices over the `p`-adic integers and the `p`-adic numbers

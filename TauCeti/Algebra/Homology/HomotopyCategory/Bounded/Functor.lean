@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.CochainComplex.SingleFunctors
+import TauCeti.Algebra.Homology.CochainComplex.SingleFunctors
 public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Mk
 import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
 

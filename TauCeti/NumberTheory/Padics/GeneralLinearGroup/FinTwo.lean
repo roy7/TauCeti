@@ -10,6 +10,9 @@ public import TauCeti.NumberTheory.Padics.GeneralLinearGroup.Integral
 -- `TauCeti.GL2Mirabolic`, `TauCeti.GL2Borel.mk` and `TauCeti.GL2WeylElement` occur in the
 -- statements below.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Mirabolic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The mirabolic monoid `P⁺` of `GL₂(ℚ_p)`

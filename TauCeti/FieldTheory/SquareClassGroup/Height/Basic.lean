@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Order.Northcott
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
-public import TauCeti.FieldTheory.SquareClassGroup.Basic
+import TauCeti.FieldTheory.SquareClassGroup.Basic
 public import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
-public import TauCeti.RingTheory.DedekindDomain.SelmerGroup
+import TauCeti.RingTheory.DedekindDomain.SelmerGroup
 
 import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.NumberField
+import TauCeti.RingTheory.DedekindDomain.ValuationOfNeZero
+public import Mathlib.RingTheory.DedekindDomain.SelmerGroup
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # The height of a square class

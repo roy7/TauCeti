@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Lift
-public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Projection
-public import TauCeti.Geometry.Lie.Functor
+import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Projection
+import TauCeti.Geometry.Lie.Functor
+public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Manifold
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+public import TauCeti.Geometry.Manifold.Algebra.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The `Spinᶜ` connection form

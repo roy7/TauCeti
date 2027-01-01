@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.PDE.YangMills.GaugeIdentities
 public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Curvature
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The curvature form of an algebra-valued one-form

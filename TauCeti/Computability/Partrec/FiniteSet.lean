@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Combinatorics.Colex
 public import Mathlib.Computability.RE
-public import TauCeti.Computability.RecursiveIn
+import TauCeti.Computability.RecursiveIn
 import TauCeti.Computability.Primrec.FiniteSet
+public import Mathlib.Computability.RecursiveIn
 
 /-!
 # Computability of binary-coded finite-set membership

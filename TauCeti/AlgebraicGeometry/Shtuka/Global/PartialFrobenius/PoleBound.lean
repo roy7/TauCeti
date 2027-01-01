@@ -7,6 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.Shtuka.Global.PartialFrobenius.Basic
 public import TauCeti.AlgebraicGeometry.Shtuka.Global.PoleBound
+import TauCeti.AlgebraicGeometry.VectorBundle.PoleBound
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The partial Frobenius keeps bounds on the modifications

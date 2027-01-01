@@ -11,7 +11,7 @@ module
 -- supplies `TauCeti.Algebra.deg` and the chosen splitting `TauCeti.Algebra.sepClosureSplitting`.
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 public import Mathlib.RingTheory.SimpleRing.Matrix
-public import TauCeti.Algebra.CentralSimple.BaseChange
+import TauCeti.Algebra.CentralSimple.BaseChange
 public import TauCeti.Algebra.CentralSimple.Splitting
 -- The quaternion reduced characteristic polynomial occurs in the statement of
 -- `TauCeti.Algebra.reducedCharpoly_quaternionAlgebra`.
@@ -29,6 +29,12 @@ import TauCeti.Algebra.CrossedProduct.Splitting.Basic
 import TauCeti.Algebra.Matrix.BaseChange
 import TauCeti.Algebra.Star.Opposite
 import TauCeti.RingTheory.TensorProduct.Maps
+public import TauCeti.Algebra.Central.BaseChange
+public import TauCeti.Algebra.CentralSimple.TensorProduct
+public import Mathlib.Algebra.Central.Matrix
+public import TauCeti.Algebra.TensorProduct.BaseChange
+public import Mathlib.Algebra.Central.Basic
+public import Mathlib.RingTheory.TensorProduct.Finite
 
 /-!
 # The reduced characteristic polynomial of a central simple algebra

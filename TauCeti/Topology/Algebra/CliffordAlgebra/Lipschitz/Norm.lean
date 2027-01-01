@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.ReverseNorm
 import Mathlib.Topology.Algebra.Group.Units
+import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 
 /-!
 # Continuity of the Clifford norm

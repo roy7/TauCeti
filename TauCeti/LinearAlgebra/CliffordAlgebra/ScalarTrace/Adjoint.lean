@@ -9,7 +9,10 @@ public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.Matrix.Order
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import Mathlib.LinearAlgebra.Matrix.ToLin
-public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Positivity
+import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Positivity
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Complexification
+public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 
 /-!
 # The positive-form adjoint as a matrix adjoint

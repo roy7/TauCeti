@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.PseudoBasis
-public import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
+import TauCeti.RingTheory.DedekindDomain.PseudoBasis
+import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
+public import Mathlib.RingTheory.DedekindDomain.Basic
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Decomposing finite flat modules over a Dedekind domain

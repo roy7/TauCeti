@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.FractionalIdeal.Basic
-public import TauCeti.Algebra.Quaternion.AlgEquiv
-public import TauCeti.NumberTheory.Quaternion.Order.Basic
+import TauCeti.Algebra.Quaternion.AlgEquiv
+import TauCeti.NumberTheory.Quaternion.Order.Basic
 public import TauCeti.RingTheory.IntegralOrder.Invertible
 import Mathlib.RingTheory.FractionalIdeal.Operations
+public import TauCeti.Algebra.Quaternion.ReducedTrace
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The reduced norm of a lattice in a quaternion algebra

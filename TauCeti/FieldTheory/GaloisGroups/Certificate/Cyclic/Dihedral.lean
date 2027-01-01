@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisGroups.Certificate.Cyclic.Basic
-public import TauCeti.FieldTheory.GaloisGroups.Certificate.Dihedral
+import TauCeti.FieldTheory.GaloisGroups.Certificate.Cyclic.Basic
+import TauCeti.FieldTheory.GaloisGroups.Certificate.Dihedral
+public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Basic
+public import TauCeti.FieldTheory.GaloisGroups.Label
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Square discriminant and a sextic root do not separate `5T1` from `5T2`

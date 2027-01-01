@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.BlockCut.Forest
-public import TauCeti.Combinatorics.SimpleGraph.Paths
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.BlockCut.Forest
+import TauCeti.Combinatorics.SimpleGraph.Paths
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.BlockCut.Basic
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.ArrowWalk
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Paths through the block--cut forest

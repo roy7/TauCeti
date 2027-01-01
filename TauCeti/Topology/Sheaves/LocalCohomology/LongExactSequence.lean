@@ -8,6 +8,13 @@ module
 public import TauCeti.Topology.Sheaves.LocalCohomology.Module
 public import TauCeti.Topology.Sheaves.SupportedCohomology.LongExactSequence
 import Mathlib.Topology.Sheaves.LocallySurjective
+import TauCeti.Topology.Sheaves.Flasque.Module
+import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The coefficient sequence for module-valued local cohomology

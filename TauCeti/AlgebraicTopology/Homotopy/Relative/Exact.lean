@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Compression
-public import TauCeti.Topology.Homotopy.Cube.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Compression
+import TauCeti.Topology.Homotopy.Cube.Basic
 import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.Basic
+import TauCeti.Topology.Category.TopPair
+public import TauCeti.Topology.PiCurry
 
 /-!
 # The exact homotopy sequence of a based pair

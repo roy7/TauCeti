@@ -5,11 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.SmallJump.Basic
+import TauCeti.Probability.Distributions.Stable.SmallJump.Basic
 public import TauCeti.Probability.Distributions.Stable.Exponent
 import TauCeti.Analysis.SpecialFunctions.ImproperIntegrals
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
+public import TauCeti.Probability.Distributions.Stable.LevyMeasure.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Sine compensation for stable Levy measures

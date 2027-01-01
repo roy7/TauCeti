@@ -8,6 +8,8 @@ module
 public import TauCeti.Combinatorics.ElectricalNetwork.EscapeProbability
 public import TauCeti.Probability.MarkovChain.MeanHittingTime.Basic
 import TauCeti.Combinatorics.ElectricalNetwork.EquilibriumHittingTime
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Metastable points of a network and the mean time to reach them

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.SymplecticOLattice.StarOrder
 public import TauCeti.Geometry.Symplectic.AlmostComplex
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 
 /-!
 # Real symplectic spaces of integral symplectic lattices

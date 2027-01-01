@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebyshev.WeightedError
+import TauCeti.NumberTheory.Chebyshev.WeightedError
 import Mathlib.NumberTheory.LSeries.WeakPNT
 import TauCeti.NumberTheory.Chebyshev.LogPsiAP
+public import Mathlib.NumberTheory.Harmonic.EulerMascheroni
+public import Mathlib.NumberTheory.Chebyshev
 
 /-!
 # Weighted Chebyshev tails in Mertens' theorem

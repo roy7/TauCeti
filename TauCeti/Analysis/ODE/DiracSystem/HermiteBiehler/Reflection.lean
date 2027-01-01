@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Basic
-public import TauCeti.Analysis.ODE.DiracSystem.Symmetry
+import TauCeti.Analysis.ODE.DiracSystem.Symmetry
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Reflections of the Hermite–Biehler functions of a Dirac system

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.RealPeriod.Basic
 public import Mathlib.Algebra.Module.Torsion.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Basic
 -- Proof-only: where `Ψ₂Sq` is positive with one real root, the one-or-three-real-roots
 -- dichotomy, the discriminant with three roots, and the points of order two.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TwoTorsion

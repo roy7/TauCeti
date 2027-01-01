@@ -12,6 +12,8 @@ import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
 import TauCeti.Probability.Ergodic.PointwiseErgodic
 import TauCeti.Probability.MarkovChain.Harmonic
 import TauCeti.Probability.MarkovChain.Stationary
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.PathLaw.Shift
 
 /-!
 # The regenerative variance as a sum of autocovariances

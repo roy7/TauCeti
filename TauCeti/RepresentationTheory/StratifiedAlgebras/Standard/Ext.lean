@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Flag
-public import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Quotient
 import TauCeti.CategoryTheory.Filtration.FiniteFlag.Ext
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
 
 /-!
 # First extensions between standard quotients

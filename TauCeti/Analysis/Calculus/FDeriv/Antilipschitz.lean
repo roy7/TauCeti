@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.Calculus.MeanValue
 public import Mathlib.Analysis.Calculus.ContDiff.Basic
-public import TauCeti.Analysis.Normed.Operator.FiniteDimensional
-public import TauCeti.Topology.MetricSpace.Antilipschitz.Basic
+import TauCeti.Analysis.Normed.Operator.FiniteDimensional
+import TauCeti.Topology.MetricSpace.Antilipschitz.Basic
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Slope
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Quantitative embeddings of compact sets

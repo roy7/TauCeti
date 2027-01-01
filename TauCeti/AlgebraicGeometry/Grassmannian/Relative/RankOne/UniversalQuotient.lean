@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Functor
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Functor
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.RankOne
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.QuotientOfMap.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
+import TauCeti.AlgebraicGeometry.VectorBundle.Rank
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Sections
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.BasicOpen
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Classified
+import TauCeti.AlgebraicGeometry.Cover.Open
 
 /-!
 # The universal quotient under the identification of `G(1, E)` with `P(E)`

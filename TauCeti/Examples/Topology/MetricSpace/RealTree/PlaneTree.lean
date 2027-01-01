@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.RealTree.CodedTree
-public import TauCeti.Topology.MetricSpace.RealTree.PlaneTree
+import TauCeti.Topology.MetricSpace.RealTree.CodedTree
+import TauCeti.Topology.MetricSpace.RealTree.PlaneTree
 import TauCeti.Examples.Combinatorics.Tree.Plane.ScaledTree
 
 /-!

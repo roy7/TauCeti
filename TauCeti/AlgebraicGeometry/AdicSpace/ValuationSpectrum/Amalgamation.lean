@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Basic
 public import Mathlib.RingTheory.TensorProduct.Basic
 import TauCeti.RingTheory.Valuation.Amalgamation
+public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Basic
 
 /-!
 # Amalgamation of points of valuation spectra

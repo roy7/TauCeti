@@ -11,6 +11,7 @@ import Mathlib.Order.Filter.AtTopBot.ModEq
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Dirac
+import TauCeti.MeasureTheory.Measure.Support
 
 /-!
 # Convergence of whole carriers and convergence on supports

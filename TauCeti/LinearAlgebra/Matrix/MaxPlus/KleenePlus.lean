@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Order.Interval.Finset.Nat
 public import TauCeti.LinearAlgebra.Matrix.MaxPlus.Walk
-public import TauCeti.Combinatorics.Quiver.Path.LoopErasure
+import TauCeti.Combinatorics.Quiver.Path.LoopErasure
+import TauCeti.Algebra.Order.Group.Finset
 
 /-!
 # The max-plus Kleene plus

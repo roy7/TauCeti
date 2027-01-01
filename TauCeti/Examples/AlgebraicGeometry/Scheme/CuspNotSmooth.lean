@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Scheme.Regular.Locus
+import TauCeti.AlgebraicGeometry.Scheme.Regular.Locus
 public import TauCeti.Examples.AlgebraicGeometry.Modules.LocallyFreeQuotient.Cusp.Basic
-public import TauCeti.RingTheory.Syntomic.FittingIdeal
-public import TauCeti.RingTheory.Kaehler.Hypersurface
+import TauCeti.RingTheory.Syntomic.FittingIdeal
+import TauCeti.RingTheory.Kaehler.Hypersurface
 public import Mathlib.AlgebraicGeometry.Group.Affine
 public import Mathlib.RingTheory.Kaehler.Polynomial
 public import Mathlib.Algebra.Polynomial.Bivariate
 import TauCeti.RingTheory.AdjoinRoot.Basic
+public import TauCeti.RingTheory.Syntomic.StandardSyntomic
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Check: the cusp is not smooth

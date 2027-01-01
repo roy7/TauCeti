@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.Graph.Serre.BarycentricSubdivision
 public import TauCeti.Combinatorics.PolygonalComplex.Examples
 public import Mathlib.Basic.Finite.Sum
 import Mathlib.Tactic.FinCases
+import TauCeti.Combinatorics.Graph.Serre.Card
 
 /-!
 # Triangulated polygonal complexes and barycentric subdivision

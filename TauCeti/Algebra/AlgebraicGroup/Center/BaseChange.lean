@@ -6,9 +6,15 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.BaseChange.CentralPoint
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Classification
+public import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Basic
+public import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Base change of the center of an affine group scheme

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Decomposition
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Decomposition
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # PBW multiplication for nested complements

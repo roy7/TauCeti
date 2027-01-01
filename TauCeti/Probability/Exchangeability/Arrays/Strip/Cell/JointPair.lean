@@ -7,9 +7,14 @@ module
 
 -- These equalities compare canonical versions chosen from the same joint measure.
 import all Mathlib.Probability.Kernel.CondDistrib
+public import Mathlib.Probability.Kernel.CondDistrib
 
-public import TauCeti.Probability.Exchangeability.Arrays.Strip.Cell.Context
-public import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.Probability.Exchangeability.Arrays.Strip.Cell.Context
+import TauCeti.GroupTheory.Perm.Basic
+public import TauCeti.Probability.Process.Array.Context
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
+import Mathlib.Probability.Kernel.Representation
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!
 # A common conditional law for off-diagonal pairs

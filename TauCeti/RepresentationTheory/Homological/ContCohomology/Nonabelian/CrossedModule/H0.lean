@@ -9,6 +9,9 @@ public import Mathlib.Algebra.Group.MinimalAxioms
 public import TauCeti.Algebra.Group.CrossedModule.Braiding
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.ExactSequence
 public import TauCeti.Topology.Algebra.Group.CrossedModule
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.InvariantCosets
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Degree-zero continuous cohomology of a crossed module

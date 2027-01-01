@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Smooth
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.ToralExtension.Dense
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Positive.Blocks
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Isomorphism
+public import TauCeti.LinearAlgebra.Matrix.LDU.Coordinates
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Blocks
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.WeightDegree
 
 /-!
 # The integral open cell of a toral extension

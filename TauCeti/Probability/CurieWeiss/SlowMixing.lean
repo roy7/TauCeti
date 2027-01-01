@@ -11,6 +11,7 @@ public import TauCeti.Probability.MarkovChain.Bottleneck
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Data.Set.Pi
 import TauCeti.Probability.CurieWeiss.MeanFieldEquation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Slow mixing of the Glauber dynamics of the Curie–Weiss model

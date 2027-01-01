@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeZero
 
 import TauCeti.Algebra.Homology.CochainComplex.Basic
 import TauCeti.CategoryTheory.ConcreteCategory.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Independence of continuous cohomology from the extra coefficient universe

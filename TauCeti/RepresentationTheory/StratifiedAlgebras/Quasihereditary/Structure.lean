@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Quasihereditary.Essential
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Quasihereditary.Essential
 public import Mathlib.Order.Hom.Basic
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Adapted
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Basic
+import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Flags
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Essential
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The poset of quasihereditary structures

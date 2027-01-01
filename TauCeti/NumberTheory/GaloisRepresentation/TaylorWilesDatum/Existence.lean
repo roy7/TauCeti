@@ -25,6 +25,7 @@ import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Perfect
 import TauCeti.RepresentationTheory.Homological.ContCohomology.UnipotentDetection
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Existence of Taylor–Wiles data detecting a space of classes

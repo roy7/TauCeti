@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Basic
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Transport of the orthogonal group scheme along isometries

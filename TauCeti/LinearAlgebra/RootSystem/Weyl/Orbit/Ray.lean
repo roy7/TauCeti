@@ -7,10 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.RootSystem.Base
 public import Mathlib.LinearAlgebra.RootSystem.WeylGroup
-public import TauCeti.LinearAlgebra.Ray
+import TauCeti.LinearAlgebra.Ray
 import TauCeti.LinearAlgebra.RootSystem.PairingInvariance
 import TauCeti.LinearAlgebra.RootSystem.Positive
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+public import Mathlib.LinearAlgebra.Ray
 
 /-!
 # Rays and translates of Weyl orbits of weights

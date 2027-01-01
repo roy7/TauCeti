@@ -7,7 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Triangulated.Generators
 public import TauCeti.Algebra.Homology.Periodic.Compression.Gradable
-public import TauCeti.Algebra.Homology.Periodic.FlagResolution
+import TauCeti.Algebra.Homology.Periodic.FlagResolution
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # Compression generates the periodic derived category

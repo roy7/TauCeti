@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Basic
 import TauCeti.Topology.Algebra.Module.Determinant
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
 
 /-!
 # The fixed-point index as a local degree of the map

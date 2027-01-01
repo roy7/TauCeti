@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.FullFockSpace.Wick
+import TauCeti.Analysis.InnerProductSpace.FullFockSpace.Wick
 public import TauCeti.Probability.FreeProbability.Circular
 public import TauCeti.Probability.FreeProbability.StarIndependence
-public import TauCeti.Probability.FreeProbability.WeakClosure
+import TauCeti.Probability.FreeProbability.WeakClosure
+import TauCeti.Probability.FreeProbability.Cumulant.Free
+import TauCeti.Probability.FreeProbability.Topology
+public import TauCeti.Analysis.InnerProductSpace.FullFockSpace.Basic
+public import Mathlib.Analysis.LocallyConvex.WeakOperatorTopology
 
 /-!
 # Free probability on full Fock space

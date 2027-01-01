@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 public import TauCeti.Geometry.Toric.Analytic.Examples.AffinePlane.BlowUp.Basic
+import Mathlib.Geometry.Manifold.Algebra.Structures
 
 /-!
 # Biholomorphic charts of the toric blow-up of the plane

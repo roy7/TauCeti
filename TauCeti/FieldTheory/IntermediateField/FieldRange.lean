@@ -7,7 +7,8 @@ module
 
 public import Mathlib.FieldTheory.IntermediateField.Basic
 public import Mathlib.LinearAlgebra.Dimension.Finrank
-public import TauCeti.FieldTheory.SeparableDegree
+import TauCeti.FieldTheory.SeparableDegree
+public import Mathlib.FieldTheory.SeparableClosure
 
 /-!
 # The degree above the range of a field embedding

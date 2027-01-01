@@ -7,11 +7,17 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Golay.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.CoordinateDiscriminant
-public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Discriminant
-public import TauCeti.LinearAlgebra.IntegralLattice.CoordinatePower.Unit
+import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Discriminant
+import TauCeti.LinearAlgebra.IntegralLattice.CoordinatePower.Unit
 public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Minimum
 
 import TauCeti.Data.Int.SumSquares
+public import TauCeti.LinearAlgebra.IntegralLattice.CoordinatePower
+import TauCeti.InformationTheory.Hamming
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Roots of the Golay Construction A lattice

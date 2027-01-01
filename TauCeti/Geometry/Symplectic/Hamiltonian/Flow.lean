@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Transport
-public import TauCeti.Dynamics.Flow.Variational
+import TauCeti.Geometry.Symplectic.Hamiltonian.Transport
+import TauCeti.Dynamics.Flow.Variational
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Calculus.FDeriv.Const
 import TauCeti.Data.Set.Function
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Basic
+public import TauCeti.Dynamics.Flow.OfLipschitz
+public import TauCeti.Geometry.Symplectic.SymplecticTransport
 
 /-!
 # Autonomous Hamiltonian flows

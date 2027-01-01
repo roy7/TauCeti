@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.Riemannian.VariationField
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 import TauCeti.Topology.VectorBundle.Riemannian.Basic
 import TauCeti.Topology.VectorBundle.Smul
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The exponential map along a vector field over a map

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.MeasurableSpace.Card
-public import TauCeti.ModelTheory.RelationalConfiguration.EZero
+import TauCeti.MeasureTheory.MeasurableSpace.Card
+import TauCeti.ModelTheory.RelationalConfiguration.EZero
 public import TauCeti.ModelTheory.RelationalConfiguration.GraphClass
-public import TauCeti.ModelTheory.RelationalConfiguration.RankBounded
+import TauCeti.ModelTheory.RelationalConfiguration.RankBounded
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Examples: the two readings of the level hypothesis of the Friedman–Stanley obstruction

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.CompositionSeries.Quasisimple
-public import TauCeti.LinearAlgebra.Projectivization.PSL.Simple
+import TauCeti.GroupTheory.CompositionSeries.Quasisimple
+import TauCeti.LinearAlgebra.Projectivization.PSL.Simple
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import TauCeti.GroupTheory.CompositionSeries.JordanHolder
+public import TauCeti.GroupTheory.Quasisimple
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Perfect
+public import Mathlib.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup
 
 /-!
 # The special linear group is quasisimple

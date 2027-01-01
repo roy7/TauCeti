@@ -11,6 +11,7 @@ import TauCeti.AlgebraicGeometry.Sites.Etale.GermExt
 import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Germ
 import TauCeti.CategoryTheory.Galois.SmoothRepresentation
 import TauCeti.CategoryTheory.Sites.Point.Basic
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Category
 
 /-!
 # The monodromy equivalence for locally constant sheaves of finite modules

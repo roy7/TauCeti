@@ -7,7 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Stalk.LocalRing
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Units
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Units
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.GlobalSections
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The presentation-limit pre-adic space

@@ -5,10 +5,15 @@ Authors: Giada Franz, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Prod
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Curvature
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Prod
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Prod
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Curvature
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Prod
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Minimal
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Nonnegative Ricci curvature does not suffice in Frankel's theorem: `S² × S¹`

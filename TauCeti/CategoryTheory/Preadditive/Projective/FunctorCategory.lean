@@ -11,8 +11,8 @@ public import Mathlib.CategoryTheory.Adjunction.Evaluation
 public import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
 public import Mathlib.CategoryTheory.Preadditive.Projective.Basic
 public import Mathlib.CategoryTheory.Preadditive.Projective.Preserves
-public import TauCeti.CategoryTheory.Functor.Const
-public import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.CategoryTheory.Functor.Const
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
 
 /-!
 # Projective objects of functor categories

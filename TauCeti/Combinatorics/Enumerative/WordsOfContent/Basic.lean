@@ -9,7 +9,7 @@ public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 public import Mathlib.Data.Fintype.Pi
 public import Mathlib.Data.Fintype.Perm
 public import Mathlib.Data.Nat.Choose.Multinomial
-public import TauCeti.Data.Multiset.Fintype
+import TauCeti.Data.Multiset.Fintype
 import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.Data.Nat.Choose.Multinomial
 

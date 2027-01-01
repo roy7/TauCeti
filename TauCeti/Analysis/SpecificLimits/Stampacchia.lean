@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecificLimits.FastGeometric
+import TauCeti.Analysis.SpecificLimits.FastGeometric
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Stampacchia's lemma

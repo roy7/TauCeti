@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.GradedMatrix
+import TauCeti.Algebra.Homology.ModuleCat.GradedMatrix
 public import TauCeti.RingTheory.NovikovModule.KernelMap
 
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+public import Mathlib.Algebra.Homology.Homotopy
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import TauCeti.Algebra.BigOperators.Finprod
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.Data.Matrix.Mul
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # The cyclic specialization of invariant kernels

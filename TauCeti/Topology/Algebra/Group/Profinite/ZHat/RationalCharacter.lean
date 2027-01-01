@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AddCircle
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
+import TauCeti.Algebra.AddCircle
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
 public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Pow.Extension
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CocycleComparison
+public import Mathlib.Topology.Instances.AddCircle.Defs
 
 /-!
 # Rational characters of the profinite integers

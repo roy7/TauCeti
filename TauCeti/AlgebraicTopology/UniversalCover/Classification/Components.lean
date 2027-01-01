@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.InducedMaps
-public import TauCeti.AlgebraicTopology.PathComponent
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Sigma
+import TauCeti.AlgebraicTopology.PathComponent
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Sigma
+import TauCeti.Topology.Covering.Monodromy.Full
+public import TauCeti.Topology.Covering.Monodromy.Basic
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
+import TauCeti.Topology.ConnectedComponents
 
 /-!
 # Covering spaces over a locally path-connected base

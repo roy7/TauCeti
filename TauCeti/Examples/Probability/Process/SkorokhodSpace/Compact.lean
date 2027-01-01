@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.SkorokhodSpace.Compact
+import TauCeti.Probability.Process.SkorokhodSpace.Compact
 import TauCeti.Probability.Process.SkorokhodSpace.Convergence
+public import TauCeti.Probability.Process.SkorokhodSpace.StepPath
+public import TauCeti.Topology.Order.Cadlag.Modulus
 
 /-!
 # Checks: relatively compact sets of càdlàg paths

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.HalfAlgebra.Bar
-public import TauCeti.QuantumGroups.HalfAlgebra.Normalization
+import TauCeti.QuantumGroups.HalfAlgebra.Normalization
 
 /-!
 # Kashiwara's and Lusztig's normalizations of the half quantum algebra

@@ -24,6 +24,8 @@ import TauCeti.LinearAlgebra.Lagrange
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.RingTheory.Polynomial.Pochhammer
+import TauCeti.LinearAlgebra.Multilinear.Span
+import Mathlib.Tactic.LinearCombination
 
 /-!
 # Vandermonde determinants: concatenation and falling factorials

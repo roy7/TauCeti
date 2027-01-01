@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Cyclotomic.PadicTower.Reduction
-public import TauCeti.NumberTheory.Padics.IntegralClosure
+import TauCeti.NumberTheory.Padics.IntegralClosure
 public import Mathlib.Topology.Instances.ZMod
 import Mathlib.NumberTheory.Padics.ProperSpace
 import Mathlib.Topology.Algebra.Module.Compact
 import Mathlib.Topology.LocallyConstant.Basic
+import Mathlib.GroupTheory.Nilpotent
 
 /-!
 # Norms on the integers of the local cyclotomic tower

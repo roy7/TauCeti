@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Stallings.Coset.Embedding
-public import TauCeti.Combinatorics.Graph.Stallings.Isomorphism
+import TauCeti.Combinatorics.Graph.Stallings.Coset.Embedding
+import TauCeti.Combinatorics.Graph.Stallings.Isomorphism
+public import TauCeti.Combinatorics.Graph.Stallings.Coset.Basic
 
 /-!
 # Uniqueness of folded based cores

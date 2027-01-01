@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.TensorProduct.Quotient.Basic
-public import TauCeti.RingTheory.Huber.TensorProduct.Restricted.Basic
-public import TauCeti.RingTheory.Huber.NoetherianType.TopologicallyFiniteType
+import TauCeti.RingTheory.Huber.TensorProduct.Quotient.Basic
+import TauCeti.RingTheory.Huber.TensorProduct.Restricted.Basic
+import TauCeti.RingTheory.Huber.NoetherianType.TopologicallyFiniteType
 
 import TauCeti.Topology.Maps.OpenQuotient
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Adic
+public import TauCeti.RingTheory.Huber.TensorProduct.Completion
+import TauCeti.RingTheory.Huber.NoetherianType.Quotient
+public import TauCeti.RingTheory.Huber.NoetherianType.Basic
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
 
 /-!
 # Presentations of completed base changes

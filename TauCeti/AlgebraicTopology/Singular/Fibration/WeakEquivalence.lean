@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Stagewise
+import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Stagewise
 public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
-public import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Basic
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 
 /-!
 # Fibrewise weak homotopy equivalences and spectral sequences

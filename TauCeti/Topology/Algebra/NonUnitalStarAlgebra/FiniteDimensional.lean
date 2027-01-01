@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Algebra.Star.NonUnitalSubalgebra.Finite
+import TauCeti.Algebra.Star.NonUnitalSubalgebra.Finite
 
 /-!
 # Finite-dimensional nonunital `⋆`-subalgebras are closed

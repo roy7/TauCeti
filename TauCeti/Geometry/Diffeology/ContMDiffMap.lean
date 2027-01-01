@@ -8,8 +8,10 @@ module
 public import Mathlib.Geometry.Manifold.Algebra.Monoid
 public import TauCeti.Geometry.Diffeology.Functional
 public import TauCeti.Geometry.Diffeology.Manifold
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.ManifoldFamily
+import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.ManifoldFamily
+import TauCeti.Geometry.Diffeology.Basic
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
 
 /-!
 # Functional diffeologies on bundled smooth manifold maps

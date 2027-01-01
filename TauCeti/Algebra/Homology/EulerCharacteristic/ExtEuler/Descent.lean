@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Basic
-public import TauCeti.CategoryTheory.GrothendieckGroup.Abelian
+import TauCeti.CategoryTheory.GrothendieckGroup.Abelian
+public import TauCeti.CategoryTheory.GrothendieckGroup.Exact
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.LinearAlgebra.Exact
 
 /-!
 # Additivity and descent of the Ext-Euler characteristic

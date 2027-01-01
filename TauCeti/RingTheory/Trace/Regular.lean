@@ -7,10 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 public import Mathlib.RingTheory.Trace.Defs
-public import TauCeti.LinearAlgebra.Matrix.Trace.IsIntegral
+import TauCeti.LinearAlgebra.Matrix.Trace.IsIntegral
 import TauCeti.LinearAlgebra.Pi
 import TauCeti.LinearAlgebra.Trace.Pi
 import TauCeti.RingTheory.NormTrace.Prod
+public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
 
 /-!
 # The regular trace form of a possibly noncommutative algebra

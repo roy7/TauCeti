@@ -15,6 +15,7 @@ import TauCeti.Analysis.Matrix.SpecialOrthogonal
 import TauCeti.Analysis.MvPolynomial.Laplacian
 import TauCeti.RingTheory.MvPolynomial.Line.Restriction
 import TauCeti.RingTheory.Polynomial.CyclicInvariants.SemiInvariant
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Uniqueness of the zonal harmonic

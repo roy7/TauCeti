@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Properties
-public import TauCeti.AlgebraicGeometry.VectorBundle.Free.OpenSections
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Properties
+import TauCeti.AlgebraicGeometry.VectorBundle.Free.OpenSections
+public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Basic
+public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
 
 /-!
 # Grassmannians of finite free sheaves

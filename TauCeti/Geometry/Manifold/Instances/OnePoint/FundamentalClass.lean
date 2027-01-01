@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Hurewicz
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Hurewicz
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Coefficients
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Cube
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.TopHomology
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The fundamental class of the Riemann sphere and the standard sphere

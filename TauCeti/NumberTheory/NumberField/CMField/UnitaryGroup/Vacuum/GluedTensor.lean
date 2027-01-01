@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.PiTensorProduct.Pairs
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.DoubleLiftGluing
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Translations
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ProjectPlaces
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Plain and glued tensors of a chain of double lifts

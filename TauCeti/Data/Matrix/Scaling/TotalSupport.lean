@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Matrix.Scaling.Support
+import TauCeti.Data.Matrix.Scaling.Support
 public import TauCeti.Data.Matrix.TotalSupport
 
 /-!

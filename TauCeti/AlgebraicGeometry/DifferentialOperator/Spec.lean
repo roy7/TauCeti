@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.DifferentialOperator.Affine
+public import TauCeti.AlgebraicGeometry.AffineScheme.Opens
+public import TauCeti.RingTheory.Derivation.Localization
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 
 /-!
 # Derivations as differential operators on an affine scheme

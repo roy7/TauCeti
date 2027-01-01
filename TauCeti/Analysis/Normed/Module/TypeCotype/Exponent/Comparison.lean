@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Endpoints
-public import TauCeti.Probability.RandomSums.MomentBound.Basic
+import TauCeti.Analysis.Normed.Module.TypeCotype.Endpoints
+import TauCeti.Probability.RandomSums.MomentBound.Basic
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+import TauCeti.Analysis.Normed.Lp.PiLp.ExponentComparison
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Length bounds for optimal type and cotype constants

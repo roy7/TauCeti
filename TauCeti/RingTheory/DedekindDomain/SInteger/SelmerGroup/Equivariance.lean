@@ -11,6 +11,9 @@ public import TauCeti.RingTheory.DedekindDomain.SInteger.SelmerGroup.Basic
 public import TauCeti.RingTheory.DedekindDomain.SInteger.Transport
 
 import TauCeti.RingTheory.Localization.Action
+import TauCeti.RingTheory.DedekindDomain.SelmerGroup
+public import TauCeti.GroupTheory.QuotientGroup.PowMonoidHom
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Equivariance and isomorphism transport for Selmer groups of Dedekind domains

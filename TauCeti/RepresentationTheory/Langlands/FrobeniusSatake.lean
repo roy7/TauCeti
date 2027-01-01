@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
 public import TauCeti.RepresentationTheory.Langlands.CharacterSatake
 import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
 import TauCeti.NumberTheory.NumberField.FinitePlace.AbsNorm
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Recovery of finite-order character blocks at almost all primes

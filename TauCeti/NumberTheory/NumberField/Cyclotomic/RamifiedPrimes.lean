@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal
-public import TauCeti.NumberTheory.Cyclotomic.OddLevel
+import TauCeti.NumberTheory.Cyclotomic.OddLevel
 public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 import TauCeti.NumberTheory.NumberField.PrimeIdeal
 

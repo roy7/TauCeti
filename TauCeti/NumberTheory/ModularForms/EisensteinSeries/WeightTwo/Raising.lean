@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Chara
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.Data.ZMod.Divisibility
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Raised weight-two series as weighted series

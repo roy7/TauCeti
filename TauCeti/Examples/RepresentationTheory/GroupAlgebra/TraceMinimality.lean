@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Basic
+public import TauCeti.RepresentationTheory.GroupAlgebra.RelativeTrace
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Trace minimality on `𝔽₂[S₃]`

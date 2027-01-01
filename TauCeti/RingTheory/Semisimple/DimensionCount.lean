@@ -9,7 +9,7 @@ module
 -- `TauCeti.finrank_eq_sum_sq_finrank` specialized below and the finite-dimensionality
 -- `TauCeti.finiteDimensional_of_algEquiv_pi_matrix` of the coefficients, and it re-exports
 -- `Module.finrank` as well as the `Matrix` and the `FiniteDimensional` occurring in the statement.
-public import TauCeti.Algebra.Matrix.Pi
+import TauCeti.Algebra.Matrix.Pi
 -- `IsAlgClosed` appears in the hypotheses below.
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 -- Non-public: `TauCeti.nonempty_algEquiv_self_of_finiteDimensional_divisionRing` (the collapse of a

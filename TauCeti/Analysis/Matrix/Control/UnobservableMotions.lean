@@ -11,6 +11,7 @@ import TauCeti.LinearAlgebra.Matrix.Control.DiscreteTime
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.LinearAlgebra.Matrix.OfReal
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.LinearAlgebra.Matrix.Control.Hautus
 
 /-!
 # Schur detectability through unobservable motions

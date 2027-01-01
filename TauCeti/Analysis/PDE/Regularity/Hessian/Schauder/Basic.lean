@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Holder
+import TauCeti.Analysis.PDE.Regularity.Hessian.Holder
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Lp
@@ -16,6 +16,12 @@ import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Topology.MetricSpace.Holder
 import TauCeti.Topology.MetricSpace.Thickening
+public import TauCeti.Analysis.Sobolev.W1p.Basic
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import TauCeti.Analysis.Calculus.IteratedFDeriv.CompContinuousLinearEquiv
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.MetricSpace.Holder
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Interior Schauder estimates for classical solutions

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.IdentDistrib
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.IdentDistrib
 public import TauCeti.Probability.Exchangeability.Family
 import TauCeti.MeasureTheory.MeasurableSpace.Embedding
 import TauCeti.Probability.Exchangeability.IID
+public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Relative
+public import Mathlib.Probability.IdentDistrib
 
 /-!
 # The sample mean of an exchangeable family

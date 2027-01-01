@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.DenoisingDiffusion.NoiseKernel
-public import TauCeti.Probability.Kernel.Invariance
+import TauCeti.Probability.Kernel.Invariance
 import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 import TauCeti.Analysis.SpecialFunctions.Exp.Half
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
@@ -14,6 +14,8 @@ import TauCeti.Probability.Distributions.Gaussian.Conditional.BayesUpdate
 import TauCeti.Probability.Distributions.Gaussian.Integrable
 import TauCeti.Probability.Distributions.Gaussian.MixedMoments
 import TauCeti.Probability.Distributions.Gaussian.Transforms
+public import Mathlib.Probability.Kernel.Invariance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Ornstein–Uhlenbeck kernels and semigroup

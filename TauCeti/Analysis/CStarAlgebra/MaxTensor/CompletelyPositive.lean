@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.MaxTensor.Map
-public import TauCeti.Analysis.CStarAlgebra.Stinespring.Commutant
+import TauCeti.Analysis.CStarAlgebra.MaxTensor.Map
+import TauCeti.Analysis.CStarAlgebra.Stinespring.Commutant
 import TauCeti.Analysis.CStarAlgebra.MaxTensor.Comparison
+public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order
+public import TauCeti.Analysis.CStarAlgebra.MaxTensor.Norm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tensoring completely positive maps for the maximal norm

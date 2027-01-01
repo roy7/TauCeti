@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
-public import TauCeti.RingTheory.Huber.Restricted.OneVariable
+import TauCeti.RingTheory.Huber.Restricted.OneVariable
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.DenseRange
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Basic
 
 /-!
 # Polynomial presentations of rational subsets of the closed unit disc

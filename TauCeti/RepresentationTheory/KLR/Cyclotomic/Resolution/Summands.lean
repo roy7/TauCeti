@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Content.Basic
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Finite
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Finite
 import Mathlib.LinearAlgebra.Projection
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Polynomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Polynomial content summands of cyclotomic induction presentations

@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.CircleFamily
 public import TauCeti.Geometry.Manifold.Orientation.AddCircle
-public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
-public import TauCeti.Geometry.Manifold.Orientation.TopForm
+import TauCeti.Geometry.Manifold.Orientation.OpenSubset
+import TauCeti.Geometry.Manifold.Orientation.TopForm
 
 /-!
 # The orientation of the family of positive-period circles

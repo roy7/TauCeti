@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Units.Basic
+import TauCeti.Geometry.Lie.Adjoint.Units.Basic
+public import TauCeti.Geometry.Lie.Adjoint.OperatorExponential
+public import TauCeti.Geometry.Lie.Adjoint.Basic
+public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
+public import TauCeti.Geometry.Lie.Exponential.Units.Basic
 
 /-!
 # Exponential compatibility of the adjoint action on algebra units

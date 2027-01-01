@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.BesselPotentialSpace
-public import TauCeti.Analysis.Pseudodifferential.CalderonVaillancourt
-public import TauCeti.Analysis.Pseudodifferential.Sobolev
+import TauCeti.Analysis.Pseudodifferential.CalderonVaillancourt
+import TauCeti.Analysis.Pseudodifferential.Sobolev
 public import TauCeti.Analysis.Sobolev.BesselPotential.Extension
 import TauCeti.Analysis.Pseudodifferential.Frequency.BesselConjugation
 import TauCeti.Analysis.Pseudodifferential.L2

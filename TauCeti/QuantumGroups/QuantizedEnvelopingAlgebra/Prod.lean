@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Prod
-public import TauCeti.QuantumGroups.HalfAlgebra.OrthogonalSum
+import TauCeti.QuantumGroups.HalfAlgebra.OrthogonalSum
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Basic
 import TauCeti.Algebra.Algebra.Subalgebra.Commute
 import TauCeti.Algebra.FreeAlgebra

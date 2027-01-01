@@ -7,8 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.Algebra.Adjoin
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FilteredColimit
-public import TauCeti.AlgebraicGeometry.RelativeSpec.DirectedUnion
-public import TauCeti.AlgebraicGeometry.RelativeSpec.Counit
+import TauCeti.AlgebraicGeometry.RelativeSpec.DirectedUnion
+import TauCeti.AlgebraicGeometry.RelativeSpec.Counit
 import Mathlib.CategoryTheory.Comma.Over.Basic
 
 /-!

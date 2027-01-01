@@ -10,6 +10,7 @@ public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Analysis.LaplaceTransform.GammaKernel
 import TauCeti.MeasureTheory.Integral.Exp.GammaTail
+import TauCeti.MeasureTheory.Integral.Exp.Decay
 
 /-!
 # Gamma moments on scale windows

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Hypergraph.Colored.Counting
 public import TauCeti.Combinatorics.Hypergraph.Colored.EditDiscrepancy
-public import TauCeti.Data.Fintype.EmbeddingFiber
+import TauCeti.Data.Fintype.EmbeddingFiber
 
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Rat.Cast.Lemmas

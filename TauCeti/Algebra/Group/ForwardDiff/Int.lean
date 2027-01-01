@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Binomial
-public import TauCeti.Algebra.Group.ForwardDiff.Basic
+import TauCeti.Algebra.Group.ForwardDiff.Basic
 import Mathlib.Algebra.Ring.Periodic
 import Mathlib.Data.Nat.Factorial.NatCast
+public import Mathlib.Algebra.Group.ForwardDiff
 
 /-!
 # Newton's expansion and polynomial functions on the integers

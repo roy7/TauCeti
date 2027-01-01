@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.EulerField
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.GeodesicSpray
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Flat
-public import TauCeti.Geometry.Symplectic.Liouville.ClosedCharacteristic
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.EulerField
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.GeodesicSpray
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Flat
+import TauCeti.Geometry.Symplectic.Liouville.ClosedCharacteristic
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Cogeodesic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.AlmostExistence
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import TauCeti.Topology.FiberBundle.Separation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.Covering.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Almost existence near the unit cosphere bundle and contractible closed geodesics

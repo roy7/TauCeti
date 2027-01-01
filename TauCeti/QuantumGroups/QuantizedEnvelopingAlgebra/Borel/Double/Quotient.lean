@@ -7,6 +7,8 @@ module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Borel.Double.Basic
 import TauCeti.Algebra.FreeAlgebra
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The quantized enveloping algebra as a quotient of the double of its Borel subalgebras

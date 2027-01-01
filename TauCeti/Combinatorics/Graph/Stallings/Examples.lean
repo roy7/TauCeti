@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Graph.Stallings.Flower
 public import TauCeti.Combinatorics.Graph.Stallings.Folded
-public import TauCeti.GroupTheory.FreeGroup.Reduce
+import TauCeti.GroupTheory.FreeGroup.Reduce
 public import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
 
 /-!

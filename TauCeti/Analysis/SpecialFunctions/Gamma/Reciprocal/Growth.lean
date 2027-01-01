@@ -9,8 +9,8 @@ public import Mathlib.Analysis.PSeries
 public import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
 public import Mathlib.NumberTheory.Harmonic.Bounds
 public import TauCeti.Analysis.Complex.CanonicalProduct.ElementaryFactor
-public import TauCeti.Analysis.SpecialFunctions.Log.GrowthScale
-public import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+import TauCeti.Analysis.SpecialFunctions.Log.GrowthScale
+import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 
 /-!
 # Growth of the reciprocal Gamma functions

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.GraphStep.Basic
 public import TauCeti.Analysis.Sobolev.W1p.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Scalar projections of weak-derivative graph spaces

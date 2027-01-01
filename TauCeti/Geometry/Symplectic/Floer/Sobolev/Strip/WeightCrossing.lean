@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.Slice
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip.Slice
 import TauCeti.Analysis.Normed.Group.Bounded
 import TauCeti.Analysis.ODE.BoundaryValue.WeightCrossing
 import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Shift.Transversality
@@ -13,6 +13,16 @@ import TauCeti.Geometry.Symplectic.AlmostComplex.Rotation
 import TauCeti.Geometry.Symplectic.Lagrangian.CompatibleMetric
 import TauCeti.LinearAlgebra.LinearMap.Ker
 import TauCeti.MeasureTheory.Function.LpSeminorm.SMul
+import TauCeti.Analysis.Sobolev.Strip.Slicing.TrajectoryOperator
+public import TauCeti.Analysis.Sobolev.Strip.Basic
+public import TauCeti.Analysis.Sobolev.JetOperator
+import TauCeti.Analysis.ODE.BoundaryValue.Rellich
+import TauCeti.Analysis.ODE.BoundaryValue.Symmetric
+public import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
+public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
+import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Transversality of `∂s + J ∂t - λ(s)` on the strip with Lagrangian boundary conditions

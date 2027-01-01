@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Bialgebra.TensorProduct
 public import Mathlib.Algebra.Module.Submodule.Equiv
 public import TauCeti.Algebra.Bialgebra.Coop
 public import TauCeti.Algebra.Bialgebra.MulOpposite
+import TauCeti.Algebra.Coalgebra.MulOpposite
 
 /-!
 # Integral submodules of a bialgebra

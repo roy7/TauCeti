@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Set.Card
-public import TauCeti.Analysis.InnerProductSpace.FubiniStudy.Volume
+import TauCeti.Analysis.InnerProductSpace.FubiniStudy.Volume
 public import TauCeti.Analysis.PDE.PoissonIntegral.Euclidean
 public import TauCeti.Probability.RandomPolynomial.Kostlan
 import TauCeti.Probability.RandomField.Excursion.KacRice.IndependentLevel
 import TauCeti.Probability.RandomPolynomial.Kostlan.IndependentLevel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Shub–Smale theorem

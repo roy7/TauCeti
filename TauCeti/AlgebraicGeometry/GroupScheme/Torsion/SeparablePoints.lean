@@ -5,9 +5,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
+import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
 import TauCeti.GroupTheory.ExponentPrime.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # Geometric points of finite étale torsion

@@ -7,9 +7,13 @@ module
 
 public import TauCeti.LinearAlgebra.Dual.RightAction
 public import Mathlib.Algebra.Algebra.Basic
-public import TauCeti.LinearAlgebra.Dual.FiniteProjective
-public import TauCeti.Algebra.Module.Dual.ProjectiveInjective
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
+import TauCeti.Algebra.Module.Dual.ProjectiveInjective
 import TauCeti.Algebra.Module.Injective.DivisionRing
+public import Mathlib.Algebra.Module.Injective
+public import Mathlib.Algebra.Module.Projective
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # Nakayama modules

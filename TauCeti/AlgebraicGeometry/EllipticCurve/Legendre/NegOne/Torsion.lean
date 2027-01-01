@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.GaussSum
 public import TauCeti.Algebra.Ring.Parity
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.Descent
+import TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.Descent
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.TwoTorsion
 public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
 import Mathlib.NumberTheory.Padics.PadicVal.Basic

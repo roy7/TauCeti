@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Perm.Basic
-public import TauCeti.Data.Fin.Parity
+import TauCeti.Data.Fin.Parity
 import TauCeti.Data.Fin.Rev
+public import Mathlib.Algebra.Group.Nat.Even
+public import Mathlib.Algebra.GroupWithZero.Nat
 
 /-!
 # Alternating walks on even cycles

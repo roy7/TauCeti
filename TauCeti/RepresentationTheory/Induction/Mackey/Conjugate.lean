@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Induction.Mackey.Irreducible
+import TauCeti.CategoryTheory.Linear.FullyFaithful
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Mackey intertwining spaces in conjugate-representation form

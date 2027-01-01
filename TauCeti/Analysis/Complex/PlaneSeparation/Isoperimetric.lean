@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.PlaneSeparation.Area
-public import TauCeti.Analysis.Fourier.IsoperimetricTrace
-public import TauCeti.Analysis.Green.Examples.CurveArea.Jordan
-public import TauCeti.MeasureTheory.Function.AreaFormula.Circle
-public import TauCeti.Topology.JordanCurve.Length
+import TauCeti.Analysis.Complex.PlaneSeparation.Area
+import TauCeti.Analysis.Fourier.IsoperimetricTrace
+import TauCeti.Analysis.Green.Examples.CurveArea.Jordan
+import TauCeti.MeasureTheory.Function.AreaFormula.Circle
+import TauCeti.Topology.JordanCurve.Length
+import TauCeti.Analysis.Fourier.AreaEnergy
+import TauCeti.Topology.EMetricSpace.CurveLength
+public import TauCeti.Topology.FilledHull
+public import TauCeti.Topology.JordanCurve.Basic
+import TauCeti.Geometry.Euclidean.Volume.Measure
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The isoperimetric inequality for planar Jordan curves

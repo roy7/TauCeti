@@ -5,7 +5,8 @@ Authors: Tau Ceti Project
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Incidence.Deletion
+import TauCeti.Combinatorics.Graph.Incidence.Deletion
+public import Mathlib.Combinatorics.Graph.Basic
 
 /-!
 # Counting surviving parallel edges and loops

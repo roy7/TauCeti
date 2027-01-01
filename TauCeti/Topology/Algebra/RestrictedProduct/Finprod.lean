@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Topology.Algebra.Support
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.Topology.Algebra.RestrictedProduct.Box
+import TauCeti.Topology.Algebra.RestrictedProduct.Box
+public import Mathlib.Topology.Algebra.RestrictedProduct.TopologicalSpace
 
 /-!
 # Products of local test functions on a restricted product

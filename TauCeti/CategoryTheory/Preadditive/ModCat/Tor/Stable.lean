@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.Stable.Basic
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Balance
+import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Balance
 import TauCeti.CategoryTheory.Exact.Projective
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Basic
 
 /-!
 # `Tor` in positive degrees on the projective stable category

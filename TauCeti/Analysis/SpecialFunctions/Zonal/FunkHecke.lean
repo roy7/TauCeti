@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.MvPolynomial.Sphere
-public import TauCeti.Analysis.SpecialFunctions.Zonal.Uniqueness
+import TauCeti.Analysis.SpecialFunctions.Zonal.Uniqueness
 public import TauCeti.Probability.Distributions.Uniform.Sphere.PolarAngle
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.Matrix.SpecialOrthogonal
 import TauCeti.Analysis.MvPolynomial.Sphere.L2Pairing
 import TauCeti.RingTheory.MvPolynomial.Harmonic.Orthogonal
+public import TauCeti.Analysis.SpecialFunctions.Zonal.Harmonic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Funk–Hecke formula

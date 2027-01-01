@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
-public import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
+import TauCeti.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
+import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
+public import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # Discrete valuation rings of an algebraic extension of a local field

@@ -5,7 +5,8 @@ Authors: GromovWitten Contributors, Codex
 -/
 module
 
-public import TauCeti.RingTheory.Length
+import TauCeti.RingTheory.Length
+public import Mathlib.RingTheory.Length
 
 /-!
 # Lengths in a cyclic six-term exact sequence

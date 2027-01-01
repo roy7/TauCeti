@@ -9,6 +9,9 @@ public import Mathlib.Algebra.Polynomial.Coeff
 public import TauCeti.Geometry.Manifold.Morse.IteratedProd
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import TauCeti.Geometry.Manifold.Morse.Prod
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The sum of two height functions on a product of spheres is a Morse function

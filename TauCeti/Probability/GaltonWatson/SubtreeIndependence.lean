@@ -11,6 +11,7 @@ public import TauCeti.Probability.GaltonWatson.Tree
 import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Independence.InfinitePi
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
 
 /-!
 # The branching property of the Bienaymé–Galton–Watson tree at a generation and at a vertex

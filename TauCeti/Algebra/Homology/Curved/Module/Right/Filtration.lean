@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Sequential
+import TauCeti.Algebra.Homology.Curved.Module.Right.Sequential
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Submodule
+public import TauCeti.Algebra.Homology.Curved.Module.Right.Acyclic
+import TauCeti.Algebra.Homology.Curved.Module.Right.Cone.Triangulated
+import TauCeti.Algebra.Homology.Curved.Module.Right.Abelian
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Filtrations of curved right modules by curved submodules

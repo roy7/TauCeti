@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Image
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Image
 import Mathlib.Algebra.CharP.Invertible
 import Mathlib.Algebra.CharP.Quotient
 import TauCeti.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Comaximal
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Injective
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Adjacency
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Restrictions between integral cyclotomic completions are not surjective

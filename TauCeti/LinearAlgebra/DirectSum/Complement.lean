@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Internal
+public import Mathlib.Algebra.DirectSum.Decomposition
 
 /-!
 # Degree-preserving retractions onto homogeneous subspaces

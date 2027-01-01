@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.Opposite.OrientationTwist
-public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.RankOneTwist
+import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.RankOneTwist
 import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Constant
 import TauCeti.Geometry.Manifold.Morse.DG.DegreeZero
 import TauCeti.Geometry.Manifold.Morse.DG.Opposite.Poincare.Duality
+public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The top degree of the DG Morse complex of the opposite function

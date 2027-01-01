@@ -9,7 +9,7 @@ public import Mathlib.AlgebraicTopology.FundamentalGroupoid.Basic
 public import Mathlib.Topology.Homotopy.Equiv
 public import Mathlib.Topology.Homotopy.HSpaces
 public import Mathlib.Topology.Homotopy.Product
-public import TauCeti.Topology.Homotopy.Path
+import TauCeti.Topology.Homotopy.Path
 
 /-!
 # Prepending a path to the paths of the unit interval

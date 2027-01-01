@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Polar
-public import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.Polar
+import TauCeti.Topology.Algebra.Star.Unitary
 import TauCeti.Algebra.Algebra.Spectrum
 import TauCeti.Analysis.CStarAlgebra.Unitary.Connected
+public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.StableComponent.Basic
+import TauCeti.Analysis.CStarAlgebra.CStarMatrix
+import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The stable component group of a finite-dimensional C⋆-algebra is trivial

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Statistics.Experiments.Location
 public import TauCeti.Statistics.Semiparametric.ScoreSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The efficient score of the symmetric location model

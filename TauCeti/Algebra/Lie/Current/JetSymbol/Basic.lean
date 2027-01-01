@@ -12,6 +12,9 @@ public import TauCeti.RingTheory.LaurentSeries.CoordinateAlgebra.PoleOrder
 import Mathlib.RingTheory.AlgebraicIndependent.Basic
 import Mathlib.Topology.UniformSpace.CompleteSeparated
 import TauCeti.Algebra.Lie.Current.OrderQuotient.Symbol
+import TauCeti.Algebra.Lie.UniversalEnveloping.Induced.Symbol
+import TauCeti.Topology.Algebra.Algebra.Center
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Topological generators of the completed center from their symbols

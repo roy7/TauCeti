@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.BddAbove
-public import TauCeti.Topology.MetricSpace.CATZero.Projection
+import TauCeti.Analysis.Convex.BddAbove
+import TauCeti.Topology.MetricSpace.CATZero.Projection
+import TauCeti.Topology.MetricSpace.CATZero.Geodesic
+public import TauCeti.Topology.MetricSpace.CATZero
 
 /-!
 # The flat strip theorem

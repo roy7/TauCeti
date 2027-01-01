@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Priority.Injury.Computable
+import TauCeti.Computability.Priority.Injury.Computable
 public import Mathlib.Computability.Halting
 import Mathlib.Computability.Reduce
+public import TauCeti.Computability.Priority.Injury.Basic
 
 /-!
 # Regression examples: effectivity of the injury objects

@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Analysis.Analytic.OfScalars
 public import TauCeti.NumberTheory.Padics.Measure.CharacterIntegral
-public import TauCeti.NumberTheory.Padics.Measure.MahlerDuality
-public import TauCeti.NumberTheory.Padics.Measure.Weight
+import TauCeti.NumberTheory.Padics.Measure.MahlerDuality
+import TauCeti.NumberTheory.Padics.Measure.Weight
 public import TauCeti.NumberTheory.Padics.WeightSpace.Basic
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Units
 import TauCeti.Analysis.Analytic.OfScalars
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Amice expansions of measure functions on weight discs

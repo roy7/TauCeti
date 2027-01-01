@@ -7,6 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Contiguous.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Connectivity of contiguous orthogonal bases

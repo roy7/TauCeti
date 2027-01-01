@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.AddCircle
-public import TauCeti.AlgebraicTopology.Cohomology.Sphere.Cap
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle
+import TauCeti.AlgebraicTopology.Cohomology.Sphere.Cap
+public import TauCeti.AlgebraicTopology.Singular.AddCircle
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.Basic
 
 /-!
 # Capping `[ℝ / pℤ] × y` with a class pulled back from `Y`

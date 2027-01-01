@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.AlongCurve
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Geodesic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.AlongCurve
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Geodesic
 public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.AlongCurve.Acceleration
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 
 /-!
 # Jacobi fields under Riemannian isometries

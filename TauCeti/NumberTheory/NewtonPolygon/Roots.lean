@@ -9,12 +9,19 @@ public import Mathlib.Algebra.Polynomial.Splits
 public import Mathlib.Analysis.Normed.Algebra.Ultra
 public import Mathlib.Analysis.SpecialFunctions.Log.Base
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.Algebra.Polynomial.Roots
-public import TauCeti.NumberTheory.NewtonPolygon.Mul
+import TauCeti.Algebra.Polynomial.Roots
+import TauCeti.NumberTheory.NewtonPolygon.Mul
 import TauCeti.Algebra.Polynomial.Reverse
 import TauCeti.NumberTheory.NewtonPolygon.Weierstrass
 import TauCeti.RingTheory.PowerSeries.RootBound
 import TauCeti.RingTheory.Valuation.NormNormalization
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
+import TauCeti.RingTheory.PowerSeries.MulDistinguished
+import TauCeti.Algebra.Order.Ring.IsPowMul
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Newton slopes, root valuations, and root norms

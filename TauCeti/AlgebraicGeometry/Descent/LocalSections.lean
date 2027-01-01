@@ -5,9 +5,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Epi
-public import TauCeti.AlgebraicGeometry.Morphisms.Immersion
+import TauCeti.AlgebraicGeometry.Morphisms.Epi
+import TauCeti.AlgebraicGeometry.Morphisms.Immersion
 public import Mathlib.CategoryTheory.Comma.Over.Basic
+public import Mathlib.AlgebraicGeometry.Properties
 
 /-!
 # Descending morphisms along local sections

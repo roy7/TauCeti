@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.Knot.CurveHomology
+import TauCeti.LowDimTopology.Heegaard.Knot.CurveHomology
 public import TauCeti.LowDimTopology.Heegaard.Knot.Homology
 public import TauCeti.LowDimTopology.Heegaard.Knot.SeifertClass
 import Mathlib.Algebra.BigOperators.Fin

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.VectorBundle.FiniteDimensional
-public import TauCeti.Analysis.InnerProductSpace.LinearIsometry.Coprod
-public import TauCeti.Topology.VectorBundle.OrthonormalFrame.FiberProd
-import TauCeti.Topology.VectorBundle.Section.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearIsometry.Coprod
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.FiberProd
+public import TauCeti.Topology.VectorBundle.Section.Basic
+public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Basic
+public import TauCeti.Topology.FiberBundle.Principal.Prod
 
 /-!
 # Direct sums of lifts of orthonormal frame bundles

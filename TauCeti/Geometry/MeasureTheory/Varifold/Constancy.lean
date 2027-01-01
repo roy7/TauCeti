@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.Embedding
+import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.Embedding
 public import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.Parametrization
 public import TauCeti.Geometry.MeasureTheory.Varifold.Rectifiable.Varifold
 public import TauCeti.Geometry.MeasureTheory.Varifold.Stationary
@@ -20,6 +20,10 @@ import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Immersion
 import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Tangency
 import TauCeti.MeasureTheory.Function.AreaFormula.Integral
 import TauCeti.MeasureTheory.Measure.Glue
+import TauCeti.Analysis.InnerProductSpace.NormDet.Derivative
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
 
 /-!
 # The constancy theorem for stationary varifolds in a Euclidean space

@@ -14,7 +14,7 @@ import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Sqrt.Basic
 import TauCeti.Topology.EMetricSpace.Lipschitz
 public import Mathlib.LinearAlgebra.Matrix.SchurComplement
-public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.Matrix.EuclideanLin
 
 /-!
 # Sandwiches by the square root of a positive-semidefinite matrix

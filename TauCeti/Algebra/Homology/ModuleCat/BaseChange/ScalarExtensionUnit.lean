@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 public import TauCeti.Algebra.Homology.ModuleCat.BaseChange.Canonical
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
 
 /-!
 # The scalar extension unit on homology

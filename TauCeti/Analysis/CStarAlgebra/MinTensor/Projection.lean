@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.Product
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Tensoring with a projection in the minimal tensor product

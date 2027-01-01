@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.FusionBasis.Functor.Basic
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.FusionBasis
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Reconstruction.Monoidal
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Reconstruction carries the standard fusion basis to the given one

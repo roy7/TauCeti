@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Closed
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Closed
 public import Mathlib.Topology.Covering.Basic
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
-import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Covering.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Compact
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+public import TauCeti.Topology.Algebra.QuadraticForm.SpecialOrthogonal
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Basic
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The real Spin projection on closed unit-group carriers

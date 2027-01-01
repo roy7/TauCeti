@@ -6,9 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Translation
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.InvariantTheory
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Equivariance
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Descent
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.InvariantTheory
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Equivariance
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Descent
 import TauCeti.AlgebraicGeometry.AugmentationPoint.ClosedPoints
 public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
 import Mathlib.RingTheory.FiniteStability

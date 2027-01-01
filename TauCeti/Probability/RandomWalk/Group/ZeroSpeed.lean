@@ -14,6 +14,10 @@ import TauCeti.GroupTheory.Finiteness
 import TauCeti.InformationTheory.PartitionEntropy.WordLength
 import TauCeti.Probability.RandomWalk.Group.KarlssonLedrappier
 import TauCeti.Probability.RandomWalk.Group.Liouville
+import TauCeti.Probability.RandomWalk.Group.TailEntropy
+import TauCeti.Probability.RandomWalk.Group.FundamentalInequality
+public import TauCeti.Probability.Process.Tail.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Zero speed, zero entropy and the Liouville property

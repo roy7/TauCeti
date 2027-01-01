@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.RungeKutta.Solvability
+import TauCeti.Analysis.ODE.RungeKutta.Solvability
 import TauCeti.Analysis.Calculus.ImplicitFunction.Contracting
+public import TauCeti.Analysis.ODE.RungeKutta.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # The derivative of a Runge–Kutta step

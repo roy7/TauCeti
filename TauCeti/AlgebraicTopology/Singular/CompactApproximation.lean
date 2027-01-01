@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.CompactSupport
-public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.CompactSupport
+import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Topology.Homotopy.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Singular homology of a space approximated on compact sets

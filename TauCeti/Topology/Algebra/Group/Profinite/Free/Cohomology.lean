@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Cohomology
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Extension
+import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Cohomology
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Extension
+import TauCeti.Topology.Algebra.Group.Profinite.Free.EmbeddingProblem
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import TauCeti.Algebra.GroupAction.TypeTags
 
 /-!
 # `H²` of a free pro-`p` group vanishes

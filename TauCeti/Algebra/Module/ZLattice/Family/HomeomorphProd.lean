@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.Family.LinearEquivProd
-public import TauCeti.Analysis.Normed.Module.FiniteDimension
+import TauCeti.Analysis.Normed.Module.FiniteDimension
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
 
 /-!
 # The global trivialization of a continuous family of tori

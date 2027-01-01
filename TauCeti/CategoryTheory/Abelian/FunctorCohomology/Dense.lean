@@ -10,6 +10,9 @@ public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
 import Mathlib.Algebra.Category.Grp.AB
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
 import TauCeti.CategoryTheory.Abelian.GrothendieckCategory.FunctorCategory
+import TauCeti.Algebra.Homology.Ext.Coproduct
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # The calculus of dense subfunctors

@@ -7,9 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Equivalence
 public import TauCeti.RepresentationTheory.Continuous.FiniteAdic
-public import TauCeti.RepresentationTheory.TrivialKernelExtension.Forget
+import TauCeti.RepresentationTheory.TrivialKernelExtension.Forget
 import Mathlib.RingTheory.Finiteness.Prod
 import Mathlib.RingTheory.Noetherian.Basic
+public import TauCeti.RepresentationTheory.TrivialKernelExtension.Basic
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
 
 /-!
 # Continuous extensions of a representation with trivial action on the kernel

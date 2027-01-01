@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Hessenberg.Basic
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Householder.ColumnReduction
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Householder.ColumnReduction
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.UnitaryTransvection
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Householder reduction to Hessenberg form

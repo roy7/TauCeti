@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Radical.Centralizer
-public import TauCeti.Geometry.Lie.Subgroup.Radical.Conjugation
-public import TauCeti.Topology.Algebra.Group.Units.Conjugation
+import TauCeti.Geometry.Lie.Subgroup.Radical.Conjugation
+import TauCeti.Topology.Algebra.Group.Units.Conjugation
 import TauCeti.LinearAlgebra.Eigenspace.Separation
 import Mathlib.LinearAlgebra.Eigenspace.Zero
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Unipotent action modulo the radical

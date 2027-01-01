@@ -15,6 +15,9 @@ import TauCeti.Analysis.Normed.Module.RelativeApproximation
 import TauCeti.Geometry.Euclidean.Volume.Density
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.MeasureTheory.Function.AreaFormula.Lipschitz
+import TauCeti.Analysis.Normed.Group.RelativeApproximation
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The density theorem for rectifiable sets

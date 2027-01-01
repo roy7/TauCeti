@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Area.PuncturedDisc
+import TauCeti.Geometry.Symplectic.Area.PuncturedDisc
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import Mathlib.Order.CompleteLattice.Finset
+public import TauCeti.Geometry.Symplectic.Area.Basic
 
 /-!
 # Symplectic area on a disc with holes

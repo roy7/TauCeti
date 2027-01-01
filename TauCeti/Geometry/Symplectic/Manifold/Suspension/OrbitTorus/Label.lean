@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Frame.Label
+import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Frame.Label
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.TorusLabel
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.OrbitTorus.NormalFrame
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Family
 import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Nondegenerate
+public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Trivialization
+public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The label of an orbit torus is the label of its return map

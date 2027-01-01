@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Hypergraph.Polyad.TopRegular
+import TauCeti.Combinatorics.Hypergraph.Polyad.TopRegular
 import TauCeti.Combinatorics.Hypergraph.PairColor.Const
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
+public import TauCeti.Combinatorics.Hypergraph.Polyad.Subpolyad
+import TauCeti.Data.Set.PowersetCard
 
 /-!
 # Examples of polyads, subpolyads and top regularity

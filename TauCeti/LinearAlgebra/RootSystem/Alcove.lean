@@ -9,9 +9,10 @@ public import Mathlib.Analysis.Convex.Basic
 import Mathlib.Algebra.Group.Submonoid.Finsupp
 import Mathlib.Data.Int.Interval
 public import TauCeti.LinearAlgebra.RootSystem.Affine.CartanMatrix
-public import TauCeti.LinearAlgebra.RootSystem.Chamber
+import TauCeti.LinearAlgebra.RootSystem.Chamber
 public import TauCeti.LinearAlgebra.RootSystem.CoweightLattice.Basis
 import TauCeti.LinearAlgebra.RootSystem.Dominance
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The fundamental alcove of a base

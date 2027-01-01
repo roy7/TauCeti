@@ -9,6 +9,8 @@ import Mathlib.RingTheory.Jacobson.Ideal
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination
 import TauCeti.NumberTheory.GaloisRepresentation.GaugeChart.Approximation
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # Examples: effective approximation in the gauge charts

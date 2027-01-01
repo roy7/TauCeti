@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Besov
-public import TauCeti.Analysis.Pseudodifferential.Manifold.ChartPatching
+import TauCeti.Analysis.Pseudodifferential.Besov
+import TauCeti.Analysis.Pseudodifferential.Manifold.ChartPatching
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.LocalizedChangeOfVariables
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Basic
+public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Schwartz
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Schwartz
+public import TauCeti.Analysis.Sobolev.BesselPotential.Besov
 
 /-!
 # Hölder–Zygmund and Besov estimates for classical pseudodifferential operators on a manifold

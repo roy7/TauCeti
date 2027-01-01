@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Torsion.Basic
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Torsion.Basic
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+import TauCeti.Topology.PathSpace.Moore.Comparison.HomotopyGroup
+public import TauCeti.Topology.PathSpace.Moore
+public import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Detection of non-torsion higher homotopy groups in cubical homology of double loop spaces

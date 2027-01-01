@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.GenericSection
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.GenericSection
 
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
@@ -17,6 +17,7 @@ import Mathlib.Tactic.Ring
 import TauCeti.Algebra.Module.Torsion.Localization
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.ConvexBody
 import TauCeti.RingTheory.FractionalIdeal.Norm
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Line
 
 /-!
 # Short sections of a hermitian line

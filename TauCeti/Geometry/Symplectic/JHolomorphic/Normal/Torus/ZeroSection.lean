@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Covering.Basic
-public import TauCeti.Analysis.Complex.QuasiPeriodic.Basic
+import TauCeti.Analysis.Complex.QuasiPeriodic.Basic
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
 import Mathlib.Analysis.Convex.Contractible
 import TauCeti.Analysis.Complex.QuasiPeriodic.CauchyRiemann
 import TauCeti.Topology.Covering.Periodic
+public import Mathlib.Algebra.Module.ZLattice.Basic
+public import Mathlib.NumberTheory.Real.Irrational
 
 /-!
 # Unbranched covers of a torus in its normal model lie on the zero section

@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Combinatorics.Tiling.Lozenge.HexGraph
 public import TauCeti.Combinatorics.Tiling.Lozenge.PartitionFunction
-public import TauCeti.Combinatorics.Tiling.Lozenge.Region.Height.FlipConnected
-public import TauCeti.LinearAlgebra.Matrix.Determinant.Reindex
+import TauCeti.Combinatorics.Tiling.Lozenge.Region.Height.FlipConnected
+import TauCeti.LinearAlgebra.Matrix.Determinant.Reindex
 public import Mathlib.LinearAlgebra.Matrix.Permanent
 import Mathlib.GroupTheory.Perm.Cycle.Type
 import TauCeti.LinearAlgebra.Matrix.Determinant.RestrictedLeibniz
+public import TauCeti.Combinatorics.Tiling.Lozenge.Cochain
 
 /-!
 # Kasteleyn matrices of finite regions

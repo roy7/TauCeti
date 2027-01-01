@@ -8,6 +8,7 @@ module
 public import TauCeti.Statistics.Semiparametric.InfluenceFunction
 import TauCeti.Analysis.InnerProductSpace.Gram.ChangeOfFamily
 import TauCeti.Analysis.InnerProductSpace.Gram.Distance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The efficient influence function of a semiparametric model

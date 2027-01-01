@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Geometry.Manifold.ContMDiff.Constructions
 public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
-public import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
 
 /-!
 # Piecewise smooth paths in a manifold

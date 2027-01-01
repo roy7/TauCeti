@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
+import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
 import TauCeti.RingTheory.Ideal.CoprimeCoset
+public import Mathlib.RingTheory.DedekindDomain.SInteger
 
 /-!
 # Reduction of locally integral elements modulo an ideal

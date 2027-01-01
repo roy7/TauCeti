@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Howe.Character
-public import TauCeti.RepresentationTheory.Rep.DirectSum.Character
+import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Howe.Character
+import TauCeti.RepresentationTheory.Rep.DirectSum.Character
 import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Unitary
 import TauCeti.RepresentationTheory.Compact.Semisimple
 import TauCeti.RepresentationTheory.Irreducible.ExternalTensor
@@ -15,6 +15,21 @@ import TauCeti.RepresentationTheory.Semisimple
 import TauCeti.Topology.Algebra.MvPolynomial.MatrixAction
 import TauCeti.Topology.Algebra.UnitaryGroup
 import Mathlib.LinearAlgebra.DirectSum.Finite
+public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Homogeneous.Action
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Combinatorics.Young.Partitions
+import TauCeti.Topology.Algebra.Star.Unitary
+public import TauCeti.RepresentationTheory.Tensor.External
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.Analysis.Complex.Polynomial.Basic
+import TauCeti.RingTheory.MvPolynomial.Finrank
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # Polynomial Howe duality on the compact pair

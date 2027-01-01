@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Map
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Functions on relative period annuli defined by vectors with finite Gauss norm

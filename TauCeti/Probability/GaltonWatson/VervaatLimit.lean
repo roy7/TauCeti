@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
-public import TauCeti.Combinatorics.Tree.Plane.Interpolated.Path
+import TauCeti.Combinatorics.Tree.Plane.Interpolated.Path
 public import TauCeti.Probability.BrownianMotion.Bridge.Standard
 public import TauCeti.Probability.GaltonWatson.ConditionedTree
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace
@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
 import TauCeti.Probability.BrownianMotion.Bridge.Minimum
 import TauCeti.Probability.GaltonWatson.LukasiewiczBridge
+public import TauCeti.Topology.ContinuousMap.Vervaat
 
 /-!
 # Scaling limits of Łukasiewicz paths of size-conditioned trees

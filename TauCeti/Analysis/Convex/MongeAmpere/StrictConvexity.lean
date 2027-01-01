@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Exposed
-public import TauCeti.Analysis.Convex.MongeAmpere.Engulfing
+import TauCeti.Analysis.Convex.MongeAmpere.Engulfing
 import Mathlib.Analysis.Convex.KreinMilman
 import Mathlib.Analysis.Normed.Affine.AddTorsorBases
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
@@ -21,6 +21,10 @@ import TauCeti.Analysis.Convex.Straszewicz
 import TauCeti.Analysis.Normed.Module.Convex
 import TauCeti.MeasureTheory.Measure.Smul
 import TauCeti.Topology.Frontier
+import TauCeti.Analysis.Convex.MongeAmpere.Section
+import TauCeti.Analysis.Convex.MongeAmpere.Affine
+public import TauCeti.Analysis.Convex.MongeAmpere.Basic
+import Mathlib.Analysis.Convex.Continuous
 
 /-!
 # Caffarelli's strict convexity theorem

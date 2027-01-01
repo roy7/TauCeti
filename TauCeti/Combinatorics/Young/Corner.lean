@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
 public import Mathlib.Data.Finset.Max
-public import TauCeti.Combinatorics.Young.Diagram
+import TauCeti.Combinatorics.Young.Diagram
 
 /-!
 # Corners of a Young diagram

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Ext
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Kernel
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Ext
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Kernel
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Basic
+public import TauCeti.Algebra.Module.ProjectiveCover.Support
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Relative projectivity of a standard quotient

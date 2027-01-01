@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Gluing.ParametrizedPair
+import TauCeti.Geometry.Manifold.Morse.Gluing.ParametrizedPair
 public import TauCeti.Geometry.Manifold.Morse.Boundary.DegreeOneHomotopy
 import TauCeti.Geometry.Manifold.Boundary.LocalModels
 import Mathlib.Geometry.Manifold.Metrizable
 import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Topology.Closure
+import TauCeti.Geometry.Manifold.Morse.Stable.ParametrizedPair.Manifold
+public import TauCeti.Geometry.Manifold.Morse.Stable.ParametrizedPair.Basic
+import TauCeti.Geometry.Manifold.Morse.Stable.Breaking
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The ends of the one-dimensional parametrized intersections come in pairs

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.Dominance.Rational
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+public import TauCeti.LinearAlgebra.RootSystem.Chamber
 
 /-!
 # Rational dominance is well founded on the dominant weights

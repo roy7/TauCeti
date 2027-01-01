@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.IntegralMatrix
 import TauCeti.Algebra.Lie.Orthogonal.TypeB.Serre.Relations
 import TauCeti.LinearAlgebra.Matrix.UnipotentCommutator
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Double-bond commutators in the type-B spin carrier

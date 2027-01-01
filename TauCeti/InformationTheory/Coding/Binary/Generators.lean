@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.Coding.Binary.Basic
-public import TauCeti.InformationTheory.Coding.GeneratorParityCheck
+import TauCeti.InformationTheory.Coding.GeneratorParityCheck
+public import TauCeti.InformationTheory.Coding.Matrix
 
 /-!
 # Generator criteria for doubly-even binary codes

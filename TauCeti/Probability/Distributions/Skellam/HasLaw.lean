@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Skellam.Transforms
+import TauCeti.Probability.Distributions.Skellam.Transforms
 
 import TauCeti.Probability.Distributions.Skellam.Cdf
 import TauCeti.Probability.Moments.IntegrableExpMul
+public import TauCeti.Probability.Distributions.Skellam.Basic
+public import Mathlib.Probability.Moments.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Observable formulas for the Skellam distribution

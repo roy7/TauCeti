@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Monodromy.Pullback
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Monodromy.Pullback
 public import TauCeti.AlgebraicTopology.FundamentalGroup.RepresentationAction
+public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Monodromy.Classes
+public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pullback
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Mapping classes acting on finite connected covers

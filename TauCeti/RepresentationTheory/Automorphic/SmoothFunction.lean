@@ -11,6 +11,8 @@ public import TauCeti.Topology.Algebra.Group.LocallyConstant
 import Mathlib.Algebra.Algebra.Subalgebra.Directed
 import Mathlib.RepresentationTheory.Coinduced
 import TauCeti.RepresentationTheory.FunLeft
+import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
 
 /-!
 # Smooth functions of finite level on a product

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.KrullDimension
-public import TauCeti.Order.KrullDimension
+import TauCeti.Order.KrullDimension
 import TauCeti.Topology.KrullDimension.Basic
 
 /-!

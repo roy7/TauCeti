@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.LocallyConvex.WeakSpace
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.SurfaceMeasure
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Morrey
+import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.SurfaceMeasure
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Morrey
 public import TauCeti.Analysis.Sobolev.W1p.Translation
-public import TauCeti.Analysis.Sobolev.W1p.Zero
+import TauCeti.Analysis.Sobolev.W1p.Zero
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Locality
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
 import TauCeti.Geometry.Euclidean.Volume.Measure
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.Basic
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Frontier
+import TauCeti.Analysis.Sobolev.LipschitzDomain.GlobalExtension
+import TauCeti.Analysis.Normed.Lp.ProdLp
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Flat traces on half-discs

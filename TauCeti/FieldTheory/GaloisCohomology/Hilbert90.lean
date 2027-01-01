@@ -7,14 +7,16 @@ module
 
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Hilbert90
 public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Extension
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Extension
 public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Colimit
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.Pi
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Colimit
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.Pi
+import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression
 import TauCeti.FieldTheory.Galois.OpenSubgroup
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Basic
+import TauCeti.FieldTheory.KrullTopology
 
 /-!
 # Hilbert 90 for infinite Galois extensions

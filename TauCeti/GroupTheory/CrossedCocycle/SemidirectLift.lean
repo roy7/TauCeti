@@ -7,9 +7,11 @@ module
 
 public import Mathlib.GroupTheory.Subgroup.Center
 public import TauCeti.Algebra.Group.End
-public import TauCeti.Algebra.Group.Hom.Lift.Cocycle
-public import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.Algebra.Group.Hom.Lift.Cocycle
+import TauCeti.GroupTheory.SemidirectProduct
 public import TauCeti.Topology.Algebra.Group.Semidirect.Product
+public import TauCeti.GroupTheory.CrossedCocycle.Basic
+public import TauCeti.Algebra.Group.Hom.Lift
 
 /-!
 # Lifts to a semidirect product through a central extension of the normal factor

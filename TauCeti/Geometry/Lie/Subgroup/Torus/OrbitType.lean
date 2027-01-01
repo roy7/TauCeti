@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Coadjoint.Height.TangentModel
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
+import TauCeti.Algebra.Lie.Coadjoint.Height.TangentModel
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
+import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
 public import TauCeti.Geometry.Lie.Subgroup.Torus
 public import TauCeti.RepresentationTheory.OrbitSpace
 import TauCeti.Algebra.Lie.Coadjoint
@@ -16,6 +16,12 @@ import TauCeti.Geometry.Lie.Subgroup.CartanChart
 import TauCeti.Geometry.Lie.Subgroup.LieAlgebra.GroupLieAlgebra
 import TauCeti.Geometry.Lie.Subgroup.Torus.Stabilizer
 import TauCeti.RepresentationTheory.ReflectingHyperplane.FundamentalDomain
+public import TauCeti.Algebra.Lie.Coadjoint.Height
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+import TauCeti.Algebra.Lie.InvariantForm.Basic
+public import TauCeti.RepresentationTheory.InvariantForm
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Adjoint stabilizers of torus elements and their root planes

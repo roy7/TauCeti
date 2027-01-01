@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SetTheory.Descriptive.Antichain
+import TauCeti.SetTheory.Descriptive.Antichain
 public import TauCeti.SetTheory.Descriptive.BorelReducibility
 public import TauCeti.SetTheory.Descriptive.GSGraph
 import TauCeti.SetTheory.Descriptive.GZeroDichotomy

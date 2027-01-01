@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Coordinate
-public import TauCeti.Algebra.Lie.Current.NormalOrder.Coordinate
+import TauCeti.Algebra.Lie.Current.NormalOrder.Coordinate
 public import TauCeti.Algebra.Lie.Current.Sugawara.Basic
 
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.TensorProduct.Map
 import TauCeti.RingTheory.LaurentSeries.Multiplication
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coordinate changes of the Segal--Sugawara modes and of Sugawara characters

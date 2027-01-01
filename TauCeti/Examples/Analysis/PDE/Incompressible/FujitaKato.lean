@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.MildSolution.FujitaKato
+import TauCeti.Analysis.PDE.Incompressible.MildSolution.FujitaKato
+public import TauCeti.Analysis.Sobolev.Homogeneous.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Scale invariance of the Fujita–Kato smallness conditions

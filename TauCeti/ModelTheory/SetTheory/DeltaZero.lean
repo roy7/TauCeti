@@ -7,9 +7,10 @@ module
 
 public import Mathlib.ModelTheory.Semantics
 import Mathlib.Tactic.FinCases
-public import TauCeti.ModelTheory.Complexity
+import TauCeti.ModelTheory.Complexity
 public import TauCeti.ModelTheory.SetTheory
-public import TauCeti.ModelTheory.Syntax
+import TauCeti.ModelTheory.Syntax
+public import Mathlib.ModelTheory.Complexity
 
 /-!
 # The Δ₀ formulas of set theory

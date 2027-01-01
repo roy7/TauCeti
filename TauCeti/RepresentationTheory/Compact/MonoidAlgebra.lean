@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Compact.Convolution
-public import TauCeti.RepresentationTheory.Compact.Finite
-import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.RepresentationTheory.Compact.Finite
+public import TauCeti.Algebra.MonoidAlgebra.Basic
 
 /-!
 # Finite group algebras as probability-Haar convolution algebras

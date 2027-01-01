@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
-public import TauCeti.Geometry.Lie.Tangent.Bracket
+import TauCeti.Geometry.Lie.Tangent.Bracket
 public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.WeakWhitney
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.CoveringHom
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Gauge.SurfaceGroup
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.CoveringHom
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Gauge.SurfaceGroup
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Image
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Representation
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Representation
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex.Framed
 public import TauCeti.Geometry.Manifold.Instances.Unitary.Special
 public import TauCeti.Geometry.Symplectic.GaugeModuli.RelationModel.SO3.Basic
@@ -22,6 +22,8 @@ import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Range
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex.GroupCohomology.SurfaceGroup
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer.LieAlgebra
 import TauCeti.Topology.Algebra.GroupAction.Quotient
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Lift
+import TauCeti.Topology.Algebra.UnitaryGroup
 
 /-!
 # Flat `SO(3)`-connections in the class `w₂ ≠ 0`

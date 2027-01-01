@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Matrix.Mul
-public import TauCeti.Analysis.ODE.OneStep.Convergence
+import TauCeti.Analysis.ODE.OneStep.Convergence
 public import TauCeti.Analysis.ODE.RungeKutta.Embedded
 public import TauCeti.Analysis.ODE.RungeKutta.ExplicitEuler
 import Mathlib.LinearAlgebra.Matrix.DotProduct

@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Bicategory.Functor.SigmaOver
 public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
 import TauCeti.CategoryTheory.Functor.Basic
+import Mathlib.Tactic.SetLike
 
 /-!
 # Functoriality of the extension of a pseudofunctor from a slice

@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
 public import Mathlib.LinearAlgebra.CliffordAlgebra.EvenEquiv
 public import Mathlib.LinearAlgebra.QuadraticForm.TensorProduct
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
-public import TauCeti.LinearAlgebra.TensorProduct.Prod
+import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
+import TauCeti.LinearAlgebra.TensorProduct.Prod
 
 /-!
 # The generator dictionary of the dimension-raising equivalence

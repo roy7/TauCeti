@@ -8,12 +8,17 @@ module
 public import TauCeti.Geometry.Manifold.Etale.Proper.Basic
 public import TauCeti.Geometry.Manifold.FullSubcategory
 public import TauCeti.Geometry.Manifold.PullbackGroupoid
-public import TauCeti.Topology.CategoryTheory.Functor.Proper
-public import TauCeti.Topology.CategoryTheory.Groupoid.Constructions
+import TauCeti.Topology.CategoryTheory.Functor.Proper
+import TauCeti.Topology.CategoryTheory.Groupoid.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Pullback
 import TauCeti.Topology.CategoryTheory.Functor.Groupoid
+public import TauCeti.Topology.CategoryTheory.Functor.EssentialEquivalence
+public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Constructions of proper étale Lie groupoids

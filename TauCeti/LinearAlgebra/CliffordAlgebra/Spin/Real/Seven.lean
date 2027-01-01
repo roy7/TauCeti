@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.MonomialGroup.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
+import TauCeti.LinearAlgebra.CliffordAlgebra.MonomialGroup.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Neg
 import TauCeti.GroupTheory.Subgroup.Centralizer
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.OrthogonalBasis
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.OrthogonalBasis
 
 /-!
 # A self-centralizing elementary abelian subgroup of order sixteen in `Spin(7)`

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PDeriv
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PDeriv
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Basic
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Rename
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Rename
 
 import Mathlib.Topology.Instances.Matrix
 import TauCeti.Data.Fin.Basic
@@ -17,6 +17,8 @@ import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.NonUnit
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.OpenQuotient
 import TauCeti.RingTheory.MvPowerSeries.Derivative
 import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Monomial
+public import Mathlib.RingTheory.MvPowerSeries.Derivative
 
 /-!
 # Restricted power-series rings `A⟨T₁, …, T_N⟩` and coefficient plus subrings

@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Star.Matrix.Units
-public import TauCeti.Analysis.CStarAlgebra.Ideal
-public import TauCeti.Analysis.InnerProductSpace.Projection.RankOne
-public import TauCeti.Analysis.InnerProductSpace.RankOne
+import TauCeti.Analysis.CStarAlgebra.Ideal
+import TauCeti.Analysis.InnerProductSpace.Projection.RankOne
+import TauCeti.Analysis.InnerProductSpace.RankOne
 public import TauCeti.Analysis.Normed.Operator.Compact.Calkin
-public import TauCeti.Analysis.Normed.Operator.Compact.Ideal
+import TauCeti.Analysis.Normed.Operator.Compact.Ideal
 public import Mathlib.Analysis.InnerProductSpace.l2Space
 
 /-!

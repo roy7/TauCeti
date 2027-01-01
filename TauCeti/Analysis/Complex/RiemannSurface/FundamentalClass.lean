@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.HomologicalDegree
+import TauCeti.Analysis.Complex.RiemannSurface.HomologicalDegree
 public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
-public import TauCeti.Geometry.Manifold.Degree.Homological
+import TauCeti.Geometry.Manifold.Degree.Homological
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
+public import TauCeti.Analysis.Complex.RiemannSurface.Degree
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Fundamental classes of finite holomorphic maps

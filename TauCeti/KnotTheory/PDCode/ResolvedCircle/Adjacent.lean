@@ -7,6 +7,7 @@ module
 
 public import TauCeti.KnotTheory.PDCode.ResolvedCircle.Basic
 import TauCeti.Logic.Relation
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The circles of two smoothings differing at one crossing

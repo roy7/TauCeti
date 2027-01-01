@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.Continuous
-public import TauCeti.Dynamics.Billiard.Inverse
+import TauCeti.Dynamics.Billiard.Continuous
+import TauCeti.Dynamics.Billiard.Inverse
+public import TauCeti.Dynamics.Billiard.NextCollision
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Oriented-line coordinates of billiard states

@@ -7,10 +7,13 @@ module
 
 public import Mathlib.RingTheory.Polynomial.Basic
 public import TauCeti.RingTheory.PowerSeries.TateAlgebra
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Division
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Division
 import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
 import TauCeti.Analysis.Normed.Ring.Quotient.Principal
 import TauCeti.RingTheory.PowerSeries.Basic
+public import TauCeti.RingTheory.PowerSeries.MulDistinguished
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Weierstrass quotient and remainder as linear maps

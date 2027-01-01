@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.PrimeEnd.Crosscut.TwoSides
-public import TauCeti.Analysis.Complex.PlaneSeparation.Inside
-public import TauCeti.Topology.JordanCurve.Path
+import TauCeti.Analysis.Complex.Conformal.PrimeEnd.Crosscut.TwoSides
+import TauCeti.Analysis.Complex.PlaneSeparation.Inside
+import TauCeti.Topology.JordanCurve.Path
 import TauCeti.Analysis.Normed.Module.FilledHull
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import TauCeti.Analysis.Complex.Conformal.PrimeEnd.Crosscut.Basic
+import TauCeti.Analysis.Complex.PlaneSeparation.JordanCurve
+public import TauCeti.Topology.FilledHull
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Cutting a closed Jordan domain along a crosscut

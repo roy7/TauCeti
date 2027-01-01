@@ -13,6 +13,7 @@ import TauCeti.Analysis.Distribution.SchwartzSpace.PartialFourier
 import TauCeti.Analysis.Pseudodifferential.LinearChange
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Bounds
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace.Prod
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Quantization of coefficients that depend on one factor of a product

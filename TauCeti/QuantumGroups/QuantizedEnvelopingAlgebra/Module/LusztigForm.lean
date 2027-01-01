@@ -12,6 +12,8 @@ import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.BilinearForm
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable.Simple
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Semilinear
 import TauCeti.RingTheory.SimpleModule.Pairing
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Lusztig's form on `V(λ)`

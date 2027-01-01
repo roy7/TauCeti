@@ -8,7 +8,9 @@ module
 public import TauCeti.Geometry.Lie.Subgroup.BalancedProduct
 public import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ShiftingForm
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ShiftingForm
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orbit-reduction identity on `G ×_{G_c} Z`

@@ -13,6 +13,7 @@ import TauCeti.Algebra.Group.Conj
 import TauCeti.GroupTheory.GroupExtension.Basic
 import TauCeti.GroupTheory.Subgroup.Centralizer
 import TauCeti.Logic.Function.Fiber
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Conjugacy classes of the kernel of a group extension

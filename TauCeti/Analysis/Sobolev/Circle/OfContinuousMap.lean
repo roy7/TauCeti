@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Circle.Derivative
-public import TauCeti.Analysis.Sobolev.Circle.Lp
+import TauCeti.Analysis.Sobolev.Circle.Derivative
+import TauCeti.Analysis.Sobolev.Circle.Lp
 public import TauCeti.Analysis.Sobolev.Circle.Rotation
 import TauCeti.Analysis.Fourier.AddCircle
 import TauCeti.Analysis.Fourier.FourierCoeffOn

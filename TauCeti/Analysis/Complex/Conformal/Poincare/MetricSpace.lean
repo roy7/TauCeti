@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.Hyperbolic.Triangle
-public import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Basic
+import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Basic
 public import Mathlib.Topology.MetricSpace.Isometry
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The Poincaré metric space on the complex unit disc

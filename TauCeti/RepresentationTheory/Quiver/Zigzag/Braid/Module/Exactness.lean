@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors, Wentao Li
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Module.Exactness
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.RightProjective
+import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Module.Exactness
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.RightProjective
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Basic
+public import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 
 /-!
 # Exactness of the fixed-term zigzag bimodule tensor actions

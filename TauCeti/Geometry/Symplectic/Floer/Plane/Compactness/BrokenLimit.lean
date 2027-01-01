@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.Bubble.Tree
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.Levels
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.LimitOrbit
+import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.Bubble.Tree
+import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.Levels
+import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.LimitOrbit
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
+public import TauCeti.Geometry.Symplectic.Floer.Plane.CappedAction
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # PSS planes in a closed manifold converge to a broken configuration

@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Trace
 public import TauCeti.Algebra.Order.BigOperators.Majorization.RobinHood
-public import TauCeti.Analysis.Convex.DoublyStochasticMatrix
-public import TauCeti.Analysis.Convex.PermutationOrbit
-public import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+import TauCeti.Analysis.Convex.DoublyStochasticMatrix
+import TauCeti.Analysis.Convex.PermutationOrbit
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
 
 import Mathlib.Analysis.Convex.Mul
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Analysis.Convex.DoublyStochasticMatrix
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
 
 /-!
 # The Schur–Horn theorem

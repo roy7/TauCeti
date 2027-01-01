@@ -11,6 +11,7 @@ import TauCeti.Analysis.Complex.RiemannSurface.LocalNormalForm
 import TauCeti.Analysis.Analytic.Order
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.Complex.Chart
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Exact multiplicity and power coordinates for branch products

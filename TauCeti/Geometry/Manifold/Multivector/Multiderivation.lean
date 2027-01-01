@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
 public import TauCeti.Geometry.Manifold.Multivector.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Differential
+import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Differential
 public import TauCeti.RingTheory.Derivation.Multiderivation
 import TauCeti.Data.Finset.Update
 import TauCeti.Geometry.Manifold.ContMDiff.ContinuousAlternatingMap
@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Covector
 import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
 import TauCeti.Geometry.Manifold.VectorField.Derivation
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # Multivector fields as multiderivations of smooth functions

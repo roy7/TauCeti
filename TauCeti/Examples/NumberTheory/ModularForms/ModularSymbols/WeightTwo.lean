@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.DedekindEta.Nebentypus
+import TauCeti.NumberTheory.ModularForms.DedekindEta.Nebentypus
 public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Period.Map
 public import TauCeti.NumberTheory.ModularForms.Petersson.FiniteIndex
+public import TauCeti.NumberTheory.ModularForms.DedekindEta.Quotient
 
 /-!
 # Checks for weight-two boundary periods at level eleven

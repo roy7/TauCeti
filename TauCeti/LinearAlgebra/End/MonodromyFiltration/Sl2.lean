@@ -7,12 +7,15 @@ module
 
 public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.WeightFiltration
 public import TauCeti.LinearAlgebra.End.MonodromyFiltration.AssociatedGraded
-public import TauCeti.LinearAlgebra.End.MonodromyFiltration.Decomposition
+import TauCeti.LinearAlgebra.End.MonodromyFiltration.Decomposition
 public import TauCeti.LinearAlgebra.End.MonodromyFiltration.Grading
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Algebra.DirectSum.Shift
 import TauCeti.Algebra.Lie.Sl2.TripleOrZero.EigenspaceMap
 import TauCeti.Algebra.Lie.Sl2.Morozov
+import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Spectrum
+import TauCeti.Algebra.Lie.Sl2.Spectrum
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Monodromy filtrations and `𝔰𝔩₂`

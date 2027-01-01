@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Darboux.Basis
+import TauCeti.Geometry.Symplectic.Darboux.Basis
 public import TauCeti.Geometry.Symplectic.Hamiltonian.NondegenerateRankZero
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination
@@ -17,6 +17,8 @@ import TauCeti.Algebra.Lie.Subalgebra.Engel
 import TauCeti.Geometry.Symplectic.Hamiltonian.Hyperbolic
 import TauCeti.Geometry.Symplectic.Plane
 import TauCeti.LinearAlgebra.End.CyclicVector
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The focus-focus block is nondegenerate

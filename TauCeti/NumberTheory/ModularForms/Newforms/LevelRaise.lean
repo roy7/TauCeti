@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Newforms.RingEigenvalue
+import TauCeti.NumberTheory.ModularForms.Newforms.RingEigenvalue
 import TauCeti.NumberTheory.ModularForms.Newforms.EigenFromPrimes
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Eigenvector
+public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
 
 /-!
 # Level-raising bundled good Hecke eigenforms

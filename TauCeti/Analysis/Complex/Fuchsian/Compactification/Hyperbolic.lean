@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Parabolic
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Parabolic
 public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.TraceSq
 
 import TauCeti.Analysis.Complex.Fuchsian.Elliptic.TorsionFree
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+public import Mathlib.Topology.Algebra.Group.Matrix
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Hyperbolic elements of compact Fuchsian quotients

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.GradedDimension
-public import TauCeti.Algebra.Module.ProjectiveCover.Multiplicity
+import TauCeti.Algebra.Module.ProjectiveCover.Multiplicity
 import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
 import TauCeti.RingTheory.Idempotents.Hom
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Idempotent coordinates of simple heads over a general field

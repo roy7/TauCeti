@@ -5,11 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.MixedMoments
-public import TauCeti.Probability.Distributions.Gaussian.Pi
+import TauCeti.Probability.Distributions.Gaussian.MixedMoments
+import TauCeti.Probability.Distributions.Gaussian.Pi
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import TauCeti.Probability.Distributions.Gaussian.IntegrationByParts.Basic
 import TauCeti.MeasureTheory.Integral.Pi
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.MeasureTheory.Constructions.Pi
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Recursion for Gaussian mixed moments

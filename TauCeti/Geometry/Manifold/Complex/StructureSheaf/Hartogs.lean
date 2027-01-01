@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.DiscreteSubset
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.SmoothComparison
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.SmoothComparison
 import TauCeti.Geometry.Manifold.Complex.Hartogs
 import TauCeti.Geometry.Manifold.ModelWithCorners.Perfect
 import TauCeti.Topology.Perfect
+public import Mathlib.Geometry.Manifold.Sheaf.Smooth
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
 
 /-!
 # Hartogs' extension theorem for the holomorphic structure sheaf

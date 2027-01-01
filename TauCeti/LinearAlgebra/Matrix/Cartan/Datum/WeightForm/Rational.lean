@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.BilinearForm.Denominator
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Constructions
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.WeightForm.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Weight forms from rational forms, with the least scale

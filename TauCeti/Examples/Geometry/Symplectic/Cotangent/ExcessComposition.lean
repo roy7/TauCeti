@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Lagrangian.Composition.Clean
-public import TauCeti.Geometry.Symplectic.Lagrangian.Composition.Transverse
+import TauCeti.Geometry.Symplectic.Lagrangian.Composition.Clean
+import TauCeti.Geometry.Symplectic.Lagrangian.Composition.Transverse
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.ModelSpace
 public import TauCeti.Geometry.Manifold.Instances.PUnit
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Geometry.Manifold.SmoothEmbedding.LeftInverse
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Geometry.Manifold.FiberProduct.Clean
+public import TauCeti.Geometry.Manifold.FiberProduct.Manifold
+public import TauCeti.Geometry.Symplectic.Manifold.TwistedProd
+public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Module.FinitePresentation
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Examples: excess and transverse composition through `T*ℝ`

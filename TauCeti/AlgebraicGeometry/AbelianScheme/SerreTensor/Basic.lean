@@ -9,9 +9,13 @@ public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 public import Mathlib.CategoryTheory.Sites.SubcanonicalOver
 public import TauCeti.AlgebraicGeometry.AbelianScheme.BaseChange
 public import TauCeti.AlgebraicGeometry.AbelianScheme.Biproduct
-public import TauCeti.AlgebraicGeometry.AbelianScheme.Idempotent
-public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange.Endomorphism
+import TauCeti.AlgebraicGeometry.AbelianScheme.Idempotent
+import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange.Endomorphism
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp.SerreTensor
+import TauCeti.CategoryTheory.Preadditive.BalancedHom.Projective
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.RightDual.Projector
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Serre tensor construction for abelian schemes

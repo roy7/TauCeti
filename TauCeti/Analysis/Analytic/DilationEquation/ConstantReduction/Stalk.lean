@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.DilationEquation.ConstantReduction.Basic
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Matrix
+import TauCeti.Analysis.Analytic.DilationEquation.ConstantReduction.Basic
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Matrix
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Rescale
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
 
 /-!
 # Nonresonant constant reduction for holomorphic germs

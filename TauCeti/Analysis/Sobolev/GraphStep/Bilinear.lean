@@ -9,9 +9,11 @@ public import TauCeti.Analysis.Sobolev.GraphStep.SobolevEmbedding
 import TauCeti.Analysis.Sobolev.GraphStep.WholeSpace
 import TauCeti.Analysis.Sobolev.WeakDeriv.Bilinear.Holder
 import TauCeti.MeasureTheory.Function.Holder
-import TauCeti.MeasureTheory.Function.Lp.CastMeasure
+public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Analysis.Sobolev.Embedding
+import TauCeti.Data.ENNReal.Holder
 
 /-!
 # Products of vector-valued `W^{1,p}` functions

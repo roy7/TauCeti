@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.FDeriv.CompCLM
-public import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
-public import TauCeti.Analysis.Normed.Operator.Splitting.RangeComplement
+import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
+import TauCeti.Analysis.Normed.Operator.Splitting.RangeComplement
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.LeftInverse
 
 /-!
 # Derivatives of the Lyapunov–Schmidt projections of a family of operators

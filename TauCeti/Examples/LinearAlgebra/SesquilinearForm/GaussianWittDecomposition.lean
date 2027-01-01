@@ -8,7 +8,9 @@ module
 public import Mathlib.Algebra.QuadraticAlgebra.Basic
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Witt.Decomposition
 import TauCeti.Algebra.QuadraticAlgebra.Discriminant
-import TauCeti.Algebra.Ring.Semireal
+public import TauCeti.Algebra.Ring.Semireal
+public import Mathlib.Algebra.Algebra.Rat
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Hermitian planes over `ℚ(i)`: Witt index and norms

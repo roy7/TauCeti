@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.End.TangentSpace
+import TauCeti.AlgebraicGeometry.AbelianVariety.End.TangentSpace
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Equivariant
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Image
 import TauCeti.AlgebraicGeometry.AbelianVariety.Simple
 import TauCeti.LinearAlgebra.Dimension.DivisionRing
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Iso
+public import TauCeti.AlgebraicGeometry.AbelianVariety.TangentSpace
 
 /-!
 # Abelian subvarieties stable under an action by endomorphisms

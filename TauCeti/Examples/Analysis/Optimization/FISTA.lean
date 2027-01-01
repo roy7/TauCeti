@@ -11,6 +11,7 @@ import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Algebra.Order.GroupWithZero.Pow
 import TauCeti.Analysis.Optimization.FISTA.Basic
+import TauCeti.Analysis.Optimization.GradientDescent.StrongConvex
 
 /-!
 # Examples of FISTA

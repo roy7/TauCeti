@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.FiniteHopfModuleCat.RightRigid
 public import TauCeti.Algebra.HopfAlgebra.Module.LeftDual
+public import TauCeti.Algebra.HopfAlgebra.Antipode
 
 /-!
 # Left duals of finite-dimensional Hopf algebra modules

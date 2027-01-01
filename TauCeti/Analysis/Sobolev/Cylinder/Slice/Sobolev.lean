@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.GraphStep.Basic
-public import TauCeti.Analysis.Sobolev.Circle.Derivative
+import TauCeti.Analysis.Sobolev.Circle.Derivative
 public import TauCeti.Analysis.Sobolev.Cylinder.Slice.Fourier
-public import TauCeti.Analysis.Sobolev.Cylinder.WeakDeriv
-public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+import TauCeti.Analysis.Sobolev.Cylinder.WeakDeriv
+import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import TauCeti.Analysis.Fourier.Monomial
+public import TauCeti.Analysis.Sobolev.Cylinder
+import TauCeti.MeasureTheory.Measure.Restrict
 
 /-!
 # Sections of `W^{1,2}` of the cylinder as paths of loops

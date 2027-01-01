@@ -10,6 +10,8 @@ public import TauCeti.Analysis.PDE.Spectrum.Mixed.MinMax
 import TauCeti.Analysis.PDE.Spectrum.Operator.Box
 import TauCeti.Analysis.PDE.Spectrum.Rectangle
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Examples.BoxDomain
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The mixed eigenvalues of `-Δ` on a rectangle, listed by min–max

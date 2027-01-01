@@ -9,13 +9,15 @@ public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 public import Mathlib.Analysis.Calculus.BumpFunction.Normed
 public import Mathlib.Analysis.Convolution
 public import Mathlib.Topology.MetricSpace.Thickening
-public import TauCeti.Analysis.Sobolev.Local.FirstOrder
+import TauCeti.Analysis.Sobolev.Local.FirstOrder
 import TauCeti.Analysis.Calculus.BumpFunction.MeanOscillation
 import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.Ball
 import TauCeti.MeasureTheory.Function.MemLpLoc.Ball
 import TauCeti.MeasureTheory.Integral.Average.InfEDist
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Topology.MetricSpace.Thickening
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+public import TauCeti.MeasureTheory.Function.MemLpLoc
 
 /-!
 # Mean oscillation of critical local Sobolev maps on small balls

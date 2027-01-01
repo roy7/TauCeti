@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.RestrictTranslation
-public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.RestrictTranslation
+import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
 import TauCeti.Algebra.Bialgebra.Hom.Basic
 
 /-!

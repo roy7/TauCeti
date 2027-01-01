@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.CharacterModule
+import TauCeti.Algebra.Module.CharacterModule
 
 import TauCeti.Algebra.Module.CharacterModule.Torsion
 import TauCeti.Algebra.Module.Torsion.EulerQuotient
 import TauCeti.GroupTheory.FiniteAbelian.InvariantFactors
+public import Mathlib.Algebra.Module.CharacterModule
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Self-duality of finite abelian groups

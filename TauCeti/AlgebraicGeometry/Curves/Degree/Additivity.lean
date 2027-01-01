@@ -7,13 +7,20 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import TauCeti.AlgebraicGeometry.Curves.Node.Relative
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.Union
+import TauCeti.AlgebraicGeometry.IntersectionNumber.Union
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 import TauCeti.AlgebraicGeometry.Curves.Node.Reduced
 import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
 import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.Basic
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.Topology.KrullDimension.Finite
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Over
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The degree of a line bundle is the sum of its degrees on the components

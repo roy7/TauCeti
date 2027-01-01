@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.AlmostConjugate
-public import TauCeti.RepresentationTheory.CharacterTable.Determined
-public import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.RepresentationTheory.CharacterTable.Determined
+import TauCeti.RepresentationTheory.Induction.Permutation
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.RepresentationTheory.OfMulAction.Prod
+public import Mathlib.RepresentationTheory.Induced
+public import Mathlib.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Fixed-point counts and equivalence of permutation representations

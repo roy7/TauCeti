@@ -14,6 +14,7 @@ import TauCeti.Analysis.Complex.Conformal.Jordan.Schoenflies
 import TauCeti.Analysis.Complex.PlaneSeparation.Inside
 import TauCeti.Topology.Circle.Lift
 import TauCeti.Topology.Homotopy.Punctured.StarConvex
+import TauCeti.Analysis.Complex.Circle.Basic
 
 /-!
 # Radial degree of a parametrized Jordan curve

@@ -8,8 +8,8 @@ module
 public import Mathlib.LinearAlgebra.Determinant
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Matrix
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Resolving
-public import TauCeti.Algebra.Polynomial.Laurent.Units
-public import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.Resolution
+import TauCeti.Algebra.Polynomial.Laurent.Units
+import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.Resolution
 
 /-!
 # The graded Cartan equivalence

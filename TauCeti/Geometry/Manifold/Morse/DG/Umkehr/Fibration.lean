@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BaseChange
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BaseChange
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Umkehr
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.DirectMap
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Identity
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.DirectMap
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Identity
+import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.TotalSpace
+public import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.RowFinite
+public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr
+public import TauCeti.Geometry.Manifold.Morse.DG.Fibration
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap.Augmentation
+import TauCeti.CategoryTheory.Shift.ShiftMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Umkehr map of a pullback of fibrations

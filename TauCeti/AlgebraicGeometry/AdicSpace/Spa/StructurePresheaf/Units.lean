@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.GlobalSe
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Units
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Units among the sections of the structure presheaf

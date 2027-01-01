@@ -9,6 +9,8 @@ public import Mathlib.Basic.Complex.Basic
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 public import TauCeti.RingTheory.MvPolynomial.LinearSubst
 import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
+import Mathlib.Algebra.MvPolynomial.CommRing
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # A real node with conjugate branches

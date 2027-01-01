@@ -7,8 +7,10 @@ module
 
 public import TauCeti.NumberTheory.Padics.AlgebraicClosure.CoeffRing
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Framed
-public import TauCeti.RepresentationTheory.Continuous.StableLattice.CoeffRing
+import TauCeti.RepresentationTheory.Continuous.StableLattice.CoeffRing
 import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
+import TauCeti.Topology.Algebra.Group.Units
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Conjugating representations over `PadicAlgCl ℓ` into `GL_n(O_E)`

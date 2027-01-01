@@ -16,6 +16,8 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.Sequence
 import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FiniteType
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Extension.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-!
 # Finite-type ideal sheaves and constructible closed subsets

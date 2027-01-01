@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.GradedObject.VecTwisted
 import TauCeti.CategoryTheory.GradedObject.VecTwisted.Gauge
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Torsor
+import TauCeti.CategoryTheory.Linear.FullSubcategory
 
 /-!
 # Monoidal automorphisms of the identity of `Vec^ω_G`

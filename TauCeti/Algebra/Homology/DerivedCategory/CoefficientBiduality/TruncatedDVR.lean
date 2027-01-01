@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DerivedCategory.CoefficientBiduality.Basic
-public import TauCeti.Algebra.Module.DiscreteValuationRing.Reflexive
+import TauCeti.Algebra.Module.DiscreteValuationRing.Reflexive
+public import TauCeti.Algebra.Module.DiscreteValuationRing.Injective
 
 /-!
 # Derived biduality over truncated discrete valuation rings

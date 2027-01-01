@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Sigmoid
+import TauCeti.Analysis.SpecialFunctions.Sigmoid
 public import TauCeti.Statistics.DiscriminantAnalysis.Basic
 public import TauCeti.Statistics.Learning.Risk.RegressionFunction
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
+public import Mathlib.Analysis.SpecialFunctions.Sigmoid
 
 /-!
 # Posterior probabilities from class densities

@@ -8,7 +8,14 @@ module
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.FieldTheory.AlgebraicClosure
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.GlobalDim
-public import TauCeti.CategoryTheory.Semisimple.Character
+import TauCeti.CategoryTheory.Semisimple.Character
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Simple
+public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Rigid
+public import TauCeti.CategoryTheory.Preadditive.Schur
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Biproduct
+public import TauCeti.CategoryTheory.Semisimple.Basic
+import TauCeti.CategoryTheory.Monoidal.Scalar
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # The dimension character and the nonvanishing of the global dimension

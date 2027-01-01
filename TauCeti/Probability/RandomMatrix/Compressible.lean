@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors, Codex
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Compressible.Net
-public import TauCeti.Probability.Moments.SubGaussian.Matrix.SmallBall
-public import TauCeti.Probability.Moments.SubGaussian.Matrix
+import TauCeti.Analysis.InnerProductSpace.Compressible.Net
+import TauCeti.Probability.Moments.SubGaussian.Matrix.SmallBall
+import TauCeti.Probability.Moments.SubGaussian.Matrix
 import TauCeti.Analysis.SpecialFunctions.Choose
+import TauCeti.Probability.Moments.SubGaussian.Basic
+public import TauCeti.Analysis.InnerProductSpace.Compressible
+public import Mathlib.Probability.Moments.SubGaussian
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.CStarAlgebra.Matrix
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Invertibility on compressible vectors

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Plumbing.SpinC
-public import TauCeti.LowDimTopology.Plumbing.Weight.Polarization
+import TauCeti.LowDimTopology.Plumbing.Weight.Polarization
+public import TauCeti.LowDimTopology.Plumbing.Weight.Basic
 
 /-!
 # Spin^c translation equivariance of the plumbing-lattice weight function

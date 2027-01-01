@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Comp
-public import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Topology.MetricSpace.Holder
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Analysis.Holder.IsBigO
 import TauCeti.Analysis.Normed.Operator.Holder
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # Hölder continuity of the top derivative of a composite

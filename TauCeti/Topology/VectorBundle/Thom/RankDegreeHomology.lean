@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.MayerVietoris.RankDegree
-public import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.Topology.VectorBundle.MayerVietoris.RankDegree
+import TauCeti.AlgebraicTopology.Singular.Reduced
 public import TauCeti.Topology.VectorBundle.Orientation.Basic
 import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
 import TauCeti.AlgebraicTopology.Singular.CompactSupport
@@ -14,6 +14,9 @@ import TauCeti.AlgebraicTopology.Singular.MayerVietoris.FiniteUnion
 import TauCeti.Topology.Category.TopCat.Limits.Basic
 import TauCeti.Topology.Connected.PathConnected
 import TauCeti.Topology.VectorBundle.Orientation.ThomClass
+public import TauCeti.Topology.VectorBundle.Thom.Class
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # The homology of the Thom pair in the rank degree

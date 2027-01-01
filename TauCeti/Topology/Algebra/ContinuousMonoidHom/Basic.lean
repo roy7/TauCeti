@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Topology.Algebra.OpenSubgroup
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Algebra.Group.Subgroup.Ker
 public import TauCeti.Algebra.GroupAction.TypeTags
-public import TauCeti.Topology.Algebra.Group.Units
-public import TauCeti.GroupTheory.GroupAction.FixedPoints
-public import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.GroupTheory.OrderOfElement.Basic
 import Mathlib.RingTheory.RootsOfUnity.Basic
 import TauCeti.Topology.Compactness.Compact
+public import Mathlib.GroupTheory.GroupAction.OfQuotient
+public import Mathlib.Tactic.Bound
 
 /-!
 # Continuity of homomorphisms and maps involving subgroups and quotients

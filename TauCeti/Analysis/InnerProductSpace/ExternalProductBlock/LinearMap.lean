@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.ExternalProductBlock.Basic
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.Normed.Operator.Banach
+import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
 
 /-!
 # The external product block of linear maps

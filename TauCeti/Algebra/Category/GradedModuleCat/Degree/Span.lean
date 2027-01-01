@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import TauCeti.Algebra.Category.GradedModuleCat.Abelian
 import TauCeti.Algebra.DirectSum.DegreeTail
 import TauCeti.Algebra.Module.GradedModule.Generated
 import TauCeti.Algebra.Module.GradedModule.Span
+public import TauCeti.Algebra.Category.GradedModuleCat.Basic
+public import TauCeti.Algebra.Module.GradedModule.Quotient
 
 /-!
 # Quotients of graded modules by the pieces in a set of degrees

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.DirichletProblem.Lifting
+import TauCeti.Analysis.PDE.DirichletProblem.Lifting
 public import TauCeti.Analysis.PDE.Regularity.Interior.DivMatrixGradient
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.Euclidean
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
@@ -21,6 +21,11 @@ import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Topology.Instances.Matrix
 import TauCeti.Analysis.PDE.DirichletProblem.Poincare
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Sobolev.W1p.Truncation
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # A Dirichlet harmonic height at a flat boundary

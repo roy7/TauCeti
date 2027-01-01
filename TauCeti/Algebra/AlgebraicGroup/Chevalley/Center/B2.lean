@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Center.Basic
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.B.RankTwo.Transport
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Center.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.B.RankTwo.Transport
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.SimplyConnected
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The centre of the simply connected Chevalley group of type `B₂` in characteristic two

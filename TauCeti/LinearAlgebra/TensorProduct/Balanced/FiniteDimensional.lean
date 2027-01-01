@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basis
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basis
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.RingTheory.Finiteness.Defs
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.Dimension.Finite
 import Mathlib.RingTheory.TensorProduct.Finite
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basic
+public import Mathlib.LinearAlgebra.FreeModule.Basic
 
 /-!
 # Dimensions of balanced tensor products

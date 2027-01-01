@@ -16,6 +16,9 @@ import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Analysis.ODE.Inhomogeneous
 import TauCeti.Analysis.ODE.VariationOfConstants
 import TauCeti.Analysis.SpecialFunctions.Exponential.Vanishing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!
 # Steering a continuous-time linear system

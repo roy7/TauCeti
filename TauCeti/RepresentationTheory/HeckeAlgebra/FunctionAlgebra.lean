@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.HeckeAlgebra.GelfandTrick
-public import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
+import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
 import TauCeti.GroupTheory.Coset.Basic
 
 /-!

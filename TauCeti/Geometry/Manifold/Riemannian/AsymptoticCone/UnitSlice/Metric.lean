@@ -5,14 +5,18 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.SMulGroupoid.Basic
-public import TauCeti.Topology.MetricSpace.AsymptoticCone.Chart.UnitSlice
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
+import TauCeti.Geometry.Manifold.Riemannian.SMulGroupoid.Basic
+import TauCeti.Topology.MetricSpace.AsymptoticCone.Chart.UnitSlice
 import TauCeti.Topology.MetricSpace.AsymptoticCone.Chart.Transition
 import TauCeti.Topology.MetricSpace.AsymptoticCone.Chart.Basic
 import TauCeti.Topology.OpenPartialHomeomorph.EMetric
 import Mathlib.Analysis.InnerProductSpace.Convex
 import TauCeti.Geometry.Manifold.ChartedSpace
+public import TauCeti.Topology.MetricSpace.AsymptoticCone.Topology
+public import TauCeti.Geometry.Manifold.SMulGroupoid.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Action
 
 /-!
 # Round metrics on asymptotic cone unit slices

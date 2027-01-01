@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.ObjectProperty.Approximation.Dimension
-public import TauCeti.CategoryTheory.ObjectProperty.Approximation.Orthogonal
-public import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.AdditiveClosure
+import TauCeti.CategoryTheory.ObjectProperty.Approximation.Dimension
+import TauCeti.CategoryTheory.ObjectProperty.Approximation.Orthogonal
+import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.AdditiveClosure
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
+public import TauCeti.CategoryTheory.ObjectProperty.Approximation
+public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.CategoryTheory.ObjectProperty.HasFiniteResolution.Basic
+public import Mathlib.CategoryTheory.Generator.Basic
 
 /-!
 # Finite additive generators of self-orthogonal subcategories

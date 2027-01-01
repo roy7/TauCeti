@@ -9,8 +9,8 @@ public import Mathlib.Algebra.WithConv
 public import Mathlib.RingTheory.FiniteType
 public import Mathlib.Topology.Algebra.Polynomial
 public import Mathlib.Topology.Homeomorph.Lemmas
-public import TauCeti.Algebra.MvPolynomial.Lift
-public import TauCeti.Topology.Algebra.MvPolynomial.Aeval
+import TauCeti.Algebra.MvPolynomial.Lift
+import TauCeti.Topology.Algebra.MvPolynomial.Aeval
 import TauCeti.Topology.Constructions.Pi
 
 /-!

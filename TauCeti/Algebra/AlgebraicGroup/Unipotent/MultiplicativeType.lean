@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.FieldExtension
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Morphism
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.FieldExtension
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Morphism
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Comodule
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Homomorphisms between unipotent groups and groups of multiplicative type are trivial

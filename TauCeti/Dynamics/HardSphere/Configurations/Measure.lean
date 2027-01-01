@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.HardSphere.Configurations
-public import TauCeti.MeasureTheory.Constructions.Pi.Restriction
+import TauCeti.MeasureTheory.Constructions.Pi.Restriction
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Phase-space symmetries preserving volume

@@ -8,7 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Category.Orbibundle.Tangent
 public import TauCeti.Geometry.Manifold.Etale.Proper.Effective
 public import TauCeti.Geometry.Manifold.Groupoid.Action
-public import TauCeti.Geometry.Manifold.VectorBundle.FrameBundle
+import TauCeti.Geometry.Manifold.VectorBundle.FrameBundle
+public import TauCeti.Topology.VectorBundle.Frame.Bundle
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The action of an orbibundle on its frames

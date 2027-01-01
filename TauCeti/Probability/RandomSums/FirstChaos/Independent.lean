@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomSums.FirstChaos.Diagonal
+import TauCeti.Probability.RandomSums.FirstChaos.Diagonal
 public import TauCeti.Probability.RandomSums.Norm
 public import Mathlib.Probability.HasLaw
 import TauCeti.Analysis.Normed.Group.Submodule
@@ -13,6 +13,7 @@ import TauCeti.Probability.RandomSums.Coordinates
 import TauCeti.Probability.RandomSums.Expansion
 import TauCeti.Probability.RandomSums.Norm.Index
 import TauCeti.Probability.RandomSums.Realization
+public import TauCeti.Probability.RandomSums.FirstChaos.Basic
 
 /-!
 # Diagonal maps between coefficient spaces of independent coordinates

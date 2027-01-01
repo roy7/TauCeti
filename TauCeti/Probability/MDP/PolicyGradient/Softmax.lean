@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Softmax.Basic
-public import TauCeti.Probability.MDP.PolicyGradient.Direct
+import TauCeti.Probability.MDP.PolicyGradient.Direct
+public import TauCeti.Probability.MDP.PolicyGradient.Value
 
 /-!
 # The policy gradient theorem for the softmax parametrization

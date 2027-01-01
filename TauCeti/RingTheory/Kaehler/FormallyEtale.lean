@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
 public import Mathlib.RingTheory.Etale.Kaehler
 public import Mathlib.RingTheory.Kaehler.JacobiZariski
-public import TauCeti.RingTheory.Kaehler.Polynomial
+import TauCeti.RingTheory.Kaehler.Polynomial
 public import Mathlib.RingTheory.RingHom.Etale
 public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 import Mathlib.RingTheory.Etale.Locus

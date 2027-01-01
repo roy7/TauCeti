@@ -11,6 +11,7 @@ import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.InformationTheory.PartitionEntropy.Finite
 import TauCeti.InformationTheory.LabelEntropy.Weighted
 import TauCeti.MeasureTheory.Function.MeasurableSelection
+import TauCeti.MeasureTheory.MeasurableSpace.Sum
 
 /-!
 # Weighted counting for dynamical covers

@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
+public import Mathlib.Topology.VectorBundle.Hom
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.LinearAlgebra.BilinearMap.Multilinear
 
 /-!
 # Degree-two forms as sections of the bundle of bilinear maps

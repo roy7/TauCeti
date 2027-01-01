@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.BaseChange
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Homology
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Map
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Map
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SMul
 -- The coefficient complexes are graded cochain complexes, and the fibration comparison to the
 -- chains on `E` a coefficient pairing cochain map, a graded cochain map followed by the cubical
@@ -18,6 +18,10 @@ import all TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Functor
 import all TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Coefficients
 import all TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Homology
 import all TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.CoefficientPairing.CochainMap
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.From
+public import TauCeti.Topology.PathSpace.Moore.From.Map
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Lifting
+public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Map
 
 /-!
 # Direct maps of Brown models and maps of total spaces

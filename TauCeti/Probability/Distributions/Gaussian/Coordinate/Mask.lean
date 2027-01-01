@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Gaussian.Multivariate
-public import TauCeti.Analysis.Normed.Lp.MeasurableSpace
+import TauCeti.Analysis.Normed.Lp.MeasurableSpace
 import Mathlib.Probability.Distributions.Gaussian.Fernique
+public import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Coordinate-mask integrability under the standard Gaussian measure

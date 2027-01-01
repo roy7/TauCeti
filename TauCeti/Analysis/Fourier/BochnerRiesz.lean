@@ -16,6 +16,12 @@ import TauCeti.Analysis.SpecialFunctions.Beta.OneSubSq
 import TauCeti.Analysis.SpecialFunctions.Bessel.J.Sonine
 import TauCeti.Analysis.SpecialFunctions.Bessel.Zonal.Fourier
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+import TauCeti.Geometry.Euclidean.Volume.Sphere
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Bochner–Riesz functions and their Fourier transform

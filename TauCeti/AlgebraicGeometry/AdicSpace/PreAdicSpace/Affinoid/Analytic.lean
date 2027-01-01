@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyTate
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Discreteness
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Tate charts on the analytic locus of an affinoid

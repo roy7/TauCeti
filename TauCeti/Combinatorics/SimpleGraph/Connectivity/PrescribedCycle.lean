@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Fan
-public import TauCeti.Combinatorics.SimpleGraph.Paths
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Fan
+import TauCeti.Combinatorics.SimpleGraph.Paths
 import TauCeti.Data.Finset.Card
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Connectivity
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Cycles through prescribed vertices

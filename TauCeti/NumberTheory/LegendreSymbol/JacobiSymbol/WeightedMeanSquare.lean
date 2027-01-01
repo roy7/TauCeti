@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.MeanSquare
+import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.MeanSquare
 public import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Algebra.Order.BigOperators.Sum.Union
 import TauCeti.NumberTheory.Chebyshev.ClippedWeights
 import TauCeti.Data.Nat.Prime.Finset
+public import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
 
 /-!
 # Mean squares of truncated quadratic prime sums

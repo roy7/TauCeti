@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Contractible
-public import TauCeti.AlgebraicTopology.Singular.Empty
-public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Finrank
-public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.SerreClass
+import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Finrank
+import TauCeti.AlgebraicTopology.Singular.FilteredSpace.SerreClass
 public import TauCeti.Topology.Order.Sublevel
+import TauCeti.AlgebraicTopology.Singular.Triple.Finrank
+public import TauCeti.AlgebraicTopology.Singular.Triple
+public import Mathlib.Topology.Homotopy.Contractible
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.LinearAlgebra.Dimension.RankNullity
+public import Mathlib.Algebra.Polynomial.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Singular homology of a sublevel pair covering the whole space

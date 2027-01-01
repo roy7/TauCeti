@@ -9,6 +9,8 @@ public import TauCeti.Algebra.AlgebraicGroup.Chevalley.TitsSystem.Split
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Center.Basic
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Weyl
 import TauCeti.GroupTheory.Commutator.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Simplicity of the Chevalley groups

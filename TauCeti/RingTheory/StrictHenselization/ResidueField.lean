@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
-public import TauCeti.RingTheory.StrictHenselization.Henselian
+import TauCeti.RingTheory.StrictHenselization.Henselian
 public import TauCeti.RingTheory.Henselian.Strict
-public import TauCeti.FieldTheory.IsSepClosed
+import TauCeti.FieldTheory.IsSepClosed
 public import TauCeti.RingTheory.StrictHenselization.Etale
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The residue field of the strict henselization

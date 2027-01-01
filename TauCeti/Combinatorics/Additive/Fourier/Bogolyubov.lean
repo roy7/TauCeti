@@ -11,6 +11,8 @@ public import TauCeti.Combinatorics.Additive.Fourier.CharSum
 import Mathlib.Algebra.Module.ZMod
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
 import TauCeti.NumberTheory.AddCharacter.Classification
+import TauCeti.Analysis.Fourier.FiniteAbelian.PontryaginDuality
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Bogolyubov's lemma

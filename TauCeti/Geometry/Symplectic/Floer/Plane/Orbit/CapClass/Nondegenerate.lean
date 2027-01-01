@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.ExponentialDecay.Manifold
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.CapClass
+import TauCeti.Geometry.Symplectic.Floer.Plane.ExponentialDecay.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.CapClass
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Plane.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy of a Floer PSS plane with a nondegenerate end at cap classes of its orbit

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
+import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
 import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange.Composition
 public import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
 public import Mathlib.GroupTheory.GroupAction.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Fundamental group automorphisms along paths

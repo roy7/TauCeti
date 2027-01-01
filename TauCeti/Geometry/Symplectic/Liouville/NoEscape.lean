@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Liouville.CylindricalEnd
-public import TauCeti.Geometry.Symplectic.Manifold.MaximumPrinciple
+import TauCeti.Geometry.Symplectic.Liouville.CylindricalEnd
+import TauCeti.Geometry.Symplectic.Manifold.MaximumPrinciple
 import TauCeti.Analysis.Complex.HorizontalStrip
 import TauCeti.Geometry.Manifold.IntegralCurve.Interval
+public import TauCeti.Geometry.Symplectic.Liouville.LinearAtInfinity
+public import TauCeti.Geometry.Manifold.TangentCone.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # No escape for `J`-holomorphic strips in a Liouville completion

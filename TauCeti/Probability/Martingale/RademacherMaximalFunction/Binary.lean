@@ -13,6 +13,7 @@ import TauCeti.MeasureTheory.Measure.Typeclasses.NoAtoms
 import TauCeti.Probability.Martingale.DyadicApproximation
 import TauCeti.Probability.Martingale.RademacherMaximalFunction.Atomless
 import TauCeti.Probability.Martingale.RademacherMaximalFunction.OnCover
+import TauCeti.Probability.Martingale.Basic
 
 /-!
 # The RMF property on binary models and on the dyadic interval

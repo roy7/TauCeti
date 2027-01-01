@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.Dual.BaseChange
 public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 public import Mathlib.RingTheory.TensorProduct.Finite
-public import TauCeti.LinearAlgebra.Contraction
+import TauCeti.LinearAlgebra.Contraction
 
 /-!
 # The trace of an endomorphism of a finite projective module

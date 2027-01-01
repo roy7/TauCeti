@@ -9,7 +9,8 @@ public import Mathlib.RingTheory.Bialgebra.TensorProduct
 public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
 public import TauCeti.Algebra.Coalgebra.Comodule.Hochschild.Complex
-public import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.Algebra.Coalgebra.BaseChange
 
 /-!
 # Extension of scalars for the Hochschild complex of a comodule

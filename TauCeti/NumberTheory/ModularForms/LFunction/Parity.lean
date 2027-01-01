@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LFunction.Sign
-public import TauCeti.NumberTheory.ModularForms.LFunction.Order
+import TauCeti.NumberTheory.ModularForms.LFunction.Sign
+import TauCeti.NumberTheory.ModularForms.LFunction.Order
 import TauCeti.Analysis.Analytic.Reflection
+public import TauCeti.NumberTheory.ModularForms.Newforms.AnalyticInvariants
+public import TauCeti.NumberTheory.ModularForms.Newforms.SelfDual
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The root number determines the parity of analytic rank

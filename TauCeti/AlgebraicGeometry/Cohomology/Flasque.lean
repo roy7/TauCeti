@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.JacobsonSpace
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Flasque
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Flasque
 public import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
-public import TauCeti.AlgebraicGeometry.Modules.RationalFunctions
-public import TauCeti.Topology.Sheaves.Flasque.Basic
+import TauCeti.AlgebraicGeometry.Modules.RationalFunctions
+import TauCeti.Topology.Sheaves.Flasque.Basic
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
 import TauCeti.Topology.Sheaves.Flasque.FiniteSupport
+public import Mathlib.Topology.Sheaves.Flasque
 
 /-!
 # Flasque sheaves of modules and the cohomology of rational functions

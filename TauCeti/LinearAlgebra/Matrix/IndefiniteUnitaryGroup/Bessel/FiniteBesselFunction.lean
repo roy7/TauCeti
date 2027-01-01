@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Congruence
 public import TauCeti.RepresentationTheory.Automorphic.Bessel.FiniteCorrelation
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The finite Bessel function of a congruence subgroup

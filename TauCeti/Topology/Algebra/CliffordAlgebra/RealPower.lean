@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.RealPower
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Complexification
+import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.RealPower
+import TauCeti.Topology.Algebra.CliffordAlgebra.Complexification
+import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Adjoint
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+public import TauCeti.Analysis.Matrix.LeftMulMatrixRpow
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Complexification
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 
 /-!
 # Continuity of the real powers of `g† g`

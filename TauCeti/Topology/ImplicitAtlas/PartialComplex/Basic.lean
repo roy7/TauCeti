@@ -12,11 +12,11 @@ public import Mathlib.CategoryTheory.Linear.FunctorCategory
 public import Mathlib.Topology.Sheaves.KSheaf
 public import TauCeti.Algebra.Category.ModuleCat.Invariants
 public import TauCeti.Algebra.Homology.Embedding.Restriction.Shift
-public import TauCeti.Algebra.Homology.Linear
+import TauCeti.Algebra.Homology.Linear
 public import TauCeti.Algebra.Homology.OrderedCech.IntervalDiagram
 public import TauCeti.AlgebraicTopology.Singular.EquivariantChains
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Representation
-public import TauCeti.RepresentationTheory.Pi.External
+import TauCeti.RepresentationTheory.Pi.External
 public import TauCeti.Topology.Category.TopPair.Action
 public import TauCeti.Topology.ImplicitAtlas.DeformationSpace.Basic
 import TauCeti.Algebra.BigOperators.Finset.SDiff

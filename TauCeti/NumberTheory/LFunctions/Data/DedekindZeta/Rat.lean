@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Data.Comparison
+import TauCeti.NumberTheory.LFunctions.Data.Comparison
 public import TauCeti.NumberTheory.LFunctions.Data.DedekindZeta
 public import TauCeti.NumberTheory.LFunctions.Data.RiemannZeta
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.Rat
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Dedekind zeta card of `ℚ`

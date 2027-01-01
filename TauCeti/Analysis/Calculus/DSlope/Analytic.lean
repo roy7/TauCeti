@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DSlope.Basic
+import TauCeti.Analysis.Calculus.DSlope.Basic
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import TauCeti.Analysis.Analytic.Constructions
 import TauCeti.Analysis.Analytic.MultiIndex.CoordinateDivision
+public import Mathlib.Analysis.Calculus.DSlope
 
 /-!
 # Analytic coordinate divided differences

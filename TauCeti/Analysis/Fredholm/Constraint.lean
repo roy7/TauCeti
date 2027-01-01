@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Quotient
-public import TauCeti.Analysis.Fredholm.Prod
+import TauCeti.Analysis.Fredholm.Prod
 import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 import Mathlib.Analysis.Normed.Operator.Prod
 import Mathlib.LinearAlgebra.Isomorphisms
@@ -15,6 +15,9 @@ import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.LinearAlgebra.Exact
 import TauCeti.LinearAlgebra.Prod
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import Mathlib.Analysis.Normed.Operator.Basic
 
 /-!
 # Linearizations extended by finitely many constraints

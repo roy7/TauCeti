@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Strassmann
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Strassmann
 public import Mathlib.Algebra.MvPolynomial.Eval
 public import Mathlib.Order.Filter.TendstoCofinite
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+public import TauCeti.RingTheory.PowerSeries.GaussNorm
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Polynomial intersections on a closed ultrametric disc

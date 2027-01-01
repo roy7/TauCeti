@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.HalfAlgebra.Crystal.Grading
+import TauCeti.QuantumGroups.HalfAlgebra.Crystal.Grading
 public import TauCeti.RepresentationTheory.Crystal.Basis.ResidueClass
+public import TauCeti.QuantumGroups.HalfAlgebra.Crystal.Operators
 
 /-!
 # Kashiwara's lattice `L(∞)` of the half algebra and the set `B(∞)`

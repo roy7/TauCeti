@@ -5,10 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Convex.Exposed
+import TauCeti.Analysis.Convex.Exposed
 public import TauCeti.Analysis.Convex.Polyhedron.Basic
-public import TauCeti.LinearAlgebra.AffineSpace.Codimension
+import TauCeti.LinearAlgebra.AffineSpace.Codimension
 import TauCeti.LinearAlgebra.AffineSpace.Span
+public import Mathlib.Analysis.Convex.Exposed
+import TauCeti.Analysis.Convex.Intrinsic
+public import Mathlib.Analysis.Convex.Intrinsic
 
 /-!
 # Relative interiors and boundaries of polyhedra

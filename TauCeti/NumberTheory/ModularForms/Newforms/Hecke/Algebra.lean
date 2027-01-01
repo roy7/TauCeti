@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
-public import TauCeti.Algebra.Algebra.Pi
+import TauCeti.Algebra.Algebra.Pi
 import TauCeti.LinearAlgebra.End.Adjoin
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.Hecke.Stability
+import TauCeti.NumberTheory.ModularForms.Newforms.Nebentypus
+import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.RingEigenvalue
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
+import TauCeti.NumberTheory.ModularForms.SturmBound
 
 /-!
 # Complex characters of the newspace Hecke algebra

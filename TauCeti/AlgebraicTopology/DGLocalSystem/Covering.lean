@@ -10,9 +10,10 @@ public import TauCeti.AlgebraicTopology.DGLocalSystem.Fibration
 public import TauCeti.AlgebraicTopology.LocalCoefficient.Covering
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Augmentation
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.TotallyDisconnected
-public import TauCeti.Topology.Circle.DoubleCover
+import TauCeti.Topology.Circle.DoubleCover
 public import TauCeti.Topology.Covering.AddCircle
 public import TauCeti.Topology.PathSpace.Moore.Covering
+public import TauCeti.Topology.Circle.Degree
 
 /-!
 # The DG local system of a covering map

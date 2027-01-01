@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.SpecialFunctions.Matern
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Probability.RandomField.Matern.Spectral
+import TauCeti.Probability.Distributions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The small-lag order of the Matérn correlation

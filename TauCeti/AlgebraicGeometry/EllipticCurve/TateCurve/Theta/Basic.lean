@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Field.ZPowers
+import TauCeti.Analysis.Normed.Field.ZPowers
 public import Mathlib.Analysis.Normed.Group.Ultra
 public import Mathlib.Topology.Algebra.InfiniteSum.Defs
 import TauCeti.Data.Int.MulPred
@@ -13,6 +13,7 @@ import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.Topology.Algebra.InfiniteSum.NatInt
 import Mathlib.Algebra.Ring.GeomSum
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.Analysis.Normed.Field.Basic
 
 /-!
 # The theta function of the Tate curve

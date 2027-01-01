@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.Enumerative.Bell
-public import TauCeti.Combinatorics.Enumerative.Stirling.Binomial
+import TauCeti.Combinatorics.Enumerative.Stirling.Binomial
+public import Mathlib.Combinatorics.Enumerative.Stirling
 
 /-!
 # Bell numbers as row sums of Stirling numbers

@@ -17,6 +17,7 @@ import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Periodicity
 import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Product
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Cosecant.Strip
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Watson's expansion of `θ₂(0)θ₃θ₄/θ₂`

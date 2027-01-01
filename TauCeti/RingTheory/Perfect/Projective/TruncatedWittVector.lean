@@ -14,6 +14,7 @@ import TauCeti.Algebra.Module.Projective.Nilpotent
 import TauCeti.RingTheory.Flat.Ideal
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.Perfect.Projective.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Frobenius modules over truncated Witt vectors are projective

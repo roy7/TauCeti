@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Selmer.Isogeny.Unramified
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.SelmerStructure.RestrictedLocalization
+import TauCeti.RepresentationTheory.Homological.ContCohomology.SelmerStructure.RestrictedLocalization
+public import TauCeti.Topology.Algebra.RestrictedProduct.Diagonal
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Restricted localization for an isogeny

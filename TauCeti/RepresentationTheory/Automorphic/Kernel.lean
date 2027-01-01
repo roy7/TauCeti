@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.MeasureTheory.Group.FundamentalDomain
 public import Mathlib.MeasureTheory.Group.Integral
-public import TauCeti.Topology.Algebra.InfiniteSum.Automorphize
+import TauCeti.Topology.Algebra.InfiniteSum.Automorphize
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Unfolding
 import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
 import TauCeti.Topology.LocallyFinite.Basic

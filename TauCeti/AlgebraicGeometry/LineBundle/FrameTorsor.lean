@@ -6,16 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.Subsheaf
-public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Prestack
-public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Prestack
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
 public import TauCeti.AlgebraicGeometry.LineBundle.Class
-public import TauCeti.AlgebraicGeometry.LineBundle.Cocycle
-public import TauCeti.AlgebraicGeometry.LineBundle.Endomorphisms
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Fpqc
+import TauCeti.AlgebraicGeometry.LineBundle.Cocycle
+import TauCeti.AlgebraicGeometry.LineBundle.Endomorphisms
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Fpqc
 public import TauCeti.AlgebraicGeometry.Sites.Big.GmGrp
 public import TauCeti.CategoryTheory.Sites.Descent.LocalIsomorphisms
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Basic
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Basic
+import TauCeti.AlgebraicGeometry.Sites.Big.Sheaf.Basic
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Basic
+public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Basic
+import TauCeti.CategoryTheory.Sites.Over.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The frame torsor of an invertible sheaf

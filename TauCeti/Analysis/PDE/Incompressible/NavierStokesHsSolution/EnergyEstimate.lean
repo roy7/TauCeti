@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.NavierStokesHsSolution.Existence
+import TauCeti.Analysis.PDE.Incompressible.NavierStokesHsSolution.Existence
 import TauCeti.Analysis.ODE.ScalarComparison
+public import TauCeti.Analysis.PDE.Incompressible.NavierStokesHsSolution
 
 /-!
 # The `Hˢ` energy estimate along `Hˢ` solutions of the Navier–Stokes and Euler equations

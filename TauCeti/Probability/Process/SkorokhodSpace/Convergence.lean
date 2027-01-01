@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.UniformSpace.LocallyUniformConvergence
-public import TauCeti.Probability.Process.SkorokhodSpace.LogConvergence
+import TauCeti.Probability.Process.SkorokhodSpace.LogConvergence
 public import TauCeti.Probability.Process.SkorokhodSpace.StepPath
 public import TauCeti.Probability.Process.SkorokhodSpace.TimeChange
 
@@ -19,6 +19,9 @@ import TauCeti.Topology.Order.Cadlag.Jumps
 import TauCeti.Topology.Order.Monotone.GeneralizedInverse
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+import TauCeti.Probability.Process.SkorokhodSpace.LogSlope.Limit
+public import TauCeti.Probability.Process.SkorokhodSpace.Topology
+import TauCeti.Topology.Order.Cadlag
 
 /-!
 # J1 convergence by uniformly small time changes

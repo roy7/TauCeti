@@ -6,7 +6,7 @@ Authors: Richard Eager, The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.Gap
-public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.BaseChange
+import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.BaseChange
 import TauCeti.Algebra.Algebra.Tower
 
 /-!

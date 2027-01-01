@@ -8,9 +8,12 @@ module
 public import TauCeti.NumberTheory.LocalField.Anabelian.NumericalInvariants
 public import TauCeti.Topology.Algebra.Group.DerivedSeries
 public import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Basic
-public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
+import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
 import TauCeti.Topology.Algebra.Group.ContinuousAut.Characteristic
 import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Conjugacy
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Inertia and wild inertia from a topological group

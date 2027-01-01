@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Algebra.Category.Ring.Basic
 public import Mathlib.RingTheory.RingHom.Flat
-public import TauCeti.RingTheory.Localization.Isomorphism
+import TauCeti.RingTheory.Localization.Isomorphism
 import Mathlib.Algebra.Category.Ring.EqualizerPushout
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+public import Mathlib.RingTheory.FinitePresentation
 
 /-!
 # Principal neighbourhoods for flat ring epimorphisms

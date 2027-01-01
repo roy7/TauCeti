@@ -10,6 +10,7 @@ public import TauCeti.GroupTheory.GroupAlgGeom.EquationallyNoetherian
 public import TauCeti.GroupTheory.GroupAlgGeom.Zariski
 public import Mathlib.Topology.NoetherianSpace
 import TauCeti.Topology.NoetherianSpace.Decomposition
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Noetherian Zariski topologies and irreducible components

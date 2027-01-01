@@ -6,11 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.WorkedExamples.DyadicSqrt.Five.SquareClass
-public import TauCeti.NumberTheory.LocalField.WorkedExamples.DyadicSqrt.Five.StiefelWhitney
+import TauCeti.NumberTheory.LocalField.WorkedExamples.DyadicSqrt.Five.StiefelWhitney
 import TauCeti.Data.ZMod.Two
 import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Evens.Kummer.Value
 import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Transfer
 import TauCeti.NumberTheory.LocalField.MultiplicativeGroup
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Cup.PadicTwo
+import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.QuadraticExtension
+public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Class
+public import TauCeti.FieldTheory.GaloisCohomology.EvensNorm
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.CupNorm
+public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Basic
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Transfer
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The relative Stiefel–Whitney calculation on all square classes of `ℚ₂(√5)`

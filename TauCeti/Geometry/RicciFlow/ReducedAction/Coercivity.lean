@@ -13,6 +13,8 @@ import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Distance.Energy
 import TauCeti.Topology.ContinuousMap.Ascoli
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Geometry.Manifold.Riemannian.ArcLength
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 
 /-!
 # Reduced action bounds and compactness of paths

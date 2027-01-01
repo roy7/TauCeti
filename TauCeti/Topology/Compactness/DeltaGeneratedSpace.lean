@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Compactness.DeltaGeneratedSpace
-public import TauCeti.Analysis.Normed.Module.Ball.Retraction
-public import TauCeti.Topology.Convenient.GeneratedBy
+import TauCeti.Analysis.Normed.Module.Ball.Retraction
+import TauCeti.Topology.Convenient.GeneratedBy
 
 /-!
 # Delta-generated closed balls

@@ -7,15 +7,16 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Laplacian
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-public import TauCeti.Analysis.Matrix.Contraction
-public import TauCeti.Topology.Algebra.Module.Trace
-public import TauCeti.Analysis.PDE.Regularity.Hessian.ConstantCoefficient
+import TauCeti.Analysis.Matrix.Contraction
+import TauCeti.Topology.Algebra.Module.Trace
+import TauCeti.Analysis.PDE.Regularity.Hessian.ConstantCoefficient
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
 import TauCeti.Analysis.Sobolev.Wkp.Classical
 import TauCeti.Analysis.Sobolev.Wkp.Density
 import TauCeti.Analysis.Sobolev.Wkp.Laplacian
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.Lp.Trace
+import TauCeti.Analysis.PDE.Regularity.Hessian.Lp
 
 /-!
 # The Calderón–Zygmund estimate for strong solutions in `W^{2,p}` of the whole space

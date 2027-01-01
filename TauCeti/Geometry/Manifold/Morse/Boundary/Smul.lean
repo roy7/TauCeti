@@ -8,6 +8,11 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedChainComplex
 public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Smul
 public import TauCeti.Geometry.Manifold.Morse.ScalarComposition
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Perturbation
+import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral Morse complex of a positive multiple of a Morse function

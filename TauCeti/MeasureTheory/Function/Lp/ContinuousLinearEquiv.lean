@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Invertible
-public import TauCeti.MeasureTheory.Function.Lp.Basic
+import TauCeti.MeasureTheory.Function.Lp.Basic
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 
 /-!
 # Postcomposition on `Lᵖ` by continuous linear equivalences

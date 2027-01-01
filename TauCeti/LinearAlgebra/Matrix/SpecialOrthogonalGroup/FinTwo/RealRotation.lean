@@ -11,6 +11,7 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.LinearAlgebra.UnitaryGroup
 public import Mathlib.RingTheory.Complex
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.FinTwo
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Plane rotations in complex and Euclidean coordinates

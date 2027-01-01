@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Maps.Strict.Module
-public import TauCeti.Analysis.Normed.Operator.RingOpNorm
-public import TauCeti.Topology.MetricSpace.Algebra
+import TauCeti.Analysis.Normed.Operator.RingOpNorm
+import TauCeti.Topology.MetricSpace.Algebra
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+public import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
+import TauCeti.Topology.Algebra.OpenMapping.Henkel
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Quantitative mapping theorems over Tate rings

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.CohenMacaulay.RegularSequence
+import TauCeti.RingTheory.CohenMacaulay.RegularSequence
+public import TauCeti.RingTheory.CohenMacaulay.Basic
 
 /-!
 # Quotients of the expected dimension

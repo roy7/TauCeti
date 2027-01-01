@@ -13,9 +13,9 @@ public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.RepresentationTheory.Invariants
 public import TauCeti.Algebra.MonoidAlgebra.CyclicTwo
-public import TauCeti.Data.ZMod.MonoidHomEquiv
-public import TauCeti.LinearAlgebra.Eigenspace.Separation
-public import TauCeti.LinearAlgebra.Pi.NegFunLeft
+import TauCeti.Data.ZMod.MonoidHomEquiv
+import TauCeti.LinearAlgebra.Eigenspace.Separation
+import TauCeti.LinearAlgebra.Pi.NegFunLeft
 
 /-!
 # Three particles on a line: the reflection symmetry and the normal modes

@@ -7,6 +7,28 @@ module
 
 public import TauCeti.Combinatorics.CombinatorialMap.SuccessorClosure.Quadrangulation
 public import TauCeti.Examples.Combinatorics.CombinatorialMap.SuccessorClosure.Closure
+import TauCeti.Combinatorics.CombinatorialMap.SuccessorClosure.Vertex
+import TauCeti.Combinatorics.CombinatorialMap.PlaneTree
+import TauCeti.Combinatorics.TreeWalk.Leading
+import TauCeti.Combinatorics.TreeWalk.Relabeling
+import TauCeti.Data.List.FindIdx
+import TauCeti.Combinatorics.TraceWord.Counting
+import TauCeti.GroupTheory.TriangleGroup.PermutationRepresentation
+import TauCeti.GroupTheory.Perm.Centralizer.Basic
+import TauCeti.Data.List.Commutation
+import TauCeti.Combinatorics.Enumerative.DyckWord
+import TauCeti.Algebra.FreeMonoid.Basic
+import TauCeti.Data.List.OfFn
+import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
+import TauCeti.Combinatorics.NoncrossingPartition.Catalan
+import TauCeti.GroupTheory.Perm.SwapFactors
+import TauCeti.Data.Finset.Iterate
+import TauCeti.Algebra.Group.Hom.Defs
+import TauCeti.GroupTheory.GroupAction.Transitive
+import TauCeti.GroupTheory.Perm.PermCongr
+import TauCeti.Data.Int.Cast.Basic
+import TauCeti.Data.Finset.Basic
+import TauCeti.Data.Finset.Card
 
 /-!
 # Examples of quadrangulations obtained by closing labelled maps

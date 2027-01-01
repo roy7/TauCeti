@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.GradedAlgebra.QuadraticCover.Basic
-public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Square
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Square
+public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Grading
 
 /-!
 # The first three components of the canonical quadratic cover

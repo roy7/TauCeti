@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Charpoly.ToMatrix
-public import TauCeti.Algebra.Group.Conj
-public import TauCeti.LinearAlgebra.Charpoly.Semisimple
+import TauCeti.Algebra.Group.Conj
+import TauCeti.LinearAlgebra.Charpoly.Semisimple
+public import Mathlib.LinearAlgebra.Semisimple
 
 /-!
 # Conjugacy of semisimple matrices

@@ -8,6 +8,11 @@ module
 public import Mathlib.LinearAlgebra.Dimension.RankNullity
 public import TauCeti.Algebra.Category.LieModuleCat.EssentiallySmall
 public import TauCeti.CategoryTheory.GrothendieckGroup.Split
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The dimension of virtual finite Lie modules

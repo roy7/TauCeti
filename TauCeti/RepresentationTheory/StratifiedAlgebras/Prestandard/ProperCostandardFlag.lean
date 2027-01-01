@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.FilteredOrthogonality
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.FilteredOrthogonality
 import TauCeti.Algebra.Module.ProjectiveCover.Socle
 import TauCeti.CategoryTheory.Exact.ExtOrthogonal
 import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Extension
 import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Adapted
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Orthogonality
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Flag.Basic
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Basic
+import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Support
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import Mathlib.Algebra.Category.ModuleCat.Colimits
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Recognizing proper costandard flags by first extensions

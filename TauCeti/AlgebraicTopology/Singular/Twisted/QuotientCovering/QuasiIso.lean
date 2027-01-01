@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.EquivariantMap
+import TauCeti.AlgebraicTopology.Singular.Twisted.EquivariantMap
 import Mathlib.Algebra.Homology.DerivedCategory.KProjective
 import TauCeti.RepresentationTheory.Rep.LeftRegularTensor
+public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Basic
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.EquivariantMap
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
 
 /-!
 # Homology isomorphisms of quotient covers and local coefficients

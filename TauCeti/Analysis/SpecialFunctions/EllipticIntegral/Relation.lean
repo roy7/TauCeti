@@ -5,10 +5,12 @@ Authors: Tau Ceti
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.ModulusDerivative
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.ModulusDerivative
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.SpecialFunctions.Sqrt
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Elementary
+public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Legendre
 
 /-!
 # Legendre's relation

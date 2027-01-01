@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.TensorSections
+import TauCeti.AlgebraicGeometry.Modules.Pullback.TensorSections
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
+public import TauCeti.CategoryTheory.Monoidal.TensorPow.MonoidalFunctor
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
 
 /-!
 # Pull-back of sections twisted by the powers of a sheaf of modules

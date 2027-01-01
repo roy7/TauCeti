@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.Projective
-public import TauCeti.Algebra.Homology.Boundaries
-public import TauCeti.LinearAlgebra.FreeModule.PID
+import TauCeti.Algebra.Homology.Boundaries
+import TauCeti.LinearAlgebra.FreeModule.PID
 import TauCeti.Algebra.Homology.Split
+public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
+public import Mathlib.RingTheory.Ideal.Span
 
 /-!
 # Complexes of projective modules over a principal ideal domain

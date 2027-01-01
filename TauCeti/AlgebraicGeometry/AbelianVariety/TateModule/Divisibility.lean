@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Divisibility
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Divisibility
 public import TauCeti.AlgebraicGeometry.AbelianVariety.TateModule.Basic
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Etale
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Divisibility of geometric points and of Tate maps

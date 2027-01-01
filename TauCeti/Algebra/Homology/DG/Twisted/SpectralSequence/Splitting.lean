@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.Complex
 public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.Algebra.Homology.DG.Module.Right.Cohomology
+import TauCeti.Algebra.Homology.DG.Module.Right.Cohomology
 public import TauCeti.Algebra.Homology.DG.Module.Right.Hom.Cohomology
 
 /-!

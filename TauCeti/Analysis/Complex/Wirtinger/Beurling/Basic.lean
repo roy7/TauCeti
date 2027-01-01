@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.MihlinHormander
+import TauCeti.Analysis.Fourier.MihlinHormander
 import Mathlib.Analysis.Normed.Operator.Extend
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Homogeneous
+public import TauCeti.Analysis.Fourier.L2Multiplier.Basic
 
 /-!
 # The Beurling operator on Lp

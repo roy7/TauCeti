@@ -12,6 +12,8 @@ import Mathlib.RingTheory.Regular.Flat
 import Mathlib.RingTheory.Smooth.Flat
 import TauCeti.RingTheory.AdicCompletion.Regular.Basic
 import TauCeti.RingTheory.AdjoinRoot.RegularSequence
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The Taylor equalizer of an étale algebra over a `Λ`-ring

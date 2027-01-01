@@ -7,9 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.FormalScheme.Coherent.Pushforward
 public import TauCeti.AlgebraicGeometry.FormalScheme.FormalSupport.Coherent
-public import TauCeti.AlgebraicGeometry.FormalScheme.Noetherian
-public import TauCeti.CategoryTheory.GrothendieckGroup.Devissage
+import TauCeti.AlgebraicGeometry.FormalScheme.Noetherian
+import TauCeti.CategoryTheory.GrothendieckGroup.Devissage
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.FormalSupport
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Closure
 
 /-!
 # Dévissage for formally supported coherent modules

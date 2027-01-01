@@ -13,6 +13,7 @@ import TauCeti.Analysis.PDE.Incompressible.BiotSavart.Planar
 import TauCeti.Analysis.PDE.Incompressible.VolumePreservation
 import TauCeti.Dynamics.Flow.LogLipschitz
 import TauCeti.Dynamics.Flow.Transport
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # The flow of a planar velocity with bounded integrable vorticity

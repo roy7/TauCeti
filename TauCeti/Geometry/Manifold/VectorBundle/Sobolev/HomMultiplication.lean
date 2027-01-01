@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Hom
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich
-public import TauCeti.Analysis.Sobolev.W1p.CompactMultiplication.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich
+import TauCeti.Analysis.Sobolev.W1p.CompactMultiplication.Basic
+import TauCeti.Analysis.Sobolev.Wkp.FiniteCover
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Transfer
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
+import TauCeti.Analysis.Normed.Operator.Restrict
+import TauCeti.Analysis.Normed.Operator.Compact.Pi
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import TauCeti.Analysis.Normed.Operator.Bilinear
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compact multiplication by rough sections of a real hom bundle

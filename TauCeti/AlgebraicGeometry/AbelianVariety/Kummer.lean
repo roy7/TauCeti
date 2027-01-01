@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Etale
+import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Etale
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Points.Cohomology
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
 import TauCeti.RepresentationTheory.Homological.ContCohomology.DeltaNaturality
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
 
 /-!
 # The Kummer sequence of an isogeny of abelian varieties

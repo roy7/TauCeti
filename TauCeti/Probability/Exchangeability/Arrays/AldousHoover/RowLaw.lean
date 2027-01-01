@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.AldousHoover.Basic
+import TauCeti.Probability.Exchangeability.Arrays.AldousHoover.Basic
 public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
-public import TauCeti.Probability.Exchangeability.MixedIID.Basic
+import TauCeti.Probability.Exchangeability.MixedIID.Basic
 public import TauCeti.Probability.Process.Array.AldousHoover.RowLaw
 -- Non-public: the canonical conditionally i.i.d. law, the mixture representation and its
 -- injectivity are used only inside proofs.
@@ -15,6 +15,7 @@ import TauCeti.Probability.Exchangeability.ConditionallyIID.Construct
 import TauCeti.Probability.Exchangeability.ConditionallyIID.Map
 import TauCeti.Probability.Exchangeability.MixedIID.Mixture
 import TauCeti.MeasureTheory.Measure.Mixture.Injective
+import TauCeti.Probability.Process.PathLaw.Array
 
 /-!
 # Row directing measures of separate Aldous--Hoover codings

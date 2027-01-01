@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.Monoidal.ChangeOfRings
 public import TauCeti.Algebra.Homology.Adjunction
-public import TauCeti.Algebra.Homology.Bifunctor.TwoTermSupport
+import TauCeti.Algebra.Homology.Bifunctor.TwoTermSupport
+public import TauCeti.Algebra.Homology.Bifunctor.Single
+public import TauCeti.Algebra.Homology.Bifunctor.Basic
 
 /-!
 # Degreewise extension of scalars on module cochain complexes

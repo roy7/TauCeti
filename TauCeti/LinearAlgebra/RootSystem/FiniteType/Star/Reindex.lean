@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.Classification
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.Components
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.UniqueBranch
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.TypeA
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.Classification
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.Components
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.UniqueBranch
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.TypeA
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.Basic
+import TauCeti.Combinatorics.SimpleGraph.BranchComponents
+import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
+import TauCeti.LinearAlgebra.RootSystem.Classification
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
 
 /-!
 # Reindexing a simply-laced branch diagram onto a star

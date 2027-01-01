@@ -15,8 +15,12 @@ import TauCeti.Algebra.Algebra.PeriodicSequences.Perfect
 import TauCeti.Algebra.Algebra.PeriodicSequences.Splitting
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Line.Koszul
 import TauCeti.GroupTheory.Torsion.Basic
-import TauCeti.RingTheory.Perfectoid.PadicTest.RootSystem.Basic
+public import TauCeti.RingTheory.Perfectoid.PadicTest.RootSystem.Basic
 import TauCeti.RingTheory.Perfectoid.PadicTest.FlatBaseChange
+public import TauCeti.RingTheory.Perfectoid.PadicTest.Quotient
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Root systems of a unit of a `p`-adic test form a line

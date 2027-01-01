@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.Tail.ConditionalLaw.Basic
-public import TauCeti.MeasureTheory.Integral.ENNRealProd
+import TauCeti.MeasureTheory.Integral.ENNRealProd
 
 /-!
 # Integrating finite products of tail-conditioned-law evaluations

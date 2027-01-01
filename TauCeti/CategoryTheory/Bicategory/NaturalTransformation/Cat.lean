@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Aut.Conjugation
+import TauCeti.CategoryTheory.Aut.Conjugation
 public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Equivalence
 public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
-public import TauCeti.CategoryTheory.Category.Cat
-public import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.CategoryTheory.Category.Cat
+import TauCeti.CategoryTheory.Endomorphism
 public import Mathlib.CategoryTheory.Discrete.Basic
 import Mathlib.CategoryTheory.Equivalence
+public import Mathlib.CategoryTheory.Endomorphism
 
 /-!
 # Strong transformations into `Cat` and pointwise equivalences

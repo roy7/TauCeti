@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Delete
-public import TauCeti.Combinatorics.Graph.Matching.Hall
+import TauCeti.Combinatorics.Graph.Delete
+import TauCeti.Combinatorics.Graph.Matching.Hall
 public import TauCeti.Combinatorics.Graph.Regular.Basic
+public import TauCeti.Combinatorics.Graph.Matching.Basic
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Perfect matchings of regular bipartite multigraphs

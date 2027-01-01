@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Shift
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Shift
+public import TauCeti.LinearAlgebra.LinearPMap.Shift
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 
 /-!
 # The shift reduction for the Hille--Yosida theorem

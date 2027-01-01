@@ -12,6 +12,9 @@ import TauCeti.Analysis.Calculus.Deriv.Matrix
 import TauCeti.Analysis.Calculus.Deriv.Star
 import TauCeti.Analysis.HeisenbergModel.Fock.Differentiability
 import TauCeti.Analysis.HeisenbergModel.Fock.Fischer
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.Deriv.Add
+import Mathlib.Analysis.Calculus.Deriv.Mul
 
 /-!
 # The derivative of the Weil representation on polynomial vectors

@@ -9,10 +9,12 @@ public import Mathlib.Algebra.Module.Hom
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
 public import TauCeti.Algebra.TrivSqZeroExt.SymmetricBimodule
 public import TauCeti.RingTheory.PicardGroup.Prod
-public import TauCeti.Topology.LocallyConstant.ClopenRingHom
+import TauCeti.Topology.LocallyConstant.ClopenRingHom
 import TauCeti.RingTheory.Ideal.Quotient.Operations
 import TauCeti.Topology.LocallyConstant.Algebra
 import TauCeti.Topology.LocallyConstant.CharFn
+public import TauCeti.Topology.LocallyConstant.Fiber
+public import Mathlib.Topology.LocallyConstant.Algebra
 
 /-!
 # Locally constant powers of Picard classes

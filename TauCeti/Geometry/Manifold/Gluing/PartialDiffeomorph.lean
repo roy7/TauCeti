@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Gluing.Star
 public import TauCeti.Topology.Category.TopCat.GlueData.PartialHomeomorph
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 
 /-!
 # Gluing two manifolds along a partial diffeomorphism

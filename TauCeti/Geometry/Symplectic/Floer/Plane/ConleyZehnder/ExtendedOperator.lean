@@ -9,8 +9,9 @@ public import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.PrescribedActi
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.ExtendedOperator
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.Geometry.Symplectic.Floer.Plane.ConleyZehnder.FiniteEnergy
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of the extended operator along a Floer plane

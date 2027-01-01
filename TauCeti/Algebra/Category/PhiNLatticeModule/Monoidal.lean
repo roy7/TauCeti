@@ -10,6 +10,8 @@ public import TauCeti.Algebra.Category.PhiNLatticeModule.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Lattice
 import TauCeti.Algebra.Module.Submodule.Bilinear
 public import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.LinearAlgebra.TensorProduct.Basic
+public import Mathlib.LinearAlgebra.TensorProduct.Prod
 
 /-!
 # The tensor product of `(φ, N)`-modules with a lattice

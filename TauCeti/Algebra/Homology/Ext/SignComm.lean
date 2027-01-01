@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
 public import TauCeti.Algebra.Homology.Ext.Total
 import TauCeti.Algebra.Homology.Ext.Anticomm
 import TauCeti.Algebra.Homology.Ext.Efface
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Sign commutation for `Ext` connecting classes of a short exact sequence of functors

@@ -13,6 +13,7 @@ import Mathlib.Topology.Instances.Matrix
 import TauCeti.Topology.Algebra.Group.Neighborhood
 import TauCeti.Topology.Algebra.Module.ModuleTopology
 import TauCeti.Topology.Algebra.Ring.Basic
+import TauCeti.FieldTheory.Galois.IsometricAction
 
 /-!
 # Automatic continuity of representations admitting a Hodge–Tate frame

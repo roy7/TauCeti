@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Stein.Bounds
-public import TauCeti.Probability.Distributions.Gaussian.Stein.Derivative
-public import TauCeti.Probability.Distributions.Gaussian.Stein.HigherDerivative
+import TauCeti.Probability.Distributions.Gaussian.Stein.Bounds
+import TauCeti.Probability.Distributions.Gaussian.Stein.Derivative
+import TauCeti.Probability.Distributions.Gaussian.Stein.HigherDerivative
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Deriv
 import TauCeti.Probability.Distributions.Gaussian.Moments
+public import TauCeti.Probability.Distributions.Gaussian.Stein.Solution
 
 /-!
 # Checks for the bounds on the Stein solution

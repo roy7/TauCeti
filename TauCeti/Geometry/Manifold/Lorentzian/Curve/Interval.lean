@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Lorentzian.Curve.Lipschitz.Basic
-public import TauCeti.Geometry.Manifold.Lorentzian.Curve.Piecewise
+import TauCeti.Geometry.Manifold.Lorentzian.Curve.Piecewise
 import TauCeti.Order.Interval.Set.OrdConnected
 import TauCeti.Topology.Order.Interval.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Timelike and causal curves on arbitrary parameter intervals

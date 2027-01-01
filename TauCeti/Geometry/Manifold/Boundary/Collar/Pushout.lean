@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.Boundary.Pushout
 public import TauCeti.Topology.Order.Interval.Basic
 import TauCeti.Topology.ContinuousMap.Glue.ClosedEmbeddings
 import TauCeti.Topology.Category.TopCat.Pushout
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
 
 /-!
 # Collars of a seam in a pushout

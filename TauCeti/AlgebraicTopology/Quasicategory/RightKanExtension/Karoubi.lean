@@ -7,11 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.Idempotents.Karoubi
 public import Mathlib.CategoryTheory.Retract
-public import TauCeti.AlgebraicTopology.Quasicategory.Final
+import TauCeti.AlgebraicTopology.Quasicategory.Final
 public import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.Basic
 import TauCeti.AlgebraicTopology.Quasicategory.Final.Nerve
 import TauCeti.AlgebraicTopology.Quasicategory.Final.TrivialFibrationCancellation
 import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.Final
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Comma
 
 /-!
 # Right Kan extensions along a retract-dense functor

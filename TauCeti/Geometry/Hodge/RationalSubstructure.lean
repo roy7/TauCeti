@@ -8,6 +8,9 @@ module
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import TauCeti.Geometry.Hodge.BaseChange
 public import TauCeti.Geometry.Hodge.Substructure
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Rational substructures of pure Hodge structures

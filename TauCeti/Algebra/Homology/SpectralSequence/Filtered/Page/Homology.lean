@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralObject.PageHomology
+import TauCeti.Algebra.Homology.SpectralObject.PageHomology
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Page
 
 /-!

@@ -7,13 +7,20 @@ module
 
 public import Mathlib.Analysis.Complex.Norm
 public import Mathlib.RingTheory.LaurentSeries
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.PowTrace
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.PowTrace
 public import TauCeti.FieldTheory.RatFunc.Mobius
-public import TauCeti.RingTheory.PowerSeries.Log.Basic
+import TauCeti.RingTheory.PowerSeries.Log.Basic
 -- Proof-only: the Hasse bound `a_q² ≤ 4q`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.HasseBound
 -- Proof-only: the absolute value of a root of `X² - t X + q` when `t² ≤ 4q`.
 import TauCeti.NumberTheory.WeilNumber.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
+import TauCeti.RingTheory.PowerSeries.Exp.Subst
+public import Mathlib.RingTheory.PowerSeries.Log
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The zeta function of an elliptic curve over a finite field

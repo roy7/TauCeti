@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 public import TauCeti.Algebra.Homology.ModuleCat.KFlat.ExtendScalars.Comp
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Braided
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.ExtendScalars
+import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
 
 /-!
 # Derived extension of scalars is a symmetric monoidal functor

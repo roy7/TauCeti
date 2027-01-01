@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Entire.Division
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Normalization
+import TauCeti.RingTheory.PowerSeries.Entire.Division
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Normalization
 import Mathlib.Tactic.LinearCombination
 import TauCeti.RingTheory.PowerSeries.Entire.Coprime
 import TauCeti.RingTheory.PowerSeries.Map
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Nested
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Division
+public import TauCeti.RingTheory.PowerSeries.MulDistinguished
+public import TauCeti.RingTheory.PowerSeries.Entire.Basic
+public import Mathlib.RingTheory.Coprime.Basic
 
 /-!
 # Normalised Weierstrass preparation of entire power series

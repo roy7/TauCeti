@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 public import Mathlib.Topology.Algebra.Valued.NormedValued
-public import TauCeti.RingTheory.RootsOfUnity.Ultrametric
+import TauCeti.RingTheory.RootsOfUnity.Ultrametric
 public import TauCeti.RingTheory.Valuation.Discrete.AddVal
 
 /-!

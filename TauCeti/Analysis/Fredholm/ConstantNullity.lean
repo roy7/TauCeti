@@ -7,9 +7,14 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Open
 public import Mathlib.Topology.VectorBundle.Constructions
-public import TauCeti.Analysis.Fredholm.Parametric
-public import TauCeti.Analysis.Fredholm.Stabilization
+import TauCeti.Analysis.Fredholm.Parametric
+import TauCeti.Analysis.Fredholm.Stabilization
 public import TauCeti.Topology.VectorBundle.Subbundle
+import TauCeti.Analysis.Normed.Operator.Splitting.Family
+import TauCeti.Analysis.Calculus.ContDiff.ContinuousLinearMap
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Algebra.Module.LinearMap.Index
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Fredholm families of constant nullity

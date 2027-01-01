@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.MarkovChain.Filtered.Basic
 import TauCeti.Probability.Kernel.Condexp
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Conditional event criteria for Markov chains

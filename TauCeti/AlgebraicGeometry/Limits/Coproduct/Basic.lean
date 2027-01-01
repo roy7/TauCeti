@@ -9,7 +9,7 @@ public import Mathlib.AlgebraicGeometry.Limits
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.Topology.ContinuousMap.Sigma
+import TauCeti.Topology.ContinuousMap.Sigma
 import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 
 /-!

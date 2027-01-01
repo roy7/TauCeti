@@ -15,6 +15,7 @@ import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.CompLeft
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.FDeriv.Linear
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Spatial differentiation in the parabolic Hölder scale

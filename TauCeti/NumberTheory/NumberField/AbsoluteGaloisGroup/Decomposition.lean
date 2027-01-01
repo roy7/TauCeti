@@ -7,8 +7,9 @@ module
 
 public import Mathlib.FieldTheory.AbsoluteGaloisGroup
 public import Mathlib.NumberTheory.NumberField.Basic
-public import TauCeti.RingTheory.Frobenius
+import TauCeti.RingTheory.Frobenius
 public import TauCeti.RingTheory.Ideal.WildInertia
+public import Mathlib.RingTheory.Frobenius
 
 /-!
 # Decomposition and inertia groups in the absolute Galois group of a field

@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.BackAndForth.Karp
-public import TauCeti.ModelTheory.Order
-public import TauCeti.ModelTheory.Scott.ExtensionPair
-public import TauCeti.ModelTheory.Scott.PotentialIso
+import TauCeti.ModelTheory.Order
+import TauCeti.ModelTheory.Scott.ExtensionPair
+import TauCeti.ModelTheory.Scott.PotentialIso
 public import Mathlib.ModelTheory.Order
 public import Mathlib.SetTheory.Cardinal.Rat
 public import Mathlib.SetTheory.Cardinal.Regular
+import TauCeti.ModelTheory.BackAndForth.ExtensionPair
+public import TauCeti.ModelTheory.Scott.Rank
+import TauCeti.ModelTheory.BackAndForth.Presentation
+public import TauCeti.ModelTheory.Scott.Sentence
 
 /-!
 # Scott analysis of dense linear orders

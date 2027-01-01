@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.TensorProduct.Maps
 public import TauCeti.LinearAlgebra.ExteriorAlgebra.IntegerGrading
-public import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Supercommutativity
+import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Supercommutativity
 public import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.WordLength
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
@@ -18,6 +18,8 @@ import TauCeti.Algebra.DirectSum.Component
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.RingTheory.GradedAlgebra.Coarsen
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Parity decomposition of the signed symmetric algebra

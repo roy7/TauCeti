@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Semigroups.Multiplication.MeasureLp.Basic
-public import TauCeti.Analysis.Semigroups.Resolvent.Identity
+import TauCeti.Analysis.Semigroups.Resolvent.Identity
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
+public import TauCeti.Analysis.Semigroups.Resolvent.Basic
 
 /-!
 # Generators of measure-space Lᵖ multiplication semigroups

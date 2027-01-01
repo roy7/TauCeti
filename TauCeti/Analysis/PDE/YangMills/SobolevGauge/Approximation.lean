@@ -12,6 +12,8 @@ import TauCeti.Analysis.Sobolev.Local.FirstOrder.RetractionApproximation
 import TauCeti.Geometry.Lie.Subgroup.Unitary.NearestPoint
 import TauCeti.MeasureTheory.Function.Gluing
 import TauCeti.Topology.Sets.Opens
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.Matrix
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Smooth approximation of critical gauge transformations

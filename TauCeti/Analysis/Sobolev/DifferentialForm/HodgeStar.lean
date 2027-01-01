@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Covector
 public import TauCeti.Analysis.Sobolev.DifferentialForm.Lp
-public import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
+import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Hodge star of `Lᵖ` differential forms

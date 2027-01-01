@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.IsotropicFlag.Antidiagonal.Basic
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Similitude
 import TauCeti.Algebra.Group.Pi.Lemmas
+import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
 
 /-!
 # The split skew-hermitian form and its unitary similitudes

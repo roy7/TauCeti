@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Cylinder
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Cylinder
 public import TauCeti.AlgebraicTopology.SimplicialSet.Horn.Boundary
-public import TauCeti.AlgebraicTopology.SimplicialSet.Subcomplex
-public import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
+import TauCeti.AlgebraicTopology.SimplicialSet.Subcomplex
+import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
 
 import TauCeti.CategoryTheory.Subfunctor.Image
+import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Basic
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homotopy
 
 /-!
 # Strong deformation retracts are left or right anodyne

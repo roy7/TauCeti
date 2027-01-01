@@ -11,6 +11,7 @@ public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Center.Involution
 public import TauCeti.QuantumGroups.QuantumInteger.Chebyshev
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Hom
 import TauCeti.Algebra.Coalgebra.Comodule.SymmetricAlgebra.ScalarPoint
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Center.TensorPower
 
 /-!
 # The centre of `SLₙ` on polynomial functions, and of `SL₂` on binary forms

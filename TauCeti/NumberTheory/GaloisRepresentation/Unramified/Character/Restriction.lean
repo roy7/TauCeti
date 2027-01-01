@@ -7,7 +7,8 @@ module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.Unramified.Character.Basic
 public import TauCeti.NumberTheory.GaloisRepresentation.Unramified.WeilCharacter
-public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Extension
+import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Extension
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 
 /-!
 # Unramified Galois characters on the Weil group and on finite extensions

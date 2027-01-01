@@ -7,11 +7,13 @@ module
 
 public import Mathlib.RingTheory.MvPowerSeries.Equiv
 public import Mathlib.RingTheory.MvPowerSeries.Rename
-public import TauCeti.RingTheory.RegularLocalRing.PowerSeries
+import TauCeti.RingTheory.RegularLocalRing.PowerSeries
 
 import Mathlib.RingTheory.KrullDimension.NonZeroDivisors
 import Mathlib.RingTheory.MvPowerSeries.NoZeroDivisors
 import TauCeti.RingTheory.KrullDimension.PowerSeries
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.RingTheory.MvPowerSeries.Inverse
 
 /-!
 # Multivariate power series over a regular local ring

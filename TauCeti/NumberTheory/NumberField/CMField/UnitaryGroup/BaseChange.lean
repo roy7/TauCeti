@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 import TauCeti.NumberTheory.NumberField.Global.Adeles.GaloisDescent
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Base change and Galois action on finite adelic unitary groups

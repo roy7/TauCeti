@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.IsLocalHomeomorph
 public import TauCeti.Geometry.Symplectic.JHolomorphic.BranchDegree
 import TauCeti.Geometry.Manifold.MFDeriv.LocalInjectivity
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The quotient of a closed pseudoholomorphic curve by its coincident branches

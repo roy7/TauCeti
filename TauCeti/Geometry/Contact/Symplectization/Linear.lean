@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Calculus.ContDiff.Defs
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 import TauCeti.Analysis.Normed.Module.Alternating.Curry
 import TauCeti.Topology.Algebra.Module.BilinearForm
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The continuous symplectization form of a covector and a two-form

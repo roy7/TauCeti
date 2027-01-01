@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Cylinder.Rotation
-public import TauCeti.Analysis.Sobolev.Strip.Planar
-public import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
+import TauCeti.Analysis.Sobolev.Cylinder.Rotation
+import TauCeti.Analysis.Sobolev.Strip.Planar
+import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+public import TauCeti.Analysis.Sobolev.Cylinder
+public import TauCeti.Analysis.Sobolev.W1p.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The cylinder `W^{1,p}` in planar coordinates, across the seam

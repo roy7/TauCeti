@@ -7,15 +7,19 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 public import Mathlib.RingTheory.Valuation.ValuationRing
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RationalPoint
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RationalPoint
 public import TauCeti.AlgebraicGeometry.Scheme.SectionValue
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
 import TauCeti.AlgebraicGeometry.ValuativeCriterion
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+public import TauCeti.AlgebraicGeometry.Scheme.OverPoints
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyClosed
+public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-!
 # Density of geometric points of a smooth scheme over a domain

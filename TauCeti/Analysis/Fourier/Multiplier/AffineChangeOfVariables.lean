@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.LinearChangeOfVariables
-public import TauCeti.Analysis.Fourier.Multiplier.ChangeOfVariables
+import TauCeti.Analysis.Fourier.Multiplier.LinearChangeOfVariables
+import TauCeti.Analysis.Fourier.Multiplier.ChangeOfVariables
 public import TauCeti.Analysis.Fourier.Multiplier.Norm
 import Mathlib.MeasureTheory.Group.Integral
 import TauCeti.MeasureTheory.Function.Lp.Dilation
+import TauCeti.Analysis.Fourier.ChangeOfVariables
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Affine invariance of the full Fourier multiplier norm

@@ -9,10 +9,14 @@ public import TauCeti.KnotTheory.Grid.Commutation.Disjoint.Basic
 public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Initial.Sum
 public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Mixed.LeftRight.Basic
 public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.Cross.Sum
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.Mixed
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.Mixed
 public import TauCeti.KnotTheory.Grid.Commutation.TurnCut
 import Mathlib.Algebra.CharP.Two
 import Mathlib.RingTheory.MvPolynomial.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Mixed.RightLeft.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.Sum
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The rectangle--pentagon overlap terms of the commutation chain-map equation

@@ -11,6 +11,7 @@ import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.Matrix.Dual
 import TauCeti.LinearAlgebra.CrossProduct
 import TauCeti.LinearAlgebra.Projectivization.Collinear
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cross product of two points of the projective plane

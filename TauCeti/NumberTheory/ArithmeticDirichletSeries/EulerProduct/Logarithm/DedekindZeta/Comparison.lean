@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.BoundedCoefficients
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.DedekindZeta.Basic
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.DedekindZeta.Basic
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Basic
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
+public import Mathlib.NumberTheory.NumberField.DedekindZeta
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Weight
+import TauCeti.Analysis.SpecialFunctions.Complex.Log.Bounds
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Euler products compared with the Dedekind zeta function

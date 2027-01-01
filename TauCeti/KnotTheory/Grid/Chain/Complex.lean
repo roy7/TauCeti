@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Basic
-public import TauCeti.Algebra.Homology.OneObject
-public import TauCeti.KnotTheory.Grid.Differential.Square.Zero
+import TauCeti.Algebra.Homology.OneObject
+import TauCeti.KnotTheory.Grid.Differential.Square.Zero
+public import TauCeti.KnotTheory.Grid.SimplyBlocked.Basic
+public import Mathlib.Algebra.Homology.HomologicalComplex
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Grid differentials as homological complexes

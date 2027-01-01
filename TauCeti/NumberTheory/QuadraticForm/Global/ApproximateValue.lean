@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Representation
-public import TauCeti.NumberTheory.NumberField.Global.Approximation.Vector
-public import TauCeti.NumberTheory.QuadraticForm.Global.Continuity
+import TauCeti.LinearAlgebra.QuadraticForm.Representation
+import TauCeti.NumberTheory.NumberField.Global.Approximation.Vector
+import TauCeti.NumberTheory.QuadraticForm.Global.Continuity
 public import TauCeti.NumberTheory.QuadraticForm.Global.Predicates
 
 /-!

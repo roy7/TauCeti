@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.PL
-public import TauCeti.Topology.PL.Map
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.PL
+import TauCeti.Topology.PL.Map
 
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Compact
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.ImageComplex
 import TauCeti.Topology.PL.Simplicial
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.PL.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
 
 /-!
 # Maps of realizations that are PL in barycentric coordinates

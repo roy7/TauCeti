@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.MarkovChain.CouplingFromThePast.Coalescence
 public import TauCeti.Probability.MarkovChain.Mixing
 import TauCeti.Probability.MarkovChain.Coupling.Mixing
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The distance between starts is at most the tail of the coalescence time

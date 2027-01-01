@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ProjectiveLattice.Demazure.Truncation
-public import TauCeti.RingTheory.WittVector.Teichmuller.Splitting
+import TauCeti.RingTheory.WittVector.Teichmuller.Splitting
 import TauCeti.RingTheory.AffineGrassmannian.Lattice.Minuscule.WittVector
 import TauCeti.RingTheory.Grassmannian.Invertible
+public import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The first two steps of the Demazure resolution

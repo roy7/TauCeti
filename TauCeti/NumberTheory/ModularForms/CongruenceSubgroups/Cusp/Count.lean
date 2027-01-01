@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 public import Mathlib.Data.ZMod.Units
 import TauCeti.Data.Int.GCD
 import TauCeti.Data.Nat.GCD
 import TauCeti.Data.Nat.Totient
 import TauCeti.NumberTheory.Divisors
 import TauCeti.Data.ZMod.Units
+import Mathlib.NumberTheory.Modular
 
 /-!
 # The cusps of `Γ₀(N)`

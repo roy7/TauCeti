@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.ChristoffelDarboux
 import Mathlib.LinearAlgebra.Lagrange
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Paraorthogonal polynomials on the unit circle

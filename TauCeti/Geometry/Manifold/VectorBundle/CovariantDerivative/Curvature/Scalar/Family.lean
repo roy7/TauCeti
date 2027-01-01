@@ -5,12 +5,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Jet
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Jet
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family
 import TauCeti.Analysis.Calculus.ContDiff.TimeReparametrization
 import TauCeti.Analysis.Calculus.ContDiff.Bilinear.Jet
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Jet.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family.Coordinates
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 
 /-!
 # Scalar curvature of smooth metric families

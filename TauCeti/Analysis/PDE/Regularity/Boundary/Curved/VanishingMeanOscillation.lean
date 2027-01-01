@@ -13,6 +13,8 @@ import TauCeti.Analysis.PDE.Regularity.Boundary.GraphGradientLp.Coefficients
 import TauCeti.Analysis.PDE.Regularity.Boundary.GraphGradientLp.Flattening
 import TauCeti.Analysis.PDE.Regularity.Boundary.VanishingMeanOscillation
 import TauCeti.Analysis.Sobolev.W1p.Shear
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The `W^{1,p}` estimate up to a `C¹` boundary for coefficients of small mean oscillation

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.BrauerNesbitt
+import TauCeti.RepresentationTheory.BrauerNesbitt
 public import Mathlib.RepresentationTheory.Character
 public import Mathlib.Algebra.CharP.Defs
 import Mathlib.Data.Nat.Prime.Factorial
 import TauCeti.RepresentationTheory.Character.Charpoly.Basic
+public import Mathlib.RepresentationTheory.Semisimple
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The trace form of Brauer–Nesbitt in characteristic `p > d`

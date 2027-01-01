@@ -12,6 +12,15 @@ public import TauCeti.CategoryTheory.Exact.ExtensionClosed
 public import TauCeti.CategoryTheory.Exact.QConstruction.Functor
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.FilteredColimit
 import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.FilteredColimit
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Q-construction of a directed union of exact subcategories

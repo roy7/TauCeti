@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Affinoid.Basic
-public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.ResidueField
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.ResidueField
 
 import TauCeti.RingTheory.Affinoid.Continuity
 import TauCeti.RingTheory.Huber.Restricted.Noetherian
+public import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
+public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Basic
+import TauCeti.RingTheory.Huber.Normed
 
 /-!
 # Affinoid algebras are the algebras topologically of finite type

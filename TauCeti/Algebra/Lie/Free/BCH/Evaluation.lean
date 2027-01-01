@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.BCHGroup
+import TauCeti.Algebra.Lie.Free.LowerCentral
+import TauCeti.Algebra.Lie.Presentation.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Evaluation of the Baker–Campbell–Hausdorff series

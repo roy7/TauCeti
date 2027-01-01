@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
+import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
 public import TauCeti.Geometry.Symplectic.Hamiltonian.OrbitRotation
 
 /-!

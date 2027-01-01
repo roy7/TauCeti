@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.DirectSum.PiDegree
-public import TauCeti.Algebra.Homology.CochainComplex.Offset
-public import TauCeti.Algebra.Homology.GradedCochainComplex
+import TauCeti.Algebra.Homology.CochainComplex.Offset
+import TauCeti.Algebra.Homology.GradedCochainComplex
 public import TauCeti.LinearAlgebra.Pi.RestrictProj
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 public import Mathlib.Order.Interval.Set.OrdConnected
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
+public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
+public import TauCeti.LinearAlgebra.Graded.LinearMap
 
 /-!
 # Complexes on a product filtered by a value on the generators

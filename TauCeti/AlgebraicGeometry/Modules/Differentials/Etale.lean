@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
 import Mathlib.RingTheory.Etale.Kaehler
+public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 
 /-!
 # Cotangent maps along formally étale morphisms

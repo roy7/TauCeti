@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
-public import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.Topology.VectorBundle.MayerVietoris.Basic
+import TauCeti.Topology.VectorBundle.Thom.Class
+public import TauCeti.Topology.VectorBundle.EulerClass
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
 
 /-!
 # Morphisms out of the rank-degree homology of a Thom pair from morphisms out of the fibres

@@ -8,7 +8,9 @@ module
 public import Mathlib.Algebra.Category.CommHopfAlgCat
 public import Mathlib.RingTheory.HopfAlgebra.GroupLike
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
-public import TauCeti.Algebra.Bialgebra.GroupLike.Lift
+import TauCeti.Algebra.Bialgebra.GroupLike.Lift
+import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
+public import TauCeti.Algebra.Bialgebra.GroupLike.Map
 
 /-!
 # Group-like evaluation in commutative Hopf algebras

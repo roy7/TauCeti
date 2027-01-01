@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Set.Card
 public import Mathlib.RingTheory.Length
-public import TauCeti.NumberTheory.HeckeStacks.ADLV.LeadingIndex
+import TauCeti.NumberTheory.HeckeStacks.ADLV.LeadingIndex
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.SuperbasicPhi
 public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Cartan
 import TauCeti.RingTheory.Length

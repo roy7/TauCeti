@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.Calculus.ContDiff.ContinuousAlternatingMap
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Regularity of the exterior derivative

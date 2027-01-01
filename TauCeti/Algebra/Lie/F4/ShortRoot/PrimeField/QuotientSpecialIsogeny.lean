@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Carrier.RootPinning
-public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Carrier.TorusPinning
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Endomorphism
+import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Carrier.RootPinning
+import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Carrier.TorusPinning
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Endomorphism
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Frobenius
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.SchemePoints
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Carrier.Basic
+public import TauCeti.Algebra.Lie.F4.ShortRoot.TorusAction
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Quotient.Pinning.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Equalizer
 
 /-!
 # The F4 carrier endomorphism from the represented quotient

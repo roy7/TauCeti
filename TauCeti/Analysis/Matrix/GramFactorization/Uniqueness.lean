@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Gram.Rigidity
+import TauCeti.Analysis.InnerProductSpace.Gram.Rigidity
+public import Mathlib.Analysis.RCLike.Basic
+public import Mathlib.LinearAlgebra.UnitaryGroup
 
 /-!
 # Unitary equivalence of matrix Gram factors

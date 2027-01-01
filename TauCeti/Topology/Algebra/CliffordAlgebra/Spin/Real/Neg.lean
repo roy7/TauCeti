@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Neg
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Neg
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Neg
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
 
 /-!
 # Real Spin groups of opposite signatures as topological groups

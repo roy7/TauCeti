@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.MonodromyTriple
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.NumberedFiber
 public import TauCeti.Combinatorics.PermutationTriple.IsoClass
+import TauCeti.Topology.IsLocalHomeomorph.Basic
 
 /-!
 # Covers of the thrice-punctured sphere are classified by their permutation triples

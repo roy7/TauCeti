@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
+import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
 public import TauCeti.AlgebraicGeometry.Cohomology.Basic
-public import TauCeti.AlgebraicGeometry.Modules.BaseStalk
+import TauCeti.AlgebraicGeometry.Modules.BaseStalk
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import Mathlib.Topology.JacobsonSpace
@@ -19,6 +19,9 @@ import TauCeti.AlgebraicGeometry.Cohomology.OpenImmersion
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.Scheme.Induction
 import TauCeti.Topology.JacobsonSpace
+public import Mathlib.AlgebraicGeometry.Fiber
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+public import TauCeti.AlgebraicGeometry.Modules.Stalk
 
 /-!
 # Families of coherent sheaves with acyclic fibres

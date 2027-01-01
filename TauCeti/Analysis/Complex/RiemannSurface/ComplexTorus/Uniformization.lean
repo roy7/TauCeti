@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Genus
+import TauCeti.Analysis.Complex.RiemannSurface.Genus
 public import TauCeti.Geometry.Manifold.Algebra.Quotient
 import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.LatticeQuotient
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.AbelJacobi
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Riemann surfaces of genus one are the complex tori `ℂ ⧸ Λ`

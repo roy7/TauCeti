@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.RelativeNorm
+import TauCeti.RepresentationTheory.RelativeNorm
 public import TauCeti.RepresentationTheory.Smooth.Admissible
 public import TauCeti.RepresentationTheory.Smooth.CompactInduction.Frobenius
 public import TauCeti.RepresentationTheory.Smooth.Invariants.Inflation
-public import TauCeti.RepresentationTheory.Smooth.Res.Exact
+import TauCeti.RepresentationTheory.Smooth.Res.Exact
 import TauCeti.RepresentationTheory.Invariants
 import TauCeti.RepresentationTheory.Smooth.CompactInduction.Trivial
 import TauCeti.RepresentationTheory.Stabilizer
 import TauCeti.Topology.Algebra.Group.CompactOpenSubgroup
 import TauCeti.Topology.Algebra.Group.OpenQuotient
+import TauCeti.RepresentationTheory.Smooth.Abelian
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Invariants under the kernel of a quotient of a subgroup

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.GraphStep.WholeSpace
-public import TauCeti.MeasureTheory.Function.Lp.Translation
+import TauCeti.MeasureTheory.Function.Lp.Translation
 import TauCeti.Analysis.Sobolev.WeakDeriv.Translation.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.Translation.DifferenceQuotient
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Translation of first-order Sobolev fields on the whole space

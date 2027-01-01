@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.LinearAlgebra.Determinant.Basic
 import Mathlib.Algebra.Polynomial.Eval.SMul
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 import TauCeti.Algebra.Module.Projective.Schanuel
+public import Mathlib.LinearAlgebra.Determinant
+import Mathlib.Tactic.LinearCombination
 
 /-!
 # Determinants of rank-one perturbations of scalars

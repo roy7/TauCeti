@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.InvariantDifferentials.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
+public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # Invariant differentials of a smooth group scheme

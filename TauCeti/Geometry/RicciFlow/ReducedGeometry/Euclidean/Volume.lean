@@ -5,10 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Euclidean.Metric
+import TauCeti.Geometry.RicciFlow.ReducedGeometry.Euclidean.Metric
 public import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Basic
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.InnerProductSpace
+public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Euclidean.Basic
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.WithMetric
 
 /-!
 # Euclidean reduced volume

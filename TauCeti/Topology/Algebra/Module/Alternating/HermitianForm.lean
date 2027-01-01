@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.LinearAlgebra.SesquilinearForm.Basic
-public import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
 import TauCeti.LinearAlgebra.Complex.Module
+public import Mathlib.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # The Hermitian form of a real two-form on a complex vector space

@@ -11,6 +11,8 @@ import TauCeti.Algebra.Ring.Commutator
 import TauCeti.Geometry.Manifold.DifferentialForm.Squared
 import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Green
 import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Symbol
+import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The de Rham operator `d + d*`

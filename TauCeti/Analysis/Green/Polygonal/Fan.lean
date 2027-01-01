@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Polygonal.Index
-public import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.PolygonalApproximation
+import TauCeti.Analysis.Green.Polygonal.Index
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.PolygonalApproximation
 import TauCeti.Analysis.Contour.Winding.Number.Segment.Bounds
 import TauCeti.Analysis.Contour.Winding.Number.Partition
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Trace
@@ -14,6 +14,14 @@ import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Data.Fin.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Order.Interval.Set.Subdivision
+public import TauCeti.Analysis.Green.Polygonal.Basic
+public import TauCeti.Analysis.Green.WindingWeight.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
+public import TauCeti.Analysis.Green.Polygonal.Geometry
+public import Mathlib.Basic.Real.Sign
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Winding weights of polygonal triangle fans

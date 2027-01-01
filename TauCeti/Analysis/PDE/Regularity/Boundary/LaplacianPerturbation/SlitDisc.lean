@@ -14,6 +14,9 @@ import TauCeti.Analysis.InnerProductSpace.Harmonic.Weyl
 import TauCeti.Analysis.PDE.WeakLaplacian
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
 import TauCeti.Analysis.Sobolev.W1p.VanishingBoundary
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Laplacian is not `W^{1,q}`-regular on the slit disc for `q ≥ 4`

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LegendreSymbol.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.Prime
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Tower.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.Prime
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Tower.Basic
 import Mathlib.Tactic.NormNum.Prime
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.Sqrt5
@@ -15,6 +15,11 @@ import TauCeti.NumberTheory.ClassFieldTheory.Global.Quadratic
 import TauCeti.NumberTheory.Multiquadratic.FiveThirteen
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Subfields
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Frobenius
+public import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Finite Artin maps in cyclic and biquadratic degree-four towers

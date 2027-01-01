@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Connection
-public import TauCeti.Analysis.PDE.SeibergWitten.Canonical.ProjectedDirac
+import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Connection
+import TauCeti.Analysis.PDE.SeibergWitten.Canonical.ProjectedDirac
 public import TauCeti.Analysis.PDE.SeibergWitten.FlatWeitzenbock
 import TauCeti.Analysis.Calculus.FDeriv.Norm
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The projected Dirac equation for fields in a flat chart

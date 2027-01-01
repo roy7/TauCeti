@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Chart
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Quotient
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.RealChart
-public import TauCeti.Analysis.PDE.Vortex.Gauge.Fixed
+import TauCeti.Analysis.PDE.Vortex.Gauge.Fixed
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem
@@ -19,6 +19,7 @@ import TauCeti.Analysis.PDE.Vortex.Gauge.Laplacian
 import TauCeti.Analysis.PDE.Vortex.Gauge.Slice
 import TauCeti.Analysis.PDE.Vortex.Gauge.Sobolev
 import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Existence and smoothness of the Coulomb gauge near a framed plane vortex field

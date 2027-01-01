@@ -5,9 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gamma.Sqrt
-public import TauCeti.Probability.Distributions.Affine
+import TauCeti.Probability.Distributions.Gamma.Sqrt
+import TauCeti.Probability.Distributions.Affine
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.Probability.Distributions.ChiSquared.Basic
+import TauCeti.Probability.Distributions.Dirac
+import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.Probability.Cdf
 
 /-!
 # Chi distributions

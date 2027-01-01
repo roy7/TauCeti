@@ -11,6 +11,10 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.Action.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.Fract
 import TauCeti.Geometry.Manifold.Instances.Icc.CollaredSmoothTransition
 import TauCeti.Topology.PathSpace.CollaredTrans
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Family
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The action of reference cylinders on the covers of seamed paths

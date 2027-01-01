@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Instances.Matrix
 public import TauCeti.Analysis.Polynomial.SymmetricPower
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Borel
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Borel
 
 /-!
 # Continuity of the complex eigenvalue measure

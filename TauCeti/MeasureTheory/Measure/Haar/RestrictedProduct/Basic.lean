@@ -6,21 +6,25 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Group.ModularCharacter
-public import TauCeti.Analysis.SpecialFunctions.Log.Summable
+import TauCeti.Analysis.SpecialFunctions.Log.Summable
 public import TauCeti.MeasureTheory.Constructions.BorelSpace.RestrictedProduct
-public import TauCeti.MeasureTheory.Measure.Haar.InfinitePi
-public import TauCeti.MeasureTheory.Measure.Haar.Unique
-public import TauCeti.MeasureTheory.Measure.Subtype
-public import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.MeasureTheory.Measure.Haar.InfinitePi
+import TauCeti.MeasureTheory.Measure.Haar.Unique
+import TauCeti.MeasureTheory.Measure.Subtype
+import TauCeti.Topology.Algebra.Group.Basic
 public import TauCeti.Topology.Algebra.RestrictedProduct.Congr.Basic
 public import TauCeti.Topology.Algebra.RestrictedProduct.Principal
-public import TauCeti.Topology.Bases
+import TauCeti.Topology.Bases
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Data.Set.Function
 import TauCeti.MeasureTheory.Group.Arithmetic
 import TauCeti.MeasureTheory.Group.ModularCharacter
 import TauCeti.MeasureTheory.Group.OpenSubgroup.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.Group
+public import Mathlib.Probability.ProductMeasure
+import TauCeti.Topology.Algebra.RestrictedProduct.SecondCountable
+import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
+import TauCeti.MeasureTheory.Group.Measure
 
 /-!
 # Convergent restricted products of local Haar measures

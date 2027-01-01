@@ -9,8 +9,9 @@ public import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.MeasureTheory.Integral.SetToL1.L1
 public import TauCeti.MeasureTheory.Measure.MeasureAlgebraHom
 import TauCeti.MeasureTheory.Function.Lp.DenseSpan
-import TauCeti.MeasureTheory.Function.Lp.Exponent
-import TauCeti.MeasureTheory.Function.Lp.Indicator
+public import TauCeti.MeasureTheory.Function.Lp.Exponent
+public import TauCeti.MeasureTheory.Function.Lp.Indicator
+import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Transport of `L¹` along homomorphisms of measure algebras

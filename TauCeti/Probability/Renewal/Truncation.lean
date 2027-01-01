@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Convolution.Tail
-public import TauCeti.Probability.Renewal.LocalBound
+import TauCeti.MeasureTheory.Integral.Convolution.Tail
+import TauCeti.Probability.Renewal.LocalBound
 public import TauCeti.Probability.Renewal.Equation
 import TauCeti.Analysis.SumIntegralComparisons
 

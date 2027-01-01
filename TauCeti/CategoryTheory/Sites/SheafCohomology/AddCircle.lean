@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Sites.Abelian
 public import TauCeti.Algebra.Category.Grp.AddCircle
-public import TauCeti.CategoryTheory.Sites.Limits
+import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # The constant sheaves `0 → ℤ → 𝕜 → AddCircle p → 0`

@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Algebra.Algebra.StrictPositivity
 public import TauCeti.Analysis.CStarAlgebra.Hereditary.Basic
-public import TauCeti.Analysis.CStarAlgebra.Ideal
+import TauCeti.Analysis.CStarAlgebra.Ideal
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 import Mathlib.Analysis.Normed.Ring.Units
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Basic
+import TauCeti.Analysis.Normed.Group.Star
+public import TauCeti.Topology.Algebra.Ring.TwoSidedIdeal.Basic
 
 /-!
 # Closed ideals, hereditary subalgebras, and full vs. strictly positive elements

@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.TotalSpace
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Vanishing
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.TotalSpace
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Vanishing
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Incidence
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.LineBundle
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.TotalSpace
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.Analysis.Complex.RiemannSurface.Degree
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Holomorphic graphs in the normal line of an embedded curve

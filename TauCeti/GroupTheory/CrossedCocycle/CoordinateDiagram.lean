@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.CrossedCocycle.FreeGroup.Functor
+import TauCeti.GroupTheory.CrossedCocycle.FreeGroup.Functor
 public import TauCeti.GroupTheory.CrossedCocycle.GaugeCoaction
-public import TauCeti.GroupTheory.CrossedCocycle.WordMap
+import TauCeti.GroupTheory.CrossedCocycle.WordMap
 public import TauCeti.GroupTheory.FreeGroup.MarkedTuple
 import Mathlib.Data.Fin.VecNotation
 

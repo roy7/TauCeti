@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.CommAlgCat.Basic
 public import Mathlib.RingTheory.LaurentSeries
 public import TauCeti.RingTheory.HahnSeries.Map
-public import TauCeti.RingTheory.HahnSeries.PowerSeries
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Power series and Laurent series as functors of the coefficients

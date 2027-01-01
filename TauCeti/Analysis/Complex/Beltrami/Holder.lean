@@ -12,6 +12,7 @@ public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Complex.Beltrami.HigherHolder
 import TauCeti.Analysis.Holder.LowOrder
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Beltrami equation with small Hölder coefficient

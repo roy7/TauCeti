@@ -10,6 +10,8 @@ public import TauCeti.GroupTheory.LimitGroup.ResiduallyFree
 public import Mathlib.Data.Matrix.Mul
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.GroupTheory.GroupAlgGeom.FreeDiscrimination
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Extensions of centralizers are discriminated by the base group

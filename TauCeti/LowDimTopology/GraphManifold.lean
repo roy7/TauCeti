@@ -13,6 +13,8 @@ import TauCeti.Geometry.Manifold.Boundary.Charts
 import TauCeti.Topology.Connected.Basic
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.LocallyFinite.Sigma
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Graph manifolds and their decomposition graphs

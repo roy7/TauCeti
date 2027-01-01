@@ -7,6 +7,41 @@ module
 
 public import TauCeti.RepresentationTheory.Compact.LocallyConvex.IsotypicProjector.Basic
 import TauCeti.RepresentationTheory.Compact.Invariants
+import TauCeti.RepresentationTheory.Compact.Character.Projection
+import TauCeti.RepresentationTheory.Compact.Orthonormal
+import TauCeti.RepresentationTheory.Continuous.Unitary.Equivalence
+import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
+import TauCeti.RepresentationTheory.Continuous.OrthogonalDecomposition
+import TauCeti.RepresentationTheory.Compact.LocallyConvex.GFiniteDensity
+import TauCeti.RepresentationTheory.Compact.RepresentativeDensity
+import TauCeti.RepresentationTheory.Compact.ApproximateIdentity
+import TauCeti.RepresentationTheory.Compact.EigenspaceRepresentation
+import TauCeti.Order.Filter.SmallSets
+import TauCeti.Order.Filter.Basic
+import TauCeti.MeasureTheory.Integral.ContinuousMap
+import TauCeti.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import TauCeti.RepresentationTheory.Continuous.Schur
+import TauCeti.RepresentationTheory.Continuous.Conjugate
+import TauCeti.Analysis.InnerProductSpace.ConjOperator
+import TauCeti.Analysis.InnerProductSpace.Isometry
+import TauCeti.RepresentationTheory.Continuous.TensorProduct
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.Basic
+import TauCeti.Analysis.InnerProductSpace.SesquilinearForm
+import TauCeti.RepresentationTheory.Continuous.InvariantComplement
+import TauCeti.RepresentationTheory.Continuous.Intertwining
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import TauCeti.MeasureTheory.Measure.Haar.Unique
+import TauCeti.MeasureTheory.Group.Measure
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.LinearAlgebra.Dimension.DirectSum
 
 /-!
 # Locally convex representations of compact groups: checks

@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.AddCharacter.LiftTrace
 public import TauCeti.NumberTheory.MulChar.LiftNorm
 import TauCeti.FieldTheory.Finite.ArtinSchreier
 import TauCeti.NumberTheory.MulChar.Orthogonality
+import Mathlib.NumberTheory.MulChar.Duality
 
 /-!
 # The point count for the Kloosterman family

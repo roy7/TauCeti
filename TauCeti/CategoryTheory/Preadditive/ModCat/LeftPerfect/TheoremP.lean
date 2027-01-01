@@ -5,14 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.DescendingChain
-public import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.FlatDimension
-public import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.ProjectiveCover
+import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.DescendingChain
+import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.FlatDimension
+import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.ProjectiveCover
 
 import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.ProjectiveCover
 import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.MaximalSubobject
 import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.RightSocle
 import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.Semilocal
+public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Principal
+public import TauCeti.CategoryTheory.Preadditive.LeftPerfect
+public import TauCeti.SetTheory.Cardinal.AlephOne
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Dimension
+public import TauCeti.CategoryTheory.Projective.Cover
+public import Mathlib.CategoryTheory.Presentable.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Bass's Theorem P for preadditive categories

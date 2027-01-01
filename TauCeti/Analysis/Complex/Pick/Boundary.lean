@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Complex.Pick.Nevanlinna
 import Mathlib.Order.Interval.Set.Union
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 import TauCeti.Order.Interval.Set.RealGrid
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Real boundary values and the support of a Nevanlinna measure

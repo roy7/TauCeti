@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Homology.SquareZero
 public import TauCeti.LowDimTopology.Plumbing.Covector.Cube
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 import TauCeti.LinearAlgebra.Finsupp.LMapDomain
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The two lattice complexes for a degenerate intersection form

@@ -6,12 +6,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Orientation.Basic
-public import TauCeti.Geometry.Manifold.Projectivization.RealSphereCover
+import TauCeti.Geometry.Manifold.Projectivization.RealSphereCover
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
 import TauCeti.Geometry.Manifold.Orientation.Pullback
 import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.Geometry.Manifold.Instances.Projectivization
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # The orientation obstruction for projective collars

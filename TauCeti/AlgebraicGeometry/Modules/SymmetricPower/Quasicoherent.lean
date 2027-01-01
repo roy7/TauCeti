@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.SymmetricPower.Affine
-public import TauCeti.AlgebraicGeometry.Modules.SymmetricPower.Restriction
+import TauCeti.AlgebraicGeometry.Modules.SymmetricPower.Affine
+import TauCeti.AlgebraicGeometry.Modules.SymmetricPower.Restriction
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Basic
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Endofunctor
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Basic
 
 /-!
 # Quasicoherence of symmetric powers

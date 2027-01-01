@@ -6,11 +6,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.BilinearTensor.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Family
+import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Family
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Parametric
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Section
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Variation of the covariant derivative of a bilinear form

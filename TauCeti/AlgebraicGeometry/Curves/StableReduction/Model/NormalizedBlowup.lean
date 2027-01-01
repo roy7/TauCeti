@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Blowup
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.RegularLocus
-public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.RegularLocus
+import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
 
 import TauCeti.AlgebraicGeometry.Blowup.Restriction
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Normalization
+public import TauCeti.AlgebraicGeometry.Scheme.Regular.Locus
 
 /-!
 # Normalized blowups of models of curves

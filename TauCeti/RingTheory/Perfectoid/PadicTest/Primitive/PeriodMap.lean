@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Symmetric
 public import TauCeti.Algebra.Category.CommAlgCat.TensorModule
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.EllAdic
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.RingPair
 public import TauCeti.RingTheory.Perfectoid.PadicTest.PeriodAlgebra
@@ -32,6 +32,10 @@ import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.Flat
 import TauCeti.RingTheory.WittVector.LocallyConstant
 import TauCeti.RingTheory.WittVector.Tensor.PadicInt
 import TauCeti.RingTheory.WittVector.Tensor.Regular
+import TauCeti.Topology.LocallyConstant.CharP
+import TauCeti.RingTheory.Valuation.AdicSeparated
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The primitive map with period coefficients

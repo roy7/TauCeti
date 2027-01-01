@@ -11,6 +11,7 @@ import TauCeti.Analysis.PDE.HeatKernel.Bounds
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.Probability.Distributions.Gaussian.HeatKernel
 import TauCeti.Probability.Independence.CondExp
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The heat kernel along Brownian motion

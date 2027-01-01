@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.FreeGroup.Abelianization.Representation
-public import TauCeti.GroupTheory.FreeGroup.Rank
+import TauCeti.GroupTheory.FreeGroup.Rank
 import TauCeti.GroupTheory.FreeGroup.Basis
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
 

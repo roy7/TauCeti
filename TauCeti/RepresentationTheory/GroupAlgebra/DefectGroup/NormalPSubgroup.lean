@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.PiCore
 public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Basic
 import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.NormalPSubgroup
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Normal `p`-subgroups lie in every defect group

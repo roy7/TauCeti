@@ -8,12 +8,14 @@ module
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import TauCeti.Analysis.Matrix.L2OpNorm
 public import TauCeti.Geometry.Lie.Exponential.Units.Basic
-public import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Algebra.UnitaryGroup
 public import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.Analysis.Matrix.Cartan.Basic
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cartan
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Continuity
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import TauCeti.Topology.Algebra.Star.Unitary
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The identity component of a self-adjoint linear group

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Bundle
 public import TauCeti.NumberTheory.ModularForms.Newforms.Conjugate
-public import TauCeti.NumberTheory.ModularForms.Twist.Basic
+import TauCeti.NumberTheory.ModularForms.Twist.Basic
 import TauCeti.NumberTheory.DirichletCharacter.Conductor
 import TauCeti.NumberTheory.ModularForms.Newforms.Coefficient
 import TauCeti.NumberTheory.ModularForms.Newforms.Decomposition
@@ -15,6 +15,12 @@ import TauCeti.NumberTheory.ModularForms.Newforms.PeterssonAdjoint
 import TauCeti.NumberTheory.ModularForms.Newforms.RingEigenvalue
 import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.Basic
 import TauCeti.NumberTheory.ModularForms.Twist.Hecke
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import TauCeti.NumberTheory.DirichletCharacter.Basic
+import TauCeti.NumberTheory.MulChar.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.MulChar.Lemmas
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # The primitive associate of a twisted newform

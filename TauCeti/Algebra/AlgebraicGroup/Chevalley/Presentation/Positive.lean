@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Subsystem
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Subsystem
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Positive.Basic
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.WeightDegree
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.SimplyConnected
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The positive subgroup of Steinberg's presented group

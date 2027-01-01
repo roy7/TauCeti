@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Module.LinearMap.FiniteRange
 public import Mathlib.LinearAlgebra.TensorProduct.RightExactness
-public import TauCeti.LinearAlgebra.TensorProduct.Finiteness
+import TauCeti.LinearAlgebra.TensorProduct.Finiteness
 
 /-!
 # Tensoring with a finite module and maps modulo finite range

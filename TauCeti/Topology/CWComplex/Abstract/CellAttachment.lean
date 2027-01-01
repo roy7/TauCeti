@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CWComplex.Abstract.Hausdorff
+import TauCeti.Topology.CWComplex.Abstract.Hausdorff
+public import Mathlib.Topology.CWComplex.Abstract.Basic
+import TauCeti.AlgebraicTopology.Disk
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+public import Mathlib.Topology.Homotopy.Contractible
 
 /-!
 # Attaching a family of cells

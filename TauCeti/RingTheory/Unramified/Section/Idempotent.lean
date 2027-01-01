@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Unramified.Diagonal
+import TauCeti.RingTheory.Unramified.Diagonal
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import Mathlib.RingTheory.Idempotents
 
 import Mathlib.RingTheory.TensorProduct.Quotient
 import TauCeti.RingTheory.TensorProduct.Maps
+public import Mathlib.RingTheory.Unramified.Basic
 
 /-!
 # Sections of unramified algebras

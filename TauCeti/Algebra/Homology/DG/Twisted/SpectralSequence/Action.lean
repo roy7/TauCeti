@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Splitting
-public import TauCeti.Algebra.Homology.ModuleCat.Shift.Sequence
+import TauCeti.Algebra.Homology.ModuleCat.Shift.Sequence
+public import Mathlib.Algebra.Homology.HomotopyCategory.Shift
 
 /-!
 # The action of a cycle of degree zero on the cohomology of a shifted module complex

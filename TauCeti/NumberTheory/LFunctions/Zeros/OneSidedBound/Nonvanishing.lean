@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Reduction
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Reduction
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Remainder
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.ResidueClass
 import TauCeti.NumberTheory.LSeries.Quadratic.ZeroFreePrime
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Parameters
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.ZeroFree
+public import TauCeti.Analysis.Meromorphic.ZeroFree
+import TauCeti.Data.Nat.ModEq
 
 /-!
 # The one-sided prime-sum criterion for nonvanishing

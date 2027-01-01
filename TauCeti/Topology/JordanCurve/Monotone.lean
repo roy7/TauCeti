@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.JordanCurve.Subcontinuum
+import TauCeti.Topology.JordanCurve.Subcontinuum
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Monotone maps from a Jordan curve

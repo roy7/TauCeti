@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.LevelSet.FiniteDimensional
-public import TauCeti.Analysis.Calculus.TangentCone.Chart
+import TauCeti.Analysis.Fredholm.LevelSet.FiniteDimensional
+import TauCeti.Analysis.Calculus.TangentCone.Chart
 import Mathlib.Analysis.Normed.Module.FiniteDimension
-import Mathlib.Topology.Algebra.Module.Complement
+public import Mathlib.Topology.Algebra.Module.Complement
+public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
+import Mathlib.Analysis.Calculus.ContDiff.Comp
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Group.Measure
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Parametric transversality to a flattened set

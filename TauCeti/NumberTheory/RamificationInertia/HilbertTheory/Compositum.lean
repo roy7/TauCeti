@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.RamificationInertia.DoubleCoset.Invariant.Basic
-public import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.NumberTheory.RamificationInertia.DoubleCoset.Invariant.Basic
+import TauCeti.FieldTheory.Galois.FixedField
 public import Mathlib.RingTheory.Unramified.Locus
 import TauCeti.NumberTheory.RamificationInertia.Splitting
 import TauCeti.RingTheory.Invariant.Etale
 import TauCeti.RingTheory.IsGaloisGroup.Dedekind
+import TauCeti.RingTheory.IsGaloisGroup.IntegralClosure
+public import Mathlib.FieldTheory.Galois.Basic
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Splitting and unramified primes in composita over a Dedekind base

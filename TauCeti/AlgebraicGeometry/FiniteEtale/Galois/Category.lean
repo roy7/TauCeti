@@ -7,12 +7,16 @@ module
 
 public import Mathlib.CategoryTheory.Galois.Basic
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Conservative
+import TauCeti.AlgebraicGeometry.FiniteEtale.Conservative
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Quotient
-public import TauCeti.CategoryTheory.Galois.FiberFunctorIso
-public import TauCeti.CategoryTheory.Limits.Shapes.SingleObj
+import TauCeti.CategoryTheory.Galois.FiberFunctorIso
+import TauCeti.CategoryTheory.Limits.Shapes.SingleObj
 import Mathlib.CategoryTheory.Galois.Decomposition
 import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.AlgebraicGeometry.FiniteEtale.Exactness
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
+import TauCeti.AlgebraicGeometry.FiniteEtale.Limits
+public import Mathlib.CategoryTheory.Galois.GaloisObjects
 
 /-!
 # The Galois category of finite étale covers of a connected scheme

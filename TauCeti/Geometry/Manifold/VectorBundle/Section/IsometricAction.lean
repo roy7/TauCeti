@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Semilinear
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Semilinear
 public import TauCeti.Topology.VectorBundle.IsometricAction
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+public import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 
 /-!
 # Isometric bundle actions move smooth sections semilinearly

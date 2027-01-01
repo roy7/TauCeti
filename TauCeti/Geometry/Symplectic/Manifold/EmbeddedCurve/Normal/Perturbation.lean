@@ -12,6 +12,10 @@ import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Cover.Realization
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.FramedTorus
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Normal.Incidence
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.StructureChange
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Realization
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Perturbing `J` to make all curves of a configuration regular

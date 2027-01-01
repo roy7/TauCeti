@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.LinearAlgebra.Matrix.MaxPlus.KleenePlus
-public import TauCeti.LinearAlgebra.Matrix.MaxPlus.Periodicity
+import TauCeti.LinearAlgebra.Matrix.MaxPlus.Periodicity
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.LinearAlgebra.Matrix.Notation
 import TauCeti.LinearAlgebra.Matrix.Irreducible.CyclicClasses
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
+public import TauCeti.LinearAlgebra.Matrix.MaxPlus.Cyclicity
+import TauCeti.LinearAlgebra.Matrix.MaxPlus.Eigenvalue
 
 /-!
 # Examples for the critical cyclicity and the cyclicity theorem

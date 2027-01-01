@@ -5,15 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Matrix.FunctionalCalculus
+import TauCeti.Analysis.Matrix.FunctionalCalculus
 public import TauCeti.Analysis.Matrix.MoorePenrose
 public import TauCeti.Analysis.InnerProductSpace.Symmetric.Range
-public import TauCeti.Analysis.SpecificLimits.RegularizedInverse
+import TauCeti.Analysis.SpecificLimits.RegularizedInverse
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 import TauCeti.Topology.Instances.Matrix
 import TauCeti.Analysis.Matrix.MeasurableSpace
 import TauCeti.Analysis.Matrix.Sqrt
 import TauCeti.LinearAlgebra.Matrix.PosSemidef
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+public import Mathlib.Analysis.Matrix.Order
 
 /-!
 # The pseudoinverse of a covariance matrix

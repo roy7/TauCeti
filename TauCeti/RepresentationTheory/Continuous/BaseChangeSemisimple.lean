@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.BaseChange.Semisimple
+import TauCeti.RepresentationTheory.BaseChange.Semisimple
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
+public import Mathlib.RepresentationTheory.Semisimple
 
 /-!
 # Semisimple continuous representations stay semisimple under base change

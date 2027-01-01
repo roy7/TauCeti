@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Independence.InfinitePi
-public import TauCeti.Probability.Independence.Growth
+import TauCeti.Probability.Independence.Growth
 public import TauCeti.Probability.Percolation.TimeConstant
 import TauCeti.MeasureTheory.Integral.LayerCake.Threshold
 import TauCeti.Probability.Independence.InfinitePi

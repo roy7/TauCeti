@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Extend
+import TauCeti.Analysis.Normed.Operator.Extend
 public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.Basic
 
 /-!

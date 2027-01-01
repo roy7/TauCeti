@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Iwahori.Parahoric.LabelSum
+import TauCeti.RepresentationTheory.Iwahori.Parahoric.LabelSum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Label
 import TauCeti.RingTheory.Polynomial.ScaleRoots
+public import TauCeti.RepresentationTheory.Iwahori.Parahoric.ParahoricType
+public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Idempotent
+public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.DetTwist.Basic
+public import TauCeti.NumberTheory.MulChar.ThetaChar.MulEquiv
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import Mathlib.RingTheory.Henselian
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Lift
 
 /-!
 # Product labels at a split place

@@ -8,8 +8,12 @@ module
 public import Mathlib.Analysis.Convex.Strict.Extreme
 public import Mathlib.Analysis.InnerProductSpace.Convex
 public import Mathlib.MeasureTheory.Measure.Support
-public import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Dual
-public import TauCeti.Topology.ContinuousMap.Compact
+import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Dual
+import TauCeti.Topology.ContinuousMap.Compact
+import TauCeti.MeasureTheory.VectorMeasure.Variation.Regular
+import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
+import TauCeti.MeasureTheory.VectorMeasure.Variation.Basic
+public import Mathlib.Topology.ContinuousMap.Compact
 
 /-!
 # Extreme points of the dual unit ball of `C(X, 𝕜)`

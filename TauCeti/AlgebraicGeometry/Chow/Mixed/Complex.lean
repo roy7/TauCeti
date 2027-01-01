@@ -8,9 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.Chow.Cubical.Complex
 public import TauCeti.AlgebraicGeometry.Chow.Mixed.Face
 public import TauCeti.AlgebraicGeometry.Chow.Simplicial.Complex
-public import TauCeti.AlgebraicTopology.SimplicialObject.FaceDegeneracyData
-public import TauCeti.AlgebraicTopology.SimplicialObject.TotalComplex
+import TauCeti.AlgebraicTopology.SimplicialObject.FaceDegeneracyData
+import TauCeti.AlgebraicTopology.SimplicialObject.TotalComplex
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
+public import TauCeti.Algebra.Homology.TotalComplex.Basic
 
 /-!
 # The mixed cycle complex

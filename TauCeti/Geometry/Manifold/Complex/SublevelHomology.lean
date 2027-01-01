@@ -5,11 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.TopHomology
+import TauCeti.Geometry.Manifold.Morse.TopHomology
 public import TauCeti.Geometry.Manifold.RegularValue.Polynomial
-public import TauCeti.Topology.Maps.Proper.Metric
+import TauCeti.Topology.Maps.Proper.Metric
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.Morse.Inequalities
+import TauCeti.Geometry.Manifold.Morse.Cell.Band
+import TauCeti.Geometry.Manifold.Complex.SquaredDistance
+public import TauCeti.Geometry.Manifold.Complex.LeviForm
+import TauCeti.Geometry.Manifold.Morse.Cell.Homology
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+public import TauCeti.AlgebraicTopology.Singular.Relative
+import TauCeti.Topology.Algebra.MvPolynomial.ZeroLocus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+import Mathlib.Algebra.Category.ModuleCat.Projective
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Homology and cohomology of pseudoconvex Morse functions and of affine complete intersections

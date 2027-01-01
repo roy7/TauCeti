@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.DyckWord
+import TauCeti.Combinatorics.Tree.Plane.DyckWord
 import Mathlib.SetTheory.Cardinal.Finite
+public import TauCeti.Combinatorics.Tree.Plane.Basic
 
 /-!
 # Examples of Dyck words of plane trees

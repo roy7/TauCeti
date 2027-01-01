@@ -11,10 +11,11 @@ public import Mathlib.Geometry.Manifold.Diffeomorph
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.MeasureTheory.Integral.Average
 public import Mathlib.MeasureTheory.Measure.OpenPos
-public import TauCeti.Geometry.Manifold.Topology
+import TauCeti.Geometry.Manifold.Topology
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.MeasureTheory.Integral.ConnectedComponent
 import TauCeti.Topology.ConnectedComponents
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 
 /-!
 # The canonical compactly supported primitive of a compactly supported exact one-form

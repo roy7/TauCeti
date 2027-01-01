@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Grading
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Primitives
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Splice
+import TauCeti.LinearAlgebra.TensorCoalgebra.Primitives
+import TauCeti.LinearAlgebra.TensorCoalgebra.Splice
 
 /-!
 # Prepending a letter to a possibly empty tensor word

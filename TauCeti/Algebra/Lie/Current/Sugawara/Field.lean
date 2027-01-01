@@ -6,9 +6,11 @@ Authors: Leonardo Rastelli, Fedor K. Popov, jcguu95
 -/
 module
 
-public import TauCeti.Algebra.Lie.Current.NormalOrder.Field
+import TauCeti.Algebra.Lie.Current.NormalOrder.Field
 public import TauCeti.Algebra.Lie.Current.Sugawara.Basic
 public import TauCeti.Algebra.Lie.Killing.Basic
+public import TauCeti.Algebra.Vertex.NormalOrder
+public import TauCeti.Algebra.Lie.Current.Field
 
 /-!
 # The Sugawara current field on a smooth module

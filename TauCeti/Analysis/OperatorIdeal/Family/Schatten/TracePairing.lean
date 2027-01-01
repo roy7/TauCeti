@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Norming
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Norming
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
+public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The trace pairing between Schatten classes

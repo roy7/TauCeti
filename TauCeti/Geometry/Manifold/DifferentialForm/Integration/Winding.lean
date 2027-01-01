@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Euclidean
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Euclidean
 public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Basic
 public import TauCeti.Topology.Circle.Degree
 public import TauCeti.Topology.Circle.Loop
@@ -14,6 +14,12 @@ import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cutoff
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
 import TauCeti.Topology.Algebra.Support
+public import TauCeti.Geometry.Manifold.Orientation.Euclidean.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # The cutoff integral of an angle form around a puncture

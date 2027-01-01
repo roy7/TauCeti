@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.ArtinCoefficient
+import TauCeti.GroupTheory.ArtinCoefficient
 public import TauCeti.GroupTheory.Elementary
 public import TauCeti.RepresentationTheory.Induction.Spanning
+import TauCeti.GroupTheory.Index.Basic
 
 /-!
 # Artin's induction theorem

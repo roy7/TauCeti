@@ -15,6 +15,7 @@ import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Analysis.SpecialFunctions.Gaussian.Basic
 import TauCeti.Analysis.SpecialFunctions.ParabolicCylinder.Recurrences
 import TauCeti.Analysis.SpecialFunctions.ParabolicCylinder.Wronskian
+import TauCeti.RingTheory.Polynomial.Hermite.Derivative
 
 /-!
 # Parabolic cylinder functions at half-integer parameters: Hermite and Dawson cases

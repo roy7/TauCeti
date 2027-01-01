@@ -7,10 +7,17 @@ module
 
 public import TauCeti.Analysis.Convex.StdSimplex.BoundaryExtension
 public import TauCeti.Geometry.RealAlgebraic.Nash.Submanifold
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Simplex
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Simplex
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.Analytic.Submanifold.Affine
 import TauCeti.Analysis.Convex.OpenSimplex
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
+import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+public import Mathlib.Analysis.Convex.Intrinsic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Semialgebraicity and Nashness of simplex extensions and barycentric coordinates

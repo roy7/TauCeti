@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Interval.OneEndpoint
-public import TauCeti.Analysis.Sobolev.W1p.Interval.PoincareFriedrichs
+import TauCeti.Analysis.Sobolev.W1p.Interval.OneEndpoint
+import TauCeti.Analysis.Sobolev.W1p.Interval.PoincareFriedrichs
+public import TauCeti.Analysis.Sobolev.W1p.Interval.Trace
+public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev functions on `(0, 1)` vanishing at `0`

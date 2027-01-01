@@ -8,6 +8,11 @@ module
 public import TauCeti.Algebra.Lie.Current.AdjointLift.Basic
 public import TauCeti.Algebra.Category.CommAlgCat.PowerSeries
 public import TauCeti.Algebra.Lie.Current.BaseChange.Basic
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Loops with coefficients in an algebra acting on the currents

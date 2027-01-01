@@ -7,6 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.EquivalenceRelation
 public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.Double
+import TauCeti.CategoryTheory.Monoidal.Cartesian.FunctorCategory
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The scheme of two rigidifications is an equivalence relation

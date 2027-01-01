@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Interpolation.WeightedSequence
 import TauCeti.MeasureTheory.Function.LpSeminorm.Count
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Checks for the real interpolation of weighted sequence spaces

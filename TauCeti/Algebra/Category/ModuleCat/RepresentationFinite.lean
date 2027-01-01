@@ -19,6 +19,8 @@ import TauCeti.Algebra.Category.ModuleCat.Indecomposable
 import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 import TauCeti.CategoryTheory.Skeletal
 import TauCeti.RingTheory.Semisimple.RegularIsotypicComponent
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Representation-finite rings

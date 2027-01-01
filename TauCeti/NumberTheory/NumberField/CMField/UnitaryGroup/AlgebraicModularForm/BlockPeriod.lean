@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.Petersson
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.Petersson
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.OrthogonalSum
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.Components
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar.Product
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
+public import TauCeti.GroupTheory.DoubleCoset.ClassSum
+import TauCeti.RepresentationTheory.Compact.Intertwiner.Basic
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+public import TauCeti.RepresentationTheory.Compact.Haar
+public import Mathlib.RepresentationTheory.Continuous.Basic
 
 /-!
 # Periods over a block subgroup of a definite unitary group

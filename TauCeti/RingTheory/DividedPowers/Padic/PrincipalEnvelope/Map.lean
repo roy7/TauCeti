@@ -6,12 +6,14 @@ Authors: Codex
 module
 
 public import TauCeti.RingTheory.Localization.Away.Basic
-public import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope
+import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope
 public import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope.CompletedDividedPowers
 
 import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 import TauCeti.NumberTheory.Padics.FractionField
 import TauCeti.RingTheory.DividedPowers.DPMorphism
+import TauCeti.RingTheory.AdicCompletion.Algebra
+public import TauCeti.RingTheory.Ideal.Maps
 
 /-!
 # Functoriality of the principal Fontaine divided power envelope

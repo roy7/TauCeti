@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser
-public import TauCeti.Geometry.Manifold.DifferentialForm.Average
+import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser
+import TauCeti.Geometry.Manifold.DifferentialForm.Average
 import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 import TauCeti.Geometry.Manifold.Diffeomorph.Extend.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Opens
@@ -16,6 +16,11 @@ import TauCeti.Geometry.Manifold.GroupAction.Restrict
 import TauCeti.Geometry.Symplectic.Manifold.Opens
 import TauCeti.RepresentationTheory.Compact.Haar
 import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.Geometry.Manifold.TwoForm.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 
 /-!
 # The equivariant relative Moser theorem

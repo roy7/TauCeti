@@ -10,6 +10,10 @@ public import TauCeti.Analysis.Sobolev.Semiclassical.Basic
 import TauCeti.Analysis.Calculus.BumpFunction.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Scaling
 import TauCeti.Analysis.Normed.Module.Ball
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Exterior extensions in the semiclassical Sobolev norms

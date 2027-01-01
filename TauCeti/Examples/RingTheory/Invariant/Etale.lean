@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Basic
 public import Mathlib.Algebra.Ring.Action.Subobjects
-public import TauCeti.RingTheory.Invariant.Etale
+import TauCeti.RingTheory.Invariant.Etale
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.RingTheory.Invariant.Basic
+public import Mathlib.Algebra.MvPolynomial.Eval
 
 /-!
 # Tests: the quotient of the plane by `±1` is étale away from the origin

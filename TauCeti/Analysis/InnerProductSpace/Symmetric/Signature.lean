@@ -7,9 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.Signature
 public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
-public import TauCeti.Analysis.InnerProductSpace.Symmetric.Basic
-public import TauCeti.Analysis.Matrix.Hermitian.Signature.Continuity
-public import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.Analysis.InnerProductSpace.Symmetric.Basic
+import TauCeti.Analysis.Matrix.Hermitian.Signature.Continuity
+import TauCeti.Topology.Algebra.Module.BilinearForm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The signature of the quadratic form of a symmetric operator

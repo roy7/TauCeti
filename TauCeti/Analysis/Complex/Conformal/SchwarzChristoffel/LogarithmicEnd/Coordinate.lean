@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.LogarithmicEnd.Basic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.LogarithmicEnd.Basic
 import TauCeti.Analysis.Complex.Conformal.LocalDegree
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Asymptotic
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Exponential coordinates at logarithmic Schwarz--Christoffel ends

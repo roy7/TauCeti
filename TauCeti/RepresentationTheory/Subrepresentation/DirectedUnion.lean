@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 import TauCeti.LinearAlgebra.Submodule.DirectedUnion
 import TauCeti.LinearAlgebra.Submodule.EqOn
+public import Mathlib.RepresentationTheory.Subrepresentation
 
 /-!
 # Gluing maps from finitely generated subrepresentations

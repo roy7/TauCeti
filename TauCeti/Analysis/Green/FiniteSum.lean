@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.WindingWeight.FiniteSum
+import TauCeti.Analysis.Green.WindingWeight.FiniteSum
 public import TauCeti.Analysis.Green.Basic
 import TauCeti.Analysis.Green.Approximation.FiniteSum
 import TauCeti.Analysis.Green.Polygonal.Green
 import TauCeti.Analysis.Green.Limit
 import TauCeti.Analysis.Green.Localization
+import TauCeti.Analysis.Green.AbsolutelyContinuous
+import TauCeti.MeasureTheory.Integral.Bochner.OperatorField
+public import TauCeti.Analysis.Green.WindingWeight.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Green's theorem for finite integer-weighted AC families

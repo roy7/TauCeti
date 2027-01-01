@@ -15,6 +15,7 @@ import TauCeti.Probability.BrownianMotion.Integral.Ito.ProductRule
 import TauCeti.Probability.Martingale.Local.Dominated
 import TauCeti.Probability.Martingale.Local.Exponential
 import TauCeti.Probability.Process.Indistinguishable
+import TauCeti.Probability.BrownianMotion.Integral.Energy.Localization
 
 /-!
 # Solutions of the squared Bessel equation

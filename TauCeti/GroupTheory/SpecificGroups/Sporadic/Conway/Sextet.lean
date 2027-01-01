@@ -7,6 +7,10 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Monomial
 public import TauCeti.InformationTheory.Coding.Binary.Golay.Sextet
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Conway's sextet isometries of the Leech lattice

@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.AddCircle.Cap
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Class
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle.Cap
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Class
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Period
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Orientation
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Leaf
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Area
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Horizontal
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Positive pseudoholomorphic cycles in a symplectic suspension

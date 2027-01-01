@@ -12,6 +12,7 @@ import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.Algebra.Polynomial.Laurent.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.CInvariantExpansion
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Arithmetic modular forms from polynomials in `c₄` and `c₆`

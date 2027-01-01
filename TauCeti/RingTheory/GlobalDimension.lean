@@ -9,7 +9,7 @@ public import Mathlib.RingTheory.DedekindDomain.Basic
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 public import Mathlib.RingTheory.LocalProperties.ProjectiveDimension
 public import Mathlib.RingTheory.SimpleModule.InjectiveProjective
-public import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
 public import TauCeti.Algebra.Module.PseudoCoherent.FiniteProjectiveDimension
 public import TauCeti.CategoryTheory.Abelian.GlobalDimension
 import Mathlib.Algebra.Ring.Shrink
@@ -23,6 +23,8 @@ import TauCeti.CategoryTheory.Preadditive.ModCat.Grothendieck
 import TauCeti.RingTheory.FractionalIdeal.Projective
 import TauCeti.RingTheory.Regular.ProjectiveDimension
 import TauCeti.RingTheory.SimpleModule.InjectiveProjective
+import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
+import TauCeti.CategoryTheory.Preadditive.ModCat.GlobalDimension.Cyclic
 
 /-!
 # The global dimension of a ring

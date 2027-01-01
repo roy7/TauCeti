@@ -18,6 +18,11 @@ import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
 import TauCeti.Algebra.Bialgebra.MonoidAlgebra.GroupLike
 import TauCeti.Algebra.Coalgebra.Comodule.Weight.BaseChange
 import TauCeti.Algebra.Group.TypeTags.IntDual
+import TauCeti.RingTheory.TensorProduct.Maps
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The cocharacter of a morphism from the multiplicative group

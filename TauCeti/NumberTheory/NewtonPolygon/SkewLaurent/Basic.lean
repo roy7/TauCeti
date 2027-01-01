@@ -9,13 +9,14 @@ public import Mathlib.Order.Int.ConditionallyCompleteOrder
 public import TauCeti.Algebra.SkewMonoidAlgebra.Basic
 public import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Support
 public import TauCeti.Algebra.SkewMonoidAlgebra.Reversal
-public import TauCeti.Algebra.SkewMonoidAlgebra.Valuation
+import TauCeti.Algebra.SkewMonoidAlgebra.Valuation
 public import TauCeti.Analysis.Convex.Sequence.Int.Basic
 import Mathlib.Algebra.Order.Group.Pointwise.CompleteLattice
 import Mathlib.Order.ConditionallyCompleteLattice.Finset
 import Mathlib.Tactic.Ring
 
 import TauCeti.Algebra.Order.WithTop.Untop0
+public import Mathlib.RingTheory.Valuation.Basic
 
 /-!
 # Newton faces of skew Laurent operators

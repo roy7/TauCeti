@@ -6,14 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Category.TopCat.Sphere
-public import TauCeti.AlgebraicTopology.Disk.Handle
-public import TauCeti.Geometry.Manifold.Morse.Cell.Attachment
+import TauCeti.AlgebraicTopology.Disk.Handle
+import TauCeti.Geometry.Manifold.Morse.Cell.Attachment
 public import TauCeti.Geometry.Manifold.Morse.Cell.Comparison
-public import TauCeti.Topology.Category.TopCat.Pushout
+import TauCeti.Topology.Category.TopCat.Pushout
 import Mathlib.CategoryTheory.Limits.Constructions.BinaryProducts
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 import Mathlib.Topology.Category.TopCat.Limits.Products
 import TauCeti.Topology.Constructions.SumProd
+public import TauCeti.AlgebraicTopology.Disk.Prod
+import TauCeti.Geometry.Manifold.Morse.AdmissibleCharts
+import TauCeti.Topology.ContinuousMap.Sigma
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Analysis.Real.Sqrt
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Handle attachment across a critical level as a pushout

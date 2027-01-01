@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.CMType.PolarizedLattice
 import TauCeti.Algebra.Module.Lattice
 import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
 import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Basic
 
 /-!
 # The principally polarized Gaussian lattice

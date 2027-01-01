@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupAction.Primitive
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Three.Transversal
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Three.Transversal
 import all TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Three.Transversal
 import TauCeti.Data.Nat.Bit.Field
 import TauCeti.Data.Nat.Bit.Word
 import TauCeti.GroupTheory.GroupAction.Primitive.Basic
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Three.Basic
 
 /-!
 # Primitivity of the permutation model of the third Janko group

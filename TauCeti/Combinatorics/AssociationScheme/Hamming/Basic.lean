@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.InformationTheory.Hamming
-public import TauCeti.Combinatorics.AssociationScheme.Basic
+import TauCeti.Combinatorics.AssociationScheme.Basic
 public import TauCeti.Combinatorics.AssociationScheme.PerfectSet
 import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Hamming
 import TauCeti.InformationTheory.Hamming.Ball

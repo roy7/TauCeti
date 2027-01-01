@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Flux.Hamiltonian.Exact
+import TauCeti.Geometry.Symplectic.Flux.Hamiltonian.Exact
 public import TauCeti.Geometry.Symplectic.Lagrangian.Exact
+public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Hamiltonian
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Hamiltonian images of exact Lagrangian maps

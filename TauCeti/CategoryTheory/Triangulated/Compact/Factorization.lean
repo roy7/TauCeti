@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.ObjectProperty.FactorsThrough
-public import TauCeti.CategoryTheory.Triangulated.Compact.Basic
+import TauCeti.CategoryTheory.Triangulated.Compact.Basic
 public import TauCeti.CategoryTheory.Triangulated.LocalizingClosure
 import TauCeti.CategoryTheory.Triangulated.Generators
+public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
+import Mathlib.Tactic.NormNum.Ineq
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Morphisms from compact objects into a localizing closure

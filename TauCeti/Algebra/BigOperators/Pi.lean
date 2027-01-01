@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.BigOperators.Pi
-public import TauCeti.Algebra.Group.Hom.Lift
+import TauCeti.Algebra.Group.Hom.Lift
 public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.Order.Ring.Abs
@@ -14,6 +14,8 @@ import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Int.Cast.Basic
 import Mathlib.Tactic.Ring
 import TauCeti.Algebra.Order.Pi
+public import Mathlib.Algebra.Group.End
+public import Mathlib.Algebra.Group.Subgroup.Ker
 
 /-!
 # Products of coordinates and sums against `Pi.single`

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CompactRealForm.CartanInvolution
-public import TauCeti.Algebra.Lie.CompactRealForm.Existence
+import TauCeti.Algebra.Lie.CompactRealForm.CartanInvolution
+import TauCeti.Algebra.Lie.CompactRealForm.Existence
 public import TauCeti.Algebra.Lie.EigenbasisScale
-import Mathlib.Analysis.InnerProductSpace.Spectrum
+public import Mathlib.Analysis.InnerProductSpace.Spectrum
 import TauCeti.Algebra.Lie.Killing.BaseChange
+public import TauCeti.Algebra.Lie.CompactRealForm.Basic
+public import TauCeti.Algebra.Lie.CartanInvolution.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # A compact real form commuting with a given real form

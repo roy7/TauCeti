@@ -15,6 +15,7 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.CharP
 import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.PolynomialCurve
 import TauCeti.Algebra.Group.Semiconj
 import TauCeti.GroupTheory.NormalSubgroup.FinitePower
+import TauCeti.Algebra.AlgebraicGroup.PolynomialPoints
 
 /-!
 # Crossed cocycles with a closed gauge orbit have finite image on inertia

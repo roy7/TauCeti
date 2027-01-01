@@ -7,6 +7,10 @@ module
 
 import TauCeti.RingTheory.Almost.Flat
 import TauCeti.RingTheory.Almost.ValuationRing
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Examples of flat almost modules over a valuation ring

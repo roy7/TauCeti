@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Twist.Determinant
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Twist.Determinant
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Conjugate
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Twist.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Determinant
+import TauCeti.Geometry.Manifold.FiberBundle.Submersion
+import TauCeti.Geometry.Manifold.Submersion.Basic
 
 /-!
 # The curvature of the determinant connection of a twisted `Spinᶜ` structure

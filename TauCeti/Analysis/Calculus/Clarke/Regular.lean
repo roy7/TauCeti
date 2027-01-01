@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.ContDiff.RCLike
-public import TauCeti.Analysis.Calculus.Clarke.Calculus
-public import TauCeti.Analysis.Calculus.Clarke.SmoothConvex
+import TauCeti.Analysis.Calculus.Clarke.Calculus
+import TauCeti.Analysis.Calculus.Clarke.SmoothConvex
 import Mathlib.Analysis.Convex.Continuous
+public import TauCeti.Analysis.Calculus.Clarke.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Regular functions in the sense of Clarke

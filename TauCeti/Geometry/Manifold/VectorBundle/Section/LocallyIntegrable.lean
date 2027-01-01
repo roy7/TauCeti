@@ -8,8 +8,8 @@ module
 public import Mathlib.MeasureTheory.Function.LocallyIntegrable
 public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 public import Mathlib.Topology.VectorBundle.Hom
-public import TauCeti.Analysis.Normed.Operator.Basic
-public import TauCeti.Geometry.Manifold.ExtChartAt.PartialHomeomorph
+import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.Geometry.Manifold.ExtChartAt.PartialHomeomorph
 public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Basic
 import TauCeti.Geometry.Manifold.ExtChartAt.Image
 import TauCeti.Geometry.Manifold.ExtChartAt.Integral

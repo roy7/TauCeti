@@ -6,15 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Independence.Basic
-public import TauCeti.Analysis.Matrix.LiebConcavity
+import TauCeti.Analysis.Matrix.LiebConcavity
 
 import Mathlib.Analysis.Convex.Continuous
-import Mathlib.Analysis.Matrix.MeasurableSpace
+public import Mathlib.Analysis.Matrix.MeasurableSpace
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Analysis.Convex.Integral
 import TauCeti.Analysis.Matrix.Exponential.Trace
 import TauCeti.Analysis.Matrix.PosDef
 import TauCeti.Analysis.Matrix.Trace.Rank
+import TauCeti.Analysis.Matrix.Exponential.Log
+public import Mathlib.Analysis.Matrix.HermitianFunctionalCalculus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # The matrix Laplace transform method

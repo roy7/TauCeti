@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Gibbs.Dimer.Basic
-public import TauCeti.Probability.Gibbs.Closed
+import TauCeti.Probability.Gibbs.Closed
 import TauCeti.Combinatorics.SimpleGraph.Finite
 import TauCeti.MeasureTheory.Constructions.Cylinder.FullShift
 import TauCeti.MeasureTheory.Constructions.Cylinder.Partition
 import Mathlib.Topology.LocallyConstant.Basic
+public import TauCeti.Probability.Gibbs.Specification
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+import TauCeti.Combinatorics.SimpleGraph.Maps
+import TauCeti.Data.Finset.Update
 
 /-!
 # The dimer specification

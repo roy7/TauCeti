@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Convolution.Basic
+import TauCeti.Analysis.Convolution.Basic
 public import Mathlib.MeasureTheory.Measure.WithDensity
 import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
 import TauCeti.MeasureTheory.Measure.WithDensity
+public import Mathlib.Analysis.Convolution
 
 /-!
 # Convolution of real densities

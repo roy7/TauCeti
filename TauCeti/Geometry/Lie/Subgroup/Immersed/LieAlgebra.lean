@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.Generation
-public import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
+import TauCeti.Geometry.Lie.Exponential.Generation
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
+public import TauCeti.Geometry.Lie.InvariantVectorField.Foliation
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Lie algebra of an arbitrary subgroup

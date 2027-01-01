@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.UniformRates
+import TauCeti.Probability.MarkovChain.UniformRates
 public import Mathlib.Algebra.Group.Translate
 public import Mathlib.LinearAlgebra.Matrix.Notation
 import TauCeti.LinearAlgebra.Matrix.Diagonal
@@ -13,6 +13,7 @@ import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
+public import TauCeti.Probability.MarkovChain.RateReversal
 
 /-!
 # Example: reversing uniform noising on three states

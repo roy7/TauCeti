@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import Mathlib.Topology.MetricSpace.CoveringNumbers
-public import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.Analysis.Normed.Operator.Basic
 public import TauCeti.Analysis.Normed.Operator.SNumbers.Basic
 -- Private: finite-dimensional volume bounds, total-boundedness characterizations of compactness,
 -- and metric covering/separation helpers are used only inside proofs.

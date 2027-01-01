@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.WordSeries.Automaton
+import TauCeti.RingTheory.WordSeries.Automaton
 public import TauCeti.RingTheory.WordSeries.Hadamard
-public import TauCeti.RingTheory.WordSeries.Rational.Algebraic
+import TauCeti.RingTheory.WordSeries.Rational.Algebraic
 import TauCeti.RingTheory.WordSeries.LinearSystem
+public import TauCeti.RingTheory.WordSeries.Rational.Basic
+import TauCeti.RingTheory.WordSeries.Matrix
+public import TauCeti.RingTheory.WordSeries.Supported
+import TauCeti.RingTheory.WordSeries.Inverse
+public import Mathlib.Computability.DFA
 
 /-!
 # Schützenberger's theorem

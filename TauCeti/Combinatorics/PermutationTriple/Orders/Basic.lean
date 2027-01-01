@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic
 public import TauCeti.Combinatorics.PermutationTriple.GeometryType
-public import TauCeti.GroupTheory.TriangleGroup.PermutationRepresentation
+import TauCeti.GroupTheory.TriangleGroup.PermutationRepresentation
 import Mathlib.Tactic.Linarith
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Dividing and exact orders of permutation triples

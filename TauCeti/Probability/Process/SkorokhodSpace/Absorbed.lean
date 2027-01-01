@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Probability.Kernel.Composition.Comp
 public import Mathlib.Probability.Kernel.Composition.MeasureCompProd
-public import TauCeti.Probability.Process.SkorokhodSpace.Concat
+import TauCeti.Probability.Process.SkorokhodSpace.Concat
 public import TauCeti.Probability.Process.SkorokhodSpace.Filtration
 
 import Mathlib.Probability.HasLaw
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 
 /-!
 # Absorbed strong Markov families of real càdlàg paths

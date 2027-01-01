@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.RingTheory.Nilpotent.Lemmas
+public import Mathlib.RingTheory.MvPolynomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Flatness and reducedness from the charts of a linear system

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LocalField.Basic
-public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Commutativity
-public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Inversion
-public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.QuadraticRelation
+import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Commutativity
+import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Inversion
+import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.QuadraticRelation
 
 /-!
 # Examples of the local Hecke ring of `GL_n`

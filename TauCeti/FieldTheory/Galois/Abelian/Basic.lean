@@ -9,6 +9,7 @@ public import Mathlib.FieldTheory.Galois.Abelian
 public import Mathlib.GroupTheory.Abelianization.Defs
 import TauCeti.FieldTheory.Galois.PrimeDegree
 import TauCeti.GroupTheory.Abelianization.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Commutativity of Galois groups

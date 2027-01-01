@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Analysis.Normed.Module.Ball.Action
-public import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Topology.Algebra.ProperAction.Basic
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Unit scalars acting on spheres

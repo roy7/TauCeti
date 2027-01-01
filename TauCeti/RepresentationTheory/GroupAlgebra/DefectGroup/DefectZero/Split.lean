@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.DefectZero.Matrix
-public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.DefectZero.Simple
-public import TauCeti.RepresentationTheory.GroupAlgebra.Split
+import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.DefectZero.Matrix
+import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.DefectZero.Simple
+import TauCeti.RepresentationTheory.GroupAlgebra.Split
+public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Algebra
+public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Blocks of defect zero over a splitting field

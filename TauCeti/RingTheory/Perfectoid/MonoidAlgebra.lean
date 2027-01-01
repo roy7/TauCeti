@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MonoidAlgebra.Basic
-public import TauCeti.RingTheory.Perfectoid.Away
-public import TauCeti.RingTheory.Perfectoid.Plus
+import TauCeti.RingTheory.Perfectoid.Away
+import TauCeti.RingTheory.Perfectoid.Plus
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.RingTheory.Ideal.Quotient.MonoidAlgebra
+public import TauCeti.RingTheory.Huber.LocalizationTopology.Away
+public import TauCeti.RingTheory.Perfectoid.Basic
+public import Mathlib.RingTheory.AdicCompletion.Algebra
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Perfected Tate algebras are perfectoid

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Function
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
+import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Function
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Boundary.LogBound
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.PositiveHarmonic
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The logarithmic modulus of the Dirac transmission coefficient

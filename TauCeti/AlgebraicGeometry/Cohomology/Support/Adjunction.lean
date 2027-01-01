@@ -7,12 +7,14 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Support.Sheaf
 public import TauCeti.AlgebraicGeometry.Modules.Restriction.ExtensionByZero.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
-public import TauCeti.AlgebraicGeometry.Modules.Derived.ExtensionByZero.Basic
+import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
+import TauCeti.AlgebraicGeometry.Modules.Derived.ExtensionByZero.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Derived.Restrict
-public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Adjunction
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Adjunction
 public import TauCeti.Algebra.Homology.ModelCategory.KInjective.Resolution
-public import TauCeti.CategoryTheory.Abelian.Exact
+import TauCeti.CategoryTheory.Abelian.Exact
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.SupportedKernel.Trivial
+public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Basic
 
 /-!
 # The left adjoint of the functor of sections with supports

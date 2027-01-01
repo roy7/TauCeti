@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Pseudocostandard
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Proper costandards under a change of relation at one label

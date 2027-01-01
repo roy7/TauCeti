@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ArthurParameter.DeterminantSignKernel
+import TauCeti.RepresentationTheory.ArthurParameter.DeterminantSignKernel
 import Mathlib.Data.Fin.VecNotation
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Checks for the determinant constraint on sign vectors

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Ring.Hom.InjSurj
 
 /-!
 # Rigidity of a column of a Bessel frame

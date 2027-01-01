@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisCohomology.Inflation
-public import TauCeti.FieldTheory.GaloisCohomology.Norm.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
+import TauCeti.FieldTheory.GaloisCohomology.Norm.Basic
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
 public import Mathlib.FieldTheory.Galois.Basic
 import Mathlib.FieldTheory.Galois.IsGaloisGroup
 import TauCeti.Algebra.Algebra.Units.Action
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 import TauCeti.RingTheory.Invariant.Units
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
+public import TauCeti.RingTheory.Norm.Units
 
 /-!
 # The second cohomology of a cyclic Galois extension

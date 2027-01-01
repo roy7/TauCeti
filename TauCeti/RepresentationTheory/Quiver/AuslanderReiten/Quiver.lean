@@ -7,8 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Preadditive.Radical.IrreducibleMorphismQuiver.Basic
 public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
-public import TauCeti.RepresentationTheory.Quiver.Representation.IrreducibleMorphism
-public import TauCeti.RepresentationTheory.Quiver.Representation.HomDifferential
+import TauCeti.RepresentationTheory.Quiver.Representation.IrreducibleMorphism
+import TauCeti.RepresentationTheory.Quiver.Representation.HomDifferential
+import TauCeti.RepresentationTheory.Quiver.Representation.Fitting
 
 /-!
 # The quiver of irreducible morphisms of a quiver's representations

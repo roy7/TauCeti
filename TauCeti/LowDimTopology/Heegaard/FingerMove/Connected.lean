@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.RegionBoundary
 import TauCeti.GroupTheory.Perm.Cycle.Arc
+import TauCeti.LowDimTopology.Heegaard.FingerMove.Left
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # Existence of finger moves in regions with connected boundary

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Monoidal
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Monoidal
 public import TauCeti.CategoryTheory.Sites.Descent.Monoidal
 public import TauCeti.CategoryTheory.Sites.Descent.Representation.Basic
 

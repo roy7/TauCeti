@@ -24,6 +24,9 @@ import TauCeti.LinearAlgebra.Matrix.Charpoly.Roots
 import TauCeti.LinearAlgebra.Matrix.DetailedBalance
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Positive
 import TauCeti.LinearAlgebra.Matrix.Stochastic
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.CollatzWielandt
+import TauCeti.LinearAlgebra.Eigenspace.Matrix
+public import Mathlib.Analysis.Matrix.Spectrum
 
 /-!
 # The spectral decomposition of a reversible transition matrix

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Functoriality
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
 public import Mathlib.RepresentationTheory.Homological.GroupHomology.LowDegree
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
 
 /-!
 # The first homology of a classifying space

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.Index
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Elliptic.Ramification
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.Index
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Elliptic.Ramification
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Map
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+import TauCeti.Analysis.Complex.UpperHalfPlane.Elliptic
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Holomorphy of a compactified quotient map

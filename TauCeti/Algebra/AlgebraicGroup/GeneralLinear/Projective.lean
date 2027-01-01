@@ -7,7 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
 public import TauCeti.Algebra.AlgebraicGroup.Center.Quotient
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Center
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Center
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
 
 /-!
 # The projective general linear point functor

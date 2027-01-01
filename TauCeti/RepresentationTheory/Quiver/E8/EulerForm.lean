@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Quiver.E8.Basic
 public import TauCeti.RepresentationTheory.Quiver.EulerForm
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
+import Mathlib.Algebra.Order.Star.Rat
 
 /-!
 # The Euler and Tits forms of the oriented `E₈` quiver

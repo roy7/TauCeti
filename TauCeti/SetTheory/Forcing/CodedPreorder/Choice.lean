@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SetTheory.Choice
-public import TauCeti.SetTheory.Forcing.CodedPreorder.Axioms
-public import TauCeti.SetTheory.Forcing.CodedPreorder.Separation
+import TauCeti.ModelTheory.SetTheory.Choice
+import TauCeti.SetTheory.Forcing.CodedPreorder.Axioms
+import TauCeti.SetTheory.Forcing.CodedPreorder.Separation
+public import TauCeti.SetTheory.Forcing.CodedPreorder.Name
+public import TauCeti.SetTheory.Forcing.CodedPreorder.Generic
+public import TauCeti.SetTheory.Forcing.PName.Extension
+import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.Definability.Basic
+import TauCeti.SetTheory.ZFC.Basic
 
 /-!
 # Choice in the generic extension

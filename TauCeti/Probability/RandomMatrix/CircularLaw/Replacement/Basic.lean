@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMatrix.ResolventReplacement
+import TauCeti.Probability.RandomMatrix.ResolventReplacement
 public import TauCeti.Probability.RandomMatrix.ShiftedMatrix
 
 import TauCeti.Data.Matrix.Basis
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.MeasureTheory.Integral.TruncatedMoment
+import TauCeti.Analysis.Matrix.L2OpNorm
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Finite-variance replacement for Hermitian block resolvents

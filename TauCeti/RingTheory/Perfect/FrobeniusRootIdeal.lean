@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Colimit.Module
 public import Mathlib.RingTheory.Flat.EquationalCriterion
-public import TauCeti.RingTheory.Ideal.CompatibleRoots
-public import TauCeti.RingTheory.Perfect.Basic
+import TauCeti.RingTheory.Ideal.CompatibleRoots
+import TauCeti.RingTheory.Perfect.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # Frobenius-root ideals in perfect rings

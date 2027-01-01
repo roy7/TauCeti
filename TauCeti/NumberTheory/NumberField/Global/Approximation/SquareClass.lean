@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Approximation.Weak
+import TauCeti.NumberTheory.NumberField.Global.Approximation.Weak
 import TauCeti.FieldTheory.SquareClassGroup.Real
 import TauCeti.NumberTheory.LocalField.PowerSubgroup.Open
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.Topology.Algebra.GroupWithZero.Squares
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.Algebra.Group.Even
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.Algebra.Group.PowMonoidHom
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Weak approximation in local square classes

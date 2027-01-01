@@ -9,14 +9,17 @@ public import Mathlib.Algebra.Group.Subgroup.Lattice
 public import Mathlib.CategoryTheory.Groupoid.Discrete
 public import TauCeti.CategoryTheory.Bicategory.Functor.Pi
 public import TauCeti.CategoryTheory.Bicategory.Functor.SingleObj
-public import TauCeti.CategoryTheory.Sites.Descent.Gerbe.LocalCovers
+import TauCeti.CategoryTheory.Sites.Descent.Gerbe.LocalCovers
 public import TauCeti.CategoryTheory.Sites.Descent.IsGerbe
-public import TauCeti.CategoryTheory.Sites.Descent.LocalImage
+import TauCeti.CategoryTheory.Sites.Descent.LocalImage
 public import TauCeti.CategoryTheory.Sites.Descent.LocallyEssSurj
-public import TauCeti.CategoryTheory.Sites.Descent.TwoFiberProduct
+import TauCeti.CategoryTheory.Sites.Descent.TwoFiberProduct
 public import TauCeti.CategoryTheory.Sites.Descent.Yoneda
 
 import TauCeti.CategoryTheory.Sites.Descent.Gerbe.MorphismPullback
+import TauCeti.CategoryTheory.Sites.Descent.Over
+public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Relative gerbes

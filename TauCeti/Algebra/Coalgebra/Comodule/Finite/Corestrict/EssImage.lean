@@ -7,13 +7,18 @@ module
 
 import TauCeti.LinearAlgebra.TensorProduct.Basic
 public import Mathlib.CategoryTheory.ObjectProperty.Equivalence
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Exact
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.SubquotientHull
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Exact
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.SubquotientHull
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Subcoalgebra
 public import TauCeti.Algebra.Coalgebra.Subcoalgebra.Structure
-public import TauCeti.CategoryTheory.ObjectProperty.Biproducts
+import TauCeti.CategoryTheory.ObjectProperty.Biproducts
 import TauCeti.Algebra.Coalgebra.Comodule.Corestrict.Full
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Descent
+public import TauCeti.CategoryTheory.Abelian.SubquotientHull
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite comodules supported on a subcoalgebra

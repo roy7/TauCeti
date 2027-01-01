@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Induced.Basic
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Induced.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.Opposite
-public import TauCeti.Algebra.Coalgebra.Comodule.Induced.PointConjugation
+import TauCeti.Algebra.Coalgebra.Comodule.Induced.PointConjugation
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Translation
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Basic
 
 /-!
 # Binary forms are induced from the lower-triangular subgroup of `SL₂`

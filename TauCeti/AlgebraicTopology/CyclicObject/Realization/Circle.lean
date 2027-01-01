@@ -10,8 +10,12 @@ public import Mathlib.CategoryTheory.Action.Basic
 public import Mathlib.CategoryTheory.Category.Pointed
 public import TauCeti.AlgebraicTopology.CyclicObject.Realization.Paracyclic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.HomotopyGroup
-public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.PiZero
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.PiZero
 public import TauCeti.CategoryTheory.Action.FunctorLift
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Algebra.EuclideanDomain.Basic
+import Mathlib.Algebra.EuclideanDomain.Field
 
 /-!
 # The action of the circle on the realization of a cyclic set

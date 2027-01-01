@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.PositiveSubring
 public import TauCeti.RepresentationTheory.ClassicalGroups.ExteriorPower
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.RingTheory.PowerSeries.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The exterior characters of `GSp₂g`

@@ -12,6 +12,8 @@ import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.Algebra.Order.Ring.Cast
 import TauCeti.Topology.Instances.AddCircle.UnitAddTorus
 import Mathlib.Tactic.FinCases
+public import TauCeti.LowDimTopology.Heegaard.Grid.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The regions of a grid diagram on the torus

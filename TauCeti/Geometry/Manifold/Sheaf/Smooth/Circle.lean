@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.Grp.EquivalenceGroupAddGroup
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.Circle
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Circle
 public import TauCeti.Geometry.Manifold.Sheaf.Smooth.Exponential
+import TauCeti.Geometry.Manifold.Sheaf.Smooth.Cohomology
+import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # The sheaf of smooth circle-valued functions and the exponential sequence

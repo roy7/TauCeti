@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Smooth.LevelSystem.Trace
 import TauCeti.RepresentationTheory.Coset
 import TauCeti.RepresentationTheory.Invariants
+import TauCeti.Algebra.Group.Subgroup.Pointwise
 
 /-!
 # The level system of invariants of a representation

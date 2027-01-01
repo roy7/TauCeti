@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.DisjointClosed
-public import TauCeti.Geometry.Manifold.Morse.Bott.Attachment
+import TauCeti.AlgebraicTopology.Singular.DisjointClosed
+import TauCeti.Geometry.Manifold.Morse.Bott.Attachment
 public import TauCeti.Geometry.Manifold.Morse.Bott.DiscBundle
-public import TauCeti.Geometry.Manifold.Morse.Bott.GaugeDiscBundle
-public import TauCeti.Geometry.Manifold.Morse.Deformation.Homology
-public import TauCeti.Topology.VectorBundle.Attachment
-public import TauCeti.Topology.VectorBundle.Thom.LineBundle
+import TauCeti.Geometry.Manifold.Morse.Bott.GaugeDiscBundle
+import TauCeti.Geometry.Manifold.Morse.Deformation.Homology
+import TauCeti.Topology.VectorBundle.Attachment
+import TauCeti.Topology.VectorBundle.Thom.LineBundle
 import TauCeti.Topology.VectorBundle.Thom.Attachment.Basic
+import TauCeti.Geometry.Manifold.Morse.Bott.Tubular
+public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
+public import TauCeti.Topology.Order.Sublevel
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Relative homology across the level of compact Morse–Bott submanifolds

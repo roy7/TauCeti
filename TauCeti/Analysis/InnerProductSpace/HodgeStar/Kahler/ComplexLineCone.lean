@@ -13,6 +13,9 @@ import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.Square
 import TauCeti.Topology.MetricSpace.HausdorffDistance
+import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Alternating.Basic
 
 /-!
 # The cone of complex lines and its dependence on the almost complex structure

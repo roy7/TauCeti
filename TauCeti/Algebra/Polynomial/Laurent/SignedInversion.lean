@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.Laurent.Basic
-public import TauCeti.Algebra.Polynomial.Laurent.Symmetric
-public import TauCeti.RingTheory.Polynomial.Dickson
+import TauCeti.Algebra.Polynomial.Laurent.Symmetric
+import TauCeti.RingTheory.Polynomial.Dickson
 import TauCeti.Algebra.Ring.NegOnePow
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Laurent polynomials fixed by signed inversion

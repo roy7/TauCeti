@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Nat.Prime.Basic
+import TauCeti.Data.Nat.Prime.Basic
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
-public import TauCeti.NumberTheory.LocalField.RootsOfUnity.AlgebraicClosure
-public import TauCeti.NumberTheory.LocalField.Tame.Quotient
+import TauCeti.NumberTheory.LocalField.RootsOfUnity.AlgebraicClosure
+import TauCeti.NumberTheory.LocalField.Tame.Quotient
 public import TauCeti.RingTheory.RootsOfUnity.PadicTateTwist
 public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.Group.Equiv.Pi
+public import TauCeti.NumberTheory.LocalField.Tame.Character
+import TauCeti.GroupTheory.PGroup.Basic
 
 /-!
 # The `ℓ`-adic tame character

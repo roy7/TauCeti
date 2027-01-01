@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.ContinuousLog.Circle
+import TauCeti.Analysis.Complex.ContinuousLog.Circle
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.Connected.LocallyPathConnected
 import Mathlib.Analysis.Complex.BranchLogRoot
@@ -19,6 +19,8 @@ import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import Mathlib.Topology.Algebra.Module.LocallyConvex
 import Mathlib.Topology.MetricSpace.Thickening
 import Mathlib.Topology.Piecewise
+public import TauCeti.Analysis.Complex.ContinuousLog.Basic
+import TauCeti.Analysis.Normed.Module.FilledHull
 
 /-!
 # Borsuk's separation criterion and Janiszewski's theorem

@@ -8,7 +8,8 @@ module
 public import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
 public import Mathlib.MeasureTheory.OuterMeasure.OfAddContent
 public import TauCeti.MeasureTheory.Constructions.Setoid
-public import TauCeti.MeasureTheory.Measure.AddContent.Compact
+import TauCeti.MeasureTheory.Measure.AddContent.Compact
+import TauCeti.Data.Setoid.Nat
 
 /-!
 # Measures on partitions of `ℕ` from consistent finite weights

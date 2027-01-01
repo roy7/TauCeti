@@ -18,6 +18,9 @@ import TauCeti.AlgebraicGeometry.AffineGroupScheme.Connected
 import TauCeti.AlgebraicGeometry.Frobenius.FieldPoints
 import TauCeti.AlgebraicGeometry.GroupScheme.Lang.Grp
 import TauCeti.GroupTheory.FixedSubgroup.Coset
+public import TauCeti.Algebra.HopfAlgebra.Subalgebra
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Lang's theorem for affine groups which need not be of finite type

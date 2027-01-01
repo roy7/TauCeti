@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SMul
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SMul
+public import TauCeti.Analysis.Sobolev.Wkp.SmoothMultiplication
+public import Mathlib.Geometry.Manifold.Algebra.Structures
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Multiplication by a smooth function on Sobolev sections over a base with boundary

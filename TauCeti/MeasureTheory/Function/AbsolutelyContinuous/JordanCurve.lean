@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Basic
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Basic
 public import TauCeti.Topology.JordanCurve.Basic
 import TauCeti.Topology.JordanCurve.Interval
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 
 /-!
 # Jordan traces of absolutely continuous curves

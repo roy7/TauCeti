@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.ComparatorNetwork.Basic
-public import TauCeti.Combinatorics.ComparisonTree.Counting
+import TauCeti.Combinatorics.ComparisonTree.Counting
+public import TauCeti.Combinatorics.ComparisonTree.Basic
+public import Mathlib.Tactic.Continuity
+public import Mathlib.Data.Nat.Log
 
 /-!
 # Comparison trees for comparator networks

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.SphereMappingCone.Basic
+import TauCeti.AlgebraicTopology.Cellular.SphereMappingCone.Basic
+public import TauCeti.Topology.CWComplex.Classical.Sphere.MappingCone
+public import TauCeti.AlgebraicTopology.Cellular.Incidence
 
 /-!
 # Oriented cellular coordinates for a sphere mapping cone

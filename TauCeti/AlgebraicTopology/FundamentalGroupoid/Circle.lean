@@ -9,16 +9,19 @@ public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.Normed.Field.UnitBall
 public import Mathlib.Analysis.Normed.Group.BallSphere
 public import Mathlib.CategoryTheory.SingleObj
-public import TauCeti.AlgebraicTopology.FundamentalGroupoid.Pushout
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Pushout
 
 import Mathlib.Analysis.Complex.Convex
 import Mathlib.Analysis.Convex.PathConnected
 import Mathlib.Analysis.Normed.Module.Ball.Action
 import Mathlib.Topology.Order.IntermediateValue
 import TauCeti.AlgebraicTopology.Sphere.Puncture
-import TauCeti.Analysis.Normed.Module.Normalize
+public import TauCeti.Analysis.Normed.Module.Normalize
 import TauCeti.CategoryTheory.Groupoid.SingleObj
 import TauCeti.Topology.Homotopy.Path
+public import TauCeti.AlgebraicTopology.FundamentalGroupoid.BasepointSet
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
+import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Van Kampen for the circle covered by two arcs

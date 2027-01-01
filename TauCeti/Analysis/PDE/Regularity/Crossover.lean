@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Logarithm
-public import TauCeti.MeasureTheory.Integral.JohnNirenberg
+import TauCeti.Analysis.PDE.Regularity.Logarithm
+import TauCeti.MeasureTheory.Integral.JohnNirenberg
 import TauCeti.Analysis.Normed.Module.Ball
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Sobolev.W1p.ChainRule
+import TauCeti.MeasureTheory.Integral.Average
+import TauCeti.Analysis.InnerProductSpace.PiL2
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Moser's crossover estimate for positive supersolutions

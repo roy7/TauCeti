@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.ReducedWord
+import TauCeti.Algebra.TypeAHeckeAlgebra.ReducedWord
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Star.Basic
-public import TauCeti.GroupTheory.Perm.LongestElement
+import TauCeti.GroupTheory.Perm.LongestElement
+public import TauCeti.GroupTheory.Coxeter.LongestElement
+public import TauCeti.GroupTheory.Perm.Coxeter
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The diagram-turnover automorphism and longest-element conjugation

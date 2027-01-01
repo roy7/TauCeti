@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.Abelian.Injective.Basic
 public import Mathlib.CategoryTheory.Generator.Basic
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Basic
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Linear
-public import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Restriction
+import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Restriction
 
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Category.ModuleCat.Colimits

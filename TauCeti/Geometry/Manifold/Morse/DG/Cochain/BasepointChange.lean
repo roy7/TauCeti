@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Morse.DG.BasepointChange
 public import TauCeti.Geometry.Manifold.Morse.DG.Opposite.Poincare.Duality
 import TauCeti.Geometry.Manifold.Morse.DG.BasepointChange.Naturality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Change of basepoint for DG Morse cochains

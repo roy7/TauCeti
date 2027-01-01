@@ -11,6 +11,9 @@ public import TauCeti.NumberTheory.Quaternion.Ramification.Basic
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.Quaternion
 import TauCeti.NumberTheory.LocalField.Quaternion.Invariant
 import TauCeti.NumberTheory.QuadraticForm.Global.ArchimedeanSymbol
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import TauCeti.Algebra.Quaternion.BrauerClass
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Ramification of a quaternion algebra and its local invariants

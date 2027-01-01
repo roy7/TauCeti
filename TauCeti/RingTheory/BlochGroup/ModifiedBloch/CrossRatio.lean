@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.BlochGroup.ModifiedBloch.Basic
 public import TauCeti.Topology.Compactification.OnePoint.CrossRatio.Projective
 import TauCeti.LinearAlgebra.Matrix.Determinant.FinTwo
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The five-term relation for projective cross-ratios with coincident points

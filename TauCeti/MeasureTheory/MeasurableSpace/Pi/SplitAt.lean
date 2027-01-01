@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Group.Arithmetic
 public import Mathlib.MeasureTheory.MeasurableSpace.Embedding
-public import TauCeti.Data.Finset.SubtypeNe
+import TauCeti.Data.Finset.SubtypeNe
 
 import TauCeti.MeasureTheory.MeasurableSpace.Embedding
 

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Langlands.LGroup.Basic
+import TauCeti.Topology.Algebra.PointTopology.Group
 
 /-!
 # Change of coefficients on an L-group

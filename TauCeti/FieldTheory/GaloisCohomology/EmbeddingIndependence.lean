@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 
 /-!
 # Independence of embeddings in Galois cohomology of degrees one and two

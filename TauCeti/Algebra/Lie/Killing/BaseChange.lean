@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.BaseChange
-public import TauCeti.Algebra.Lie.Killing.Basic
-public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import TauCeti.Algebra.Lie.Killing.Basic
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 import Mathlib.Algebra.Ring.Hom.InjSurj
+public import Mathlib.Algebra.Lie.Killing
 
 /-!
 # The Killing property under base change

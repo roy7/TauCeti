@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Topology
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Topology
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Interpolation
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition.Step
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Smoothing paths of Riemannian metrics

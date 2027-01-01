@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.PointProcess.OccurrenceTime.Count
+import TauCeti.Probability.PointProcess.OccurrenceTime.Count
+public import TauCeti.Probability.PointProcess.OccurrenceTime.Reconstruction
 
 /-!
 # Interarrival gaps of measures on the half-line

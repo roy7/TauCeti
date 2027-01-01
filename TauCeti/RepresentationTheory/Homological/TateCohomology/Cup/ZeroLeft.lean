@@ -6,6 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.DegreeZero
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Tate cup product with a degree-zero class in the first factor

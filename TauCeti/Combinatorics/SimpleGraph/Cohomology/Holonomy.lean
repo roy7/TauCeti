@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 public import TauCeti.Combinatorics.SimpleGraph.Cohomology.Basic
-public import TauCeti.Combinatorics.SimpleGraph.ComponentRoot
+import TauCeti.Combinatorics.SimpleGraph.ComponentRoot
 
 /-!
 # Holonomy of graph cochains along walks

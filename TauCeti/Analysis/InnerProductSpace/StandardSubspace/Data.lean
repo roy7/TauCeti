@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Modular.SpectralGroup
 public import TauCeti.Analysis.InnerProductSpace.StandardSubspace.ModularConjugation
+import TauCeti.Analysis.InnerProductSpace.StandardSubspace.Projection
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Bounded modular data for real subspaces

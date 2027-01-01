@@ -10,6 +10,11 @@ public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 public import TauCeti.RingTheory.Almost.Monoidal
 
 import TauCeti.CategoryTheory.Abelian.Exact
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Flat and faithfully flat almost modules

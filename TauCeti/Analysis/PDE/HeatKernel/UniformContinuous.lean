@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.HeatKernel.BoundedContinuous
-public import TauCeti.Analysis.PDE.HeatKernel.ApproximateIdentity
-public import TauCeti.Topology.ContinuousMap.Bounded.UniformContinuous
+import TauCeti.Analysis.PDE.HeatKernel.ApproximateIdentity
+import TauCeti.Topology.ContinuousMap.Bounded.UniformContinuous
 public import TauCeti.Analysis.Holder.UniformContinuous
 import TauCeti.Analysis.Holder.Iterated
+import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Heat regularization of bounded uniformly continuous data

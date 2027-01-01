@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Grid.Stabilization.Rectangle
 public import TauCeti.KnotTheory.Grid.Unblocked
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The unblocked complex of a stabilized grid

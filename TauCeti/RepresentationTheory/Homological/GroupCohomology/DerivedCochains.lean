@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.InflationRestriction
 import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Basic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Derived group cohomology

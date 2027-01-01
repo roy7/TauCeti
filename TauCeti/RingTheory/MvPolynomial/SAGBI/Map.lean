@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Map
+import TauCeti.RingTheory.MvPolynomial.Map
 public import TauCeti.RingTheory.MvPolynomial.SAGBI.Basic
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
+public import Mathlib.RingTheory.LocalRing.Basic
 
 /-!
 # Initial algebras and SAGBI bases under extension of the scalar field

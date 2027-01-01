@@ -10,6 +10,7 @@ import TauCeti.GroupTheory.FreeGroup.Centralizer
 import TauCeti.GroupTheory.HNNExtension.Torsion
 import TauCeti.GroupTheory.SurfaceGroup.HNN
 import TauCeti.GroupTheory.SurfaceGroup.LowGenus
+import TauCeti.GroupTheory.SurfaceGroup.Free
 
 /-!
 # Orientable surface groups are torsion-free

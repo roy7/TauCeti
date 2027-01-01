@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Complex.HolomorphicFunctions.Bergman.Kernel
 public import TauCeti.MeasureTheory.Measure.Haar.Matrix.SpecialLinearTwo
 import TauCeti.Analysis.Complex.UpperHalfPlane.DiscreteSeries.Continuous
 import TauCeti.MeasureTheory.Group.Lattice.SpecialLinearTwo.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Square integrability of the holomorphic discrete series

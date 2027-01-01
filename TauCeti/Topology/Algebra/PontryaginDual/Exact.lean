@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Group.Extension
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
-public import TauCeti.Topology.Algebra.PontryaginDual.Functoriality
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import TauCeti.Topology.Algebra.PontryaginDual.Functoriality
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.GroupTheory.Divisible.Extension
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Descent
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
 import TauCeti.Topology.Compactness.LocallyCompact
+public import TauCeti.Topology.Algebra.PontryaginDual
+public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
 
 /-!
 # Exactness of Pontryagin duality for locally profinite groups

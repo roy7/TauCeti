@@ -8,7 +8,7 @@ module
 public import Mathlib.Combinatorics.Quiver.Path.Vertices
 public import Mathlib.Data.List.Nodup
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.Combinatorics.Quiver.Prefunctor
 import TauCeti.Combinatorics.Quiver.Reachable
 
 /-!

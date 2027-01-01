@@ -9,8 +9,9 @@ public import Mathlib.Analysis.InnerProductSpace.Basic
 import TauCeti.Algebra.Module.Basic
 public import TauCeti.Analysis.Convex.Uniform.Modulus
 public import TauCeti.Analysis.Convex.Uniform.Smoothness
-public import TauCeti.Analysis.Normed.Module.Dual.Basic
+import TauCeti.Analysis.Normed.Module.Dual.Basic
 import TauCeti.Analysis.Normed.Module.DualitySet
+public import Mathlib.Analysis.Normed.Operator.Basic
 
 /-!
 # Two-uniform convexity and smoothness

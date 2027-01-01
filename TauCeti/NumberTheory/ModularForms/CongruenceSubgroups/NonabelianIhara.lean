@@ -10,6 +10,9 @@ import Mathlib.GroupTheory.Goursat
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Gamma.NormalClosure
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Gamma.SArithmetic
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.GeometricLevel
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Wohlfahrt
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # The nonabelian Ihara lemma

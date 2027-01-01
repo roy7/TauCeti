@@ -22,6 +22,7 @@ import TauCeti.MeasureTheory.Function.Lp.Convolution.Basic
 import TauCeti.MeasureTheory.Function.Lp.Convolution.Decay
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Joint density of test functions in `Lᵖ ∩ 𝓕⁻¹(L¹)`

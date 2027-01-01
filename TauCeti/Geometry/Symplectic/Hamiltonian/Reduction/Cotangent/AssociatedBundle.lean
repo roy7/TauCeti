@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Quotient.AssociatedBundle
-public import TauCeti.Geometry.Manifold.VectorBundle.Pullback.Map
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback.Map
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.OrbitBundle
+import TauCeti.Topology.FiberBundle.Pullback
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Cotangent reduction at an arbitrary value over the associated coadjoint-orbit bundle

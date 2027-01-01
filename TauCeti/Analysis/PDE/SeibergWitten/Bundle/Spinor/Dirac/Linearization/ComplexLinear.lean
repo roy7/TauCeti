@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Linearization.Basic
 public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Rescaled
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.ComplexLinear
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Joining the linearized Seiberg–Witten equations to a complex-linear operator

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.Zigzag
-public import TauCeti.Analysis.SpecialFunctions.Pow.Burkholder.Basic
+import TauCeti.Analysis.SpecialFunctions.Pow.Burkholder.Basic
 import Mathlib.Analysis.Normed.Module.RCLike.Real
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Lower bounds from homogeneous zigzag majorants

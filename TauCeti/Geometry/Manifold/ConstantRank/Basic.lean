@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.RegularValue.Rank
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Analysis.Calculus.ConstantRank
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Constant rank coordinates on manifolds

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Intertwining
-public import TauCeti.Analysis.Normed.Operator.RingOpNorm.SpectralProjection.Eigensystem
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Intertwining
+import TauCeti.Analysis.Normed.Operator.RingOpNorm.SpectralProjection.Eigensystem
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Basic
+import TauCeti.Analysis.Normed.Operator.RowCompact.Idempotent
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Eigensystems on finite Riesz summands

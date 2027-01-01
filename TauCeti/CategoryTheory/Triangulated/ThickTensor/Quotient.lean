@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.Localization.Monoidal.Braided
 public import TauCeti.CategoryTheory.Localization.Monoidal.Functor
 public import TauCeti.CategoryTheory.Localization.Monoidal.Triangulated
 public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Ideal
+public import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
 
 /-!
 # The Verdier quotient by a thick tensor ideal

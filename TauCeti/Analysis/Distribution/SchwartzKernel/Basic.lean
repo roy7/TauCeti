@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.LinearEquiv
-public import TauCeti.Analysis.Distribution.Restriction
-public import TauCeti.Analysis.Distribution.TestFunction.SchwartzKernel
+import TauCeti.Analysis.Distribution.Restriction
+import TauCeti.Analysis.Distribution.TestFunction.SchwartzKernel
 import Mathlib.Analysis.LocallyConvex.AbsConvexOpen
 import Mathlib.Analysis.LocallyConvex.Barrelled
 import TauCeti.Analysis.Distribution.Gluing
@@ -18,6 +18,8 @@ import TauCeti.Analysis.Distribution.TestFunction.Transport.Tensor
 import TauCeti.Analysis.LocallyConvex.CompactConvergence
 import TauCeti.Analysis.Normed.Module.Complexification
 import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
+import TauCeti.Analysis.Fourier.Torus.Periodization
+import TauCeti.Analysis.Distribution.TestFunction.Postcomp
 
 /-!
 # The Schwartz kernel theorem on open sets

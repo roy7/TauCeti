@@ -8,7 +8,11 @@ module
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import TauCeti.Algebra.Lie.Cohomology.Relative.Basic
 public import TauCeti.Algebra.Lie.ExteriorPower.LieModule
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Induced.FrobeniusReciprocity
+import TauCeti.Algebra.Lie.UniversalEnveloping.Induced.FrobeniusReciprocity
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Module
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The relative standard complex of a pair of Lie algebras

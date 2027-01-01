@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Operator
 public import TauCeti.NumberTheory.ModularForms.Fricke.Operator
 import Mathlib.LinearAlgebra.Matrix.Integer
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.Basic
 
 /-!
 # The Atkin–Lehner operators on `Γ₁(N)` and the nebentypus

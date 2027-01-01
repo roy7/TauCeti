@@ -6,8 +6,8 @@ Authors: Claude
 module
 
 public import TauCeti.Dynamics.Entropy.Pressure.Flow
-public import TauCeti.Dynamics.Flow.Basic
-public import TauCeti.Dynamics.TopologicalEntropy.Flow
+import TauCeti.Dynamics.Flow.Basic
+import TauCeti.Dynamics.TopologicalEntropy.Flow
 public import TauCeti.Topology.Instances.AddCircle.Flow
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.Dynamics.Entropy.Equicontinuous

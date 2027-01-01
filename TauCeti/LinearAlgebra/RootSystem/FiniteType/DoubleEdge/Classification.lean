@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Classification
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.DoubleEdge.NoBranch
+import TauCeti.LinearAlgebra.RootSystem.Classification
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.DoubleEdge.NoBranch
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.DoubleEdge.Basic
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
 
 /-!
 # Classification of finite double-edge chains

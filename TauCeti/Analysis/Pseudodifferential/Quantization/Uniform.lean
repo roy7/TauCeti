@@ -13,6 +13,8 @@ import TauCeti.Analysis.LocallyConvex.Multilinear
 import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import TauCeti.Analysis.Pseudodifferential.Quantization.Continuity
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Quantization of uniform symbols is continuous in the symbol

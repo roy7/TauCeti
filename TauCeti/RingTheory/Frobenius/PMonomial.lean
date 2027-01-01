@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
-public import TauCeti.FieldTheory.Frobenius.PBasis
-public import TauCeti.RingTheory.Derivation.PMonomialOperator
-public import TauCeti.RingTheory.Kaehler.PBasis
+import TauCeti.FieldTheory.Frobenius.PBasis
+import TauCeti.RingTheory.Derivation.PMonomialOperator
+import TauCeti.RingTheory.Kaehler.PBasis
 import Mathlib.RingTheory.Localization.Integer
 import TauCeti.FieldTheory.Frobenius.Range
+public import TauCeti.FieldTheory.Frobenius.PIndependent
+public import Mathlib.RingTheory.Kaehler.Basic
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # The Frobenius pushforward of a normal domain is free on `p`-monomials

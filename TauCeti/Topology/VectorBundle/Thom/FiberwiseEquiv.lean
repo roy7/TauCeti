@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.EulerClass
+import TauCeti.Topology.VectorBundle.EulerClass
 public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
 import TauCeti.Topology.VectorBundle.Thom.SegmentHomotopy
 

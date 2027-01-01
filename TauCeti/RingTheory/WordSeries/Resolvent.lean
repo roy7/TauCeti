@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LaurentSeries
-public import TauCeti.RingTheory.WordSeries.Inverse
+import TauCeti.RingTheory.WordSeries.Inverse
 public import TauCeti.RingTheory.WordSeries.LaurentCoeff
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
 import TauCeti.RingTheory.HahnSeries.Summable

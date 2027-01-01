@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Evaluation
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Tame.Group
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Tame.Group
 public import Mathlib.LinearAlgebra.FixedSubmodule
 
 import TauCeti.LinearAlgebra.Dimension.Submodule
 import TauCeti.LinearAlgebra.FixedSubmodule
 import TauCeti.RepresentationTheory.Invariants
+public import TauCeti.GroupTheory.GraphOfGroups.Cyclic
 
 /-!
 # Classes of the tame group that vanish at the inertia generator

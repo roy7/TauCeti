@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Complex.Poisson.Energy
-public import TauCeti.Analysis.Complex.Poisson.Generator
+import TauCeti.Analysis.Complex.Poisson.Energy
+import TauCeti.Analysis.Complex.Poisson.Generator
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import Mathlib.Analysis.Fourier.AddCircle
 
 /-!
 # The Markov form inequality for the Poisson generator

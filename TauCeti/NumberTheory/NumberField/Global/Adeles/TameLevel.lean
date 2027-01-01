@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.RamificationInertia.Galois
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.GaloisAction
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 public import TauCeti.RingTheory.Hilbert90.TameLevel
 import TauCeti.FieldTheory.Galois.PrimeDegree
 import TauCeti.GroupTheory.OrderOfElement.Basic

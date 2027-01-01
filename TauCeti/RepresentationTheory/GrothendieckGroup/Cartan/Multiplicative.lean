@@ -13,6 +13,7 @@ import Mathlib.LinearAlgebra.Matrix.Nondegenerate
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 import TauCeti.Algebra.BigOperators.ZPow
 import TauCeti.Algebra.CharP.LinearMaps
+import TauCeti.RingTheory.CompositionSeries.Additivity
 
 /-!
 # The `Irr_z`-block of the Cartan matrix and multiplicative functions

@@ -15,6 +15,7 @@ import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod
 import TauCeti.Analysis.InnerProductSpace.Reflection
 import TauCeti.Topology.MetricSpace.Pseudo.Basic
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # Smooth convergence of scaled upper catenoid heights

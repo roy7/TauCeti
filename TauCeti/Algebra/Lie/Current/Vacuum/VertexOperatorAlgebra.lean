@@ -5,11 +5,13 @@ Authors: Leonardo Rastelli, Fedor K. Popov, The Tau Ceti contributors, jcguu95
 -/
 module
 
-public import TauCeti.Algebra.Lie.Current.Vacuum.Energy
+import TauCeti.Algebra.Lie.Current.Vacuum.Energy
 public import TauCeti.Algebra.Lie.Current.Vacuum.GradedVertexAlgebra
 public import TauCeti.Algebra.Vertex.VertexOperatorAlgebra
-public import TauCeti.Algebra.Lie.Current.Sugawara.Vacuum.Field
-public import TauCeti.Algebra.Lie.Current.Sugawara.Virasoro
+import TauCeti.Algebra.Lie.Current.Sugawara.Vacuum.Field
+import TauCeti.Algebra.Lie.Current.Sugawara.Virasoro
+public import TauCeti.Algebra.Lie.Current.Sugawara.Vacuum.Basic
+public import TauCeti.Algebra.Lie.Killing.Basic
 
 /-!
 # The noncritical affine vacuum vertex operator algebra

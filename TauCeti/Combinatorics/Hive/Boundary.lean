@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.LinearMap.Defs
-public import TauCeti.Algebra.BigOperators.Finset.PartialSum
+import TauCeti.Algebra.BigOperators.Finset.PartialSum
 public import TauCeti.Combinatorics.Hive.Basic
 public import TauCeti.RepresentationTheory.ClassicalGroups.DominantWeight
 import Mathlib.Order.Fin.Basic

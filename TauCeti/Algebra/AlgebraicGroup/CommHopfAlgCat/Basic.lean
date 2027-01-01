@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Category.CommHopfAlgCat
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 public import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Commutative Hopf algebras and their functor of points

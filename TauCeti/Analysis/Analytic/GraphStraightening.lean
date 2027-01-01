@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.HeightCompression
+import TauCeti.Analysis.Analytic.HeightCompression
 import TauCeti.Topology.ContinuousOn.ClosedGraph
 import TauCeti.Topology.MetricSpace.Thickening
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Straightening an ordered family of graphs

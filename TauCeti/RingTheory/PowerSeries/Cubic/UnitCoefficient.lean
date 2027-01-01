@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
-public import TauCeti.RingTheory.PowerSeries.Cubic.Basic
+import TauCeti.RingTheory.PowerSeries.Cubic.Basic
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.LinearCombination
 import TauCeti.RingTheory.PowerSeries.Order
 import TauCeti.RingTheory.PowerSeries.SubringCoeff
 import TauCeti.RingTheory.PowerSeries.Substitution
+public import Mathlib.RingTheory.PowerSeries.Derivative
 
 /-!
 # The unit coefficient of the translated cubic coordinate

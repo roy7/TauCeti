@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Nat.Prime.Basic
-public import TauCeti.NumberTheory.Padics.UnitFiltration
+import TauCeti.NumberTheory.Padics.UnitFiltration
 public import TauCeti.Topology.Algebra.RestrictedProduct.Basic
 import TauCeti.NumberTheory.Padics.RatCast
+public import Mathlib.NumberTheory.Padics.LocalField
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
 
 /-!
 # The idele group of `ℚ` in `p`-adic coordinates

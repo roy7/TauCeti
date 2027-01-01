@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.EffectiveQuotient
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.EffectiveQuotient
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
 public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman
 public import TauCeti.Geometry.Toric.Algebraic.Lattice.Measure
@@ -20,6 +20,14 @@ import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
 import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.AbsolutelyContinuous
 import Mathlib.Analysis.Convex.Measure
+public import TauCeti.Geometry.Lie.Subgroup.NormalQuotient
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Free
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
+import TauCeti.Geometry.Manifold.Submersion.Split
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Basic
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The Duistermaat–Heckman measure of a symplectic toric manifold

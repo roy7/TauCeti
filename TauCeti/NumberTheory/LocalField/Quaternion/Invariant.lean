@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Invariant
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Invariant
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.RootsOfUnity
 public import TauCeti.NumberTheory.LocalField.Quaternion.Subgroup
+import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Basic
+public import TauCeti.Algebra.CrossedProduct.TwoTorsion
+public import TauCeti.Data.ZMod.IntUnitsPower
 
 /-!
 # Quaternion classes and the local invariant

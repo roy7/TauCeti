@@ -9,6 +9,7 @@ public import TauCeti.MeasureTheory.Function.CurveAction.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.MeasureTheory.Integral.MinkowskiIntegral
+import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 
 /-!
 # Absolutely continuous curves of laws of random curves

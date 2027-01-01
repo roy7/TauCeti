@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Basic
-public import TauCeti.AlgebraicGeometry.Frobenius.Etale
-public import TauCeti.AlgebraicGeometry.Frobenius.PurelyInseparable
+import TauCeti.AlgebraicGeometry.FiniteEtale.Basic
+import TauCeti.AlgebraicGeometry.Frobenius.Etale
+import TauCeti.AlgebraicGeometry.Frobenius.PurelyInseparable
+public import TauCeti.AlgebraicGeometry.Frobenius.Iterate
+public import Mathlib.FieldTheory.PurelyInseparable.Exponent
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # Finite étale covers descend along factors of an iterated Frobenius

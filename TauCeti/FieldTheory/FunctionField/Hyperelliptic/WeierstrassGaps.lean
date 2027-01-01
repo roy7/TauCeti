@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Consequences.WeierstrassGaps
-public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.RationalSubfield
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Conorm
+import TauCeti.FieldTheory.FunctionField.Consequences.WeierstrassGaps
+import TauCeti.FieldTheory.FunctionField.Hyperelliptic.RationalSubfield
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Conorm
 -- Proof-only: `k(x)` has genus zero; degrees and single-place bounds in an extension.
 import TauCeti.FieldTheory.FunctionField.Consequences.GenusZero
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Independence
+public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.ResidueField
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weierstrass gaps at the rational places of a double cover of the line

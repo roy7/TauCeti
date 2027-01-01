@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Digraph.Tournament.Matrix
+import TauCeti.Combinatorics.Digraph.Tournament.Matrix
 import TauCeti.LinearAlgebra.Matrix.Minor.Update
 import TauCeti.Algebra.BigOperators.Finset.Complement
+public import TauCeti.Combinatorics.Digraph.Tournament.Basic
+public import TauCeti.Combinatorics.Digraph.AdjMatrix
+public import TauCeti.LinearAlgebra.Matrix.Minor
 
 /-!
 # Moon's complementary principal-minor convolution

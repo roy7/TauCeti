@@ -6,15 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.AlgebraicGeometry.FiniteEtale.FullyFaithful
-public import TauCeti.AlgebraicGeometry.FiniteEtale.SpreadingOut
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
-public import TauCeti.AlgebraicGeometry.RelativeSpec.MorphismProperties
-public import TauCeti.AlgebraicGeometry.RelativeSpec.Restrict
+import TauCeti.AlgebraicGeometry.FiniteEtale.FullyFaithful
+import TauCeti.AlgebraicGeometry.FiniteEtale.SpreadingOut
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+import TauCeti.AlgebraicGeometry.RelativeSpec.MorphismProperties
+import TauCeti.AlgebraicGeometry.RelativeSpec.Restrict
 import TauCeti.AlgebraicGeometry.FiniteEtale.Purity
 import TauCeti.AlgebraicGeometry.Restrict
 import TauCeti.AlgebraicGeometry.Scheme.Depth
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
+public import TauCeti.AlgebraicGeometry.FiniteEtale.PuncturedSpectrum
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Hartogs
+import TauCeti.RingTheory.Depth.Basic
+import TauCeti.AlgebraicGeometry.Scheme.Opens
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Extending finite étale covers across a closed subset of depth two where purity holds

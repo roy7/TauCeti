@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Semicontinuity.ClosedGraph
+import TauCeti.Topology.Semicontinuity.ClosedGraph
 public import Mathlib.Topology.MetricSpace.Thickening
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.NoetherianSpace

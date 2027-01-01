@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Associator
-public import TauCeti.LinearAlgebra.Determinant.Cons
+import TauCeti.LinearAlgebra.Determinant.Cons
 import TauCeti.LinearAlgebra.Basis.Expansion
 import TauCeti.LinearAlgebra.BilinearMap.Multilinear
+public import Mathlib.LinearAlgebra.Determinant
 
 /-!
 # The determinant self-duality of a free module of rank two

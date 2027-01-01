@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Bimodule.QuasiIso
+import TauCeti.Algebra.Homology.DG.Bimodule.QuasiIso
 public import TauCeti.Algebra.Homology.DG.Bimodule.Shift
 import TauCeti.Algebra.Homology.SquareZero.Quotient
 public import TauCeti.Algebra.Module.GradedModule.Prod
+public import TauCeti.Algebra.Homology.DG.Module.Right.QuasiIso
 
 /-!
 # Mapping cones of DG bimodule morphisms

@@ -14,6 +14,9 @@ import Mathlib.Geometry.Manifold.Algebra.Structures
 import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
+import TauCeti.LinearAlgebra.Projectivization.OnePoint
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Möbius transformation through three moving points

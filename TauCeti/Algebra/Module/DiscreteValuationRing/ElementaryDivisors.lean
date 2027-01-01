@@ -25,6 +25,7 @@ import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.Length.Kernel
 import TauCeti.RingTheory.Length.SMulTop
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 
 /-!
 # Elementary divisors of torsion modules over a discrete valuation ring

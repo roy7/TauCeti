@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Basic
-public import TauCeti.Topology.Spectral.PatchCriterion
+import TauCeti.Topology.Spectral.PatchCriterion
+public import Mathlib.Topology.Spectral.Basic
 
 /-!
 # The Balmer spectrum is a spectral space

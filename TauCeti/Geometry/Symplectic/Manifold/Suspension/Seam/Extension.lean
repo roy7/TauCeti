@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.AlmostComplex
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Seam extensions of collar-constant paths of almost complex structures

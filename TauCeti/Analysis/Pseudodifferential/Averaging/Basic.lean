@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Group.Integral
-public import TauCeti.Analysis.Pseudodifferential.Integral.Basic
+import TauCeti.Analysis.Pseudodifferential.Integral.Basic
 public import TauCeti.Analysis.Pseudodifferential.LinearChange
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Map
-public import TauCeti.Topology.Algebra.Module.Equiv.AutomorphismGroup
+import TauCeti.Analysis.Pseudodifferential.Symbol.Map
+import TauCeti.Topology.Algebra.Module.Equiv.AutomorphismGroup
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Integral
+import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 
 /-!
 # Averaging symbols over a compact group

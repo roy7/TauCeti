@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Different.Complementary
-public import TauCeti.FieldTheory.FunctionField.Different.Divisor
+import TauCeti.FieldTheory.FunctionField.Different.Complementary
+import TauCeti.FieldTheory.FunctionField.Different.Divisor
 -- `TauCeti.Divisor.tameDifferent` occurs in the statements below.
 public import TauCeti.FieldTheory.FunctionField.Different.Tame
 public import TauCeti.FieldTheory.FunctionField.Divisor.Automorphism
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+import TauCeti.RingTheory.DedekindDomain.Different.Basic
+import Mathlib.RingTheory.Valuation.LocalSubring
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The different exponent under the Galois action

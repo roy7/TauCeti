@@ -21,6 +21,7 @@ import TauCeti.AlgebraicGeometry.Scheme.HomExt
 import TauCeti.AlgebraicGeometry.Scheme.Opens
 import TauCeti.CategoryTheory.CommSq
 import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.SchemeTheoreticallyDominant
 
 /-!
 # Descent of morphisms and closed subschemes to a fixed field

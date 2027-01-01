@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.TrivialCoefficients
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.TrivialCoefficients
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex.SecondCohomology.Basic
-public import TauCeti.LinearAlgebra.Projection
+import TauCeti.LinearAlgebra.Projection
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Cohomology
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The central part of the cohomology of a connection

@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassNumberOne.HeegnerNumbers
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.ClassNumberOne
+import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.ClassNumberOne
 import TauCeti.NumberTheory.ClassNumberOne.SmallDiscriminant
 import TauCeti.NumberTheory.FundamentalDiscriminant
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Orders.Picard
+import Mathlib.NumberTheory.NumberField.QuadraticField.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Orders.Discriminant
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The thirteen imaginary quadratic orders of class number one

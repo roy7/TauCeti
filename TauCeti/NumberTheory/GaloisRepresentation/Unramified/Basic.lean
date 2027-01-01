@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
+import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
 public import TauCeti.NumberTheory.LocalField.WildInertia.Basic
-public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
 import TauCeti.RepresentationTheory.Dual
 import TauCeti.RepresentationTheory.Quotient
 import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
+public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
+import TauCeti.RepresentationTheory.Charpoly
 
 /-!
 # Unramified and tamely ramified local Galois representations, and Frobenius polynomials

@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.SimpleFamily
 public import TauCeti.Algebra.Category.GradedModuleCat.Ideal
-public import TauCeti.RingTheory.SimpleModule.Basic
+import TauCeti.RingTheory.SimpleModule.Basic
 import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
 import TauCeti.RingTheory.GradedAlgebra.PositivePart
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Graded simple modules of a nonnegatively graded algebra with split degree-zero part

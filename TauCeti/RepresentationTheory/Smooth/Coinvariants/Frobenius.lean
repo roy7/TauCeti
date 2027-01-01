@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.FixedSubmodule.Intertwining
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Intertwining
 public import TauCeti.RepresentationTheory.IsPermutation
-public import TauCeti.RepresentationTheory.Smooth.Coinvariants
+import TauCeti.RepresentationTheory.Smooth.Coinvariants
 import TauCeti.RepresentationTheory.OfMulAction.Coinvariants
 import TauCeti.RepresentationTheory.Smooth.Averaging.BaseChange
+public import TauCeti.RepresentationTheory.Coinvariants.Restriction
+public import TauCeti.RepresentationTheory.Smooth.Basic
+import TauCeti.RepresentationTheory.Coinvariants
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Frobenius-fixed vectors in inertia coinvariants

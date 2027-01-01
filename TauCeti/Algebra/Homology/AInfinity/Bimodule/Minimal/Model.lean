@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Minimal.Basic
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Transfer
 public import TauCeti.Algebra.Homology.Contraction.Linear.Homology.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The minimal model of an A-infinity bimodule

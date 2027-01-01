@@ -12,6 +12,8 @@ public import Mathlib.Analysis.Meromorphic.Divisor
 import Mathlib.Analysis.Meromorphic.RCLike
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Abel
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Legendre
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Order
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Abel's theorem for elliptic functions

@@ -5,12 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Canonical.Curve
-public import TauCeti.Geometry.Manifold.Complex.EulerClass
+import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Canonical.Curve
+import TauCeti.Geometry.Manifold.Complex.EulerClass
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
 import TauCeti.Geometry.Manifold.VectorBundle.RestrictScalars
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Hermitian
 import TauCeti.Topology.VectorBundle.Orientation.Complex.Dual
+public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Canonical
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import TauCeti.Geometry.Manifold.Complex.Analytic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The degree of the canonical line on a Riemann surface

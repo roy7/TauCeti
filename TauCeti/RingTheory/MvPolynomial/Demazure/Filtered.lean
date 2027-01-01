@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Demazure.Grading
+import TauCeti.RingTheory.MvPolynomial.Demazure.Grading
 public import TauCeti.RingTheory.MvPolynomial.WeightFiltration
+public import TauCeti.RingTheory.MvPolynomial.Demazure.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Divided differences and the weight filtration

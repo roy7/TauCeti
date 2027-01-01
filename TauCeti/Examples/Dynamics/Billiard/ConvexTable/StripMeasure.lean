@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.ConvexTable.StripMeasure
+import TauCeti.Dynamics.Billiard.ConvexTable.StripMeasure
+public import TauCeti.Dynamics.Billiard.ConvexTable.PhaseMeasure
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard lift preserves `ds ⊗ sin δ dδ`: checks

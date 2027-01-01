@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Quiver.Radical
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Coordinates
 public import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+import TauCeti.Combinatorics.Quiver.BoundedPaths
 
 /-!
 # The basis of a path algebra truncated by path length

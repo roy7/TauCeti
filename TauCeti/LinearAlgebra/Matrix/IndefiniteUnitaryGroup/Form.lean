@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Basic
 import TauCeti.Algebra.Star.Pi
 import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
+import TauCeti.Algebra.Lie.Orthogonal.Basic
 
 /-!
 # The hermitian form of signature `(p, q)` as a sesquilinear map

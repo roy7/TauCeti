@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.GraphFlattening.Basic
-public import TauCeti.Analysis.Sobolev.Trace.Kernel
+import TauCeti.Analysis.Sobolev.Trace.Kernel
 public import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
+public import TauCeti.Analysis.Sobolev.Trace.Extension
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev functions above the graph of a Lipschitz function, and their trace

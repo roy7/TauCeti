@@ -7,11 +7,12 @@ module
 
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 public import Mathlib.MeasureTheory.Integral.CircleAverage
-public import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
 import Mathlib.MeasureTheory.Integral.Pi
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.Circle.Haar
 import TauCeti.Probability.Distributions.Steinhaus.Basic
+public import Mathlib.Analysis.Fourier.AddCircle
 
 /-!
 # Uniform complex phases

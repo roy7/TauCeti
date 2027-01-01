@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.PosBlock
+import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.PosBlock
 import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.CircleMean
 import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.DeterminantPolarization
+public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.MatchedPoly
+public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.PlaceProduct
+public import TauCeti.Analysis.HeisenbergModel.Fock.PosBlockHom
+import TauCeti.Algebra.Star.Unitary.Basic
 
 /-!
 # Moving an identity of functionals to explicit products of determinants

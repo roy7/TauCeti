@@ -7,6 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Function.ConditionalExpectation.PullOut
 public import TauCeti.Probability.Finance.SimpleStrategy.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Arbitrage and martingale measures for simple strategies

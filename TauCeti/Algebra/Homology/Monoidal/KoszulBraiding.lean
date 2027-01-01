@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Monoidal.Cup
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Cochain
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Symmetry
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Cochain
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Symmetry
 
 /-!
 # Koszul interchange of cup products

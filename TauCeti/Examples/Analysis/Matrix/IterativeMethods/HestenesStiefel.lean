@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Matrix.IterativeMethods.HestenesStiefel
 public import TauCeti.Examples.Analysis.Matrix.IterativeMethods.ConjugateGradient
 import Mathlib.Tactic.NormNum
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Checks for the Hestenes–Stiefel recurrence

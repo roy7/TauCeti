@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.OpenMapping
+import TauCeti.RingTheory.Huber.OpenMapping
 public import TauCeti.RingTheory.Huber.WeightedEval.Completion
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Completion
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Completion
 
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.FirstCountable
 import TauCeti.Topology.Algebra.GroupCompletion
 import Mathlib.Topology.Baire.CompleteMetrizable
+public import TauCeti.RingTheory.Huber.Basic
 
 /-!
 # Spanning evaluations out of `A⟨X⟩_T` are open

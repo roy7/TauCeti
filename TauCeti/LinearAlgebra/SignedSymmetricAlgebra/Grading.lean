@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Coarsen
-public import TauCeti.Algebra.RingQuot
+import TauCeti.Algebra.Module.GradedModule.Coarsen
+import TauCeti.Algebra.RingQuot
 public import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Basic
 public import TauCeti.LinearAlgebra.TensorAlgebra.Grading
-public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
 import TauCeti.Algebra.GradedMonoid
+public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 
 /-!
 # The input-degree grading of the signed symmetric algebra

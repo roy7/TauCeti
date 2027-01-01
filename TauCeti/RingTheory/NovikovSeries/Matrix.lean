@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.NovikovSeries.TopologicalRing
+import TauCeti.RingTheory.NovikovSeries.TopologicalRing
 public import Mathlib.Topology.Instances.Matrix
+public import TauCeti.RingTheory.NovikovSeries.Topology
+public import TauCeti.RingTheory.NovikovSeries.Multiplication
 
 /-!
 # Finite matrices over Novikov completions

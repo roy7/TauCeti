@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.Cross.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Cap.Cross.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyCross
 
 /-!
 # Evaluating a class supported near the diagonal on cross products

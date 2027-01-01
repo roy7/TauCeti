@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.QuotientGroup.KerEquiv
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.Algebra.ContinuousMonoidHom
+import Mathlib.Data.Nat.Totient
+public import Mathlib.Algebra.Group.End
+public import Mathlib.Algebra.Group.Subgroup.Ker
 
 /-!
 # Descent of continuous group homomorphisms

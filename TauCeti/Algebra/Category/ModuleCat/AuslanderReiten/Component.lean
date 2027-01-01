@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Basic
 public import TauCeti.Algebra.Category.ModuleCat.RepresentationFinite
 public import TauCeti.CategoryTheory.AlmostSplit.Basic
-public import TauCeti.CategoryTheory.IrreducibleMorphism
+import TauCeti.CategoryTheory.IrreducibleMorphism
 public import TauCeti.RingTheory.CentralIdempotent
 public import Mathlib.CategoryTheory.ObjectProperty.ClosedUnderIsomorphisms
 public import Mathlib.CategoryTheory.Preadditive.Injective.Basic
@@ -32,6 +32,8 @@ import TauCeti.CategoryTheory.Abelian.HaradaSai
 import TauCeti.CategoryTheory.Generator.Biproduct
 import TauCeti.CategoryTheory.Preadditive.CentralIdempotent
 import TauCeti.CategoryTheory.Preadditive.Radical.Basic
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 
 /-!
 # Auslander's theorem on classes of bounded length

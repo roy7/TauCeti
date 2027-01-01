@@ -7,10 +7,11 @@ module
 
 public import Mathlib.FieldTheory.Finite.Extension
 public import Mathlib.FieldTheory.Minpoly.Field
-public import TauCeti.FieldTheory.Minpoly.BaseChange
+import TauCeti.FieldTheory.Minpoly.BaseChange
 import TauCeti.Data.Nat.GCD
 import TauCeti.FieldTheory.Finite.Minpoly.Orbit
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Base change of irreducible polynomials over finite fields

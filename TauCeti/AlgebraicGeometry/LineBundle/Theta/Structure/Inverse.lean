@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Structure
 import TauCeti.AlgebraicGeometry.LineBundle.TranslationLift
 import TauCeti.Algebra.Group.AddChar.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Lifts of opposite translations of a theta structure

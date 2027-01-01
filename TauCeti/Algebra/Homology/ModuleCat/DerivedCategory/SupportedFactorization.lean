@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.DerivedCategory.PowerTorsion
+import TauCeti.Algebra.Homology.ModuleCat.DerivedCategory.PowerTorsion
 public import TauCeti.CategoryTheory.ObjectProperty.FactorsThrough
-public import TauCeti.CategoryTheory.Triangulated.Compact.Basic
+import TauCeti.CategoryTheory.Triangulated.Compact.Basic
 
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import TauCeti.Algebra.Homology.DerivedCategory.Linear
+public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.Linear
+public import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Tactic.Continuity.Init
+public import Mathlib.Algebra.Module.Torsion.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Factorization through compact objects with support

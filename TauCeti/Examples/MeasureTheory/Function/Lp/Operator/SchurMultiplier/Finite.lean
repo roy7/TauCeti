@@ -7,6 +7,8 @@ module
 
 public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Finite
 import TauCeti.Analysis.Matrix.L2OpNorm
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Example: the triangular truncation of `2 × 2` matrices

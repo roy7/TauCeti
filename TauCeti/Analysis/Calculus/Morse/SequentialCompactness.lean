@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.CompactSublevel
-public import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Analysis.Calculus.Morse.CompactSublevel
+import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Analysis.Calculus.Morse.Stable
 import TauCeti.Analysis.Calculus.Morse.Transversality
+import TauCeti.Analysis.Calculus.Morse.Breaking
+public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Basic
+import TauCeti.Dynamics.Flow.Breaking
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sequential compactness of index-two Morse trajectories

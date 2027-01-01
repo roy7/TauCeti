@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.SimpleModule.WedderburnArtin
-public import TauCeti.Algebra.Cellular.Simple
+import TauCeti.Algebra.Cellular.Simple
 public import TauCeti.RingTheory.Semisimple.Wedderburn.Presentation
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import Mathlib.LinearAlgebra.Matrix.Unique
 import Mathlib.Order.Preorder.Finite
 import TauCeti.Algebra.Cellular.Matrix
 import TauCeti.RingTheory.Semisimple.Wedderburn.Split
+public import TauCeti.Algebra.Cellular.CellModule
 
 /-!
 # Semisimplicity and Wedderburn decomposition of cellular algebras

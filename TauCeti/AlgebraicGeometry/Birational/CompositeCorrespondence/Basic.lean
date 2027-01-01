@@ -9,7 +9,9 @@ public import Mathlib.AlgebraicGeometry.Birational.Composition
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import TauCeti.AlgebraicGeometry.Birational.Composition
 public import TauCeti.AlgebraicGeometry.Birational.Graph.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Modification.GraphClosure
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.GraphClosure
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
+import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-!
 # The correspondence of a composite of rational maps

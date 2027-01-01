@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Generator
-public import TauCeti.LinearAlgebra.Matrix.Cartan.RootForm
+import TauCeti.LinearAlgebra.Matrix.Cartan.RootForm
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.DegreeWeight
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Symmetrizable
 public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Basic

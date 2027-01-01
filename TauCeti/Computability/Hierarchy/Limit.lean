@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Approximation.Jump
-public import TauCeti.Computability.Hierarchy.Post
+import TauCeti.Computability.Approximation.Jump
+import TauCeti.Computability.Hierarchy.Post
+public import TauCeti.Computability.Hierarchy.Basic
+public import TauCeti.Computability.Approximation.Modulus
+import TauCeti.Computability.RecursiveIn
 
 /-!
 # The `Δ⁰₂` Limit Lemma

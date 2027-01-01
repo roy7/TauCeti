@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Analysis.HeisenbergModel.Fock.CompactAction
 public import TauCeti.Analysis.HeisenbergModel.Fock.Tensor
-public import TauCeti.Analysis.HeisenbergModel.Transport
-public import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
+import TauCeti.Analysis.HeisenbergModel.Transport
+import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 
 /-!

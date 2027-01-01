@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.EnergyEstimate.Index
+import TauCeti.Analysis.ODE.EnergyEstimate.Index
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.Normed.Group.Bounded
 import TauCeti.Analysis.ODE.Caratheodory
 import TauCeti.Analysis.ODE.Gronwall
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
+public import TauCeti.Analysis.InnerProductSpace.LyapunovForm.Basic
+public import TauCeti.Analysis.ODE.TrajectoryOperator.Kernel
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Exponential weights below the spectral gap

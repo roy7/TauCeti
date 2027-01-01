@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Bessel.
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Cayley
 import TauCeti.LinearAlgebra.Matrix.Triangular.Cayley
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Approximation in graded unitary unipotent groups

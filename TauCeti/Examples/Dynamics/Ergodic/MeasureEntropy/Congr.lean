@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
-public import TauCeti.InformationTheory.PartitionEntropy.Finite
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
+import TauCeti.InformationTheory.PartitionEntropy.Finite
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.MeasureTheory.Measure.Real
+public import TauCeti.InformationTheory.PartitionEntropy
 
 /-!
 # Worked examples: almost-everywhere equal labels and relabeling into `ℕ`

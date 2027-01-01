@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.ChangeExponent.Basic
-public import TauCeti.Analysis.Normed.Module.UMD.Duality
-public import TauCeti.Analysis.Normed.Module.UMD.Predictable.Martingale
+import TauCeti.Analysis.Normed.Module.UMD.ChangeExponent.Basic
+import TauCeti.Analysis.Normed.Module.UMD.Duality
+import TauCeti.Analysis.Normed.Module.UMD.Predictable.Martingale
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+public import TauCeti.Probability.Martingale.Transform.Basic
+public import TauCeti.Probability.Martingale.OnCover
 
 /-!
 # Uniform comparison of UMD constants at different exponents

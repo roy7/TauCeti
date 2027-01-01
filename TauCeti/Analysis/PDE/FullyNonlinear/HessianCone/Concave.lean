@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.Hyperbolic.Concave
-public import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone
+import TauCeti.Analysis.MvPolynomial.Hyperbolic.Concave
+import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone
 import TauCeti.RingTheory.MvPolynomial.Symmetric.PDeriv
+import TauCeti.Analysis.MvPolynomial.Hyperbolic.Esymm
+public import TauCeti.Analysis.MvPolynomial.NewtonMaclaurin
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.Convex.Function
 
 /-!
 # Concavity of `σ_k^{1/k}` on the Hessian cone `Γ_k`

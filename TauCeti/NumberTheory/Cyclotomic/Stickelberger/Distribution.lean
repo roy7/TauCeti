@@ -10,7 +10,7 @@ public import TauCeti.NumberTheory.Cyclotomic.Stickelberger.Smoothing
 
 import TauCeti.Algebra.Order.Floor.Div
 import TauCeti.Data.ZMod.Count
-import TauCeti.Data.ZMod.MulCastHom
+public import TauCeti.Data.ZMod.MulCastHom
 
 /-!
 # The distribution relation of the Stickelberger elements of Jacobi sums

@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Algebra.TemperleyLieb.Quotient.Limit
 public import TauCeti.Analysis.CStarAlgebra.GNS.VonNeumannAlgebra
-public import TauCeti.Analysis.CStarAlgebra.InductiveLimit.WeakClosure
+import TauCeti.Analysis.CStarAlgebra.InductiveLimit.WeakClosure
 import TauCeti.Algebra.Star.Subalgebra
+public import Mathlib.Analysis.LocallyConvex.WeakOperatorTopology
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Weak closures of the two Jones rows

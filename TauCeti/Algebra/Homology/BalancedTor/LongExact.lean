@@ -14,6 +14,8 @@ import TauCeti.LinearAlgebra.TensorProduct.Balanced.Cyclic
 import TauCeti.RingTheory.Flat.Balanced.Closure
 import TauCeti.RingTheory.Flat.Balanced.Dimension
 import TauCeti.RingTheory.Flat.Balanced.Projective
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Dimension shifting for `Tor` over a ring

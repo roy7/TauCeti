@@ -16,6 +16,10 @@ import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Chebotarev
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.NumberTheory.Primorial
 import TauCeti.RingTheory.Ideal.GoingUp
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Basic
+public import TauCeti.NumberTheory.Chebotarev.RamifiedPrimes
+import TauCeti.RingTheory.Frobenius
+import Mathlib.GroupTheory.Nilpotent
 
 /-!
 # Khare and Wintenberger's auxiliary primes

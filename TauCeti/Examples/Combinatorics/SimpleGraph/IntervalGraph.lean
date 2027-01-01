@@ -8,12 +8,13 @@ module
 public import Mathlib.Basic.Real.Basic
 public import Mathlib.Combinatorics.SimpleGraph.Hasse
 public import Mathlib.Data.Fin.VecNotation
-public import TauCeti.Combinatorics.SimpleGraph.IntervalGraph
+import TauCeti.Combinatorics.SimpleGraph.IntervalGraph
 
 import Mathlib.Order.Interval.Set.Disjoint
 import Mathlib.Order.SuccPred.Int
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum.Basic
+public import TauCeti.Combinatorics.SimpleGraph.IntersectionGraph
 
 /-!
 # Examples of interval graphs

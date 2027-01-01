@@ -7,9 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Equivalence
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.FiniteType
-public import TauCeti.Algebra.HopfAlgebra.GroupLike.FiniteGeneration
+import TauCeti.Algebra.HopfAlgebra.GroupLike.FiniteGeneration
 
 import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # The essential image of diagonalizable coordinate Hopf algebras

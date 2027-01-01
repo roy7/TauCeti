@@ -6,13 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.MulChar.Basic
-public import TauCeti.NumberTheory.LFunctions.Grossencharacter.Compatibility
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Residue.Basic
+import TauCeti.NumberTheory.LFunctions.Grossencharacter.Compatibility
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Residue.Basic
 import Mathlib.NumberTheory.MulChar.Lemmas
 import Mathlib.RingTheory.RootsOfUnity.Complex
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Approximation
 import TauCeti.RingTheory.Ideal.Quotient.Coprime
 import TauCeti.RingTheory.Ideal.Quotient.Representative
+public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Ideal
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.UnitCompatibility
+public import TauCeti.NumberTheory.LFunctions.Grossencharacter.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The finite character of a presentation

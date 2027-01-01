@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.Cartan.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Cartan.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Completion.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.Exponents
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Smith type under extension of places

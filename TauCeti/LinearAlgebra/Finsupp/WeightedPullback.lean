@@ -7,7 +7,9 @@ module
 
 import Mathlib.Data.Finsupp.Weight
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination
-public import TauCeti.LinearAlgebra.Finsupp.TendstoCofinite
+import TauCeti.LinearAlgebra.Finsupp.TendstoCofinite
+import TauCeti.Order.Filter.TendstoCofinite
+public import Mathlib.Order.Filter.TendstoCofinite
 
 /-!
 # Weighted pullback along a map with finite fibres

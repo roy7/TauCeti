@@ -8,7 +8,13 @@ module
 public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
 import TauCeti.NumberTheory.NumberField.Frobenius.FiberCount
 import TauCeti.RingTheory.DedekindDomain.PrimesAbove
-public import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.Fiber
+import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.Fiber
+import TauCeti.NumberTheory.NumberField.Frobenius.Tower
+import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.Inertia
+import TauCeti.NumberTheory.NumberField.FixedField
+import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
+import TauCeti.NumberTheory.NumberField.Frobenius
+public import TauCeti.FieldTheory.Galois.FixedField
 
 /-!
 # Frobenius fibers over cyclic fixed fields

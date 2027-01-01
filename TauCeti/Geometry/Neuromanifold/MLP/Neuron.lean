@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.RowCol
-public import TauCeti.Geometry.Neuromanifold.MLP.Composition
+import TauCeti.Geometry.Neuromanifold.MLP.Composition
+public import TauCeti.Geometry.Neuromanifold.MLP.Basic
 
 /-!
 # Single-output neurons

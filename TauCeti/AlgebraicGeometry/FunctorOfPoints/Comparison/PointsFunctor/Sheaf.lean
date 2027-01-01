@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.Basic
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.Zariski.Basic
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.Fpqc.Basic
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.Zariski.Basic
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.Fpqc.Basic
 import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.FiniteHypercovers
 import TauCeti.CategoryTheory.Sites.Hypercover.FilteredColimits
 import Mathlib.CategoryTheory.Limits.FilteredColimitCommutesFiniteLimit
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Zariski.Basic
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.Basic
 
 /-!
 # The LRS points functor is a Zariski and an fpqc sheaf

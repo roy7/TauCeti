@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Pairing
 public import Mathlib.LinearAlgebra.Alternating.Basic
-public import TauCeti.LinearAlgebra.BilinearForm.AlternatingFourForm
+import TauCeti.LinearAlgebra.BilinearForm.AlternatingFourForm
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # Insertion forms of degree-one classes

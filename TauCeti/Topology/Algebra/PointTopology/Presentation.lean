@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Extension.Presentation.Basic
-public import TauCeti.Topology.Algebra.PointTopology.Functoriality
+import TauCeti.RingTheory.Extension.Presentation.Basic
+import TauCeti.Topology.Algebra.PointTopology.Functoriality
+public import Mathlib.RingTheory.Extension.Presentation.Basic
+public import TauCeti.Topology.Algebra.PointTopology.Basic
 
 /-!
 # Polynomial presentations of point spaces

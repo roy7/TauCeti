@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.GradedModule.Finsupp
-public import TauCeti.Algebra.Module.GradedModule.Internal
-public import TauCeti.LinearAlgebra.DirectSum.Basis
+import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.LinearAlgebra.DirectSum.Basis
 public import TauCeti.Algebra.Homology.EulerCharacteristic.GradedDimension
 import TauCeti.Algebra.Module.GradedModule.Finite.Rank
 

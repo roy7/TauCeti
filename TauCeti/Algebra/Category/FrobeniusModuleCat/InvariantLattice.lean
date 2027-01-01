@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.SemilinearEquiv
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Module.Lattice
+public import Mathlib.Algebra.Module.Lattice.Full
 
 /-!
 # Invariant lattices in difference modules

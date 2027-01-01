@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DerivedCategory.CoefficientBiduality.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.TorAmplitude
+import TauCeti.Algebra.Homology.ModuleCat.TorAmplitude
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.DerivedCochains
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Tame.Duality
+public import TauCeti.Algebra.Homology.ModuleCat.Perfect.Basic
+import TauCeti.Algebra.Homology.DerivedCategory.KProjective
+public import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivabilityStructure
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.TorAmplitude
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Duality for the derived cohomology of the tame group

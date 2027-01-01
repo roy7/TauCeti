@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.Length.Proper
+import TauCeti.Topology.MetricSpace.Length.Proper
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
+public import TauCeti.Topology.MetricSpace.Length
 
 /-!
 # Metric minimizers to closed sets

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DiscreteValuationRing.Monogenic
-public import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Monogenic
+import TauCeti.RingTheory.Invariant.Basic
 import TauCeti.RingTheory.Invariant.Finite
 import TauCeti.RingTheory.LocalRing.FixedPoints.Basic
 import TauCeti.RingTheory.LocalRing.RingHom.Subalgebra
+import TauCeti.RingTheory.LocalRing.Monogenic
+public import TauCeti.Algebra.Ring.Action.Invariant
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # Invariants of group and monoid actions on discrete valuation rings

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Order.MonotoneContinuity
 public import Mathlib.Topology.UnitInterval
-public import TauCeti.Order.LinearContinuum
+import TauCeti.Order.LinearContinuum
 import Mathlib.Data.Rat.Encodable
 import Mathlib.Topology.Order.IntermediateValue
 import TauCeti.Topology.Order.Compact

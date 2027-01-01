@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Functors
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Grading
-public import TauCeti.RepresentationTheory.KLR.DividedPower.Grading
-public import TauCeti.RingTheory.Idempotents.DirectPower
-public import TauCeti.RingTheory.Idempotents.Corner.Commuting
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Grading
+import TauCeti.RepresentationTheory.KLR.DividedPower.Grading
+import TauCeti.RingTheory.Idempotents.DirectPower
+import TauCeti.RingTheory.Idempotents.Corner.Commuting
 
 import TauCeti.RingTheory.GradedAlgebra.Basic
+public import TauCeti.RepresentationTheory.KLR.DividedPower.Basic
+import TauCeti.RingTheory.Morita.Corner.Exact
+public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Graded divided-power restriction of cyclotomic modules

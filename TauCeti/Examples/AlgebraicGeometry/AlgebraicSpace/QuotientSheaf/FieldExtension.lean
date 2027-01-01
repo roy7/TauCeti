@@ -7,6 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.QuotientSheaf.Represented
+import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
 
 /-!
 # The presheaf quotient of a field extension is not a sheaf

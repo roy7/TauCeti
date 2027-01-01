@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
 public import TauCeti.Algebra.Homology.ModuleCat.Perfect.Basic
-public import TauCeti.CategoryTheory.ObjectProperty.Shift
+import TauCeti.CategoryTheory.ObjectProperty.Shift
 public import TauCeti.Topology.Sheaves.DerivedPullback
-public import TauCeti.Topology.Sheaves.Stalks.OnePoint
+import TauCeti.Topology.Sheaves.Stalks.OnePoint
 public import TauCeti.Topology.Stratification.Constructible
 public import Mathlib.CategoryTheory.ObjectProperty.ContainsZero
 import TauCeti.Topology.ContinuousMap.CodRestrict
+public import Mathlib.CategoryTheory.Sites.LocalSite
 
 /-!
 # Perfect-constructible complexes of sheaves

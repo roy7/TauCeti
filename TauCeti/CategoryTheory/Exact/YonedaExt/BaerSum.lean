@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.Linear.Basic
 public import TauCeti.CategoryTheory.Exact.Biproduct
 public import TauCeti.CategoryTheory.Exact.YonedaExt.Basic
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # The Baer sum on the Yoneda `Ext¹` of an exact category

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.TwistedFrobenius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.End.Basic
 
 /-!
 # Character maps on the weight torus of the pinned Geck carrier

@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.Fredholm.ContinuousFamily
+import TauCeti.Analysis.Fredholm.ContinuousFamily
 public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
-public import TauCeti.Analysis.InnerProductSpace.Symmetric.Basic
-public import TauCeti.Analysis.Normed.Operator.Basic
-public import TauCeti.Analysis.ODE.EnergyEstimate.Lyapunov
-public import TauCeti.Analysis.ODE.ExponentialDichotomy.StableSubspace
+import TauCeti.Analysis.InnerProductSpace.Symmetric.Basic
+import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.Analysis.ODE.EnergyEstimate.Lyapunov
+import TauCeti.Analysis.ODE.ExponentialDichotomy.StableSubspace
 public import TauCeti.Analysis.ODE.Linear
 public import TauCeti.Analysis.ODE.TrajectoryOperator.Kernel
 import Mathlib.Analysis.SpecialFunctions.Exponential
@@ -19,6 +19,13 @@ import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.MeasureTheory.Integral.ExpDecay
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition.Integral
+import TauCeti.Analysis.ODE.EnergyEstimate.Cokernel
+import TauCeti.Analysis.ODE.EnergyEstimate.Sobolev
+public import TauCeti.Analysis.InnerProductSpace.LyapunovForm.Basic
+import TauCeti.MeasureTheory.Function.Lp.Linfty.Algebra
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The index of the trajectory operator

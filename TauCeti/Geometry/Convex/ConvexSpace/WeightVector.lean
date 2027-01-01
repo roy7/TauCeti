@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.StdSimplex
+import TauCeti.MeasureTheory.Constructions.BorelSpace.StdSimplex
+public import TauCeti.MeasureTheory.MeasurableSpace.StdSimplex
+public import TauCeti.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Simplex points as Euclidean vectors

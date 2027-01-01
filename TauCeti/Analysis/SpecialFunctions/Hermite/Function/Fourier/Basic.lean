@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.Fourier.FourierTransformDeriv
 public import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
-public import TauCeti.Analysis.Fourier.Continuous
+import TauCeti.Analysis.Fourier.Continuous
 public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Dilation
-public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Ladder
-public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.MemLp
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Ladder
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.MemLp
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Hermite functions as Fourier eigenfunctions

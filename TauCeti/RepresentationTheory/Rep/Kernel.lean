@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Rep.Basic
-public import TauCeti.LinearAlgebra.FreeModule.PID
+import TauCeti.LinearAlgebra.FreeModule.PID
 
 /-!
 # Kernels of morphisms of representations

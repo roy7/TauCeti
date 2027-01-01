@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Smooth.Exponent.UOperator
+import TauCeti.RepresentationTheory.Smooth.Exponent.UOperator
 
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
+public import TauCeti.RepresentationTheory.Smooth.Exponent
+public import TauCeti.RepresentationTheory.Smooth.UOperator.Basic
 
 /-!
 # Joint `U`-operator eigenvectors from nonvanishing exponents

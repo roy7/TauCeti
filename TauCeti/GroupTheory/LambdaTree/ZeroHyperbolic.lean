@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.LambdaTree.Basic
+import Mathlib.Algebra.Order.Group.Defs
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Geodesic `0`-hyperbolic `Λ`-metric spaces are `Λ`-trees

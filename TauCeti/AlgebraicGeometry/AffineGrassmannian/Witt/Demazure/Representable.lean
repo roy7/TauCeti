@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Demazure.Fiber
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Demazure.Fiber
 import TauCeti.AlgebraicGeometry.FunctorOfPoints.Grassmannian
 import TauCeti.RingTheory.Support.BaseChange
+public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Demazure.Basic
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Perfect.LocallyCorepresentable
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Demazure functor of a finite Witt vector module is a perfect scheme

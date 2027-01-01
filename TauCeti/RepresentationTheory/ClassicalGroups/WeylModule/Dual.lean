@@ -12,6 +12,9 @@ import TauCeti.RepresentationTheory.ClassicalGroups.Weight.HighestWeight
 import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality
 import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.HighestWeight
 import TauCeti.RepresentationTheory.Irreducible.Dual
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Decomposition
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Weyl
+import TauCeti.Algebra.GroupWithZero.Units.Basic
 
 /-!
 # Contragredients of rational Weyl modules

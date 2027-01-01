@@ -7,10 +7,10 @@ module
 
 public import TauCeti.Analysis.Complex.GrowthOrder
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
-public import TauCeti.Analysis.Complex.Liouville
-public import TauCeti.Analysis.Complex.BorelCaratheodory
-public import TauCeti.Analysis.Complex.BranchLogRoot
-public import TauCeti.Analysis.Convex.SimplyConnected
+import TauCeti.Analysis.Complex.Liouville
+import TauCeti.Analysis.Complex.BorelCaratheodory
+import TauCeti.Analysis.Complex.BranchLogRoot
+import TauCeti.Analysis.Convex.SimplyConnected
 
 /-!
 # Polynomial exponents of finite-order exponentials

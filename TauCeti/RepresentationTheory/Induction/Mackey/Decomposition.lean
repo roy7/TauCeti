@@ -8,8 +8,11 @@ module
 public import Mathlib.Algebra.DirectSum.Module
 public import TauCeti.RepresentationTheory.Induction.Mackey.Basic
 public import TauCeti.RepresentationTheory.Induction.Mackey.Homomorphism
-public import TauCeti.RepresentationTheory.Rep.DirectSum.Basic
+import TauCeti.RepresentationTheory.Rep.DirectSum.Basic
 import TauCeti.RepresentationTheory.Induction.InnerConjugation
+import TauCeti.GroupTheory.DoubleCoset.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The Mackey decomposition as an isomorphism of representations

@@ -12,6 +12,7 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RootSub
 public import TauCeti.RingTheory.StableRange
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RootSubgroup.Generation
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
 
 /-!
 # Root elements act by exponentials in the adjoint action of `Sp₂ₘ`

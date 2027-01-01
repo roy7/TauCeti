@@ -7,11 +7,15 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Contractible
 public import TauCeti.AlgebraicTopology.Singular.DiskSphere
-public import TauCeti.AlgebraicTopology.Singular.Excision
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
-public import TauCeti.Topology.Category.TopPair
+import TauCeti.AlgebraicTopology.Singular.Excision
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.Topology.Category.TopPair
 public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
-public import TauCeti.Topology.Homotopy.HomotopyGroup.TransAt
+import TauCeti.Topology.Homotopy.HomotopyGroup.TransAt
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.CategoryTheory.Limits.Lattice
+public import Mathlib.CategoryTheory.Limits.Sifted
 
 /-!
 # The Hurewicz map

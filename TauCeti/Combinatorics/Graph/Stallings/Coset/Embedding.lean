@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Stallings.Coset.Basic
-public import TauCeti.Combinatorics.Graph.Stallings.Morphism
+import TauCeti.Combinatorics.Graph.Stallings.Morphism
 
 /-!
 # Embedding folded labelled graphs in coset graphs

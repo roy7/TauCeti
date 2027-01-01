@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.HopfAlgebra.Convolution
-public import TauCeti.Algebra.Coalgebra.Graded.Convolution
+import TauCeti.Algebra.Coalgebra.Graded.Convolution
 import TauCeti.RingTheory.GradedAlgebra.Basic
+public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
+public import Mathlib.RingTheory.GradedAlgebra.Basic
 
 /-!
 # Connected graded bialgebras are Hopf algebras

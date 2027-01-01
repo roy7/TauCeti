@@ -16,6 +16,8 @@ import TauCeti.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.Ideal.Quotient.Coprime
 import TauCeti.RingTheory.Localization.Int
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
+import Mathlib.Algebra.Order.Floor.Semifield
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Valuation classes of orders and the completion over `ℤ[1/Δ]`

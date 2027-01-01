@@ -6,13 +6,16 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Lie.D4.Tripled.Generated.Positive.Presentation
-public import TauCeti.Algebra.Lie.D4.Tripled.Generated.StandardComodule
+import TauCeti.Algebra.Lie.D4.Tripled.Generated.StandardComodule
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Order
 public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Conjugation
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.UpperTriangular
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Conjugation
+import TauCeti.Algebra.AlgebraicGroup.Solvable.UpperTriangular
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.WeightDegree
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Basic
 
 /-!
 # A Borel candidate in the generated tripled D₄ group

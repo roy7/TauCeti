@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.Profinite
-public import TauCeti.FieldTheory.Finite.SepClosedSubfield
+import TauCeti.FieldTheory.Finite.SepClosedSubfield
 public import TauCeti.FieldTheory.IsSepClosed
 public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
 import TauCeti.FieldTheory.Galois.FixedField
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+public import Mathlib.FieldTheory.Finite.Basic
 
 /-!
 # The absolute Galois group of a finite field is `ℤ̂`

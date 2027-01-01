@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
-public import TauCeti.RingTheory.Valuation.Continuous.Adic
+import TauCeti.RingTheory.Valuation.Continuous.Adic
+import TauCeti.RingTheory.Perfectoid.Untilt
+public import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+public import TauCeti.RingTheory.Valuation.Continuous.Basic
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The tilt of a continuous valuation

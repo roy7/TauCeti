@@ -5,10 +5,11 @@ Authors: jcguu95
 -/
 module
 
-public import TauCeti.Algebra.Algebra.DividedCommutator
-public import TauCeti.Algebra.Algebra.Subalgebra.Basic
-public import TauCeti.Algebra.Subalgebra.Center.Basic
+import TauCeti.Algebra.Algebra.DividedCommutator
+import TauCeti.Algebra.Algebra.Subalgebra.Basic
+import TauCeti.Algebra.Subalgebra.Center.Basic
 import Mathlib.Algebra.Lie.OfAssociative
+public import Mathlib.Algebra.Algebra.Subalgebra.Basic
 
 /-!
 # Divided commutators on the center of a specialization

@@ -11,6 +11,7 @@ import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.Basic
 import Mathlib.Tactic.Linarith
 import TauCeti.Analysis.Calculus.LogDeriv
 import TauCeti.Analysis.Complex.VerticalStrip.Line.Basic
+import TauCeti.NumberTheory.ArithmeticFunction.VonMangoldt
 
 /-!
 # The Riemann zeta logarithmic derivative in the half-plane of convergence

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CompactCore
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End.Breaking
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CompactCore
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End.Breaking
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Pairs of pants with core perturbations break off Floer cylinders along their ends

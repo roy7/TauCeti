@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.TopBranchedCover.Basic
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.TopBranchedCover.Basic
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.Map
+public import TauCeti.Topology.Covering.LocalPower
 
 /-!
 # The branch points of a filled cover

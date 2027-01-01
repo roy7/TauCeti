@@ -8,6 +8,8 @@ module
 public import Mathlib.Topology.Instances.AddCircle.Real
 import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 import TauCeti.Topology.Instances.AddCircle.PolarMap
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary circle of an annulus

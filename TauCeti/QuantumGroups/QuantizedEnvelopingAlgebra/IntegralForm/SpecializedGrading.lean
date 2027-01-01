@@ -5,14 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.BaseChange
-public import TauCeti.Algebra.Module.GradedModule.ChangeScalars
-public import TauCeti.Algebra.Module.GradedModule.Coarsen
+import TauCeti.Algebra.Module.GradedModule.BaseChange
+import TauCeti.Algebra.Module.GradedModule.ChangeScalars
+import TauCeti.Algebra.Module.GradedModule.Coarsen
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Grading
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Specialization
 public import TauCeti.RingTheory.GradedAlgebra.Internal
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.ToralBinomial.Grading
-import TauCeti.RingTheory.GradedAlgebra.Subalgebra
+public import TauCeti.RingTheory.GradedAlgebra.Subalgebra
 
 /-!
 # The grading of Lusztig's integral form and of its specializations

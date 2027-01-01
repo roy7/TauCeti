@@ -8,12 +8,13 @@ module
 public import Mathlib.NumberTheory.RamificationInertia.Galois
 public import Mathlib.RingTheory.Frobenius
 public import TauCeti.Algebra.Group.Conj
-public import TauCeti.NumberTheory.NumberField.Frobenius.Restriction
-public import TauCeti.NumberTheory.NumberField.Unramified.Tower
+import TauCeti.NumberTheory.NumberField.Frobenius.Restriction
+import TauCeti.NumberTheory.NumberField.Unramified.Tower
 public import TauCeti.NumberTheory.RamificationInertia.Tower
 import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
 import TauCeti.NumberTheory.NumberField.Frobenius.Tower
 import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
+import TauCeti.NumberTheory.NumberField.Frobenius
 
 /-!
 # The Artin symbol of an unramified prime

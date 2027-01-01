@@ -8,6 +8,9 @@ module
 public import TauCeti.FieldTheory.FunctionField.Belyi.Model.Basic
 public import TauCeti.FieldTheory.FunctionField.Belyi.Polynomial.Bundled
 import TauCeti.Algebra.Polynomial.Belyi
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Polynomial Belyi pairs are defined over the field of their coefficients

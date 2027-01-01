@@ -6,10 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ModTwoVanishing
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.PowerTorsion
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ModTwoVanishing
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.PowerTorsion
 
 import TauCeti.Algebra.Module.ZMod.TensorProduct
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ConstantLoopKernel
+public import TauCeti.Topology.MappingSpace.Sphere.Moore.Basic
+public import TauCeti.AlgebraicTopology.SerreClass.PowerTorsion
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.GroupTheory.Nilpotent
+public import Mathlib.CategoryTheory.Limits.Lattice
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.CategoryTheory.Limits.Sifted
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The alternatives of Proposition 5.11, and the kernel of the constant loops

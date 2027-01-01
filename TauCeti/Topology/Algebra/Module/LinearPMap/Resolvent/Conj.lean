@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Conj
+import TauCeti.Topology.Algebra.Module.LinearPMap.Conj
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectrumParts
+public import TauCeti.LinearAlgebra.LinearPMap.Conj
 
 /-!
 # Resolvents of a partial linear map conjugated by a continuous linear equivalence

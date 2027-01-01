@@ -11,6 +11,7 @@ import Mathlib.Tactic.FieldSimp
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.Hadamard
 import TauCeti.LinearAlgebra.Matrix.PosSemidef.LDL
+import TauCeti.Combinatorics.AssociationScheme.Delsarte
 
 /-!
 # The Krein parameters of an association scheme

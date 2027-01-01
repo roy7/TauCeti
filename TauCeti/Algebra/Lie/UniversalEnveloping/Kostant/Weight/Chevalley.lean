@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Adjoint.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Adjoint.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Basis
 public import TauCeti.Algebra.Module.Submodule.Finite
+public import TauCeti.Algebra.Lie.Weights.Root.IntegralLattice
+import TauCeti.Algebra.Lie.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The weight basis of a Chevalley lattice

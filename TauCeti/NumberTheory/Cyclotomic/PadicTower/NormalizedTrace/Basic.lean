@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Normed.Field.NormalizedTrace.Basic
-public import TauCeti.NumberTheory.Padics.AlgebraicClosure.NormalizedTrace
+import TauCeti.Analysis.Normed.Field.NormalizedTrace.Basic
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.NormalizedTrace
+public import TauCeti.NumberTheory.Cyclotomic.Tower
+public import Mathlib.FieldTheory.NormalizedTrace
+public import Mathlib.NumberTheory.Padics.Complex
 
 /-!
 # The normalized trace on the completed cyclotomic tower

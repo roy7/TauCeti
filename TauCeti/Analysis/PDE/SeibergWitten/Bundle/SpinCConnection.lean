@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothCliffordMul
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Clifford
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.HalfSpinor
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Clifford
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.HalfSpinor
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.LinearMap
+public import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.Connection
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Form
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The `Spinᶜ` connection on the half-spinor bundles is Clifford compatible

@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.MvPolynomial.Quotient.Polystable
 import TauCeti.RingTheory.Flat.NonZeroDivisors
 import TauCeti.RingTheory.RegularLocalRing.Hypersurface
 import TauCeti.RingTheory.RegularLocalRing.OfQuotient
+import TauCeti.RingTheory.Derivation.Basic
 
 /-!
 # Regularity of a polystable block

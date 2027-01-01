@@ -7,8 +7,9 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
-public import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
-public import TauCeti.RingTheory.RamificationInertia.QuasiFinite
+import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
+import TauCeti.RingTheory.RamificationInertia.QuasiFinite
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # The ramification index of a morphism at a point

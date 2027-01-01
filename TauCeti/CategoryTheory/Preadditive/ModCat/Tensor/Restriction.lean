@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Restriction
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Coend.EssentiallySmall
 
 /-!
 # Restricting the tensor product along an equivalence

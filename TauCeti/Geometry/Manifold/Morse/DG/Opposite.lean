@@ -7,13 +7,15 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra.Reversal
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ChainSystem.Reverse
-public import TauCeti.Algebra.Homology.DG.Twisted.Shift
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.RepresentingChainSystem
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
-public import TauCeti.Geometry.Manifold.Morse.DG.BarraudCornea
+import TauCeti.Algebra.Homology.DG.Twisted.Shift
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.RepresentingChainSystem
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+import TauCeti.Geometry.Manifold.Morse.DG.BarraudCornea
 public import TauCeti.Geometry.Manifold.Morse.DG.TwistedComplex
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Opposite
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Representing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Barraud–Cornea cocycle of `-f`

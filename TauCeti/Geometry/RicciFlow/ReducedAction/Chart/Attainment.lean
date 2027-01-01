@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 public import TauCeti.Geometry.RicciFlow.ReducedAction.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family.Coordinates
 import TauCeti.Analysis.Calculus.Variational.QuadraticAction.Attainment
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Family

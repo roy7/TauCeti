@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.BarraudCornea
 public import TauCeti.Geometry.Symplectic.Floer.CylinderAction.MoorePath
-public import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Manifold
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Manifold
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Convergence
 public import TauCeti.Topology.Instances.AddCircle.Coe.Const
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Moore path of a time-independent Floer cylinder

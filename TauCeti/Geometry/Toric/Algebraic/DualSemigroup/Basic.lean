@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Convex.Cone.Dual
-public import TauCeti.Algebra.Group.Submonoid.Units
-public import TauCeti.Geometry.Convex.Cone.Saturation
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.Geometry.Convex.Cone.Saturation
 public import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
 public import TauCeti.Geometry.Toric.Algebraic.Ray.Basic
+public import TauCeti.Geometry.Convex.Cone.LatticePoints
 
 /-!
 # Dual semigroups of toric cones

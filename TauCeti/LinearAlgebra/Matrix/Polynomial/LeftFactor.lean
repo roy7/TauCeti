@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Polynomial.RightDivision
+import TauCeti.LinearAlgebra.Matrix.Polynomial.RightDivision
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Basic
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 
 /-!
 # Left characteristic matrix factors from evaluation images

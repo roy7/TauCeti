@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.Poincare.Isometry.Equiv
-public import TauCeti.Analysis.Complex.Conformal.SchwarzPick.Rigidity
+import TauCeti.Analysis.Complex.Conformal.SchwarzPick.Rigidity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Schwarz–Pick for the metric space `PoincareDisc`

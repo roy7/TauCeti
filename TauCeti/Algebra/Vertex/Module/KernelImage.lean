@@ -8,6 +8,7 @@ module
 
 public import TauCeti.Algebra.Vertex.Module.Quotient
 public import Mathlib.LinearAlgebra.Isomorphisms
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Kernels and images of weak-module morphisms

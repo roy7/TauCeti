@@ -7,7 +7,13 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.Polynomial
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Conjugation
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Points
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Points
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Closed projective stabilizers of polynomial subspaces

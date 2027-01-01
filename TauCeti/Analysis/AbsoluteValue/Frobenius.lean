@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.AbsoluteValue.RamificationComparison
+import TauCeti.Analysis.AbsoluteValue.RamificationComparison
 public import TauCeti.Analysis.AbsoluteValue.ValuationSubring
-public import TauCeti.RingTheory.Invariant.Profinite.ValuationSubring
+import TauCeti.RingTheory.Invariant.Profinite.ValuationSubring
 
 import Mathlib.Analysis.Normed.Unbundled.IsPowMulTrivial
 import TauCeti.Topology.Algebra.MulAction.Discrete
+public import TauCeti.Analysis.AbsoluteValue.Inertia
+public import TauCeti.Analysis.AbsoluteValue.Place
+import Mathlib.RingTheory.Invariant.Profinite
+public import Mathlib.RingTheory.Frobenius
+public import TauCeti.RingTheory.Valuation.Center
 
 /-!
 # Frobenius elements at a nonarchimedean absolute value for profinite actions

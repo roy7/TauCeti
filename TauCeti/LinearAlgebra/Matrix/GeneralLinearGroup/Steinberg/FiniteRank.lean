@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.GroupTheory.Commutator.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.UniversalCentralExtension
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.UniversalCentralExtension
+public import TauCeti.GroupTheory.GroupExtension.UniversalCentralExtension
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Centrality
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Basic
 
 /-!
 # The finite-word presentation of the Steinberg group `Stₙ(R)`

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.FreeProbability.Law.Cumulant
-public import TauCeti.LinearAlgebra.Matrix.Hankel.RepresentingMeasure
+import TauCeti.LinearAlgebra.Matrix.Hankel.RepresentingMeasure
 public import TauCeti.Probability.Distributions.Rademacher.Basic
 import TauCeti.Probability.FreeProbability.Law.Arcsine
 import Mathlib.Topology.Instances.Matrix

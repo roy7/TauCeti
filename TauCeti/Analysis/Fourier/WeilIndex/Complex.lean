@@ -19,6 +19,7 @@ import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 import TauCeti.LinearAlgebra.QuadraticForm.Radical
 import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Complex
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+import TauCeti.Analysis.Fourier.WeilIndex.Signature
 
 /-!
 # The Weil index of a complex quadratic form

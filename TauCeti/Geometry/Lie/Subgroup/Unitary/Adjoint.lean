@@ -9,6 +9,7 @@ public import TauCeti.Analysis.InnerProductSpace.SpecialOrthogonal
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.Orthogonal.Basic
 import TauCeti.Analysis.InnerProductSpace.TwoDim
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The adjoint representation of a unitary group

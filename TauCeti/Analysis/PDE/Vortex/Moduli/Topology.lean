@@ -6,15 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.Coupling
-public import TauCeti.Analysis.PDE.Vortex.Reduced.Continuity
+import TauCeti.Analysis.PDE.Vortex.Reduced.Continuity
 public import TauCeti.Analysis.Polynomial.SymmetricPower
 public import Mathlib.Topology.CompactOpen
-public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 import Mathlib.Topology.UniformSpace.CompactConvergence
+import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
+import TauCeti.Topology.Algebra.Polynomial.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The moduli space of framed plane vortices is homeomorphic to `Sym ℂ m`

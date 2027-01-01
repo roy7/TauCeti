@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.Padics.PadicIntegers
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Factorial.Series
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Reexpansion
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Reexpansion
 
 import Mathlib.RingTheory.PowerSeries.WellKnown
 import TauCeti.RingTheory.Huber.Padic.Basic
@@ -17,6 +17,9 @@ import TauCeti.RingTheory.PowerSeries.Adic.Complete
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
 import TauCeti.RingTheory.RegularLocalRing.PowerSeries
 import TauCeti.RingTheory.RootsOfUnity.Closeness
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Taylor translation over the two-adic integers

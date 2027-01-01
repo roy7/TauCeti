@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.Galois
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.Conjugate
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.Stabilizer
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.Galois
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.Conjugate
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.Stabilizer
 import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Invariants
 import TauCeti.FieldTheory.IsAlgClosed.Automorphism
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Weber
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.QuadraticPoint
+public import TauCeti.Algebra.QuadraticAlgebra.UnitMatrix
 
 /-!
 # Galois conjugates of values at quadratic points act through multiplication matrices

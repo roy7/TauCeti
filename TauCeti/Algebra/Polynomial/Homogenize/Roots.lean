@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Polynomial.Homogenize.Substitution
 import Mathlib.Algebra.Polynomial.FieldDivision
+import TauCeti.Algebra.Polynomial.Homogenize.Basic
 
 /-!
 # Roots of a homogeneous substitution

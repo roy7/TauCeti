@@ -14,6 +14,7 @@ public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
 import TauCeti.RingTheory.Localization.Module
 import TauCeti.Topology.Algebra.GroupAction.CharacterAverage
 import TauCeti.Topology.VectorBundle.Associated.Circle.Cover
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The localization theorem in equivariant cohomology

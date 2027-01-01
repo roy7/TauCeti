@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Lp.ProdLp
 public import Mathlib.Analysis.Normed.Operator.Basic
 public import Mathlib.Topology.Algebra.Module.LinearPMap
-public import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
+import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
 import Mathlib.Analysis.Normed.Operator.Banach
 import Mathlib.Topology.Sequences
 

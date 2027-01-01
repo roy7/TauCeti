@@ -8,7 +8,7 @@ module
 public import Mathlib.Topology.Algebra.Module.Basic
 public import Mathlib.Topology.Homeomorph.Quotient
 public import Mathlib.Topology.Instances.EReal.Lemmas
-public import TauCeti.Topology.Instances.EReal
+import TauCeti.Topology.Instances.EReal
 import Mathlib.Order.Filter.AtTopBot.Archimedean
 import Mathlib.Order.Filter.AtTopBot.Field
 

@@ -7,8 +7,14 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Bipartite
 public import TauCeti.LowDimTopology.Plumbing.EdgeBlowUp
-public import TauCeti.LowDimTopology.Plumbing.Filtration.Projection
+import TauCeti.LowDimTopology.Plumbing.Filtration.Projection
 import TauCeti.Data.Int.MulPred
+public import TauCeti.LowDimTopology.Plumbing.Cube.Level
+public import TauCeti.LowDimTopology.Plumbing.Filtration.Lift
+import TauCeti.LowDimTopology.Plumbing.Weight.Polarization
+public import TauCeti.LowDimTopology.Plumbing.ChainComplex
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Lattice homology is invariant under blowing up an edge of a bipartite graph

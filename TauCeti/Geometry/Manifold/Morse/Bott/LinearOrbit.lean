@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Linear orbits near the stable and unstable planes of a Morse chart

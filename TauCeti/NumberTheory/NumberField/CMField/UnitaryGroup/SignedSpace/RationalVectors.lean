@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SignedSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Rational vectors of a signed space

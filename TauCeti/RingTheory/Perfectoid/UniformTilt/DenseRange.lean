@@ -9,6 +9,10 @@ public import TauCeti.RingTheory.Perfectoid.Basic
 import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Existence
 import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.MetricCriterion
 import TauCeti.RingTheory.Perfectoid.UniformTilt.Approximation
+import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Map
+public import TauCeti.RingTheory.Perfectoid.UniformTilt.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Perfectoidness along dense homomorphisms

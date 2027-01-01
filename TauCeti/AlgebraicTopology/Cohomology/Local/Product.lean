@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Compactification.OnePoint.Sphere
-public import TauCeti.AlgebraicTopology.Cohomology.Local.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Local.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.Local.Cross
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Extension
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cross.Basic
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Sphere
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Extension
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cross.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Sphere
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
 
 /-!

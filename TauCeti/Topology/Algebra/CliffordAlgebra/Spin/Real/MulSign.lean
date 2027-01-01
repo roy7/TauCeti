@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Topology.Instances.ZMod
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.MulSign
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Euclidean
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Euclidean
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Continuity of the multiplication by the central signs of `Spin(n)`

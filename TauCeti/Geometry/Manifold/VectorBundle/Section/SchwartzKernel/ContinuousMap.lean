@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Prod
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial.BundleTest
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial.BundleTest
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Tensor
 
 /-!
 # Schwartz kernels of operators into continuous functions

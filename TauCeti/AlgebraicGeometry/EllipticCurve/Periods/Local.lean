@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
-public import TauCeti.AlgebraicGeometry.EllipticCurve.InfinitePlace
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Covolume
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Integral
+import TauCeti.AlgebraicGeometry.EllipticCurve.InfinitePlace
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Covolume
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Integral
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Conjugation
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Lattice
+public import TauCeti.AlgebraicGeometry.EllipticCurve.RealPeriod.ComponentCount
+public import TauCeti.Algebra.Module.ZLattice.RealPeriod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Local periods of an elliptic curve at the infinite places

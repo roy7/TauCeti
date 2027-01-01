@@ -11,6 +11,7 @@ import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.Data.Finset.Card
 import TauCeti.Probability.ProductMeasure
 import TauCeti.Probability.LovaszLocalLemma.VariableModel
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Two-colourings of hypergraphs with few overlapping edges

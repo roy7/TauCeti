@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.FisherSnedecor.Cdf
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+import TauCeti.Probability.Distributions.FisherSnedecor.Cdf
+import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
 import TauCeti.Probability.Distributions.Affine
+public import TauCeti.Probability.Distributions.FisherSnedecor.Basic
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
+public import Mathlib.Probability.CDF
 
 /-!
 # The beta-prime distribution

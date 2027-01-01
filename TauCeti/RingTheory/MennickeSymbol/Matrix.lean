@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Coset.Defs
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.OrientedRel
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
-public import TauCeti.RingTheory.MennickeSymbol.Dedekind
+import TauCeti.RingTheory.MennickeSymbol.Dedekind
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Coprime
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
+public import TauCeti.RingTheory.MennickeSymbol.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Mennicke pairs as first rows of congruence matrices

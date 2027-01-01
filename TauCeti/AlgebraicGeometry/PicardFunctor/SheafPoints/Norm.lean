@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Norm.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.Norm.Pullback
 public import TauCeti.AlgebraicGeometry.PicardFunctor.SheafPoints
 public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 import TauCeti.Algebra.Group.Coprime
@@ -14,6 +14,12 @@ import TauCeti.AlgebraicGeometry.LineBundle.Affine.Picard
 import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
 import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
 import TauCeti.CategoryTheory.Sites.Whiskering
+public import TauCeti.AlgebraicGeometry.LineBundle.Norm.Basic
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Norms of rational divisor classes and the cokernel of `Pic(X) → Pic_{X/k}(k)`

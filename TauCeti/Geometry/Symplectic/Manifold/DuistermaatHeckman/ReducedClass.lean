@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.DeRham.Basic
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.Connection
-public import TauCeti.Geometry.Manifold.GroupAction.Quotient.Form
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.BasicForm
+import TauCeti.Geometry.Manifold.GroupAction.Quotient.Form
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.BasicForm
+import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Coadjoint
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Duistermaat–Heckman variation of reduced classes

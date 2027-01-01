@@ -11,6 +11,9 @@ public import Mathlib.Topology.Category.TopCat.Limits.Products
 public import Mathlib.Topology.Homotopy.Basic
 import TauCeti.Topology.Category.TopCat.Limits.Basic
 import TauCeti.Topology.Homotopy.Sigma
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Homotopies out of colimits in `TopCat`

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Map
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.QuotientOfMap.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The invertible quotient attached to the closed immersion of projective bundles

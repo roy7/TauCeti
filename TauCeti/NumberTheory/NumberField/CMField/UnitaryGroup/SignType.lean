@@ -7,11 +7,12 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.EllipticSimilitude
 public import TauCeti.LinearAlgebra.Matrix.Charpoly.SignPolynomial
-public import TauCeti.RingTheory.Polynomial.RootEnumeration
+import TauCeti.RingTheory.Polynomial.RootEnumeration
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Diagonal
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Roots
 import TauCeti.LinearAlgebra.Matrix.Polynomial.Basic
 import TauCeti.NumberTheory.NumberField.CMField.Basic
+import TauCeti.LinearAlgebra.Matrix.Hermitian.Similitude
 
 /-!
 # Sign types of frames with an elliptic similitude

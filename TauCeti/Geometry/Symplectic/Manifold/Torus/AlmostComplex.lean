@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Descent
-public import TauCeti.Geometry.Symplectic.Manifold.Energy.Surface
-public import TauCeti.Geometry.Symplectic.Manifold.Torus.SphericalArea
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Descent
+import TauCeti.Geometry.Symplectic.Manifold.Energy.Surface
+import TauCeti.Geometry.Symplectic.Manifold.Torus.SphericalArea
+public import TauCeti.Geometry.Symplectic.Manifold.Torus.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The standard almost complex structure of the torus

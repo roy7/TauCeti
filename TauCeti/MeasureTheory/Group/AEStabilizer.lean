@@ -7,9 +7,10 @@ module
 
 public import Mathlib.MeasureTheory.Group.AEStabilizer
 public import Mathlib.Topology.Algebra.Group.ClosedSubgroup
-public import TauCeti.MeasureTheory.Measure.SeparableMeasure
-public import TauCeti.MeasureTheory.Measure.Typeclasses.SFinite
+import TauCeti.MeasureTheory.Measure.SeparableMeasure
+import TauCeti.MeasureTheory.Measure.Typeclasses.SFinite
 import TauCeti.MeasureTheory.Group.Action.Overlap
+public import Mathlib.MeasureTheory.Measure.SeparableMeasure
 
 /-!
 # Closure and normal cores of a.e. stabilizers

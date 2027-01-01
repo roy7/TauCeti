@@ -9,7 +9,7 @@ public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Algebra.Polynomial.Coeff
 public import Mathlib.Data.Set.Card
 public import TauCeti.GroupTheory.Perm.Partition
-public import TauCeti.GroupTheory.Perm.SumCongr
+import TauCeti.GroupTheory.Perm.SumCongr
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.Polynomial.BigOperators
 import Mathlib.Data.Finset.Sum

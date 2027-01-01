@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InvariantDifferent
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
 -- Proof-only: the endomorphism ring homomorphism packages the differential scalar.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.FormalSeries.Differential
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The differential scalar of an endomorphism

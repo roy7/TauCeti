@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
-public import TauCeti.AlgebraicGeometry.PicardFunctor.SheafPoints.InfiniteGalois
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.PicardFunctor.SheafPoints.InfiniteGalois
 import TauCeti.AlgebraicGeometry.PicardFunctor.GenusZero.Basic
+public import TauCeti.AlgebraicGeometry.PicardFunctor.SheafPoints.Galois
+public import Mathlib.AlgebraicGeometry.Geometrically.Integral
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Galois descent for line bundles on a scheme with a rational point

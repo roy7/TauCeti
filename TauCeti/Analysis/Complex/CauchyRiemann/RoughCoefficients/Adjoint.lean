@@ -7,8 +7,13 @@ module
 
 public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Weak
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
-import TauCeti.Analysis.Distribution.TestFunction.LinearEquiv
+public import TauCeti.Analysis.Distribution.TestFunction.LinearEquiv
 import TauCeti.Analysis.Sobolev.Local.ChangeOfVariables
+import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Sobolev.W1p.ChangeOfVariables
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The formal adjoint of a real Cauchy–Riemann operator as a Cauchy–Riemann operator

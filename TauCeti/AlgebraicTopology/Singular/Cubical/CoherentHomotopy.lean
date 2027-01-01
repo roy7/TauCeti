@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Basic
-public import TauCeti.Topology.Homotopy.Cube.Basic
+import TauCeti.Topology.Homotopy.Cube.Basic
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+import TauCeti.Data.Fin.SuccAbove
 
 /-!
 # Coherent homotopies of singular cubes

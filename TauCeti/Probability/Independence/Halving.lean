@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Probability.Independence.Basic
 public import Mathlib.MeasureTheory.Measure.Trim
-public import TauCeti.MeasureTheory.Measure.Typeclasses.NoAtoms
+import TauCeti.MeasureTheory.Measure.Typeclasses.NoAtoms
+public import Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms
 
 /-!
 # An independent atomless complement to a countable partition

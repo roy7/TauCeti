@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.BinomialSeries
-public import TauCeti.NumberTheory.Padics.PowerSeries.Basic
+import TauCeti.NumberTheory.Padics.BinomialSeries
+import TauCeti.NumberTheory.Padics.PowerSeries.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+public import Mathlib.NumberTheory.Padics.MahlerBasis
+public import TauCeti.RingTheory.Huber.Padic.Basic
+public import Mathlib.RingTheory.PowerSeries.Binomial
 
 /-!
 # The binomial series evaluated along a character of a pro-`p` group

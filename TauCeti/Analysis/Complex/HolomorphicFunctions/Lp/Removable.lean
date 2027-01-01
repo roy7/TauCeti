@@ -22,6 +22,7 @@ import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Complex.Liouville
 import TauCeti.Analysis.Complex.RemovableSingularity
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Removable singularities of square-integrable holomorphic functions

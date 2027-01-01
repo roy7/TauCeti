@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Subalgebra.Matrix
+import TauCeti.Algebra.Algebra.Subalgebra.Matrix
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Idempotent
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Subalgebra
 import TauCeti.NumberTheory.NumberField.CMField.UnimodularHermitian
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralIdeal
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Algebra.Algebra.Subalgebra.Matrix
 
 /-!
 # The Siegel bracket `T[γ]` and maximal integral lattices

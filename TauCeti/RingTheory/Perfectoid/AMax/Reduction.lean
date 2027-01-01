@@ -11,6 +11,8 @@ import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.AdicCompletion.Multiplicity
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # `A_max` modulo `p`, and regularity of `ξ` in `A_max` and `B⁺_max`

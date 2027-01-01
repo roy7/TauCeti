@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.LaurentSeries.Module.CoefficientWindow
 public import TauCeti.RingTheory.LaurentSeries.Rescale
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+public import TauCeti.RingTheory.HahnSeries.Twist
 
 /-!
 # Rescaling module-valued Laurent series and their finite jets

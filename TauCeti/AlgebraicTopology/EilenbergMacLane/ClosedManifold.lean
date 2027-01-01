@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.QuotientProd
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Connectivity
+import TauCeti.AlgebraicTopology.EilenbergMacLane.QuotientProd
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Connectivity
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+public import Mathlib.Geometry.Manifold.ChartedSpace
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Aspherical quotients of a product with a closed manifold

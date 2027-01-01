@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
-public import TauCeti.NumberTheory.LegendreSymbol.QuadraticCongruence
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.LegendreSymbol.QuadraticCongruence
 import TauCeti.Data.Nat.Factorization.PrimePow
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection.FinTwo
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+public import Mathlib.NumberTheory.LegendreSymbol.Basic
 
 /-!
 # The elliptic points of `Γ₀(N)`

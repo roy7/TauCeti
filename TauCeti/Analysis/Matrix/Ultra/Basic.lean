@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.ZPow
-public import TauCeti.Algebra.Order.BigOperators.Antitone
-public import TauCeti.Analysis.Normed.Ring.Ultra
-public import TauCeti.Analysis.Polynomial.Ultra
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import TauCeti.Algebra.BigOperators.ZPow
+import TauCeti.Algebra.Order.BigOperators.Antitone
+import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.Analysis.Polynomial.Ultra
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
 public import TauCeti.LinearAlgebra.Matrix.Minor
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+public import Mathlib.Analysis.Normed.Field.Basic
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 
 /-!
 # Determinant estimates for matrices over ultrametric seminormed rings

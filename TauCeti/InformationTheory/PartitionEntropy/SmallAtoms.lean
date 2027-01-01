@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.PartitionEntropy.Conditional
-public import TauCeti.MeasureTheory.Measure.Regular
+import TauCeti.InformationTheory.PartitionEntropy.Conditional
+import TauCeti.MeasureTheory.Measure.Regular
 import Mathlib.Data.Set.Finite.Lemmas
 import TauCeti.InformationTheory.PartitionEntropy.Mismatch
 import TauCeti.MeasureTheory.Measure.Regular.Relabel
+public import TauCeti.InformationTheory.PartitionEntropy
 
 /-!
 # Conditional entropy given partitions with shrinking atoms

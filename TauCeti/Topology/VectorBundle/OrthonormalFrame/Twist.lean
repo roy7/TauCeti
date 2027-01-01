@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Extension.FiberProd
-public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Extension.Pullback
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.Extension.FiberProd
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.Extension.Pullback
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.FiberProd
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Orientation
+public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Extension
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Twisting a lift of the orthonormal frame bundle by a principal bundle

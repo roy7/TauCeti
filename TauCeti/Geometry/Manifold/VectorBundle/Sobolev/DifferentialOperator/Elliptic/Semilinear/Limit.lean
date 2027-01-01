@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Algebra
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic
 import TauCeti.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich.BesselPotential
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Basic
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regularity and limits for first-order elliptic systems with a quadratic nonlinearity

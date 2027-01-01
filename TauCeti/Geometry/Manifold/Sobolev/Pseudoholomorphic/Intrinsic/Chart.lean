@@ -12,6 +12,9 @@ import TauCeti.Geometry.Manifold.Sobolev.LocalMap.WeakDeriv.Calculus
 import TauCeti.Geometry.Manifold.Measure.Atlas
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family.Chart
 import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.ContMDiff.Atlas
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Chart expressions of the intrinsic weak pseudoholomorphic equation

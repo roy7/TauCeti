@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.Vortex.Gauge.Fixed
 public import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Liouville
 import TauCeti.Analysis.PDE.Vortex.Gauge.Weitzenbock
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 
 /-!
 # Vanishing of the smooth L² adjoint kernel of a plane vortex

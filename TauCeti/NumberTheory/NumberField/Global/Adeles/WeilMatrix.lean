@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Annihilator
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Annihilator
 import TauCeti.Analysis.SpecialFunctions.Complex.Circle.Basic
 import TauCeti.NumberTheory.NumberField.AddChar.Basic
 import Mathlib.RingTheory.Trace.Basic
 import TauCeti.Algebra.Module.Rat
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The matrix of a pairing with adelic phases

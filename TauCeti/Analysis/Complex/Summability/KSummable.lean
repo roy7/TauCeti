@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Asymptotics.Gevrey.Algebra
+import TauCeti.Analysis.Asymptotics.Gevrey.Algebra
 import TauCeti.Analysis.Asymptotics.Gevrey.Poincare
 import TauCeti.Analysis.Asymptotics.Gevrey.Watson
+public import TauCeti.Analysis.Asymptotics.Gevrey.Basic
+public import TauCeti.Analysis.Asymptotics.Gevrey.Sector
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # `k`-summability

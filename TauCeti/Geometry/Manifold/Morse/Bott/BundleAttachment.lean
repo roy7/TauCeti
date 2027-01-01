@@ -21,6 +21,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 import TauCeti.Topology.Homotopy.DeformationRetract
 import TauCeti.Topology.OpenPartialHomeomorph.Basic
 import TauCeti.Topology.VectorBundle.DiscSphere
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Attaching negative disc bundles of bundle normal forms across a Morse–Bott critical level

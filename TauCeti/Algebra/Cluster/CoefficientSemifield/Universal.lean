@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.TotalQuotient
+import TauCeti.Algebra.MvPolynomial.TotalQuotient
 public import Mathlib.RingTheory.Localization.FractionRing
 public import TauCeti.Algebra.Cluster.CoefficientSemifield.WithZero
 public import TauCeti.Algebra.MonoidAlgebra.ZeroSumFree
 import TauCeti.Data.Nat.Cast.ZeroSumFree
+public import TauCeti.RingTheory.Localization.TotalQuotient
+public import Mathlib.Algebra.MvPolynomial.Rename
 
 /-!
 # The universal coefficient semifield

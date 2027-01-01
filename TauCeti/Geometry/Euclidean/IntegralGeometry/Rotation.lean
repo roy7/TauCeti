@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Euclidean.Volume.OrthogonalGroup
 public import TauCeti.Probability.Distributions.Uniform.Sphere.Basic
 public import TauCeti.RepresentationTheory.Compact.Haar
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The rotation probability and the uniform law on the sphere

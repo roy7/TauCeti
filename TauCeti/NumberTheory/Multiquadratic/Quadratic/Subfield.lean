@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.IntermediateField.Quadratic
+import TauCeti.FieldTheory.IntermediateField.Quadratic
 public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Quadratic subfields of a multiquadratic field from subset products

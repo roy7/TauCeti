@@ -7,6 +7,8 @@ module
 
 public import TauCeti.InformationTheory.Coding.InformationSet
 public import TauCeti.InformationTheory.Coding.Matrix
+import TauCeti.LinearAlgebra.Matrix.ColumnRowPartitioned
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Systematic matrices from an information set

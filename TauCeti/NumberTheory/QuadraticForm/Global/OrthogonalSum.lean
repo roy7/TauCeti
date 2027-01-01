@@ -9,6 +9,11 @@ public import TauCeti.NumberTheory.QuadraticForm.Global.FormInvariants
 import TauCeti.NumberTheory.NumberField.Units.Signature.Integer
 import TauCeti.NumberTheory.QuadraticForm.Global.ArchimedeanSymbol
 import TauCeti.NumberTheory.QuadraticForm.Global.ProductFormula
+import TauCeti.NumberTheory.QuadraticForm.Global.HilbertSymbol
+import TauCeti.NumberTheory.HilbertSymbol.Archimedean
+import TauCeti.FieldTheory.SquareClassGroup.Real
+import TauCeti.Data.Nat.Choose.Basic
+import Mathlib.Algebra.FiniteSupport.Basic
 
 /-!
 # Orthogonal sums of systems of local invariants

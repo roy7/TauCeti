@@ -13,6 +13,8 @@ import TauCeti.Algebra.Homology.Ext.Projective.Resolution
 import TauCeti.CategoryTheory.Adjunction.Linear
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.ChangeOfGroups
 import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Shapiro.Basic
 
 /-!
 # From `Ext` groups to group cohomology

@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Explicit
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.FiniteModule
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Explicit
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.FiniteModule
 
 import TauCeti.Algebra.Group.Hom.Instances
 import TauCeti.NumberTheory.ClassFieldTheory.FiniteCohomology.DegreeTwo
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Basic
+import TauCeti.Algebra.Module.ZMod.Dual
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import Mathlib.NumberTheory.LocalField.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Local Tate duality for the named evaluation pairing

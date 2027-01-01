@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.RealForm
-public import TauCeti.RepresentationTheory.InvariantForm.StructureMap
+import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.RealForm
+import TauCeti.RepresentationTheory.InvariantForm.StructureMap
+import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.Trichotomy
+public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.Basic
+public import TauCeti.RepresentationTheory.RealForm
 
 /-!
 # Frobenius-Schur indicator `1` means realizable over the reals

@@ -8,7 +8,8 @@ module
 public import Mathlib.Topology.Compactness.LocallyCompact
 public import Mathlib.Order.Closure
 public import Mathlib.Topology.Compactness.SigmaCompact
-public import TauCeti.Topology.Sets.Opens
+import TauCeti.Topology.Sets.Opens
+public import Mathlib.Topology.Sets.Opens
 
 /-!
 # Compact exhaustions of open sets

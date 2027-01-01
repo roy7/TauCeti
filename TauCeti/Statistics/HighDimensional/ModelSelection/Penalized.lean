@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Projection
-public import TauCeti.MeasureTheory.Function.MeasurableSelection
-public import TauCeti.Analysis.InnerProductSpace.Projection.Perturbed
-public import TauCeti.Analysis.InnerProductSpace.Projection.SupSpan
+import TauCeti.Probability.Distributions.Gaussian.Projection
+import TauCeti.MeasureTheory.Function.MeasurableSelection
+import TauCeti.Analysis.InnerProductSpace.Projection.Perturbed
+import TauCeti.Analysis.InnerProductSpace.Projection.SupSpan
 import TauCeti.Analysis.InnerProductSpace.CompleteSquare
 import TauCeti.LinearAlgebra.Dimension.Submodule
 import TauCeti.MeasureTheory.Function.SpecialFunctions.Projection
@@ -16,6 +16,8 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import Mathlib.Algebra.Order.Group.CompleteLattice
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Penalized model selection

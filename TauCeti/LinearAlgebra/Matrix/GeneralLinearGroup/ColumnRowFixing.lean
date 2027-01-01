@@ -14,6 +14,16 @@ public import TauCeti.LinearAlgebra.Matrix.OneSubVecMulVec
 import TauCeti.Data.Matrix.Mul
 import TauCeti.GroupTheory.Abelianization.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonzeroVectors
+import TauCeti.LinearAlgebra.Matrix.ColumnRowPartitioned
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import TauCeti.Algebra.Colimit.CommonStage
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
+import TauCeti.Algebra.Star.PartialIsometry
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.Data.Matrix.Basis
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # Van der Kallen's subgroups: general linear groups fixing standard columns and rows

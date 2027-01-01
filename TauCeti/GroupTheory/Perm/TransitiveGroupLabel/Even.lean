@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Basic
+import TauCeti.GroupTheory.Perm.Recognition
 
 /-!
 # Transitivity of the even part of a quartic permutation group

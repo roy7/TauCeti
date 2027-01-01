@@ -5,12 +5,15 @@ Authors: Bryan Ehrlich
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Unitization.Trace
+import TauCeti.Algebra.Algebra.Unitization.Trace
 public import TauCeti.Algebra.Group.Action.Basic
-public import TauCeti.Algebra.Jordan.Derivation
+import TauCeti.Algebra.Jordan.Derivation
 public import TauCeti.Algebra.Jordan.Peirce
-public import TauCeti.Algebra.Lie.Derivation.Trace
+import TauCeti.Algebra.Lie.Derivation.Trace
 import TauCeti.LinearAlgebra.Trace.Idempotent
+public import TauCeti.Algebra.Algebra.Unitization.NonAssoc
+public import TauCeti.Algebra.Lie.Derivation.Basic
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # The Jordan trace form

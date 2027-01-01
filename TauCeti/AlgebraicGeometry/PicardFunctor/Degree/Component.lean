@@ -7,18 +7,27 @@ module
 
 public import Mathlib.CategoryTheory.Sites.Subsheaf
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.PicZero
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Fppf.Basic
-public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.BaseChange
-public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.Basic
+import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.PicZero
+import TauCeti.AlgebraicGeometry.PicardFunctor.Fppf.Basic
+import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.BaseChange
+import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.Basic
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Pullback
 public import TauCeti.AlgebraicGeometry.PicardFunctor.SheafPoints
-public import TauCeti.CategoryTheory.Sites.Whiskering
+import TauCeti.CategoryTheory.Sites.Whiskering
 import TauCeti.AlgebraicGeometry.Pullback.FieldValued
 import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
 import TauCeti.CategoryTheory.Sites.EpiMono
 import TauCeti.CategoryTheory.Sites.Subsheaf
 import TauCeti.CategoryTheory.Subfunctor.Image
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.BaseChange
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.Sites.FppfAlgClosed
+import TauCeti.AlgebraicGeometry.ResidueField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Degree components of the relative Picard fppf sheaf

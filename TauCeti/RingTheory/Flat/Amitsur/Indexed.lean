@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Flat.Amitsur.Complex
-public import TauCeti.LinearAlgebra.PiTensorProduct.Fin
+import TauCeti.LinearAlgebra.PiTensorProduct.Fin
 public import TauCeti.RingTheory.PiTensorProduct.FiberwiseMul
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import TauCeti.LinearAlgebra.TensorProduct.Basic

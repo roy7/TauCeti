@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Shimura.ShimuraData.Weight
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.BaseChange.Points
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Points
 import TauCeti.Analysis.Normed.Ring.Finite
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The weight of the datum of the modular curves

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Manifold
+import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Manifold
 import Mathlib.Analysis.Complex.Tietze
 import TauCeti.Analysis.Calculus.StripTranslate
 import TauCeti.Geometry.Manifold.Immersion.Curve
@@ -18,6 +18,8 @@ import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
 import TauCeti.MeasureTheory.Integral.Rectangle
 import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
 import TauCeti.Topology.Compactness.Compact
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 /-!
 # Limits of translated Floer cylinders in a manifold
 

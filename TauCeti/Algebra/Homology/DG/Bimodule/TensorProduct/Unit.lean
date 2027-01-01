@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Module.ULift
 public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Functor
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Grading.Unit
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Grading.Unit
 
 /-!
 # Units for tensor products of DG bimodules

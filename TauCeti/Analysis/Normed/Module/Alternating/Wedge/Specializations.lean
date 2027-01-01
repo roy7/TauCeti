@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Alternating.Wedge
+import TauCeti.Analysis.Normed.Module.Alternating.Wedge
 public import Mathlib.Analysis.Normed.Operator.Mul
+import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Assoc
+public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+public import Mathlib.Analysis.Normed.Module.Alternating.Basic
+public import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 
 /-!
 # Scalar and algebra-valued wedge products

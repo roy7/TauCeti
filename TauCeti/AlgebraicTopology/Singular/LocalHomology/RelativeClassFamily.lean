@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClas
 public import Mathlib.Topology.Sets.Compacts
 
 import TauCeti.Topology.Sets.Compacts
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
 
 /-!
 # Compatible families of relative homology classes along compact sets

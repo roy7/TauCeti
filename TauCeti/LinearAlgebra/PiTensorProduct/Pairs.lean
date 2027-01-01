@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.PiTensorProduct.Fin
-public import TauCeti.LinearAlgebra.TensorProduct.Comp
+import TauCeti.LinearAlgebra.TensorProduct.Comp
 
 /-!
 # Pair flattening on `Fin`-indexed tensor products

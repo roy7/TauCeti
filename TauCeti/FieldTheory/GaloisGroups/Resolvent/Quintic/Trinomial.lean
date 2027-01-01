@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Homogeneous
-public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Orbit
+import TauCeti.FieldTheory.GaloisGroups.Resolvent.Homogeneous
+import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Orbit
 public import Mathlib.Basic.Complex.Basic
 
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Linarith
+public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Basic
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # The resolvent sextic of a quintic trinomial

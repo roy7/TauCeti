@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.RatioProducts
+import TauCeti.NumberTheory.Height.RatioProducts
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AdmissibleData
 
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AuxiliaryDenominator
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Row.Budget
+public import TauCeti.NumberTheory.Height.FamilyOverPairs.Basic
 
 /-!
 # The height of the inverse determinant ratio of a theta-lift chain

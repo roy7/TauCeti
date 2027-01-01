@@ -11,6 +11,8 @@ public import TauCeti.Analysis.Sobolev.GraphStep.RealInterpolation
 import TauCeti.Analysis.Sobolev.Fractional.Average
 import TauCeti.MeasureTheory.Constructions.HaarToSphere
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
+import TauCeti.MeasureTheory.Integral.Average
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The real interpolation space of `(Lᵖ, W^{1,p})` is `W^{s,p}`

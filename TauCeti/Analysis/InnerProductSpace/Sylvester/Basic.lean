@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.OpNormDefect
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Sum
+import TauCeti.Analysis.InnerProductSpace.OpNormDefect
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Sum
 public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
 
 /-!

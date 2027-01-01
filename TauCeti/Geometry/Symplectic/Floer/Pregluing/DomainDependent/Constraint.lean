@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Gluing
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.NeckConstraint
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Gluing
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.NeckConstraint
 import TauCeti.Analysis.Fredholm.Constraint
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Basic
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Newton
+import TauCeti.Geometry.Symplectic.Floer.Translation.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
+import TauCeti.Analysis.Sobolev.QuasilinearSection.Newton
+public import TauCeti.Analysis.Sobolev.Cylinder.W1p
 
 /-!
 # Gluing a trajectory to a rigid cylinder of domain-dependent data, under a constraint

@@ -12,7 +12,7 @@ public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.LinearAlgebra.FreeModule.Basic
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.RingTheory.Finiteness.Defs
-public import TauCeti.Algebra.Homology.Embedding.HomEquiv
+import TauCeti.Algebra.Homology.Embedding.HomEquiv
 public import TauCeti.Data.Matrix.Mul
 public import TauCeti.LinearAlgebra.Matrix.CancelPair
 

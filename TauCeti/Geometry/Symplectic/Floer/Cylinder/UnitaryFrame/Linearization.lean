@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cylinder.Transversality
+import TauCeti.Geometry.Symplectic.Floer.Cylinder.Transversality
 public import TauCeti.Topology.VectorBundle.Tendsto
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Geometry.Symplectic.Floer.Cylinder.UnitaryFrame
+public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Cylinder.Linearization
+public import TauCeti.Geometry.Symplectic.Floer.Cylinder.End
+public import TauCeti.Geometry.Symplectic.Floer.Cap.PantsGlue
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized operator of a Floer cylinder, without a choice of frame

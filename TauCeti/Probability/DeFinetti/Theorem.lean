@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.DeFinetti.JointRectangle
-public import TauCeti.Probability.DeFinetti.BlockFactorization
+import TauCeti.Probability.DeFinetti.JointRectangle
+import TauCeti.Probability.DeFinetti.BlockFactorization
 -- Non-public: used only inside proofs — the bridges `MixedIID.exchangeable` and
 -- `MixedIID.contractable`, from the mixture identity back to exchangeability and contractability.
 import TauCeti.Probability.Exchangeability.MixedIID.Implications
@@ -16,6 +16,10 @@ import TauCeti.Probability.Exchangeability.ConditionallyIID.Implications
 -- Non-public: used only inside proofs, to move between a process and a coordinatewise measurable
 -- version of it.
 import TauCeti.Probability.Exchangeability.ConditionallyIID.Congr
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+import TauCeti.Probability.Exchangeability.Congr
+import TauCeti.Probability.Exchangeability.Contractability
+public import TauCeti.Probability.Exchangeability.Basic
 
 /-!
 # The de Finetti–Ryll-Nardzewski theorem and equivalences

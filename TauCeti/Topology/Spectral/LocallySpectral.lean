@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.InductiveDimension.Classes
-public import TauCeti.Topology.Spectral.SpectralMap
+import TauCeti.Topology.Spectral.SpectralMap
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.Spectral.Limits.Basic
 import TauCeti.Topology.Spectral.PatchCriterion
 import TauCeti.Topology.Spectral.Prespectral
+import Mathlib.Topology.Connected.Separation
+public import Mathlib.Topology.Constructible
+public import Mathlib.Topology.Spectral.Basic
 
 /-!
 # Locally spectral spaces and maps

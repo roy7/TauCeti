@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
-public import TauCeti.Analysis.Sobolev.W1p.Interval.VanishingOn
+import TauCeti.Analysis.Sobolev.W1p.Interval.VanishingOn
 import TauCeti.Analysis.Sobolev.W1p.Interval.AbsolutelyContinuous
 import TauCeti.Data.ENNReal.Inv
+import TauCeti.Analysis.Sobolev.W1p.Interval.Trace
+public import TauCeti.Analysis.Sobolev.W1p.Interval.Representative
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 /-!
 # Interval Sobolev functions vanishing at one endpoint

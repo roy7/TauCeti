@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.Eigenvalue.DoubleOrder
+import TauCeti.NumericalAnalysis.Eigenvalue.DoubleOrder
 import TauCeti.Analysis.InnerProductSpace.Variational.MinMax
 import TauCeti.LinearAlgebra.Dimension.Submodule
 import TauCeti.NumericalAnalysis.Eigenvalue.RitzValueConvergence
+public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.SolutionMap
+public import TauCeti.Analysis.InnerProductSpace.Variational.CourantFischer
+public import TauCeti.Analysis.Normed.Module.Submodule.DistanceGap
 
 /-!
 # The error of Galerkin eigenvectors

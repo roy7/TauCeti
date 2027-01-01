@@ -8,6 +8,7 @@ module
 public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 public import TauCeti.Algebra.Group.ElementaryTwoQuotient.Basic
 public import Mathlib.NumberTheory.NumberField.Basic
+import TauCeti.Algebra.Group.PowMonoidHom
 
 /-!
 # The index of squares in the unit group of a number field

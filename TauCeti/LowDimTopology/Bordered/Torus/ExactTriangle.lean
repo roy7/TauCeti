@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Bordered.Torus.SurgeryTriangle
-public import TauCeti.LowDimTopology.Bordered.TypeA.Cone
+import TauCeti.LowDimTopology.Bordered.TypeA.Cone
 import TauCeti.Algebra.CharP.Two
+public import TauCeti.LowDimTopology.Bordered.TypeA.Homology
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The exact triangle `∞, -1, 0` of box tensor products with the solid-torus type `D` structures

@@ -10,6 +10,7 @@ public import TauCeti.Topology.Compactification.OnePoint.ComplSingleton
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.ExtendByZero
 
 import TauCeti.Topology.Compactness.Compact
+public import Mathlib.Topology.ContinuousMap.Compact
 
 /-!
 # Functions vanishing at infinity on one-point compactifications

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.LocallyFinite
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.LocallyFinite
 import TauCeti.CategoryTheory.ObjectProperty.Retract
 import TauCeti.CategoryTheory.Preadditive.Radical.Multiplicity
+import TauCeti.Algebra.Category.GradedModuleCat.LocallyFinite
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
+public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The indecomposable graded projective basis of `K₀^gr(proj A)`

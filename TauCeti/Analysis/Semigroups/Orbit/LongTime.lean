@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import TauCeti.Analysis.Semigroups.Generator.FixedSubmodule
-public import TauCeti.Analysis.Semigroups.Generator.Symmetric
-public import TauCeti.Analysis.Semigroups.Orbit.Algebra
+import TauCeti.Analysis.Semigroups.Generator.Symmetric
+import TauCeti.Analysis.Semigroups.Orbit.Algebra
 
 /-!
 # Long-time behaviour of symmetric contraction semigroups

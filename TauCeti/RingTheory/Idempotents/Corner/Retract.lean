@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Module.LinearMap.End
 public import Mathlib.RingTheory.TwoSidedIdeal.Operations
-public import TauCeti.RingTheory.Idempotents.Corner.Opposite
+import TauCeti.RingTheory.Idempotents.Corner.Opposite
 public import TauCeti.RingTheory.Idempotents.Module
 public import TauCeti.LinearAlgebra.Projection.LeftInverse
 

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Ring
-public import TauCeti.RingTheory.TensorProduct.Quotient
+import TauCeti.RingTheory.TensorProduct.Quotient
 import TauCeti.Algebra.Category.ModuleCat.Tower.Summation
 import TauCeti.LinearAlgebra.TensorProduct.Basis
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+public import TauCeti.RingTheory.TensorProduct.Maps
+public import Mathlib.Algebra.Module.Projective
 
 /-!
 # Extension of scalars for the completion of a ring along left ideals

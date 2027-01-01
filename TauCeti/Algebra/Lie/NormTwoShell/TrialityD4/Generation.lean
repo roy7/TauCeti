@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.CharP.Invertible
 public import Mathlib.Algebra.Lie.Basis.Base
 public import TauCeti.Algebra.Lie.NormTwoShell.TrialityD4.Folding
-public import TauCeti.Algebra.Lie.Subalgebra.LieSpan
+import TauCeti.Algebra.Lie.Subalgebra.LieSpan
 
 /-!
 # Bracket table and generation of the D₄ triality fixed Lie algebra

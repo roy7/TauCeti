@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.ConservationLaws.TVDScheme
+import TauCeti.NumericalAnalysis.ConservationLaws.TVDScheme
 import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 import TauCeti.Topology.EMetricSpace.Lipschitz
+public import TauCeti.NumericalAnalysis.ConservationLaws.Grid.Basic
+public import TauCeti.NumericalAnalysis.ConservationLaws.ConservativeScheme
 
 /-!
 # Discrete estimates for iterated conservative schemes

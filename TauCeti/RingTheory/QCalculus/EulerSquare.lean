@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.QCalculus.Series
-import Mathlib.RingTheory.PowerSeries.Expand
+import TauCeti.RingTheory.QCalculus.Series
+public import Mathlib.RingTheory.PowerSeries.Expand
 import Mathlib.RingTheory.PowerSeries.PiTopology
 import Mathlib.Tactic.Ring
 import TauCeti.RingTheory.PowerSeries.CoeffProd
 import TauCeti.RingTheory.PowerSeries.Order
 import TauCeti.RingTheory.PowerSeries.ProdOneSubXPow
+public import TauCeti.Algebra.Ring.QPochhammer.Basic
+import TauCeti.RingTheory.PowerSeries.Basic
+import Mathlib.Algebra.Order.Archimedean.Basic
 
 /-!
 # Euler's square-exponent product identity

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.ConeToConst
+import TauCeti.Algebra.Category.ModuleCat.Tower.ConeToConst
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Ihom
 public import TauCeti.Algebra.Module.LocalizedModule.Directed
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Localization
+public import TauCeti.Algebra.Category.ModuleCat.Tower.DerivedLimit
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # Derived completion at a multiplicative subset as a derived limit of derived completions

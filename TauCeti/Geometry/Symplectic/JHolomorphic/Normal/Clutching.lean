@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.FlatLine.Trivial
+import TauCeti.Analysis.Complex.RiemannSurface.FlatLine.Trivial
 public import TauCeti.Analysis.Complex.RiemannSurface.FlatLine.ZeroSection
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.FlatLine
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback
 import TauCeti.Algebra.Module.ZLattice.AddChar
 import TauCeti.Analysis.Calculus.DifferentialForm.Const
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Connection
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Clutching flat lines over a torus: gauge transformations and the trivial line

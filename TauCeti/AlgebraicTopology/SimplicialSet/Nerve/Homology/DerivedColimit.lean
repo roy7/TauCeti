@@ -7,15 +7,18 @@ module
 
 public import Mathlib.Algebra.Category.Grp.AB
 public import Mathlib.CategoryTheory.Abelian.LeftDerived
-public import TauCeti.Algebra.Homology.ChainComplex.Exact
-public import TauCeti.Algebra.Homology.TotalComplex.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Homology.Corepresentable
+import TauCeti.Algebra.Homology.ChainComplex.Exact
+import TauCeti.Algebra.Homology.TotalComplex.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Homology.Corepresentable
 public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Homology.Zero
-public import TauCeti.CategoryTheory.Preadditive.Projective.FunctorCategory
+import TauCeti.CategoryTheory.Preadditive.Projective.FunctorCategory
 import Mathlib.CategoryTheory.Limits.EssentiallySmall
 import TauCeti.Algebra.Homology.HomotopyCategory.Coproduct
 import TauCeti.Algebra.Homology.ShortComplex.Colimit
 import TauCeti.CategoryTheory.ObjectProperty.Retract
+public import Mathlib.CategoryTheory.Adjunction.Evaluation
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+public import Mathlib.CategoryTheory.Abelian.FunctorCategory
 
 /-!
 # Category homology computes the left derived functors of the colimit

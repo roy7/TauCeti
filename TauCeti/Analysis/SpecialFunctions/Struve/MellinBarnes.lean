@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.SpecialFunctions.Struve.Basic
 import TauCeti.Analysis.Complex.Coordinates
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.MellinBarnes
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Barnes contour integrals for the Struve functions

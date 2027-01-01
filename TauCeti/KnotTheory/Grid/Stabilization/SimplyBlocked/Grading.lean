@@ -8,6 +8,7 @@ module
 public import TauCeti.KnotTheory.Grid.Grading.SimplyBlocked
 public import TauCeti.KnotTheory.Grid.Stabilization.Map.Grading
 public import TauCeti.KnotTheory.Grid.Stabilization.SimplyBlocked.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The bigrading of the simply blocked stabilization chain map

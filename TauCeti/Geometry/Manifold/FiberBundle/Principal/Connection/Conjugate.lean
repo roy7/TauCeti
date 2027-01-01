@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pushforward
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pushforward
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.EquivariantMap
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.EquivariantMap
+import TauCeti.Geometry.Manifold.FiberBundle.Submersion
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Conjugate connections on circle bundles

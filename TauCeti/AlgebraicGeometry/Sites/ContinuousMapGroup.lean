@@ -8,6 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.Sites.ConstantSheaf
 public import Mathlib.CategoryTheory.Sites.Over
 public import TauCeti.CategoryTheory.Sites.ContinuousMap
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Sheaves of continuous maps to topological groups on schemes

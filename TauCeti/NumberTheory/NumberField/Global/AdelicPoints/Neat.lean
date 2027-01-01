@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.NeatPoint
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.NeatPoint
 public import TauCeti.Algebra.AlgebraicGroup.Representation.NeatPoint.Basic
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Basic
 public import Mathlib.GroupTheory.PGroup
 import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Neat.TwoPrimes
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
+import Mathlib.LinearAlgebra.Eigenspace.Charpoly
 
 /-!
 # Adelically neat points

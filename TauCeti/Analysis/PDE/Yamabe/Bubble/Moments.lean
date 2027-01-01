@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Yamabe.Bubble.Basic
-public import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Basic
+import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Basic
 public import Mathlib.NumberTheory.Harmonic.Defs
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import TauCeti.MeasureTheory.Integral.NormRpow
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # Moments of the Euclidean Yamabe bubbles

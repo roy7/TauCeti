@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Determinantal.GeneratingFunction
+import TauCeti.Probability.Determinantal.GeneratingFunction
 import Mathlib.Analysis.Normed.Group.Tannery
 import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
 import TauCeti.Analysis.Analytic.MultiIndex.Coeff
@@ -13,6 +13,9 @@ import TauCeti.Analysis.SpecificLimits.SqrtFactorial
 import TauCeti.Probability.GeneratingFunction.Multivariate
 import TauCeti.Probability.ProbabilityMassFunction.HasSum
 import TauCeti.Topology.UniformSpace.UniformConvergence.Bounded
+public import TauCeti.Probability.Determinantal.Kernel.Fredholm
+public import TauCeti.Probability.Determinantal.PointProcess
+import Mathlib.Analysis.RCLike.Lemmas
 
 /-!
 # Joint count laws of kernels

@@ -15,6 +15,9 @@ import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.Topology.Order.Interval.Basic
 import TauCeti.Topology.Order.Interval.Jumps
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The regular-crossing formula on a compactly embedded common domain

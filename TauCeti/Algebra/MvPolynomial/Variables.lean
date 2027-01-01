@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Equiv
 public import Mathlib.Algebra.MvPolynomial.Supported
-public import TauCeti.Data.Finsupp.Filter
+import TauCeti.Data.Finsupp.Filter
 import Mathlib.RingTheory.Adjoin.Polynomial.Basic
 
 /-!

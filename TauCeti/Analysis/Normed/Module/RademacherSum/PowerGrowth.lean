@@ -10,6 +10,7 @@ import TauCeti.Analysis.Normed.Module.RademacherSum.Contraction
 import TauCeti.Analysis.Normed.Module.Basic
 import Mathlib.Algebra.Order.Archimedean.Basic
 import Mathlib.Algebra.Order.Field.GeomSum
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Rademacher type and cotype from power growth

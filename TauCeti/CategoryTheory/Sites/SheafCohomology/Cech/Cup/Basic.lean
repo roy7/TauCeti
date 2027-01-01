@@ -11,6 +11,7 @@ public import Mathlib.Algebra.Category.ModuleCat.Products
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Functor
 
 import TauCeti.Algebra.BigOperators.Fin
+import TauCeti.Logic.Equiv.Fin.Basic
 
 /-!
 # The cup product on Čech complexes

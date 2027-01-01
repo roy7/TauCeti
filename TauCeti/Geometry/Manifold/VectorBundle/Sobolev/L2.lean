@@ -11,6 +11,7 @@ public import TauCeti.MeasureTheory.Function.LpSection.Dense
 import TauCeti.Analysis.Normed.Operator.Compact.OrthogonalProjection
 import TauCeti.Geometry.Manifold.Sobolev.L2
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Smooth
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Sobolev space `H⁰(M; E)` of a compact manifold is `L²(M; E)`

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Contour.Cauchy.PrincipalValue.On
 public import TauCeti.Analysis.Contour.PolarPart.Decomposition
-public import TauCeti.Analysis.Contour.PwC1ImmersionOn.Arclength
+import TauCeti.Analysis.Contour.PwC1ImmersionOn.Arclength
 public import TauCeti.Analysis.Contour.RegularityConditions
 import TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On.AbsolutelyContinuous
 import TauCeti.Analysis.Contour.Cauchy.PrincipalValue.Reparam
@@ -24,6 +24,16 @@ import TauCeti.Analysis.Contour.Residue.Cycle
 import TauCeti.Analysis.Contour.Residue.SingularPart
 import TauCeti.MeasureTheory.Function.MetricDerivative.ConstantSpeed
 import TauCeti.Topology.Order.IntermediateValue
+public import TauCeti.Analysis.Contour.PwC1ImmersionOn
+import TauCeti.Topology.MetricSpace.Arclength.Basic
+public import Mathlib.Analysis.ConstantSpeed
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.Contour.NullHomologous
+import TauCeti.MeasureTheory.Integral.CurveIntegral.Reparam
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Hungerbühler–Wasem generalized residue theorem

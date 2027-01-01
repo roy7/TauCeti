@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Topology.Algebra.MetricSpace.Lipschitz
 public import TauCeti.Analysis.GradientFlow.Slope
-public import TauCeti.Data.EReal.Operations
+import TauCeti.Data.EReal.Operations
 public import TauCeti.MeasureTheory.Function.MetricDerivative.Basic
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Comp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Strong upper gradients

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Prod
-public import TauCeti.Probability.Moments.Covariance.Basic
+import TauCeti.Probability.Moments.Covariance.Basic
 import TauCeti.MeasureTheory.Integral.LayerCake
+public import Mathlib.Probability.Moments.Covariance
 
 /-!
 # Hoeffding's covariance identity

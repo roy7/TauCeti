@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.AddChar
 public import TauCeti.NumberTheory.NumberField.CMField.SelfAdjointFiniteAdele.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.SelfAdjointFiniteAdele.Embedding
+import TauCeti.NumberTheory.NumberField.CMField.SelfAdjointFiniteAdele.Embedding
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Translation
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.FundamentalDomain
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MaximalRealSubfield
@@ -17,6 +17,11 @@ import TauCeti.NumberTheory.NumberField.ComplexConjugation.MaximalRealSubfield
 import TauCeti.NumberTheory.NumberField.Countable
 import TauCeti.NumberTheory.NumberField.Discriminant.Different
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.FractionalIdeal
+import TauCeti.Topology.Algebra.Star.SelfAdjoint
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+import TauCeti.RingTheory.DedekindDomain.Countable
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # A fundamental domain for the maximal real subfield in the self-adjoint adeles

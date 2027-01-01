@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Annihilator.Basic
+import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Annihilator.Basic
 import TauCeti.Analysis.Complex.CauchyRiemann.Similarity.Weak
-import TauCeti.Analysis.Distribution.TestFunction.LinearEquiv
+public import TauCeti.Analysis.Distribution.TestFunction.LinearEquiv
 import TauCeti.Analysis.Sobolev.Local.Morrey.Higher
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex.EquivRealProd
+import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Adjoint
+public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Weak
+import TauCeti.Analysis.Sobolev.Local.ChangeOfVariables
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Unique continuation for the annihilator of a real Cauchy–Riemann operator

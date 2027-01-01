@@ -6,7 +6,7 @@ Authors: Jon Crall, Claude Fable 5, GPT-6
 module
 
 public import TauCeti.Analysis.InnerProductSpace.BasisSpan
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
 
 /-!
 # Projections onto selected orthonormal-basis spans

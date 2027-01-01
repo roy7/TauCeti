@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.Wkp.Restriction
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SectionChartData.Basic
 import TauCeti.LinearAlgebra.Matrix.ToLin
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Constant fibre maps on Sobolev section chart data

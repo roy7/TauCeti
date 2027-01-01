@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.Limits.Shapes.BinaryProducts.BinaryFan
 public import Mathlib.CategoryTheory.Limits.Shapes.Products
 public import Mathlib.CategoryTheory.Limits.Shapes.Terminal
 public import TauCeti.Algebra.Category.CoefficientSemifieldCat.Basic
+import Mathlib.Tactic.SetLike
 
 /-!
 # Products in the category of coefficient semifields

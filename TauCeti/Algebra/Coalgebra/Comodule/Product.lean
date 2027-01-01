@@ -8,8 +8,9 @@ module
 public import Mathlib.LinearAlgebra.Pi
 public import Mathlib.LinearAlgebra.Prod
 public import Mathlib.LinearAlgebra.TensorProduct.Prod
-public import TauCeti.Algebra.Coalgebra.Comodule.Zero
+import TauCeti.Algebra.Coalgebra.Comodule.Zero
 public import Mathlib.CategoryTheory.Limits.Constructions.FiniteProductsOfBinaryProducts
+public import TauCeti.Algebra.Coalgebra.Comodule.Cat
 
 /-!
 # Products of comodules

@@ -8,6 +8,17 @@ module
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LatticeQuotient.Basic
 
 import Mathlib.Algebra.Group.Subgroup.Finsupp
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Graph
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.LocalDiffeomorph
+import TauCeti.Topology.FiberBundle.Countable
+import TauCeti.Geometry.Manifold.Submersion.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.VectorBundle.Submersion
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.MFDeriv.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 
 /-!
 # The torus bundle of a lattice family in the cotangent bundle

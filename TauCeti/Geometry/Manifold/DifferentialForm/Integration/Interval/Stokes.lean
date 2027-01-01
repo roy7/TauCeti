@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Interval.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ZeroDim
-public import TauCeti.Geometry.Manifold.Boundary.Restriction
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Interval.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ZeroDim
+import TauCeti.Geometry.Manifold.Boundary.Restriction
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.ContDiff
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.Geometry.Manifold.Orientation.Interval
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.Boundary.Integration
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The fundamental theorem of calculus as interval Stokes

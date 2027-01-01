@@ -10,6 +10,12 @@ public import Mathlib.RingTheory.Localization.Basic
 public import TauCeti.RingTheory.FormalGroup.LazardRing.Basic
 public import TauCeti.RingTheory.FormalGroup.Typical
 public import TauCeti.RingTheory.Localization.Int
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Quillen's `p`-typicalization idempotent on localizations of the Lazard ring

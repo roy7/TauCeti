@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
-public import TauCeti.Topology.Algebra.QuadraticForm.Continuity
+import TauCeti.Topology.Algebra.QuadraticForm.Continuity
 
 import TauCeti.FieldTheory.SquareClassGroup.Real
 import TauCeti.NumberTheory.LocalField.PowerSubgroup.Open
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.Topology.Algebra.GroupWithZero.Squares
+import TauCeti.Algebra.Group.PowMonoidHom
 
 /-!
 # Continuity of localized quadratic forms

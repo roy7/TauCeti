@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Topology.UniformSpace.UniformConvergence
 public import Mathlib.Topology.EMetricSpace.Basic
-public import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.Topology.EMetricSpace.Lipschitz
 import Mathlib.Topology.Instances.ENNReal.Lemmas
 import Mathlib.Topology.Instances.Real.Lemmas
 import TauCeti.Topology.EMetricSpace.Basic
+public import Mathlib.Topology.EMetricSpace.Lipschitz
+public import Mathlib.Topology.MetricSpace.Basic
 
 /-!
 # Uniform convergence through a terminal time

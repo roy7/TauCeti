@@ -11,6 +11,9 @@ public import TauCeti.RingTheory.Ideal.Basic
 import TauCeti.NumberTheory.GaloisRepresentation.FromU1.Decomposition
 import TauCeti.NumberTheory.GaloisRepresentation.Selmer.AuxiliaryPrime.Existence
 import TauCeti.NumberTheory.NumberField.ResidueDegree
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Above.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 
 /-!
 # Tied primes and new auxiliary primes

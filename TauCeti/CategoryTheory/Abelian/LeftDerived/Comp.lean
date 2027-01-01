@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.LeftDerived
-public import TauCeti.Algebra.Homology.HomotopyCategory.PreservesHomology
+import TauCeti.Algebra.Homology.HomotopyCategory.PreservesHomology
 public import TauCeti.Algebra.Homology.Opposite
 
 import TauCeti.Algebra.Homology.HomotopyCategory.Functor
 import TauCeti.CategoryTheory.Abelian.LeftDerived
+public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # Left derived functors commute with homology-preserving functors

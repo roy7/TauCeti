@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.Normalizer
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.ReflectedTranspose
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.Normalizer
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.ReflectedTranspose
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm
+public import TauCeti.GroupTheory.LeftMultipliers
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
 
 /-!
 # The elementary subgroup preserves the standard-form value once the last row does

@@ -10,7 +10,7 @@ public import TauCeti.Analysis.Analytic.Submanifold.Basic
 public import TauCeti.Geometry.RealAlgebraic.Nash.Basic
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Local
 public import TauCeti.Geometry.RealAlgebraic.SignInvariant
-public import TauCeti.Geometry.RealAnalytic.Semianalytic.Basic
+import TauCeti.Geometry.RealAnalytic.Semianalytic.Basic
 public import TauCeti.Topology.ClusterSet
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Analysis.Analytic.Complexification.Weierstrass
@@ -27,6 +27,11 @@ import TauCeti.Geometry.RealAnalytic.Projection
 import TauCeti.Geometry.RealAnalytic.Semianalytic.Stack
 import TauCeti.Topology.Closure
 import TauCeti.Topology.ContinuousOn.Extension
+import TauCeti.Geometry.RealAlgebraic.Stack.Analytic
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Topology
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Local normal decomposition of real analytic germs and semianalytic sets

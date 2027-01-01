@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.SU2.MaximalTorus
-public import TauCeti.RepresentationTheory.SU2.Weyl.Basic
+import TauCeti.RepresentationTheory.SU2.Weyl.Basic
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
 import TauCeti.Geometry.Lie.Exponential.Classification
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Weyl group of `SU(2)` on the Lie algebra of its maximal torus

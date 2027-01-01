@@ -9,9 +9,9 @@ public import Mathlib.Algebra.Category.Grp.EquivalenceGroupAddGroup
 public import Mathlib.Algebra.Category.Grp.Ulift
 public import Mathlib.Algebra.Homology.ShortComplex.Ab
 public import Mathlib.CategoryTheory.Sites.Abelian
-public import TauCeti.Algebra.Category.Grp.ForgetCorepresentable
-public import TauCeti.Algebra.Category.Grp.Limits
-public import TauCeti.CategoryTheory.Sites.EpiMono
+import TauCeti.Algebra.Category.Grp.ForgetCorepresentable
+import TauCeti.Algebra.Category.Grp.Limits
+import TauCeti.CategoryTheory.Sites.EpiMono
 
 /-!
 # Abelian sheaves as sheaves of groups

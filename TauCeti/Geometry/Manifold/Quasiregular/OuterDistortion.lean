@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Quasiregular.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Null
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Null
 public import Mathlib.MeasureTheory.Function.EssSup
 import TauCeti.Analysis.InnerProductSpace.LinearDistortion.Comparison
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 
 /-!
 # Outer distortion and the least quasiregularity constant

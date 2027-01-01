@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Cusps.Codimension
-public import TauCeti.NumberTheory.ModularForms.Cusps.Residue
+import TauCeti.NumberTheory.ModularForms.Cusps.Codimension
+import TauCeti.NumberTheory.ModularForms.Cusps.Residue
 import TauCeti.NumberTheory.ModularForms.SturmBound
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+public import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
+public import Mathlib.NumberTheory.ModularForms.CuspFormSubmodule
 
 /-!
 # The weight-two cusp codimension bound

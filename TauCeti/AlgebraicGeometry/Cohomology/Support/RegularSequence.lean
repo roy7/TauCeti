@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Support.BasicOpen
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
-public import TauCeti.Topology.Sheaves.LocalCohomology.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.Support.BasicOpen
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.Topology.Sheaves.LocalCohomology.Basic
 public import Mathlib.RingTheory.Regular.Category
 public import Mathlib.RingTheory.Regular.RegularSequence
+public import TauCeti.AlgebraicGeometry.Cohomology.Support
+import TauCeti.Topology.Sheaves.Stalks
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-!
 # Regular sequences force vanishing of cohomology with supports

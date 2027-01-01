@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Path
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Path
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
 import TauCeti.Geometry.Symplectic.Cayley.Bundle.Smooth
+public import TauCeti.Geometry.Symplectic.Cayley.Smooth
 
 /-!
 # Extending compatible almost complex structures from a closed region

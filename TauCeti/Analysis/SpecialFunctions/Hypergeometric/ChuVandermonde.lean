@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.OrdinaryHypergeometric
-public import TauCeti.RingTheory.Polynomial.Pochhammer
+import TauCeti.Analysis.SpecialFunctions.OrdinaryHypergeometric
+import TauCeti.RingTheory.Polynomial.Pochhammer
+public import Mathlib.Analysis.SpecialFunctions.OrdinaryHypergeometric
 
 /-!
 # The Chu–Vandermonde identity

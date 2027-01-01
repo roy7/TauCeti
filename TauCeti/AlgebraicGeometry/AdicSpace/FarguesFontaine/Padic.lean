@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.Adic
+import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.Adic
 public import TauCeti.AlgebraicGeometry.AdicSpace.Padic.Basic
 public import TauCeti.RingTheory.WittVector.IntervalRing.Padic
 
 import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.GlueMorphisms
 import TauCeti.RingTheory.WittVector.IntervalRing.StronglyNoetherian
+import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.IntervalChart
+public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.PreAdicSpace
+import TauCeti.Analysis.SpecialFunctions.Pow.NNRat
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StronglyNoetherian
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Comap
+import TauCeti.RingTheory.Huber.Normed
 
 /-!
 # `𝒴` and `𝒳` lie over `Spa(ℚ_p, ℤ_p)`

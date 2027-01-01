@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Envelope.Basic
-public import TauCeti.CategoryTheory.Monoidal.Envelope.Quotient.Basic
+import TauCeti.CategoryTheory.Monoidal.Envelope.Quotient.Basic
 public import TauCeti.CategoryTheory.Monoidal.Envelope.Mat.Basic
 public import TauCeti.CategoryTheory.Monoidal.Envelope.Karoubi.Basic
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Mat
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Karoubi
+public import TauCeti.CategoryTheory.Monoidal.Ideal.Basic
 
 /-!
 # Tensor ideals in additive and idempotent envelopes

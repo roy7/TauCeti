@@ -6,10 +6,12 @@ Authors: Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Presentable.Finite
-public import TauCeti.CategoryTheory.Sites.Coherent.Colimits
-public import TauCeti.Condensed.Light.Free
+import TauCeti.CategoryTheory.Sites.Coherent.Colimits
+import TauCeti.Condensed.Light.Free
 
 import Mathlib.CategoryTheory.Limits.Preserves.Ulift
+public import Mathlib.Condensed.Light.Functors
+public import Mathlib.Condensed.Light.Module
 
 /-!
 # Filtered colimits of light condensed modules

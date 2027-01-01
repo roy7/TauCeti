@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Basic
 public import TauCeti.CategoryTheory.Sites.Descent.Banding
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Central sections from an abelian banding

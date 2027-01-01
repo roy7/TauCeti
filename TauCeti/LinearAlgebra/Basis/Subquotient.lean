@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Basis.QuotientSpan
+import TauCeti.LinearAlgebra.Basis.QuotientSpan
 public import TauCeti.LinearAlgebra.Quotient.Subquotient
 import TauCeti.LinearAlgebra.Basis.Span.Image
+public import Mathlib.LinearAlgebra.Basis.Defs
 
 /-!
 # Subquotients of a module by spans of parts of a basis

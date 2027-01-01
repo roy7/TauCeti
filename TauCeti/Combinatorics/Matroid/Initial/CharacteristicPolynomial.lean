@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Sum
+import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Sum
 public import TauCeti.Combinatorics.Matroid.Initial.Decomposition
 import TauCeti.Algebra.BigOperators.Group.Finset.Attach
+public import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Basic
 
 /-!
 # Characteristic polynomials of flag initial matroids

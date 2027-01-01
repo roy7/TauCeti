@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisGroups.FrobeniusOrbits
-public import TauCeti.NumberTheory.NumberField.Frobenius
-public import TauCeti.NumberTheory.NumberField.RootReduction
-public import TauCeti.NumberTheory.NumberField.SplittingField
+import TauCeti.FieldTheory.GaloisGroups.FrobeniusOrbits
+import TauCeti.NumberTheory.NumberField.Frobenius
+import TauCeti.NumberTheory.NumberField.RootReduction
+import TauCeti.NumberTheory.NumberField.SplittingField
 public import TauCeti.RingTheory.Polynomial.FactorDegrees
-public import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 import Mathlib.Algebra.CharP.Basic
 import Mathlib.FieldTheory.Perfect
+public import TauCeti.RingTheory.UniqueFactorizationDomain.MaxFactorMultiplicity
+public import TauCeti.Data.Multiset.EqualPartMerging
+public import Mathlib.NumberTheory.NumberField.Ideal.KummerDedekind
+public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+public import Mathlib.RingTheory.Frobenius
+public import TauCeti.GroupTheory.Perm.Partition
+public import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.Algebra.Algebra.ZMod
 
 /-!
 # Dedekind's theorem: the cycle type of a Frobenius is the factorization type

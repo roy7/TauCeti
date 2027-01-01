@@ -6,15 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.Additivity.Relative
-public import TauCeti.AlgebraicTopology.Cohomology.Attach
-public import TauCeti.AlgebraicTopology.Singular.Attach
+import TauCeti.AlgebraicTopology.Cohomology.Additivity.Relative
+import TauCeti.AlgebraicTopology.Cohomology.Attach
+import TauCeti.AlgebraicTopology.Singular.Attach
 import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
 import TauCeti.Analysis.Normed.Module.Ball.Radial.Push
 import TauCeti.Topology.ContinuousMap.Glue.ClosedEmbeddings
 import TauCeti.Topology.ContinuousMap.Sigma
 import TauCeti.Topology.Homotopy.Sigma
 import TauCeti.Topology.VectorBundle.Smul
+import TauCeti.Topology.Homotopy.OfApplyZero
+import TauCeti.AlgebraicTopology.Singular.Additivity
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Attaching disc bundles

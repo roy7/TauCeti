@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FormalGroup.Deformation.Basic
-public import TauCeti.RingTheory.FormalGroup.Rigidity
+import TauCeti.RingTheory.FormalGroup.Rigidity
 -- Proof-only: characteristic transfer along injective ring homomorphisms and the embedding of the
 -- residue field defined by a local homomorphism to a field.
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
+public import TauCeti.RingTheory.FormalGroup.Height.Basic
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # ⋆-isomorphisms of formal group laws

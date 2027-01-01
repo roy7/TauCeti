@@ -7,11 +7,12 @@ module
 
 public import TauCeti.FieldTheory.Galois.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.Conductor.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Quadratic
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Quadratic
 public import TauCeti.NumberTheory.LocalField.Norm.Character
-public import TauCeti.RingTheory.Norm.Character
+import TauCeti.RingTheory.Norm.Character
 public import TauCeti.Topology.Algebra.Algebra.Norm.Character
 import TauCeti.RingTheory.Norm.RationalPoint
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.Reciprocity
 
 /-!
 # The norm character of a quadratic extension of a nonarchimedean local field

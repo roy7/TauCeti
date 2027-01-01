@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Projective
-public import TauCeti.CategoryTheory.Exact.Projective
+import TauCeti.CategoryTheory.Exact.Projective
 public import TauCeti.Algebra.Category.FGModuleCat.Basic
 public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import Mathlib.Algebra.Module.Shrink
-public import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
 import Mathlib.CategoryTheory.Abelian.Refinements
+public import TauCeti.CategoryTheory.Exact.Abelian
+public import TauCeti.CategoryTheory.Exact.Split
+public import Mathlib.CategoryTheory.Preadditive.Projective.Preserves
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # Projective objects and projective dimension of finitely generated modules

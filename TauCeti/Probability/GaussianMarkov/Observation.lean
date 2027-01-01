@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaussianMarkov.Canonical
+import TauCeti.Probability.GaussianMarkov.Canonical
 
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+public import TauCeti.Probability.Distributions.Gaussian.Canonical
+import TauCeti.Probability.Distributions.Gaussian.Conditional.Basic
+import TauCeti.Probability.Distributions.Gaussian.Affine
+public import Mathlib.Probability.Kernel.CondDistrib
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Gaussian conditioning on additive noise in canonical form

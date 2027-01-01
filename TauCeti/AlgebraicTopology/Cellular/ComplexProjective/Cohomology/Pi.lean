@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.Prod
-public import TauCeti.AlgebraicTopology.Cohomology.Point
-public import TauCeti.RingTheory.MvPolynomial.RestrictDegree
+import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.Prod
+import TauCeti.AlgebraicTopology.Cohomology.Point
+import TauCeti.RingTheory.MvPolynomial.RestrictDegree
 import Mathlib.Topology.Homeomorph.Lemmas
 import TauCeti.Algebra.DirectSum.MvPolynomial
 import TauCeti.Algebra.MvPolynomial.Equiv
 import TauCeti.Topology.Homeomorph.Pi
+import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.Ring
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
+public import TauCeti.Topology.ComplexProjectiveSpace.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # The cohomology ring of a product of complex projective spaces

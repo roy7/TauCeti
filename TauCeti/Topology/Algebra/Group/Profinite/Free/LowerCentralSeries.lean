@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Abelianization
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Abelianization
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Closed
-public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.ClosedSpan
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Abelianization
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Heisenberg
-public import TauCeti.LinearAlgebra.ExteriorPower.Square
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.ClosedSpan
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Abelianization
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Heisenberg
+import TauCeti.LinearAlgebra.ExteriorPower.Square
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 import TauCeti.Topology.Connected.TotallyDisconnected
+public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.PadicModule
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
+public import TauCeti.Topology.Algebra.Group.Heisenberg.Basic
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
+public import Mathlib.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # The closed lower central series of a free pro-`p` group in degrees zero and one

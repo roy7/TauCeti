@@ -9,8 +9,9 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.Vectors.Basic
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Reflection
 public import Mathlib.LinearAlgebra.CliffordAlgebra.SpinGroup
-public import TauCeti.LinearAlgebra.CliffordAlgebra.VectorNormalizer.Action
+import TauCeti.LinearAlgebra.CliffordAlgebra.VectorNormalizer.Action
 import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
+import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
 
 /-!
 # The Lipschitz group acting on its quadratic space by twisted conjugation

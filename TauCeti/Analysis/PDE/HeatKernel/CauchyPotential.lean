@@ -7,9 +7,9 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 public import TauCeti.Analysis.PDE.HeatKernel.Derivatives
-public import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
+import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
 public import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Basic
-public import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Topology.MetricSpace.Holder
 import Mathlib.Analysis.Calculus.FDeriv.Extend
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Calculus.MeanValue.Pow
@@ -18,6 +18,8 @@ import TauCeti.Analysis.PDE.HeatKernel.ApproximateIdentity
 import TauCeti.Analysis.SpecialFunctions.Pow.Scaling
 import TauCeti.Analysis.SpecialFunctions.Sqrt
 import TauCeti.Analysis.Real.Sqrt
+import Mathlib.Analysis.Calculus.ParametricIntegral
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Cauchy heat potential, its derivatives and its parabolic Hölder estimate

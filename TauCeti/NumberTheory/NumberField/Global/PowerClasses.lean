@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.PowerClassGroup.Card
-public import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+import TauCeti.Algebra.Group.PowerClassGroup.Card
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 import TauCeti.RingTheory.DedekindDomain.PowerClasses
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
+public import TauCeti.Algebra.Group.PowerClassGroup.Basic
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # Global power classes of a number field

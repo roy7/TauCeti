@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Antidiag.Moments
-public import TauCeti.Analysis.SpecialFunctions.Exp.QuadraticBound
+import TauCeti.Algebra.Order.Antidiag.Moments
+import TauCeti.Analysis.SpecialFunctions.Exp.QuadraticBound
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity
 import TauCeti.Algebra.Order.Antidiag.Finsupp.Basic
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Algebra.Order.Antidiag.Finsupp
 
 /-!
 # Exponential tails for monomials of fixed multidegree

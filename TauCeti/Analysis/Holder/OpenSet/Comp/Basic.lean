@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Holder.OpenSet.Basic
 import TauCeti.Analysis.Holder.FaaDiBruno
 import TauCeti.Analysis.Holder.IsBigO
 import TauCeti.Analysis.Holder.Leibniz
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Local Hölder bounds after a change of variables and a field of linear maps

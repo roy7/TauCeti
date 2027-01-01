@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.Augmentation
-public import TauCeti.AlgebraicTopology.DGLocalSystem.ContinuationQuasiIso
+import TauCeti.Algebra.Homology.DG.Twisted.Augmentation
+import TauCeti.AlgebraicTopology.DGLocalSystem.ContinuationQuasiIso
 public import TauCeti.Geometry.Manifold.Morse.DG.Coefficients
+public import TauCeti.AlgebraicTopology.DGLocalSystem.MarkedEvaluation
+import TauCeti.Algebra.Homology.DG.Twisted.QuasiIso
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The DG Morse complex does not depend on the collapse map

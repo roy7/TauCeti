@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.L1Space.ProjectiveTensor
+import TauCeti.MeasureTheory.Function.L1Space.ProjectiveTensor
 public import TauCeti.MeasureTheory.Function.Lp.Linfty.Sigma
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.Indicator
+public import TauCeti.Analysis.Normed.Module.TensorProduct.Completion
+import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Extending operators on scalar `L¹` to Bochner spaces

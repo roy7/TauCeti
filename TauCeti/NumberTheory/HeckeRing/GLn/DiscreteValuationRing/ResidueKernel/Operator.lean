@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.ResidueKernel
+import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.ResidueKernel
 public import TauCeti.RepresentationTheory.HeckeOperator.Basic
+public import TauCeti.LinearAlgebra.Matrix.Residue.Kernel
+public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Minuscule
 
 /-!
 # The minuscule Hecke operators of `GL_n` as sums over subspaces of the residue space

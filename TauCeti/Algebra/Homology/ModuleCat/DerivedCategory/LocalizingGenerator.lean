@@ -11,6 +11,7 @@ public import Mathlib.Algebra.Category.ModuleCat.Abelian
 import TauCeti.Algebra.Category.ModuleCat.AB
 import TauCeti.Algebra.Category.ModuleCat.Generator
 import TauCeti.Algebra.Homology.DerivedCategory.LocalizingGenerator
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The regular module generates the derived category under coproducts

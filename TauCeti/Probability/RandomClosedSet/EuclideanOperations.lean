@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Convex.Combination
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
-public import TauCeti.Probability.RandomClosedSet.Operations
+import TauCeti.Probability.RandomClosedSet.Operations
 import TauCeti.Topology.Algebra.Module.SecondCountable
+public import TauCeti.MeasureTheory.Constructions.BorelSpace.Fell.Basic
 
 /-!
 # Euclidean operations on random closed sets

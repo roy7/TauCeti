@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.ContactElements
-public import TauCeti.Geometry.Contact.Pullback
+import TauCeti.Geometry.Contact.Pullback
 public import TauCeti.Geometry.Contact.Standard.Volume
-public import TauCeti.Geometry.Contact.Volume
+import TauCeti.Geometry.Contact.Volume
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.RingTheory.Finiteness.Prod
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 
 /-!
 # Examples: the contact volume criterion on `ℝ³`, `ℝ⁵` and the contact elements of the plane

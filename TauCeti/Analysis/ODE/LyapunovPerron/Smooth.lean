@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import TauCeti.Analysis.Calculus.ContDiff.UniformOn
 public import TauCeti.Analysis.ODE.LyapunovPerron.Graph
-public import TauCeti.Analysis.ODE.LyapunovPerron.Linear
+import TauCeti.Analysis.ODE.LyapunovPerron.Linear
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Analysis.Calculus.FDeriv.BoundedContinuousFunction
 import TauCeti.Analysis.Calculus.ImplicitFunction.FixedPoint

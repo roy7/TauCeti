@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocalUniqueness.Global
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocalUniqueness.Glue
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocalUniqueness.Global
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocalUniqueness.Glue
 import TauCeti.Analysis.Convex.Caratheodory
 import TauCeti.Analysis.Convex.Gluing
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
+public import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Delzant uniqueness

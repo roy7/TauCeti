@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
-public import TauCeti.NumberTheory.HeckeRing.LeftCosetModule.Action
+import TauCeti.NumberTheory.HeckeRing.LeftCosetModule.Action
 public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.CategoryTheory.Endomorphism
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
@@ -15,6 +15,8 @@ public import Mathlib.Order.Filter.AtTopBot.Basic
 import Mathlib.Order.Filter.Finite
 import TauCeti.Algebra.Module.LinearMap.BigOperators
 import TauCeti.NumberTheory.HeckeRing.LinearExtension
+public import TauCeti.NumberTheory.HeckeRing.LeftCosetModule.Basic
+public import TauCeti.NumberTheory.HeckeRing.One
 
 /-!
 # Towers with legs and the action of a Hecke ring

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TemperedDistribution.FourierMultiplier
-public import TauCeti.Analysis.Distribution.TemperedDistribution.PlaneWave
+import TauCeti.Analysis.Distribution.TemperedDistribution.FourierMultiplier
+import TauCeti.Analysis.Distribution.TemperedDistribution.PlaneWave
 
 import TauCeti.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+public import TauCeti.Analysis.Distribution.TemperedDistribution.LittlewoodPaley
 
 /-!
 # Checks for the Littlewood–Paley reconstruction with enlarged cutoffs

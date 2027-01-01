@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
 import TauCeti.Data.ZMod.TrivialAction
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Inflation with trivial `𝔽_p` coefficients

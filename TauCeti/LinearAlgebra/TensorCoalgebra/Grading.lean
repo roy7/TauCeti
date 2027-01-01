@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Grading
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Grading
+public import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoderivation
+public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 
 /-!
 # The internal total-degree grading of reduced tensor words

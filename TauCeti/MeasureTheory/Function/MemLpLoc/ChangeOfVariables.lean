@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Jacobian
+import TauCeti.MeasureTheory.Function.Jacobian
 public import TauCeti.MeasureTheory.Function.MemLpLoc
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Local `Lᵖ` classes under `C¹` changes of variables

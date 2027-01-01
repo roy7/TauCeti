@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet.SingularSupport
+import TauCeti.Geometry.Manifold.DifferentialOperator.LocalRegularity
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.LinearAlgebra.LinearPMap.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Elliptic regularity on `L²` forms, and for the Hodge Laplacian

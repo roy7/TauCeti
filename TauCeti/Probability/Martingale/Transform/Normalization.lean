@@ -5,16 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.MultiplierBound
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.MultiplierBound
 public import TauCeti.Probability.Martingale.OnCover
 public import TauCeti.Probability.Martingale.Transform.OperatorField.Basic
-public import TauCeti.Probability.Process.RunningMax
+import TauCeti.Probability.Process.RunningMax
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.OperatorField
 import TauCeti.MeasureTheory.Measure.Typeclasses.SFinite
 import TauCeti.Probability.Martingale.Convergence.PurelyInfinite
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+public import TauCeti.MeasureTheory.Function.Lorentz
 
 /-!
 # Normalized coefficients of martingale transforms

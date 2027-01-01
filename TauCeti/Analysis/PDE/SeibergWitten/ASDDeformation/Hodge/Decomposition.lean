@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Basic
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic.DegreeZero
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic.SelfDual.Basic
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.DegreeZero
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.SelfDual.Basic
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Hodge decomposition of the anti-self-dual deformation operator

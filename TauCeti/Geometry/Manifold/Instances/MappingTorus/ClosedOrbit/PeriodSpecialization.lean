@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Surface
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.FixedPointIndex
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Surface
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.FixedPointIndex
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.PerturbedZeta
 import TauCeti.Dynamics.PeriodicPts.PeriodicPair
 import TauCeti.Geometry.Manifold.EuclideanNeighborhoodRetract
+public import TauCeti.RingTheory.NovikovSeries.PowerSeries
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Hopf
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Zeta
+public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The period specialization of the orbit zeta function of a degenerate map

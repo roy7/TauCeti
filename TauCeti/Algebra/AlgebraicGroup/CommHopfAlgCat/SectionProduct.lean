@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
 import TauCeti.Algebra.Bialgebra.Hom.Basic
 import TauCeti.RingTheory.TensorProduct.Maps
+public import Mathlib.Algebra.Category.CommHopfAlgCat
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The product of a homomorphism and a morphism into an affine group scheme

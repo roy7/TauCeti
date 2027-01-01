@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Hadamard.OrderOne
+import TauCeti.Analysis.Complex.Hadamard.OrderOne
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Basic
 
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Hadamard
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Growth
+public import TauCeti.Analysis.Complex.CanonicalProduct.ElementaryFactor
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Hadamard factorization and logarithmic derivative of the completed Riemann zeta function

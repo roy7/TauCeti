@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PowerRayTower.UnitKernel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The unit exact sequence of the ray class tower of `p^∞ 𝔣`

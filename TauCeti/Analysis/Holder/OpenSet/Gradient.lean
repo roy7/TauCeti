@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Gradient.Basic
-public import TauCeti.Analysis.Holder.OpenSet.Comp.Left
-public import TauCeti.Analysis.Holder.OpenSet.FDeriv
+import TauCeti.Analysis.Holder.OpenSet.Comp.Left
+import TauCeti.Analysis.Holder.OpenSet.FDeriv
 import TauCeti.Analysis.InnerProductSpace.Dual
+public import TauCeti.Analysis.Holder.OpenSet.Basic
 
 /-!
 # The gradient on the Hölder space of an open set

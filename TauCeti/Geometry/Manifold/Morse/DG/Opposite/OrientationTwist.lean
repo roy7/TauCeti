@@ -8,10 +8,13 @@ module
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Orientation.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ChainSystem.Gauge
 public import TauCeti.Geometry.Manifold.Morse.Boundary.OrientationSystem
-public import TauCeti.Geometry.Manifold.Morse.DG.Classical
+import TauCeti.Geometry.Manifold.Morse.DG.Classical
 public import TauCeti.Geometry.Manifold.Morse.DG.Opposite
 public import TauCeti.Geometry.Manifold.Morse.DG.RankOneTwist
 import TauCeti.Geometry.Manifold.Orientation.Cover.Character
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The chain system of the opposite function twisted by the orientation local system

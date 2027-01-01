@@ -12,6 +12,7 @@ import TauCeti.Data.EReal.Operations
 public import Mathlib.Data.EReal.Operations
 import Mathlib.Algebra.Category.ModuleCat.EpiMono
 import Mathlib.LinearAlgebra.Basis.VectorSpace
+import TauCeti.Data.EReal.Dist
 
 /-!
 # Approximating a `q`-tame module by its images

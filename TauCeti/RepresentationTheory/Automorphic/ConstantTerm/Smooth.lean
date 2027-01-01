@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.InfinitesimalCharacter.CenterFinite
+import TauCeti.Algebra.Lie.UniversalEnveloping.InfinitesimalCharacter.CenterFinite
 public import TauCeti.RepresentationTheory.Automorphic.ConstantTerm.Basic
 public import TauCeti.RepresentationTheory.Automorphic.DerivedAction
 public import TauCeti.RepresentationTheory.GFinite
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
 import TauCeti.Topology.LocallyConstant.Compact
+import TauCeti.Algebra.Lie.UniversalEnveloping.Module
 
 /-!
 # Constant terms of smooth functions of finite level

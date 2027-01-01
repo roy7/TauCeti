@@ -5,7 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Generic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Generic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+public import Mathlib.AlgebraicGeometry.Noetherian
+public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-!
 # Flatness of homogeneous morphisms

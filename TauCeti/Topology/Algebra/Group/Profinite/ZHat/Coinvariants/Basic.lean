@@ -7,12 +7,14 @@ module
 
 public import Mathlib.GroupTheory.Torsion
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
-public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.ZMod
 import Mathlib.GroupTheory.Index
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.Topology.Algebra.GroupAction.Discrete
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Coinvariants and first continuous cohomology of the profinite integers

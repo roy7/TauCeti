@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Sqrt
+import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.Complex.Sector.RealPart
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Analysis.SpecialFunctions.Pow.Sector
+public import Mathlib.Analysis.RCLike.Sqrt
 
 /-!
 # The principal square root of the right half-plane

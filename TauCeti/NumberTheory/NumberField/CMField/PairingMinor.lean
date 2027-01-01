@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.PairingMinor
+import TauCeti.NumberTheory.NumberField.Global.Adeles.PairingMinor
 import TauCeti.NumberTheory.NumberField.CMField.AdelicLattice
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.GeneralizedIndex
 
 /-!
 # Bounding the norm of meeting places by a Hermitian pairing minor

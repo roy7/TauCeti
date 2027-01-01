@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.IsotopyInvariance
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.IsotopyInvariance
 import TauCeti.Dynamics.PeriodicPts.Finite
 import TauCeti.Dynamics.PeriodicPts.PeriodicPair
 import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Restrict
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Perturbation
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Isotopy
+public import TauCeti.Geometry.Manifold.DeRham.MappingTorus
+public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic
+public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orbit zeta function of a degenerate map, through its perturbations

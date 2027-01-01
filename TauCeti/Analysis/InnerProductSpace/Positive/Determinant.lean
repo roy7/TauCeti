@@ -12,6 +12,7 @@ import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
 import TauCeti.Analysis.InnerProductSpace.Positive.Trace
 import TauCeti.Analysis.InnerProductSpace.Spectrum
 import TauCeti.Analysis.Matrix.PosSemidef.Determinant
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Determinant and trace of a positive operator

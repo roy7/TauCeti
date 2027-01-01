@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Distribution.TestFunction
 import TauCeti.Analysis.Distribution.TestFunction.Banach
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
+import TauCeti.Analysis.Distribution.TestFunction.Basic
 
 /-!
 # Density of tests of higher regularity

@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.RelSeries
-public import TauCeti.Algebra.Lie.CategoryO.HighestWeight
+import TauCeti.Algebra.Lie.CategoryO.HighestWeight
 -- Non-public: the finite-dimensionality and the weight cone of a highest weight module, the
 -- generator of a cyclic submodule, and the transport of weight vectors, used only in the proofs.
 import TauCeti.Algebra.Lie.HighestWeight.Multiplicity
 import TauCeti.Algebra.Lie.Submodule.Atom
 import TauCeti.Algebra.Lie.Weights.Basic
+public import TauCeti.Algebra.Lie.CategoryO.Basic
+import TauCeti.Algebra.Lie.HighestWeight.Module
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+import TauCeti.Algebra.Lie.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Highest weight filtrations of the objects of the category `O`

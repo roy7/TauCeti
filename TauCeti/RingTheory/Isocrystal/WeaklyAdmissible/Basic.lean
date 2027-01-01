@@ -12,7 +12,7 @@ public import Mathlib.LinearAlgebra.Matrix.Basis
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
 public import Mathlib.RingTheory.Valuation.Basic
-public import TauCeti.Algebra.BigOperators.Finset.PartialSum
+import TauCeti.Algebra.BigOperators.Finset.PartialSum
 public import TauCeti.Algebra.Module.Filtration.HodgeNumber
 public import TauCeti.LinearAlgebra.LinearMap.Semiconj
 public import TauCeti.RingTheory.Isocrystal.DecentBasis
@@ -24,6 +24,7 @@ import TauCeti.LinearAlgebra.FiniteDimensional.Semilinear
 import TauCeti.LinearAlgebra.Matrix.Valuation.TwistedDet
 import TauCeti.RingTheory.Isocrystal.DecentBasis.Subquotient
 import TauCeti.RingTheory.Valuation.Discrete.Order
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Weakly admissible filtrations on isocrystals

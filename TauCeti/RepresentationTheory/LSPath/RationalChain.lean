@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.LSPath.Stretch
+import TauCeti.RepresentationTheory.LSPath.Stretch
 import TauCeti.GroupTheory.Coxeter.ChainProperty
 import TauCeti.Data.Rat.NumDenDvd
+public import TauCeti.RepresentationTheory.LSPath.Basic
 
 /-!
 # Clearing the breaks of a rational Bruhat-chain path

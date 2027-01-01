@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.GradedAlgebra.Basic
-public import TauCeti.Algebra.FreeAlgebra
+import TauCeti.Algebra.FreeAlgebra
 
 import TauCeti.LinearAlgebra.FreeAlgebra
 import TauCeti.RingTheory.GradedAlgebra.Generators
+public import Mathlib.Algebra.FreeAlgebra
 
 /-!
 # The constant term of a graded free algebra

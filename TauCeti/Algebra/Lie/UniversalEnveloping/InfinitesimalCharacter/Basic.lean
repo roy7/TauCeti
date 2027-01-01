@@ -9,8 +9,9 @@ public import Mathlib.Algebra.Lie.Character
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Abelian
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Antipode
 public import TauCeti.Algebra.Lie.UniversalEnveloping.CenterEigenspace
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Dual
+import TauCeti.Algebra.Lie.UniversalEnveloping.Dual
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Module
 
 /-!
 # Infinitesimal characters and generalized infinitesimal characters

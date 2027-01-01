@@ -5,13 +5,20 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Functor
+import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Functor
 public import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Basic
 public import TauCeti.RingTheory.Spectrum.Prime.Action
 public import TauCeti.Topology.ConnectedComponents
 import Mathlib.Topology.Algebra.OpenSubgroup
 import TauCeti.FieldTheory.KrullTopology
+public import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Group
+import TauCeti.Algebra.AlgebraicGroup.FiniteType.ConnectedComponents
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Galois action on geometric component groups

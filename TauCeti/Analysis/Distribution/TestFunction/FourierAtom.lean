@@ -14,6 +14,7 @@ import TauCeti.Analysis.Distribution.TestFunction.FourierSeries
 import TauCeti.Analysis.Distribution.TestFunction.Frechet
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.Analysis.Fourier.ChangeOfVariables
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Test functions cut off by a Fourier atom

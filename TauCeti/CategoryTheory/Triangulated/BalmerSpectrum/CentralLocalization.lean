@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Comparison
+import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Comparison
 public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.GradedComparison
-public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Quotient
-public import TauCeti.CategoryTheory.Triangulated.ThickTensor.CentralLocalization
+import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Quotient
+import TauCeti.CategoryTheory.Triangulated.ThickTensor.CentralLocalization
+public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Scalar
+import TauCeti.CategoryTheory.Triangulated.ThickTensor.GradedCentralRing
+public import TauCeti.CategoryTheory.Monoidal.GradedCentralRing.Twist
 
 /-!
 # The Balmer spectrum of a central localization

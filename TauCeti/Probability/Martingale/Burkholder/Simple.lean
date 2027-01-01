@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Zigzag.Conditional
-public import TauCeti.Probability.Martingale.Basic
+import TauCeti.MeasureTheory.Integral.Zigzag.Conditional
+import TauCeti.Probability.Martingale.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.Indicator
+public import TauCeti.Analysis.Convex.Zigzag
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Zigzag concavity along simple martingale transforms

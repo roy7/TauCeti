@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveFrobeniusKernel.PowerBasis
+import TauCeti.Algebra.AlgebraicGroup.AdditiveFrobeniusKernel.PowerBasis
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Distribution
-public import TauCeti.Algebra.AlgebraicGroup.Distribution.HopfAlgebra
+import TauCeti.Algebra.AlgebraicGroup.Distribution.HopfAlgebra
 import Mathlib.Data.Nat.Choose.Dvd
+public import TauCeti.Algebra.AlgebraicGroup.AdditiveFrobeniusKernel.Basic
+import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Augmentation
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # The algebra of distributions of the Frobenius kernel `αₚ`

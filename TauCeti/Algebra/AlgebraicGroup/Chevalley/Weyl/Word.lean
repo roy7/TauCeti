@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Weyl
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LiftedWord
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Weyl
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LiftedWord
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.RankOne
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Weyl
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Word
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Weyl words in the Chevalley group spelling `1` lie in the torus

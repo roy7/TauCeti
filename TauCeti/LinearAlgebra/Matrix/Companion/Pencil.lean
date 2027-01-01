@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.Algebra.Polynomial.DivX
-public import TauCeti.LinearAlgebra.Matrix.Diagonal
+import TauCeti.Algebra.Polynomial.DivX
+import TauCeti.LinearAlgebra.Matrix.Diagonal
 public import TauCeti.LinearAlgebra.Matrix.LastRowTransvection
 public import TauCeti.LinearAlgebra.Matrix.SuperdiagonalShift
 import Mathlib.Topology.Algebra.Polynomial

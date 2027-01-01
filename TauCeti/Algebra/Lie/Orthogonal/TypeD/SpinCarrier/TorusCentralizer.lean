@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.StandardComodule
+import TauCeti.Algebra.GroupWithZero.Units.Basic
+import TauCeti.Algebra.Group.Subgroup.Centralizer
 
 /-!
 # The torus centralizer of the type-D spin carrier

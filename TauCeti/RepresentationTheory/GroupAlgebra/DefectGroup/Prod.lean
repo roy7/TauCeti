@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Center
-public import TauCeti.Algebra.Group.Subgroup.Prod
-public import TauCeti.Algebra.MonoidAlgebra.TensorProduct
-public import TauCeti.GroupTheory.PGroup.Basic
+import TauCeti.Algebra.Group.Center
+import TauCeti.Algebra.Group.Subgroup.Prod
+import TauCeti.Algebra.MonoidAlgebra.TensorProduct
+import TauCeti.GroupTheory.PGroup.Basic
 public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Defect groups of direct products

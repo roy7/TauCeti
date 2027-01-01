@@ -12,6 +12,8 @@ import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Calculus.FDeriv.Mul
+import TauCeti.Topology.Algebra.Module.BilinearForm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Geodesics are the motions of the kinetic Lagrangian

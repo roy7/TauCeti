@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.ExchangeData.YSeed
+import TauCeti.Algebra.Cluster.ExchangeData.YSeed
 public import TauCeti.Algebra.Cluster.Seed.Word
 public import TauCeti.Algebra.Cluster.YSeed.Points
 
 import TauCeti.Algebra.Group.Units.Basic
 
 import TauCeti.Algebra.Cluster.Seed.Laurent.Chart
+public import TauCeti.Algebra.Cluster.ExchangeData.Normalized
 
 /-!
 # Exchange relations for normalized binomial seeds

@@ -10,6 +10,8 @@ public import TauCeti.Algebra.Homology.ModuleCat.Grading
 public import Mathlib.Algebra.DirectSum.Finsupp
 public import TauCeti.Algebra.Module.GradedModule.Coarsen
 public import TauCeti.Algebra.Module.GradedModule.DirectSum
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Internal grading of the K-complex

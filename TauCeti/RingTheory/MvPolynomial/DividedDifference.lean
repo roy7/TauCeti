@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Prime
+import TauCeti.RingTheory.MvPolynomial.Prime
 public import TauCeti.RingTheory.MvPolynomial.WeightFiltration
-public import TauCeti.RingTheory.MvPolynomial.Rescale
+import TauCeti.RingTheory.MvPolynomial.Rescale
 public import Mathlib.Algebra.MvPolynomial.CommRing
 public import Mathlib.Algebra.MvPolynomial.Rename
 public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
@@ -18,6 +18,8 @@ public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Ring
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The first divided difference of a bivariate polynomial

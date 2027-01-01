@@ -9,6 +9,11 @@ public import TauCeti.Geometry.Manifold.Degree.Continuous
 public import TauCeti.Geometry.Symplectic.Manifold.Sphere.Ruling.Moduli
 import TauCeti.Analysis.Complex.RiemannSurface.MappingDegree.Continuous
 import TauCeti.Geometry.Manifold.Degree.Continuous.LocallyConstant
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The bidegree of an unparametrized sphere in `S² × S²`

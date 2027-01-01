@@ -6,12 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.HilbertIdeal
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.RegularSequence
-public import TauCeti.RingTheory.GradedAlgebra.HilbertSeries.RegularSequence
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.HilbertSeries
+import TauCeti.RepresentationTheory.SymmetricAlgebra.RegularSequence
+import TauCeti.RingTheory.GradedAlgebra.HilbertSeries.RegularSequence
+import TauCeti.LinearAlgebra.SymmetricAlgebra.HilbertSeries
 import TauCeti.Algebra.MvPolynomial.Eval
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Degrees
 import TauCeti.RingTheory.Regular.RegularSequence
+public import TauCeti.RepresentationTheory.Pseudoreflection
+public import TauCeti.RingTheory.GradedAlgebra.Quotient
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RingTheory.PowerSeries.WellKnown
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Valuation.ValuationRing
+public import Mathlib.RingTheory.Regular.RegularSequence
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coinvariant Hilbert series from homogeneous basic invariants

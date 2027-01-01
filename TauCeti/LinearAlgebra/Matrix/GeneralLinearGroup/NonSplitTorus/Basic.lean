@@ -7,7 +7,7 @@ module
 
 -- `TauCeti.unitsLeftMulMatrix` is the body of `TauCeti.GL2NonSplitTorusHom`, so it must be
 -- imported publicly.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.LeftMulMatrix
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.LeftMulMatrix
 -- `TauCeti.GL2Borel` occurs in the statements below.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
 -- `Module.finBasisOfFinrankEq` is the body of `TauCeti.nonSplitTorusBasis`.
@@ -34,6 +34,10 @@ import Mathlib.Algebra.GroupWithZero.Units.Fintype
 -- Non-public: surjectivity of the norm of finite fields is used only inside the proof of
 -- `TauCeti.GL2NonSplitTorus.map_det`.
 import Mathlib.FieldTheory.Finite.GaloisField
+public import Mathlib.RingTheory.Trace.Defs
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The non-split torus of `GL₂`

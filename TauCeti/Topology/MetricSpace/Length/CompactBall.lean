@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.MetricSpace.Length
-public import TauCeti.Topology.MetricSpace.Completion
-public import TauCeti.Topology.UniformSpace.Complete
+import TauCeti.Topology.MetricSpace.Completion
+import TauCeti.Topology.UniformSpace.Complete
 public import Mathlib.Topology.MetricSpace.Thickening
+public import Mathlib.Topology.MetricSpace.Completion
 
 /-!
 # Compact closed balls in incomplete length spaces

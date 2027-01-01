@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.Stable.HallInner
+import TauCeti.RepresentationTheory.Symmetric.Stable.HallInner
 import TauCeti.RingTheory.MvPolynomial.Symmetric.PDeriv
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Partial derivatives of a symmetric function in finitely many variables

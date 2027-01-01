@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.Flat.Basic
 public import TauCeti.RingTheory.Morita.ModuleEnd
 
 import TauCeti.LinearAlgebra.Eigenspace.TensorProduct.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Eigenspaces of modules over an algebra acting on `S` as all of `End S`

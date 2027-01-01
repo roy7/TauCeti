@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.InvariantForm
-public import TauCeti.Geometry.Lie.Exponential.Circle
+import TauCeti.Geometry.Lie.Exponential.Circle
 public import TauCeti.Geometry.Manifold.Instances.PUnit
 import TauCeti.Geometry.Lie.Subgroup.Commutative
 import Mathlib.Algebra.Lie.Solvable
+import TauCeti.RepresentationTheory.Continuous.Basic
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import Mathlib.Algebra.Module.FinitePresentation
 
 /-!
 # Boundary cases for the compact Lie-algebra Haar average

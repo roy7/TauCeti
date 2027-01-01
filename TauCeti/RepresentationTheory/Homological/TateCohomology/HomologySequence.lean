@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Linear
 import TauCeti.GroupTheory.Index.Exact
 

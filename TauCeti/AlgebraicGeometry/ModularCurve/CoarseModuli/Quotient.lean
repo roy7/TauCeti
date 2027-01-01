@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.Atlas
-public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.TransitiveAction
+import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.TransitiveAction
 public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
 import TauCeti.AlgebraicGeometry.ModularCurve.YFull
 import TauCeti.AlgebraicGeometry.Morphisms.Integral.FieldPoints
 import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.BaseChange
+public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.FreeAction
 
 /-!
 # Coarse moduli schemes as quotients of rigidified moduli schemes

@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.FubiniStudySphere
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.FubiniStudySphere
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Clutching
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplectic
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Exact
 import Mathlib.Analysis.Calculus.FDeriv.Pi
 import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Generator
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.FubiniStudy
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.FubiniStudy
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Fubini–Study area of a line in complex projective space

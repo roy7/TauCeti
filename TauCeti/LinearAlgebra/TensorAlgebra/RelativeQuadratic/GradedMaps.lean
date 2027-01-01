@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Congr
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Grading
+import TauCeti.Algebra.GradedFunLike
 
 /-!
 # Tensor length under ring maps

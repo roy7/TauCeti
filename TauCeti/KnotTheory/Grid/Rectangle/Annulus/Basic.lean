@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Rectangle.Squares
+import TauCeti.KnotTheory.Grid.Rectangle.Squares
+public import TauCeti.KnotTheory.Grid.Rectangle.Basic
 
 /-!
 # A pair of rectangles returning to its source covers an annulus

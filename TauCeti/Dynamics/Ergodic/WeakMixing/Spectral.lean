@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearIsometry.SpectralMeasure
-public import TauCeti.Dynamics.Ergodic.Eigenfunction
+import TauCeti.Analysis.InnerProductSpace.LinearIsometry.SpectralMeasure
+import TauCeti.Dynamics.Ergodic.Eigenfunction
 public import TauCeti.Dynamics.Ergodic.WeakMixing.Basic
 public import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
@@ -18,6 +18,12 @@ import TauCeti.Dynamics.Ergodic.WeakMixing.Product
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.L2Space.MeanZero
 import TauCeti.MeasureTheory.Function.L2Space.MeasurePreserving
+import TauCeti.MeasureTheory.Function.Lp.Const
+public import Mathlib.MeasureTheory.Group.Circle
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Spectral characterizations of weak and strong mixing of a map

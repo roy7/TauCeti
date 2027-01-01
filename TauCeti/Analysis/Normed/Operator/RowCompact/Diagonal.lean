@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.RowCompact.CompletelyContinuous
+import TauCeti.Analysis.Normed.Operator.RowCompact.CompletelyContinuous
 public import TauCeti.Analysis.Normed.Operator.RowCompact.PrModule
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Diagonal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Row compactness of diagonal operators

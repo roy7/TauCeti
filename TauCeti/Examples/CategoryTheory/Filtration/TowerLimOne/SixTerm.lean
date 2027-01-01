@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Replete
-public import TauCeti.CategoryTheory.Filtration.TowerLimOne.SixTerm
-public import TauCeti.Examples.CategoryTheory.Filtration.Decreasing
+import TauCeti.Algebra.Category.ModuleCat.Replete
+import TauCeti.CategoryTheory.Filtration.TowerLimOne.SixTerm
+import TauCeti.Examples.CategoryTheory.Filtration.Decreasing
+public import TauCeti.CategoryTheory.Filtration.TowerLimOne.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Filtration.Complete
 
 /-!
 # Checks: completeness through `lim¹` on `ℤ`

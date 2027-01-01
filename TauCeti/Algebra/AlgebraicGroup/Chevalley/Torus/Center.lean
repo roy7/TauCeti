@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Basic
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Quotient
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.ClosedImmersion
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The toral part of the centre of a Chevalley group

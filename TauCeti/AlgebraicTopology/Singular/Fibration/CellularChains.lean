@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Coproduct
-public import TauCeti.AlgebraicTopology.Singular.Fibration.FirstPage
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Coproduct
+import TauCeti.AlgebraicTopology.Singular.Fibration.FirstPage
 public import TauCeti.AlgebraicTopology.Singular.Fibration.SerreLocalSystem
 public import TauCeti.AlgebraicTopology.Singular.Fibration.TopCell
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.LocalHomology
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Naturality
+public import TauCeti.AlgebraicTopology.Singular.Fibration.Convergence
 
 /-!
 # The first page of the Serre spectral sequence as cellular chains with local coefficients

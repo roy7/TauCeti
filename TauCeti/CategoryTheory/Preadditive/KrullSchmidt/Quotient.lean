@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
-public import TauCeti.CategoryTheory.Skeletal
+import TauCeti.CategoryTheory.Skeletal
 import TauCeti.CategoryTheory.Functor.LocalEnd
 import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Uniqueness
 import TauCeti.RingTheory.LocalRing.Basic
+import TauCeti.CategoryTheory.Endomorphism
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Isomorphism classes of indecomposables under additive quotients

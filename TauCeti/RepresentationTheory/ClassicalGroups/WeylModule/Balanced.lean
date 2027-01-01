@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Decomposition
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Decomposition
 public import TauCeti.RepresentationTheory.Symmetric.Specht.Complex
 -- Non-public: the Specht module is exhibited as a retract of the regular representation only
 -- inside the proof of `TauCeti.balancedSchurPresentation`; no statement mentions the retract or
 -- the coinvariant contraction.
 import TauCeti.RepresentationTheory.Symmetric.Specht.Retract
 import TauCeti.RepresentationTheory.Tensor.Coinvariants
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The balanced tensor presentation of the Schur functor

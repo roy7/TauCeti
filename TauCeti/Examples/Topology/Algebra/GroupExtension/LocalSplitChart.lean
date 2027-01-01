@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GroupExtension.ZModFour
-public import TauCeti.Topology.Algebra.GroupExtension.LocalSplitChart
+import TauCeti.Topology.Algebra.GroupExtension.LocalSplitChart
 
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+public import TauCeti.Topology.Algebra.GroupExtension.TopologicalExtension
+public import Mathlib.Topology.Instances.ZMod
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # A local split chart without a splitting

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.Basic
-public import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Linear.Endomorphism
+public import Mathlib.CategoryTheory.Linear.Basic
 
 /-!
 # Morphisms killed by the Temperley–Lieb generators

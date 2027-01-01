@@ -12,6 +12,10 @@ import Mathlib.MeasureTheory.Group.IntegralConvolution
 import Mathlib.Probability.IdentDistrib
 import TauCeti.MeasureTheory.Constructions.Polish.Units
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pairing kernels and partial correlations for a place datum

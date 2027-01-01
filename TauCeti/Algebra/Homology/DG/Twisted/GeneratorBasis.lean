@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.Filtration
+import TauCeti.Algebra.Homology.DG.Twisted.Filtration
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralInvariant
 public import TauCeti.Algebra.Homology.DG.Twisted.TrivialAction
 public import TauCeti.Algebra.Homology.ModuleCat.GradedMatrix

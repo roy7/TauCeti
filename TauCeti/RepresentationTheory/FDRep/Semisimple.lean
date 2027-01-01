@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RepresentationTheory.FDRep
 public import Mathlib.RepresentationTheory.Semisimple
-public import TauCeti.CategoryTheory.Generator.Simple
+import TauCeti.CategoryTheory.Generator.Simple
 public import TauCeti.CategoryTheory.Semisimple.Basic
 public import TauCeti.RepresentationTheory.FDRep.Basic
 import Mathlib.CategoryTheory.Functor.ReflectsIso.Balanced
@@ -20,6 +20,11 @@ import TauCeti.CategoryTheory.Subobject.Functor
 import TauCeti.RepresentationTheory.Augmentation.Semisimple
 import TauCeti.RepresentationTheory.Maschke
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+public import TauCeti.CategoryTheory.Simple.Classes
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+public import Mathlib.CategoryTheory.Subobject.ArtinianObject
+public import Mathlib.CategoryTheory.Generator.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Finite-dimensional representations of a finite group form a finite semisimple category

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Basic
-public import TauCeti.AlgebraicGeometry.LocalModel.StandardChain.GenericFiber
+import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Basic
+import TauCeti.AlgebraicGeometry.LocalModel.StandardChain.GenericFiber
 public import TauCeti.AlgebraicGeometry.LocalModel.StandardChain.Symplectic.Basic
 import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+import TauCeti.RingTheory.Grassmannian.Dual
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.BaseChange
 
 /-!
 # The generic fibre of a standard symplectic lattice chain

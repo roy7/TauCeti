@@ -7,18 +7,20 @@ module
 
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
 public import Mathlib.NumberTheory.Chebyshev
-public import TauCeti.Combinatorics.PermutationTriple.GeometryType
+import TauCeti.Combinatorics.PermutationTriple.GeometryType
 public import TauCeti.GroupTheory.Subgroup.IsSubnormal
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Projective
-public import TauCeti.NumberTheory.Modular.CosetTriple
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Projective
+import TauCeti.NumberTheory.Modular.CosetTriple
 public import TauCeti.NumberTheory.Modular.Invariants
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Projective.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Projective.Basic
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.GeometricLevel
 import TauCeti.GroupTheory.GroupAction.Orbit.CycleType
 import TauCeti.GroupTheory.Perm.Partition
 import TauCeti.NumberTheory.LcmUpto
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Obstructions
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Projective.Principal
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Wohlfahrt
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The general level of a subgroup of the modular group

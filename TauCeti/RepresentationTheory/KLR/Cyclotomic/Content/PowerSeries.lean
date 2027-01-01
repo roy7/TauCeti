@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.DotNilpotence
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Presentation
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.PowerSeries
 import Mathlib.RingTheory.MvPowerSeries.Inverse
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Power series in fixed-content cyclotomic quiver Hecke dots

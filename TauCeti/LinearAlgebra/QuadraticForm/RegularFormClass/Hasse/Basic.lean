@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Quaternion.Subgroup
-public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Chain.Induction
-public import TauCeti.LinearAlgebra.QuadraticForm.Hyperbolic
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Descent
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Chain.Induction
+import TauCeti.LinearAlgebra.QuadraticForm.Hyperbolic
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Descent
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Discriminant
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.TensorProduct
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.TensorProduct
 import Mathlib.Basic.Real.Basic
+import TauCeti.Algebra.BigOperators.Finset.Pairs
 
 /-!
 # The Hasse invariant of a regular quadratic form

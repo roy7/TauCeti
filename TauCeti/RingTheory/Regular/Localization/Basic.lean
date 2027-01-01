@@ -19,6 +19,7 @@ import TauCeti.RingTheory.Localization.Colon
 import TauCeti.RingTheory.Localization.Ideal
 import TauCeti.RingTheory.Regular.Generators
 import TauCeti.RingTheory.Regular.RegularSequence
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Weakly regular sequences and localization

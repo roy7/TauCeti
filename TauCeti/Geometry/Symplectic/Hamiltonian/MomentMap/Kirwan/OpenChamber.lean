@@ -5,14 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.TorusAction
-public import TauCeti.Analysis.Convex.LocalToGlobal.Operations
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Rational
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.TorusAction
+import TauCeti.Analysis.Convex.LocalToGlobal.Operations
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Rational
 
 import TauCeti.Geometry.Lie.Subgroup.Differential
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Invariance
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Face
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Saturation
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.CrossSection
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+public import TauCeti.RepresentationTheory.ReflectingHyperplane.FundamentalDomain
+public import TauCeti.Analysis.Convex.LocalToGlobal
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import TauCeti.Algebra.Group.Action.Pointwise.Set
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Kirwan convexity over the open Weyl chamber

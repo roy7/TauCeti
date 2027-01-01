@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.Galois.Profinite
 public import TauCeti.NumberTheory.LocalField.Unramified.Maximal
-public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.ZMod
 
 import TauCeti.FieldTheory.Galois.FixedField
@@ -15,6 +15,7 @@ import TauCeti.FieldTheory.IntermediateField.Map
 import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Pow.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Ring
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
 
 /-!
 # The Galois group of the maximal unramified extension

@@ -7,10 +7,15 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Realization
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Equivalence
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Join
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Join
 import Mathlib.Topology.Algebra.Ring.Real
+public import TauCeti.Data.Finset.Partition
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Coordinates
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Stellar subdivisions preserve the weak polyhedron

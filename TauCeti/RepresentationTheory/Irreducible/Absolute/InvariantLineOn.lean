@@ -8,9 +8,11 @@ module
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import Mathlib.RingTheory.Ideal.Pointwise
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ScalarTwist
-public import TauCeti.RepresentationTheory.Irreducible.Absolute.OfGL
+import TauCeti.RepresentationTheory.Irreducible.Absolute.OfGL
 import TauCeti.RepresentationTheory.Irreducible.Absolute.Restriction
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
+public import TauCeti.RepresentationTheory.Irreducible.Absolute
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Invariant lines over the algebraic closure on a subgroup

@@ -15,6 +15,9 @@ import TauCeti.Data.Fin.Basic
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.Multilinear.Family
 import TauCeti.RingTheory.TensorProduct.Basic
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Extending an `A∞` module over `A` to an `A∞` module over `A ⊗ B`

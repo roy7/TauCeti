@@ -12,6 +12,7 @@ import TauCeti.Analysis.Convex.PartitionOfUnity
 import TauCeti.Analysis.InnerProductSpace.BilinearSum
 import TauCeti.Analysis.Matrix.Grothendieck
 import TauCeti.LinearAlgebra.BilinearMap.Sum
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Grothendieck's inequality for bilinear forms on spaces of continuous functions

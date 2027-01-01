@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
-public import TauCeti.Combinatorics.SimpleGraph.CycleGraph
-public import TauCeti.Combinatorics.SimpleGraph.Prod
+import TauCeti.Combinatorics.SimpleGraph.CycleGraph
+import TauCeti.Combinatorics.SimpleGraph.Prod
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.PerronFrobenius
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Quenell
 import TauCeti.Combinatorics.SimpleGraph.CycleGraph.AdjSpectrum
@@ -15,6 +15,9 @@ import TauCeti.Combinatorics.SimpleGraph.Spectrum.BoxProd
 import TauCeti.Combinatorics.SimpleGraph.Spectrum.Complement
 import TauCeti.Combinatorics.SimpleGraph.Spectrum.Hamming
 import TauCeti.Combinatorics.SimpleGraph.Spectrum.Sum
+public import Mathlib.Combinatorics.SimpleGraph.Diam
+public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
+public import Mathlib.Combinatorics.SimpleGraph.Prod
 
 /-!
 # Quenell's bound and the Alon–Boppana bound on small graphs

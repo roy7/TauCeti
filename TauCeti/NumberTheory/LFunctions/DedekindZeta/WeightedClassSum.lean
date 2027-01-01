@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.CompletedPartialZeta
 import TauCeti.Analysis.Contour.Residue.Germ
 import TauCeti.Analysis.Meromorphic.Basic
+import TauCeti.Analysis.Contour.Residue.SimplePole
+import TauCeti.Analysis.Meromorphic.Order
 
 /-!
 # Pole cancellation in weighted sums of completed partial zeta functions

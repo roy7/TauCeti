@@ -12,6 +12,8 @@ import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.Coercivity
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Bilinear
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Stability of level sets concave from the superlevel sets

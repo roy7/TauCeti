@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.Category.Monoidal
-public import TauCeti.CategoryTheory.Monoidal.Braided.TensorClosure
+import TauCeti.CategoryTheory.Monoidal.Braided.TensorClosure
+public import Mathlib.CategoryTheory.Monoidal.Braided.Basic
 
 /-!
 # Braided functors out of the Temperley–Lieb category

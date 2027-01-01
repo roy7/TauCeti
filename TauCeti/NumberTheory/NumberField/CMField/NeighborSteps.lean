@@ -8,9 +8,9 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.LinearAlgebra.Projectivization.Basic
 public import Mathlib.SetTheory.Cardinal.Order
-public import TauCeti.NumberTheory.NumberField.CMField.AdelicLattice
-public import TauCeti.NumberTheory.NumberField.CMField.ConjCompletion
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+import TauCeti.NumberTheory.NumberField.CMField.AdelicLattice
+import TauCeti.NumberTheory.NumberField.CMField.ConjCompletion
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 import Mathlib.LinearAlgebra.Projectivization.Cardinality
 import TauCeti.Algebra.Order.GroupWithZero.WithZeroInt
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
@@ -21,6 +21,8 @@ import TauCeti.NumberTheory.NumberField.RingOfIntegers.Transport
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
 import TauCeti.RingTheory.Valuation.ValuationSubring
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Neighbour residues, step weights and place signs of a CM field

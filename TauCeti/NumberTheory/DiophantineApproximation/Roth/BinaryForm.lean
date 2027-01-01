@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Homogenize.Basic
-public import TauCeti.Analysis.Normed.Ring.LinearForms
-public import TauCeti.NumberTheory.DiophantineApproximation.Roth.Theorem
+import TauCeti.Algebra.Polynomial.Homogenize.Basic
+import TauCeti.Analysis.Normed.Ring.LinearForms
+import TauCeti.NumberTheory.DiophantineApproximation.Roth.Theorem
 
 import TauCeti.Data.Int.MaxAbs
 import TauCeti.RingTheory.Polynomial.BinaryForm
 import TauCeti.RingTheory.Algebraic.Basic
+import TauCeti.NumberTheory.DiophantineApproximation.HeightApproximation
+public import Mathlib.RingTheory.SimpleRing.Principal
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.RingTheory.Algebraic.Defs
 
 /-!
 # Roth's theorem for binary forms

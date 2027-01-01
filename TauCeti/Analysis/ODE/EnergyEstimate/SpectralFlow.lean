@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Spectral.FiniteDimensional
-public import TauCeti.Analysis.Fredholm.Spectral.Neg
-public import TauCeti.Analysis.InnerProductSpace.Symmetric.Signature
-public import TauCeti.Analysis.Matrix.Hermitian.Signature.RegularCrossings
-public import TauCeti.Analysis.ODE.EnergyEstimate.Index
+import TauCeti.Analysis.Fredholm.Spectral.FiniteDimensional
+import TauCeti.Analysis.Fredholm.Spectral.Neg
+import TauCeti.Analysis.InnerProductSpace.Symmetric.Signature
+import TauCeti.Analysis.Matrix.Hermitian.Signature.RegularCrossings
+import TauCeti.Analysis.ODE.EnergyEstimate.Index
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
+public import TauCeti.Analysis.Fredholm.Spectral.Flow
+public import TauCeti.Analysis.Matrix.Hermitian.Signature.Crossing
+public import TauCeti.Analysis.ODE.TrajectoryOperator
+public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
+import TauCeti.Analysis.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The index of the trajectory operator is the spectral flow

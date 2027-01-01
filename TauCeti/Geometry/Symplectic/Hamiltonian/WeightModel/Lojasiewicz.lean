@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Basic
 import TauCeti.Analysis.Calculus.Lojasiewicz.Comparison
 import TauCeti.Analysis.Calculus.Lojasiewicz.WeightMomentNormSq
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.NormSq
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Łojasiewicz's inequality in a chart reading a map as the weight model

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Hermitian.Signature.Continuity
+import TauCeti.Analysis.Matrix.Hermitian.Signature.Continuity
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
 public import Mathlib.Topology.Connected.Basic
 import Mathlib.Geometry.Manifold.VectorBundle.Hom
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # Signature of a nondegenerate metric

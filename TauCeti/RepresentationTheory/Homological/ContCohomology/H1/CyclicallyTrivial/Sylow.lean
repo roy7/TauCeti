@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Sylow
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.CyclicallyTrivial.Restriction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.CyclicallyTrivial.Restriction
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.CyclicallyTrivial
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cyclically trivial first cohomology and Sylow subgroups

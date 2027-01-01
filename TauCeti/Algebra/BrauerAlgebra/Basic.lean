@@ -8,12 +8,13 @@ module
 public import Mathlib.Algebra.MonoidAlgebra.Basic
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.LinearAlgebra.InvariantBasisNumber
-public import TauCeti.Combinatorics.Brauer.Generator
+import TauCeti.Combinatorics.Brauer.Generator
 
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 import TauCeti.Combinatorics.Brauer.Associativity
 import TauCeti.Combinatorics.Brauer.WeightedAssociativity
+public import TauCeti.Combinatorics.Brauer.LoopCount
 
 /-!
 # The Brauer algebra

@@ -11,6 +11,15 @@ import TauCeti.RingTheory.CohenMacaulay.TrivSqZeroExt
 import TauCeti.RingTheory.Flat.TrivSqZeroExt
 import TauCeti.RingTheory.KrullDimension.Fiber
 import TauCeti.RingTheory.RegularLocalRing.PowerSeries
+import TauCeti.RingTheory.Depth.TrivSqZeroExt
+import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Localization
+import TauCeti.RingTheory.Regular.LinearMap
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Basic
+import TauCeti.RingTheory.KrullDimension.Quotient
+import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.Algebra.TrivSqZeroExt.Finite
+import TauCeti.RingTheory.Ideal.Colon
 
 /-!
 # Tests: miracle flatness needs a Cohen–Macaulay target

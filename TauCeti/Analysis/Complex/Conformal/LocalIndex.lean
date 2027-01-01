@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
-public import TauCeti.Analysis.Complex.Conformal.LocalDegree
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
+import TauCeti.Analysis.Complex.Conformal.LocalDegree
 import Mathlib.LinearAlgebra.Complex.Determinant
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.FrameChange
@@ -16,6 +16,10 @@ import TauCeti.Analysis.Analytic.Order
 import TauCeti.Analysis.Complex.IsolatedZero
 import TauCeti.LinearAlgebra.Complex.Determinant
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
+public import Mathlib.Analysis.Analytic.Order
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The local index of a holomorphic map is its order of vanishing

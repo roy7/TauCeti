@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.BetaGas.LargeDeviation.Principle
+import TauCeti.Probability.Distributions.BetaGas.LargeDeviation.Principle
 public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LargestEigenvalue.Rate
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.Basic
@@ -13,6 +13,8 @@ import TauCeti.Probability.Distributions.BetaGas.Normalizability
 import TauCeti.Probability.Distributions.BetaGas.OneParticle
 import TauCeti.Probability.Distributions.BetaGas.Semicircle
 import TauCeti.Probability.Distributions.Semicircle.LogPotential
+public import TauCeti.Probability.Distributions.BetaGas.Basic
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
 
 /-!
 # The lower bound for one particle above the bulk of the Gaussian beta gas

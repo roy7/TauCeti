@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Form
+import TauCeti.RingTheory.Binomial
 
 /-!
 # Independence of the Kostant form from toral lattice generators

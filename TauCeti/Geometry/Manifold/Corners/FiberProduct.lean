@@ -15,6 +15,10 @@ import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.LinearAlgebra.Prod
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
+import TauCeti.Topology.Instances.Real.NonnegBall
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Transverse fibre products of corner charts

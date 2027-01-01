@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SerreClass.PowerTorsion
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
-public import TauCeti.CategoryTheory.ObjectProperty.KilledBy
-public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
-public import TauCeti.Topology.Homotopy.HomotopyGroup.PathComponent
-public import TauCeti.Topology.Homotopy.MappingPath.PathFibration
-public import TauCeti.Topology.PathComponent
+import TauCeti.AlgebraicTopology.SerreClass.PowerTorsion
+import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
+import TauCeti.CategoryTheory.ObjectProperty.KilledBy
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Topology.Homotopy.HomotopyGroup.PathComponent
+import TauCeti.Topology.Homotopy.MappingPath.PathFibration
+import TauCeti.Topology.PathComponent
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+import TauCeti.Algebra.Category.ModuleCat.Annihilated
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+public import Mathlib.CategoryTheory.Abelian.SerreClass.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The homology of a space modulo a Serre class, from that of its loop space

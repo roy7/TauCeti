@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Covering.LevelSetDecay
-public import TauCeti.MeasureTheory.Integral.MaximalFunction.SetLIntegral
+import TauCeti.MeasureTheory.Covering.LevelSetDecay
+import TauCeti.MeasureTheory.Integral.MaximalFunction.SetLIntegral
 import TauCeti.MeasureTheory.Integral.Lebesgue.Basic
+public import TauCeti.MeasureTheory.Integral.MaximalFunction
 
 /-!
 # Decay of the level sets of a maximal function

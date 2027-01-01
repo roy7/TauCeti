@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.OrderOfElement
-public import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Algebra.ConstMulAction
+public import Mathlib.Topology.Algebra.ConstMulAction
 
 /-!
 # Freeness of properly discontinuous torsion-free actions

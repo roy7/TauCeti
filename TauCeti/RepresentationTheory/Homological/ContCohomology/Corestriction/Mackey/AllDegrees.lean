@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.AllDegreeTransitivity
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Conjugation
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.AllDegreeTransitivity
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Conjugation
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Mackey.Basic
 import TauCeti.Algebra.BigOperators.RightInverse
 import TauCeti.Algebra.Group.Subgroup.Map
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.AllDegrees
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The Mackey double-coset formula in every degree

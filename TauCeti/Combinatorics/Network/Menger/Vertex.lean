@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.Decomposition
-public import TauCeti.Combinatorics.Network.Menger.Reduction.Vertex.Capacity
-public import TauCeti.Combinatorics.Network.MixedCapacity
-public import TauCeti.Combinatorics.Network.Path.Family
-public import TauCeti.Combinatorics.Network.Simplification
+import TauCeti.Combinatorics.Network.Decomposition
+import TauCeti.Combinatorics.Network.Menger.Reduction.Vertex.Capacity
+import TauCeti.Combinatorics.Network.MixedCapacity
+import TauCeti.Combinatorics.Network.Path.Family
+import TauCeti.Combinatorics.Network.Simplification
+public import TauCeti.Combinatorics.Network.Walk
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 
 /-!
 # Menger's theorem for vertex-disjoint directed paths

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Pulling back sections of an invertible sheaf along a morphism

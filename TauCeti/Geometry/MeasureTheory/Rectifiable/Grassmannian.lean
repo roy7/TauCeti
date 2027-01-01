@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.Basic
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Basic
 public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Plane.Field
-public import TauCeti.Topology.Grassmannian.StarProjection.Basic
+import TauCeti.Topology.Grassmannian.StarProjection.Basic
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.Geometry.MeasureTheory.Rectifiable.Subspace
 import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Submodule
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Rectifiability of the planes of the Grassmannian

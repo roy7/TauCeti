@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Ring.Action.End
-public import TauCeti.RingTheory.RootsOfUnity.PadicTateTwist
+import TauCeti.Algebra.Ring.Action.End
+import TauCeti.RingTheory.RootsOfUnity.PadicTateTwist
 public import TauCeti.RingTheory.Perfectoid.ACris.TateModule
-public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Logarithm.Galois
+import TauCeti.RingTheory.Perfectoid.Cyclotomic.Logarithm.Galois
+public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.PadicComplex
 
 /-!
 # Galois actions on crystalline plus rings

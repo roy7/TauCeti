@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Order
-public import TauCeti.LinearAlgebra.Eigenspace.SkewSwap
+import TauCeti.LinearAlgebra.Eigenspace.SkewSwap
 
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Positivity on the eigenspaces of the complex skew swap

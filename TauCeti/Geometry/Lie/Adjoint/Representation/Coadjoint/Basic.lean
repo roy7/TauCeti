@@ -14,6 +14,7 @@ import TauCeti.Geometry.Lie.Adjoint.Smooth
 import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.RepresentationTheory.Compact.Semisimple
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The adjoint and coadjoint representations on the tangent Lie algebra

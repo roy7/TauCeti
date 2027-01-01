@@ -5,18 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.Localization
+import TauCeti.Algebra.MonoidAlgebra.Localization
 public import Mathlib.RingTheory.Localization.FractionRing
 public import Mathlib.RingTheory.Artinian.Module
 public import Mathlib.RingTheory.Finiteness.Finsupp
 public import Mathlib.RepresentationTheory.Maschke
 public import Mathlib.RingTheory.Jacobson.Semiprimary
 public import Mathlib.RingTheory.FiniteType
-public import TauCeti.Algebra.MonoidAlgebra.Basic
-public import TauCeti.Algebra.MonoidAlgebra.Reduced
-public import TauCeti.Algebra.Regular.NatCast
-public import TauCeti.RingTheory.Localization.Reduced
-public import TauCeti.RingTheory.Localization.Ideal
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.Algebra.MonoidAlgebra.Reduced
+import TauCeti.Algebra.Regular.NatCast
+import TauCeti.RingTheory.Localization.Reduced
+import TauCeti.RingTheory.Localization.Ideal
+import TauCeti.Algebra.Ring.IsFormallyReal
+public import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # Total quotient rings of monoid algebras

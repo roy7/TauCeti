@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Linear.DeligneProduct.Monoidal
 public import TauCeti.CategoryTheory.Monoidal.Envelope.Mat.Rigid
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Duals in the Deligne tensor product

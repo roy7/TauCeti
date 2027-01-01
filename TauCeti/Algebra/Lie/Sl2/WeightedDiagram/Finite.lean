@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Basic
+import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Basic
 import Mathlib.Data.Set.Card
 import Mathlib.LinearAlgebra.Dual.Lemmas
+public import Mathlib.LinearAlgebra.RootSystem.Base
+public import Mathlib.Algebra.Lie.Weights.RootSystem
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Finitely many dominant neutral elements

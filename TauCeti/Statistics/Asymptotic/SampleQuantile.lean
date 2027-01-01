@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Statistics.Asymptotic.EmpiricalCdf
+import TauCeti.Statistics.Asymptotic.EmpiricalCdf
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure.Slutsky
 import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.Probability.Cdf
+public import TauCeti.Statistics.Samples.EmpiricalCdf
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+public import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 
 /-!
 # The Bahadur representation and asymptotic normality of sample quantiles

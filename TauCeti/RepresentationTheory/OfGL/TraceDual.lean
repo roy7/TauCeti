@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Trace.Defs
-public import TauCeti.Algebra.Lie.GeneralLinear.TraceForm
+import TauCeti.Algebra.Lie.GeneralLinear.TraceForm
 public import TauCeti.RepresentationTheory.OfGL
 import Mathlib.FieldTheory.Finite.Trace
 import TauCeti.Algebra.Lie.SpecialLinear.TraceForm
 import TauCeti.RingTheory.Trace.Dual
+import TauCeti.LinearAlgebra.Dual.Transfer
 
 /-!
 # The trace form on `ad⁰` with values in the prime field

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Model
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.TwistedKernel
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Curves over the covers of a torus in its normal line are graphs of twisted solutions

@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Toric.Algebraic.Examples.AffinePlane.ProjectiveDirection
 public import TauCeti.Geometry.Toric.Analytic.Examples.AffinePlane.BlowUp.Basic
 public import TauCeti.Geometry.Toric.Analytic.Examples.ProjectiveLine.OnePoint
+import TauCeti.Geometry.Toric.Analytic.Fan.Map.Holomorphic
+import TauCeti.Geometry.Toric.Analytic.Fan.Topology
 
 /-!
 # Projective directions of the toric plane blow-up

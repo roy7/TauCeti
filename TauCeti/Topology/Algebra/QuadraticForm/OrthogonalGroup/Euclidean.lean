@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Matrix
 public import TauCeti.Analysis.Matrix.EuclideanLin
-public import TauCeti.LinearAlgebra.QuadraticForm.Real
+import TauCeti.LinearAlgebra.QuadraticForm.Real
 
 /-!
 # Definite real orthogonal groups in Euclidean coordinates

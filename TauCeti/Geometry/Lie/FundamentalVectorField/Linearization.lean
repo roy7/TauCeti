@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Lie.FundamentalVectorField
 public import TauCeti.Geometry.Lie.Subgroup.OneParameter
-public import TauCeti.Geometry.Manifold.Flow.RestPoint
+import TauCeti.Geometry.Manifold.Flow.RestPoint
 import TauCeti.Analysis.Calculus.Deriv.FixedVector
 import TauCeti.Geometry.Lie.FundamentalVectorField.Flow
 import TauCeti.Topology.Algebra.ConstMulAction

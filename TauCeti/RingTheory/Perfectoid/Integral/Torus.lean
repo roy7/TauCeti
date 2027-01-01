@@ -11,6 +11,11 @@ public import TauCeti.RingTheory.Perfectoid.Integral.Basic
 
 import TauCeti.Algebra.MonoidAlgebra.MapDomain.AdicCompletion
 import TauCeti.RingTheory.Perfectoid.Integral.MonoidAlgebra
+import TauCeti.Algebra.MonoidAlgebra.Units
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The perfectoid cover of a `p`-completed torus

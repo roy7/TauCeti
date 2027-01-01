@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
-public import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
-public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import TauCeti.Topology.MappingSpace.FreeLoop.Basic
 public import TauCeti.Topology.PathComponent
 public import TauCeti.Topology.PathSpace.Moore.Comparison.FreeLoop
 public import TauCeti.Topology.PathSpace.Moore.Comparison.FundamentalGroup

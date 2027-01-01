@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Haar.Unique
-public import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.MeasureTheory.Group.FundamentalDomain
 import TauCeti.Algebra.Group.Subgroup.MulOpposite
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Compact
 import TauCeti.MeasureTheory.Measure.Haar.Unimodular
-public import TauCeti.MeasureTheory.Group.ProperlyDiscontinuous
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.MeasureTheory.Group.ProperlyDiscontinuous
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # Lattices in locally compact groups

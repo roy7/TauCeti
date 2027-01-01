@@ -5,17 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Weitzenbock
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothCanonicalSpinor
-public import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Weitzenbock
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothCanonicalSpinor
+import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.Trivial
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Pairing
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.UnitSection
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.UnitSection
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.AlmostComplex
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Dirac
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Circle
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
 import TauCeti.Geometry.Manifold.VectorBundle.Complexification
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Translate
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Smooth
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Spinor
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The canonical solution of Taubes's perturbed Seiberg–Witten equations

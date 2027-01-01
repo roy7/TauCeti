@@ -7,7 +7,12 @@ module
 
 public import Mathlib.Algebra.Category.Grp.Adjunctions
 public import Mathlib.GroupTheory.FreeGroup.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Completion
+import TauCeti.Topology.Algebra.Group.Profinite.Completion
+public import Mathlib.Topology.Algebra.Category.ProfiniteGrp.Completion
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The free profinite group on a type

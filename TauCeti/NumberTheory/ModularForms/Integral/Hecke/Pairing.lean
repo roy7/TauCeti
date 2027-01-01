@@ -9,6 +9,12 @@ public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Pairing
 public import TauCeti.NumberTheory.ModularForms.Integral.CharDefinedOver
 import TauCeti.LinearAlgebra.PerfectPairing.EndSubalgebra
 import TauCeti.NumberTheory.ModularForms.QExpansion.Positive
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Composite
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # The first-coefficient Hecke pairing over a subfield of `ℂ`

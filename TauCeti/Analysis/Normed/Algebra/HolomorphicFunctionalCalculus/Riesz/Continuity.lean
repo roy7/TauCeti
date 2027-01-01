@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.SpectralPart
-public import TauCeti.Analysis.Contour.Cycle.Circle
-public import TauCeti.Analysis.Normed.Operator.IdempotentRange
+import TauCeti.Analysis.Contour.Cycle.Circle
+import TauCeti.Analysis.Normed.Operator.IdempotentRange
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Continuity of Riesz idempotents

@@ -13,6 +13,9 @@ import TauCeti.Combinatorics.Enumerative.Pentagonal.EulerFunction
 import TauCeti.NumberTheory.ModularForms.ModularLambda.Theta
 import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
 import TauCeti.RingTheory.MvPowerSeries.Inverse
+import TauCeti.Combinatorics.Enumerative.Pentagonal.PowerSeries
+import TauCeti.Analysis.SpecialFunctions.QPochhammer
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The integral `q`-expansion of the modular lambda function

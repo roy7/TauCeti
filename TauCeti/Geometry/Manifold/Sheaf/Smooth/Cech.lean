@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Category.ModuleCat.AB
 public import Mathlib.Geometry.Manifold.PartitionOfUnity
-public import TauCeti.Geometry.Manifold.ContMDiff.Subtype
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Comparison
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Comparison
 public import TauCeti.Geometry.Manifold.Sheaf.Smooth.Basic
-public import TauCeti.Logic.Function.Extend
+import TauCeti.Logic.Function.Extend
 public import TauCeti.Topology.Sheaves.Cech.Colimit
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
+import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-!
 # The sheaf of smooth functions has no higher Čech cohomology

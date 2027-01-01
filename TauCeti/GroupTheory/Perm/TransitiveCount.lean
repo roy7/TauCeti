@@ -8,8 +8,8 @@ module
 public import Mathlib.Data.Nat.Choose.Sum
 public import Mathlib.SetTheory.Cardinal.Finite
 public import TauCeti.Algebra.Group.End
-public import TauCeti.GroupTheory.GroupAction.Transitive
-public import TauCeti.GroupTheory.Perm.PermCongr
+import TauCeti.GroupTheory.GroupAction.Transitive
+import TauCeti.GroupTheory.Perm.PermCongr
 
 /-!
 # Counting transitive permutation representations

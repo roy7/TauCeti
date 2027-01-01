@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Rellich
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Rellich
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import TauCeti.Analysis.Normed.Operator.Compact.Domination
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Norm
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ParsevalFrame
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Rellich–Kondrachov theorem for sections of a vector bundle

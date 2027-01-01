@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.FunctorOfPoints.BaseChange.Basic
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.UniversalPoints
 
 import Mathlib.CategoryTheory.Limits.Types.Pullbacks
+import TauCeti.CategoryTheory.Yoneda
 
 /-!
 # The cohomology of a base change on test rings

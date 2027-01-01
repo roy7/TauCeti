@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.OrbitType
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType.Finite
+import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType.Finite
 
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.Compactness.LocallyCompact
+import TauCeti.Geometry.Manifold.GroupAction.Slice.Prescribed
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
+public import Mathlib.Geometry.Manifold.Algebra.SMul
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Proper actions have locally finitely many orbit types

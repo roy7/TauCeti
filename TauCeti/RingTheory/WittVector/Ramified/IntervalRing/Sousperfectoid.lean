@@ -12,6 +12,10 @@ import TauCeti.Algebra.Ring.Card
 import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.Analysis.Normed.Ring.PrimePower
 import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.TeichmullerMonomial
+import TauCeti.RingTheory.Huber.Completion.Basic
+import TauCeti.RingTheory.Huber.Normed
+public import TauCeti.Topology.MetricSpace.Ultra.Completion
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The ramified interval rings are sousperfectoid

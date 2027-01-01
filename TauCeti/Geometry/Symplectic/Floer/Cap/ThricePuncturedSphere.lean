@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.PantsGlue
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.OutputSweep
-public import TauCeti.Topology.Homotopy.AsymptoticCylinder
-public import TauCeti.Topology.PathSpace.CollaredTrans
+import TauCeti.Topology.Homotopy.AsymptoticCylinder
+import TauCeti.Topology.PathSpace.CollaredTrans
 import TauCeti.Topology.Path.Map
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The seamed pair of pants of a map of the thrice-punctured sphere

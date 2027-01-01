@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.GeometryOfNumbers.Covolume.Basic
 public import TauCeti.NumberTheory.Height.FamilyOverPairs.Basic
 import TauCeti.Analysis.InnerProductSpace.Gram.NormDet
 import TauCeti.NumberTheory.Height.FamilyOverPairs.GramDeterminant
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Height and covolume bounds from twisted Gram determinants

@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Eigenvalues
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Analysis.Matrix.Eigenvalues.Variational
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Laplacian eigenvalues under adding edges

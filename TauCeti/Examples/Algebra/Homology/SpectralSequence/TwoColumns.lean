@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralSequence.TwoColumns
+import TauCeti.Algebra.Homology.SpectralSequence.TwoColumns
 public import TauCeti.Examples.Algebra.Homology.SpectralSequence.ZModFourComparison
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
 

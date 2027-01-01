@@ -7,9 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.BaseChange
 public import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat.Affine
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.Pullback
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.Pullback
 import all TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat
 import all TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.BaseChange
+public import TauCeti.CategoryTheory.Category.Basic
 
 /-!
 # Pulling back finite locally free commutative group schemes to affine charts

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.VectorBundle.Constructions
-public import TauCeti.Topology.Algebra.Projectivization
-public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Hom
+import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.Hom
 public import TauCeti.Topology.VectorBundle.Projectivization.Basic
 public import TauCeti.Topology.VectorBundle.Subbundle
 

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.FisherInformation.SmoothedDensity
+import TauCeti.InformationTheory.FisherInformation.SmoothedDensity
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Data.ENNReal.ParallelSum
 import TauCeti.MeasureTheory.Integral.MeanInequalities
+public import TauCeti.InformationTheory.FisherInformation.Basic
+public import TauCeti.Probability.DenoisingDiffusion.SmoothedDensity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Stam's inequality for the Fisher information of a sum

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.ComplexAnalyticSpace.Gluing
+import TauCeti.Geometry.ComplexAnalyticSpace.Gluing
 public import TauCeti.Geometry.RingedSpace.OpenImmersion
 public import Mathlib.CategoryTheory.Adjunction.PartialAdjoint
 import TauCeti.Geometry.RingedSpace.LocallyRingedSpace.Basic
+public import TauCeti.Geometry.ComplexAnalyticSpace.OpenSubspace
 
 /-!
 # Analytifications glue along open covers

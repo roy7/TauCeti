@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Congruence.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.BaseChange
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Coordinate
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.BaseChange
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Coordinate
 
 /-!
 # Naturality of congruence isomorphisms of constant-form subgroup schemes

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.TotalProgeny
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.TotalProgeny
 import TauCeti.Combinatorics.SimpleGraph.Enumeration
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Connected
 import TauCeti.Probability.GaltonWatson.BorelTail
 import TauCeti.Probability.GaltonWatson.PoissonExtinction
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Regression examples: components of `G(n, p)` and total progenies

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Lazard.Uniform
-public import TauCeti.Analysis.Analytic.ConstantOrder.Basic
+import TauCeti.RingTheory.MvPolynomial.Lazard.Uniform
+import TauCeti.Analysis.Analytic.ConstantOrder.Basic
 import Mathlib.Analysis.Analytic.Polynomial
+public import TauCeti.RingTheory.MvPolynomial.Lazard.Valuation
+public import Mathlib.Analysis.Analytic.Order
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Analytic preparation along Lazard monomial curves

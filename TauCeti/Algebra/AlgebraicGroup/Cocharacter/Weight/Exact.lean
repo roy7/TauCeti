@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
-public import TauCeti.Algebra.Module.Filtration.Exact
+import TauCeti.Algebra.Module.Filtration.Exact
 
 /-!
 # Strict exactness of the weight filtration of a cocharacter

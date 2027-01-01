@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.DirectionalOrder
-public import TauCeti.Analysis.Analytic.Complexification.Basic
-public import TauCeti.Topology.Algebra.MvPolynomial.Nonvanishing
+import TauCeti.Analysis.MvPolynomial.DirectionalOrder
+import TauCeti.Analysis.Analytic.Complexification.Basic
+import TauCeti.Topology.Algebra.MvPolynomial.Nonvanishing
 import Mathlib.Topology.Algebra.MvPolynomial
+import TauCeti.Analysis.Analytic.ConstantOrder.Basic
+import TauCeti.Analysis.Polynomial.Order
+public import Mathlib.Analysis.Analytic.Order
+import TauCeti.RingTheory.MvPolynomial.DirectionalOrder
+import TauCeti.RingTheory.MvPolynomial.Line.Restriction
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Complex preparation of constant real polynomial order

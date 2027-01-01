@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PuncturedNeighborhoods
-public import TauCeti.Topology.Covering.Finite.Basic
-public import TauCeti.Topology.Covering.Proper
+import TauCeti.Topology.Covering.Finite.Basic
+import TauCeti.Topology.Covering.Proper
+public import Mathlib.Topology.Covering.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The compact cores of the thrice-punctured sphere

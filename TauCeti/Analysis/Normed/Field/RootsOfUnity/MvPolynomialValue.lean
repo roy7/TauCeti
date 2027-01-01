@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Equiv
-public import TauCeti.Analysis.Normed.Field.RootsOfUnity.PolynomialValue
+import TauCeti.Algebra.MvPolynomial.Equiv
+import TauCeti.Analysis.Normed.Field.RootsOfUnity.PolynomialValue
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Algebra.MvPolynomial.Equiv
 
 /-!
 # Specializing the last variable at a primitive root of unity minus one

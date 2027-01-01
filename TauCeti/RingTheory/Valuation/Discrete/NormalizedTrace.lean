@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Valuation.Discrete.Trace
-public import TauCeti.FieldTheory.Trace
+import TauCeti.RingTheory.Valuation.Discrete.Trace
+import TauCeti.FieldTheory.Trace
+public import Mathlib.FieldTheory.NormalizedTrace
+public import TauCeti.RingTheory.Valuation.Discrete.HasExtension
+public import TauCeti.RingTheory.Valuation.FiniteExtension
+public import Mathlib.RingTheory.DedekindDomain.Different
+public import TauCeti.RingTheory.Valuation.ValuationSubring
 
 /-!
 # Valuation bounds for normalized traces

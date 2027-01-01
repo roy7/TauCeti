@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Topology.VectorBundle.Riemannian
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PatchedQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PatchedQuantization
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.OperatorParametrix
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.OperatorParametrix
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
 import Mathlib.Analysis.Asymptotics.Lemmas
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
@@ -23,6 +23,11 @@ import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Cutoff
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Topology.VectorBundle.Riemannian.Gram
 import TauCeti.Topology.VectorBundle.Trivialization
+public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Balakrishnan
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.CompactSupport
+public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Parametrix
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.ParameterElliptic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weakly parametric resolvent parametrix of a positive elliptic operator on a bundle

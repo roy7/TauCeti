@@ -25,6 +25,7 @@ import TauCeti.Geometry.Manifold.Exhaustion
 import TauCeti.Geometry.Manifold.Instances.HalfLine
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Topology.Maps.Proper.LocallyCompact
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniqueness of smooth collars

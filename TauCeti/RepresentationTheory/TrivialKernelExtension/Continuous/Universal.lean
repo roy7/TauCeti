@@ -7,9 +7,12 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Relative.Bar.Completed.Basic
 public import TauCeti.RepresentationTheory.TrivialKernelExtension.Continuous.Basic
-import Mathlib.RingTheory.Ideal.Quotient.Index
+public import Mathlib.RingTheory.Ideal.Quotient.Index
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Relative.Bar.Completed.ContinuousCocycle
 import TauCeti.RingTheory.AdicCompletion.Finite
+import TauCeti.RepresentationTheory.TrivialKernelExtension.Forget
+public import TauCeti.RepresentationTheory.UniversalRelativeExtension
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
 
 /-!
 # The universal continuous extension with trivial action on the kernel

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.LocalInverse
+import TauCeti.Geometry.Lie.Exponential.LocalInverse
 public import Mathlib.Analysis.SpecificLimits.Normed
+public import TauCeti.Geometry.Lie.Exponential.Basic
 
 /-!
 # Classification of continuous one-parameter subgroups

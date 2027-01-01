@@ -7,8 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.JamesReducedProduct.Basic
 public import TauCeti.Topology.Constructions.ReducedSuspension
-public import TauCeti.Topology.Path.Map
+import TauCeti.Topology.Path.Map
 public import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
+import TauCeti.Topology.Convenient.CompactlyGenerated
 
 /-!
 # The James map

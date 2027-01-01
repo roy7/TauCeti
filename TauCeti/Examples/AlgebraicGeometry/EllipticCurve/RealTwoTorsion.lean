@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Real
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Real
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ShortWeierstrass
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Real two-torsion and the real doubling quotient in both sign cases

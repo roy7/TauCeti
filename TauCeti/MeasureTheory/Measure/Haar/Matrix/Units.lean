@@ -8,11 +8,14 @@ module
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import TauCeti.Algebra.Ring.QPochhammer.Basic
-public import TauCeti.Analysis.Matrix.MeasurableSpace
-public import TauCeti.MeasureTheory.Group.Measure
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.Data.Nat.Cast.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+public import Mathlib.MeasureTheory.Group.Defs
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
 
 /-!
 # Haar measure of the invertible matrices over a local ring

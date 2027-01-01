@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Conj.Act
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import Mathlib.NumberTheory.ModularForms.Cusps
 
 /-!
 # Modular symbols and the first group cohomology

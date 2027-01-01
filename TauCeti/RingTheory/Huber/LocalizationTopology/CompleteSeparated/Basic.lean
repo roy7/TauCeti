@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.LocalizationTopology.Presentation
+import TauCeti.RingTheory.Huber.LocalizationTopology.Presentation
 public import TauCeti.Topology.Category.TopCommRingCat.CompleteSeparated.Basic
+public import TauCeti.RingTheory.Huber.LocalizationTopology.Completion
 
 /-!
 # `A⟨T/s⟩` is a complete separated topological ring

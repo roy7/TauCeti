@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.Filtration.Demazure.DeterminantLine
 public import TauCeti.RingTheory.Filtration.DeterminantLine.Wedge
+import TauCeti.RingTheory.PicardGroup.TensorPower
 
 /-!
 # Sections of the determinant line of a Demazure filtration and exact type

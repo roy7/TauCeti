@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Operator
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.DirectionalDerivative
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The differentiated parabolic equation

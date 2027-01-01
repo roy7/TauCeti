@@ -10,6 +10,11 @@ import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.Grading
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.TensorProduct
 import TauCeti.Algebra.Module.GradedModule.HomogeneousPart
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The associated graded of a filtered tensor automorphism

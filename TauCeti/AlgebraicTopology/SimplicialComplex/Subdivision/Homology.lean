@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.Naturality
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.Naturality
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Iterated.Ordered
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.LastVertex.Approximation
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.OrderedChainComplex
 
 /-!
 # Subdivision and simplicial approximation on singular homology

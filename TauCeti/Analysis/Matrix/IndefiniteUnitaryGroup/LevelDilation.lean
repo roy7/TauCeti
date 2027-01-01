@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Matrix.L2OpNorm
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.LevelDilation
 import TauCeti.Analysis.Matrix.EntrywiseOpNorm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Level dilations contract the unipotent Bessel group

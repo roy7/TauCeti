@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Twisted.EquivariantCap
-public import TauCeti.Topology.VectorBundle.Thom.Homology
+import TauCeti.Topology.VectorBundle.Thom.Homology
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Cap
+public import TauCeti.Topology.VectorBundle.EulerClass
 
 /-!
 # The equivariant cap product with a Thom cocycle

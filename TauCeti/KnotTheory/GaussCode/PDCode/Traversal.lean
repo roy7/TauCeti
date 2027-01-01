@@ -11,6 +11,8 @@ public import TauCeti.KnotTheory.PDCode.Visit
 import TauCeti.Logic.Equiv.Fin.Rotate
 import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
 import Mathlib.Logic.Equiv.Bool
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Reading Gauss codes from oriented PD-codes

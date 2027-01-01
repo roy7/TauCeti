@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdjoinRoot.Basic
-public import TauCeti.RingTheory.Grassmannian.Basic
+import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.Grassmannian.Basic
 import TauCeti.Algebra.Polynomial.BigOperators
 import TauCeti.RingTheory.AdjoinRoot.BaseChange
 import TauCeti.RingTheory.Grassmannian.Pi
+public import Mathlib.RingTheory.Grassmannian
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # Diagonal lattices in a polynomial window

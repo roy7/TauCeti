@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Polar.Det
-public import TauCeti.Geometry.Manifold.Morse.Cell.InnerDisc
-public import TauCeti.Geometry.Manifold.Morse.Cell.NegativeDisc
-public import TauCeti.Geometry.Manifold.Morse.Cell.Width
-public import TauCeti.Topology.Category.TopCat.Limits.Homotopy
+import TauCeti.Analysis.InnerProductSpace.Polar.Det
+import TauCeti.Geometry.Manifold.Morse.Cell.InnerDisc
+import TauCeti.Geometry.Manifold.Morse.Cell.NegativeDisc
+import TauCeti.Geometry.Manifold.Morse.Cell.Width
+import TauCeti.Topology.Category.TopCat.Limits.Homotopy
+public import TauCeti.Analysis.InnerProductSpace.Polar.Bounded
+public import TauCeti.Geometry.Manifold.Morse.Cell.Map
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Comparing the characteristic maps of two Morse charts

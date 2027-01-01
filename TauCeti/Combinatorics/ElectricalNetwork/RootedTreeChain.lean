@@ -10,6 +10,9 @@ public import TauCeti.Combinatorics.ElectricalNetwork.UniformSpanningTree
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import TauCeti.Combinatorics.SimpleGraph.TreeStep
 import TauCeti.Probability.MarkovChain.Classification
+import TauCeti.Probability.Kernel.Invariance
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The rooted-tree chain of a network

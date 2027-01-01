@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Algebra.Subalgebra.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Colimits
-public import TauCeti.Algebra.Category.ModuleCat.Limits
-public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import TauCeti.Algebra.Category.ModuleCat.Colimits
+import TauCeti.Algebra.Category.ModuleCat.Limits
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 public import TauCeti.Algebra.Category.ModuleCat.Smooth.Basic
-public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
-public import TauCeti.CategoryTheory.ObjectProperty.Inf
-public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.CategoryTheory.ObjectProperty.Inf
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
+public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
 
 /-!
 # Strict central-character modules

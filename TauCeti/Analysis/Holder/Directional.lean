@@ -5,8 +5,10 @@ Authors: Otis Chodosh, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.CompLinear
-public import TauCeti.Analysis.Holder.Jet.Bounds
+import TauCeti.Analysis.Holder.CompLinear
+import TauCeti.Analysis.Holder.Jet.Bounds
+public import Mathlib.Topology.MetricSpace.Holder
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Reconstructing Hölder jets from directional derivatives

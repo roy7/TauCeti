@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Annulus.Empty
+import TauCeti.KnotTheory.Grid.Commutation.Annulus.Empty
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
+public import TauCeti.KnotTheory.Grid.Commutation.Annulus.Basic
+import TauCeti.KnotTheory.Grid.Rectangle.Annulus.Empty
+import TauCeti.KnotTheory.Grid.Rectangle.Annulus.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Markings in vertical commutation annuli

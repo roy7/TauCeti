@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Asymptotics.NewtonWitness
-public import TauCeti.Analysis.Complex.PowSubstitution
-public import TauCeti.Analysis.Complex.Wirtinger.FlatTorus.SmoothInverse
+import TauCeti.Analysis.Complex.PowSubstitution
+import TauCeti.Analysis.Complex.Wirtinger.FlatTorus.SmoothInverse
 public import TauCeti.Analysis.Normed.Operator.QuadraticCorrection.FiniteModel
 public import TauCeti.RingTheory.Polynomial.PrescribedPowerSums
 import TauCeti.Analysis.Complex.Coordinates
+public import TauCeti.Analysis.Complex.Wirtinger.FlatTorus.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples: normalizations of the reduction near a pseudoholomorphic curve

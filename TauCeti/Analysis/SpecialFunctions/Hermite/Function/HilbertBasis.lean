@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.PolynomialCompleteness
-public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Orthonormal
+import TauCeti.Analysis.InnerProductSpace.PolynomialCompleteness
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Orthonormal
 import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
+public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Lp
+public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.MemLp
+public import Mathlib.Analysis.InnerProductSpace.l2Space
 
 /-!
 # The Hermite functions as a Hilbert basis of `L²(ℝ)`

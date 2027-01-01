@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.Determinant.Prod
 import TauCeti.LinearAlgebra.Matrix.ToLin
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Topology.Instances.Matrix
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Determinants of continuous linear maps read from linear maps

@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.AddCircle
-public import TauCeti.Geometry.Manifold.Morse.AddCircle
-public import TauCeti.Geometry.Manifold.Morse.Persistence
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.AddCircle
+import TauCeti.Geometry.Manifold.Morse.AddCircle
+import TauCeti.Geometry.Manifold.Morse.Persistence
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Algebra.AddCircle
 import TauCeti.Analysis.Calculus.Morse.OneDimensional
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Morse and non-Morse functions on the circle

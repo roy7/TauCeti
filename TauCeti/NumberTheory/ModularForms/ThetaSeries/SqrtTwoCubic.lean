@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Order
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Asymptotics
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Asymptotics
 import Mathlib.Tactic.NormNum.LegendreSymbol
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.OneVariable
 import TauCeti.NumberTheory.ModularForms.ThetaSeries.Cubic
 import TauCeti.NumberTheory.ModularForms.ThetaSeries.Reciprocity
+public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Basic
+public import TauCeti.Algebra.Module.ZLattice.DiscriminantCharacter
+public import TauCeti.Algebra.Module.ZLattice.GaussSum
+public import TauCeti.Algebra.Module.ZLattice.Scaling
 
 /-!
 # Gauss sums and theta series of the lattice `√2 ℤⁿ`

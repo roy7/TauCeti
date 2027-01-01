@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
-public import TauCeti.NumberTheory.LocalField.Unramified.Criterion
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.NumberTheory.LocalField.Unramified.Criterion
+public import TauCeti.NumberTheory.LocalField.Unramified.Basic
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 
 /-!
 # Base change and composita of unramified extensions of local fields

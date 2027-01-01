@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.GaussianSum.Covariance
-public import TauCeti.Analysis.Normed.Module.GaussianSum.WeakTwo
-public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Product
+import TauCeti.Analysis.Normed.Module.GaussianSum.Covariance
+import TauCeti.Analysis.Normed.Module.GaussianSum.WeakTwo
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Product
+public import TauCeti.Analysis.Normed.Module.GaussianSum.Basic
+public import TauCeti.Analysis.Normed.Lp.Weak.Basic
+public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Covariance domination of circular Gaussian sums

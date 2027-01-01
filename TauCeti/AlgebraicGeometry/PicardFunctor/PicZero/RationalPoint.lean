@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.ComponentTorsor.RationalPoint
+import TauCeti.AlgebraicGeometry.PicardFunctor.ComponentTorsor.RationalPoint
 import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.FieldPoint
+public import TauCeti.AlgebraicGeometry.PicardFunctor.ComponentTorsor.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Torsion points of `Pic⁰` over a field with a rational point

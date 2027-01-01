@@ -8,6 +8,8 @@ module
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.D4Six.Glue
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Glue.Decode
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Glue.Table
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The additive span of the printed `D₄⁶` glue words

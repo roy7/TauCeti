@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DecentPoint.GeneralLinear
+import TauCeti.Algebra.AlgebraicGroup.DecentPoint.GeneralLinear
 public import TauCeti.Algebra.AlgebraicGroup.DecentPoint.Newton.Morphism
 public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.CentralMorphism
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Points
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
 
 /-!
 # The central Newton morphism of the `σ`-centralizer of a decent point

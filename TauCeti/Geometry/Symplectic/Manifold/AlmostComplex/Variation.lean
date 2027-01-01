@@ -13,6 +13,7 @@ public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.Flat
 public import Mathlib.Geometry.Manifold.BumpFunction
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 
 /-!
 # Localized variations of smooth almost complex structures at injective points

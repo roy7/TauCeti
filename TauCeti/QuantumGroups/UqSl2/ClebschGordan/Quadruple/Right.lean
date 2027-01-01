@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.UqSl2.ClebschGordan.Pentagon
+import TauCeti.Algebra.Bialgebra.Module.Pi
+import TauCeti.LinearAlgebra.Pi
 
 /-!
 # Full coordinates for the right-associated fourfold signed ladder tensor

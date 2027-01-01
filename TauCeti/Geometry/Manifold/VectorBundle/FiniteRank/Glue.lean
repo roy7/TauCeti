@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.VectorBundle.FiniteRank.Glue
 public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import TauCeti.Geometry.Manifold.ContMDiff.ContinuousLinearEquiv
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Real `C^n` regularity of glued finite-rank cores

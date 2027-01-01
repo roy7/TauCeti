@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Affine
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Affine
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Hom
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.ComplexStructure
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
 
 /-!
 # The complex-linear part of a connection

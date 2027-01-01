@@ -12,6 +12,7 @@ import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Algebra.Order.Floor.Semifield
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Tactic.Ring
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Density of rational points in the standard simplex

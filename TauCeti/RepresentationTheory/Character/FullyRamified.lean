@@ -9,6 +9,8 @@ public import Mathlib.GroupTheory.Index
 public import Mathlib.RepresentationTheory.Character
 import TauCeti.RepresentationTheory.Character.Basic
 import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Fully ramified characters

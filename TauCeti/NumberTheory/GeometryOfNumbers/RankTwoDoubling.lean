@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GeometryOfNumbers.Doubling
+import TauCeti.NumberTheory.GeometryOfNumbers.Doubling
 import TauCeti.NumberTheory.Zsqrtd.GaussianInt
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # A concrete rank-two lattice exercising the geometry-of-numbers engine

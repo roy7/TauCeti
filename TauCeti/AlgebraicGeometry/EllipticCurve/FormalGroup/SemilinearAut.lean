@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.VariableChange
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Twist.Cocycle
 public import TauCeti.RingTheory.FormalGroup.SemilinearAut
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Automorphisms of a Weierstrass curve act on its formal group

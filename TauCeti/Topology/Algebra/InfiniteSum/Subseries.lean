@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Basic.Real.Basic
 public import Mathlib.Topology.Algebra.InfiniteSum.Module
-public import TauCeti.Topology.Algebra.InfiniteSum.NatInt
+import TauCeti.Topology.Algebra.InfiniteSum.NatInt
 import Mathlib.Order.SuccPred.IntervalSucc
 import Mathlib.Tactic.NormNum.Inv
 import Mathlib.Topology.Algebra.IsUniformGroup.Basic

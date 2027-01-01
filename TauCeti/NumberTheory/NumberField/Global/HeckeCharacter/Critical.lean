@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Exponent
 public import TauCeti.NumberTheory.NumberField.Global.InfinityType.Admissible
 
 import TauCeti.RingTheory.FractionalIdeal.Operations
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
 
 /-!
 # Critical Hecke characters

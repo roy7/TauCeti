@@ -7,6 +7,7 @@ module
 
 public import TauCeti.ModelTheory.Infinitary.Polarity
 public import TauCeti.ModelTheory.Infinitary.Satisfiability
+import TauCeti.ModelTheory.LanguageMap
 
 /-!
 # Polarity-preserving elimination of constants from separators

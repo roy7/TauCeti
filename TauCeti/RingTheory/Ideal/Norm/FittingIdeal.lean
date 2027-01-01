@@ -16,6 +16,7 @@ import TauCeti.RingTheory.FittingIdeal.PruferDomain
 import TauCeti.RingTheory.Norm.IntegralRestrict
 import TauCeti.RingTheory.PruferDomain.Dedekind
 import TauCeti.RingTheory.RamificationInertia.Inertia
+import TauCeti.RingTheory.FittingIdeal.BaseChange
 
 /-!
 # Ideal norms and Fitting ideals

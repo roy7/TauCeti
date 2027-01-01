@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Convexity
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Convexity
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Tangential
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Polarization
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Uniqueness
+public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
+import TauCeti.Analysis.InnerProductSpace.Gram.Pair
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
 
 /-!
 # The scalar Jacobi equation on surfaces

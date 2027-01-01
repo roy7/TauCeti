@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
 public import Mathlib.Topology.Homotopy.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Gluing homotopies on weak realizations

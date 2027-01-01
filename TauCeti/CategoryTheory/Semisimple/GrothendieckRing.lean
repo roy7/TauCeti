@@ -9,7 +9,8 @@ public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 public import Mathlib.RingTheory.IntegralClosure.Algebra.Basic
 public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
-public import TauCeti.CategoryTheory.Semisimple.Finrank
+import TauCeti.CategoryTheory.Semisimple.Finrank
+public import TauCeti.CategoryTheory.Semisimple.Multiplicity
 
 /-!
 # The Grothendieck ring of a finite semisimple category

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RootsOfUnity.Descent
+import TauCeti.Analysis.Complex.RootsOfUnity.Descent
 import Mathlib.Analysis.Calculus.FDeriv.Pow
+import Mathlib.Analysis.Complex.OpenMapping
+import TauCeti.RingTheory.RootsOfUnity.PowFiber
+import TauCeti.Analysis.Analytic.Order
+public import Mathlib.Analysis.Analytic.Order
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.RingTheory.RootsOfUnity.Basic
 
 /-!
 # Descent of equivariant functions through `u ↦ u ^ m`

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
-public import TauCeti.Analysis.NonlinearEquations.AffineCovariant
+import TauCeti.Analysis.NonlinearEquations.AffineCovariant
 import TauCeti.Analysis.Calculus.MeanValue.Quadratic
+public import TauCeti.Analysis.Calculus.Newton
 
 /-!
 # Predictors for continuation methods

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.CategoryTheory.Cutoff
 public import TauCeti.Topology.CategoryTheory.Groupoid.Effective.Topology
+import Mathlib.Data.EReal.Inv
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Cutoff functions of the effective quotient

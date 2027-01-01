@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.UpperTriangular
+import TauCeti.Algebra.AlgebraicGroup.Solvable.UpperTriangular
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.MaximalTorus
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.Basic
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Reductive
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Basic
 
 /-!
 # The positive short-root G₂ subgroup over 𝔽₃ is a Borel candidate

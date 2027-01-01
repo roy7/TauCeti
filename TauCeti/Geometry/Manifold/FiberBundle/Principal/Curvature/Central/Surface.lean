@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central
 
 import TauCeti.Geometry.Manifold.DeRham.Integration.Bijective
 import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The central curvature level of a principal bundle over a closed surface

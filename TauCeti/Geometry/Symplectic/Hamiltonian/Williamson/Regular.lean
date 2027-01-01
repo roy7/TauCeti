@@ -12,6 +12,9 @@ import Mathlib.LinearAlgebra.Semisimple
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Splitting
 import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Toral
+import TauCeti.Geometry.Symplectic.ExistsCompatible
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Regular elements of nondegenerate families and Williamson's classification

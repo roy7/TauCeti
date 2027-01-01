@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.PointConjugation
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Semilinear.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Weight
+import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Weight
 public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.BaseChange
 public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
 public import TauCeti.RingTheory.Isocrystal.SlopeSpace.Basic
@@ -27,6 +27,9 @@ import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
 import TauCeti.LinearAlgebra.Submodule.EqOn
 import TauCeti.Order.SupIndep
 import TauCeti.RingTheory.TensorProduct.Maps
+public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
+import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.Algebra.Coalgebra.BaseChange
 
 /-!
 # The Newton morphism of a point

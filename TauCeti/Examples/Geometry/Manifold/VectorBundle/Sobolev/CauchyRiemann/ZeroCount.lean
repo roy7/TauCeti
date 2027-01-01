@@ -7,9 +7,17 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Regularity
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.ZeroCount
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.ZeroCount
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Morrey
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Perturbation.Basic
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Lie.OfAssociative
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Closed Cauchy–Riemann kernel multiplicities on the complex sphere

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DedekindDomain.FiniteAdeleRing
-public import TauCeti.Topology.Algebra.RestrictedProduct.Units
+import TauCeti.Topology.Algebra.RestrictedProduct.Units
 import Mathlib.Topology.Algebra.Group.Units
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place

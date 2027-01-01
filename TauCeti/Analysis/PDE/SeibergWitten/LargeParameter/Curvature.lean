@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+import TauCeti.Analysis.InnerProductSpace.AlternatingForm
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.PositiveCone
 public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Mass
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.Analysis.Real.Sqrt
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Pointwise curvature bounds for the large-parameter Seiberg–Witten equations

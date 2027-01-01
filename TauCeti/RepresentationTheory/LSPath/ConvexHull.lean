@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Barycenter
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Barycenter
 public import TauCeti.RepresentationTheory.LSPath.Reparametrization
 import Mathlib.Tactic.Linarith
+public import Mathlib.LinearAlgebra.RootSystem.WeylGroup
+public import Mathlib.Analysis.Convex.Hull
 
 /-!
 # Paths with slopes in a set stay in its scaled convex hull

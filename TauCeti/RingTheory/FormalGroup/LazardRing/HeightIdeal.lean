@@ -10,12 +10,12 @@ public import TauCeti.RingTheory.FormalGroup.Height.Regular
 public import TauCeti.RingTheory.FormalGroup.LazardRing.Polynomial
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.RingTheory.ZMod
-public import TauCeti.RingTheory.FormalGroup.LazardRing.NSMul
+import TauCeti.RingTheory.FormalGroup.LazardRing.NSMul
 import TauCeti.RingTheory.MvPolynomial.Triangular
 public import Mathlib.LinearAlgebra.TensorProduct.Basic
 public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 public import Mathlib.RingTheory.Localization.AtPrime.Basic
-public import TauCeti.RingTheory.FormalGroup.Height.Ideal
+import TauCeti.RingTheory.FormalGroup.Height.Ideal
 import Mathlib.Data.ZMod.QuotientRing
 import Mathlib.RingTheory.Localization.Ideal
 import Mathlib.RingTheory.Regular.Flat
@@ -23,6 +23,14 @@ import Mathlib.RingTheory.TensorProduct.MvPolynomial
 import Mathlib.RingTheory.TensorProduct.Quotient
 import TauCeti.Algebra.MvPolynomial.Variables
 import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.RingTheory.FormalGroup.NSMul.BaseChange
+import TauCeti.RingTheory.MvPowerSeries.Basic
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Primality, polynomial quotients, and regularity of the Lazard height ideals

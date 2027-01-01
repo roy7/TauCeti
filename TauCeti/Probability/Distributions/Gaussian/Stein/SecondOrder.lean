@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Stein.Classes
+import TauCeti.Probability.Distributions.Gaussian.Stein.Classes
 public import TauCeti.Probability.Distributions.Gaussian.Stein.Factor
-public import TauCeti.Probability.Distributions.Gaussian.Stein.Wasserstein
+import TauCeti.Probability.Distributions.Gaussian.Stein.Wasserstein
 import TauCeti.Analysis.Calculus.MeanValue.PolynomialGrowth
 import TauCeti.Probability.Distributions.Gaussian.Integrable
 import TauCeti.Probability.Distributions.Gaussian.Stein.Variance
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # Second-order Poincaré inequalities

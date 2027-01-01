@@ -7,7 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Bicategory.Functor.LocallyDiscrete
 public import Mathlib.CategoryTheory.Core
-public import TauCeti.CategoryTheory.Bicategory.Adjunction.LocallyDiscrete
+import TauCeti.CategoryTheory.Bicategory.Adjunction.LocallyDiscrete
+public import Mathlib.CategoryTheory.Bicategory.Adjunction.Basic
 
 /-!
 # Proarrow equipments

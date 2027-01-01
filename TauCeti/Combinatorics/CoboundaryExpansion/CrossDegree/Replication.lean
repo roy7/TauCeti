@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.Cochain
+import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.Cochain
 public import TauCeti.Combinatorics.CoboundaryExpansion.Replication
+import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.Basic
+public import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.CheegerConstant
 
 /-!
 # Cross-degree replication and `Fin 4` seed evaluations

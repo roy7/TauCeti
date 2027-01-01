@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Combinatorics.Enumerative.ExponentialStructure
+import TauCeti.Order.Partition.Finpartition
 
 /-!
 # Chains are not an exponential structure

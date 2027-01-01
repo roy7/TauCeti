@@ -7,9 +7,11 @@ module
 
 public import Mathlib.RingTheory.PowerSeries.Ideal
 public import Mathlib.RingTheory.PowerSeries.Inverse
-public import TauCeti.RingTheory.Flat.AdicComplete
-public import TauCeti.RingTheory.Flat.TorsionFree
-public import TauCeti.RingTheory.PowerSeries.Ideal
+import TauCeti.RingTheory.Flat.AdicComplete
+import TauCeti.RingTheory.Flat.TorsionFree
+import TauCeti.RingTheory.PowerSeries.Ideal
+public import Mathlib.RingTheory.Flat.Basic
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # Flat modules over power series over a discrete valuation ring

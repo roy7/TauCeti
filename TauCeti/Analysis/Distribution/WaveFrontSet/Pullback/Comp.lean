@@ -11,6 +11,9 @@ import TauCeti.Analysis.InnerProductSpace.ProdL2
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Topology.Algebra.Monoid
 import TauCeti.Topology.Separation.Regular
+import TauCeti.Analysis.Distribution.WaveFrontSet.Submersion
+import TauCeti.Analysis.Calculus.BumpFunction.Convolution
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Composition of pullbacks of distributions

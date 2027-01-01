@@ -7,9 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
 public import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple
-public import TauCeti.AlgebraicGeometry.Morphisms.Contraction.BaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.Contraction.BaseChange
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Proper.Fiber.Vanishing
 import TauCeti.RingTheory.RingHom.Flat
+public import TauCeti.AlgebraicGeometry.Morphisms.Contraction.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Stalk
 
 /-!
 # Base change of a contraction, by conditions on the fibres

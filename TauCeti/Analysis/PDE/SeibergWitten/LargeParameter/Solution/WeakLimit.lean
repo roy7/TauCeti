@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Solution.Symplectic
-public import TauCeti.Geometry.Manifold.Current.Boundary
-public import TauCeti.Geometry.Manifold.Current.Mass.FormCurrent
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Solution.Symplectic
+import TauCeti.Geometry.Manifold.Current.Boundary
+import TauCeti.Geometry.Manifold.Current.Mass.FormCurrent
 public import Mathlib.MeasureTheory.Measure.FiniteMeasure
 public import Mathlib.MeasureTheory.Measure.Hausdorff
 public import Mathlib.Topology.MetricSpace.Closeds
@@ -20,6 +20,16 @@ import TauCeti.Geometry.Manifold.Current.Mass.WeakLimit
 import TauCeti.MeasureTheory.Measure.FiniteMeasure.LowerDensity
 import TauCeti.MeasureTheory.Measure.FiniteMeasure.UpperDensity
 import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
+public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Solution.Basic
+public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.Energy
+public import TauCeti.Geometry.Manifold.Current.FormCurrent
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
+public import TauCeti.Geometry.Manifold.Current.Mass
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Weak limits of large-parameter solutions on a closed symplectic four-manifold

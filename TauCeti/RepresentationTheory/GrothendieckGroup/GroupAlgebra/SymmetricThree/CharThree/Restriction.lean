@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.CharThree.Simple
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.Stabilizer
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Restriction
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Restriction
 
 /-!
 # Restriction detects virtual S₃ modules in characteristic three

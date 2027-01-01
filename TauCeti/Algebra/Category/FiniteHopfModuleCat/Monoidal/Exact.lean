@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Exact
 public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Monoidal.Basic
-public import TauCeti.Algebra.Category.HopfModuleCat.Exact
+import TauCeti.Algebra.Category.HopfModuleCat.Exact
+public import TauCeti.CategoryTheory.Exact.Monoidal
 
 /-!
 # Exact tensoring in the native finite bialgebra-module category

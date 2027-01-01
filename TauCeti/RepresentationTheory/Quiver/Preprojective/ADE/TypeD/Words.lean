@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.Basic
 import all TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.Basic
 public import TauCeti.RingTheory.Idempotents.Corner.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+public import TauCeti.Algebra.Ring.LadderValley
+public import TauCeti.Combinatorics.SimpleGraph.Finite
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
 
 /-!
 # Corner words for the type-`D` preprojective algebra

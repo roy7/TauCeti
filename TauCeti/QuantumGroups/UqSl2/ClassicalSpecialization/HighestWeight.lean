@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.HighestWeight
+import TauCeti.Algebra.Lie.Sl2.HighestWeight
 public import TauCeti.QuantumGroups.UqSl2.ClassicalSpecialization.Basic
+public import TauCeti.Algebra.Lie.Sl2.DiagonalCartan
+public import TauCeti.Algebra.Lie.HighestWeight.Verma
+import TauCeti.Algebra.Lie.HighestWeight.Irreducible
 
 /-!
 # The classical specialization of `L_m^+` as the irreducible highest weight module `L(m)`

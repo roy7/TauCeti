@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.CrossProduct
-public import TauCeti.Algebra.Lie.E6.Minuscule.SeedCoordinates
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.CrossProduct
+import TauCeti.Algebra.Lie.E6.Minuscule.SeedCoordinates
 
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.TorusCentralizer.Basic
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.TorusCentralizer.Basic
+public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.GroupScheme
+import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Generators
+import TauCeti.Algebra.Group.Subgroup.Centralizer
 
 /-!
 # The doubled type-E6 weight torus and its maximality on field-valued points

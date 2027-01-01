@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.ConstSMul
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.ConstSMul
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartComponent
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundleMap
-public import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM.Complex
+import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM.Complex
+import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
 
 /-!
 # Complex scalars on bundle tests and on distributional sections

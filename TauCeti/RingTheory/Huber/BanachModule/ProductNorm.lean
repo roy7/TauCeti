@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.Huber.BanachModule.ProductSeminorm
 import Mathlib.Analysis.Normed.Group.Completion
 import TauCeti.Analysis.Normed.Group.CompatibleNorm
+import Mathlib.Topology.Algebra.UniformField
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The completed nonarchimedean product seminorm and norm

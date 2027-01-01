@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LyapunovForm.Hyperbolic
-public import TauCeti.Analysis.Normed.Operator.Compact.Estimate
-public import TauCeti.Analysis.ODE.EnergyEstimate.Cokernel
-public import TauCeti.Analysis.ODE.EnergyEstimate.Global
+import TauCeti.Analysis.InnerProductSpace.LyapunovForm.Hyperbolic
+import TauCeti.Analysis.Normed.Operator.Compact.Estimate
+import TauCeti.Analysis.ODE.EnergyEstimate.Cokernel
+import TauCeti.Analysis.ODE.EnergyEstimate.Global
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.ODE.TrajectoryOperator.DegenerateLimit
 import TauCeti.Analysis.ODE.TrajectoryOperator.Kernel
+import TauCeti.Analysis.ODE.EnergyEstimate.Sobolev
+public import TauCeti.Analysis.InnerProductSpace.LyapunovForm.Basic
+public import TauCeti.Analysis.ODE.TrajectoryOperator
+import TauCeti.Analysis.Sobolev.GraphStep.LocalCompactness
+import TauCeti.Analysis.Fredholm.ClosedRange
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The trajectory operator with hyperbolic limits

@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Probability.Distributions.Binomial
 public import Mathlib.Probability.Distributions.SetBernoulli
-public import TauCeti.Probability.Distributions.Bernoulli.Uniform
+import TauCeti.Probability.Distributions.Bernoulli.Uniform
 public import TauCeti.Probability.StochasticOrder.UpperSets
 import Mathlib.Probability.Independence.InfinitePi
 import Mathlib.MeasureTheory.MeasurableSpace.NCard
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Probability.Independence.Map
 import TauCeti.Probability.Process.Tail.InfinitePi
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!
 # Bernoulli random sets

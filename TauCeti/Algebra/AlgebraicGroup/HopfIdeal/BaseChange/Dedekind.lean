@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.Free
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.SchematicClosure
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.Free
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.SchematicClosure
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.SchematicClosure
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Generic fibres of generated subgroup schemes over a Dedekind domain

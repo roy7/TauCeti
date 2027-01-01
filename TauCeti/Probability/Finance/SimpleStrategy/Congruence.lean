@@ -11,6 +11,7 @@ import Mathlib.LinearAlgebra.Lagrange
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.MeasureTheory.Measure.Prod
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Representation independence of elementary trading gains

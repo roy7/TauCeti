@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Algebraic.Fan.LeastCone
-public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Torus
+import TauCeti.Geometry.Toric.Algebraic.Fan.LeastCone
+import TauCeti.Geometry.Toric.Analytic.Fan.Map.Torus
+public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Basic
+public import TauCeti.Geometry.Toric.Analytic.Fan.Orbit.Basic
 
 /-!
 # Orbit and affine-chart preimages under toric maps

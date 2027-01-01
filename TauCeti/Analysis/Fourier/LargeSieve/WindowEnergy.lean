@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.LargeSieve.Basic
-public import TauCeti.MeasureTheory.Integral.SlidingWindow
+import TauCeti.Analysis.Fourier.LargeSieve.Basic
+import TauCeti.MeasureTheory.Integral.SlidingWindow
+public import Mathlib.Analysis.Complex.Circle
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Energy of short sums in the logarithmic coordinate

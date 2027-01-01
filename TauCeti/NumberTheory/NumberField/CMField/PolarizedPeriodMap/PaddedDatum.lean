@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.AppellHumbert.Translation
+import TauCeti.Analysis.Complex.AppellHumbert.Translation
 public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap
 import TauCeti.Analysis.Complex.AppellHumbert.Frobenius
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice

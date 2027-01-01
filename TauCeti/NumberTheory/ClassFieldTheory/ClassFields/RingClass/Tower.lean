@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.Field
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Overorder
+import TauCeti.NumberTheory.NumberField.Global.Orders.Overorder
 import TauCeti.NumberTheory.NumberField.Embeddings
+public import TauCeti.NumberTheory.NumberField.Global.Orders.Functoriality
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Restriction in the tower of ring class fields

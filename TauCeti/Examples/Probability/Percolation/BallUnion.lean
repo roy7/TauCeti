@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Percolation.BallUnion.Cluster
+import TauCeti.Probability.Percolation.BallUnion.Cluster
 public import TauCeti.Probability.Percolation.BallUnion.BooleanLaw
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace

@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.IntegralLattice.Scaling
 public import TauCeti.LinearAlgebra.IntegralLattice.Ideals
 import TauCeti.Algebra.QuadraticDiscriminant
 import TauCeti.LinearAlgebra.Basis.Expansion
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Binary norm forms of integral lattices

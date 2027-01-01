@@ -5,8 +5,8 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Borel.Conjugacy.Containment
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.IdentityComponent
+import TauCeti.Algebra.AlgebraicGroup.Borel.Conjugacy.Containment
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.IdentityComponent
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Scheme
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer
 public import Mathlib.RingTheory.KrullDimension.Basic
@@ -14,6 +14,16 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Solvability
 import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.StabilizerDimension
 import TauCeti.Algebra.AlgebraicGroup.Smooth.PerfectField
 import TauCeti.RingTheory.KrullDimension.Quotient
+import TauCeti.Algebra.AlgebraicGroup.Borel.Subgroup
+public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Reduction
+import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The dimension bound for solvable closed subgroups

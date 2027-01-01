@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Contraction
-public import TauCeti.LinearAlgebra.Dimension.Submodule
+import TauCeti.LinearAlgebra.Dimension.Submodule
 public import TauCeti.RepresentationTheory.Continuous.Conjugate
-public import TauCeti.RepresentationTheory.Continuous.Schur
+import TauCeti.RepresentationTheory.Continuous.Schur
 public import TauCeti.RepresentationTheory.Continuous.Square.Basic
+import TauCeti.Analysis.InnerProductSpace.Isometry
 
 /-!
 # The invariant tensors of an irreducible unitary representation are at most a line

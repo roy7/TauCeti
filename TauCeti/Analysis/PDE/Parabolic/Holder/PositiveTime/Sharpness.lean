@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Parabolic.Holder.CauchyPotential
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Restriction
+import TauCeti.Analysis.PDE.Parabolic.Holder.Restriction
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.Holder.Trigonometric
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weight of the positive-time Schauder estimate is sharp

@@ -11,6 +11,7 @@ public import Mathlib.Topology.ContinuousMap.Compact
 import TauCeti.Analysis.Sobolev.Local.Morrey.HalfDisc.Higher
 import Mathlib.Analysis.Normed.Operator.Banach
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Morrey's embedding for Sobolev sections over surfaces with boundary

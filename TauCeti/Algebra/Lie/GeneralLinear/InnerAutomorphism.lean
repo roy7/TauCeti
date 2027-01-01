@@ -12,6 +12,7 @@ import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.Algebra.Lie.AdjointAction.Basic
 import TauCeti.Algebra.Lie.GeneralLinear.Basic
 import TauCeti.LinearAlgebra.Matrix.Transvection.Basic
+import TauCeti.Data.Matrix.Basis
 
 /-!
 # Conjugation by an invertible matrix is an inner automorphism of `𝔤𝔩ₙ`

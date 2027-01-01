@@ -15,6 +15,7 @@ import Mathlib.CategoryTheory.Adjunction.Limits
 import TauCeti.CategoryTheory.Endomorphism
 import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 import Mathlib.RingTheory.HopkinsLevitzki
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Recognizing indecomposable objects from their endomorphisms

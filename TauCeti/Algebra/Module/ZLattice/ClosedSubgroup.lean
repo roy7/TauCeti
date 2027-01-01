@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
-public import TauCeti.Topology.Algebra.Module.CoordAddSubgroup
+import TauCeti.Topology.Algebra.Module.CoordAddSubgroup
 import TauCeti.Algebra.Module.ZLattice.Cylinder
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.Basis.SumExtend
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.Module.DiscreteSubgroup
+public import TauCeti.LinearAlgebra.Basis.CoordAddSubgroup
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Topology.Instances.AddCircle.Real
+import Mathlib.Topology.Algebra.Module.Equiv.Pi
 
 /-!
 # Closed subgroups of a finite-dimensional real space

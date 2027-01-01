@@ -16,6 +16,73 @@ public import TauCeti.Data.ZMod.Nilpotent
 public import TauCeti.NumberTheory.NumberField.WorkedExamples.SqrtNegFive.Projective
 public import TauCeti.RingTheory.KrullSchmidt.Ideal
 public import TauCeti.RingTheory.Ideal.IsPrincipal
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import TauCeti.NumberTheory.NumberField.WorkedExamples.SqrtNegFive.ClassNumber
+import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
+import TauCeti.NumberTheory.NumberField.Discriminant.OfIntegralBasis
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.QuadraticAlgebra
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import TauCeti.FieldTheory.Trace
+import TauCeti.NumberTheory.NumberField.Internal.QuadraticIntegralBasis
+import TauCeti.LinearAlgebra.Matrix.Idempotent.Equivalence
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Invertible
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Ring
+import TauCeti.CategoryTheory.GrothendieckGroup.Split.Zero
+import TauCeti.LinearAlgebra.InvariantBasisNumber
+import TauCeti.CategoryTheory.Exact.Bicartesian
+import TauCeti.CategoryTheory.Abelian.CommSq.Basic
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.Algebra.Order.Ring.Units
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.Algebra.Order.Ring.Square
+import TauCeti.Data.ZMod.IntUnitsPower
+import TauCeti.GroupTheory.Index.Indicator
+import TauCeti.CategoryTheory.Preadditive.Endomorphism
+import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
+import TauCeti.Algebra.Category.ModuleCat.Quotient
+import TauCeti.CategoryTheory.GrothendieckGroup.ProjectiveResolution
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Sum
+import TauCeti.Algebra.Category.FGModuleCat.Zero
+import TauCeti.Algebra.Homology.ShortComplex.Opposite
+import TauCeti.CategoryTheory.Preadditive.Mono
+import TauCeti.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.Algebra.Module.Projective.FreeComplement
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.Limits.Shapes.Kernels
+import TauCeti.Algebra.Module.GradedModule.Quotient
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Pi
+import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.RingTheory.LocalRing.Module
+import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.RingTheory.LocalRing.Residue
+import TauCeti.Algebra.Module.SpanRank
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.GroupTheory.Index.Basic
+import TauCeti.Data.List.ProdOfFn
+import TauCeti.LinearAlgebra.TensorProduct.Decomposition
+import TauCeti.LinearAlgebra.Matrix.ToLin
+import TauCeti.LinearAlgebra.ExtendByZero
+import TauCeti.LinearAlgebra.Dual.Lemmas
+import TauCeti.LinearAlgebra.Pi
+import TauCeti.Algebra.Group.Equiv.Pi
+import TauCeti.Data.Finset.Pi
+import TauCeti.Logic.Function.Extend
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.Logic.Equiv.Pi
+import TauCeti.Algebra.Ring.Units
+import TauCeti.Data.Matrix.Mul
+import TauCeti.Algebra.Module.Submodule.Pointwise
+import TauCeti.Algebra.Ring.Pi
+import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import TauCeti.LinearAlgebra.Submodule.Independent
 
 /-!
 # Tests: Krull-Schmidt categories on `ℤ/p²ℤ`, `ℤ` and `ℤ[√-5]`

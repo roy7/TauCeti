@@ -14,6 +14,7 @@ public import TauCeti.Geometry.Manifold.ConnectedSum.Basic
 import Mathlib.Topology.DiscreteSubset
 import TauCeti.Analysis.Normed.Module.Connected
 import TauCeti.Topology.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compactness and connectedness of the connected sum

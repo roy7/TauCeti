@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.DegreeTwo
-public import TauCeti.Topology.FiberBundle.Prod
+import TauCeti.Topology.FiberBundle.Prod
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.Whitney
+import TauCeti.Topology.VectorBundle.Orientation.Complex.Whitney
 public import TauCeti.Topology.VectorBundle.Pi
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Euler class of a direct sum of complex line bundles

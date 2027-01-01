@@ -10,6 +10,7 @@ import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Algebra.Module.Submodule.DegreeShift
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Torus
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.DividedPower
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Divided powers on the weight spaces of type-1 modules

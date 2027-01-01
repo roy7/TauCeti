@@ -11,6 +11,7 @@ import TauCeti.Algebra.Order.Interval.Increment
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.Probability.Martingale.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Elementary Walsh integrals

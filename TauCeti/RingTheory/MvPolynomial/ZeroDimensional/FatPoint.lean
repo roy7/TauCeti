@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Nullstellensatz
-public import TauCeti.RingTheory.MvPolynomial.Groebner.PurePower
+import TauCeti.RingTheory.MvPolynomial.Groebner.PurePower
 public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Multiplicity
 import TauCeti.Algebra.MvPolynomial.ConstantCoeff
 import TauCeti.RingTheory.Adjoin.Polynomial.Basic
@@ -15,6 +15,7 @@ import TauCeti.RingTheory.MvPolynomial.Ideal.Point
 import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.InfinitelyManyVariables
 import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Shape
 import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.SquaresOfVariables
+public import TauCeti.RingTheory.MvPolynomial.Groebner.Reduced
 
 /-!
 # Fat points at the origin

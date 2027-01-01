@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.HopfAlgebra.Star
-public import TauCeti.Algebra.Star.ConjOpposite
+import TauCeti.Algebra.HopfAlgebra.Star
+import TauCeti.Algebra.Star.ConjOpposite
 public import TauCeti.QuantumGroups.UqSl2.Antipode
+public import TauCeti.Algebra.Coalgebra.Star
 
 /-!
 # The compact real form of `U_q(sl₂)`

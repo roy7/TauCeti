@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.HyperplaneArrangement.Whitney
+import TauCeti.Combinatorics.HyperplaneArrangement.Whitney
 import TauCeti.Data.Finset.Basic
+public import TauCeti.Combinatorics.HyperplaneArrangement.Basic
 
 /-!
 # Deleting a repeated hyperplane

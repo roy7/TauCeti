@@ -8,6 +8,8 @@ module
 public import Mathlib.RingTheory.DedekindDomain.SInteger
 public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
 import TauCeti.NumberTheory.NumberField.Kummer.Ramification
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Roots of units and of `S`-units in `K_S`

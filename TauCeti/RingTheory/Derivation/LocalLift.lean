@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Derivation.Localization
-public import TauCeti.RingTheory.Kaehler.Conormal
+import TauCeti.RingTheory.Kaehler.Conormal
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.RingTheory.LocalProperties.Projective
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Lifting local residue functionals to global derivations

@@ -17,6 +17,7 @@ import TauCeti.Algebra.Category.Ring.TestRing.Envelope
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Dense
 import TauCeti.CategoryTheory.Comma.Arrow.FunctorCategory
 import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic
+import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 
 /-!
 # Functors on rings over which cohomology is continuous

@@ -8,8 +8,10 @@ module
 public import Mathlib.Geometry.Manifold.VectorField.Pullback
 public import TauCeti.Geometry.Manifold.Lorentzian.Restriction
 public import TauCeti.Geometry.Manifold.Lorentzian.TimeOrientation
-public import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
+import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Pullback
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pulling back Lorentzian metrics and time orientations

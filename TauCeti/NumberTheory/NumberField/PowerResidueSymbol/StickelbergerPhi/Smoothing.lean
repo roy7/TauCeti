@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.StickelbergerPhi.Relation
+import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.StickelbergerPhi.Relation
 import Mathlib.NumberTheory.LegendreSymbol.Complex
 import TauCeti.Data.Nat.GCD
 import TauCeti.NumberTheory.MulChar.Basic
 import TauCeti.NumberTheory.NumberField.NarrowClassGroup.CoprimeRepresentative
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Embeddings
+public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.StickelbergerPhi.Basic
+public import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
+import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Positive smoothing of Gauss sums and Stickelberger annihilation

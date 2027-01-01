@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomSums.GaussianC0
-public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Modulus
-public import TauCeti.Probability.RandomSums.BoundedSeries
+import TauCeti.Probability.RandomSums.GaussianC0
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Modulus
+import TauCeti.Probability.RandomSums.BoundedSeries
 import Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality
 import TauCeti.Probability.Distributions.Gaussian.ComplexScalar
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Moments
@@ -15,6 +15,11 @@ import TauCeti.Probability.Distributions.Gaussian.Symmetry
 import TauCeti.Probability.Independence.BorelCantelli
 import Mathlib.Analysis.PSeries
 import TauCeti.Probability.Distributions.Exponential.Basic
+public import TauCeti.Probability.IndependentSeries.PartialSum
+public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Circular Gaussian truncations and copies of `c₀`

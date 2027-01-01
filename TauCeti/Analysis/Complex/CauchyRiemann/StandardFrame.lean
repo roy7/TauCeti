@@ -12,6 +12,9 @@ public import Mathlib.Analysis.Normed.Ring.Units
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Sobolev.Local.ChainRule
 import TauCeti.Analysis.Sobolev.Local.Multiplication
+import TauCeti.Analysis.Sobolev.W1p.Mixed.Leibniz
+import TauCeti.Analysis.Sobolev.Local.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Reducing a variable complex structure to the standard one

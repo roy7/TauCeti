@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Pivotal
-public import TauCeti.QuantumGroups.RootOfUnity.QuantumDimension.Trace
+import TauCeti.QuantumGroups.RootOfUnity.QuantumDimension.Trace
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Trace
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Graded
+public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.TwoRho
+public import TauCeti.QuantumGroups.RootOfUnity.QuantumDimension
+public import TauCeti.Algebra.Module.GradedModule.FormalCharacter
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The spherical category of type-1 modules

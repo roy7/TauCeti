@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.ThreePoleSphere.HomotopyClass
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capped.Sphere
+import TauCeti.Geometry.Symplectic.Floer.Cap.ThreePoleSphere.HomotopyClass
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capped.Sphere
 import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Basic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capped
+public import TauCeti.Geometry.Symplectic.Floer.SphericalPeriodGroup.Sphere
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped
+public import TauCeti.Geometry.Symplectic.Floer.Cap.ThreePoleSphere
+import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Floer spheres of the comparison family

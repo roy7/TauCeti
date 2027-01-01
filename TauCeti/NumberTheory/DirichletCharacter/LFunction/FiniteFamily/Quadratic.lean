@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.FiniteFamily.BoundedConductor
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.FiniteFamily.BoundedConductor
 import TauCeti.NumberTheory.DirichletCharacter.Quadratic.LocalFactor
+public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
 
 /-!
 # A uniform lower bound near one for quadratic Dirichlet L-functions

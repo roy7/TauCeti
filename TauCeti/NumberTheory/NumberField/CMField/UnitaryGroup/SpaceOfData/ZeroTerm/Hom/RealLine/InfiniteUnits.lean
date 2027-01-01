@@ -7,7 +7,9 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.RealLine.MixedModel
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.RealLine.Embedding
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates.InfiniteUnits
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates.InfiniteUnits
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.InfiniteUnits
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The real line models on the infinite ideles

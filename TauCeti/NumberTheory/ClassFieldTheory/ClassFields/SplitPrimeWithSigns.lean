@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.Cyclotomic.Basic
 public import Mathlib.NumberTheory.NumberField.CMField
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Embeddings
 import TauCeti.NumberTheory.Chebotarev.Density.NormCongruence
 import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.Splitting
@@ -20,6 +20,8 @@ import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 import TauCeti.NumberTheory.NumberField.SignApproximation
 import TauCeti.NumberTheory.NumberField.SplitsCompletely.CMField
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Split primes with prescribed signs

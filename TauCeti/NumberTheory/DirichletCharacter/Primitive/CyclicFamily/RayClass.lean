@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.DirichletCharacter.Primitive.CyclicFamily.Bas
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.RayClass
 public import Mathlib.Data.Finsupp.Order
 import Mathlib.Algebra.BigOperators.Finsupp.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Cyclic families viewed as ray class characters of ℚ

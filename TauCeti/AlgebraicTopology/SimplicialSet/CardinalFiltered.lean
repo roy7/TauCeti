@@ -8,9 +8,12 @@ module
 public import Mathlib.AlgebraicTopology.SimplicialSet.Monoidal
 public import Mathlib.Order.Bounds.Defs
 public import Mathlib.SetTheory.Cardinal.HasCardinalLT
-public import TauCeti.AlgebraicTopology.SimplicialSet.Discrete
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Coslice
-public import TauCeti.CategoryTheory.Presentable.IsCardinalFiltered
+import TauCeti.AlgebraicTopology.SimplicialSet.Discrete
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Coslice
+import TauCeti.CategoryTheory.Presentable.IsCardinalFiltered
+public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Preorder
+public import Mathlib.CategoryTheory.Presentable.IsCardinalFiltered
 
 /-!
 # Cardinal filtered simplicial sets

@@ -15,6 +15,8 @@ import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.LinearAlgebra.End.OrbitType.Charpoly
 import TauCeti.LinearAlgebra.End.OrbitType.Realization
 import TauCeti.RingTheory.Polynomial.Monic.CycleIndex
+import TauCeti.Algebra.Polynomial.Module.AEval
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The cycle index of the matrix algebra over a finite field

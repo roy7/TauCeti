@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.KrullDimension
-public import TauCeti.RingTheory.GradedAlgebra.HilbertSeries
+import TauCeti.RepresentationTheory.SymmetricAlgebra.KrullDimension
+import TauCeti.RingTheory.GradedAlgebra.HilbertSeries
 import Mathlib.RingTheory.KrullDimension.Field
 import Mathlib.RingTheory.KrullDimension.Polynomial
 import Mathlib.RingTheory.AlgebraicIndependent.Basic
 import TauCeti.LinearAlgebra.SymmetricAlgebra.KrullDimension
 import TauCeti.RingTheory.GradedAlgebra.AlgebraicIndependent
 import TauCeti.RingTheory.GradedAlgebra.Subalgebra
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+import TauCeti.RingTheory.PowerSeries.ProdOneSubXPow
+public import Mathlib.RingTheory.PowerSeries.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Degrees of basic invariants

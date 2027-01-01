@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Datum
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootLattice
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The weight lattice of a Chevalley datum of type F₄

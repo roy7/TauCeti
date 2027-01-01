@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.ModularCurve.KatzMazurQuotient.Free
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.FamilyOverFlat
 import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.Existence
 import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.FlatBaseChange
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Quotients of affine moduli problems by finite groups

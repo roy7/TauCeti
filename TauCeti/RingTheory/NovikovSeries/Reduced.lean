@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Nilpotent.Basic
-public import TauCeti.Algebra.MonoidAlgebra.Reduced
-public import TauCeti.RingTheory.NovikovSeries.LeadingTerm
+import TauCeti.Algebra.MonoidAlgebra.Reduced
+import TauCeti.RingTheory.NovikovSeries.LeadingTerm
+public import TauCeti.RingTheory.NovikovSeries.Multiplication
 
 /-!
 # Reduced Novikov rings

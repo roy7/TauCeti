@@ -8,6 +8,8 @@ module
 public import TauCeti.LinearAlgebra.IntegralLattice.K3Lattice.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.Divisibility
 import TauCeti.LinearAlgebra.IntegralLattice.Even
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Disjoint roots and the Enriques anti-invariant lattice

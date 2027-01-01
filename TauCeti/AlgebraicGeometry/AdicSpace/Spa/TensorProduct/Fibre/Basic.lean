@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Points
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Points
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.DenseRange
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Rational.Basic
 import TauCeti.RingTheory.Huber.TensorProduct.Fraction
+public import TauCeti.RingTheory.Huber.TensorProduct.Pair
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.HuberPair
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Adic spectra of completed tensor products as subspaces

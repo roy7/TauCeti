@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Index
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.AbelianDeformation.Comparison
+import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Index
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.AbelianDeformation.Comparison
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.AbelianDeformation
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import TauCeti.Geometry.Manifold.DeRham.DegreeZero
+import TauCeti.Algebra.Module.LinearMap.Index
+public import Mathlib.Algebra.Module.LinearMap.Index
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # The index of the abelian deformation operator of a `Spinᶜ` structure

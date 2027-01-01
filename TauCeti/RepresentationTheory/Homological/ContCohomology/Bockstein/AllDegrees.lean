@@ -9,6 +9,8 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.Bockstein.
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Bockstein.Integral
 import TauCeti.RepresentationTheory.Homological.ContCohomology.ConnectingMapComparison
 import TauCeti.RepresentationTheory.Homological.ContCohomology.DeltaNaturality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.ConnectingMap
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cyclic Bocksteins in every degree

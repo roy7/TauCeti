@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Analysis.Convex.Intrinsic
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.Convex.FenchelRockafellar
+import TauCeti.Analysis.Convex.FenchelRockafellar
 public import TauCeti.Analysis.Convex.InfimalConvolution
 
 import TauCeti.Analysis.Convex.Conjugate.InnerProduct
 import TauCeti.Analysis.Convex.FenchelRockafellar.Intrinsic
 import TauCeti.Analysis.InnerProductSpace.Adjoint.Functional
+import TauCeti.Data.EReal.Operations
 
 /-!
 # The conjugate of a sum

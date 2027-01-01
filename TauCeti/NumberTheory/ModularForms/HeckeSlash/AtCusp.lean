@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm
+import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
 
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
@@ -13,6 +13,8 @@ import TauCeti.Data.ZMod.Divisibility
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diagonal.QExpansion
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.Prime
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.QExpansion
+public import Mathlib.NumberTheory.ModularForms.NormTrace
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The Hecke operator `Tₚ` at the other cusps

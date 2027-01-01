@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.PadicInt.Basic
-public import TauCeti.RingTheory.TensorProduct.IsDomain
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.RingTheory.TensorProduct.IsDomain
 import Mathlib.Data.ZMod.QuotientRing
 import Mathlib.LinearAlgebra.TensorProduct.Quotient
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.Algebra.Module.Submodule.Pointwise.SMulTop
 import TauCeti.RingTheory.Ideal.TensorProduct
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.TensorProduct.Maps
 
 /-!
 # Tensor products with the p-adic integers over `ℤ`

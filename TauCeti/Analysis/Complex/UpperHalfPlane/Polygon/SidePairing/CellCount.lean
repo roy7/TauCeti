@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.PermutationTriple
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.PermutationTriple
 public import TauCeti.GroupTheory.Perm.OrbitCount.Basic
 import TauCeti.Combinatorics.ChordDiagram
 import TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Side.Presentation
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Ideal
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Orbit
+import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
 
 /-!
 # The cell count of a side-paired polygon

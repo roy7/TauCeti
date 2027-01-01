@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Rescale.Basic
 public import TauCeti.RepresentationTheory.KLR.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Graded rescaling of quiver Hecke algebras

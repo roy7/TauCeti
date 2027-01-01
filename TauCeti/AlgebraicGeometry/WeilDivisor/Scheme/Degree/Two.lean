@@ -8,9 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
 public import TauCeti.AlgebraicGeometry.RationalPoint.ClosedPoint.Smooth
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Degree.Basic
-public import TauCeti.Data.Multiset.Weight
+import TauCeti.Data.Multiset.Weight
 import TauCeti.AlgebraicGeometry.Scheme.ClosedPoint
 import Mathlib.Data.Sym.NatCard
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 
 /-!
 # Effective divisors of degree two over a field

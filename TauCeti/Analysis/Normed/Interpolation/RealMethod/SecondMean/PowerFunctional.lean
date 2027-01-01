@@ -12,6 +12,7 @@ import TauCeti.MeasureTheory.Function.Jacobian.OneDim
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.MeasureTheory.Integral.Hardy
 import TauCeti.MeasureTheory.Integral.Lebesgue.MonotoneDeriv
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The `K`-method norm is dominated by the second mean

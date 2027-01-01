@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.BraidWord.Alexander.Basic
-public import TauCeti.KnotTheory.Burau.MinorsIdeal
+import TauCeti.KnotTheory.BraidWord.Alexander.Basic
+import TauCeti.KnotTheory.Burau.MinorsIdeal
+public import TauCeti.KnotTheory.Burau.Alexander
+public import TauCeti.KnotTheory.PDCode.Alexander.Basic
+public import TauCeti.KnotTheory.BraidWord.PDCode
 
 /-!
 # The Alexander ideal of a braid diagram

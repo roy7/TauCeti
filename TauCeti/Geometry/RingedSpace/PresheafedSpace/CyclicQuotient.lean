@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.RingedSpace.OpenImmersion
 public import TauCeti.Dynamics.WanderingSet
-public import TauCeti.Geometry.RingedSpace.PresheafedSpace.HasColimits
+import TauCeti.Geometry.RingedSpace.PresheafedSpace.HasColimits
 
 import TauCeti.CategoryTheory.Aut.Basic
 import TauCeti.CategoryTheory.Sites.IsSheafForTrans
@@ -15,6 +15,8 @@ import TauCeti.CategoryTheory.Thin
 import TauCeti.Topology.Category.TopCat.CyclicQuotient
 import TauCeti.Topology.Maps.IsOpenMap
 import TauCeti.Topology.Sheaves.DisjointGluing
+import TauCeti.Topology.Homeomorph.Semiconj
+public import TauCeti.Geometry.RingedSpace.PresheafedSpace.Basic
 
 /-!
 # Quotients of presheafed spaces by an automorphism

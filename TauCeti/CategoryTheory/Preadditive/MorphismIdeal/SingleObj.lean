@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Equiv.Opposite
-public import TauCeti.CategoryTheory.Preadditive.SingleObj
+import TauCeti.CategoryTheory.Preadditive.SingleObj
 public import Mathlib.RingTheory.Ideal.Span
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.OneSided
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # One-sided ideals in the category of a ring

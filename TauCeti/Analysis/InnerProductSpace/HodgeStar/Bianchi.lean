@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.VectorValued
 import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Trace
 import TauCeti.Data.Fintype.BigOperators
 import TauCeti.LinearAlgebra.Alternating.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The divergence of a Bianchi family of two-forms in dimension four

@@ -8,6 +8,9 @@ module
 public import Mathlib.GroupTheory.Index
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 import Mathlib.Topology.Instances.ZMod
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Counting cocycles and coboundaries in low degrees

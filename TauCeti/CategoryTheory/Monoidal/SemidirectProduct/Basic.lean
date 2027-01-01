@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
-public import TauCeti.Algebra.Category.Grp.SemidirectProduct
+import TauCeti.Algebra.Category.Grp.SemidirectProduct
+public import Mathlib.GroupTheory.SemidirectProduct
 
 /-!
 # Semidirect products of internal groups

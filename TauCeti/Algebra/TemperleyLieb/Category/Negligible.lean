@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.Category.MarkovTrace
-public import TauCeti.Algebra.TemperleyLieb.Category.Pivotal.Spherical
+import TauCeti.Algebra.TemperleyLieb.Category.Pivotal.Spherical
 public import TauCeti.Algebra.TemperleyLieb.Trace.Radical
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Negligible
+public import TauCeti.Algebra.TemperleyLieb.Category.Pivotal.Basic
+public import TauCeti.CategoryTheory.Monoidal.Envelope.Quotient.Basic
+import TauCeti.Algebra.TemperleyLieb.Category.Presentation
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # The negligible ideal of the Temperley–Lieb category

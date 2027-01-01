@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.ZariskiDescent
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Excision
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Covering
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.ZariskiDescent
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Excision
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Covering
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.UliftCoeff
+public import TauCeti.Algebra.Category.CommAlgCat.HodgePair.Basic
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Subfunctor
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
 
 /-!
 # Excision for Hodge cohomology

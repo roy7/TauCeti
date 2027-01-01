@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
 public import TauCeti.LinearAlgebra.Pi.Decomposition
 import TauCeti.Analysis.Pseudodifferential.Composition.Quantization
 import TauCeti.Geometry.Manifold.BumpFunction
 import TauCeti.Topology.Algebra.Support
 import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
+public import TauCeti.Analysis.Pseudodifferential.Composition.Classical
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Principal symbols of compositions of pseudodifferential operators between vector bundles

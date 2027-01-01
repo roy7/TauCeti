@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 public import Mathlib.Topology.Algebra.Module.Complement
-public import TauCeti.Analysis.Calculus.ContDiff.LinearIsometry
+import TauCeti.Analysis.Calculus.ContDiff.LinearIsometry
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smoothness of maps into closed subspaces

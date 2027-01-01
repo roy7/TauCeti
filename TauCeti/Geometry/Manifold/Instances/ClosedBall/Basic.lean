@@ -9,13 +9,14 @@ public import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
 public import Mathlib.Geometry.Manifold.Instances.Real
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.Analysis.InnerProductSpace.LinearIsometry
+import TauCeti.Analysis.InnerProductSpace.LinearIsometry
 public import TauCeti.Analysis.Normed.Module.Ball.LinearIsometry
-public import TauCeti.Geometry.Euclidean.Inversion
-public import TauCeti.Geometry.Manifold.Boundary.Basic
-public import TauCeti.Geometry.Manifold.Immersion.Basic
+import TauCeti.Geometry.Euclidean.Inversion
+import TauCeti.Geometry.Manifold.Boundary.Basic
+import TauCeti.Geometry.Manifold.Immersion.Basic
 public import TauCeti.Geometry.Manifold.Orientation.OrientedAtlas
 import TauCeti.Analysis.InnerProductSpace.Reflection
+public import Mathlib.Geometry.Euclidean.Inversion.Basic
 
 /-!
 # The closed unit ball as an analytic manifold with boundary

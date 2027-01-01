@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.BaseChange
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.BaseChange
-public import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.RingTheory.TensorProduct.Maps
 import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Continuous
 
 /-!

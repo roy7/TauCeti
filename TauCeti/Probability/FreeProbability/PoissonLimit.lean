@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.RCLike.Basic
-public import TauCeti.Combinatorics.NoncrossingPartition.Asymptotic
-public import TauCeti.Probability.FreeProbability.FreePoisson.Basic
+import TauCeti.Combinatorics.NoncrossingPartition.Asymptotic
+import TauCeti.Probability.FreeProbability.FreePoisson.Basic
+import TauCeti.Probability.FreeProbability.Cumulant.Free
+public import TauCeti.Probability.FreeProbability.Variables
+import TauCeti.Combinatorics.NoncrossingPartition.Narayana
+public import TauCeti.Combinatorics.NoncrossingPartition.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The free Poisson limit theorem

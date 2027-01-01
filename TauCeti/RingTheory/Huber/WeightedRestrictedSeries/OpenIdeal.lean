@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.OpenIdeal
+import TauCeti.RingTheory.Huber.OpenIdeal
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Weight
+public import TauCeti.RingTheory.Huber.Basic
 
 /-!
 # Open ideals and admissible weights

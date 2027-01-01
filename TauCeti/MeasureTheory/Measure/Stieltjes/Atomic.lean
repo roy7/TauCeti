@@ -8,6 +8,8 @@ module
 public import TauCeti.MeasureTheory.Measure.Stieltjes.Gaps
 import TauCeti.MeasureTheory.Integral.Lebesgue.Dirac
 import TauCeti.Topology.Algebra.InfiniteSum.Cumulative
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The Stieltjes measure of a cumulative sum

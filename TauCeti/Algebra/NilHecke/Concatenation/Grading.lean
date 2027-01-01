@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.NilHecke.Concatenation.Basic
 public import TauCeti.Algebra.NilHecke.Grading
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Degrees of nilHecke block maps and concatenation

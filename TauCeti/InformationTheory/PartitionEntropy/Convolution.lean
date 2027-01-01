@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.UniformOn
 public import TauCeti.InformationTheory.PartitionEntropy
-public import TauCeti.MeasureTheory.Group.Convolution.Power
+import TauCeti.MeasureTheory.Group.Convolution.Power
 public import TauCeti.Probability.MarkovChain.RandomWalk
 import TauCeti.InformationTheory.PartitionEntropy.Conditional
 import TauCeti.InformationTheory.PartitionEntropy.Finite

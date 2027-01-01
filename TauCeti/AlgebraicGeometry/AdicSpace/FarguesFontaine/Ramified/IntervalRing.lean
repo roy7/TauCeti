@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Basic
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.StableUniform
 import TauCeti.AlgebraicGeometry.PerfectoidSpace.RationalLocalization
 import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Sousperfectoid
+import Mathlib.RingTheory.Henselian
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The ramified interval rings are sheafy

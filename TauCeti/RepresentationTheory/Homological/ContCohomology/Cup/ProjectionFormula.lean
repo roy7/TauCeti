@@ -7,7 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Pairing
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.AllDegrees
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The projection formula for continuous cohomology

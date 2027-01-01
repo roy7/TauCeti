@@ -12,6 +12,9 @@ import TauCeti.Analysis.CStarAlgebra.Cone.KTheory
 import TauCeti.Analysis.CStarAlgebra.Cone.Orientation
 import TauCeti.Analysis.Matrix.Normed
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+import TauCeti.RingTheory.GrothendieckRing
+import Mathlib.CategoryTheory.Category.Basic
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The exponential map of the cone extension is the Bott map

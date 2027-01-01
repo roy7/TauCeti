@@ -12,6 +12,9 @@ import TauCeti.Analysis.Convex.LocalToGlobal.Operations
 import TauCeti.Geometry.Manifold.Etale.Proper.Coarse
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
 import TauCeti.Topology.CategoryTheory.Etale
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Convexity of torus moment maps on symplectic orbifolds

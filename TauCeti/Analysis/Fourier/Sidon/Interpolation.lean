@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Sidon.Basic
-public import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Dual
+import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Dual
 
 import TauCeti.Analysis.Normed.Operator.Extend
+import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
+public import Mathlib.MeasureTheory.VectorMeasure.Integral
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Sidon bounds and interpolation by measures

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.HalfSpace
+import TauCeti.MeasureTheory.Measure.HalfSpace
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.MeasureTheory.Measure.Real
 import TauCeti.Topology.BorsukUlam
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
+public import Mathlib.Analysis.InnerProductSpace.Defs
 
 /-!
 # The ham sandwich theorem

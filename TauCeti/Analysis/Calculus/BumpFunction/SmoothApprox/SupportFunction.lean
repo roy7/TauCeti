@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Convex.SupportFunction
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 import TauCeti.Analysis.Calculus.BumpFunction.Semiconcavity
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth convex approximation of support functions

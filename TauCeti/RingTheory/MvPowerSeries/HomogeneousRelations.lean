@@ -7,8 +7,9 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Relations
 public import Mathlib.RingTheory.MvPowerSeries.Basic
-public import TauCeti.RingTheory.MvPolynomial.Map
+import TauCeti.RingTheory.MvPolynomial.Map
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+public import Mathlib.Algebra.Module.Projective
 
 /-!
 # Homogeneous relations of formal power series

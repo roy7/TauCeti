@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex.Unitary
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex.Unitary
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer.Residual
-public import TauCeti.Geometry.Manifold.Orientation.Basic
+import TauCeti.Geometry.Manifold.Orientation.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Harmonic
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.LocalModel
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.LocalModel
 public import TauCeti.GroupTheory.SurfaceGroup.Basic
 import TauCeti.Analysis.Matrix.UnitaryGroup.Connected
 import TauCeti.Geometry.Lie.Subgroup.Center
@@ -17,6 +17,16 @@ import TauCeti.Geometry.Lie.Subgroup.Unitary.Center
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.LocalModel.CentralPart
 import TauCeti.Geometry.Symplectic.AtiyahBott.LocalModel
 import TauCeti.Geometry.Symplectic.AtiyahBott.RegularLevel
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Action
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pushforward
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.UnitaryGroup
+public import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The local model of the moduli space of a unitary bundle at the central level

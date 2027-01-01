@@ -12,6 +12,7 @@ import Mathlib.MeasureTheory.Function.JacobianOneDim
 import TauCeti.Analysis.Fourier.LpSpace
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
+import TauCeti.Analysis.Fourier.Continuous
 
 /-!
 # Plancherel's theorem after a substitution of the frequency variable

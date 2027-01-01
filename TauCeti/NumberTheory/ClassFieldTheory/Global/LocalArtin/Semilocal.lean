@@ -7,7 +7,14 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.FinitePlace
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.InfinitePlace
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.Units
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.Units
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
+import TauCeti.NumberTheory.NumberField.Global.Places.Semilocal
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.NormTrace.Pi
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The kernel of a local Artin symbol is a norm group of the local étale algebra

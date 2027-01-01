@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FixedSubmodule
-public import TauCeti.RingTheory.Morita.ModuleEnd
+import TauCeti.RingTheory.Morita.ModuleEnd
 -- Private: `dualTensorHom_bijective` supplies a finite coordinate family `∑ᵢ φᵢ(t) vᵢ = t` inside
 -- the single-factor proofs, and `isIdempotentElem_of_smul_eq_self` proves idempotence of the block
 -- projections inside the two-factor bijectivity proof.
 import Mathlib.LinearAlgebra.Contraction
 import TauCeti.RingTheory.Idempotents.Module
+public import TauCeti.RingTheory.Semisimple.Multiplicity
+import Mathlib.LinearAlgebra.FreeModule.PID
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Morita evaluation at a central idempotent and over a two-block algebra

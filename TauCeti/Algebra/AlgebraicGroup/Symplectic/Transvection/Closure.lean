@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Transvection.Basic
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Closure
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Closure
 import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Vanishing
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Smooth
 
 /-!
 # Scheme-theoretic closure of powers of a symplectic transvection

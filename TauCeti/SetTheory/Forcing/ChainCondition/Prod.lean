@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Pi
-public import TauCeti.Order.Prod
+import TauCeti.Order.Pi
+import TauCeti.Order.Prod
 public import TauCeti.SetTheory.Forcing.ChainCondition
+import TauCeti.Order.Cofinal
 
 /-!
 # Chain conditions of finite products of forcing preorders

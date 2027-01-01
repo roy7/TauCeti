@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Maximal
+import TauCeti.NumberTheory.NumberField.Global.Orders.Maximal
 public import TauCeti.NumberTheory.QuadraticOrder.Field
+public import TauCeti.NumberTheory.NumberField.Global.Orders.ProperIdeal
 
 /-!
 # Invertible fractional ideals of a maximal quadratic order

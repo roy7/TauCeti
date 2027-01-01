@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal
 public import TauCeti.Topology.Algebra.ConstMulAction.ComponentStabilizer
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Connected components of the total space of a principal bundle

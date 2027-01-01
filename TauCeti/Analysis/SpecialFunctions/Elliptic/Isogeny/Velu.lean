@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Equation
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Isogeny
 import TauCeti.Analysis.SpecialFunctions.Elliptic.FunctionField.Translation
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Overlattice
+import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Vélu's quotient of a lattice curve is the curve of the overlattice

@@ -5,16 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Moments.SubGaussian.SquaredSum
-public import TauCeti.Analysis.InnerProductSpace.QuadraticForm.Net
-public import TauCeti.Analysis.Matrix.SingularValues
-public import TauCeti.Analysis.Normed.Module.CoveringNumber
+import TauCeti.Probability.Moments.SubGaussian.SquaredSum
+import TauCeti.Analysis.InnerProductSpace.QuadraticForm.Net
+import TauCeti.Analysis.Matrix.SingularValues
+import TauCeti.Analysis.Normed.Module.CoveringNumber
 public import Mathlib.Analysis.Matrix.Hermitian
 public import Mathlib.Analysis.Matrix.MeasurableSpace
 import TauCeti.LinearAlgebra.Matrix.Gram.Basic
 import TauCeti.Probability.Independence.Matrix
 import TauCeti.Probability.Moments.SubGaussian.LinearForms
 import TauCeti.Probability.Moments.SubGaussian.Net
+import TauCeti.Probability.Moments.SubGaussian.ExponentialMoments
+import TauCeti.Probability.Moments.SubGaussian.Basic
+public import Mathlib.Probability.Moments.SubGaussian
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Matrices with independent isotropic sub-Gaussian rows

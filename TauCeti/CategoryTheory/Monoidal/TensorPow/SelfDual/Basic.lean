@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.Basic
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 public import TauCeti.CategoryTheory.Monoidal.Scalar
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
 import TauCeti.Algebra.TemperleyLieb.EndomorphismAction
+import TauCeti.CategoryTheory.Linear.Endomorphism
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # The Temperley–Lieb generators on the tensor powers of a self-dual object

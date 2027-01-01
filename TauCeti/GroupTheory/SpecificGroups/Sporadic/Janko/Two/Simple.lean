@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Simple.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Two.Order
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Two.Perfect
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Two.Primitive
-public import TauCeti.GroupTheory.Subgroup.NormalGeneration
+import TauCeti.GroupTheory.GroupAction.Simple.Basic
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Two.Order
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Two.Perfect
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Two.Primitive
+import TauCeti.GroupTheory.Subgroup.NormalGeneration
 import TauCeti.Algebra.Group.Subgroup.Closure
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Two.Basic
 
 /-!
 # Simplicity of the second Janko permutation model

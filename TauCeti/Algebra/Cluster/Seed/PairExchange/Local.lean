@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.Seed.PairExchange.Commuting
-public import TauCeti.Algebra.Cluster.Seed.PairExchange.Interacting
+import TauCeti.Algebra.Cluster.Seed.PairExchange.Interacting
 
 /-!
 # Local three-chart inclusion

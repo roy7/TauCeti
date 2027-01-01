@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.Complex
-public import TauCeti.RingTheory.PowerSeries.LubinTateEquation.Scaling
+import TauCeti.RingTheory.PowerSeries.LubinTateEquation.Scaling
 import TauCeti.Analysis.Normed.Ring.UnitBall
 import TauCeti.NumberTheory.Padics.Complex.Basic
 import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
+public import TauCeti.RingTheory.PowerSeries.LubinTateEquation.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Lubin–Tate parameter scaling over `ℂ_p`

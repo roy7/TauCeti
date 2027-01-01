@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Polynomial
-public import TauCeti.RingTheory.LocalRing.Localization
-public import TauCeti.RingTheory.Node.Localization
-public import TauCeti.RingTheory.RegularLocalRing.Basic
-public import TauCeti.RingTheory.Smooth.Regular
+import TauCeti.RingTheory.LocalRing.Localization
+import TauCeti.RingTheory.Node.Localization
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.Smooth.Regular
 import Mathlib.RingTheory.MvPolynomial.Ideal
+public import TauCeti.RingTheory.Node.Basic
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Regularity of the local model `xy = πⁿ` of a node

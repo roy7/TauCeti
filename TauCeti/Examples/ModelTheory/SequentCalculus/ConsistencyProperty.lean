@@ -7,6 +7,19 @@ module
 
 public import TauCeti.ModelTheory.SequentCalculus.ConsistencyProperty
 public import TauCeti.ModelTheory.SequentCalculus.Soundness
+public import Mathlib.ModelTheory.Basic
+import TauCeti.ModelTheory.Infinitary.Subst.Open
+import TauCeti.ModelTheory.SequentCalculus.Structural
+import TauCeti.ModelTheory.Substitution
+import TauCeti.ModelTheory.Infinitary.FirstOrderImage
+import TauCeti.ModelTheory.Infinitary.ConstantAbstraction
+import TauCeti.ModelTheory.Term.Constants
+import TauCeti.ModelTheory.Infinitary.Sublanguage
+import TauCeti.ModelTheory.LanguageMap
+import TauCeti.ModelTheory.Semantics
+import TauCeti.ModelTheory.Basic
+import TauCeti.ModelTheory.Infinitary.Equiv
+import TauCeti.ModelTheory.Syntax
 
 /-!
 # Examples: the consistency property of unrefutable sets

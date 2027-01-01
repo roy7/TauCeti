@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Map
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Map
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Extension
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 
 /-!
 # A weak comparison of free and arithmetic class-module extensions

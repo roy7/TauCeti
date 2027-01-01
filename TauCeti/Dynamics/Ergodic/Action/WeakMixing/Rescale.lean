@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Basic
 public import Mathlib.MeasureTheory.Group.Action
-public import TauCeti.Analysis.SpecificLimits.Cesaro.Integral
+import TauCeti.Analysis.SpecificLimits.Cesaro.Integral
 
 /-!
 # Weak mixing under time rescaling

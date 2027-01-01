@@ -12,6 +12,32 @@ public import TauCeti.NumberTheory.NumberField.RingOfIntegers.Norm
 
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import Mathlib.Tactic.NormNum.RealSqrt
+public import Mathlib.Algebra.QuadraticAlgebra.Defs
+import Mathlib.RingTheory.Flat.TorsionFree
+import TauCeti.NumberTheory.Arakelov.SectionDegree
+import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
+import TauCeti.NumberTheory.NumberField.Discriminant.OfIntegralBasis
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.QuadraticAlgebra
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import TauCeti.FieldTheory.Trace
+import TauCeti.NumberTheory.NumberField.Internal.QuadraticIntegralBasis
+import TauCeti.Algebra.Order.Ring.Units
+import TauCeti.LinearAlgebra.ExteriorPower.RestrictScalars
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.Algebra.Order.Ring.Square
+import TauCeti.Data.ZMod.IntUnitsPower
+import TauCeti.GroupTheory.Index.Indicator
+import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+import TauCeti.LinearAlgebra.ExteriorAlgebra.BaseChange
+import TauCeti.RingTheory.FractionalIdeal.LinearEquiv
+import TauCeti.RingTheory.Ideal.Quotient.Semilocal
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.GroupTheory.Index.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.LinearAlgebra.Alternating.Basic
+import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # Checks for the Arakelov degree of hermitian lines

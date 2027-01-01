@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.Padics.PadicIntegers
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Basic
-public import TauCeti.Algebra.Colimit.Module.Range
+import TauCeti.Algebra.Colimit.Module.Range
 public import TauCeti.NumberTheory.ClassGroup.ZpExtension.Basic
 public import TauCeti.RepresentationTheory.BaseChange
 

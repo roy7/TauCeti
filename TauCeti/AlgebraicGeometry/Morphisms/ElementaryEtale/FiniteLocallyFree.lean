@@ -8,9 +8,11 @@ module
 public import Mathlib.AlgebraicGeometry.Cover.MorphismProperty
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
-public import TauCeti.AlgebraicGeometry.Morphisms.ElementaryEtale.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.ElementaryEtale.Basic
 
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 
 /-!
 # Étale-local finite locally free refinements of quasi-finite flat covers

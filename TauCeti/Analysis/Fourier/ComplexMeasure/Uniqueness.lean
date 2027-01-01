@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Fourier.ComplexMeasure.Basic
 import TauCeti.Analysis.Bochner.Fourier.Convention
+import TauCeti.MeasureTheory.VectorMeasure.Integral
 
 /-!
 # Uniqueness of Fourier–Stieltjes transforms

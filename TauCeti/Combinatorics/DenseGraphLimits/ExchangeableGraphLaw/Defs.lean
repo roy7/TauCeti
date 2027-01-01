@@ -5,10 +5,12 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 public import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
 import Mathlib.MeasureTheory.Measure.Dirac.Basic
 import TauCeti.MeasureTheory.Measure.WellFoundedOrder
+public import Mathlib.MeasureTheory.Constructions.SimpleGraph
+public import Mathlib.Combinatorics.SimpleGraph.Maps
 
 /-!
 # Exchangeable graph laws

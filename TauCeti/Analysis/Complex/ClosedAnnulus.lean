@@ -8,7 +8,8 @@ module
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.Normed.Module.Ball.RadialEquiv
 public import Mathlib.Topology.MetricSpace.ProperSpace
-public import TauCeti.Analysis.Complex.Circle.Basic
+import TauCeti.Analysis.Complex.Circle.Basic
+public import Mathlib.Analysis.Complex.Circle
 
 /-!
 # The closed annulus in the complex plane

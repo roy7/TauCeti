@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Hankel.RepresentingMeasure
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Expansion
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Expansion
 import TauCeti.MeasureTheory.Function.PolynomialMemLp
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
 
 /-!
 # Moment recovery and uniform expansions of the resolvent transform

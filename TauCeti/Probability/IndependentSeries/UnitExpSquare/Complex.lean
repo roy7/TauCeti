@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.IndependentSeries.ChaosMoments.Complex
-public import TauCeti.Probability.IndependentSeries.UnitExpSquare
+import TauCeti.Probability.IndependentSeries.ChaosMoments.Complex
+import TauCeti.Probability.IndependentSeries.UnitExpSquare
+import TauCeti.Probability.RandomSums.MomentBound.Complex
+public import TauCeti.Probability.IndependentSeries.PartialSum
+public import TauCeti.Probability.RandomSums.CoefficientLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Exponential square integrability of phase series

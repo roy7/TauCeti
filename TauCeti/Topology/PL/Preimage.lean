@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.PL.Map
-public import TauCeti.Analysis.Convex.Polyhedron.Pi.Neighborhood
+import TauCeti.Analysis.Convex.Polyhedron.Pi.Neighborhood
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Compact polyhedral inverse images under PL maps

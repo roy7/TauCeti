@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Support
-public import TauCeti.Probability.Distributions.Beta.Cdf
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+import TauCeti.Probability.Distributions.Beta.Cdf
+import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Probability.Cdf
-import Mathlib.Probability.HasLaw
+public import Mathlib.Probability.HasLaw
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
+import TauCeti.Probability.Distributions.Beta.Basic
+import TauCeti.Analysis.SpecialFunctions.Beta.Basic
+public import Mathlib.Probability.CDF
 
 /-!
 # The Kumaraswamy distribution

@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Filtered.Final
-public import TauCeti.Algebra.Category.ModuleCat.SiftedColimits
+import TauCeti.Algebra.Category.ModuleCat.SiftedColimits
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Cofinal
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Cup.Commutativity
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Cup.Commutativity
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Cup.Homology
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cup product on Čech cohomology over a directed system of families

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.PDeriv
+import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone
+import TauCeti.RingTheory.MvPolynomial.Symmetric.PDeriv
 import Mathlib.Topology.Algebra.Order.Field
+import TauCeti.Analysis.MvPolynomial.Hyperbolic.Esymm
+import TauCeti.Analysis.MvPolynomial.Hyperbolic.Garding
+public import TauCeti.Analysis.MvPolynomial.NewtonMaclaurin
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Positivity of the partial derivatives of `σ_k` on `Γ_k`

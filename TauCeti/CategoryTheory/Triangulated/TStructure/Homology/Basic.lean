@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.Triangulated.HomologicalFunctor
 public import Mathlib.CategoryTheory.Triangulated.TStructure.Heart
 public import Mathlib.CategoryTheory.Triangulated.TStructure.TruncLEGT
 public import TauCeti.CategoryTheory.Triangulated.TStructure.Heart.Basic
+import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
 
 /-!
 # Zeroth homology of a `t`-structure

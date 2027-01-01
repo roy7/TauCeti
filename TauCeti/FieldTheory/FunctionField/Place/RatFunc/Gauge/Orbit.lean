@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.Gauge
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Rescale
+import TauCeti.FieldTheory.FunctionField.Place.Gauge
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Rescale
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+public import TauCeti.FieldTheory.RatFunc.Mobius
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Determinant orders along dilation orbits

@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.IntersectionMatr
 public import TauCeti.Combinatorics.SimpleGraph.Spectrum
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.DistinctEigenvalues
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
+import TauCeti.Combinatorics.SimpleGraph.Diam
 
 /-!
 # The eigenvalues of a distance-regular graph

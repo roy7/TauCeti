@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Cylinder
+import TauCeti.Analysis.Sobolev.Circle.LinearODE.Cylinder
 public import TauCeti.Analysis.Sobolev.Cylinder.Slice.Sobolev
-public import TauCeti.Analysis.Sobolev.Cylinder.Slice.TrajectoryOperator
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Stationary
+import TauCeti.Analysis.Sobolev.Cylinder.Slice.TrajectoryOperator
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Stationary
+import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import TauCeti.MeasureTheory.Measure.Restrict
 
 /-!
 # `W^{1,2}` of the cylinder is the domain of the trajectory operators

@@ -5,7 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveAction.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveAction.Naturality
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveAction.Translation
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
+public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # Restricting universal projective translation to a subgroup

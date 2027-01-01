@@ -9,11 +9,15 @@ public import Mathlib.Analysis.Normed.Group.BallSphere
 public import Mathlib.Analysis.Normed.Group.Constructions
 public import Mathlib.Analysis.Normed.Group.Real
 public import Mathlib.Geometry.Convex.ConvexSpace.Barycenter
-public import TauCeti.Geometry.Convex.ConvexSpace.Topology
+import TauCeti.Geometry.Convex.ConvexSpace.Topology
 import Mathlib.Analysis.Convex.GaugeRescale
 import Mathlib.Analysis.Normed.Module.Convex
 import TauCeti.Analysis.Convex.CoordinateSimplex
 import TauCeti.Geometry.Convex.FullSimplex
+import Mathlib.Combinatorics.SimpleGraph.Basic
+import Mathlib.CategoryTheory.Category.Basic
+public import Mathlib.Geometry.Convex.ConvexSpace.Topology
+public import Mathlib.Analysis.Normed.Field.Basic
 
 /-!
 # Explicit radial homeomorphism from the cell ball to the ordered standard simplex

@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.FiniteField
-public import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Component
 import TauCeti.CategoryTheory.Aut.Torsor
+import TauCeti.AlgebraicGeometry.ResidueDegree
+import Mathlib.FieldTheory.Finite.GaloisField
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Geometric Frobenius elements and Frobenius classes in étale fundamental groups

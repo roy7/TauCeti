@@ -8,15 +8,19 @@ module
 public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
-public import TauCeti.AlgebraicGeometry.AffineSpace.Line
-public import TauCeti.AlgebraicGeometry.AffineSpace.PolynomialGraph.Basic
-public import TauCeti.AlgebraicGeometry.Geometrically.Opens
-public import TauCeti.AlgebraicGeometry.Noetherian
-public import TauCeti.AlgebraicGeometry.Scheme.Connected.Component
+import TauCeti.AlgebraicGeometry.AffineSpace.Line
+import TauCeti.AlgebraicGeometry.AffineSpace.PolynomialGraph.Basic
+import TauCeti.AlgebraicGeometry.Geometrically.Opens
+import TauCeti.AlgebraicGeometry.Noetherian
+import TauCeti.AlgebraicGeometry.Scheme.Connected.Component
 import TauCeti.AlgebraicGeometry.Geometrically.Connected
 import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RationalPoint
+public import TauCeti.RingTheory.MvPolynomial.PolynomialGraph
+import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The marked component of a Kronecker graph pulled back along a chart

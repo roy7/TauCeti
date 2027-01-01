@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.StandardLinear
-public import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Basic
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
+public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+import TauCeti.Topology.Homotopy.StarConvexComplement
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 
 /-!
 # Local cohomology at a point with a Euclidean chart

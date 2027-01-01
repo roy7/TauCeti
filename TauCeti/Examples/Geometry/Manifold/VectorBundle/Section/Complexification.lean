@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Complexification
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Complexification
 import Mathlib.Geometry.Manifold.Instances.Sphere
+public import TauCeti.Topology.VectorBundle.Complexification
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Native complexified-section topology examples

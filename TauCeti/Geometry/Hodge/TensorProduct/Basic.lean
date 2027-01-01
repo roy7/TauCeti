@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
+import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 public import TauCeti.Geometry.Hodge.WeilOperator
+public import TauCeti.Algebra.Module.GradedModule.Internal
 
 /-!
 # Tensor products of pure Hodge structures

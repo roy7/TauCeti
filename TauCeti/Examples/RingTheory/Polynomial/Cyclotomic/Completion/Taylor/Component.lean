@@ -8,6 +8,7 @@ module
 import TauCeti.Examples.RingTheory.Polynomial.Cyclotomic.Comaximal
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Component
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Component
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Connected sets of orders and domains: examples

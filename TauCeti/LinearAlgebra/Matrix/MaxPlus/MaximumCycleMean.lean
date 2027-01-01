@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.MaxPlus.CycleMean
 public import TauCeti.LinearAlgebra.Matrix.MaxPlus.Walk
-public import TauCeti.Combinatorics.Network.Cycle.Weights
+import TauCeti.Combinatorics.Network.Cycle.Weights
 public import Mathlib.Algebra.Order.Field.Basic
 import Mathlib.Data.List.FinRange
 import Mathlib.Data.Set.Finite.Lemmas

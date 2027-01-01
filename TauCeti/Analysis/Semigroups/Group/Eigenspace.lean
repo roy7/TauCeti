@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Semigroups.Group.PhaseShift.Basic
 import Mathlib.LinearAlgebra.FixedSubmodule
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Common fixed subspace and eigenspaces of a complex-linear C₀-group

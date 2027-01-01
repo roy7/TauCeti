@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Duality
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.PrimitiveHead
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Duality
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.PrimitiveHead
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ExtEuler.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Head
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Projective/simple q-Euler duality over a nonsplitting field

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Order
+import TauCeti.Analysis.SpecialFunctions.Gamma.Order
 
 import TauCeti.Analysis.Meromorphic.Multiset
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
+public import Mathlib.Analysis.Meromorphic.NormalForm
 
 /-!
 # Pole orders of products of shifted archimedean Gamma factors

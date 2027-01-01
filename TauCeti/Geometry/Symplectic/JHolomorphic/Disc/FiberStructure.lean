@@ -8,9 +8,10 @@ module
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.FiberDeriv
-public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
+import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.LinearAlgebra.Complex.Module
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The almost complex structure read in the fibres of an exponential map

@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
 import Mathlib.Geometry.Manifold.Notation
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.Prod
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Constructions of real Cauchy–Riemann operators

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coxeter.DiagramAutomorphism
-public import TauCeti.GroupTheory.Coxeter.Restriction
+import TauCeti.GroupTheory.Coxeter.Restriction
+import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+public import TauCeti.GroupTheory.Coxeter.Parabolic.Basic
 
 /-!
 # Diagram automorphisms preserve lengths and standard parabolic subgroups

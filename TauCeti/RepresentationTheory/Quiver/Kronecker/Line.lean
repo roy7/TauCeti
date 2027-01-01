@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.Indecomposable
-public import TauCeti.RepresentationTheory.Quiver.Kronecker.EulerForm
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Kronecker.EulerForm
 public import TauCeti.RepresentationTheory.Quiver.Kronecker.Representation
-public import TauCeti.RepresentationTheory.Quiver.Representation.DimensionVector
+import TauCeti.RepresentationTheory.Quiver.Representation.DimensionVector
 public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
+public import TauCeti.RepresentationTheory.Quiver.EulerForm
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The line representations of the generalized Kronecker quiver

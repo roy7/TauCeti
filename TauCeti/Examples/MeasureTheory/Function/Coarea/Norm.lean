@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Coarea.Lipschitz
+import TauCeti.MeasureTheory.Function.Coarea.Lipschitz
 import Mathlib.Analysis.Calculus.FDeriv.Norm
 import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
 import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Checks for the coarea formula: the norm on a ball

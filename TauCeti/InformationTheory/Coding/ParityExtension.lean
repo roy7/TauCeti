@@ -9,6 +9,7 @@ public import TauCeti.InformationTheory.Coding.Elementary.Basic
 public import TauCeti.InformationTheory.Coding.Puncture.Basic
 public import TauCeti.InformationTheory.Coding.Reindex
 public import Mathlib.Logic.Equiv.Option
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Parity extension and recovery of punctured codes

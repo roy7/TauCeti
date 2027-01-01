@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.DirichletDomain.Basic
-public import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.MeasureTheory.Group.FundamentalDomain
 public import TauCeti.Topology.MetricSpace.ThickPart
 
 /-!

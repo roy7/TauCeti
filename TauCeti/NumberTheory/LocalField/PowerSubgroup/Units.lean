@@ -5,10 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
 import TauCeti.Algebra.Group.Prod
 import TauCeti.GroupTheory.Index.NSmul
 import TauCeti.NumberTheory.LocalField.Units.Decomposition
+public import TauCeti.Algebra.Group.PowerClassGroup.Basic
+public import TauCeti.NumberTheory.LocalField.NatCastValuation
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Power classes of local units

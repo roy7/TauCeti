@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.PGroup
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PHilbertClassField.Decomposition
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PHilbertClassField.Decomposition
 public import TauCeti.NumberTheory.RamificationInertia.InfiniteGalois
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Relative.Bar.H1
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.NumberTheory.NumberField.Cyclotomic.RamifiedPrimes
 import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
 import TauCeti.NumberTheory.RamificationInertia.Galois
+public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PHilbertClassField.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
 
 /-!
 # Relative homology of a decomposition group above `p`

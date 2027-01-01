@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Action.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.ParametricIntegral
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Family
 
 /-!
 # The first variation of the action with a flux term

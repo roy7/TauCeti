@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Khovanov.CircleTensor
 public import TauCeti.KnotTheory.PDCode.ResolvedCircle.Saddle
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Merge maps for actual resolutions of a PD-code

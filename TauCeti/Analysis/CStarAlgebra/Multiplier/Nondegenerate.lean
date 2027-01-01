@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Representation.Nondegenerate
 import TauCeti.Analysis.Normed.Operator.Dense.Basic
 import TauCeti.Topology.Algebra.Module.Span
+public import TauCeti.Analysis.CStarAlgebra.Multiplier.Basic
+import TauCeti.Analysis.Normed.Algebra.Multiplier.DoubleCentralizer
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # Nondegenerate homomorphisms into multiplier algebras

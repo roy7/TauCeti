@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Abelian.Injective.Resolution.Basic
 public import TauCeti.CategoryTheory.Injective.Envelope
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Homology.Single.Kernel
 
 /-!
 # Minimal injective resolutions

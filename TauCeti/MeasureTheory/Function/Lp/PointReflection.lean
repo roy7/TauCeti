@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Basic
-public import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
 import TauCeti.MeasureTheory.Group.Measure
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 
 /-!
 # Point reflections of `Lᵖ`

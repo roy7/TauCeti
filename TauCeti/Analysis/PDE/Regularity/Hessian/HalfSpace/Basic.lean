@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Sobolev
-public import TauCeti.Analysis.Sobolev.Trace.OddReflection
+import TauCeti.Analysis.PDE.Regularity.Hessian.Sobolev
+import TauCeti.Analysis.Sobolev.Trace.OddReflection
 import TauCeti.Analysis.InnerProductSpace.Positive.Definite
 import TauCeti.Analysis.InnerProductSpace.Trace.Free
 import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
@@ -15,6 +15,11 @@ import TauCeti.Analysis.InnerProductSpace.Trace.OpNorm
 import TauCeti.Analysis.PDE.Regularity.Hessian.VariableCoefficient
 import TauCeti.Analysis.Sobolev.Wkp.Laplacian
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+public import TauCeti.Analysis.Sobolev.Trace.Reflection.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The Calderón–Zygmund estimate on a half-space

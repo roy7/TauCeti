@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint.Character
 public import TauCeti.NumberTheory.LocalField.NormalizedValuation
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.PointTopology.Group
 import TauCeti.NumberTheory.LocalField.NormedField
 import TauCeti.Topology.Instances.NNReal
 

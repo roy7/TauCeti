@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.PowerSubgroup.Open
-public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Finite
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Product
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Open
+import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Finite
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Product
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Basic
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # Topology of the p-adic completion of a local multiplicative group

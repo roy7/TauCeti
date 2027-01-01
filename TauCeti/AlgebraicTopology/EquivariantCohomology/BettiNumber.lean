@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Data.Nat.ModEq
 public import Mathlib.Topology.Homotopy.Basic
 public import TauCeti.AlgebraicTopology.Singular.BettiNumber
-public import TauCeti.Topology.Algebra.GroupAction.SubMulAction
+import TauCeti.Topology.Algebra.GroupAction.SubMulAction
 import TauCeti.Algebra.BigOperators.NatAntidiagonal
 import TauCeti.Algebra.Group.Action.List
 import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.HopfLine
@@ -31,6 +31,10 @@ import TauCeti.Topology.FiberBundle.Associated.TrivialAction
 import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
 import TauCeti.Topology.Instances.Shrink
 import TauCeti.Topology.VectorBundle.Associated.Circle.Cover
+import TauCeti.Analysis.Fourier.AddCircle
+public import TauCeti.GroupTheory.GroupAction.SubMulAction
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Betti numbers of the fixed locus of a torus action

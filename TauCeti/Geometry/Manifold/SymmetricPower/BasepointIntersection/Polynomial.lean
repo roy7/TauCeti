@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Number
-public import TauCeti.Geometry.Manifold.SymmetricPower.ElementarySymmetric
+import TauCeti.Geometry.Manifold.SymmetricPower.ElementarySymmetric
 import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Plane
 import TauCeti.Geometry.Manifold.SymmetricPower.Incidence
 

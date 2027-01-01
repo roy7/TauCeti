@@ -11,7 +11,7 @@ public import Mathlib.Algebra.Star.Unitary
 public import Mathlib.Analysis.CStarAlgebra.Basic
 public import Mathlib.Analysis.Normed.Algebra.Exponential
 public import Mathlib.LinearAlgebra.Determinant
-public import TauCeti.Analysis.ODE.Caratheodory
+import TauCeti.Analysis.ODE.Caratheodory
 import TauCeti.Analysis.Normed.Operator.CompactFamily
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.Analysis.Calculus.SmoothSeries

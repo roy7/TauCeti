@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Coleman
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Entire
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Coleman
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Entire
 public import TauCeti.Analysis.Polynomial.Coleman.Entire
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Cyclicity
+public import TauCeti.Analysis.Normed.Operator.RowCompact
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+import TauCeti.RingTheory.PowerSeries.Entire.Eval
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+public import TauCeti.Analysis.Normed.Operator.RingOpNorm.Banach
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Entire spectral mapping for Fredholm series

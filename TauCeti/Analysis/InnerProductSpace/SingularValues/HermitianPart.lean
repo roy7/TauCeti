@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.KyFan
-public import TauCeti.Analysis.InnerProductSpace.SingularValues.Compression
+import TauCeti.Analysis.InnerProductSpace.SingularValues.Compression
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Singular values of the Hermitian part and Thompson's product majorization

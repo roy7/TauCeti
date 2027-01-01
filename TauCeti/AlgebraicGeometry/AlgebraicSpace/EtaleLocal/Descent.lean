@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.AlgebraicSpace.EtaleLocal
 public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
 import TauCeti.AlgebraicGeometry.Sites.Etale.Covering
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Lift
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Pullback
 
 /-!
 # Fpqc descent of étale-local properties of morphisms of algebraic spaces

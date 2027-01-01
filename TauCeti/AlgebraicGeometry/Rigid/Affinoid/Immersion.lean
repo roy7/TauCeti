@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.Affinoid.Runge
 import Mathlib.RingTheory.Ideal.IdempotentFG
 import TauCeti.RingTheory.Ideal.Pure
 import TauCeti.RingTheory.RingHom.Surjective
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Locally closed and open immersions of affinoid spaces

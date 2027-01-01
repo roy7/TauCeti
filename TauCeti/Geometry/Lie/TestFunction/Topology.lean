@@ -16,6 +16,7 @@ public import TauCeti.Geometry.Manifold.VectorField.Frame.Deriv
 
 import Mathlib.Topology.ContinuousMap.BoundedCompactlySupported
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.VectorField.Regularity
 
 /-!
 # The topology of test functions on a Lie group

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.Contracting
-public import TauCeti.Analysis.ODE.OneStep.Convergence
+import TauCeti.Analysis.ODE.OneStep.Convergence
 public import TauCeti.Analysis.ODE.RungeKutta.Basic
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.Topology.MetricSpace.Contracting
+public import TauCeti.Analysis.ODE.OneStep.Basic
+public import Mathlib.Analysis.ODE.Gronwall
 
 /-!
 # Solvability of the stage equations and the Lipschitz constant of Runge–Kutta methods

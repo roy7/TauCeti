@@ -11,6 +11,7 @@ public import Mathlib.Topology.Algebra.Star
 public import Mathlib.Topology.Algebra.UniformFilterBasis
 public import Mathlib.Topology.Metrizable.Uniformity
 import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Fréchet topology of the smooth noncommutative torus

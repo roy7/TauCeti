@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.Rect.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.JacobiTrudi
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Pieri
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.JacobiTrudi
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Pieri
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Elementary
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The rectangular Schur basis of the symmetric polynomials modulo `h_{m+1}, …, h_{m+n}`

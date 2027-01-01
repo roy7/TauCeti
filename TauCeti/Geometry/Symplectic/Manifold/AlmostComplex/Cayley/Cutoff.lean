@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Topology
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Topology
 import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
 import TauCeti.Geometry.Symplectic.Manifold.Flat
 import TauCeti.Topology.VectorBundle.Bilinear
 import Mathlib.Geometry.Manifold.PartitionOfUnity
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Topology
+public import TauCeti.Geometry.Symplectic.Cayley.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compatible almost complex structures with a prescribed Cayley coordinate near a closed set

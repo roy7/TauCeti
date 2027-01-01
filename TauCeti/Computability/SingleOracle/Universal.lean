@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.SingleOracle.Primrec
+import TauCeti.Computability.SingleOracle.Primrec
 import TauCeti.Computability.SingleOracle.Staged.Search
+public import TauCeti.Computability.SingleOracle.Code
 
 /-!
 # A universal oracle program

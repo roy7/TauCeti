@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.CAD.Basic
-public import TauCeti.Geometry.RealAlgebraic.DelineatingSet.Family
-public import TauCeti.Geometry.RealAlgebraic.Projection.McCallum.Lifting
-public import TauCeti.Geometry.RealAlgebraic.Stack.Semialgebraic
+import TauCeti.Geometry.RealAlgebraic.DelineatingSet.Family
+import TauCeti.Geometry.RealAlgebraic.Projection.McCallum.Lifting
+import TauCeti.Geometry.RealAlgebraic.Stack.Semialgebraic
 
 import Mathlib.Algebra.MvPolynomial.Division
+public import TauCeti.Geometry.RealAlgebraic.Projection.McCallum.Basic
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Order-invariant cylindrical algebraic decompositions by McCallum projection

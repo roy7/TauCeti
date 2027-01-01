@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.PreTorsor
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.PreTorsor
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Basic
 
 /-!
 # Contracted products of torsors with sheaves of sets with an action

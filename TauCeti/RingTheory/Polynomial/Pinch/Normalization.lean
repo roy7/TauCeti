@@ -7,6 +7,28 @@ module
 
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 public import TauCeti.RingTheory.Polynomial.Pinch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import TauCeti.RingTheory.Polynomial.QuadraticNormalForm
+import TauCeti.RingTheory.Ideal.Quotient.Pullback
+import TauCeti.RingTheory.Flat.Annihilator
+import TauCeti.RingTheory.Localization.Away.CommonIdeal
+import TauCeti.Algebra.Category.Ring.Pullback
+import TauCeti.RingTheory.Ideal.TensorProduct
+import TauCeti.Algebra.Module.Submodule.LinearMap.Basic
+import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Torsion
+import TauCeti.LinearAlgebra.TensorProduct.Kernel
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.RingTheory.Localization.Annihilator
+import TauCeti.Algebra.Module.LocalizedModule.Submodule
+import TauCeti.Algebra.Polynomial.Degree.Comp
+import TauCeti.Algebra.Polynomial.Degree.PrimeQuotient
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.RingTheory.Ideal.Maps
 
 /-!
 # The polynomial ring is the normalization of the pinch

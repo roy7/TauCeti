@@ -12,6 +12,7 @@ import Mathlib.Analysis.Calculus.Deriv.Star
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import TauCeti.Dynamics.Billiard.Smooth
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regularity of the billiard lift of a convex table

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.End
-public import TauCeti.AlgebraicTopology.Cellular.LocalDegree
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Sphere
+import TauCeti.Algebra.Category.ModuleCat.End
+import TauCeti.AlgebraicTopology.Cellular.LocalDegree
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Sphere
+public import TauCeti.AlgebraicTopology.Cellular.Incidence
 
 /-!
 # Incidence numbers at embedded points of attaching maps

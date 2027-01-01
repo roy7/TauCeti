@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Convex.Sequence.Int.Basic
 import Mathlib.Data.Int.Interval
 import Mathlib.Order.Interval.Set.Infinite
 import Mathlib.Order.Interval.Set.OrdConnectedLinear
+import TauCeti.Logic.Function.Extend
 
 /-!
 # Supporting faces of integer-indexed height sequences

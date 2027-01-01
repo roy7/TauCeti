@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Universal
+import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Universal
 public import TauCeti.Analysis.CStarAlgebra.Action.Ideal
+public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Functoriality
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # Surjectivity of full crossed-product maps

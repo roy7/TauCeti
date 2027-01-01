@@ -9,6 +9,8 @@ public import Mathlib.NumberTheory.Padics.PadicIntegers
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.DerivedComplete
 
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finiteness of derived-complete functor cohomology from a short exact reduction sequence

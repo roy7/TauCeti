@@ -11,6 +11,12 @@ public import Mathlib.RingTheory.Ideal.Height
 import TauCeti.RingTheory.AdicCompletion.LocalRing
 import TauCeti.RingTheory.AdicCompletion.Localization.Basic
 import TauCeti.RingTheory.Affinoid.KrullDimension
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.KrullDimension
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Dimension at classical points of an affinoid space

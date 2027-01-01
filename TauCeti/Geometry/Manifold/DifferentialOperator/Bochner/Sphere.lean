@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Bochner.Weighted
-public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Connection
+import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Connection
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Circle
 import TauCeti.Analysis.Complex.Inner
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Laplacian
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Gradient
+import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Riemannian
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.DifferentialOperator
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weighted Laplacian on the round sphere and the weighted circle

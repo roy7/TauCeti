@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.CofinalLimit
-public import TauCeti.RingTheory.AdicCompletion.Frobenius
-public import TauCeti.RingTheory.AdicCompletion.Regular.Basic
-public import TauCeti.RingTheory.Perfectoid.Integral.Map
+import TauCeti.RingTheory.AdicCompletion.CofinalLimit
+import TauCeti.RingTheory.AdicCompletion.Frobenius
+import TauCeti.RingTheory.AdicCompletion.Regular.Basic
+import TauCeti.RingTheory.Perfectoid.Integral.Map
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import TauCeti.RingTheory.AdicCompletion.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Completions that are integral perfectoid

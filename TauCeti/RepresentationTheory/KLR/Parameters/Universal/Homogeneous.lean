@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Parameters.Universal.Filtered
 public import TauCeti.RepresentationTheory.KLR.UniversalCoefficients.Homogeneous
-public import TauCeti.RepresentationTheory.KLR.Parameters.Homogeneous
+import TauCeti.RepresentationTheory.KLR.Parameters.Homogeneous
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The universal homogeneous quiver Hecke parameter family

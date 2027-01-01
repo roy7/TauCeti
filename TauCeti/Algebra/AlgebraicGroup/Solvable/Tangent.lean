@@ -5,13 +5,22 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Lie
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Tangent
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Lie
+import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Tangent
 import TauCeti.Algebra.AlgebraicGroup.Connected.GroupScheme
 import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Smooth.LieAlgebra
+import TauCeti.Algebra.AlgebraicGroup.Representation.TriangularEmbedding
+import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+public import TauCeti.Algebra.AlgebraicGroup.Solvable.Basic
+public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Algebra.Lie.Solvable
 
 /-!
 # Lie algebras of solvable affine groups

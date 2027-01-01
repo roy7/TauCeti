@@ -10,6 +10,7 @@ public import Mathlib.Algebra.Homology.DerivedCategory.Basic
 public import Mathlib.RingTheory.Ideal.Maps
 import TauCeti.Algebra.Homology.DerivedCategory.Homology.SingleShift
 import TauCeti.Algebra.Module.LinearMap.SMul
+import TauCeti.Algebra.Homology.DerivedCategory.TStructure
 
 /-!
 # Vanishing and shifts in the derived category of modules

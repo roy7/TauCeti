@@ -6,11 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Adjoint
-public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive.IdentityComponent
+import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive.IdentityComponent
 public import TauCeti.GroupTheory.Subgroup.Elliptic
 public import TauCeti.RepresentationTheory.Invariants.Quotient
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Closure
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Connected.GroupScheme
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Elliptic subgroups and the adjoint representation

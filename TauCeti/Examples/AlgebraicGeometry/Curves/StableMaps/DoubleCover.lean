@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.StableMaps.Degree
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Power
-public import TauCeti.AlgebraicGeometry.Curves.StableMaps.Contracted.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Power
+import TauCeti.AlgebraicGeometry.Curves.StableMaps.Contracted.Basic
 public import TauCeti.Examples.AlgebraicGeometry.Curves.StableMaps.ProjectiveLine
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.LocalTriviality
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The double cover of the projective line is not contracted

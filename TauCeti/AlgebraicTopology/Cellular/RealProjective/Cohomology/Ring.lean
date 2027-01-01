@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.DirectSum.Pow
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Cohomology.Basic
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Inclusion
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Orientation
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Coefficients
+import TauCeti.Algebra.DirectSum.Pow
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Cohomology.Basic
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Inclusion
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Orientation
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Coefficients
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
-public import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
-public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
 public import Mathlib.Algebra.Field.ZMod
 import TauCeti.LinearAlgebra.Dimension.FinrankOne
+public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
 
 /-!
 # The mod `2` cohomology ring of real projective space

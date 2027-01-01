@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.Grassmannian
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Grassmannian
 public import TauCeti.Geometry.MeasureTheory.Varifold.BlowUp
 public import TauCeti.Geometry.MeasureTheory.Varifold.Rectifiable.Varifold
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The varifold of a plane

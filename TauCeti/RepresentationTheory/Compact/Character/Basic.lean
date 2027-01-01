@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
+import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
 public import TauCeti.RepresentationTheory.Continuous.Character
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Compact.UnitaryModel
+public import TauCeti.RepresentationTheory.Compact.MatrixCoefficient
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Orthonormality of the characters of a compact group

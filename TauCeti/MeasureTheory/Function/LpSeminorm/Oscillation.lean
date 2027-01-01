@@ -7,8 +7,8 @@ module
 
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 public import Mathlib.MeasureTheory.Measure.OpenPos
-public import TauCeti.Analysis.Normed.Group.Basic
-public import TauCeti.Topology.Connected.Basic
+import TauCeti.Analysis.Normed.Group.Basic
+import TauCeti.Topology.Connected.Basic
 import Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Semilinear.Basic
-public import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
+import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
 public import TauCeti.RingTheory.Isocrystal.SlopeSpace.Basic
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.SlopeSpace.Basic
 import TauCeti.RingTheory.Isocrystal.SlopeSpace.Existence
 import TauCeti.RingTheory.Isocrystal.SlopeSpace.LocalField
+public import TauCeti.NumberTheory.LocalField.Unramified.Completion
 
 /-!
 # The slope decomposition of a representation

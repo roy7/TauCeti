@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Evaluation
-public import TauCeti.CategoryTheory.Monoidal.Closed.Functor
+import TauCeti.CategoryTheory.Monoidal.Closed.Functor
 import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Coherence
 import TauCeti.AlgebraicGeometry.Modules.Restriction.Closed
 import TauCeti.CategoryTheory.Monoidal.Closed.Equivalence
 import TauCeti.CategoryTheory.Monoidal.Closed.Naturality
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Internal Hom under pullback along open immersions

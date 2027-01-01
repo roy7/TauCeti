@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Logarithm.TateModule
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
 import TauCeti.RingTheory.Perfectoid.AMax.CyclotomicLogarithm
 import TauCeti.RingTheory.Perfectoid.Cyclotomic.Regular
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The rational Tate logarithm in crystalline plus periods

@@ -11,7 +11,7 @@ public import TauCeti.Analysis.SpecialFunctions.Exp.Negative
 import TauCeti.Analysis.SpecialFunctions.Exp.FallingFactorial
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 public import TauCeti.Probability.GeneratingFunction
-public import TauCeti.Probability.Moments.IntegrableExpMul
+import TauCeti.Probability.Moments.IntegrableExpMul
 
 /-!
 # Moments and generating functions of the Poisson distribution

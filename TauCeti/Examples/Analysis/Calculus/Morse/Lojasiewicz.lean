@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.IntegralEqImproper
-public import TauCeti.Analysis.Calculus.Morse.Lojasiewicz
-public import TauCeti.Examples.Analysis.Calculus.Morse.PowFour
+import TauCeti.Analysis.Calculus.Morse.Lojasiewicz
+import TauCeti.Examples.Analysis.Calculus.Morse.PowFour
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.DistLEIntegral
+import TauCeti.Analysis.Calculus.Morse.Convergence
+import TauCeti.Analysis.Calculus.Morse.GradientFlow
+public import Mathlib.Analysis.ODE.Basic
+public import Mathlib.Analysis.Calculus.Gradient.Basic
 
 /-!
 # The Łojasiewicz exponent of `x⁴`

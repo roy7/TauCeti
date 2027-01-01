@@ -13,6 +13,7 @@ import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finrank
 import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 import TauCeti.RingTheory.Flat.Semisimple
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
 
 /-!
 # Simple objects of the category of finite comodules

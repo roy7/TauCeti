@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.MixedPoint
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.MixedPoint
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Representation.MixedPoint
 
 /-!
 # Mixed points of split tori

@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Dominance.SmoothAverage
+import TauCeti.LinearAlgebra.RootSystem.Dominance.SmoothAverage
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Levi.Kottwitz
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Levi.ParabolicAlcove
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.DoubleFlat
 import TauCeti.LinearAlgebra.RootSystem.Indivisible
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.ConvexHull
+public import TauCeti.LinearAlgebra.RootSystem.Dominance.StrongLT
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The strict Newton gap and proper Levi subgroups

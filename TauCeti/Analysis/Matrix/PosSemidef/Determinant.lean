@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Spectrum
-public import TauCeti.Analysis.Matrix.Sqrt
-public import TauCeti.LinearAlgebra.Matrix.SchurComplement.Basic
+import TauCeti.Analysis.Matrix.Spectrum
+import TauCeti.Analysis.Matrix.Sqrt
+import TauCeti.LinearAlgebra.Matrix.SchurComplement.Basic
 public import TauCeti.LinearAlgebra.Matrix.Minor
-public import TauCeti.LinearAlgebra.Matrix.PosSemidef
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.InnerProductSpace.Positive
 
@@ -20,6 +20,8 @@ import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.PosSemidef.LDL
+import TauCeti.Analysis.Matrix.PosSemidef.Basic
+public import Mathlib.Analysis.Matrix.Order
 
 /-!
 # Determinant inequalities for positive-semidefinite matrices

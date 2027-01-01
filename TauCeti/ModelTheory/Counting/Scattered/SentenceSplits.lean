@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Setoid.Smallness
+import TauCeti.Data.Setoid.Smallness
 public import TauCeti.ModelTheory.Counting.Scattered.Concentration
-public import TauCeti.ModelTheory.RelationalConfiguration.LevelSentence
-public import TauCeti.SetTheory.Ordinal.RankBounds
+import TauCeti.ModelTheory.RelationalConfiguration.LevelSentence
+import TauCeti.SetTheory.Ordinal.RankBounds
+public import TauCeti.ModelTheory.RelationalConfiguration.ModelsOf
+import TauCeti.Data.Setoid.Countable
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Finding large back-and-forth classes from small sentence cuts

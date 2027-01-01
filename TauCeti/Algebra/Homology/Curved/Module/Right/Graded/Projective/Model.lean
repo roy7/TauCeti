@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Free
+import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Free
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Projective.Basic
-public import TauCeti.CategoryTheory.Triangulated.Orthogonal.Localization
+import TauCeti.CategoryTheory.Triangulated.Orthogonal.Localization
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded-projective replacements of curved modules

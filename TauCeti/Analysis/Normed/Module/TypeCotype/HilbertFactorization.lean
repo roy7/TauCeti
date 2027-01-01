@@ -11,6 +11,8 @@ public import TauCeti.Probability.RandomSums.CoefficientLaw
 import TauCeti.Analysis.Normed.Module.GaussianSum.LawNorm
 import TauCeti.Probability.RandomSums.Norm.Map
 import TauCeti.Data.ENNReal.Mul
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Maurey's Hilbert factorization theorem

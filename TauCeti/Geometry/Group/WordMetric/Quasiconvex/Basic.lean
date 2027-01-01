@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Group.WordMetric.Basic
+import TauCeti.Geometry.Group.WordMetric.Basic
 import Mathlib.Data.Fintype.Order
 import TauCeti.Algebra.Group.Subgroup.Map
+public import Mathlib.Geometry.Group.WordMetric
+public import Mathlib.GroupTheory.Index
 
 /-!
 # Quasiconvex subgroups for a generating family

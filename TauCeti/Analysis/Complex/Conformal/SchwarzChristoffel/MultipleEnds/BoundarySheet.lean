@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.Univalence
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.RegularEdge
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.Univalence
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.RegularEdge
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.MultipleEnds.FiniteBoundary
+import TauCeti.Analysis.Complex.UpperHalfPlane.Compactification
+import Mathlib.Analysis.Complex.Convex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A single boundary sheet for Schwarz--Christoffel maps with several ends

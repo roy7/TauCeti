@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.Height.IndexOverPairs
 public import TauCeti.NumberTheory.Height.LatticeOverPairs.Covolume
 import TauCeti.NumberTheory.Height.LatticeOverPairs.IntegralGram
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The standard line as a twisted lattice

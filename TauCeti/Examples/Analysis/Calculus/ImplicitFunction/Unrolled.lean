@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ImplicitFunction.Contracting
+import TauCeti.Analysis.Calculus.ImplicitFunction.Contracting
 public import TauCeti.Analysis.SpecialFunctions.Pow.CubeRoot
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.MeanValue
+public import TauCeti.Topology.MetricSpace.Contracting
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.Algebra.EuclideanDomain.Basic
+import Mathlib.Algebra.EuclideanDomain.Field
 
 /-!
 # Checks for iterative differentiation

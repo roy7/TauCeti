@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Grassmannian.Chart.Transition
-public import TauCeti.RingTheory.Grassmannian.QuotientHopfAlgebra
+import TauCeti.RingTheory.Grassmannian.QuotientHopfAlgebra
+public import TauCeti.RingTheory.Grassmannian.HopfIdeal
 
 /-!
 # Affine charts parametrising Hopf ideals

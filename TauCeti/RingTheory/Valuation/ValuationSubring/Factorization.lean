@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.ArchimedeanDensely
 public import Mathlib.RingTheory.Valuation.ValuationSubring
-public import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
+import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
 
 /-!
 # Residue factorization for valuation subrings

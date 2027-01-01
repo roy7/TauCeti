@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Iwasawa
+import TauCeti.GroupTheory.GroupAction.Iwasawa
 public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.SingularPoints
 public import TauCeti.LinearAlgebra.QuadraticForm.Transvection.Subgroup
+public import Mathlib.GroupTheory.GroupAction.Iwasawa
+public import Mathlib.GroupTheory.IsPerfect
 
 /-!
 # The Iwasawa structure of the elementary orthogonal group on singular points

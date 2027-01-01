@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Limits.HasLimits
 public import Mathlib.Order.Interval.Set.Basic
 public import TauCeti.CategoryTheory.Filtered.ArrowClosure
-public import TauCeti.SetTheory.Cardinal.Arithmetic
+import TauCeti.SetTheory.Cardinal.Arithmetic
 
 /-!
 # Ordinal assembly of cofiltered limits

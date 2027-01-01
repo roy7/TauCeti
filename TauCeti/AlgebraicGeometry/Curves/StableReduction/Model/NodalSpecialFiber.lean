@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.Node.Ordinary
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Prestable
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Prestable
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Basic
+public import TauCeti.AlgebraicGeometry.Curves.Prestable
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Prestable models from their special fibre

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Lenstra.Belyi
-public import TauCeti.FieldTheory.FunctionField.Belyi.Polynomial.GaloisAction
+import TauCeti.Algebra.Polynomial.Lenstra.Belyi
+import TauCeti.FieldTheory.FunctionField.Belyi.Polynomial.GaloisAction
+public import TauCeti.FieldTheory.FunctionField.Belyi.Polynomial.Bundled
+public import TauCeti.FieldTheory.FunctionField.Belyi.GaloisAction
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Faithfulness of the Galois action on Belyi pairs

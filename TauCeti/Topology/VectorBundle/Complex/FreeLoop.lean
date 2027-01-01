@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.TorusClass
 public import TauCeti.Topology.VectorBundle.Complex.TorusClutching
 import TauCeti.Topology.VectorBundle.FiberCast
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.Connected
+import TauCeti.Topology.Homotopy.HomotopyGroup.TransAt
+import TauCeti.Topology.VectorBundle.Contractible
 
 /-!
 # The Chern transgression of loops of free loops

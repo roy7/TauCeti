@@ -9,6 +9,9 @@ public import TauCeti.Combinatorics.DecoratedGraph.Basic
 public import Mathlib.ModelTheory.Basic
 import TauCeti.Data.ZMod.Cast
 import TauCeti.Data.ZMod.Countable
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Decorated graphs as relational first-order structures

@@ -7,13 +7,16 @@ module
 
 public import TauCeti.RingTheory.Kaehler.DualDerivation
 public import TauCeti.RingTheory.MilnorK.DifferentialSymbol
-public import TauCeti.RingTheory.MilnorK.PrincipalUnits
+import TauCeti.RingTheory.MilnorK.PrincipalUnits
 import Mathlib.NumberTheory.Wilson
 import TauCeti.Combinatorics.Colex
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Coordinates
 import TauCeti.RingTheory.Derivation.PCurvature.RankOne
 import TauCeti.RingTheory.Derivation.ValuationIntegers
 import TauCeti.RingTheory.Kaehler.DeRham.Coordinates
+public import TauCeti.RingTheory.MilnorK.Residue
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+public import Mathlib.LinearAlgebra.ExteriorAlgebra.Basis
 
 /-!
 # Leading terms of logarithmic forms, and principal units

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Scheme.Stalk.DivisorialValuation
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
+public import Mathlib.AlgebraicGeometry.OrderOfVanishing.Basic
 
 /-!
 # Comparing orders at divisorial valuations

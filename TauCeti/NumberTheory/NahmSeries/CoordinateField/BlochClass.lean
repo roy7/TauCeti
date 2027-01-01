@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Basic
-public import TauCeti.NumberTheory.NahmSeries.BlochClass
+import TauCeti.NumberTheory.NahmSeries.BlochClass
 public import TauCeti.NumberTheory.NahmSeries.CoordinateField.Basic
 public import TauCeti.RingTheory.BlochGroup.Exterior
 import TauCeti.LinearAlgebra.Matrix.Integer

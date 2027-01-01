@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Idempotents.Basic
-public import TauCeti.CategoryTheory.Retract.Basic
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.HomotopyInvariance
+import TauCeti.CategoryTheory.Retract.Basic
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.HomotopyInvariance
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.SpectralProjector.Basic
 import TauCeti.CategoryTheory.Preadditive.IdempotentKernel
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Topology.Compactness.Paracompact
+public import Mathlib.Topology.Homotopy.Basic
 
 /-!
 # The spectral splitting of a complex vector bundle

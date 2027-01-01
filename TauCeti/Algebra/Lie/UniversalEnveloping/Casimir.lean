@@ -13,6 +13,7 @@ public import Mathlib.Algebra.Lie.InvariantForm
 -- Non-public: the enveloping-algebra dictionary appears only inside proofs.
 import TauCeti.Algebra.Lie.UniversalEnveloping.Module
 import TauCeti.Algebra.Lie.InvariantForm.DualBasis
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 
 /-!
 # The Casimir element of a universal enveloping algebra

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Smoothness
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Smoothness
 public import TauCeti.Analysis.Pseudodifferential.Composition.ProperSupport
 public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Distribution
 public import TauCeti.Analysis.Pseudodifferential.TemperedDistribution
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Tempered
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.SingularSupport
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Properly supported pseudodifferential operators on distributions: calculus and local regularity

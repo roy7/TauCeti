@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preadditive.Radical.IrreducibleMorphismQuiver.Translation
-public import TauCeti.RepresentationTheory.Quiver.AuslanderReiten.Quiver
+import TauCeti.RepresentationTheory.Quiver.AuslanderReiten.Quiver
 public import TauCeti.RepresentationTheory.Quiver.Representation.Translate
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Translation on the quiver of irreducible morphisms of a quiver

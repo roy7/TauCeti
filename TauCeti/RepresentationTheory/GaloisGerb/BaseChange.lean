@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.GroupWithZero.Action.TransferInstance
 public import TauCeti.GroupTheory.GroupExtension.Pullback
-public import TauCeti.LinearAlgebra.TensorProduct.SemilinearTensor
+import TauCeti.LinearAlgebra.TensorProduct.SemilinearTensor
 public import TauCeti.RepresentationTheory.GaloisGerb.Basic
 
 /-!

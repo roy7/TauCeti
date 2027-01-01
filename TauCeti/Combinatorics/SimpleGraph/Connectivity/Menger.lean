@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.Menger.SetToSet
+import TauCeti.Combinatorics.Network.Menger.SetToSet
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.ArrowWalk
 public import TauCeti.Combinatorics.SimpleGraph.Paths
+import TauCeti.Combinatorics.Network.Menger.Vertex
+import TauCeti.Combinatorics.Network.Path.Family
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Menger's theorem for vertex-disjoint paths in simple graphs

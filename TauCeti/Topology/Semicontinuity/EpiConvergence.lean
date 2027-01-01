@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.KuratowskiLimit
-public import TauCeti.Data.EReal.Epigraph
+import TauCeti.Analysis.Convex.KuratowskiLimit
+import TauCeti.Data.EReal.Epigraph
 public import TauCeti.Topology.Semicontinuity.GammaConvergence
 public import TauCeti.Topology.Semicontinuity.Regularization
+public import TauCeti.Topology.Sets.OuterInnerLimit
+public import Mathlib.Analysis.Convex.Basic
 
 /-!
 # Epi-convergence

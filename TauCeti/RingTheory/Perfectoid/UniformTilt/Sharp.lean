@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Perfectoid.UniformTilt.Plus
 import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Existence
 import TauCeti.RingTheory.Perfectoid.UniformTilt.Gauge
 import TauCeti.RingTheory.Perfectoid.UniformTilt.Quotient
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Sharps in a perfectoid Tate ring

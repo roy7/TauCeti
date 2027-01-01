@@ -15,6 +15,9 @@ import TauCeti.NumberTheory.NumberField.Frobenius
 import TauCeti.NumberTheory.NumberField.SplittingField
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Basic
+public import TauCeti.NumberTheory.NumberField.AutomorphismAction
 
 /-!
 # The Chebotarev density theorem

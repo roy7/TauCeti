@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.WorkedExamples.Reduced
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.WorkedExamples.Reduced
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalPairModel
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.WorkedExamples
 -- Proof-only: `norm_num` evaluates the integer `gcd`s.
 import Mathlib.Tactic.NormNum.GCD
+public import TauCeti.AlgebraicGeometry.EllipticCurve.GlobalMinimalModel
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Worked examples: the two canonical equations of 11.a1, 11.a2 and 37.a1

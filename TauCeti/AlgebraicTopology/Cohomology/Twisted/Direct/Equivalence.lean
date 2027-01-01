@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Functoriality
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.HomotopyInvariance
 
 /-!
 # Relative cohomology with values in a local system and homotopy equivalences of pairs

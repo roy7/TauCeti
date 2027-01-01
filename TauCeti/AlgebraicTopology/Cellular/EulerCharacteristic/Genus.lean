@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Compactification.OnePoint.Sphere
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.RealProjective
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Surface.Basic
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Torus
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.RealProjective
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Surface.Basic
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Torus
 public import TauCeti.AlgebraicTopology.Singular.SurfaceGenus
 
 import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Coefficients
+public import TauCeti.Topology.CWComplex.Classical.RealProjective.Basic
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+public import TauCeti.Topology.CWComplex.Classical.Circle
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Homological
+public import TauCeti.Topology.CWComplex.Classical.Product
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The topological genus

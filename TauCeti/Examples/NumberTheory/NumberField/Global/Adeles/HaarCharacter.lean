@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.NormalizedHaar
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar
 
 /-!
 # Checks for the idele norm as the Haar character of the adeles

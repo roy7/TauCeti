@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Ear.Open
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Examples of open ear decompositions on the diamond graph

@@ -10,9 +10,13 @@ public import Mathlib.LinearAlgebra.Matrix.Notation
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.LinearAlgebra.Matrix.Trace
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
-public import TauCeti.Geometry.RealAlgebraic.HermitianProjectorEmbedding
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
+import TauCeti.Geometry.RealAlgebraic.HermitianProjectorEmbedding
 public import TauCeti.LinearAlgebra.Projectivization.HermitianProjector
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Bott projection

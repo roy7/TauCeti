@@ -13,6 +13,8 @@ import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem
 import TauCeti.Analysis.InnerProductSpace.LinearIsometry
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Acoustical coordinates

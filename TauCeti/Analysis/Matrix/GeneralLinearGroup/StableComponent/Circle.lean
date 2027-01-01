@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.AddCircle.FourierUnit
+import TauCeti.Analysis.Fourier.AddCircle.FourierUnit
 public import TauCeti.Analysis.Fourier.Winding.Units
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DeterminantK1
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.StableComponent.Basic
@@ -13,6 +13,8 @@ import Mathlib.Topology.Algebra.Group.Matrix
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent.IdempotentLoop.Basic
 import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Convex.Contractible
 
 /-!
 # The winding number on the stable component group of `C(S¹, ℂ)`

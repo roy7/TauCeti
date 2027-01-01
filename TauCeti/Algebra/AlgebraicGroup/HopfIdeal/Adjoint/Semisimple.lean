@@ -12,6 +12,7 @@ public import Mathlib.RepresentationTheory.Semisimple
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Semisimplicity of the adjoint action of a closed subgroup

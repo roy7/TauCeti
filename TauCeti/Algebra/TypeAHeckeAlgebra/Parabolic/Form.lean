@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule
 public import TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace
-public import TauCeti.LinearAlgebra.BilinearForm.BasisToDual
+import TauCeti.LinearAlgebra.BilinearForm.BasisToDual
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.LinearAlgebra.Dual.Basis
 
 /-!
 # The integral form on parabolic Hecke permutation modules

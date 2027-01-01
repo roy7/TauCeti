@@ -8,12 +8,13 @@ module
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.AlgebraicGeometry.AbelianScheme.Rigidity.LocallyNoetherian
+import TauCeti.AlgebraicGeometry.AbelianScheme.Rigidity.LocallyNoetherian
 public import TauCeti.AlgebraicGeometry.AbelianVariety.TateModule.SeparablyClosed
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AbelianScheme.AbelianVariety
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.AbelianScheme.Lattice
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Uniformization.TateModule
+import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Uniformization.TateModule
 import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 
 /-!
 # The Tate module of a complex abelian scheme and its period lattice

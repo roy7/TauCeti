@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.L2
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.L2
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic.Function
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2.Real
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Basic
+import TauCeti.Geometry.Manifold.DifferentialOperator.Codifferential.FormalAdjoint
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Density
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 
 /-!
 # The complexified Hodge Laplacian on functions

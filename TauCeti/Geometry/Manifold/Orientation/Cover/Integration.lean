@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
-public import TauCeti.Geometry.Manifold.Orientation.Cover.Descent
+import TauCeti.Geometry.Manifold.Orientation.Cover.Descent
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ChangeOfVariables
+public import TauCeti.Geometry.Manifold.Orientation.Cover.Smooth
 
 /-!
 # Integration of top forms on the orientation double cover

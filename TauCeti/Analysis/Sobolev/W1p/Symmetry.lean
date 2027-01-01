@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.W1p.Zero
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.Analysis.Sobolev.WeakDeriv.Symmetry
 import TauCeti.MeasureTheory.Function.L2Space
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Symmetry of second weak derivatives of `W^{1,p}` functions

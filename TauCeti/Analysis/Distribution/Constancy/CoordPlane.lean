@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Distribution.TestFunction.CubicalGrid
 public import TauCeti.Analysis.Distribution.TestFunction.IntegrationCurrent
-public import TauCeti.Analysis.Distribution.Mass.Basic
+import TauCeti.Analysis.Distribution.Mass.Basic
 import TauCeti.Analysis.Distribution.Constancy.Basic
 import TauCeti.Analysis.Distribution.Mass.IntegrationCurrent
 import TauCeti.Analysis.Distribution.Mass.SmulLeft
@@ -16,6 +16,8 @@ import TauCeti.Analysis.Distribution.Pushforward
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.Analysis.Distribution.TestFunction.TopDegree
 import TauCeti.LinearAlgebra.Dimension.LinearMap
+import TauCeti.Analysis.Distribution.TestFunction.Postcomp
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
 
 /-!
 # The constancy theorem for normal currents in a coordinate plane

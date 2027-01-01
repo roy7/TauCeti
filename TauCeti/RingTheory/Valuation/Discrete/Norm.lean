@@ -16,6 +16,7 @@ import TauCeti.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 import TauCeti.RingTheory.Valuation.UnitGroup
 import TauCeti.RingTheory.Valuation.ValuationRing.Free
 import TauCeti.RingTheory.Valuation.ValuationSubring
+import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
 
 /-!
 # Orders and unit parts of norms

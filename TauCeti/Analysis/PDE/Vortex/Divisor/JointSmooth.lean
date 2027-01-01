@@ -10,6 +10,7 @@ public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Polynomial
 import TauCeti.Analysis.PDE.Vortex.Reduced.HigherSmoothness
 import TauCeti.Analysis.Polynomial.Monic.OfCoeff
 import TauCeti.Analysis.Sobolev.BesselPotential.ZeroAtInfty
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Joint smoothness of the plane vortices in the divisor and the point

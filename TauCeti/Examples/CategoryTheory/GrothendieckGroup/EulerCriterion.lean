@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Disk
-public import TauCeti.CategoryTheory.GrothendieckGroup.BoundedHomotopy.EulerCriterion
-public import TauCeti.CategoryTheory.GrothendieckGroup.FiniteDimensionalVectorSpace
+import TauCeti.CategoryTheory.GrothendieckGroup.BoundedHomotopy.EulerCriterion
+import TauCeti.CategoryTheory.GrothendieckGroup.FiniteDimensionalVectorSpace
 public import TauCeti.CategoryTheory.GrothendieckGroup.Split.ClassSubcategory
 public import TauCeti.CategoryTheory.Products.Preadditive
+public import Mathlib.Algebra.Category.FGModuleCat.EssentiallySmall
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 
 /-!
 # The Euler class criterion for modules over `k × k`

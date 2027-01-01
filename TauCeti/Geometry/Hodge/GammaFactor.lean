@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Gamma.ShiftedGamma
 public import TauCeti.Geometry.Hodge.ArchimedeanRealization
+public import TauCeti.Geometry.Hodge.Dimension
 
 /-!
 # The archimedean Gamma factor of a Hodge structure

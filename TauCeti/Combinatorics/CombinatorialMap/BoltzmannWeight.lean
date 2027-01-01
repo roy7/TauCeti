@@ -10,6 +10,7 @@ public import Mathlib.Basic.ENNReal.Basic
 public import TauCeti.Combinatorics.CombinatorialMap.Bipartite
 public import TauCeti.Combinatorics.CombinatorialMap.Rooted.Basic
 import TauCeti.Algebra.BigOperators.Finprod
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Boltzmann weights of combinatorial maps

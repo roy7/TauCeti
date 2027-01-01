@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.LinearAlgebra.Charpoly.Basic
-public import TauCeti.Dynamics.HyperbolicSet.Uniqueness
+import TauCeti.Dynamics.HyperbolicSet.Uniqueness
 public import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
 public import Mathlib.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Analysis.Normed.Module.RotationIterate
 import TauCeti.Dynamics.HyperbolicSet.ConstantDerivative
-import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Riemannian.Basic
+public import TauCeti.Dynamics.HyperbolicSet.Basic
 
 /-!
 # Hyperbolic fixed points of linear maps

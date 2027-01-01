@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.QuadraticCharacter.Basic
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Conductor
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The quadratic character on ray class groups and the narrow class group

@@ -10,6 +10,9 @@ import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal.GenericFiber
 import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal.Norm
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
 import TauCeti.Topology.LocallyFinite.Basic
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.OverField
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.Basic
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Proper pushforward on Chow groups

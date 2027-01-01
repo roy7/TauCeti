@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.EnergyForm
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.EnergyForm
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Gårding's inequality for nonnegative self-adjoint elliptic operators on a bundle

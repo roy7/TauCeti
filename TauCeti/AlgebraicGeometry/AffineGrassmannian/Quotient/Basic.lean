@@ -10,7 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.ConstantPoint
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.Basic
 public import TauCeti.CategoryTheory.Sites.CosetSheaf.Action
-public import TauCeti.CategoryTheory.Sites.CosetSheaf.Pullback
+import TauCeti.CategoryTheory.Sites.CosetSheaf.Pullback
 import TauCeti.Algebra.AlgebraicGroup.Trivial
 import TauCeti.RingTheory.PowerSeries.Basic
 

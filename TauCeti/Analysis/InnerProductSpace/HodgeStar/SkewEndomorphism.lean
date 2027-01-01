@@ -9,6 +9,8 @@ public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Inner
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.AlternatingForm
 import TauCeti.Analysis.InnerProductSpace.AlternatingForm.SkewEndomorphism
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.ComplexStructure
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The skew endomorphism of a self-dual or anti-self-dual two-form

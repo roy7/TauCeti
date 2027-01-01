@@ -5,12 +5,27 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Multisection.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroCount
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Multisection.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroCount
 public import Mathlib.LinearAlgebra.BilinearForm.Basic
-public import TauCeti.Analysis.Complex.RiemannSurface.Branch.GenusOne
+import TauCeti.Analysis.Complex.RiemannSurface.Branch.GenusOne
 public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
 import TauCeti.Analysis.Complex.RiemannSurface.PullbackDegree
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.TotalSpace
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.LineBundle
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Pullback.Operator
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.TotalSpace
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.CovariantDerivative
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+public import TauCeti.Analysis.Complex.RiemannSurface.Degree
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Closed curves in the total space of a line bundle over a closed Riemann surface

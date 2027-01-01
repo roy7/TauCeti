@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Simple
-public import TauCeti.CategoryTheory.Abelian.Subobject
+import TauCeti.CategoryTheory.Abelian.Subobject
 public import TauCeti.CategoryTheory.Projective.Cover
 public import TauCeti.Order.Superfluous
 import Mathlib.CategoryTheory.Preadditive.Schur
 import TauCeti.CategoryTheory.Abelian.Subobject.Coatom
 import TauCeti.CategoryTheory.Subobject.Image
+import TauCeti.CategoryTheory.Subobject.Limits
+public import Mathlib.CategoryTheory.Subobject.Limits
+public import Mathlib.Algebra.Homology.ShortComplex.Abelian
 
 /-!
 # Essential epimorphisms in abelian categories

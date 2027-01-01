@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.ZeroOrderShift
-public import TauCeti.Analysis.Sobolev.Wkp.FirstOrderZero
+import TauCeti.Analysis.PDE.Regularity.Hessian.ZeroOrderShift
+import TauCeti.Analysis.Sobolev.Wkp.FirstOrderZero
 import TauCeti.Analysis.PDE.Ellipticity.AlmostEverywhere
 import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.Resolvent
 import TauCeti.Analysis.PDE.Regularity.Hessian.Shifted.Segment
 import TauCeti.Analysis.Sobolev.Wkp.Chain
 import TauCeti.MeasureTheory.Measure.Haar.HalfSpace
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Krylov's shifted equation on a half-space: solvability and regularity in `W^{2,p}`

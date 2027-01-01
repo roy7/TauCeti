@@ -16,7 +16,7 @@ public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.RingTheory.Binomial
 import Mathlib.RingTheory.Polynomial.ScaleRoots
 public import TauCeti.Analysis.Polynomial.L1Norm
-public import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
+import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
 import Mathlib.Algebra.MvPolynomial.CommRing
 import Mathlib.Analysis.MeanInequalities
 import Mathlib.Analysis.Normed.Ring.Ultra
@@ -32,6 +32,7 @@ import TauCeti.RingTheory.MvPolynomial.ProdXSubC
 import TauCeti.Algebra.Polynomial.Taylor
 import TauCeti.Algebra.MvPolynomial.Polynomial
 import TauCeti.RingTheory.Binomial
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Baker's binomial polynomials

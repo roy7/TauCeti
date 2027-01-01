@@ -10,8 +10,8 @@ public import Mathlib.RingTheory.FiniteType
 public import Mathlib.RingTheory.Nilpotent.Defs
 public import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 public import TauCeti.Algebra.AlgebraicGroup.FiniteType.CommHopfAlgCat
-public import TauCeti.Algebra.Bialgebra.Quotient
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Basic
+import TauCeti.Algebra.Bialgebra.Quotient
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Basic
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Map
 public import Mathlib.RingTheory.RingHomProperties
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas

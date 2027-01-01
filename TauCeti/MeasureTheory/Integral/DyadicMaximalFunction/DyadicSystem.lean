@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Covering.DyadicCubes.Doubling
-public import TauCeti.MeasureTheory.Integral.Average
+import TauCeti.MeasureTheory.Covering.DyadicCubes.Doubling
+import TauCeti.MeasureTheory.Integral.Average
 public import TauCeti.MeasureTheory.Integral.UncenteredMaximalFunction
 import Mathlib.MeasureTheory.Function.Piecewise
 import TauCeti.MeasureTheory.Covering.DyadicCubes.Average
+public import TauCeti.MeasureTheory.Covering.DyadicCubes.Basic
+public import TauCeti.MeasureTheory.Measure.Doubling
 
 /-!
 # The dyadic maximal function of a dyadic system and the uncentred maximal function

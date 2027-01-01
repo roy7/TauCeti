@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.PuncturedStarConvex
+import TauCeti.AlgebraicTopology.FundamentalGroup.PuncturedStarConvex
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PeripheralLoops
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
-import TauCeti.Topology.Homotopy.Path
+public import TauCeti.Topology.Homotopy.Path
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
 
 /-!
 # The fundamental groups of the two open sets of the standard cover

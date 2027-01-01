@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 import TauCeti.AlgebraicGeometry.RelativeSpec.UniversalProperty
 import TauCeti.Geometry.RingedSpace.LocallyRingedSpace.Descent
 import TauCeti.Topology.Sets.OpenCover
+import TauCeti.AlgebraicGeometry.RelativeSpec.Counit
 
 /-!
 # Descent of morphisms along contractions

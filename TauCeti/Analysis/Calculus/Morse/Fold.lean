@@ -18,6 +18,8 @@ import TauCeti.Analysis.Calculus.Deriv.Basic
 import TauCeti.Analysis.Calculus.Morse.CriticalPointContinuation
 import TauCeti.Analysis.Calculus.Morse.LocalNormalForm
 import TauCeti.Analysis.Calculus.SecondDerivative
+import TauCeti.Analysis.Calculus.FDeriv.Prod
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The fold normal form

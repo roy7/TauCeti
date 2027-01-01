@@ -11,12 +11,14 @@ public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.FieldTheory.FinTrdeg
 public import Mathlib.RingTheory.Algebraic.Defs
 public import Mathlib.RingTheory.AlgebraicIndependent.Basic
-public import TauCeti.FieldTheory.AlgebraicClosure
+import TauCeti.FieldTheory.AlgebraicClosure
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
 import Mathlib.Order.Minimal
 import TauCeti.Algebra.Field.Subfield.Basic
 import TauCeti.RingTheory.AlgebraicIndependent.TranscendenceBasis
+public import Mathlib.FieldTheory.AlgebraicClosure
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-!
 # Kronecker dimension of a field

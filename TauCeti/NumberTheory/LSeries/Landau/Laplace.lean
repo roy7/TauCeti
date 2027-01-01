@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.LaplaceTransform.Basic
-public import TauCeti.NumberTheory.LSeries.Landau.Basic
+import TauCeti.Analysis.LaplaceTransform.Basic
+import TauCeti.NumberTheory.LSeries.Landau.Basic
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.MeasureTheory.Function.Floor
 import TauCeti.Analysis.LaplaceTransform.Landau
 import all TauCeti.NumberTheory.LSeries.Landau.Basic -- for unfolding HasAnalyticExtensionAt
 import TauCeti.NumberTheory.LSeries.Summatory.Mellin
+public import Mathlib.NumberTheory.LSeries.Convergence
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Agreement of the Dirichlet-series and Laplace-transform forms of Landau's theorem

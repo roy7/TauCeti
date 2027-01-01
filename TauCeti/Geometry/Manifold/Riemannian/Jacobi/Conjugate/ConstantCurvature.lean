@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Conjugate.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Model
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Model
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Basic
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Conjugate multiplicity in constant curvature

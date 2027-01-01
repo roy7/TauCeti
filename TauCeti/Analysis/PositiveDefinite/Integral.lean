@@ -8,6 +8,8 @@ module
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import TauCeti.Analysis.PositiveDefinite.AddGroup
 import TauCeti.MeasureTheory.Integral.PosSemidef
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Mixtures of positive definite functions

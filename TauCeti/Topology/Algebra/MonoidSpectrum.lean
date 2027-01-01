@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Order.UpperLowerSetTopology
-public import TauCeti.GroupTheory.MonoidLocalization.Spectrum
+import TauCeti.GroupTheory.MonoidLocalization.Spectrum
+public import TauCeti.Algebra.Group.MonoidSpectrum
+public import Mathlib.GroupTheory.MonoidLocalization.Basic
+public import Mathlib.GroupTheory.Finiteness
 
 /-!
 # The topology of the spectrum of an additive monoid

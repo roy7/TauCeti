@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov
 public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+public import TauCeti.Topology.EMetricSpace.MetricCoupling
+import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
+public import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
+import TauCeti.Topology.MetricSpace.Thickening
 
 /-!
 # Measure limits of metric couplings

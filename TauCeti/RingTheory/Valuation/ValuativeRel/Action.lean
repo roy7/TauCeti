@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Ring.Action.Invariant
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.Topology.Algebra.Valued.ValuativeRel
 import TauCeti.RingTheory.DiscreteValuationRing.Uniformizer
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Group actions preserving the valuation of a valued field

@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Ideal.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Ideal.Kernel
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.IdealIndependence
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Submodule
+import TauCeti.RingTheory.AdicCompletion.Algebra
 
 /-!
 # Ideals of definition on the formal spectrum

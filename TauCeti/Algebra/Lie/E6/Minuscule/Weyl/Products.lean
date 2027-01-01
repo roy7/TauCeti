@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.E6.Minuscule.GroupScheme
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Weyl.RankOne
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Elementary.Coordinate
 
 /-!
 # Unit-parameter Weyl products in the minuscule E₆ carrier

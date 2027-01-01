@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.SkewAdjoint
-public import TauCeti.Geometry.Symplectic.ExistsCompatible
-public import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+import TauCeti.Geometry.Symplectic.ExistsCompatible
+import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # Eigenvalues and symplectic splitting of the symplectic Lie algebra

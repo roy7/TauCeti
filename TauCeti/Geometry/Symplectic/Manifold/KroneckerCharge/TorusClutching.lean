@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.EulerClass
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Nonvanishing.Torus
-public import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge.FirstChernClass
-public import TauCeti.Topology.VectorBundle.Complex.LineFrame
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.EulerClass
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Nonvanishing.Torus
+import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge.FirstChernClass
+import TauCeti.Topology.VectorBundle.Complex.LineFrame
 import TauCeti.Analysis.Complex.SignedPow
 import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 import TauCeti.Topology.FiberBundle.SquareQuotient
 import TauCeti.Topology.UnitInterval.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge.FramedTube
+public import TauCeti.Topology.VectorBundle.Complex.TorusClutching
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.Geometry.Manifold.Algebra.Quotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern class as the torus clutching number times a point class

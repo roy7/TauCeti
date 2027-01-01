@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.SmoothAmbientIsotopy.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Diffeomorphism actions and smooth ambient isotopy

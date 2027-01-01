@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.MonotoneSet
+import TauCeti.Analysis.Convex.MonotoneSet
 public import TauCeti.Analysis.Convex.Subdifferential.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.CTransform.Rockafellar
+import TauCeti.MeasureTheory.OptimalTransport.CTransform.Rockafellar
 import TauCeti.Analysis.Convex.CyclicallyMonotone
 import TauCeti.Analysis.Convex.Subdifferential.Strong.ConvexMinimizer
 import TauCeti.Analysis.InnerProductSpace.Minty
+public import TauCeti.MeasureTheory.OptimalTransport.Cost.Pairing
 
 /-!
 # Rockafellar's maximal monotonicity theorems

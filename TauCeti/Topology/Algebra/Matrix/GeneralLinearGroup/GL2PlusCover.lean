@@ -13,6 +13,7 @@ import Mathlib.Analysis.Convex.Contractible
 import TauCeti.Topology.Algebra.Group.Covering
 import TauCeti.Topology.Covering.Homeomorph
 import TauCeti.Topology.Covering.Prod
+public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.GLPos.Basic
 
 /-!
 # The universal cover of `GL⁺(2, ℝ)` as a topological group

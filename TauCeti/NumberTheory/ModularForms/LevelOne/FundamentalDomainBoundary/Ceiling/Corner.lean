@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.InvSubCPVExistence
-public import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Immersion
+import TauCeti.Analysis.Contour.InvSubCPVExistence
+import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Immersion
+public import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Basic
+public import TauCeti.Analysis.Contour.Cauchy.PrincipalValue.Basic
 
 /-!
 # The boundary contour at the ceiling corner

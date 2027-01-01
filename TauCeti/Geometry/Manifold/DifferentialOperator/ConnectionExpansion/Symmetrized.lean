@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.ConnectionExpansion.Symmetric
-public import TauCeti.Topology.Algebra.Module.Multilinear.Symmetrize
+import TauCeti.Geometry.Manifold.DifferentialOperator.ConnectionExpansion.Symmetric
+import TauCeti.Topology.Algebra.Module.Multilinear.Symmetrize
 import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap.Symmetric
+import TauCeti.Geometry.Manifold.DifferentialOperator.ConnectionExpansion.Uniqueness
+import TauCeti.Geometry.Manifold.DifferentialOperator.ConnectionExpansion.HigherOrder
+public import TauCeti.Geometry.Manifold.DifferentialOperator.ConnectionExpansion.Coefficient
 
 /-!
 # The expansion `∑ A_j ∘ Sym^j ∇ʲ` in the symmetrized covariant derivatives

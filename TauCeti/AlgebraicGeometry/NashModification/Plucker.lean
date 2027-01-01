@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Plucker
 public import TauCeti.AlgebraicGeometry.NashModification.UniversalProperty
 public import TauCeti.AlgebraicGeometry.VectorBundle.ExteriorPower.Pullback
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Functor
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
 
 /-!
 # The Plücker form of the Nash modification

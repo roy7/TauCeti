@@ -5,9 +5,9 @@ Authors: Jin-Cheng Guu
 -/
 module
 
-public import TauCeti.Algebra.Category.FiniteHopfModuleCat.EssentiallySmall
-public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Monoidal.Exact
-public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Exact
+import TauCeti.Algebra.Category.FiniteHopfModuleCat.EssentiallySmall
+import TauCeti.Algebra.Category.FiniteHopfModuleCat.Monoidal.Exact
+import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Exact
 
 /-!
 # The native finite bialgebra-module exact structure is monoidal

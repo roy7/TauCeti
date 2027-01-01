@@ -7,10 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 public import Mathlib.RingTheory.Valuation.Basic
-public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
-public import TauCeti.LinearAlgebra.Matrix.SemilinearMap
+import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
+import TauCeti.LinearAlgebra.Matrix.SemilinearMap
 import Mathlib.LinearAlgebra.Determinant
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
+public import Mathlib.LinearAlgebra.Matrix.Basis
 
 /-!
 # The valuation of the determinant of a semilinear map

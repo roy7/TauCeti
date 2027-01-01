@@ -7,12 +7,16 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Eval
 public import Mathlib.LinearAlgebra.Matrix.PosDef
-public import TauCeti.Analysis.Fourier.Poisson.FineLattice
+import TauCeti.Analysis.Fourier.Poisson.FineLattice
 import Mathlib.Algebra.Order.Star.Real
 import TauCeti.Algebra.Module.ZLattice.Determinant
 import TauCeti.Analysis.Distribution.SchwartzSpace.PolynomialGaussian
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+import TauCeti.Analysis.Distribution.SchwartzSpace.ZLattice
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lattice sums of polynomial Gaussians

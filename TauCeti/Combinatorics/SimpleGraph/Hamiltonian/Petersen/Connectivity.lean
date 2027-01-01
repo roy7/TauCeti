@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Petersen.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Connectivity
+import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Petersen.Basic
+import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Connectivity
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Connectivity
+public import TauCeti.Combinatorics.SimpleGraph.Kneser
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Vertex connectivity of the Petersen graph

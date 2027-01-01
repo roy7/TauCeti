@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coset.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
-public import TauCeti.RepresentationTheory.FreeOfBasis
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
+import TauCeti.RepresentationTheory.FreeOfBasis
+import TauCeti.RepresentationTheory.Intertwining
+public import Mathlib.RepresentationTheory.Intertwining
 
 /-!
 # The regular representation restricted along a homomorphism

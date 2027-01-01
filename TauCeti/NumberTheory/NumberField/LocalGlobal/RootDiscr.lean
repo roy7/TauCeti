@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.Discriminant
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Discriminant
 import TauCeti.NumberTheory.NumberField.Discriminant.Relative
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
+public import TauCeti.NumberTheory.LocalField.Discriminant.Normalized
+public import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeExtension
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The root discriminant of a Galois number field from its completions

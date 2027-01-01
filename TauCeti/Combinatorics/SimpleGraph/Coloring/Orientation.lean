@@ -11,6 +11,9 @@ import Mathlib.Combinatorics.SimpleGraph.Coloring.Constructions
 import TauCeti.Combinatorics.Quiver.GallaiRoy
 import TauCeti.Combinatorics.SimpleGraph.Coloring.Constructions
 import TauCeti.RepresentationTheory.Quiver.Acyclic.FinitePaths
+import TauCeti.Combinatorics.Quiver.Prefunctor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Colourings and orientations: the theorem of Gallai, Roy and Vitaver

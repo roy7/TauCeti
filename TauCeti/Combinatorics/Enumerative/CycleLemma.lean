@@ -5,7 +5,9 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.Periodic
+import TauCeti.Algebra.BigOperators.Finset.Periodic
+public import Mathlib.Data.Finset.Lattice.Fold
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 
 /-!
 # The cycle lemma for walks with steps at least `-1`

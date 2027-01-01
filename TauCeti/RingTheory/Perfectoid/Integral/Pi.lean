@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.Integral.Map
-public import TauCeti.RingTheory.Perfectoid.PreTilt.Pi
+import TauCeti.RingTheory.Perfectoid.Integral.Map
+import TauCeti.RingTheory.Perfectoid.PreTilt.Pi
 
 import TauCeti.Algebra.Ring.Pi
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import TauCeti.RingTheory.AdicCompletion.Principal
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Products of integral perfectoid rings

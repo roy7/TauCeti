@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Scalars
-public import TauCeti.AlgebraicGeometry.Modules.LocallyBijective
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Scalars
+import TauCeti.AlgebraicGeometry.Modules.LocallyBijective
 import TauCeti.Algebra.Module.LocalizedModule.Map
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Restrict
 import TauCeti.AlgebraicGeometry.Cohomology.Localization
 import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 import TauCeti.CategoryTheory.Thin
+public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Presheaf
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Opens
+public import Mathlib.Algebra.Category.ModuleCat.Presheaf.OfCommRing
 
 /-!
 # Higher direct images of quasi-coherent modules

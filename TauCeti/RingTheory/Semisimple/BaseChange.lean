@@ -21,7 +21,7 @@ import Mathlib.RingTheory.TensorProduct.Pi
 import TauCeti.Algebra.CentralSimple.TensorProduct
 import TauCeti.Algebra.Matrix.Pi
 import TauCeti.Algebra.Subalgebra.Center.Basic
-import TauCeti.Algebra.TensorProduct.Module
+public import TauCeti.Algebra.TensorProduct.Module
 import TauCeti.RingTheory.SimpleModule.Basic
 import TauCeti.RingTheory.SimpleModule.Subalgebra
 import TauCeti.RingTheory.Unramified.Field

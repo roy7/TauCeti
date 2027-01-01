@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
-public import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Basic
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GradedSimple
+import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Ext
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded Yoneda classes of arrows in a path algebra

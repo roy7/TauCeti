@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Kernel.Disintegration.Unique
-public import TauCeti.MeasureTheory.Measure.Prod.WithDensity
+import TauCeti.MeasureTheory.Measure.Prod.WithDensity
 import Mathlib.Probability.Kernel.WithDensity
 
 /-!

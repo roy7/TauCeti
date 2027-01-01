@@ -10,6 +10,9 @@ public import TauCeti.NumberTheory.HeckeRing.Algebra
 public import TauCeti.NumberTheory.HeckeRing.GLn.PositiveParahoric
 import Mathlib.Algebra.MonoidAlgebra.Module
 import TauCeti.NumberTheory.HeckeRing.LinearExtension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Hecke ring of the positive parahoric monoid as a monoid algebra

@@ -8,6 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.Scheme
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Modularity.SwitchParameter.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Coprimality
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The parameter open of the elliptic prime switch

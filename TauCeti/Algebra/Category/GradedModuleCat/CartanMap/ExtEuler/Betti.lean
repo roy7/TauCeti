@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ExtEuler.PowerSeries
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ExtEuler.PowerSeries
 public import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Betti
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.SimpleBasis
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Cartan matrix times the Betti Poincaré matrix at `t = -1`

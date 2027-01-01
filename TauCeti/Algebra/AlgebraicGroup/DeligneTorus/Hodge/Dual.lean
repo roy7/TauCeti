@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge
-public import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
+import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Algebra.Coalgebra.Comodule.Dual
+public import TauCeti.LinearAlgebra.Dual.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hodge components of the dual of a representation of the Deligne torus

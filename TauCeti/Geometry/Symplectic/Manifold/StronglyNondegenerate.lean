@@ -11,6 +11,7 @@ import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Strongly nondegenerate two-forms and their contraction inverse

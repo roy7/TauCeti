@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.FiniteSection.Basic
-public import TauCeti.Analysis.Normed.Operator.StableSequence
+import TauCeti.Analysis.Normed.Operator.StableSequence
 import Mathlib.Data.Nat.Bitwise
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.Normed.Ring.StableSequence
 
 /-!
 # Stability of the finite-section method

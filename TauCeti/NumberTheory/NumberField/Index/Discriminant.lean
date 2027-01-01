@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
-public import TauCeti.NumberTheory.NumberField.Index.PowerBasis
+import TauCeti.NumberTheory.NumberField.Index.PowerBasis
 public import Mathlib.Data.ZMod.Basic
 import Mathlib.FieldTheory.Perfect
 import TauCeti.NumberTheory.NumberField.Discriminant.OfIntegralBasis
 import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+public import TauCeti.NumberTheory.NumberField.Index.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # The index formula

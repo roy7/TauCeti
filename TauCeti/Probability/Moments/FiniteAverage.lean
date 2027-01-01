@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.Average
+import TauCeti.Algebra.BigOperators.Finset.Average
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!

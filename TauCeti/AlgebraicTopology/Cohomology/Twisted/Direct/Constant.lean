@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.Cohomology.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Pullback
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cohomology with values in a constant system is singular cohomology

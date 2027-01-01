@@ -12,6 +12,10 @@ import Mathlib.GroupTheory.Perm.Cycle.Type
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Isogeny.Velu
 import TauCeti.Analysis.SpecialFunctions.Elliptic.LatticeClassification
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.Subgroups
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.Basic
+import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Kernel
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Hecke sums at the curves `ℂ / (ℤ z + ℤ)`

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Wave.Riesz.Recursion
+import TauCeti.Analysis.PDE.Wave.Riesz.Recursion
 import Mathlib.Analysis.Analytic.Uniqueness
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.InnerProductSpace.Calculus
+import TauCeti.Analysis.PDE.Wave.Riesz.Holomorphy
+public import TauCeti.Analysis.PDE.Wave.Riesz.Basic
+public import TauCeti.Analysis.PDE.Wave.Operator
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The analytic continuation of the Minkowski Riesz distributions

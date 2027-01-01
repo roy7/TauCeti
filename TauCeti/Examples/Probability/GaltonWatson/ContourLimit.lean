@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.GaltonWatson.ContourLimit
 import TauCeti.Examples.Probability.GaltonWatson.LocalLimit.Basic
 import TauCeti.Probability.GaltonWatson.PoissonExtinction
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Examples: contours of large conditioned trees

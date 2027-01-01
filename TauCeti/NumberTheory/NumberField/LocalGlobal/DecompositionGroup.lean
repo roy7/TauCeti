@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
-public import TauCeti.NumberTheory.NumberField.AutomorphismAction
-public import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
 public import TauCeti.NumberTheory.NumberField.LocalGlobal.Completion
-public import TauCeti.NumberTheory.RamificationInertia.SeparableDegree
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
+import TauCeti.NumberTheory.RamificationInertia.SeparableDegree
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
 public import TauCeti.RingTheory.DedekindDomain.HeightOneSpectrumAction
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.FieldTheory.Kummer.Degree
@@ -20,6 +20,13 @@ import TauCeti.NumberTheory.NumberField.FinitePlace.Transport
 import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.Inertia
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegersExtension
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.NumberTheory.RamificationInertia.Galois
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+public import Mathlib.FieldTheory.Galois.Abelian
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The decomposition group acts on the completion

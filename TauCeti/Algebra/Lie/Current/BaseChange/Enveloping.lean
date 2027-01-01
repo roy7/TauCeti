@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Smooth.Basic
+import TauCeti.Algebra.Category.ModuleCat.Smooth.Basic
 public import TauCeti.Algebra.Lie.Current.BaseChange.Basic
 public import TauCeti.Algebra.Lie.Current.LeftIdeal
 public import TauCeti.Algebra.Lie.InvariantForm.Basic
 public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
-public import TauCeti.RingTheory.TensorProduct.Quotient
+import TauCeti.RingTheory.TensorProduct.Quotient
+public import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # Extension of scalars for the enveloping algebra at a fixed level

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Trace
-public import TauCeti.Algebra.Polynomial.Eval.SemilinearFunctional
+import TauCeti.Algebra.Polynomial.Eval.SemilinearFunctional
+public import Mathlib.Algebra.Polynomial.AlgebraMap
 
 /-!
 # Polynomial identities from a trace-weighted operator identity

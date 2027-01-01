@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Contraction.Linear.Pi
-public import TauCeti.Algebra.Homology.Contraction.Perturbation.Triangular
+import TauCeti.Algebra.Homology.Contraction.Perturbation.Triangular
 public import TauCeti.Algebra.Homology.Hypercube.Hom
 import Mathlib.Data.Finset.Grade
 import TauCeti.Algebra.Module.LinearMap.BigOperators
 import TauCeti.Data.Finset.Card
+import TauCeti.LinearAlgebra.Pi.Idempotent
+import TauCeti.Order.LTSeries
+public import TauCeti.Algebra.Homology.Contraction.Perturbation
+import TauCeti.LinearAlgebra.Pi.Map
 
 /-!
 # Transferring a hypercube of chain complexes along contractions of its vertices

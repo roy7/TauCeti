@@ -8,7 +8,7 @@ module
 public import TauCeti.CategoryTheory.Preadditive.LeftPerfect
 public import TauCeti.CategoryTheory.Projective.Cover
 public import TauCeti.CategoryTheory.Preadditive.ModCat.GlobalDimension.Weak
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Quotient
+import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Quotient
 
 import TauCeti.CategoryTheory.Abelian.Projective.Cover
 import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Colimits
@@ -21,6 +21,13 @@ import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.ProjectiveCover
 import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.TNilpotent
 import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.DimensionShift
 import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.LongExact
+public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Yoneda
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Global dimension of left perfect categories

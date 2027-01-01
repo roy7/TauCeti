@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.NewtonVariance
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.NewtonVariance
 public import TauCeti.Analysis.PDE.Vortex.CutoffCurrent
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
@@ -14,6 +14,10 @@ import TauCeti.Analysis.Complex.Polynomial.ProdSub
 import TauCeti.Analysis.PDE.Vortex.ModulusBound
 import TauCeti.MeasureTheory.Integral.Dilation
 import TauCeti.RingTheory.Polynomial.PrescribedPowerSums
+public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.SliceMeasure
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Dilated plane vortices as model slices of the cutoff current

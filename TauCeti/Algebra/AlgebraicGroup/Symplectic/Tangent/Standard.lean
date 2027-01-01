@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Tangent.Basic
-public import TauCeti.Algebra.Lie.SkewAdjoint
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Tangent.Basic
+import TauCeti.Algebra.Lie.SkewAdjoint
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+public import TauCeti.Algebra.Lie.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Lie.SkewAdjoint
 
 /-!
 # Standard-module coordinates for symplectic tangent vectors

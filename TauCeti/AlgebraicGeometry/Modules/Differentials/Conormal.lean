@@ -18,6 +18,7 @@ import TauCeti.AlgebraicGeometry.Modules.Differentials.ClosedImmersion
 import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
 import TauCeti.RingTheory.Kaehler.Conormal
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # The conormal sequence of a closed subscheme

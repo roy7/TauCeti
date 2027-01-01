@@ -5,9 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Lifting
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Lifting
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Length
 import Mathlib.Topology.Homotopy.Lifting
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Radial transport in a nonsingular exponential ball

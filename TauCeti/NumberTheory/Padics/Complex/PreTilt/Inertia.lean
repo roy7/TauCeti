@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
-public import TauCeti.NumberTheory.Padics.Complex.PreTilt.Basic
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
+import TauCeti.NumberTheory.Padics.Complex.PreTilt.Basic
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.Inertia
 import TauCeti.NumberTheory.Padics.Complex.PreTilt.TransitiveAction
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
+public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
+import TauCeti.RingTheory.AdicCompletion.Principal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.NumberTheory.LocalField.Unramified.Maximal
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Inertia on towers of roots of a uniformizer in the tilt of `𝓞_ℂ_[p]`

@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Morse.Boundary.Circle
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedCochainComplex
 import TauCeti.Geometry.Manifold.Morse.Boundary.DegreeZero
 import TauCeti.Geometry.Manifold.Morse.Boundary.OneDimensional
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Forms of degree zero and one on the Morse chains of the circle

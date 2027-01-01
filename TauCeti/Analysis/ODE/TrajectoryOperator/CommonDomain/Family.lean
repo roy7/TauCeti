@@ -9,6 +9,7 @@ public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Estimates for the trajectory operator of a family over a common domain

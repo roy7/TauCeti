@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
 public import TauCeti.Geometry.Symplectic.Floer.Pregluing.EndChart
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
+public import TauCeti.Analysis.Complex.RealChart
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Pre-gluing a Floer cylinder to the end of a PSS plane

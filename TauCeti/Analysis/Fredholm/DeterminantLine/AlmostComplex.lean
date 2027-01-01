@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fredholm.DeterminantLine.CompactPerturbation
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Naturality
+import TauCeti.Analysis.Fredholm.DeterminantLine.Naturality
 public import TauCeti.Analysis.Fredholm.Pi
 public import TauCeti.Analysis.Normed.Operator.Compact.Pi
 public import TauCeti.Geometry.Symplectic.AlmostComplex.Pi
 public import TauCeti.Geometry.Symplectic.Complex.Module.DetLine
-public import TauCeti.LinearAlgebra.Determinant.Sign
+import TauCeti.LinearAlgebra.Determinant.Sign
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
+import TauCeti.Analysis.Fredholm.DeterminantLine.DirectSum
+import TauCeti.Analysis.Fredholm.DeterminantLine.Homotopy
+import TauCeti.Topology.Algebra.Module.Equiv.Fin
+import TauCeti.LinearAlgebra.Ray
+import TauCeti.Topology.Algebra.Module.Equiv.Pi
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Canonical orientations for complex structures without complex norms

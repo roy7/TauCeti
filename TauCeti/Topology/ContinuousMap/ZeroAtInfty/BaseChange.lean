@@ -7,6 +7,10 @@ module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Matrix.Basic
+public import TauCeti.Analysis.Normed.Operator.RingOpNorm.Banach
+public import TauCeti.Topology.MetricSpace.Ultra.ContinuousMaps
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Coefficient extension of operators on model spaces

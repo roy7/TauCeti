@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.RestrictScalars
+import TauCeti.RepresentationTheory.Homological.ContCohomology.RestrictScalars
 import TauCeti.RepresentationTheory.Homological.ContCohomology.DiscreteGroup
 import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.AllDegreeColimit
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
 
 /-!
 # Vanishing of the continuous cohomology of a formation

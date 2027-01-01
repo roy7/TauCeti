@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cover.Open
+import TauCeti.AlgebraicGeometry.Cover.Open
 public import TauCeti.AlgebraicGeometry.Grassmannian.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
 public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
-public import TauCeti.RingTheory.Grassmannian.Chart.Locus
-public import TauCeti.RingTheory.Grassmannian.Localization
+import TauCeti.RingTheory.Grassmannian.Chart.Locus
+import TauCeti.RingTheory.Grassmannian.Localization
 import Mathlib.AlgebraicGeometry.ResidueField
+import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 
 /-!
 # The points of the Grassmannian scheme

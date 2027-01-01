@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularForm.WeaklyHolomorphic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Universal.OverRing
+import TauCeti.AlgebraicGeometry.EllipticCurve.Universal.OverRing
 import Mathlib.AlgebraicGeometry.EllipticCurve.IsomOfJ
 import Mathlib.AlgebraicGeometry.EllipticCurve.ModelsWithJ
 import TauCeti.Algebra.TensorProduct.BaseChange
 import TauCeti.RingTheory.Flat.TorsionFree
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Modular functions of level one over an arbitrary ring

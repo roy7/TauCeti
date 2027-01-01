@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.CommHopfAlgCat
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Monoid actions on commutative Hopf algebras from categorical endomorphisms

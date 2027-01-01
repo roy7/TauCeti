@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Killing
-public import TauCeti.Algebra.Lie.InvariantForm.Pi
-public import TauCeti.Algebra.Lie.Killing.Perfect
+import TauCeti.Algebra.Lie.InvariantForm.Pi
+import TauCeti.Algebra.Lie.Killing.Perfect
 -- Non-public: this appears only inside proofs, never in the type of an exported declaration.
 import TauCeti.Algebra.Lie.Killing.Basic
+public import TauCeti.Algebra.Lie.Pi.Basic
+public import TauCeti.Algebra.Lie.InvariantForm.Basic
 
 /-!
 # Invariant bilinear forms on a simple Lie algebra are multiples of the Killing form

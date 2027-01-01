@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.Ell.Coproduct
-public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Rep
+import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Rep
 import Mathlib.CategoryTheory.RepresentedBy
 import TauCeti.AlgebraicGeometry.Limits.Sigma
 import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
+public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Relative representability of coproducts of representable moduli problems

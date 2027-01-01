@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.SelfDua
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SelfDualQuadraticTwoForm
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.LinearMap
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Vectors of the self-dual two-form bundle as two-vectors and as two-forms

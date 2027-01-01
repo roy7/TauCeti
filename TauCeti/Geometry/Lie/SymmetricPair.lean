@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.CartanInvolution.Decomposition
-public import TauCeti.Geometry.Lie.Adjoint.CartanInvolution
-public import TauCeti.Geometry.Lie.Subgroup.Quotient.LieAlgebra
-public import TauCeti.Geometry.Lie.Subgroup.ReductiveComplement
+import TauCeti.Geometry.Lie.Adjoint.CartanInvolution
+import TauCeti.Geometry.Lie.Subgroup.Quotient.LieAlgebra
+import TauCeti.Geometry.Lie.Subgroup.ReductiveComplement
 public import TauCeti.GroupTheory.FixedSubgroup.Coset
 public import Mathlib.Geometry.Manifold.Diffeomorph
 import TauCeti.Geometry.Lie.Subgroup.Quotient.CosetMap
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.Submersion.Basic
+public import TauCeti.Geometry.Lie.Subgroup.Quotient
+public import TauCeti.Geometry.Lie.ContinuousFunctor
+import TauCeti.Geometry.Lie.Exponential.Classification
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Symmetric pairs of Lie groups

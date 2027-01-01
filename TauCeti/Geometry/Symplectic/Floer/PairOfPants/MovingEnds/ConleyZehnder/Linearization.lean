@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.ConleyZehnder.Linearization.Fredholm
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.End.Pullback
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.End.Pullback
 public import TauCeti.Geometry.Symplectic.Hamiltonian.LinearizedFlow
 public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder
 import TauCeti.Geometry.Symplectic.Complex.ImInner.Propagator
@@ -14,6 +14,7 @@ import TauCeti.Geometry.Symplectic.Floer.EndLinearization.PropagatorIndex
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Manifold
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.OrbitFrame
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of the linearized Floer operator along a sphere with moving input ends

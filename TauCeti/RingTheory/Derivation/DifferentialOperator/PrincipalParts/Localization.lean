@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Derivation.DifferentialOperator.PrincipalParts.Basic
-public import TauCeti.RingTheory.Derivation.DifferentialOperator.Localization
+import TauCeti.RingTheory.Derivation.DifferentialOperator.Localization
+public import Mathlib.Algebra.Module.LocalizedModule.Basic
 
 /-!
 # Localization of modules of principal parts

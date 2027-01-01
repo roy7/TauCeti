@@ -16,6 +16,7 @@ import TauCeti.Analysis.Convex.Superlinear
 import TauCeti.Analysis.PDE.HopfLax.Equation
 import TauCeti.Analysis.PDE.HopfLax.Lipschitz
 import TauCeti.Analysis.PDE.HopfLax.Semiconcave
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The Hopf–Lax formula gives a semiconcave weak solution

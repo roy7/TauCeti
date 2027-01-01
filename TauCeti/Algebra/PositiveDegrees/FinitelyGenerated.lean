@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Group.Submonoid.PositiveDegree
+import TauCeti.Algebra.Group.Submonoid.PositiveDegree
 public import TauCeti.Algebra.PositiveDegrees.Map
+public import Mathlib.GroupTheory.Finiteness
 
 /-!
 # Positive degrees from finite generation

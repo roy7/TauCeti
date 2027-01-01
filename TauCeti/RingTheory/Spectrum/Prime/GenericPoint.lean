@@ -12,6 +12,7 @@ import Mathlib.Topology.AlexandrovDiscrete
 import TauCeti.RingTheory.Ideal.Height
 import TauCeti.RingTheory.Spectrum.Prime.GenericFreeness
 import TauCeti.RingTheory.Spectrum.Prime.ValuationRing
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
 
 /-!
 # Openness of the generic point

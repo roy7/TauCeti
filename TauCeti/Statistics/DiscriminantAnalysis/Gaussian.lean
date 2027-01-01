@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Gaussian.Density
-public import TauCeti.Statistics.DiscriminantAnalysis.Posterior
+import TauCeti.Statistics.DiscriminantAnalysis.Posterior
+public import TauCeti.Statistics.DiscriminantAnalysis.Basic
+public import TauCeti.Statistics.Learning.Risk.RegressionFunction
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.SpecialFunctions.Sigmoid
 
 /-!
 # Gaussian discriminant analysis

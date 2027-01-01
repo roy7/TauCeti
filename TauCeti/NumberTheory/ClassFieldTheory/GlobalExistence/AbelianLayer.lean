@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.ClassFieldTheory.Global.ClassFormation
 public import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.NormSubgroup
 
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Global norm subgroups of abelian layers

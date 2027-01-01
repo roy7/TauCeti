@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Opposite
 public import TauCeti.Algebra.Homology.AInfinity.Curved.DG
 public import TauCeti.Algebra.Homology.Curved.Algebra.Opposite
+import TauCeti.Algebra.Module.GradedModule.Multilinear.Basic
 
 /-!
 # The opposite of a curved `A∞` algebra

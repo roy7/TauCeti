@@ -12,6 +12,8 @@ public import TauCeti.Algebra.Homology.ModuleCat.QuotSMulTop
 public import TauCeti.RingTheory.Almost.BasicSetup
 import TauCeti.RingTheory.Almost.SerreClass
 import TauCeti.RingTheory.AdicCompletion.Finite
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Almost exactness and reduction modulo an element

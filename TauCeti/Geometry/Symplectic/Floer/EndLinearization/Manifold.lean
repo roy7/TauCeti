@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.Chart
-public import TauCeti.Geometry.Symplectic.Floer.EndLinearization
+import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.Chart
+import TauCeti.Geometry.Symplectic.Floer.EndLinearization
+public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization
+public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator
+public import TauCeti.Analysis.ODE.PeriodicOrbitLimit
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The linearized Floer operator on a cylindrical end in a manifold

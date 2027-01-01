@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.RestrictScalars
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Manifold
-public import TauCeti.AlgebraicTopology.Cohomology.Sphere.IntersectionForm
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.CapDuality
+import TauCeti.AlgebraicTopology.Cohomology.Cap.RestrictScalars
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Manifold
+import TauCeti.AlgebraicTopology.Cohomology.Sphere.IntersectionForm
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.CapDuality
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
 public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
 
 import TauCeti.CategoryTheory.Linear.Int
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.CrossProduct
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Poincaré duality for an oriented closed manifold with coefficients in a ring

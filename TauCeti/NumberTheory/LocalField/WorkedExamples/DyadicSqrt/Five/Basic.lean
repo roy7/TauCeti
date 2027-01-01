@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.KummerPolynomial
-public import TauCeti.NumberTheory.LocalField.Norm.Unramified.Basic
-public import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.Norm.Unramified.Basic
+import TauCeti.NumberTheory.LocalField.Padic
 public import TauCeti.NumberTheory.LocalField.ResidueCorrespondence
-public import TauCeti.NumberTheory.LocalField.Unramified.Criterion
+import TauCeti.NumberTheory.LocalField.Unramified.Criterion
 import TauCeti.RingTheory.Norm.Quadratic
+public import Mathlib.NumberTheory.Padics.LocalField
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+public import TauCeti.RingTheory.Norm.Units
 
 /-!
 # The unramified quadratic extension `ℚ_2(√5)`

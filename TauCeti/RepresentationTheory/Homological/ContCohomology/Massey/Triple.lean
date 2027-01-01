@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Heisenberg
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Massey.DefiningSystem
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Definedness of continuous triple Massey products

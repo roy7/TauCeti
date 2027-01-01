@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
-public import TauCeti.Statistics.Testing.NeymanPearson
+import TauCeti.Statistics.Testing.NeymanPearson
 import TauCeti.Statistics.Testing.Threshold
+public import TauCeti.Statistics.Experiments.Density
+public import TauCeti.Statistics.Experiments.Tests
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Monotone likelihood ratio: the Karlin–Rubin theorem

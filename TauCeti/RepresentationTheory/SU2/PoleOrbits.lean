@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.InvariantAxis
-public import TauCeti.GroupTheory.GroupAction.Orbit.TwoFixedPoints
-public import TauCeti.RepresentationTheory.SU2.OddOrder
+import TauCeti.RepresentationTheory.SU2.InvariantAxis
+import TauCeti.GroupTheory.GroupAction.Orbit.TwoFixedPoints
+import TauCeti.RepresentationTheory.SU2.OddOrder
+public import TauCeti.RepresentationTheory.SU2.Cyclic
+public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Pole
+public import TauCeti.RepresentationTheory.SU2.BinaryDihedral
+public import TauCeti.RepresentationTheory.SU2.Adjoint
+public import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 
 /-!
 # Binary dihedral groups and the exceptional pole orbits

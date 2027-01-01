@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.RingTheory.MvPolynomial.Groebner.Map
+import TauCeti.RingTheory.MvPolynomial.Groebner.Map
 import TauCeti.RingTheory.Localization.Ideal
+public import TauCeti.RingTheory.MvPolynomial.Groebner.Reduced
 
 /-!
 # Spreading out reduced Gröbner bases from a localization

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Basic
-public import TauCeti.Analysis.Complex.RiemannSurface.LocalNormalForm
+import TauCeti.Analysis.Complex.RiemannSurface.LocalNormalForm
 import Mathlib.Analysis.Complex.HasPrimitives
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local primitives of holomorphic `1`-forms and flat charts

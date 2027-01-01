@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.PointMeasure.Basic
-public import TauCeti.Probability.RandomMeasure.Exhaustion
+import TauCeti.Probability.RandomMeasure.Exhaustion
 import TauCeti.MeasureTheory.Measure.Comap
 
 /-!

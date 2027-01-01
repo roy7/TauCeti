@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
 public import TauCeti.Geometry.Lie.Subgroup.Torus
 import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
+import TauCeti.Analysis.Matrix.Normal
+import TauCeti.Algebra.Group.End
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conjugacy of maximal tori in the unitary group

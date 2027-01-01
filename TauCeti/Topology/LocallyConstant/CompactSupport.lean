@@ -9,9 +9,9 @@ public import Mathlib.LinearAlgebra.Span.Defs
 public import Mathlib.Topology.Algebra.Support
 public import Mathlib.Topology.LocallyConstant.Algebra
 public import Mathlib.Topology.Sets.Compacts
-public import TauCeti.Topology.LocallyConstant.Compact
+import TauCeti.Topology.LocallyConstant.Compact
 public import TauCeti.Topology.LocallyConstant.Fiber
-public import TauCeti.Topology.Sets.CompactOpens
+import TauCeti.Topology.Sets.CompactOpens
 import Mathlib.Algebra.BigOperators.Pi
 import Mathlib.Algebra.Module.Submodule.Range
 

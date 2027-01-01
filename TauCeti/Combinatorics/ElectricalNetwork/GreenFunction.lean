@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.Capacity
-public import TauCeti.Probability.MarkovChain.KilledVisits
+import TauCeti.Combinatorics.ElectricalNetwork.Capacity
+import TauCeti.Probability.MarkovChain.KilledVisits
 public import TauCeti.Probability.MarkovChain.Invariant
-public import TauCeti.Probability.Distributions.Geometric.Basic
+import TauCeti.Probability.Distributions.Geometric.Basic
 import TauCeti.MeasureTheory.Constructions.BorelSpace.ENat
+public import TauCeti.Combinatorics.ElectricalNetwork.EscapeProbability
+import TauCeti.Probability.Process.PathLaw.Filtration
+public import Mathlib.Probability.Distributions.Geometric
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Green function of an electrical network

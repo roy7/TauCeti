@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Representation.Multiplier
 import TauCeti.Analysis.Normed.Algebra.Multiplier.Ideal
+public import TauCeti.Algebra.Star.Basic
 
 /-!
 # Extensions of Hilbert-space representations from closed ideals

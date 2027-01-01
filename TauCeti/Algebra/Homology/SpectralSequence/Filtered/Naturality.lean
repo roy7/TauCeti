@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.MappingCone
-public import TauCeti.Algebra.Homology.SpectralObject.Basic
+import TauCeti.Algebra.Homology.DerivedCategory.MappingCone
+import TauCeti.Algebra.Homology.SpectralObject.Basic
 public import TauCeti.Algebra.Homology.SpectralObject.Naturality
-public import TauCeti.Algebra.Homology.SpectralObject.SpectralSequenceMap
+import TauCeti.Algebra.Homology.SpectralObject.SpectralSequenceMap
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Convergence
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Page
 import TauCeti.CategoryTheory.Subobject.FactorThru
+public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 /-!
 # Naturality of the spectral object and spectral sequence of a filtered complex

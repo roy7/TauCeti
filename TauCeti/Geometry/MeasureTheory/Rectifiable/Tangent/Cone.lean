@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
-public import TauCeti.Analysis.Calculus.FDeriv.ImageCone
+import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+import TauCeti.Analysis.Calculus.FDeriv.ImageCone
 import TauCeti.MeasureTheory.Function.AreaFormula.Lipschitz
 import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Tangent cones of bi-Lipschitz patches

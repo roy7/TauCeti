@@ -5,10 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Exact
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.BaseChange
-public import TauCeti.Algebra.Coalgebra.Comodule.RestrictScalars
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Exact
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.BaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.RestrictScalars
 public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Fixed
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Linear reductivity is preserved by field extensions

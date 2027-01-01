@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Quotient
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.LongExact
+import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.LongExact
 import Mathlib.Algebra.Category.Grp.Limits
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Basic
 
 /-!
 # `Tor₁` of cyclic modules over a preadditive category

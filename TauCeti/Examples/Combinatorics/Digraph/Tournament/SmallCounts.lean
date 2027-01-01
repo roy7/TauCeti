@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Digraph.Tournament.Orientation
+import TauCeti.Combinatorics.Digraph.Tournament.Orientation
 public import Mathlib.Data.ZMod.Defs
 import TauCeti.Combinatorics.Digraph.Tournament.Camion
+import TauCeti.Combinatorics.Digraph.Tournament.Connectivity
+public import TauCeti.Combinatorics.Digraph.Tournament.Basic
 
 /-!
 # Spanning paths of small tournaments

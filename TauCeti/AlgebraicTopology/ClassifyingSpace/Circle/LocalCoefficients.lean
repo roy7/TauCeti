@@ -7,16 +7,17 @@ module
 
 public import Mathlib.Data.ZMod.QuotientRing
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Circle.Basic
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.LocalCoefficients
+import TauCeti.AlgebraicTopology.ClassifyingSpace.LocalCoefficients
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Monodromy
 import TauCeti.AlgebraicTopology.Cohomology.Twisted.HomotopyInvariance
-public import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Basic
+import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Basic
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
 public import TauCeti.RepresentationTheory.Cyclic.IntSign
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.InfiniteCyclic
+import TauCeti.RepresentationTheory.Homological.GroupHomology.InfiniteCyclic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.InfiniteCyclic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.LowDegree
 import TauCeti.RepresentationTheory.Homological.GroupHomology.LowDegree
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Homology and cohomology of the circle with local coefficients

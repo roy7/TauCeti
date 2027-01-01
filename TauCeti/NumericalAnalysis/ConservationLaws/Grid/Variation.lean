@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumericalAnalysis.ConservationLaws.Grid.Basic
-public import TauCeti.Topology.EMetricSpace.BoundedVariation
+import TauCeti.Topology.EMetricSpace.BoundedVariation
 import Mathlib.Order.SuccPred.Int
+public import Mathlib.Topology.EMetricSpace.BoundedVariation
 
 /-!
 # Grid variation as pointwise variation

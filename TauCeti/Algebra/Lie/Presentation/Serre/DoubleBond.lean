@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Presentation.Serre
-public import TauCeti.Algebra.Lie.Sl2.Weyl.WeightTwo
+import TauCeti.Algebra.Lie.Sl2.Weyl.WeightTwo
 import TauCeti.Algebra.Lie.Presentation.Serre.Braid
 import TauCeti.Algebra.Lie.Presentation.Serre.SingleBond
 import Mathlib.Algebra.Ring.Action.ConjAct
+public import TauCeti.Algebra.Lie.Sl2.Weyl.Automorphism
 
 /-!
 # Double-bond Weyl normalization and braid relations for Serre systems

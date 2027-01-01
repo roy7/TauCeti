@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.InvariantForm
-public import TauCeti.LinearAlgebra.BilinearMap.QuotKer
+import TauCeti.LinearAlgebra.BilinearMap.QuotKer
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.Irreducible.Absolute.RankOne
 import TauCeti.RepresentationTheory.Irreducible.Quotient
 import TauCeti.RepresentationTheory.Subrepresentation.Comap
 import TauCeti.RepresentationTheory.Subrepresentation.Quotient
+public import Mathlib.LinearAlgebra.Quotient.Bilinear
+public import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The radical of an invariant form and the quotient by it

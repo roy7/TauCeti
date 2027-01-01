@@ -5,7 +5,9 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Unramified.LocalizationAway
+import TauCeti.NumberTheory.NumberField.Unramified.LocalizationAway
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+public import Mathlib.RingTheory.Etale.Basic
 
 /-!
 # The trace inversion condition

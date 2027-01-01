@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.MacWilliams.Basic
+import TauCeti.InformationTheory.Coding.MacWilliams.Basic
 public import Mathlib.Analysis.Real.Sqrt
+public import TauCeti.InformationTheory.Coding.Weight.Enumerator
+public import TauCeti.InformationTheory.Coding.EuclideanDual
+public import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Normalized MacWilliams identities

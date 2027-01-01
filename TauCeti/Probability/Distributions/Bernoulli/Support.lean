@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import Mathlib.Probability.Distributions.Bernoulli
-public import TauCeti.MeasureTheory.Measure.Dirac
-public import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.Support
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Topological support of Bernoulli laws

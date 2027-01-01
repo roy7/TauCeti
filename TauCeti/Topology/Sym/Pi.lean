@@ -9,6 +9,7 @@ public import Mathlib.Topology.Homeomorph.Lemmas
 public import TauCeti.Data.Sym.Pi
 public import TauCeti.Topology.Sym.Basic
 import TauCeti.Topology.Homeomorph.SetCongr
+import TauCeti.Data.Sym.Disjoint
 
 /-!
 # The subspace of unordered tuples with one point in each member of a family

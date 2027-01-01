@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Limit
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.OneParameter
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Limit
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.OneParameter
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Analysis.Calculus.Deriv.LevelCrossing
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Regularity
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Gluing.Constraint
+import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Exhaustion
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+public import TauCeti.Geometry.Symplectic.Floer.Action
+import TauCeti.Analysis.Sobolev.Conformal.Exhaustion
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # PSS planes converging to a broken PSS plane lie in the glued family

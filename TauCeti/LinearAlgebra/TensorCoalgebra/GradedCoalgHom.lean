@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 public import TauCeti.LinearAlgebra.TensorCoalgebra.CoalgHom
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Basic
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Basic
 public import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoderivation
 
 /-!

@@ -13,10 +13,12 @@ public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.RepresentationTheory.Equiv
 public import TauCeti.Algebra.MonoidAlgebra.CyclicTwo
 public import TauCeti.Analysis.SpringSystem.Basic
-public import TauCeti.Data.ZMod.MonoidHomEquiv
-public import TauCeti.RepresentationTheory.GroupAlgebra.CharIdempotent
+import TauCeti.Data.ZMod.MonoidHomEquiv
+import TauCeti.RepresentationTheory.GroupAlgebra.CharIdempotent
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.Algebra.Module.LinearMap.DivisionRing
+import TauCeti.Data.ZMod.Two
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Two particles on a spring: symmetry, normal modes, and the failure of the linearization

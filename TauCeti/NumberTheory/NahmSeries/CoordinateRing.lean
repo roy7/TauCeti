@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.TensorProduct.Basic
 public import TauCeti.NumberTheory.Nahm.Clearing
 public import TauCeti.NumberTheory.NahmSeries.Equations
 import TauCeti.Algebra.Algebra.Hom
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The coordinate ring of nondegenerate Nahm solutions

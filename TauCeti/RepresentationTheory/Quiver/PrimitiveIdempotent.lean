@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Radical
+import TauCeti.RepresentationTheory.Quiver.Radical
 public import TauCeti.RingTheory.Idempotents.Primitive.Basic
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Basic
 
 /-!
 # The vertex idempotents of a path algebra are primitive

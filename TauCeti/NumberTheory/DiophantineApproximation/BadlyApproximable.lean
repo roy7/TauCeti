@@ -7,12 +7,16 @@ module
 
 public import Mathlib.NumberTheory.Real.GoldenRatio
 public import Mathlib.NumberTheory.Transcendental.Liouville.LiouvilleNumber
-public import TauCeti.FieldTheory.Minpoly.Primitive
+import TauCeti.FieldTheory.Minpoly.Primitive
 public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents
 public import TauCeti.NumberTheory.DiophantineApproximation.SimultaneousExponent
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.BestApproximation
 import TauCeti.NumberTheory.DiophantineApproximation.Dirichlet
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Basic
+import Mathlib.Algebra.ContinuedFractions.Computation.Approximations
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.FieldTheory.Minpoly.Basic
 
 /-!
 # Badly approximable numbers and Littlewood's conjecture

@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.RestrictedProduct.Away.Basic
-public import TauCeti.Topology.Algebra.RestrictedProduct.Congr.Left
-public import TauCeti.Topology.Algebra.RestrictedProduct.ContinuousRng
-public import TauCeti.Topology.Algebra.RestrictedProduct.Finite
-public import TauCeti.Topology.Algebra.RestrictedProduct.Sum
+import TauCeti.Topology.Algebra.RestrictedProduct.Congr.Left
+import TauCeti.Topology.Algebra.RestrictedProduct.ContinuousRng
+import TauCeti.Topology.Algebra.RestrictedProduct.Finite
+import TauCeti.Topology.Algebra.RestrictedProduct.Sum
 
 /-!
 # Decomposition of a restricted product along a finite set of indices

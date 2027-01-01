@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Exchan
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Reflection
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Almost complex structures along the input-exchange family capped at `0`

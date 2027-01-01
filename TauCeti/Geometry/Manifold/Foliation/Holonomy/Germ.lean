@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Germ
-public import TauCeti.Geometry.Manifold.Foliation.Homotopy
+import TauCeti.Geometry.Manifold.Foliation.Homotopy
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
+import TauCeti.Geometry.Manifold.Foliation.Holonomy.Basic
+public import TauCeti.Geometry.Manifold.Foliation.LeafwiseHomotopy
+import TauCeti.Geometry.Manifold.Foliation.Sliding.Existence
+public import TauCeti.Geometry.Manifold.Foliation.Sliding.Basic
+public import TauCeti.Geometry.Manifold.Foliation.Transversal
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Holonomy germs of leafwise paths

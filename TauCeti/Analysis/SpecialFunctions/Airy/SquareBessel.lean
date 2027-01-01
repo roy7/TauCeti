@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Bessel.J.Basic
+import TauCeti.Analysis.SpecialFunctions.Bessel.J.Basic
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.Analysis.Bochner.Gaussian.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.Affine
+public import Mathlib.Analysis.SpecialFunctions.Bessel
 
 /-!
 # The Airy double integral against a Gaussian as a `J₀` integral

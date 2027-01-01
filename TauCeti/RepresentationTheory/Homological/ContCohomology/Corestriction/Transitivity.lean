@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
-public import TauCeti.GroupTheory.Index.Basic
+import TauCeti.GroupTheory.Index.Basic
 import TauCeti.Algebra.Group.Subgroup.Map
 public import TauCeti.Topology.Algebra.Group.Subgroup
 public import Mathlib.Topology.Algebra.OpenSubgroup
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Transitivity of low-degree corestriction

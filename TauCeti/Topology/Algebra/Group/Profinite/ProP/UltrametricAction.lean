@@ -18,6 +18,12 @@ import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Existence
 import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Order
 import TauCeti.Topology.Connected.TotallyDisconnected
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Order
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Analysis.RCLike.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Bound
 
 /-!
 # Pro-`p` groups from wild actions on ultrametric groups

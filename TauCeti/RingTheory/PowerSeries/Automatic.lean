@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Algebraic.Defs
-public import TauCeti.Computability.AutomaticSequence.Kernel
+import TauCeti.Computability.AutomaticSequence.Kernel
 public import TauCeti.RingTheory.PowerSeries.Cartier
 import TauCeti.Algebra.Polynomial.Card.BoundedCoeff
 import TauCeti.RingTheory.LaurentSeries.Cartier
 import TauCeti.RingTheory.PowerSeries.OreRelation
+public import TauCeti.Computability.AutomaticSequence
 
 /-!
 # Algebraic power series over a finite field have automatic coefficients

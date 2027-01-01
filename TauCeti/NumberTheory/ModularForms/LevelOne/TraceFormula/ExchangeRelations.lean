@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.PeriodRelation
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.PermutationModule
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.PermutationModule
 import TauCeti.Algebra.Group.Semiconj
 import TauCeti.LinearAlgebra.End.OrderTwoThree
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
 import TauCeti.NumberTheory.Modular.Relations
 import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.Acyclicity
+import TauCeti.RepresentationTheory.OfMulAction
 
 /-!
 # The exchange relations of Popa and Zagier

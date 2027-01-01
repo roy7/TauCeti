@@ -12,6 +12,8 @@ public import TauCeti.RingTheory.MvPolynomial.SAGBI.Basic
 import TauCeti.Data.Finsupp.Multiset
 import TauCeti.Data.Finsupp.Order
 import TauCeti.Order.Monotone.FiberCard
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
+import TauCeti.Data.Finsupp.Weight
 
 /-!
 # Certified Gröbner basis, standard monomials and SAGBI basis for maximal minors

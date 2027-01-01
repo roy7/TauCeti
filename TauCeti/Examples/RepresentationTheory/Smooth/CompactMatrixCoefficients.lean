@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.RepresentationTheory.Smooth.CompactMatrixCoefficients
+import TauCeti.RepresentationTheory.Smooth.CompactMatrixCoefficients
 
 /-!
 # Examples of representations with compactly supported matrix coefficients

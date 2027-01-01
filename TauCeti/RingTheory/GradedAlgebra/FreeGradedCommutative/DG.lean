@@ -8,7 +8,7 @@ module
 public import TauCeti.RingTheory.GradedAlgebra.FreeGradedCommutative
 public import TauCeti.Algebra.Homology.DG.Algebra.Augmentation
 public import TauCeti.Algebra.Homology.DG.Algebra.Connected
-public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Adjoin
+import TauCeti.Algebra.Homology.DG.Algebra.Hom.Adjoin
 
 /-!
 # Connectedness and DG augmentations of free graded-commutative algebras

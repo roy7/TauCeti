@@ -11,7 +11,7 @@ public import Mathlib.RingTheory.Derivation.Basic
 public import TauCeti.NumberTheory.Padics.UnitsDecomposition.UnitLog
 public import TauCeti.RepresentationTheory.PeriodRing.Regular
 public import TauCeti.RingTheory.Perfectoid.BDeRham.AlgebraicClosure
-public import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Action
+import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Action
 import Mathlib.Algebra.Polynomial.Derivation
 import TauCeti.Algebra.Algebra.SMulDistribClass
 import TauCeti.Algebra.Polynomial.Derivative
@@ -22,6 +22,7 @@ import TauCeti.RingTheory.Derivation.Adjoin
 import TauCeti.RingTheory.Derivation.Basic
 import TauCeti.RingTheory.Derivation.LocallyNilpotent
 import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Invariants
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Fontaine's ring `B_pdR` of almost de Rham periods

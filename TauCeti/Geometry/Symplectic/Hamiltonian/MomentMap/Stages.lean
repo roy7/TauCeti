@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
-public import TauCeti.Geometry.Symplectic.LinearReduction.Stages
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
+import TauCeti.Geometry.Symplectic.LinearReduction.Stages
+public import TauCeti.Geometry.Symplectic.LinearReduction
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+import TauCeti.LinearAlgebra.Quotient.Map
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Reduction in stages at a point of a level of a moment map

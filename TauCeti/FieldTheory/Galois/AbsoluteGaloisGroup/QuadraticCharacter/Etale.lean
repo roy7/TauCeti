@@ -13,6 +13,9 @@ import TauCeti.FieldTheory.Normal.Embeddings
 import TauCeti.GroupTheory.GroupAction.Effective
 import TauCeti.GroupTheory.SpecificGroups.Alternating.Basic
 import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
+import TauCeti.FieldTheory.KrullTopology
+import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Galois characters of quadratic étale algebras

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.SpinorNorm.Basic
+import TauCeti.NumberTheory.LocalField.QuadraticForm.SpinorNorm.Basic
 import Mathlib.GroupTheory.IndexNormal
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Binary
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Basic
+public import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.RingTheory.Henselian
 
 /-!
 # The orthogonal spinor norm of an anisotropic binary form over a local field

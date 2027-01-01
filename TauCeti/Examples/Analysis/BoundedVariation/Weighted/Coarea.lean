@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.Coarea
-public import TauCeti.Analysis.BoundedVariation.Weighted.HalfSpace
+import TauCeti.Analysis.BoundedVariation.Weighted.Coarea
+import TauCeti.Analysis.BoundedVariation.Weighted.HalfSpace
 import TauCeti.Analysis.BoundedVariation.Weighted.Gaussian.Basic
 import TauCeti.Geometry.Euclidean.Volume.Sphere
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import Mathlib.Analysis.Calculus.FDeriv.Norm
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 import Mathlib.MeasureTheory.Integral.Gamma
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Checks for the weighted coarea formula

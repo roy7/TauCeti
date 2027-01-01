@@ -9,14 +9,17 @@ public import Mathlib.GroupTheory.SemidirectProduct
 public import Mathlib.LinearAlgebra.RootSystem.CartanMatrix
 public import TauCeti.LinearAlgebra.RootSystem.Component.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Dominance
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Chamber
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Transport
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Chamber
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Transport
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 import Mathlib.GroupTheory.Perm.Basic
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
-import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Base.Basic
 import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Basic
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Automorphism
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Bases
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+public import TauCeti.LinearAlgebra.RootSystem.EquivComp
 
 /-!
 # The Weyl group complements the stabilizer of a base

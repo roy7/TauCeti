@@ -5,16 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Transcendental.Baker.Delta
-public import TauCeti.NumberTheory.Transcendental.Baker.Padic.Delta
-public import TauCeti.RingTheory.PowerSeries.Exp.Padic.Polynomial
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Schwarz
+import TauCeti.NumberTheory.Transcendental.Baker.Delta
+import TauCeti.NumberTheory.Transcendental.Baker.Padic.Delta
+import TauCeti.RingTheory.PowerSeries.Exp.Padic.Polynomial
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Schwarz
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.RingTheory.PowerSeries.GaussNorm.FiniteSum
 import TauCeti.RingTheory.PowerSeries.HasseDeriv.GaussNorm
 import TauCeti.NumberTheory.Padics.Factorial
 import TauCeti.NumberTheory.Padics.IntegerGrid
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.RingTheory.PowerSeries.Exp.Padic.Basic
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.RingTheory.Binomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Algebra.Polynomial.HasseDeriv
 
 /-!
 # Extrapolation of Yu's auxiliary functions

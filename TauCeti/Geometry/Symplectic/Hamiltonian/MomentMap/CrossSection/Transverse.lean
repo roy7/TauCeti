@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.Theorem
+import TauCeti.Geometry.Manifold.GroupAction.Slice.Theorem
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Submanifold
 import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
+public import TauCeti.Geometry.Lie.Subgroup.BalancedProduct
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Orbit directions transverse to a symplectic cross-section

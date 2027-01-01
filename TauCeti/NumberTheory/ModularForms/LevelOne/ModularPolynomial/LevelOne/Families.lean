@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.JLine
 public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.LevelOne.Normalization
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The normalized modular equation on level-one families

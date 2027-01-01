@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Function.AEEqFun
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Algebra.Order.Field.Basic
-import TauCeti.Topology.MetricSpace.Pseudo.Defs
+public import TauCeti.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Random variables with a bounded integral pseudometric

@@ -8,6 +8,9 @@ module
 public import TauCeti.CategoryTheory.Linear.FullyFaithful
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.Basic
 import TauCeti.CategoryTheory.Preadditive.IdentityDecomposition
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Linear reconstruction from a split simple family

@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Subring
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Subring
 -- Proof-only: the endomorphisms of an ordinary curve commute.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ordinary
 -- Proof-only: `2f - t` is anti-self-dual and squares to an integer, where `t` is the trace of `f`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Degree
 -- Proof-only: a finitely generated torsion abelian group is finite.
 import Mathlib.GroupTheory.FiniteAbelian.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Add
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Supersingular
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Hom
+import Mathlib.RingTheory.PiTensorProduct
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The endomorphism ring of an ordinary elliptic curve over a finite field

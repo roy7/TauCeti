@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Paths
-public import TauCeti.Combinatorics.SimpleGraph.Walk.Counting
+import TauCeti.Combinatorics.SimpleGraph.Walk.Counting
 
 import TauCeti.Data.Set.Card
 

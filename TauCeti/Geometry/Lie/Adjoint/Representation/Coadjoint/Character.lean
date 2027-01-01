@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
-public import TauCeti.Geometry.Lie.FundamentalVectorField.Character
+import TauCeti.Geometry.Lie.FundamentalVectorField.Character
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Combinations of weights of characters are fixed by the coadjoint action

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GeneratingSections
-public import TauCeti.AlgebraicGeometry.Modules.SectionEvaluation
-public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GeneratingSections
+import TauCeti.AlgebraicGeometry.Modules.SectionEvaluation
+import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+public import TauCeti.AlgebraicGeometry.Modules.Sections
 
 /-!
 # Linear combinations of global functions

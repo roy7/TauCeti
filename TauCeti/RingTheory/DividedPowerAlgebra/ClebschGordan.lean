@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.ExteriorPower.Basic
-public import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
 public import TauCeti.LinearAlgebra.ExteriorPower.Square
-public import TauCeti.RingTheory.DividedPowerAlgebra.Coproduct
+import TauCeti.RingTheory.DividedPowerAlgebra.Coproduct
 public import TauCeti.RingTheory.DividedPowerAlgebra.TensorMap
 public import TauCeti.LinearAlgebra.TensorPower.Symmetric.BaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Decomposition
 import TauCeti.RingTheory.GradedAlgebra.DecomposeTensor
+public import Mathlib.LinearAlgebra.ExteriorPower.BaseChange
 
 /-!
 # Integral Clebsch–Gordan maps

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.AnalyticSubmanifold.Transport
-public import TauCeti.Geometry.Manifold.Complex.Immersion
+import TauCeti.Geometry.Manifold.AnalyticSubmanifold.Transport
+import TauCeti.Geometry.Manifold.Complex.Immersion
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Graph
+public import TauCeti.Geometry.Manifold.AnalyticSubmanifold.Basic
+import TauCeti.Geometry.Manifold.Complex.Analytic
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Proper holomorphic embeddings and closed complex submanifolds

@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.Different.Permutation
-public import TauCeti.NumberTheory.RamificationInertia.DoubleCoset.Invariants
-public import TauCeti.RingTheory.DedekindDomain.Discriminant.Valuation
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Different.Permutation
+import TauCeti.NumberTheory.RamificationInertia.DoubleCoset.Invariants
+import TauCeti.RingTheory.DedekindDomain.Discriminant.Valuation
+import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.Inertia
+public import TauCeti.RingTheory.DedekindDomain.Discriminant.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.GroupTheory.DoubleCoset.Finite
+import TauCeti.NumberTheory.RamificationInertia.Galois
+public import TauCeti.RingTheory.Ideal.RamificationGroup
+public import Mathlib.GroupTheory.DoubleCoset
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Relative discriminant coefficients from double cosets

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Monoidal.Pullback
+import TauCeti.AlgebraicGeometry.Sites.Etale.Monoidal.Pullback
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Monoidal
 
 /-!
 # Tensor products of constructible étale sheaves

@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Smooth
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Smooth
 public import TauCeti.Geometry.Manifold.TubularNeighborhood.ThomClass
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle
 public import TauCeti.Geometry.Symplectic.Manifold.Orientation
-public import TauCeti.Topology.VectorBundle.Complex.Orientation
+import TauCeti.Topology.VectorBundle.Complex.Orientation
 import TauCeti.Geometry.Manifold.Degree.Homological
 import TauCeti.Geometry.Manifold.TubularNeighborhood.Frame
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.EulerClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Framed charts of the tube of a pseudoholomorphic curve preserve orientations

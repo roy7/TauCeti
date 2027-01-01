@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.HessianMultiplier.WeakDerivatives
+import TauCeti.Analysis.Fourier.HessianMultiplier.WeakDerivatives
 public import TauCeti.Probability.Distributions.Gaussian.Complexification.Space
+public import TauCeti.Analysis.Fourier.HessianMultiplier.Basic
+public import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakLaplacianLp
+public import TauCeti.Analysis.Fourier.Multiplier.Basic
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Iterated.Basic
 
 /-!
 # Real weak second derivatives from Hessian multipliers

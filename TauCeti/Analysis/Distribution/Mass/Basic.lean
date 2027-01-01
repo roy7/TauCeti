@@ -8,9 +8,10 @@ module
 public import Mathlib.Analysis.Normed.Module.Alternating.Basic
 public import Mathlib.Analysis.Normed.Module.Seminorm.Norm
 public import Mathlib.Topology.Semicontinuity.Basic
-public import TauCeti.Analysis.Distribution.TestFunction.NormDuality
+import TauCeti.Analysis.Distribution.TestFunction.NormDuality
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Distribution.TestFunction.Basic
+public import Mathlib.Analysis.Distribution.TestFunction
 
 /-!
 # Mass of functionals on vector-valued test functions

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Weyl.RootSubgroup
 import Mathlib.Tactic.Module
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The double-bond Chevalley relation in the short-root F₄ carrier

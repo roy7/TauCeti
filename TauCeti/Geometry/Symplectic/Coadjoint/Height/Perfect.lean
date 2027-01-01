@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.RootPlane
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Perfect
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.RootPlane
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Perfect
 import TauCeti.Geometry.Lie.Adjoint.Compact
 import TauCeti.Geometry.Manifold.Morse.EulerCharacteristic
 import TauCeti.Geometry.Manifold.Morse.FundamentalGroup
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.MorseBott
+import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
+public import TauCeti.Geometry.Manifold.Morse.Perfect
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Betti numbers of coadjoint orbits of compact Lie groups

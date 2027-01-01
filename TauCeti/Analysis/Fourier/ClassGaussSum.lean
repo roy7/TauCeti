@@ -5,17 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.ResidueClass
-public import TauCeti.Topology.Algebra.Ring.Subring.ResidueClass
+import TauCeti.MeasureTheory.Measure.Haar.ResidueClass
+import TauCeti.Topology.Algebra.Ring.Subring.ResidueClass
 public import Mathlib.MeasureTheory.Function.LocallyIntegrable
 public import Mathlib.MeasureTheory.Integral.Prod
-public import TauCeti.Analysis.Fourier.HermitianPhase
-public import TauCeti.Analysis.Fourier.ResidueClass
-public import TauCeti.MeasureTheory.Integral.Lebesgue.SubmoduleZeta
+import TauCeti.Analysis.Fourier.HermitianPhase
+import TauCeti.Analysis.Fourier.ResidueClass
+import TauCeti.MeasureTheory.Integral.Lebesgue.SubmoduleZeta
 public import TauCeti.RingTheory.Valuation.Pair
 import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar
 import Mathlib.Tactic.NoncommRing
+public import TauCeti.RingTheory.Subring.ResidueClass
+public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
+public import TauCeti.LinearAlgebra.Submodule.Zeta
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Complex.Circle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Quadratic Gauss integrals over residue classes

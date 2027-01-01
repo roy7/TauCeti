@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Complete
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Complete
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.FiniteAtlas
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Banach space of `C^k` maps on a compact manifold

@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.MaxPlus.Cyclicity
+import TauCeti.LinearAlgebra.Matrix.MaxPlus.MaximumCycleMean
+import TauCeti.Data.Matrix.Mul
 
 /-!
 # Critical graphs of max-plus powers

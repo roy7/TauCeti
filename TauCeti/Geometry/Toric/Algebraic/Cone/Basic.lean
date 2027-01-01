@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Real.Basic
-public import TauCeti.Geometry.Convex.Cone.Basic
-public import TauCeti.Geometry.Convex.Cone.Face.Finite
+import TauCeti.Geometry.Convex.Cone.Basic
+import TauCeti.Geometry.Convex.Cone.Face.Finite
+public import Mathlib.Geometry.Convex.Cone.Face.Lattice
+public import Mathlib.LinearAlgebra.DFinsupp
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # Toric cones in a real vector space with a lattice map

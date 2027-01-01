@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.PowerSeries.TateAlgebra
 import TauCeti.Topology.UniformSpace.UniformConvergence.Weighted
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Power series with bounded weighted coefficients

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.KnotTheory.Khovanov.EnhancedState.Basic
 import TauCeti.KnotTheory.PDCode.ResolvedCircle.Planar
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Component parity of enhanced-state quantum degrees

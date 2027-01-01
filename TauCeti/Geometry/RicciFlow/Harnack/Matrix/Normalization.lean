@@ -5,8 +5,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Harnack.Matrix.Positivity
+import TauCeti.Geometry.RicciFlow.Harnack.Matrix.Positivity
 public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import TauCeti.Geometry.RicciFlow.Harnack.Matrix.Defs
 
 /-!
 # Normalized Hamilton test directions

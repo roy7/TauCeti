@@ -6,7 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
-public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 import Mathlib.Geometry.Manifold.Algebra.Structures
 import TauCeti.Algebra.Ring.Int.Units
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace

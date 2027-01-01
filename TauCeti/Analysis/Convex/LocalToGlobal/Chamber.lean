@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.LocalToGlobal.Operations
+import TauCeti.Analysis.Convex.LocalToGlobal.Operations
 public import TauCeti.RepresentationTheory.ReflectingHyperplane.FundamentalDomain
+public import TauCeti.Analysis.Convex.LocalToGlobal
+import TauCeti.Topology.Connected.Basic
 
 /-!
 # The generic part of a locally convex map into a closed chamber

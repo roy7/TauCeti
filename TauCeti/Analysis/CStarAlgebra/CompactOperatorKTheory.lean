@@ -5,16 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.KTheory
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Scalar
-public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Homotopy
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Unital
-public import TauCeti.Analysis.Matrix.ProjectionKZero.Basic
-public import TauCeti.Analysis.Normed.Operator.Compact.RankOne
+import TauCeti.Analysis.CStarAlgebra.MinTensor.KTheory
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Scalar
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Homotopy
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Unital
+import TauCeti.Analysis.Matrix.ProjectionKZero.Basic
+import TauCeti.Analysis.Normed.Operator.Compact.RankOne
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.ProjectionClass
 import Mathlib.Analysis.Normed.Module.Connected
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Extension
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Matrix.UnitFamily
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Stability
+public import TauCeti.Analysis.CStarAlgebra.MinTensor.Projection
+public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent
+public import TauCeti.Analysis.CStarAlgebra.Matrix.MatrixUnit.Basic
+public import TauCeti.Analysis.Normed.Operator.Compact.Calkin
+public import TauCeti.Analysis.CStarAlgebra.CStarMatrix
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Stability of `K`-theory under the compact operators

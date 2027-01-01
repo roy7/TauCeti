@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.Parametrization
-public import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Measure
+import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Measure
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Projection
+public import TauCeti.Geometry.MeasureTheory.Varifold.Stationary
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Tangency of varifolds of locally bounded first variation

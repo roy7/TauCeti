@@ -10,6 +10,8 @@ import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 import Mathlib.RingTheory.Finiteness.Cardinality
 import TauCeti.Data.Finsupp.Interval
 import TauCeti.Data.Finsupp.Order
+import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Finite-dimensional polynomial quotients

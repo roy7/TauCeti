@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.NoBubbling
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.BrokenLimit
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Limit
+import TauCeti.Geometry.Symplectic.Floer.Compactness.NoBubbling
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.BrokenLimit
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Limit
 import TauCeti.Topology.Sequences.Levels
 import TauCeti.Geometry.Symplectic.Floer.CylindricalEnd
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Breaking
+import TauCeti.Geometry.Symplectic.Floer.Trajectory
+public import TauCeti.Geometry.Symplectic.Floer.Action
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Convergence of Floer trajectories to broken trajectories

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticProbability.PrimeModel
+import TauCeti.NumberTheory.ArithmeticProbability.PrimeModel
 
 /-!
 # Examples of the finite centered prime model

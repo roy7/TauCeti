@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Algebra.Tower
 public import Mathlib.Algebra.Exact.Basic
-public import TauCeti.Algebra.Group.PowMonoidHom
+import TauCeti.Algebra.Group.PowMonoidHom
 import TauCeti.Algebra.Exact.Basic
 import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.GroupTheory.QuotientGroup.PowMonoidHom
+public import Mathlib.GroupTheory.Index
 
 /-!
 # The group of `n`th power classes `G ⧸ Gⁿ`

@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.Mixing
-public import TauCeti.MeasureTheory.Measure.CorrelationApproximation
+import TauCeti.Dynamics.Ergodic.Action.Mixing
+import TauCeti.MeasureTheory.Measure.CorrelationApproximation
+public import TauCeti.Dynamics.Ergodic.Action.Factor
+public import Mathlib.MeasureTheory.SetSemiring
+import Mathlib.MeasureTheory.Group.Pointwise
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Mixing of higher order for group actions

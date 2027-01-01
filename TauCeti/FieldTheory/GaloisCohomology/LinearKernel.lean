@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Fiber
 import TauCeti.FieldTheory.GaloisCohomology.AdditiveHilbert90
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.LinearTwist
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Nonabelian `H¹` of a split extension with a linear kernel

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.PLGroupoid.Basic
-public import TauCeti.Topology.PL.Product
+import TauCeti.Topology.PL.Product
 
 /-!
 # Products of PL manifolds

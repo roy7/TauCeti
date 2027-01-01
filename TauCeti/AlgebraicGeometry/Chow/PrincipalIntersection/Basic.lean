@@ -7,9 +7,9 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import TauCeti.AlgebraicGeometry.AlgebraicCycle.Pullback
-public import TauCeti.AlgebraicGeometry.Chow.FirstChernClass
+import TauCeti.AlgebraicGeometry.Chow.FirstChernClass
 public import TauCeti.AlgebraicGeometry.Chow.FirstChernClass.ProperPushforward
-public import TauCeti.Topology.LocallyFinsupp.Indicator
+import TauCeti.Topology.LocallyFinsupp.Indicator
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.AlgebraicGeometry.AlgebraicCycle.Basic
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
@@ -25,6 +25,8 @@ import TauCeti.RingTheory.Ideal.Quotient.IsPrincipal
 import TauCeti.RingTheory.Intersection.PrincipalDivisor
 import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.OrderOfVanishing.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Intersecting cycles with a function

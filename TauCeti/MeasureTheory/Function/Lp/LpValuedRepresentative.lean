@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 import TauCeti.MeasureTheory.Function.Lp.Indicator
+import TauCeti.MeasureTheory.Function.Lp.Basic
 
 /-!
 # Elements of a Bochner space of `Lʳ` functions with integrable `Lˢ`-valued representatives

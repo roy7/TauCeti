@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Constants
 public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Cube
 import TauCeti.Analysis.Normed.Module.UMD.Martingale
 import TauCeti.Probability.Martingale.PaleyWalsh.FiniteFiltration
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 
 /-!
 # Comparing deterministic, weighted randomized and dyadic randomized UMD constants

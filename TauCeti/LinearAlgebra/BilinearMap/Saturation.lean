@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Span.Basic
 import Mathlib.Data.Fintype.Pigeonhole
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # Vectors vanishing on the common kernel of finitely many vectors

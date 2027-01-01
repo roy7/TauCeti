@@ -5,10 +5,10 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Sampling
+import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Sampling
 public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.HomDensity
-public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.CutDistance
-public import TauCeti.Combinatorics.DenseGraphLimits.Separation.Forward
+import TauCeti.Combinatorics.DenseGraphLimits.Sampling.CutDistance
+import TauCeti.Combinatorics.DenseGraphLimits.Separation.Forward
 
 /-!
 # Inverse counting: homomorphism densities separate graphons

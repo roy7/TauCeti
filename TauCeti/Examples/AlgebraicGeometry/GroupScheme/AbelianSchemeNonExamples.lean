@@ -9,10 +9,10 @@ public import Mathlib.Algebra.DualNumber
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.GroupTheory.Perm.Fin
-public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SchemeProperties
-public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Smooth
-public import TauCeti.Algebra.DualNumber.Basic
-public import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SchemeProperties
+import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Smooth
+import TauCeti.Algebra.DualNumber.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # Group schemes that are not abelian schemes

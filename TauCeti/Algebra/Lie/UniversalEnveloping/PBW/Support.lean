@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basis
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Subalgebra
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # PBW coordinates of an enveloping subalgebra

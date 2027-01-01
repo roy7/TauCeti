@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.DyadicSplitting
+import TauCeti.NumberTheory.NumberField.Cyclotomic.DyadicSplitting
 import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.NumberTheory.FrobeniusRiesz.AdmissiblePair
+public import TauCeti.NumberTheory.Cyclotomic.Tower
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Numbers of places supporting the quadratic steps over a dyadic tower

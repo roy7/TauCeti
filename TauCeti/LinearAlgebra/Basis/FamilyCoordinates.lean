@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.Rename
-public import TauCeti.LinearAlgebra.Pi
+import TauCeti.LinearAlgebra.Pi
+public import Mathlib.LinearAlgebra.Matrix.MvPolynomial
+public import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-!
 # The matrix entries of a family of endomorphisms

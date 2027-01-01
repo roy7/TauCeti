@@ -7,12 +7,14 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Block.Character
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.DetTwist.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Frobenius
-public import TauCeti.RepresentationTheory.Induction.Character
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Frobenius
+import TauCeti.RepresentationTheory.Induction.Character
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 
 import Mathlib.NumberTheory.MulChar.Lemmas
 import TauCeti.RepresentationTheory.Induction.FrobeniusReciprocity
+public import TauCeti.RepresentationTheory.Induction.ClassFunction
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
 
 /-!
 # Parabolic induction of characters from the Hall algebra

@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
 import Mathlib.Topology.Separation.CompletelyRegular
 import TauCeti.Algebra.Module.ZLattice.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.ComplexTorus
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Families of elliptic curves with varying periods are not isotrivial

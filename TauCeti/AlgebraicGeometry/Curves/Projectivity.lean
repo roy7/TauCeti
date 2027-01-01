@@ -11,6 +11,7 @@ import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.CanonicalSection
 import TauCeti.AlgebraicGeometry.CartierDivisor.Picard
 import TauCeti.AlgebraicGeometry.Curves.AffineOrProper
 import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Embedding
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
 
 /-!
 # Proper curves are projective

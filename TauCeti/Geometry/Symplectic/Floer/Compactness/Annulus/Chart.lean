@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Annulus
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Annulus
 public import TauCeti.Geometry.Symplectic.Floer.Chart
 import TauCeti.Geometry.Symplectic.Floer.Compactness.TameCoordinates
 import TauCeti.MeasureTheory.Integral.EnergyConcentration
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import TauCeti.Topology.MetricSpace.Annulus
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # No energy is lost in the necks of Floer solutions in a chart of a manifold

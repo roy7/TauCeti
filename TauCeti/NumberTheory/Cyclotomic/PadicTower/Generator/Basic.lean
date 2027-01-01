@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.Complex
-public import TauCeti.NumberTheory.Cyclotomic.PadicTower.Basic
+import TauCeti.NumberTheory.Cyclotomic.PadicTower.Basic
+public import TauCeti.RingTheory.RootsOfUnity.CompatibleRoots
 
 /-!
 # Successive-generator condition for the p-adic cyclotomic tower

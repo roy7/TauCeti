@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.SU2.LieAlgebra
-public import TauCeti.RepresentationTheory.Compact.BilinearForm
+import TauCeti.RepresentationTheory.Compact.BilinearForm
 import Mathlib.LinearAlgebra.Matrix.BilinearForm
 import Mathlib.LinearAlgebra.Matrix.PosDef
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Topology.Algebra.Module.BilinearForm
+public import TauCeti.RepresentationTheory.Compact.Haar
+import TauCeti.RepresentationTheory.Continuous.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Topology.Algebra.UnitaryGroup
 /-!
 # The weighted compact SU(2) metric example
 

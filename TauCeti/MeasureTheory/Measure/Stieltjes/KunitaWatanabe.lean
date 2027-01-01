@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.Integral.Lebesgue.MeasureCauchySchwarz
 import TauCeti.MeasureTheory.Measure.CauchySchwarz
 import TauCeti.Topology.EMetricSpace.BoundedVariation.CauchySchwarz
 import TauCeti.Topology.Order.Cadlag
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # The Kunita–Watanabe inequality for Stieltjes measures

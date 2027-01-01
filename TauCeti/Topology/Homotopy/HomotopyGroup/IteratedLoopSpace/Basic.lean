@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
 public import TauCeti.Topology.Homotopy.IteratedLoopSpace.Homeomorph
-public import TauCeti.Topology.PathComponent
+import TauCeti.Topology.PathComponent
 
 /-!
 # Homotopy groups of iterated loop spaces

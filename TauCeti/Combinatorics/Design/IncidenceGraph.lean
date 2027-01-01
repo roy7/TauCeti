@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Metric
-public import TauCeti.Combinatorics.Design.Determinant
+import TauCeti.Combinatorics.Design.Determinant
 public import TauCeti.Combinatorics.SimpleGraph.Spectrum
 public import TauCeti.Data.Matrix.SupportGraph
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 import TauCeti.LinearAlgebra.Charpoly.CyclicBlock
+public import TauCeti.Combinatorics.Design.Basic
 
 /-!
 # The incidence graph of a design and its spectrum

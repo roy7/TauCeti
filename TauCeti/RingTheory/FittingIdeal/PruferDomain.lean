@@ -16,6 +16,8 @@ import Mathlib.RingTheory.LocalProperties.Basic
 import TauCeti.Algebra.Module.FinitePresentation
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.RingTheory.PruferDomain.Localization
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import Mathlib.Algebra.Module.FinitePresentation
 
 /-!
 # Fitting ideals over Prüfer domains

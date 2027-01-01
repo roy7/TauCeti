@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.OfSqua
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Factorization
 import TauCeti.NumberTheory.Multiquadratic.Quadratic.Subfield
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Constructing a square root of the radicand in the candidate genus field

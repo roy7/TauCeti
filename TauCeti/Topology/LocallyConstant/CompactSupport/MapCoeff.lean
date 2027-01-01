@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.LocallyConstant.CompactSupport
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Change of coefficients for locally constant functions with compact support

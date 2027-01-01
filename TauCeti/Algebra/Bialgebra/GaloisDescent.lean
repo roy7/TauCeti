@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.TensorProduct.Galois
-public import TauCeti.Algebra.Coalgebra.BaseChange
+import TauCeti.Algebra.Coalgebra.BaseChange
 public import Mathlib.RingTheory.Bialgebra.TensorProduct
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.RingTheory.Flat.Basic

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Naturality
-public import TauCeti.AlgebraicTopology.Singular.Fibration.SerreLocalSystem
+import TauCeti.AlgebraicTopology.Singular.Fibration.SerreLocalSystem
 public import TauCeti.Topology.Homotopy.SerreFibration.MooreReplacement
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
 
 /-!
 # The Serre spectral sequence of the Moore-path replacement of a Serre fibration

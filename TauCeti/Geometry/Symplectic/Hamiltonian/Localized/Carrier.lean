@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.TestFunction.SynthesisCarrier
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Localized.AlongMap
+import TauCeti.Geometry.Symplectic.Hamiltonian.Localized.AlongMap
 import Mathlib.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import TauCeti.Analysis.Distribution.ContDiffMapSupportedIn
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Basic
 
 /-!
 # Hamiltonian variations from a separable Banach carrier

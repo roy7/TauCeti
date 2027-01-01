@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.AlgebraicConnectivity
+import TauCeti.Combinatorics.SimpleGraph.LapMatrix.AlgebraicConnectivity
 public import TauCeti.Combinatorics.WeightedGraph.SpectralGap
 import Mathlib.Algebra.Order.Star.Real
+public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Eigenvalues
 
 /-!
 # The spectral gap of a weight with constant degree

@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Index
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Index
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Topology
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Incidence.ComplexStructure
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Incidence.Perturbation
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.ZerothOrder.ZeroOneForm
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Incidence
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroCount
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Riemannian
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Perturbing `J` to make a normal incidence operator regular

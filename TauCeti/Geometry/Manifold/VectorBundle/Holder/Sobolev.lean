@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
 import TauCeti.Analysis.Holder.OpenSet.Sobolev
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Hölder sections are `W^{k,∞}` sections

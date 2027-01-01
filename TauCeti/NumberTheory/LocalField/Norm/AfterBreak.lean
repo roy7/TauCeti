@@ -8,6 +8,10 @@ module
 public import TauCeti.NumberTheory.LocalField.Norm.Graded
 import TauCeti.NumberTheory.LocalField.Norm.PrimeDegree
 import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
+import TauCeti.NumberTheory.LocalField.Different.Trace
+import TauCeti.NumberTheory.LocalField.Different.Hilbert
+import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # The graded norm above a prime-degree ramification break

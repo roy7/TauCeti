@@ -7,8 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Notation
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.LieAlgebra
-public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Unitary
+import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Unitary
 import Mathlib.Tactic.FinCases
+public import TauCeti.Analysis.Matrix.Normed
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Lie algebra of `O(n)` as real skew-symmetric matrices

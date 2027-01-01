@@ -6,12 +6,16 @@ Authors: Fedor K. Popov, jcguu95
 module
 
 public import TauCeti.Algebra.Lie.Heisenberg.Fock.Basic
-public import TauCeti.Data.Finsupp.Weight
-public import TauCeti.Data.Finsupp.Weight.NatSucc
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.Data.Finsupp.Weight
+import TauCeti.Data.Finsupp.Weight.NatSucc
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous.Derivation
 import TauCeti.RingTheory.Derivation.Basic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.OfEnd
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+public import Mathlib.Algebra.MvPolynomial.Derivation
+public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 
 /-!
 # Creation-weight pieces of the Heisenberg Fock space

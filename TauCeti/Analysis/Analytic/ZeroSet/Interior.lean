@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Uniqueness
+import TauCeti.Analysis.Analytic.Uniqueness
 public import Mathlib.Topology.OpenPartialHomeomorph.Continuity
+public import Mathlib.Analysis.Analytic.Basic
 
 /-!
 # Interior of a locally analytic zero set

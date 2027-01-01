@@ -5,16 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
-public import TauCeti.Geometry.Lie.Adjoint.Infinitesimal
-public import TauCeti.Geometry.Lie.Exponential.Smoothness
-public import TauCeti.Geometry.Lie.Exponential.Trotter
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+import TauCeti.Geometry.Lie.Adjoint.Infinitesimal
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+import TauCeti.Geometry.Lie.Exponential.Trotter
 public import Mathlib.Topology.Connected.TotallyDisconnected
 -- Non-public: the slope characterisation of a derivative and the module description of a slope
 -- are used only inside proofs, and no statement below mentions `slope`.
 import Mathlib.Analysis.Calculus.Deriv.Slope
 -- Non-public: the Lie span of a set whose brackets lie in its span is used only inside a proof.
 import TauCeti.Algebra.Lie.Subalgebra.LieSpan
+public import TauCeti.Geometry.Lie.Adjoint.Derivation
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+public import TauCeti.Geometry.Lie.Exponential.Basic
 
 /-!
 # The Lie subalgebra of a subgroup

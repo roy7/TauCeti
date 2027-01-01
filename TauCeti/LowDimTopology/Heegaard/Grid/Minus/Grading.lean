@@ -8,6 +8,7 @@ module
 public import TauCeti.KnotTheory.Grid.Filtered.Alexander
 public import TauCeti.KnotTheory.Grid.Homology.Bigraded.Basic
 public import TauCeti.LowDimTopology.Heegaard.Grid.Minus.Homology
+import TauCeti.Algebra.Module.GradedModule.Homology
 
 /-!
 # Gradings and filtrations of the minus complex of the Heegaard diagram of a grid diagram

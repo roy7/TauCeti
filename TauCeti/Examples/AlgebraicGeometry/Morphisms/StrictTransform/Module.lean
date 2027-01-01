@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.StrictTransform.Module
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-!
 # The strict transform of `R[t]/(t)` with witness `𝔾_m`

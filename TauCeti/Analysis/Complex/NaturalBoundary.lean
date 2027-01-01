@@ -15,6 +15,7 @@ import TauCeti.Analysis.Meromorphic.IsolatedZeros
 import TauCeti.Analysis.Normed.Module.BoundaryAccumulation
 import TauCeti.Topology.Codiscrete
 import TauCeti.Topology.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Holomorphic functions with no meromorphic continuation across the boundary

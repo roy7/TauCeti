@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.Edge.Derived
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.Edge.Derived
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.SpectralSequence
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.Edge.Basic
 
 /-!
 # The Leray edge map is the edge morphism of the Leray spectral sequence

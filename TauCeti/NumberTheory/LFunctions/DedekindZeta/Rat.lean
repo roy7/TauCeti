@@ -9,6 +9,7 @@ public import Mathlib.NumberTheory.LSeries.RiemannZeta
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
 import TauCeti.NumberTheory.LSeries.CompletedRiemannZeta
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Meromorphic
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Trivial
 
 /-!
 # The Dedekind zeta function of `ℚ` is the Riemann zeta function

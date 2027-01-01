@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.DirectSum
+import TauCeti.Analysis.Fredholm.DeterminantLine.DirectSum
 public import TauCeti.Analysis.Fredholm.Stabilization
 public import TauCeti.LinearAlgebra.Determinant.Comp.Basic
 import TauCeti.Algebra.Ring.Parity
@@ -13,6 +13,10 @@ import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.LinearIndependent.Fin
 import TauCeti.RingTheory.PicardGroup.Contraction
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Coprod
+import TauCeti.RingTheory.Finiteness.Finsupp
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Chart
+public import TauCeti.LinearAlgebra.Determinant.DirectSum
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # Composition of Fredholm determinant lines in kernel charts

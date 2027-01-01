@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Adjoint.Expansion
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Elliptic
 public import TauCeti.Analysis.Pseudodifferential.Symbol.FormalAdjoint
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The adjoint of a classical symbol

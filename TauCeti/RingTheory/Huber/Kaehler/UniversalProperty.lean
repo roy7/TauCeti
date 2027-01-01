@@ -7,7 +7,11 @@ module
 
 public import TauCeti.RingTheory.Derivation.Topology
 public import TauCeti.RingTheory.Huber.Kaehler.FiniteTarget
-public import TauCeti.RingTheory.Huber.Kaehler.FiniteType
+import TauCeti.RingTheory.Huber.Kaehler.FiniteType
+public import TauCeti.RingTheory.Huber.Kaehler.Lift
+import TauCeti.RingTheory.Huber.Kaehler.Generators
+import TauCeti.RingTheory.Huber.TensorProduct.TopologicallyFiniteType
+public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Basic
 
 /-!
 # Universal property of continuous differentials

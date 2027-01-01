@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.MultiquadraticSplitting
+import TauCeti.NumberTheory.Multiquadratic.MultiquadraticSplitting
 -- `Legendre.PrimeDiscriminant.Even` supplies the supplementary law for the radicand `2`, used
 -- only inside a proof below, so it is not re-exported.
 import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Even
 import TauCeti.NumberTheory.Multiquadratic.Dyadic.Decomposition
 import TauCeti.NumberTheory.Multiquadratic.Prime.Radicands
+import TauCeti.NumberTheory.Multiquadratic.Dyadic.Inertia
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.NumberTheory.LegendreSymbol.Basic
+import Mathlib.RingTheory.Ideal.Int
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Prime-radicand splitting in multiquadratic fields

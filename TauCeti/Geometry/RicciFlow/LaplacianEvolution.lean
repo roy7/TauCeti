@@ -5,7 +5,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.Variation
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.Variation
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Family
 import TauCeti.Geometry.Manifold.Riemannian.Laplacian.Metric
@@ -18,6 +18,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Trace
 import TauCeti.Geometry.RicciFlow.ConnectionVariation
 import TauCeti.Analysis.InnerProductSpace.Trace.Inverse
 import TauCeti.Topology.Algebra.Module.BilinearForm
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Basic
+public import TauCeti.Topology.Algebra.Module.Trace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Laplacian evolution under Ricci flow

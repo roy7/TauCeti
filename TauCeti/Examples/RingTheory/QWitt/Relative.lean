@@ -9,6 +9,7 @@ import TauCeti.Data.PNat.Basic
 import TauCeti.RingTheory.LambdaRing.Arithmetic.FrobeniusLift
 import TauCeti.RingTheory.LambdaRing.Arithmetic.MvPolynomial
 import TauCeti.RingTheory.QWitt.Relative.Initial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Checks for relative q-Witt vectors

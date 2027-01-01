@@ -14,6 +14,7 @@ import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import TauCeti.Analysis.Calculus.Deriv.Basic
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.ODE.Heteroclinic
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 
 /-!
 # Nondegenerate critical points of functions of one real variable

@@ -9,6 +9,8 @@ public import TauCeti.GroupTheory.OrderOfElement.PPart.Section
 public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter
 import TauCeti.RepresentationTheory.GroupAlgebra.IdempotentCoefficients
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Defect classes of blocks

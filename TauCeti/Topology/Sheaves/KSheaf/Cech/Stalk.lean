@@ -5,17 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Refinement
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.CohomologyPresheaves
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Refinement
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.CohomologyPresheaves
 public import TauCeti.Topology.Sheaves.KSheaf.Cech.Basic
-public import TauCeti.Topology.Sheaves.KSheaf.Homotopy
-public import TauCeti.Topology.Sheaves.KSheaf.Module
+import TauCeti.Topology.Sheaves.KSheaf.Homotopy
+import TauCeti.Topology.Sheaves.KSheaf.Module
 import Mathlib.Algebra.Category.ModuleCat.AB
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.LongExactSequence
 import TauCeti.CategoryTheory.Limits.Preserves.Shapes.Kernels
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.MappingCone
 import TauCeti.Topology.Sheaves.KSheaf.Kernel
 import TauCeti.Topology.Sheaves.KSheaf.ShortExact
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # Compact-cover Čech cohomology of K-presheaves with zero stalks

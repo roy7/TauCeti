@@ -7,15 +7,16 @@ module
 
 public import Mathlib.RingTheory.AdicCompletion.Algebra
 public import Mathlib.RingTheory.AdicCompletion.Basic
-public import TauCeti.RingTheory.AdicCompletion.Algebra
-public import TauCeti.RingTheory.AdicCompletion.Basic
-public import TauCeti.RingTheory.AdicCompletion.Bijective
-public import TauCeti.Algebra.Regular.NatCast
-public import TauCeti.RingTheory.AdicCompletion.Regular.Basic
-public import TauCeti.RingTheory.Ideal.Operations
-public import TauCeti.RingTheory.DividedPowers.FactorialDvdPowIdeal
+import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.AdicCompletion.Basic
+import TauCeti.RingTheory.AdicCompletion.Bijective
+import TauCeti.Algebra.Regular.NatCast
+import TauCeti.RingTheory.AdicCompletion.Regular.Basic
+import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.RingTheory.DividedPowers.FactorialDvdPowIdeal
 public import TauCeti.RingTheory.DividedPowers.RationalPreEnvelope.Basic
 import TauCeti.RingTheory.Ideal.Quotient.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The completed divided power envelope

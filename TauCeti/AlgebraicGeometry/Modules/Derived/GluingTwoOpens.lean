@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Derived.OpenImmersion
-public import TauCeti.CategoryTheory.Triangulated.Biproduct
+import TauCeti.CategoryTheory.Triangulated.Biproduct
 import TauCeti.CategoryTheory.Preadditive.IsIso
 
 /-!

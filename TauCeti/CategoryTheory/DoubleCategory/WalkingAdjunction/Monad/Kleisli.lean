@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Monad
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Faithful
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Faithful
 public import TauCeti.CategoryTheory.Monad.Kleisli.Map
+public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal
 
 /-!
 # Simplex realization on Kleisli categories

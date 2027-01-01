@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Surface.Paraboloid.Polar
+import TauCeti.Geometry.Manifold.Riemannian.Surface.Paraboloid.Polar
 public import TauCeti.Geometry.Manifold.Riemannian.Surface.Revolution.EnergyMomentumMap
+import TauCeti.Geometry.Manifold.Riemannian.Surface.Revolution.Geodesic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The radial equations of paraboloid geodesics

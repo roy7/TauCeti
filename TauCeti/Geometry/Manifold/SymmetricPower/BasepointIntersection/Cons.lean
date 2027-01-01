@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.LocalMultiplicity
+import TauCeti.Analysis.Complex.RiemannSurface.LocalMultiplicity
 public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Number
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.MovingPoints

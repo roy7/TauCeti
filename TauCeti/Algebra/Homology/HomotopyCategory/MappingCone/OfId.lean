@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Homology.HomotopyCategory.HomComplexShift
 public import Mathlib.Algebra.Homology.HomotopyCategory.MappingCone
 public import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
-public import TauCeti.Algebra.Homology.HomotopyCategory.Coproduct
+import TauCeti.Algebra.Homology.HomotopyCategory.Coproduct
 import Mathlib.Algebra.Homology.HomotopyCategory.Pretriangulated
 import TauCeti.Algebra.Homology.Contractible
 import TauCeti.CategoryTheory.Linear.Biproduct

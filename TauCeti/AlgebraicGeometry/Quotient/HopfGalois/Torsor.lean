@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.KernelPair
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Free
-public import TauCeti.AlgebraicGeometry.Quotient.HopfGalois.Basic
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Free
+import TauCeti.AlgebraicGeometry.Quotient.HopfGalois.Basic
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Galois.Basic
+public import Mathlib.AlgebraicGeometry.Scheme
 
 /-!
 # The Hopf–Galois criterion from a torsor square

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.MatrixReciprocity.Basic
 import TauCeti.NumberTheory.QuadraticOrder.LevelMatrix.Two.Quotient
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Level-two multiplication-matrix reciprocity over the Hilbert class field

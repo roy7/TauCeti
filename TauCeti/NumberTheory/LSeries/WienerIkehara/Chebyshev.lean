@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.WienerIkehara.BoundaryGrowth
+import TauCeti.NumberTheory.LSeries.WienerIkehara.BoundaryGrowth
 import TauCeti.Analysis.Asymptotics.Sum.Window
 import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.Analysis.Fourier.NonnegTestFunction
 import TauCeti.NumberTheory.LSeries.Positivity
+public import Mathlib.NumberTheory.LSeries.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Chebyshev bound behind Wiener--Ikehara

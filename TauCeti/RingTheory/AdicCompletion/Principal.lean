@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
-public import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.RingTheory.AdicCompletion.Pow
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # Completeness for a principal subideal

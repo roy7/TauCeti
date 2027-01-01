@@ -11,6 +11,7 @@ import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 import TauCeti.Analysis.Matrix.Spectrum
 import TauCeti.MeasureTheory.Integral.Pi
 import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.Analysis.Matrix.Spectrum
 
 /-!
 # Gaussian integral of a positive-definite quadratic form with a complex linear term

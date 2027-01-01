@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HilbertComplex.ClosedRange
-public import TauCeti.Geometry.Manifold.Riemannian.L2Form.HodgeDecomposition
-public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.CompactResolvent
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.HilbertComplex.ClosedRange
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.HodgeDecomposition
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.CompactResolvent
+public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Basic
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The Hodge–Kodaira decomposition of `L²` forms on a compact manifold has closed summands

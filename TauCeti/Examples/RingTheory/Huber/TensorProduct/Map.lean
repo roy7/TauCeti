@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.TensorProduct.Map.Basic
+public import Mathlib.Algebra.Ring.Hom.Defs
 
 /-!
 # Using the functoriality of completed tensor products

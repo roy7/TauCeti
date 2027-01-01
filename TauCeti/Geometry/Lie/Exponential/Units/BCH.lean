@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Normed.Algebra.BCH.Local
 public import TauCeti.Geometry.Lie.Exponential.BCH.Basic
 public import TauCeti.Geometry.Lie.Exponential.Units.Compatibility
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Inverse
 
 /-!
 # The local Baker--Campbell--Hausdorff map for algebra units

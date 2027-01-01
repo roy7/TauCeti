@@ -9,6 +9,8 @@ public import TauCeti.MeasureTheory.Group.UpperUnitriangularQuotient
 public import TauCeti.NumberTheory.LocalField.RankinSelberg.EqualRank
 public import TauCeti.NumberTheory.LocalField.RankinSelberg.UnequalRank
 public import TauCeti.NumberTheory.LocalField.TateZeta.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The local Rankin–Selberg integrals of `GL₂ × GL₁` and `GL₁ × GL₁`

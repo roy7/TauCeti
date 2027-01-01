@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Torus.ZLattice.Quotient
-public import TauCeti.Analysis.Fourier.Multiplier.Homogeneous
+import TauCeti.Analysis.Fourier.Multiplier.Homogeneous
 import TauCeti.Analysis.Fourier.Multiplier.AffineChangeOfVariables
+import TauCeti.Analysis.Fourier.Multiplier.TorusRestriction
+import TauCeti.Analysis.Fourier.Multiplier.DeLeeuw
+public import TauCeti.Analysis.Fourier.Multiplier.Norm
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 
 /-!
 # Transference along a dual lattice

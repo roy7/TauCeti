@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.Chow.Cubical.FlatPullback
 public import TauCeti.AlgebraicGeometry.Chow.PrincipalIntersection.Restriction
 import TauCeti.AlgebraicGeometry.AlgebraicCycle.Specializing
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Over
+import TauCeti.AlgebraicGeometry.AffineSpace.PureRelativeDimension
+public import TauCeti.AlgebraicGeometry.AffineSpace.Basic
 
 /-!
 # Face maps on cubical cycles

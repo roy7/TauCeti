@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.Probability.Process.StoppedValue.Basic
+public import Mathlib.Probability.Process.Stopping
 
 /-!
 # Stopping times that may equal `−∞`

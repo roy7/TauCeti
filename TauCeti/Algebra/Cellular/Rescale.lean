@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cellular.CellModule
-public import TauCeti.LinearAlgebra.Basis.SMul
+import TauCeti.LinearAlgebra.Basis.SMul
 
 /-!
 # Rescaling a cellular basis by units

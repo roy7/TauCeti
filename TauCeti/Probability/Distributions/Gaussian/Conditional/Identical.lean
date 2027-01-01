@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Distributions.Gaussian.Conditional.Basic
 
 import TauCeti.Probability.Distributions.Gaussian.Conditional.RankOne
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Conditioning on identical Gaussian observations

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 public import TauCeti.Combinatorics.Graph.Connectivity.Bridge.Basic
-public import TauCeti.Combinatorics.Graph.Connectivity.Walk.OfSimpleGraph
+import TauCeti.Combinatorics.Graph.Connectivity.Walk.OfSimpleGraph
 
 /-!
 # Bridges of simple graphs viewed as multigraphs

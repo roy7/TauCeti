@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Kaehler.LocalRing
+import TauCeti.RingTheory.Kaehler.LocalRing
 import TauCeti.RingTheory.LocalRing.Associated
 import TauCeti.RingTheory.LocalRing.Module
+public import Mathlib.RingTheory.Unramified.Basic
 
 /-!
 # Simple poles over a local ring with principal maximal ideal

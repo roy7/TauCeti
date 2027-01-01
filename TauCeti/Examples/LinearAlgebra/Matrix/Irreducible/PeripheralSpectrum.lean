@@ -8,11 +8,12 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Notation
 public import Mathlib.NumberTheory.Real.GoldenRatio
 public import TauCeti.Examples.LinearAlgebra.Matrix.Irreducible.CyclicClasses
-public import TauCeti.LinearAlgebra.Matrix.Irreducible.PeripheralSpectrum
+import TauCeti.LinearAlgebra.Matrix.Irreducible.PeripheralSpectrum
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
 import TauCeti.LinearAlgebra.Matrix.Irreducible.CyclicClasses
 import TauCeti.LinearAlgebra.Matrix.Irreducible.PositiveEntries
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 
 /-!
 # Peripheral spectra of small matrices

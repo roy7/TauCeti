@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.PDE.Regularity.MixedDivergence.Basic
 public import TauCeti.Analysis.PDE.Regularity.Interior.DivMatrixGradient
 import TauCeti.Analysis.Calculus.FDeriv.ExpSmul
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # The classical equation after lifting a mixed divergence term

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Affine.Quasicoherent
+import TauCeti.AlgebraicGeometry.Sites.Etale.Affine.Quasicoherent
 import TauCeti.AlgebraicGeometry.Sites.Big.Unit
 import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Quasicoherent
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
+public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
+public import Mathlib.AlgebraicGeometry.Sites.AffineEtale
 
 /-!
 # The additive group on the small étale site

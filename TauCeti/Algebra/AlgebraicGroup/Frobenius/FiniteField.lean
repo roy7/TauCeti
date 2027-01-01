@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
 public import TauCeti.Algebra.AlgebraicGroup.Frobenius.Points
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
 public import TauCeti.Algebra.CharP.Frobenius.Bialgebra
 public import TauCeti.FieldTheory.Finite.Frobenius
-public import TauCeti.FieldTheory.Finite.FrobeniusFixed
+import TauCeti.FieldTheory.Finite.FrobeniusFixed
 public import TauCeti.GroupTheory.FixedSubgroup
-public import TauCeti.RingTheory.FiniteType.AlgHom
+import TauCeti.RingTheory.FiniteType.AlgHom
 import TauCeti.Algebra.WithConv
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
+public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
 
 /-!
 # The `q`-Frobenius on the points of a group scheme over `𝔽_q`

@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Classifying
 public import TauCeti.AlgebraicGeometry.RelativeProj.ProjectiveBundle
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.UniversalProperty
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Invertible quotients and maps to relative Proj

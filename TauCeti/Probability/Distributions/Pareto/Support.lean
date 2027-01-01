@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.WithDensity
-public import TauCeti.Probability.Distributions.Pareto.PDF
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Probability.Distributions.Pareto.PDF
+public import Mathlib.Probability.Distributions.Pareto
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Topological support of the Pareto distribution

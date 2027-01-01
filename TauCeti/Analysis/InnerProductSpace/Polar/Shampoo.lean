@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.Analysis.InnerProductSpace.FunctionalCalculusComparison
-public import TauCeti.Analysis.InnerProductSpace.Polar.FunctionOfModulus
+import TauCeti.Analysis.InnerProductSpace.FunctionalCalculusComparison
+import TauCeti.Analysis.InnerProductSpace.Polar.FunctionOfModulus
+public import TauCeti.Analysis.InnerProductSpace.Polar.Finite
+public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
 
 /-!
 # The Shampoo identity: preconditioning by the Gram operators gives the polar factor

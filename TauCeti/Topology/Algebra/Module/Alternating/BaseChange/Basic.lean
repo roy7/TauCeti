@@ -7,8 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Alternating.Curry
 public import Mathlib.Topology.Algebra.Module.Alternating.Basic
-public import TauCeti.LinearAlgebra.BilinearMap.BaseChange
+import TauCeti.LinearAlgebra.BilinearMap.BaseChange
 import TauCeti.Topology.Algebra.Module.Alternating.Basic
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # Extension of scalars for alternating one- and two-forms

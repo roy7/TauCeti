@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Map
-public import TauCeti.Analysis.LocallyConvex.Bounded
+import TauCeti.Analysis.LocallyConvex.Bounded
 import Mathlib.Analysis.SpecificLimits.Normed
 import TauCeti.Topology.Algebra.Module.Compact
+public import Mathlib.Analysis.LocallyConvex.Bounded
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # Continuity of linear group actions from adic stabilizer bounds

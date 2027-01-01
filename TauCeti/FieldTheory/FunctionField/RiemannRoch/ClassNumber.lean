@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.BoundedDegree
+import TauCeti.FieldTheory.FunctionField.Place.BoundedDegree
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
 -- Proof-only: a nonempty fibre of a homomorphism is counted by the kernel.
 import TauCeti.GroupTheory.Coset.Fiber
+public import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
+public import TauCeti.AlgebraicGeometry.WeilDivisor.LinearSystem.Basic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The class number of a function field with a finite constant field

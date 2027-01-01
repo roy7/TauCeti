@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.CrossedProduct.Cyclic.Basic
-public import TauCeti.Algebra.CrossedProduct.Splitting.Class
+import TauCeti.Algebra.CrossedProduct.Splitting.Class
 import Mathlib.Algebra.Ring.Action.ConjAct
 import TauCeti.Algebra.CentralSimple.SkolemNoether
 import TauCeti.Algebra.CrossedProduct.Cyclic.Generator
 import TauCeti.FieldTheory.Galois.Cyclic
+public import TauCeti.Algebra.CentralSimple.Splitting
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Algebras split by a cyclic extension of their degree

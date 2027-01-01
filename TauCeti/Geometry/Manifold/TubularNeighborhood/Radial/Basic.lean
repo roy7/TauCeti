@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.SmoothMap
+import TauCeti.Geometry.Manifold.TubularNeighborhood.SmoothMap
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import Mathlib.Analysis.InnerProductSpace.Calculus
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.VectorBundle
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Smooth radial coordinates on the normal bundle

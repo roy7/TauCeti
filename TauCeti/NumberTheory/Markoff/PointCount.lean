@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Markoff.Conic
+import TauCeti.NumberTheory.Markoff.Conic
 public import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
 import Mathlib.Algebra.GroupWithZero.Units.Equiv
 import Mathlib.Data.ZMod.ValMinAbs
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.NumberTheory.LegendreSymbol.QuadraticChar.Basic
 import TauCeti.NumberTheory.MulChar.Basic
+public import TauCeti.NumberTheory.Markoff.Hurwitz
 
 /-!
 # The number of nonzero points of a Markoff surface over a finite field

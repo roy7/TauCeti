@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Balanced.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Balanced.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+public import Mathlib.LinearAlgebra.RootSystem.WeylGroup
 
 /-!
 # Faithfulness of the Weyl group permutation action for balanced root pairings

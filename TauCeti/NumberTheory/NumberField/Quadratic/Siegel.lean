@@ -19,6 +19,8 @@ import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
 import TauCeti.NumberTheory.NumberField.Quadratic.Model
 import TauCeti.NumberTheory.NumberField.Quadratic.Radicand
 import TauCeti.NumberTheory.QuadraticOrder.Field
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Character
+import TauCeti.NumberTheory.FundamentalDiscriminant
 
 /-!
 # Siegel's lower bound and finiteness for class numbers of imaginary quadratic fields

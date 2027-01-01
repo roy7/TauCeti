@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.NSMul.BaseChange
+import TauCeti.RingTheory.FormalGroup.NSMul.BaseChange
+public import TauCeti.RingTheory.FormalGroup.BaseChange
+public import TauCeti.RingTheory.FormalGroup.NSMul.Basic
+import TauCeti.RingTheory.PowerSeries.Substitution
 
 /-!
 # Integer multiplication on formal groups

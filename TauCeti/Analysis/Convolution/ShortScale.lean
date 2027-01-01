@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convolution.LebesguePoint
-public import TauCeti.Analysis.Convolution.BroadDilation
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.Geometric
+import TauCeti.Analysis.Convolution.LebesguePoint
+import TauCeti.Analysis.Convolution.BroadDilation
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.Geometric
+public import Mathlib.Analysis.Convolution
+public import Mathlib.MeasureTheory.Integral.Average
 
 /-!
 # Vanishing short scale averages of convolutions

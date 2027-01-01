@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Decomposition
-public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.ExteriorSquare
-public import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
-public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
-public import TauCeti.Analysis.InnerProductSpace.Spectrum
+import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.ExteriorSquare
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
+import TauCeti.Analysis.InnerProductSpace.Spectrum
+public import Mathlib.Analysis.InnerProductSpace.Spectrum
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Ordered eigenvalues of the curvature operator and of the Ricci endomorphism

@@ -9,7 +9,7 @@ public import Mathlib.Algebra.BigOperators.NatAntidiagonal
 public import Mathlib.Algebra.Group.Commutator
 public import Mathlib.Algebra.Lie.OfAssociative
 public import Mathlib.RingTheory.Nilpotent.Defs
-public import TauCeti.Algebra.Ring.Commute
+import TauCeti.Algebra.Ring.Commute
 import Mathlib.Tactic.NoncommRing
 import Mathlib.Algebra.Ring.Semiconj
 

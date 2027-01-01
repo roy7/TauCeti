@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Basis
-public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Symbols
-public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Basis
+import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Symbols
+import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Basis
 import TauCeti.Algebra.GradedFunLike
+public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.AssociatedGraded
+import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Spanning
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The associated graded of the degree filtration is the homogeneous quiver Hecke algebra

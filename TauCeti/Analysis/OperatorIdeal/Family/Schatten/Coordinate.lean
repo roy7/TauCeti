@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Projection
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Projection
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
 import Mathlib.Order.Interval.Set.Nat
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Dimension
+public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Coordinate projections and the compact endpoint

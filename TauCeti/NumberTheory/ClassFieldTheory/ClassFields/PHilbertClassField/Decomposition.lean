@@ -7,12 +7,13 @@ module
 
 public import Mathlib.NumberTheory.Cyclotomic.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PHilbertClassField.Basic
-public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
 import TauCeti.NumberTheory.Cyclotomic.Basic
 import TauCeti.NumberTheory.NumberField.Cyclotomic.RamifiedPrimes
 import TauCeti.NumberTheory.NumberField.SplitsCompletely.FixedPrime
 import TauCeti.NumberTheory.RamificationInertia.InfiniteGalois
 import TauCeti.RingTheory.Ideal.Pointwise
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Decomposition groups above `p` in the `p`-Hilbert class field of a cyclotomic field

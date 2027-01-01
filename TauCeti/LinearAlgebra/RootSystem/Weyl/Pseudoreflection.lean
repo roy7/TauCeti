@@ -8,6 +8,54 @@ module
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
 public import TauCeti.RepresentationTheory.Weyl.Reflections
 import Mathlib.LinearAlgebra.RootSystem.BaseExists
+public import TauCeti.RepresentationTheory.ReflectingHyperplane
+public import TauCeti.RepresentationTheory.Pseudoreflection
+public import TauCeti.LinearAlgebra.RootSystem.Chamber
+public import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import TauCeti.LinearAlgebra.Dimension.FixedSubmodule
+import TauCeti.LinearAlgebra.RootSystem.BraidRelation
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.Classification
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.Algebra.Group.Subgroup.Normalizer
+import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import TauCeti.LinearAlgebra.FixedSubmodule
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.GroupTheory.Coxeter.Length
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.GroupTheory.Coxeter.Matrix
+import TauCeti.LinearAlgebra.Reflection
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+import TauCeti.RingTheory.Polynomial.Chebyshev.Growth
+import TauCeti.LinearAlgebra.Dual.Lemmas
+public import TauCeti.LinearAlgebra.Dimension.FixedSubmodule
+public import TauCeti.LinearAlgebra.RootSystem.BraidRelation
+public import TauCeti.LinearAlgebra.RootSystem.RankTwo
+public import TauCeti.LinearAlgebra.RootSystem.Classification
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+public import TauCeti.Algebra.Group.Subgroup.Normalizer
+public import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+public import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
+public import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+public import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+public import TauCeti.LinearAlgebra.FixedSubmodule
+public import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+public import TauCeti.GroupTheory.Coxeter.Dihedral
+public import TauCeti.GroupTheory.Coxeter.StrongExchange
+public import TauCeti.GroupTheory.Coxeter.Length
+public import TauCeti.GroupTheory.Coxeter.Basic
+public import TauCeti.GroupTheory.Coxeter.Matrix
+public import TauCeti.LinearAlgebra.Reflection
+public import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+public import TauCeti.RingTheory.Polynomial.Chebyshev.Growth
+public import TauCeti.LinearAlgebra.Dual.Lemmas
 
 /-!
 # Pseudoreflections and reflecting hyperplanes of the Weyl group: complements

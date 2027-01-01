@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.HardSphere.CollisionKernel
-public import TauCeti.Dynamics.HardSphere.Scattering.Reflection
+import TauCeti.Dynamics.HardSphere.Scattering.Reflection
+public import TauCeti.Dynamics.HardSphere.Scattering
+import TauCeti.MeasureTheory.Constructions.HaarToSphere
 
 /-!
 # Pre- and post-collisional variables

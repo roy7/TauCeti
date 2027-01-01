@@ -9,7 +9,8 @@ public import Mathlib.Algebra.CharP.Algebra
 public import Mathlib.Algebra.CharP.Reduced
 public import Mathlib.RingTheory.MvPolynomial.Basic
 public import Mathlib.RingTheory.PowerBasis
-public import TauCeti.RingTheory.NormTrace.BaseChange
+import TauCeti.RingTheory.NormTrace.BaseChange
+public import Mathlib.RingTheory.Norm.Defs
 
 /-!
 # Norms of `p`-th roots in characteristic `p`

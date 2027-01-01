@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.RealReductive.Iwasawa.KAK
-public import TauCeti.Geometry.Lie.RealReductive.Iwasawa.SpecialLinear
+import TauCeti.Geometry.Lie.RealReductive.Iwasawa.KAK
+import TauCeti.Geometry.Lie.RealReductive.Iwasawa.SpecialLinear
+import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+public import Mathlib.Analysis.Complex.Exponential
+public import Mathlib.LinearAlgebra.UnitaryGroup
+public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 
 /-!
 # The decomposition `G = K A K` of `SL(n, ℝ)` is the singular value decomposition

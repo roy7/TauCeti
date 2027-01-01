@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Closed
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Quadrant
-public import TauCeti.Topology.ImplicitAtlas.DeformationSpace.Chart
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Closed
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Quadrant
+import TauCeti.Topology.ImplicitAtlas.DeformationSpace.Chart
+public import TauCeti.Topology.ImplicitAtlas.DeformationSpace.Basic
+public import TauCeti.Topology.ImplicitAtlas.Boundary.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
 
 /-!
 # Local homology of deformation spaces

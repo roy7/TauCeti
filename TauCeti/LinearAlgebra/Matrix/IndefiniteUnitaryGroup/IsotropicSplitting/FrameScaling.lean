@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Lie.Classical
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The frames of an isotropic splitting, scaled by an invertible matrix

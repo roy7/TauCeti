@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.AddCircle
-public import TauCeti.Analysis.Fourier.Uniqueness
+import TauCeti.Analysis.Fourier.Uniqueness
 import Mathlib.Analysis.Normed.Operator.Extend
 import Mathlib.LinearAlgebra.Finsupp.LSum
 

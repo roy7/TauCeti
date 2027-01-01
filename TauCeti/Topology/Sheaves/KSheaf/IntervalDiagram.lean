@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.MapExtend
-public import TauCeti.Algebra.Homology.OrderedCech.IntervalDiagram.ExactAt
+import TauCeti.Algebra.Homology.Embedding.MapExtend
+import TauCeti.Algebra.Homology.OrderedCech.IntervalDiagram.ExactAt
 public import TauCeti.Topology.Sheaves.KSheaf.Pure.Basic
-public import TauCeti.Topology.Sheaves.KSheaf.Total
+import TauCeti.Topology.Sheaves.KSheaf.Total
 import Mathlib.Data.Fintype.Order
+public import TauCeti.Algebra.Homology.OrderedCech.IntervalDiagram
+public import Mathlib.Algebra.Homology.Embedding.CochainComplex
 
 /-!
 # Totals of interval diagrams of homotopy K-sheaves

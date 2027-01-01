@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.Sheaf
 import TauCeti.CategoryTheory.Functor.OfSequence
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import Mathlib.CategoryTheory.Limits.Types.Filtered
+public import Mathlib.CategoryTheory.Functor.OfSequence
 
 /-!
 # Ind-schemes over a commutative ring

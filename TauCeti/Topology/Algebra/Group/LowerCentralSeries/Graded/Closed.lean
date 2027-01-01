@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Closed
-public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.PadicModule
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.PadicModule
+public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The graded bracket of the closed lower central series

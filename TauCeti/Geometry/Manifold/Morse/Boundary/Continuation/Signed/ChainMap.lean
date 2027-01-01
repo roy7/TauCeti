@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Basic
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.SignedChainMap
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.SignedChainMap
+import TauCeti.Geometry.Manifold.Morse.Stable.Diffeomorph
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral continuation map is a chain map

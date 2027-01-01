@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Star.Unitary
 public import Mathlib.LinearAlgebra.Matrix.ConjTranspose
 public import TauCeti.Algebra.Coalgebra.Star
-public import TauCeti.Algebra.Star.ConjOpposite
+import TauCeti.Algebra.Star.ConjOpposite
 public import TauCeti.QuantumGroups.FreeOrthogonal.Hopf
 import TauCeti.Data.Matrix.Mul
 

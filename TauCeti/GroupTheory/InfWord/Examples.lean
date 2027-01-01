@@ -10,6 +10,8 @@ import Mathlib.Algebra.Order.Monoid.Prod
 import Mathlib.Order.SuccPred.Int
 import TauCeti.Algebra.Order.SuccPred.Prod
 import TauCeti.Order.SuccPred.Iterate
+import TauCeti.Algebra.Order.SuccPred
+import TauCeti.Order.SuccPred.Basic
 
 /-!
 # Non-Archimedean counterexamples for reduced infinite words

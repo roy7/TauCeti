@@ -7,6 +7,7 @@ module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.Grading
 public import TauCeti.RingTheory.Idempotented.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The modified form of the specialized integral form

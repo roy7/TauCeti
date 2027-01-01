@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Transversality
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Transversality
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal
 
 /-!
 # Hamiltonian variations along the associativity family detect the cokernel

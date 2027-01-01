@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
-public import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.RingTheory.Idempotents.Module
 public import TauCeti.RingTheory.Spectrum.Prime.LocallyConstant.Basic
 import TauCeti.LinearAlgebra.Dual.Rank
 import TauCeti.RingTheory.Spectrum.Prime.Rank.Fiber

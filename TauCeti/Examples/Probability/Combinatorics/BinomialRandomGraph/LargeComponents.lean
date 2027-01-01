@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.LargeComponents
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.LargeComponents
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.ReachableCount
 import TauCeti.Probability.GaltonWatson.PoissonExtinction
 

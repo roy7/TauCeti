@@ -12,6 +12,7 @@ import TauCeti.Analysis.Matrix.MeasurableSpace
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
 import TauCeti.LinearAlgebra.Matrix.CornerMinor
 import TauCeti.LinearAlgebra.Matrix.Determinant.Rectangular
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Finite rank projection kernels

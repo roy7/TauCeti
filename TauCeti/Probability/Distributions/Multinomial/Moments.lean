@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Binomial.Basic
-public import TauCeti.Probability.Distributions.Multinomial.Aggregation
-public import TauCeti.Probability.Distributions.Multinomial.Marginal
+import TauCeti.Probability.Distributions.Binomial.Basic
+import TauCeti.Probability.Distributions.Multinomial.Aggregation
+import TauCeti.Probability.Distributions.Multinomial.Marginal
 public import TauCeti.Probability.Moments.Covariance.Basic
+public import TauCeti.Probability.Distributions.Multinomial.Basic
 
 /-!
 # Moments of the multinomial distribution

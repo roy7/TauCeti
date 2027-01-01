@@ -8,11 +8,14 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
 public import TauCeti.Algebra.Category.HopfModuleCat.Monoidal
-public import TauCeti.Algebra.HopfAlgebra.Frobenius
-public import TauCeti.Algebra.HopfAlgebra.Module.Projective
-public import TauCeti.CategoryTheory.Monoidal.Envelope.Quotient.FactorThrough
-public import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.Algebra.HopfAlgebra.Frobenius
+import TauCeti.Algebra.HopfAlgebra.Module.Projective
+import TauCeti.CategoryTheory.Monoidal.Envelope.Quotient.FactorThrough
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
 import Mathlib.RingTheory.Finiteness.Small
+public import TauCeti.CategoryTheory.Monoidal.Ideal.Basic
+public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.FactorThrough
+public import Mathlib.RingTheory.HopfAlgebra.Basic
 
 /-!
 # Projective modules form a tensor ideal

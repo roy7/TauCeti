@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
 public import Mathlib.Probability.Kernel.Composition.MeasureCompProd
-public import TauCeti.MeasureTheory.MeasurableSpace.CountablyGenerated
+import TauCeti.MeasureTheory.MeasurableSpace.CountablyGenerated
 import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 
 /-!

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.RootOfUnity.DotOrbit
+import TauCeti.QuantumGroups.RootOfUnity.DotOrbit
 import TauCeti.LinearAlgebra.RootSystem.Flip
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.LowerWall
 import TauCeti.QuantumGroups.RootOfUnity.ReductiveAlcove.Basic
+import TauCeti.QuantumGroups.RootOfUnity.AffineWeyl.Basic
+public import TauCeti.QuantumGroups.RootOfUnity.LevelPairing.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Alcove
+public import TauCeti.LinearAlgebra.RootSystem.Alcove
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 
 /-!
 # Lower walls with dominant weights, if the affine wall carries one

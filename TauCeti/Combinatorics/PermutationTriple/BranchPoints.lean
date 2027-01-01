@@ -11,6 +11,7 @@ public import TauCeti.Combinatorics.PermutationTriple.IsoClass
 public import Mathlib.Logic.Equiv.Fin.Rotate
 import TauCeti.GroupTheory.Perm.FinThree.Basic
 import Mathlib.Tactic.FinCases
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Permuting the branch points of a permutation triple

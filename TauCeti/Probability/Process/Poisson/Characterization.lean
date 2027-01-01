@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Poisson.Characterization
-public import TauCeti.Probability.Distributions.Poisson.SmallRate
+import TauCeti.Probability.Distributions.Poisson.Characterization
+import TauCeti.Probability.Distributions.Poisson.SmallRate
 public import Mathlib.Probability.Independence.Integration
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import Mathlib.Probability.IdentDistrib
 
 /-!
 # Poisson marginals from microscopic increment probabilities

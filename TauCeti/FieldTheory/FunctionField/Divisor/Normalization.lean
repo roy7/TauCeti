@@ -9,6 +9,9 @@ public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
 public import TauCeti.FieldTheory.FunctionField.Place.Residue
 import TauCeti.FieldTheory.FunctionField.Place.ConstantField
 import TauCeti.RingTheory.Valuation.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Normalizing a principal divisor at a rational place

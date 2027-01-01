@@ -12,6 +12,7 @@ import TauCeti.Analysis.Matrix.StrongSubadditivity
 import TauCeti.LinearAlgebra.Matrix.Trace.Stinespring
 import TauCeti.Topology.Algebra.Module.AddSMul
 import TauCeti.Topology.Instances.Matrix
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The data processing inequality for the relative entropy

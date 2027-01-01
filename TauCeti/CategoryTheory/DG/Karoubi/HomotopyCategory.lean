@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.DG.Karoubi.Basic
 public import TauCeti.CategoryTheory.Linear.Karoubi
-public import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 
 /-!
 # The homotopy category of the DG Karoubi envelope

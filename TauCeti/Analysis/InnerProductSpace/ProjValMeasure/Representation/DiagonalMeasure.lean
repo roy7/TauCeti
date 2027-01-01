@@ -10,8 +10,8 @@ public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 public import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
 public import Mathlib.Topology.ContinuousMap.ContinuousSqrt
-public import TauCeti.MeasureTheory.Integral.ContinuousMap
-public import TauCeti.Topology.ContinuousMap.CompactlySupported
+import TauCeti.MeasureTheory.Integral.ContinuousMap
+import TauCeti.Topology.ContinuousMap.CompactlySupported
 import Mathlib.Analysis.InnerProductSpace.StarOrder
 import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
 import TauCeti.MeasureTheory.Integral.Bochner.Set

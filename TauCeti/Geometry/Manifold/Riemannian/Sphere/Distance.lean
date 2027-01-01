@@ -19,6 +19,8 @@ import TauCeti.Geometry.Manifold.Riemannian.Sphere.Geodesic
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Gradient
 import TauCeti.Geometry.Sphere.Connected
 import TauCeti.Topology.ConnectedComponents
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Riemannian distance of the round sphere

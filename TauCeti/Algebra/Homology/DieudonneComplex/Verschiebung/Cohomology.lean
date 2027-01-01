@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Homology.QuasiIso
 public import TauCeti.Algebra.Homology.DieudonneComplex.Verschiebung.Quotient
 public import TauCeti.Algebra.Homology.HomologicalComplex.QuotSMulTop
+import TauCeti.Algebra.Homology.AddCommGrpCat.Basic
 
 /-!
 # The finite Verschiebung quotients compute cohomology modulo `pʳ`

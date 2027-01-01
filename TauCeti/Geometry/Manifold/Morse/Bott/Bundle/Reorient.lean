@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Bundle.SecondPage
 public import TauCeti.Geometry.Manifold.Morse.Bott.Filtration.Reorient
+import Mathlib.Algebra.Order.Floor.Ring
 
 /-!
 # The second page of a pulled-back Morse function under a change of orientations

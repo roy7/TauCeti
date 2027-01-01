@@ -12,6 +12,7 @@ import TauCeti.Analysis.Normed.Module.WeakSpace.FejerMonotone
 import TauCeti.Analysis.Normed.Operator.Coercive
 import TauCeti.LinearAlgebra.BilinearForm.ContinuousProd
 import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # Weak convergence of the primal–dual hybrid gradient method

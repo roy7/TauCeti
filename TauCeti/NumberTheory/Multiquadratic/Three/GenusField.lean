@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.OddPrime
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.OddPrime
 public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Degree
 public import TauCeti.RingTheory.Cyclotomic.ComplexField
 import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.FundamentalDiscriminant
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
 
 /-!
 # The prime-discriminant compositum of `ℚ(√3)`

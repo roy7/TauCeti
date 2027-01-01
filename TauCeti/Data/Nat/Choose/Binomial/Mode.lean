@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Interval.Set.Defs
-public import TauCeti.Data.Nat.Choose.Binomial.Weight
+import TauCeti.Data.Nat.Choose.Binomial.Weight
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Nat.Choose.Sum
 import Mathlib.Order.SuccPred.Archimedean
 import Mathlib.Order.SuccPred.Nat
 import Mathlib.Tactic.Linarith
+public import Mathlib.Data.Nat.Choose.Basic
+public import Mathlib.Algebra.Order.Ring.Defs
 
 /-!
 # The mode of the binomial law

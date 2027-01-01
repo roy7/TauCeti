@@ -5,25 +5,43 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Dual
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Fixed
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Orbit.Invariants
+import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Dual
+import TauCeti.Algebra.AlgebraicGroup.Representation.Fixed
+import TauCeti.Algebra.AlgebraicGroup.Representation.Orbit.Invariants
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Differential
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ComoduleAlgebra
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Quotient
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Differential
+import TauCeti.Algebra.AlgebraicGroup.Representation.ComoduleAlgebra
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Quotient
 public import TauCeti.LinearAlgebra.Dual.BaseChange
-public import TauCeti.Algebra.Lie.AdjointAction.InvariantZeroLocus
+import TauCeti.Algebra.Lie.AdjointAction.InvariantZeroLocus
 public import TauCeti.Algebra.Lie.TracePowerPolynomial
-public import TauCeti.Algebra.Lie.Reductive.InvariantZeroLocus
-public import TauCeti.Algebra.Lie.Killing.NilpotentCone
+import TauCeti.Algebra.Lie.Reductive.InvariantZeroLocus
+import TauCeti.Algebra.Lie.Killing.NilpotentCone
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Equivariance
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
 import TauCeti.Algebra.Polynomial.Degree.Map
 import TauCeti.LinearAlgebra.Eigenspace.AlgHom
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Orbit.ClosureOrder
+import TauCeti.Algebra.Lie.Reductive.Basic
+public import Mathlib.Algebra.Lie.Rank
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
+public import Mathlib.RingTheory.Smooth.Flat
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.SymmetricAlgebra
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Cotangent
+public import Mathlib.Algebra.Lie.Killing
+public import TauCeti.Algebra.Coalgebra.Comodule.Dual
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Regular.RegularSequence
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The nilpotent cone of an affine group

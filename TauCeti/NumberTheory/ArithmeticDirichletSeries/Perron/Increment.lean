@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Perron.Formula
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Perron.Formula
 import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
 import Mathlib.Analysis.Real.Pi.Bounds
 import Mathlib.NumberTheory.Harmonic.Bounds
@@ -17,6 +17,8 @@ import TauCeti.Analysis.SpecialFunctions.Log.TwoAdd
 import TauCeti.NumberTheory.Harmonic.Bounds
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.NearOne
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.VonMangoldt
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Perron.Basic
+public import Mathlib.NumberTheory.LSeries.Basic
 
 /-!
 # Variation of the truncated Perron integral

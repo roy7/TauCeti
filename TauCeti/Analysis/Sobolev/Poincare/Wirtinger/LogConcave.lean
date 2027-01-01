@@ -18,6 +18,7 @@ import TauCeti.Analysis.Calculus.BumpFunction.Semiconcavity
 import TauCeti.MeasureTheory.Integral.Average.InnerProduct
 import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The sharp Poincaré–Wirtinger inequality for log-concave measures on an interval

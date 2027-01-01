@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LocalField.Basic
-public import TauCeti.NumberTheory.HilbertSymbol.Norm.Character
+import TauCeti.NumberTheory.HilbertSymbol.Norm.Character
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
+public import TauCeti.RingTheory.Norm.Character
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
 
 /-!
 # The norm character of `K[√d]` over a nonarchimedean local field

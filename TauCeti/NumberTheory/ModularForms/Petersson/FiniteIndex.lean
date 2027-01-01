@@ -5,11 +5,11 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.NumberTheory.ModularForms.Basic
 public import TauCeti.NumberTheory.ModularForms.Petersson.Basic
-public import TauCeti.GroupTheory.Index.Basic
-public import TauCeti.NumberTheory.ModularForms.WithCenter
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.GroupTheory.Index.Basic
+import TauCeti.NumberTheory.ModularForms.WithCenter
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The Petersson inner product for a finite-index subgroup

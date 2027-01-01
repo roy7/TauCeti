@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.BrauerGroup.Index
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.BaseChange
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.BaseChange
 import Mathlib.FieldTheory.Galois.Sylow
 import TauCeti.Algebra.CentralSimple.FiniteGalois
 

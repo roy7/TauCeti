@@ -14,6 +14,8 @@ import TauCeti.Data.Finsupp.Weight
 import TauCeti.RingTheory.MvPolynomial.Groebner.Dehomogenization
 import TauCeti.RingTheory.MvPolynomial.Groebner.Elimination
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.CoefficientMap
+import TauCeti.RingTheory.MvPolynomial.Groebner.Fiber
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # The canonical strata of an arbitrary polynomial ideal

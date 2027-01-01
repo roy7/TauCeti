@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
-public import TauCeti.CategoryTheory.Preadditive.ModCat.ULift.Projective
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.CategoryTheory.Preadditive.ModCat.ULift.Projective
 
 import TauCeti.CategoryTheory.Preadditive.ModCat.Grothendieck
+public import TauCeti.CategoryTheory.Preadditive.ModCat.ULift.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # Projective dimension under universe lifting of modules

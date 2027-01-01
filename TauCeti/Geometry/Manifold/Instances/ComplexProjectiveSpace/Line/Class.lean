@@ -5,11 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.TreeIsotropy
-public import TauCeti.Geometry.Manifold.Complex.Analytic
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.HolomorphicSphere
-public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Area
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.TreeIsotropy
+import TauCeti.Geometry.Manifold.Complex.Analytic
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.HolomorphicSphere
+import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Area
 import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Homotopic
+public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Class
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplectic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+public import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
+public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.MapGroupoid
+public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.SerreGraph
+public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Genus-zero holomorphic maps to `CPⁿ⁺¹` in the line class

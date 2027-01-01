@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.CoefficientCompactness
-public import TauCeti.Analysis.Complex.Wirtinger.Regularity.Holder
+import TauCeti.Analysis.Complex.Wirtinger.CoefficientCompactness
+import TauCeti.Analysis.Complex.Wirtinger.Regularity.Holder
 import TauCeti.Analysis.Normed.Operator.Holder
 import TauCeti.Analysis.Polynomial.Monic.RootBound
 import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Holder
 import TauCeti.RingTheory.Polynomial.Vieta
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.Complex.Wirtinger.Weak
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.MetricSpace.Holder
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 
 /-!
 # Regularity of Hölder solutions of the equation of elementary symmetric functions

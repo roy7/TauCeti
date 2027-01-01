@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Pivotal
+import TauCeti.Algebra.Category.FiniteHopfModuleCat.Pivotal
 public import TauCeti.QuantumGroups.UqSl2.Dual.LadderModule
 public import TauCeti.QuantumGroups.UqSl2.Pivotal
 

@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.Corners.AbstractBoundary.Basic
 public import TauCeti.Geometry.Manifold.Corners.Model
 public import Mathlib.Geometry.Manifold.ContMDiff.Defs
+public import Mathlib.Geometry.Manifold.Immersion
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The abstract boundary of a manifold with corners is a manifold with corners

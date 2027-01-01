@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Green.Comparison.Area.Basic
 public import TauCeti.Analysis.Green.DifferentialForm
 import TauCeti.Analysis.Green.FlatDifferentialForm
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The planar exterior derivative as an actual area form

@@ -7,9 +7,15 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.Datum
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region.Datum.DirectMap
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.ModTwoDegree
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.ModTwoDegree
 import TauCeti.Geometry.Manifold.CollapsePoints
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Perturbation
+public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Algebra.Homology.Linear
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Umkehr maps, direct maps and the degree formula between DG Morse data of closed manifolds

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Newforms.Embedding.Nebentypus
+import TauCeti.NumberTheory.ModularForms.Newforms.Embedding.Nebentypus
 public import TauCeti.NumberTheory.ModularForms.Newforms.SelfDual
 import TauCeti.Algebra.Group.Hom.Instances
 import TauCeti.NumberTheory.ModularForms.Newforms.PeterssonAdjoint
 import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.Basic
+public import TauCeti.NumberTheory.ModularForms.Newforms.Fields
+import TauCeti.NumberTheory.ModularForms.Newforms.Coefficient
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Self-duality under embeddings of newform coefficients

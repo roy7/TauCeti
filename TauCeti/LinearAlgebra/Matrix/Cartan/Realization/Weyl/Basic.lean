@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Group.WordMetric
-public import TauCeti.Algebra.Module.Submodule.GroupAction
+import TauCeti.Algebra.Module.Submodule.GroupAction
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Weyl
 import TauCeti.LinearAlgebra.Dual.Contragredient.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Weyl group of a Cartan realization: generators, word length, and lattice actions

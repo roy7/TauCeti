@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Colimit.Module
 public import TauCeti.RepresentationTheory.Smooth.Category
 public import TauCeti.RepresentationTheory.Smooth.LevelSystem.Basic
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # The smooth representation at infinite level

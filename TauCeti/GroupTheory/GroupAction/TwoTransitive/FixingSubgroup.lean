@@ -12,6 +12,7 @@ import TauCeti.GroupTheory.GroupAction.FixingSubgroup
 import TauCeti.GroupTheory.GroupAction.Orbit.Basic
 import TauCeti.GroupTheory.GroupAction.Regular.MultipleTransitivity
 import TauCeti.GroupTheory.GroupAction.Transitive
+import TauCeti.Algebra.Group.Subgroup.Normalizer
 
 /-!
 # Normal subgroups and stabilizers of several points

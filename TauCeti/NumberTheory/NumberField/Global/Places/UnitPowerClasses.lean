@@ -6,8 +6,11 @@ Authors: Codex
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
-public import TauCeti.NumberTheory.LocalField.PowerSubgroup.Units
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Units
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import TauCeti.Algebra.Group.PowerClassGroup.Basic
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Unit power classes at finite places

@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicTopology.DGLocalSystem.RankOne
 public import TauCeti.AlgebraicTopology.FundamentalGroup.FreeLoop
 public import TauCeti.Topology.PathSpace.Moore.Rotation
+import TauCeti.Algebra.Ring.Int.Units
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The twist of a sign character family on the free loop space

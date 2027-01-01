@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Control.StabilizingSolution
+import TauCeti.Analysis.Matrix.Control.StabilizingSolution
 import Mathlib.Algebra.Order.Star.Real
 import Mathlib.LinearAlgebra.Eigenspace.Matrix
 import Mathlib.NumberTheory.Real.GoldenRatio
+import TauCeti.LinearAlgebra.Matrix.Control.Regulator.Stability
+public import TauCeti.LinearAlgebra.Matrix.Control.Regulator.Basic
+public import TauCeti.Analysis.Matrix.SchurStable
 
 /-!
 # Scalar examples of the stabilizing solution

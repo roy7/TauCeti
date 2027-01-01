@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Foliation.AdaptedChart
-public import TauCeti.Geometry.Manifold.Foliation.PlaqueChain
+import TauCeti.Geometry.Manifold.Foliation.AdaptedChart
+import TauCeti.Geometry.Manifold.Foliation.PlaqueChain
+public import TauCeti.Geometry.Manifold.Foliation.GoodCover
+public import TauCeti.Geometry.Manifold.Foliation.Sliding.Basic
+public import TauCeti.Geometry.Manifold.Foliation.Transversal
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 
 /-!
 # Regularity of sliding endpoint maps

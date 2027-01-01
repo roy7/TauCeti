@@ -5,13 +5,16 @@ Authors: Riccardo Brasca
 -/
 module
 
-public import TauCeti.Analysis.Distribution.Mass.Support
+import TauCeti.Analysis.Distribution.Mass.Support
 public import TauCeti.Analysis.Distribution.Rectifiable.Integer.Basic
-public import TauCeti.Analysis.Distribution.Rectifiable.Restriction
+import TauCeti.Analysis.Distribution.Rectifiable.Restriction
 public import TauCeti.Geometry.MeasureTheory.Varifold.Euclidean
-public import TauCeti.MeasureTheory.Function.LocallyIntegrable
-public import TauCeti.MeasureTheory.Function.SpecialFunctions.Projection
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import TauCeti.MeasureTheory.Function.SpecialFunctions.Projection
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Local
+public import TauCeti.Analysis.Distribution.Mass.Measure
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The mass and tangent-plane measure of a Euclidean current

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
-public import TauCeti.MeasureTheory.Function.StronglyMeasurable.OperatorField
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.OperatorField
 import Mathlib.MeasureTheory.Function.LpSeminorm.Monotonicity
 
 /-!

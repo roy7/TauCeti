@@ -7,12 +7,13 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Determinant.TotallyNonneg
 public import TauCeti.Analysis.Spline.BSpline.Basic
-public import TauCeti.LinearAlgebra.Matrix.Determinant.TotallyNonneg.Inverse
+import TauCeti.LinearAlgebra.Matrix.Determinant.TotallyNonneg.Inverse
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import TauCeti.Analysis.Spline.BSpline.KnotInsertion
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.LinearAlgebra.Matrix.Determinant.ZeroBlock
 import TauCeti.LinearAlgebra.Matrix.MulVec.Bijective
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-!
 # Total positivity of the B-spline collocation matrix

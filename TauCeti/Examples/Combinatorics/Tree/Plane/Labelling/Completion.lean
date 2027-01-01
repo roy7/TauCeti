@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.Labelling.Completion.Count
+import TauCeti.Combinatorics.Tree.Plane.Labelling.Completion.Count
 
 /-!
 # Examples of completions of a revealed part of a labelled tree

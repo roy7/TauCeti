@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.ExitTime.Level
+import TauCeti.Dynamics.Flow.ExitTime.Level
 public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+public import TauCeti.Dynamics.Flow.ExitTime
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Stopped pseudo-gradient trajectories in a band between regular levels

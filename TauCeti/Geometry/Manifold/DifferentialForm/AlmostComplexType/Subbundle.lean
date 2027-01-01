@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.AlmostComplexType
-public import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff.ComplexStructure
-public import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Subbundle
-public import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Manifold.DifferentialForm.AlmostComplexType
+import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff.ComplexStructure
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Subbundle
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Topology.Algebra.Module.Alternating.AlmostComplexType
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Basic
+public import TauCeti.Topology.VectorBundle.Complex.Structure
+public import TauCeti.Geometry.Manifold.VectorBundle.Subbundle
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The smooth subbundles of forms of type `(p,q)`

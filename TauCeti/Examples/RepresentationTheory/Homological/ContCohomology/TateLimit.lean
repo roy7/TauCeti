@@ -11,6 +11,10 @@ public import Mathlib.CategoryTheory.Functor.OfSequence
 import TauCeti.Data.ZMod.MulCastHom
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.TypeTags
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # A nonzero derived limit in Tate's inverse-limit sequence

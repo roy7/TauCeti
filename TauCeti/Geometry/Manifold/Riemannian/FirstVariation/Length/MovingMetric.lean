@@ -5,13 +5,17 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VariationField
-public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Curve
+import TauCeti.Geometry.Manifold.Riemannian.VariationField
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Curve
 import TauCeti.Analysis.Calculus.ParametricFDeriv
 import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Manifold.Riemannian.Curve.MetricVariation
 import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Basic
+public import TauCeti.Geometry.Manifold.MFDeriv.Curve
 
 /-!
 # Speed and length variation of moving curves in a moving metric

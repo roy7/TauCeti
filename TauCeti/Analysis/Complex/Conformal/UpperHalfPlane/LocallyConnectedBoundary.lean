@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.UpperHalfPlane
+import TauCeti.Analysis.Complex.Conformal.UpperHalfPlane
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import TauCeti.Topology.ClusterSet
 
 import TauCeti.Analysis.Complex.Conformal.Caratheodory
 import TauCeti.Analysis.Complex.Conformal.Inverse.BoundaryCluster
 import TauCeti.Data.Set.Image
+import TauCeti.Analysis.Complex.Conformal.BoundaryCorrespondence
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Upper-half-plane maps with locally connected boundary

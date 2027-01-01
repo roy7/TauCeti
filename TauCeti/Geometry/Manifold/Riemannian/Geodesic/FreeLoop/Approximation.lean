@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Broken
-public import TauCeti.Topology.PathSpace.Moore.BrokenPath
+import TauCeti.Topology.PathSpace.Moore.BrokenPath
 import TauCeti.Data.Fin.PartialProd
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Approximating compact families of free loops by broken geodesics

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ModuleCat.GradedMatrix
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Cancellation
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.Cancellation
+public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.SignRefined
 
 
 /-!

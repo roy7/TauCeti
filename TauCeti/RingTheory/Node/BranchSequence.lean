@@ -10,6 +10,7 @@ public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.RingTheory.RingHom.Finite
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The branch exact sequence of a split node

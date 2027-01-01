@@ -6,7 +6,14 @@ Authors: pi
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.OneParameter
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.Tangent
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+public import TauCeti.RingTheory.Nilpotent.Log
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Recognizing exponential curves after a representation

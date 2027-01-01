@@ -10,6 +10,9 @@ public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
 import TauCeti.Analysis.Bochner.Fourier.Convention
 import TauCeti.MeasureTheory.Function.AEEqOfIntegral.Fourier
+import TauCeti.Analysis.Bochner.CharFun.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Plane waves in `L²` of a finite measure

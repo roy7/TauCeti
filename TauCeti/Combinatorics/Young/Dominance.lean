@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
-public import TauCeti.Combinatorics.Young.Diagram
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import TauCeti.Combinatorics.Young.Diagram
 public import TauCeti.Combinatorics.Young.StandardTableau.Basic
 public import TauCeti.Combinatorics.Young.Sublevel
-public import TauCeti.Combinatorics.Young.Tableau
+import TauCeti.Combinatorics.Young.Tableau
 import TauCeti.Combinatorics.Young.StandardTableau.Order
+public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
+public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
+import Mathlib.Order.SuccPred.Nat
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # The dominance lemma for tableaux

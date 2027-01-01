@@ -22,6 +22,8 @@ import TauCeti.Probability.Distributions.Gaussian.Moments
 import TauCeti.Probability.Distributions.Gaussian.Sum.Real
 import TauCeti.Probability.Moments.Covariance.Basic
 import TauCeti.Probability.Moments.Variance
+import TauCeti.Probability.Distributions.Gaussian.MeanVariance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian series and Gaussian random power series

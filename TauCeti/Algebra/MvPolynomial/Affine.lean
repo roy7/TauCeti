@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.Free
-public import TauCeti.Algebra.MvPolynomial.Lift
+import TauCeti.Algebra.MvPolynomial.Lift
+public import Mathlib.Algebra.MvPolynomial.Basic
 
 /-!
 # Affine coordinates after scalar extension

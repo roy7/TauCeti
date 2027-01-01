@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Killing
-public import TauCeti.Algebra.Lie.Quotient
+import TauCeti.Algebra.Lie.Quotient
 
 /-!
 # Killing quotients of supplements

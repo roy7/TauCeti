@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
-public import TauCeti.AlgebraicTopology.Cohomology.Sphere.SelfProduct
+import TauCeti.AlgebraicTopology.Cohomology.Sphere.SelfProduct
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Sphere
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Sphere
 
 /-!
 # The intersection form of a product of two `2`-spheres

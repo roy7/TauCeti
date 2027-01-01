@@ -5,10 +5,14 @@ Authors: Claude Code
 -/
 module
 
-public import TauCeti.Probability.CentralLimitTheorem.ConditionalVariance
+import TauCeti.Probability.CentralLimitTheorem.ConditionalVariance
 public import TauCeti.Probability.MarkovChain.AsymptoticVariance
-public import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.MarkovChain.MarkovProperty
 import TauCeti.Probability.MarkovChain.RatioLimit
+public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Process.PathLaw.Filtration
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Gordin's central limit theorem for finite Markov chains

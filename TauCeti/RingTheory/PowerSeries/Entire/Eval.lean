@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Normed.Ring.InfiniteSum
 public import TauCeti.RingTheory.PowerSeries.Entire.Basic
 public import TauCeti.RingTheory.PowerSeries.EvalAt
 import TauCeti.RingTheory.PowerSeries.Trunc
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Evaluation of entire power series

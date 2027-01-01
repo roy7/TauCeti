@@ -6,7 +6,11 @@ Authors: Codex
 module
 
 public import TauCeti.Statistics.GaussianSample.Basic
-public import TauCeti.Probability.Distributions.StudentT.Quantile
+import TauCeti.Probability.Distributions.StudentT.Quantile
+import TauCeti.Probability.Distributions.StudentT.Cdf
+public import TauCeti.Probability.Quantile
+import TauCeti.Probability.Cdf
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Exact size of the two-sided Student test

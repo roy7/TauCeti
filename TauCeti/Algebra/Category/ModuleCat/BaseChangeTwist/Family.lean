@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.BaseChangeTwist.Basic
+import TauCeti.Algebra.Category.ModuleCat.BaseChangeTwist.Basic
 public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.Relative.Index
-public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
-public import TauCeti.CategoryTheory.Monoidal.Action.StrongTrans
+import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
+import TauCeti.CategoryTheory.Monoidal.Action.StrongTrans
+public import TauCeti.Algebra.Category.ModuleCat.Pseudofunctor
+public import TauCeti.Algebra.Category.ModuleCat.Twist
 
 /-!
 # Base change and twists of module categories as one pseudofunctor

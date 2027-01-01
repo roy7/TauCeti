@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.Category.Rigid
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Linear
-public import TauCeti.Combinatorics.PlanarMatching.Pivotal
+import TauCeti.CategoryTheory.Monoidal.Rigid.Linear
+import TauCeti.Combinatorics.PlanarMatching.Pivotal
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Basic
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # The pivotal structure of the linear Temperley–Lieb category

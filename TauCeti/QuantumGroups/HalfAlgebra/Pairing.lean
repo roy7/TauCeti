@@ -10,6 +10,7 @@ public import TauCeti.QuantumGroups.HalfAlgebra.SkewDerivative
 
 import TauCeti.Algebra.FreeAlgebra
 import TauCeti.Algebra.Star.Free
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The bilinear form on the free algebra and its radical

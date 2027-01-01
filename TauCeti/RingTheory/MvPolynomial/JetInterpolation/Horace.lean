@@ -10,6 +10,8 @@ import TauCeti.Data.Fintype.Card.Embedding
 import TauCeti.RingTheory.Ideal.Quotient.Finrank
 import TauCeti.RingTheory.MvPolynomial.Finrank
 import TauCeti.RingTheory.MvPolynomial.Ideal.HyperplaneResidual
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The Horace method for double points

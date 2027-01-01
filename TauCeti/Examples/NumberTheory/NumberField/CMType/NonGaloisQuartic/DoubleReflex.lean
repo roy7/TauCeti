@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Examples.NumberTheory.NumberField.CMType.NonGaloisQuartic.Basic
 public import TauCeti.FieldTheory.GaloisGroups.Label
-public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Primitive
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.Primitive
 import TauCeti.FieldTheory.GaloisGroups.NormalClosure
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
 import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.FieldTheory.IsAlgClosed.AlgebraicEmbedding
 import TauCeti.FieldTheory.IsAlgClosed.Automorphism
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Order
+public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Type
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # The double reflex of a non-Galois quartic CM type

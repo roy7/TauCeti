@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Diagonal
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Diagonal
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PreservesBracket
+public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.GroupWithZero.Units.Basic
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The centralizer of the short-root F₄ weight torus

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Distortion
-public import TauCeti.Probability.Martingale.TypeCotype.OnCover
+import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Distortion
+import TauCeti.Probability.Martingale.TypeCotype.OnCover
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.Probability.Martingale.Basic
+public import TauCeti.Probability.Martingale.TypeCotype
+public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Basic
 
 /-!
 # Finite representability preserves martingale type and cotype

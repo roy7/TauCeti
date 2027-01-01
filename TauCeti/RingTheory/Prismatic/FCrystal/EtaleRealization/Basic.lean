@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.FixedVectors.Basic
+import TauCeti.Algebra.Category.FrobeniusModuleCat.FixedVectors.Basic
 public import TauCeti.RingTheory.Prismatic.FCrystal.FrobeniusModule
 public import TauCeti.RingTheory.WittVector.PadicConstants
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.Algebra.Category.FrobeniusModuleCat.FixedVectors.LocalRing
 import TauCeti.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.WittVector.ResidueField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The étale realisation of F-crystals over a prism

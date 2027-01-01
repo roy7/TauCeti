@@ -7,9 +7,14 @@ module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Ball
 public import TauCeti.Geometry.Manifold.Complex.Ball.KahlerForm
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Action
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Action
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Biholomorphism
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.KahlerPotential
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Group
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # `U(1, n)` acts on the complex unit ball by holomorphic isometries

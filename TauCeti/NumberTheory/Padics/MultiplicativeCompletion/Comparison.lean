@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.Padics.Completion
 public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.AdicCompletion
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Topological comparison of the two unit completions

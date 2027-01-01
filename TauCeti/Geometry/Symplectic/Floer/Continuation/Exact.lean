@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Continuation.Homotopy
-public import TauCeti.Geometry.Symplectic.Floer.CylinderAction.Exact
+import TauCeti.Geometry.Symplectic.Floer.Continuation.Homotopy
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction.Exact
 import TauCeti.Topology.Constructions.SumProd
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
 
 /-!
 # Continuation cylinders in an exact symplectic manifold

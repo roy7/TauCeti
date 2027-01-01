@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.CharPowerSeries.RowHodge
-public import TauCeti.Topology.Order.DecreasingRearrangement.Degree
+import TauCeti.Analysis.Matrix.CharPowerSeries.RowHodge
+import TauCeti.Topology.Order.DecreasingRearrangement.Degree
 import TauCeti.RingTheory.Valuation.NormNormalization
+public import TauCeti.Data.Nat.Choose.MonomialDegree
+import TauCeti.Analysis.Matrix.CharPowerSeries.Rearrangement
+public import TauCeti.NumberTheory.NewtonPolygon.Basic
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Fredholm bounds by total degree

@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Boundary.MeanOscillation
-public import TauCeti.Analysis.PDE.Regularity.MeanOscillation
+import TauCeti.Analysis.PDE.Regularity.Boundary.MeanOscillation
+import TauCeti.Analysis.PDE.Regularity.MeanOscillation
 import TauCeti.Analysis.PDE.Ellipticity.Contraction
 import TauCeti.Analysis.PDE.Ellipticity.Perturbation
 import TauCeti.Analysis.InnerProductSpace.HyperplaneReflection
 import TauCeti.Analysis.PDE.Regularity.Boundary.SharpFunctionMethod
 import TauCeti.Analysis.Sobolev.W1p.HyperplaneReflection
-import TauCeti.Analysis.Sobolev.W1p.Restriction
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The `W^{1,p}` estimate up to a flat boundary for coefficients of small mean oscillation

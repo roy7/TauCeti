@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.Morse.DG.Sphere.Fibration
 public import TauCeti.Geometry.Manifold.Morse.DG.SpectralSequence
 public import TauCeti.Topology.CWComplex.Classical.Sphere.Subtype
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index spectral sequence of the height function of the sphere

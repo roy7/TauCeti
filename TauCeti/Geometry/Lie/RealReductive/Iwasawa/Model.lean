@@ -14,6 +14,9 @@ import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Solvable
 import TauCeti.Analysis.InnerProductSpace.Spectral.Triangularization
 import TauCeti.Analysis.Matrix.Normed
 import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.LinearAlgebra.Matrix.IsDiag
 
 /-!
 # Triangular matrix models of a real reductive group

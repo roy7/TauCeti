@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Toric.Algebraic.Fan.StarSubdivision
 public import TauCeti.Geometry.Toric.Delzant.CornerChop
 public import TauCeti.Geometry.Toric.Delzant.NormalFan.Basic
+import TauCeti.Geometry.Toric.Delzant.Face.Basic
 
 /-!
 # The normal fan of a corner chop

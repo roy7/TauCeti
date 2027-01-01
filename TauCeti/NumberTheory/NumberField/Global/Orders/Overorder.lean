@@ -7,9 +7,11 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.Orders.Functoriality
 public import TauCeti.NumberTheory.NumberField.Global.Orders.RayClass
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Exact
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Exact
 
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Integral
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Picard groups of an order and an overorder

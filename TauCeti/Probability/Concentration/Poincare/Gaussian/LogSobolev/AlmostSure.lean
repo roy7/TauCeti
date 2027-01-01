@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Concentration.Poincare.Gaussian.LogSobolev.Multivariate
+import TauCeti.Probability.Concentration.Poincare.Gaussian.LogSobolev.Multivariate
 import TauCeti.MeasureTheory.OuterMeasure.BorelCantelli
 import TauCeti.Probability.Distributions.Gaussian.Integrable
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Almost sure Gaussian concentration of Lipschitz functions

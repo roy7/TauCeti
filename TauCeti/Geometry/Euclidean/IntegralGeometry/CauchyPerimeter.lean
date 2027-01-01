@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.EMetricSpace.BoundedVariation
 public import TauCeti.Analysis.Convex.MeanWidth
-public import TauCeti.Geometry.Euclidean.Volume.Measure
+import TauCeti.Geometry.Euclidean.Volume.Measure
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Convex.Hyperplane
 import TauCeti.Analysis.Convex.Radial.Planar
@@ -15,6 +15,11 @@ import TauCeti.Analysis.InnerProductSpace.Lipschitz
 import TauCeti.MeasureTheory.Function.MetricDerivative.Variation
 import TauCeti.Probability.Distributions.Uniform.Sphere.AbsInner
 import TauCeti.Topology.EMetricSpace.CurveLength
+import TauCeti.Analysis.InnerProductSpace.Continuous
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cauchy's perimeter formula and Barbier's theorem

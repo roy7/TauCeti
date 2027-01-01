@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.ConstantOffDiagonal
-public import TauCeti.Analysis.Matrix.SpectralMeasure.ResolventStability
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
+import TauCeti.Analysis.Matrix.SpectralMeasure.ResolventStability
+import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Spectral stability under constant upper-entry perturbations

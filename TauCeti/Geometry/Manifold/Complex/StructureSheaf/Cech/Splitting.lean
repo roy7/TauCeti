@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.PartitionOfUnity
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Cech.Basic
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Cech.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Evaluation
 import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
@@ -14,6 +14,9 @@ import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
 import TauCeti.Geometry.Manifold.PartitionOfUnity.CechSplitting
 import TauCeti.Logic.Function.Extend
 import TauCeti.Topology.PartitionOfUnity.CechSplitting
+public import TauCeti.Topology.Sheaves.Cech.Cocycle.Basic
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
+public import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.Basic
 
 /-!
 # Smooth splittings of holomorphic Čech cocycles

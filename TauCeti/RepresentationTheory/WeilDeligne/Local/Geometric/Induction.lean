@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.WeilDeligne.Geometric.Induction
+import TauCeti.RepresentationTheory.WeilDeligne.Geometric.Induction
 public import TauCeti.RepresentationTheory.WeilDeligne.Local.Extension
+public import TauCeti.RepresentationTheory.Coinduced.FiniteLevel
+public import TauCeti.RepresentationTheory.WeilDeligne.Geometric.Basic
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Geometricity of representations induced along a finite extension of local fields

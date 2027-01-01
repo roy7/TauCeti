@@ -8,6 +8,7 @@ module
 public import TauCeti.Dynamics.Ergodic.OrbitChart.Volume.Basic
 public import TauCeti.MeasureTheory.Measure.Haar.ChartVolumeRatio.Basic
 import TauCeti.Data.ENNReal.Inv
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Bounds for the volume ratio of an orbit chart

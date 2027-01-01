@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Hardy.Compact
+import TauCeti.Analysis.Fourier.Hardy.Compact
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.FiniteSection.Reflection
+public import TauCeti.Analysis.Fourier.Hardy.Hankel.Classical
+import TauCeti.Analysis.Fourier.AddCircle
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
 
 /-!
 # Widom's identity for finite Toeplitz sections

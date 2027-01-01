@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.Gluing
-public import TauCeti.Analysis.Distribution.Mass.Measure
+import TauCeti.Analysis.Distribution.Gluing
+import TauCeti.Analysis.Distribution.Mass.Measure
+public import TauCeti.Analysis.Distribution.Mass.Basic
 
 /-!
 # Locality and gluing of locally finite mass

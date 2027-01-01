@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Degree.Order
-public import TauCeti.FieldTheory.FunctionField.Place.Degree
+import TauCeti.AlgebraicGeometry.WeilDivisor.Degree.Order
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.Basic
+public import TauCeti.FieldTheory.FunctionField.Basic
 
 /-!
 # Divisors of an algebraic function field

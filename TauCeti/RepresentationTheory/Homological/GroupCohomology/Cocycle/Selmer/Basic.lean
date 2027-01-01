@@ -8,10 +8,14 @@ module
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 public import Mathlib.RingTheory.Length
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.Algebra.Module.Torsion.Basic
-public import TauCeti.LinearAlgebra.Finsupp.LinearCombination.RelationSolutions
-public import TauCeti.LinearAlgebra.Matrix.Module
-public import TauCeti.RingTheory.MatlisDuality.PrincipalIdealRing
+import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination.RelationSolutions
+import TauCeti.LinearAlgebra.Matrix.Module
+import TauCeti.RingTheory.MatlisDuality.PrincipalIdealRing
+public import Mathlib.LinearAlgebra.Matrix.Module
+public import Mathlib.RingTheory.Localization.FractionRing
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Selmer modules of cocycles

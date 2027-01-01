@@ -10,8 +10,9 @@ public import Mathlib.MeasureTheory.Integral.Bochner.Set
 public import Mathlib.Probability.Process.Indistinguishable
 public import Mathlib.Topology.EMetricSpace.BoundedVariation
 public import TauCeti.Probability.Process.StopIndicator
-public import TauCeti.Topology.Order.Cadlag
+import TauCeti.Topology.Order.Cadlag
 import TauCeti.Order.WithBot
+import TauCeti.Probability.Process.Stopping
 
 /-!
 # Processes with a single jump

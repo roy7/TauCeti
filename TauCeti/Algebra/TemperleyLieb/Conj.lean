@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.Trace.Star
+import TauCeti.Algebra.TemperleyLieb.Trace.Star
+public import TauCeti.Algebra.TemperleyLieb.Trace.Radical
+public import TauCeti.Algebra.TemperleyLieb.MarkovTrace
+public import TauCeti.RingTheory.TraceFunctional.Star
 
 /-!
 # Coefficient conjugation of Temperley–Lieb algebras

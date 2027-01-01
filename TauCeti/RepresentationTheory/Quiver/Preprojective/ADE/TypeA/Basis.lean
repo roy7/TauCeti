@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.NormalForm
 import TauCeti.RepresentationTheory.Quiver.Representation.AsModule
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Independence of type-`A` preprojective valley words

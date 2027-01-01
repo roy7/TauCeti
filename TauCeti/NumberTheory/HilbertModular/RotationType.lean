@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.Algebra.ContinuedFractions.HirzebruchJung
+import TauCeti.Algebra.ContinuedFractions.HirzebruchJung
 public import TauCeti.LowDimTopology.Plumbing.String
 
 import Mathlib.Data.List.GetD
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum.DivMod
+import TauCeti.LowDimTopology.Plumbing.NegativeDefinite
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Rotation types, Hirzebruch–Jung strings and local Chern cycles

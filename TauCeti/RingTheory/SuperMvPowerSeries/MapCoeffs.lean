@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Graded.LinearMap
+import TauCeti.LinearAlgebra.Graded.LinearMap
 public import TauCeti.RingTheory.SuperMvPowerSeries.CoeffwiseSum
 import Mathlib.Algebra.FiniteSupport.Basic
 

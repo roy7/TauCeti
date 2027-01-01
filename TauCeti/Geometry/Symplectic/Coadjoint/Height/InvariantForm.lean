@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Coadjoint.Height
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height
+import TauCeti.Geometry.Symplectic.Coadjoint.Height
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Algebra.Lie.InvariantForm.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Heights on coadjoint orbits through an invariant form

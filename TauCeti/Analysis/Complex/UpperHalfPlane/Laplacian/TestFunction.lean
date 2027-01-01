@@ -13,6 +13,7 @@ public import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 public import TauCeti.Analysis.Distribution.TestFunction.Integral
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Distribution.TestFunction.Inner
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # The hyperbolic Laplacian of test functions on the upper half-plane

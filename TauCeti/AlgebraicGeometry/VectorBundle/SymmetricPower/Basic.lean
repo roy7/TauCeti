@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.LocallyFree
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.LocallyFree
 public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Basic
 
 /-!
 # Symmetric powers of finite locally free sheaves on a scheme

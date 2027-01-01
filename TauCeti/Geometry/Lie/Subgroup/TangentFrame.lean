@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.LinearTangent.Basic
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Inverse
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential coordinates for a tangent frame

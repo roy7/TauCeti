@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Algebra.Category.CommAlgCat.Quotient
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.ClopenColimit
-public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+import TauCeti.AlgebraicGeometry.Scheme.ClopenColimit
+import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 public import TauCeti.CategoryTheory.Yoneda
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
 import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
 import TauCeti.CategoryTheory.Subfunctor.Basic
+import TauCeti.AlgebraicGeometry.Scheme.LocallyDirected
+public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-!
 # Filtrations of a functor by affine pieces that are open and closed in each other

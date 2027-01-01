@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.ThreePoleSphere
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CapClass
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CapClass
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capped
+import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.PairOfPants
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy of the comparison family at the class of its members

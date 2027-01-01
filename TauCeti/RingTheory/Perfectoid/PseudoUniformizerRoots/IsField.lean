@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.CharP.Defs
-public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Existence
+import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Existence
 public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Gauge
 
 import Mathlib.Algebra.Algebra.ZMod
@@ -19,6 +19,8 @@ import TauCeti.Analysis.SpecialFunctions.Log.Base
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
 import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Normed
 import TauCeti.Topology.Algebra.Field
+public import TauCeti.RingTheory.Perfectoid.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Complete uniform Tate fields of characteristic `p` are nonarchimedean fields

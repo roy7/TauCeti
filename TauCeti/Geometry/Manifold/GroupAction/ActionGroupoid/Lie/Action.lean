@@ -8,6 +8,8 @@ module
 public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Action
 public import TauCeti.Geometry.Manifold.GroupAction.ActionGroupoid.Lie.Basic
 public import TauCeti.Geometry.Manifold.Groupoid.Action
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Lie action groupoids act smoothly on smooth equivariant maps

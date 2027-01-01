@@ -19,6 +19,7 @@ public import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.MeasureTheory.Function.Lp.Dilation
 import TauCeti.MeasureTheory.Integral.Bochner.Affine
 import TauCeti.MeasureTheory.Integral.Bochner.Star
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Linear change of variables for the Fourier transform

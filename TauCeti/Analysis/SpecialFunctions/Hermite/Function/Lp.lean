@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.MemLp
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.MemLp
+public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.MeasureTheory.Function.L2Space
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Hermite functions as `L²` vectors

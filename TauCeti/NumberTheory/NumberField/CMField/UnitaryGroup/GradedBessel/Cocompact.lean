@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.Levi
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.Levi
 import TauCeti.Data.Matrix.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Triangular
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Determinant
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DefiniteQuotient
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.MahlerCriterion
 import TauCeti.NumberTheory.NumberField.Global.Adeles.CompactQuotient
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel
+import Mathlib.RingTheory.Henselian
 
 /-!
 # The rational points of the adelic Bessel group are cocompact

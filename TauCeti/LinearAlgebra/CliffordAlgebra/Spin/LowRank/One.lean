@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
-public import TauCeti.LinearAlgebra.CliffordAlgebra.LowRank.One
+import TauCeti.LinearAlgebra.CliffordAlgebra.LowRank.One
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
 import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.LowRank
 import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Generators

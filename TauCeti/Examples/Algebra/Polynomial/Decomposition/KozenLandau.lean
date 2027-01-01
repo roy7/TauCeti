@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.AdicDigit
-public import TauCeti.Algebra.Polynomial.Decomposition.KozenLandau
+import TauCeti.Algebra.Polynomial.AdicDigit
+import TauCeti.Algebra.Polynomial.Decomposition.KozenLandau
 public import Mathlib.Data.ZMod.Basic
 import Mathlib.Tactic.ComputeDegree
 import Mathlib.Tactic.LinearCombination

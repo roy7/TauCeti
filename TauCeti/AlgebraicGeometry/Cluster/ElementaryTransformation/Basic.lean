@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Blowup.Pullback
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Gluing
+import TauCeti.AlgebraicGeometry.IdealSheaf.Gluing
 public import TauCeti.Geometry.Toric.Algebraic.BaseChange.Fan
 public import TauCeti.Geometry.Toric.Algebraic.BaseChange.RayIdeal
 public import TauCeti.Geometry.Toric.Algebraic.Fan.OppositeRays
@@ -16,6 +16,9 @@ import TauCeti.Algebra.Group.UniqueProds.TorsionFree
 import TauCeti.Algebra.Module.Torsion.Hom
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ReesAlgebra
+public import TauCeti.Geometry.Convex.Cone.Face.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
 
 /-!
 # Opposite-ray blowup atlas for elementary transformations

@@ -8,6 +8,9 @@ module
 public import TauCeti.LinearAlgebra.End.Log
 public import TauCeti.RingTheory.Derivation.TaylorExp
 import TauCeti.Algebra.Group.ForwardDiff.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The logarithm of a locally unipotent algebra endomorphism

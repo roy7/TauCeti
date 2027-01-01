@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DysonSeries
+import TauCeti.Analysis.ODE.DysonSeries
 public import TauCeti.Analysis.ODE.Periodic.Monodromy
 public import TauCeti.Topology.Instances.AddCircle.Cover
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.CauchySchwarz

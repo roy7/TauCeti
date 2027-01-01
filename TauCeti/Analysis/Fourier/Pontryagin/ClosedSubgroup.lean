@@ -9,6 +9,11 @@ public import TauCeti.Analysis.Fourier.Pontryagin.Torus
 public import TauCeti.Topology.Algebra.PontryaginDual
 import TauCeti.RepresentationTheory.Compact.Commutative
 import TauCeti.RepresentationTheory.Compact.RepresentativeDensity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Characters vanishing on a closed subgroup of a compact abelian group

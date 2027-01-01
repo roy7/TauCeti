@@ -5,14 +5,17 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.ODE.Jacobi.Basic
-public import TauCeti.Analysis.Calculus.FDeriv.Det.Rpow
-public import TauCeti.Analysis.Calculus.FDeriv.Det.NormDet
-public import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+import TauCeti.Analysis.ODE.Jacobi.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Det.Rpow
+import TauCeti.Analysis.Calculus.FDeriv.Det.NormDet
+import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
 import TauCeti.Analysis.Normed.Operator.FiniteDimensional
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import Mathlib.Analysis.Matrix.Hermitian
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Determinant roots of Jacobi operator curves

@@ -7,10 +7,10 @@ module
 
 public import Mathlib.Analysis.Complex.UpperHalfPlane.MoebiusAction
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-public import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 public import TauCeti.Analysis.SpecialFunctions.Trigonometric.MatrixFinTwo.Basic
-public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.Basic
 import Mathlib.Analysis.Complex.UpperHalfPlane.FixedPoints
 import Mathlib.Analysis.Complex.UpperHalfPlane.ProperAction
 import Mathlib.Topology.Order.IntermediateValue

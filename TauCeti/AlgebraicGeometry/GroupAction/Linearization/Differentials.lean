@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.GroupAction.Linearization
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Transition
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.Action
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
 
 /-!
 # The canonical linearisation of the relative differentials

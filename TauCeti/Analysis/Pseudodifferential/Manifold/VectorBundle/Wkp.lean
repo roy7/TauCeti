@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CutoffReading
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CutoffReading
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Exponent
 import Mathlib.Analysis.Normed.Operator.Extend
 import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Cutoff
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pseudodifferential operators between bundles on the `W^{k,p}` sections

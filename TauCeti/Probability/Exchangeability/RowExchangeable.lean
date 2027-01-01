@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.DeFinetti.Theorem
-public import TauCeti.Probability.Exchangeability.FullyExchangeable
+import TauCeti.Probability.DeFinetti.Theorem
+import TauCeti.Probability.Exchangeability.FullyExchangeable
 public import TauCeti.Probability.Process.Array
 public import TauCeti.Algebra.GroupAction.FiniteSupportPerm
 -- Non-public: two finite-valued functions with equal second and mixed moments are a.e. equal.
@@ -15,6 +15,8 @@ import TauCeti.MeasureTheory.Function.AEEqOfLIntegral.Mul
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Ext
 -- Non-public: equality of process laws is reduced to their finite-dimensional laws.
 import Mathlib.Probability.Process.FiniteDimensionalLaws
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+public import TauCeti.Probability.Exchangeability.Basic
 
 /-!
 # Row exchangeable arrays and the factorization of their directing measure

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.Pair
-public import TauCeti.GroupTheory.GroupAction.Orbit.IntUnits
+import TauCeti.GroupTheory.GroupAction.Orbit.IntUnits
 import TauCeti.Data.Int.Round
 
 /-!

@@ -14,6 +14,7 @@ import TauCeti.Analysis.InnerProductSpace.TwoDim
 import TauCeti.Analysis.Normed.Module.Alternating.Complex
 import TauCeti.Geometry.Symplectic.Complex.Line
 import TauCeti.LinearAlgebra.BilinearMap.Multilinear
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The normal model structure of a unitary connection and its coupling form

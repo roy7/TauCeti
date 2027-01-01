@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Sphere.Hersch.Smooth
-public import TauCeti.Geometry.Manifold.Degree.Global
+import TauCeti.Analysis.InnerProductSpace.Sphere.Hersch.Smooth
+import TauCeti.Geometry.Manifold.Degree.Global
 import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Orientation
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.Analysis.InnerProductSpace.Sphere.Hersch.Basic
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import Mathlib.Geometry.Manifold.Instances.Sphere
 
 /-!
 # The mapping degree of Hersch's sphere transformation

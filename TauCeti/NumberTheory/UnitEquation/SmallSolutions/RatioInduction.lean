@@ -12,6 +12,7 @@ public import TauCeti.NumberTheory.UnitEquation.Nondegenerate
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Data.Set.Card.Arithmetic
 import TauCeti.NumberTheory.UnitEquation.Homogeneous
+import TauCeti.NumberTheory.Height.NumberField
 
 /-!
 # Counting small-height solutions from coordinate-ratio covers

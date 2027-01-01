@@ -8,7 +8,7 @@ module
 public import Mathlib.Topology.Algebra.Ring.Ideal
 public import TauCeti.RingTheory.Huber.StronglyNoetherian
 public import TauCeti.RingTheory.Huber.WeightedEval.Basic
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Completion
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Completion
 
 import TauCeti.Data.Set.Finite
 import TauCeti.RingTheory.Huber.OpenMapping
@@ -19,6 +19,13 @@ import TauCeti.Topology.Algebra.GroupCompletion
 import TauCeti.Topology.Algebra.IsUniformGroup.Quotient
 import TauCeti.Topology.Algebra.Ring.Ideal
 import Mathlib.Topology.Baire.CompleteMetrizable
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PowerBounded
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.Topology.Algebra.OpenMapping.Complete
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Homomorphisms topologically of finite type

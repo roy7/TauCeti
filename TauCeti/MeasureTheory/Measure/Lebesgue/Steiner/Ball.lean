@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.Lebesgue.Steiner.Basic
-public import TauCeti.MeasureTheory.Measure.Lebesgue.EssentialConvexity
+import TauCeti.MeasureTheory.Measure.Lebesgue.EssentialConvexity
 -- Proof-only: finite-measure sets closed under passing to smaller norms are bounded,
 -- `TauCeti.bddAbove_norm_image_of_measure_ne_top`.
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import TauCeti.MeasureTheory.Covering.Besicovitch
+import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
 
 /-!
 # Sets fixed by every Steiner symmetrization

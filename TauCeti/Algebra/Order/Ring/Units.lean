@@ -9,6 +9,11 @@ public import Mathlib.Algebra.Order.Ring.Units
 import Mathlib.GroupTheory.IndexNormal
 public import Mathlib.Algebra.Group.Subgroup.Even
 public import TauCeti.GroupTheory.Index.Two
+import TauCeti.GroupTheory.Index.Indicator
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The sign group of a linearly ordered ring

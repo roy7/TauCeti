@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.NormalForm
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.NormalForm
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.Words
 
 /-!
 # Reduced spanning words at the type-`D` fork

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Frobenius
-public import TauCeti.RingTheory.Invariant.Profinite.Basic
+import TauCeti.RingTheory.Invariant.Profinite.Basic
 
-import Mathlib.FieldTheory.Finite.Basic
+public import Mathlib.FieldTheory.Finite.Basic
 import TauCeti.FieldTheory.Finite.FrobeniusFixed
+public import Mathlib.Topology.Algebra.Group.Subgroup
 
 /-!
 # Frobenius elements for profinite actions

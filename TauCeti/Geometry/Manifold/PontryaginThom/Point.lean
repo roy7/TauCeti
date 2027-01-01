@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.CoordinateBall
-public import TauCeti.Geometry.Manifold.PontryaginThom.Degree
+import TauCeti.Geometry.Manifold.CoordinateBall
+import TauCeti.Geometry.Manifold.PontryaginThom.Degree
+public import TauCeti.Geometry.Manifold.PontryaginThom.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
 
 /-!
 # The Pontryagin–Thom collapse of a point

@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Poincare
-public import TauCeti.Geometry.Lie.Subgroup.Weyl.OrbitSpace
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.Poincare
+import TauCeti.Geometry.Lie.Subgroup.Weyl.OrbitSpace
 public import TauCeti.Geometry.Convex.Cone.ClosedChamber
-public import TauCeti.Geometry.Lie.Adjoint.Compact
+import TauCeti.Geometry.Lie.Adjoint.Compact
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import Mathlib.Algebra.Field.ULift
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
 import TauCeti.Topology.Algebra.Module.BilinearForm
+public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Weyl
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.OrbitSpace
+import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Center
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Closed Weyl chambers parametrize coadjoint orbits

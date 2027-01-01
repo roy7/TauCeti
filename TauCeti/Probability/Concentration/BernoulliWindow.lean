@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.PoissonBinomial.StochasticOrder
-public import TauCeti.Probability.ConditionalProbability
+import TauCeti.Probability.Distributions.PoissonBinomial.StochasticOrder
+import TauCeti.Probability.ConditionalProbability
 import TauCeti.Probability.Distributions.PoissonBinomial.Count
+public import Mathlib.Probability.Distributions.Binomial
 
 /-!
 # Binomial bounds for windows in a Bernoulli sample

@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Orbit.Slice
-public import TauCeti.Analysis.Calculus.Morse.Transversality
+import TauCeti.Analysis.Calculus.Morse.Orbit.Slice
+import TauCeti.Analysis.Calculus.Morse.Transversality
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.Analysis.Calculus.Morse.RegularLevel
+public import TauCeti.Analysis.Calculus.Morse.FlowExistence
+import TauCeti.Analysis.Calculus.Morse.Stable
+import TauCeti.Analysis.Calculus.TransverseIntersection
+public import TauCeti.Analysis.Calculus.Morse.Index
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.Calculus.ContDiff.RCLike
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # Level slices of transverse Morse trajectories

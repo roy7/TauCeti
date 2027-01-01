@@ -7,10 +7,20 @@ module
 
 public import Mathlib.CategoryTheory.Filtered.Basic
 public import TauCeti.Topology.Category.BasedTopologicalSpace.HomotopyGroup
-public import TauCeti.Topology.Homotopy.HomotopyGroup.CompactApproximation
+import TauCeti.Topology.Homotopy.HomotopyGroup.CompactApproximation
 import Mathlib.Algebra.Category.Grp.FilteredColimits
 import Mathlib.Algebra.Category.Grp.Ulift
 import Mathlib.CategoryTheory.Filtered.Final
+public import TauCeti.Topology.Homotopy.CompactApproximation
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Homotopy groups commute with coherent approximations

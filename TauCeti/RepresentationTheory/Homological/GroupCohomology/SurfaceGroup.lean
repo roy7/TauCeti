@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SurfaceGroup.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Finrank
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Finrank
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.PresentedGroup
 public import TauCeti.RepresentationTheory.InvariantForm
 import TauCeti.RepresentationTheory.Coinvariants
 import TauCeti.RepresentationTheory.Dual
+import TauCeti.GroupTheory.PresentedGroup
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+import TauCeti.RepresentationTheory.Invariants
 
 /-!
 # One-cocycles and first cohomology of closed surface groups

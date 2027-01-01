@@ -8,8 +8,9 @@ module
 public import Mathlib.LinearAlgebra.Dual.BaseChange
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import TauCeti.Algebra.Module.Generator
-public import TauCeti.LinearAlgebra.Dual.FiniteProjective
-public import TauCeti.RingTheory.PicardGroup.Contraction
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
+import TauCeti.RingTheory.PicardGroup.Contraction
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The index ideal of a map of lines

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.SpectralObject.Tower.Terminal
 import TauCeti.CategoryTheory.Subobject.Image
+import TauCeti.Algebra.Homology.SpectralObject.Tower.FirstPage
 
 /-!
 # Continuity of a spectral object at `⊤` and the infinite boundaries

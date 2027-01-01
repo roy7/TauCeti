@@ -6,8 +6,15 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.Cohomology.Trace.Connected
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.SerreDuality.Quasicoherent
+import TauCeti.AlgebraicGeometry.Modules.Differentials.SerreDuality.Quasicoherent
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
+public import TauCeti.AlgebraicGeometry.Cohomology.Pairing
+import TauCeti.RingTheory.Trace.Dual
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.LinearAlgebra.Dual.Transfer
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Residue duality over the ground field of a connected curve

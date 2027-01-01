@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.Distribution
-public import TauCeti.Topology.VectorBundle.Complex.LinearPart
+import TauCeti.Topology.VectorBundle.Complex.LinearPart
 import TauCeti.Topology.VectorBundle.Complex.Conjugation
+public import TauCeti.Topology.VectorBundle.Complex.TorusClutching
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The first Chern number of a symplectic distribution on tori

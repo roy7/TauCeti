@@ -12,6 +12,7 @@ import Mathlib.RingTheory.TensorProduct.IsBaseChangeHom
 import Mathlib.RingTheory.TensorProduct.Free
 import TauCeti.LinearAlgebra.Matrix.DetDescent
 import TauCeti.RepresentationTheory.Lattice
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Herbrand quotient of a lattice in a representation

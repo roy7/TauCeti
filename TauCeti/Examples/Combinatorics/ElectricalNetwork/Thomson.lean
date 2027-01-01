@@ -11,6 +11,8 @@ import Mathlib.Tactic.FinCases
 public import TauCeti.Combinatorics.ElectricalNetwork.Thomson
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.Capacity
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.Flow
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Thomson's principle on the weighted triangle

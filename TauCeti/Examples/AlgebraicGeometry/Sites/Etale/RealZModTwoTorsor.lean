@@ -11,10 +11,15 @@ public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectiv
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
 public import Mathlib.FieldTheory.KrullTopology
 public import Mathlib.Topology.Instances.ZMod
-public import TauCeti.Algebra.Module.ZMod.Dual
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.ConstantSheaf
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.SheafH.Basic
-public import TauCeti.FieldTheory.Galois.Complex
+import TauCeti.Algebra.Module.ZMod.Dual
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.ConstantSheaf
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.SheafH.Basic
+import TauCeti.FieldTheory.Galois.Complex
+public import TauCeti.AlgebraicGeometry.Sites.Etale.ConstantSheaf
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Basic
+import TauCeti.RingTheory.QuasiFinite.Basic
+public import Mathlib.GroupTheory.Nilpotent
 
 /-!
 # Étale `ℤ/2`-torsors over `ℝ`

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Lp
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Differential operators and smooth bundle maps on Sobolev spaces

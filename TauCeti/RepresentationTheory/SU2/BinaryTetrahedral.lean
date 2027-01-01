@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.SU2.BinaryDihedral
 import TauCeti.Algebra.Quaternion.Basic
+import TauCeti.Algebra.Quaternion.NormForm
 
 /-!
 # The binary tetrahedral subgroup of SU(2)

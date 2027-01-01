@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.MassFormula.Countable
-public import TauCeti.NumberTheory.LocalField.MassFormula.RootCount
+import TauCeti.NumberTheory.LocalField.MassFormula.Countable
+import TauCeti.NumberTheory.LocalField.MassFormula.RootCount
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Region
+public import TauCeti.FieldTheory.IntermediateField.RootCount
+public import TauCeti.NumberTheory.LocalField.MassFormula.Basic
 
 /-!
 # The total of the root-count integrals

@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Probability.MarkovChain.Examples.Cycle
 public import TauCeti.Probability.MarkovChain.Examples.LazyCycle
-public import TauCeti.Probability.MarkovChain.MeanHittingTime.Mixing
+import TauCeti.Probability.MarkovChain.MeanHittingTime.Mixing
 import Mathlib.Analysis.Real.Pi.Bounds
 import TauCeti.Examples.Probability.MarkovChain.Exchange
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.MeasureTheory.Measure.TotalVariation.Countable
 import TauCeti.Probability.MarkovChain.RelaxationTime
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Examples: hitting times from stationarity and mixing times

@@ -5,13 +5,19 @@ Authors: Claude Code
 -/
 module
 
-public import TauCeti.Probability.Kernel.Matrix.Invariance
-public import TauCeti.Probability.MarkovChain.Examples.TwoState.AsymptoticVariance
-public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Kernel.Matrix.Invariance
+import TauCeti.Probability.MarkovChain.Examples.TwoState.AsymptoticVariance
+import TauCeti.Probability.Process.Markov.Chain
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
 import TauCeti.Probability.MarkovChain.Primitive
 import TauCeti.Topology.UnitInterval.Half
+public import TauCeti.Probability.MarkovChain.AsymptoticVariance
+public import TauCeti.Probability.MarkovChain.Examples.TwoState
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples: asymptotic variances of finite Markov chains

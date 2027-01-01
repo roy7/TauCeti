@@ -12,6 +12,7 @@ import TauCeti.Analysis.ODE.Complex.ScalarLinear
 import TauCeti.Analysis.ODE.Wronskian
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+import Mathlib.Analysis.Analytic.IsolatedZeros
 
 /-!
 # Wronskians of analytic linear equations

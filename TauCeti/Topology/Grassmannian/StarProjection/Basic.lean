@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Basic
-public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
-public import TauCeti.Analysis.InnerProductSpace.Projection.Basic
-public import TauCeti.Analysis.InnerProductSpace.Projection.Trace
-public import TauCeti.Analysis.InnerProductSpace.Trace.OpNorm
+import TauCeti.Analysis.CStarAlgebra.Basic
+import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import TauCeti.Analysis.InnerProductSpace.Projection.Trace
+import TauCeti.Analysis.InnerProductSpace.Trace.OpNorm
 public import TauCeti.Topology.Grassmannian.Tautological
 import TauCeti.LinearAlgebra.Dimension.Submodule
-import TauCeti.Topology.Algebra.Module.Trace
+public import TauCeti.Topology.Algebra.Module.Trace
+import TauCeti.Topology.Grassmannian.Orthonormal
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # The Grassmannian of an inner product space in projection form

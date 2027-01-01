@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.UnitsDecomposition.ClosedSubgroup
+import TauCeti.NumberTheory.Padics.UnitsDecomposition.ClosedSubgroup
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import Mathlib.Topology.Algebra.OpenSubgroup
 
 /-!
 # Images of compact p-adic unit characters

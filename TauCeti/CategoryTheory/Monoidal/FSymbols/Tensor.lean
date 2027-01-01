@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Category
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The tensor product of the model category of F-symbols

@@ -5,15 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Group.BallSphere
+import TauCeti.Analysis.Normed.Group.BallSphere
 public import TauCeti.Analysis.Normed.Module.Ball.Retraction
-public import TauCeti.Geometry.Manifold.Boundary.Invariance
-public import TauCeti.Geometry.Manifold.Boundary.Collar.ClosedBall.Basic
-public import TauCeti.Geometry.Manifold.Immersion.Differential
-public import TauCeti.Geometry.Manifold.Instances.Cylinder
-public import TauCeti.Geometry.Manifold.LocallyFlat.Ball
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+import TauCeti.Geometry.Manifold.Boundary.Collar.ClosedBall.Basic
+import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Geometry.Manifold.Instances.Cylinder
+import TauCeti.Geometry.Manifold.LocallyFlat.Ball
 public import TauCeti.Geometry.Manifold.LocallyFlat.Concordance.Basic
-public import TauCeti.Geometry.Manifold.LocallyFlat.Smooth
+import TauCeti.Geometry.Manifold.LocallyFlat.Smooth
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Concordance
 public import TauCeti.KnotTheory.Slice.Basic
 
@@ -23,6 +23,10 @@ import Mathlib.Topology.Maps.Proper.CompactlyGenerated
 import TauCeti.Geometry.Manifold.Instances.ClosedBall.Collar
 import TauCeti.Geometry.Manifold.Instances.ClosedBall.Immersion
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.Boundary.Collar.Local
+import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sliceness and concordance

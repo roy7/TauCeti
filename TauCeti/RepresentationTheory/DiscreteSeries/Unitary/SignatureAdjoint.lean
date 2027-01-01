@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Subspace
 public import TauCeti.Algebra.Lie.GeneralLinear.Casimir.Unitary
-public import TauCeti.Algebra.Lie.OnRange
+import TauCeti.Algebra.Lie.OnRange
 public import TauCeti.Analysis.HeisenbergModel.Fock.Basic
 public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.Representation
 import TauCeti.LinearAlgebra.Matrix.Diagonal

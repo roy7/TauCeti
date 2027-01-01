@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.F4.ShortRoot.Carrier
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
 import Mathlib.LinearAlgebra.Matrix.Integer
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Opposite short-root multiplication in the F4 carrier

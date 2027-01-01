@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.IteratedTensorProduct
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Scalar extension of a finite product of affine groups

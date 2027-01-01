@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.PositiveUnitIndex
+import TauCeti.NumberTheory.NumberField.NarrowClassGroup.PositiveUnitIndex
 import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.NarrowClassGroup
 import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
 import TauCeti.NumberTheory.NumberField.Quadratic.Norm
+import TauCeti.NumberTheory.NumberField.Units.ElementaryTwoQuotient
+public import TauCeti.NumberTheory.NumberField.TotallyPositive
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.NumberTheory.NumberField.Units.Dirichlet
 
 /-!
 # The positive unit square index in quadratic fields

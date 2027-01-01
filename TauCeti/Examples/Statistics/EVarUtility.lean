@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Statistics.EValue.Utility.Log
+import TauCeti.Statistics.EValue.Utility.Log
 import Mathlib.Analysis.Calculus.Deriv.Abs
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Convex.Mul
 import TauCeti.Data.EReal.Inv
+public import TauCeti.Statistics.EValue.Utility.Basic
 
 /-!
 # Checks of the utilities of an e-value

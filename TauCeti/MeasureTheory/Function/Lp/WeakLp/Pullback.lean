@@ -7,6 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.Function.Lp.WeakLp.Basic
 public import TauCeti.MeasureTheory.Measure.Mod0MeasureIso
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Pullback on weak Lebesgue spaces

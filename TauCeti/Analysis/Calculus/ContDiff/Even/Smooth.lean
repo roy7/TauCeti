@@ -14,6 +14,7 @@ import Mathlib.Analysis.SpecialFunctions.Sqrt
 import TauCeti.Analysis.Calculus.ContDiff.Even
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Analysis.Sobolev.Trace.Reflection.Seeley
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth functions of squares, and smooth functions invariant under a torus

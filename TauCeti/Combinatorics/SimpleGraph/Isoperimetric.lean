@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.CycleGraph
-public import TauCeti.Combinatorics.SimpleGraph.Density
+import TauCeti.Combinatorics.SimpleGraph.CycleGraph
+import TauCeti.Combinatorics.SimpleGraph.Density
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.PairCutCapacity
 public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 public import Mathlib.Data.Fintype.Order
@@ -14,6 +14,9 @@ import Mathlib.Algebra.BigOperators.Group.Finset.Lemmas
 import Mathlib.Algebra.BigOperators.Ring.Nat
 import Mathlib.Data.Fintype.Fin
 import Mathlib.Data.Fintype.Lattice
+public import Mathlib.Combinatorics.SimpleGraph.Density
+public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
+import Mathlib.Algebra.BigOperators.Ring.Finset
 
 /-!
 # The edge boundary and the isoperimetric constant of a finite simple graph

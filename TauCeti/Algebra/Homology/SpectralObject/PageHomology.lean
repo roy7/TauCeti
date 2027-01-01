@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralObject.EpiMono
+import TauCeti.Algebra.Homology.SpectralObject.EpiMono
 public import TauCeti.Algebra.Homology.SpectralObject.Stabilization
-public import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
 public import TauCeti.Algebra.Homology.SpectralSequence.NextPage
 public import Mathlib.Algebra.Homology.SpectralObject.SpectralSequence
 -- The statement of `SpectralObject.spectralSequence_iso` refers to private auxiliary proofs of

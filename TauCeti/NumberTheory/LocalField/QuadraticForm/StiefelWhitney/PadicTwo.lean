@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Class
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Cup.PadicTwo
+import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Class
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Cup.PadicTwo
+public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Basic
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
 
 /-!
 # Stiefel–Whitney calculations over `ℚ₂`

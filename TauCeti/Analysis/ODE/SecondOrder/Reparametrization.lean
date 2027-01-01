@@ -13,6 +13,8 @@ import TauCeti.Analysis.Calculus.IntervalIntegral.Inverse
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.Order.Monotone.InvFunOn
 import TauCeti.Topology.Order.IntermediateValue
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-!
 # The reparametrization equation `φ'' + f(φ) φ'² = 0`

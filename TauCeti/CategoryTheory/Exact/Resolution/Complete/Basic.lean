@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.ShortComplex.Splice
 public import TauCeti.CategoryTheory.Exact.Stable.Basic
-public import TauCeti.CategoryTheory.Exact.Resolution.Unbounded.Basic
+import TauCeti.CategoryTheory.Exact.Resolution.Unbounded.Basic
 public import TauCeti.CategoryTheory.Exact.Acyclic
 
 /-!

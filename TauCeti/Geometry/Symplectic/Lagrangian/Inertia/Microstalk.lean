@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Lagrangian.Inertia.Leray
+import TauCeti.Geometry.Symplectic.Lagrangian.Inertia.Leray
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
 import TauCeti.LinearAlgebra.Span.Singleton
+public import TauCeti.Geometry.Symplectic.Lagrangian.Inertia.Index
+public import TauCeti.LinearAlgebra.BilinearForm.Lagrangian.Leray.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The microstalk shift as a positive index

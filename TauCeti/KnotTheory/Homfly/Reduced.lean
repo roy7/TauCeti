@@ -8,6 +8,7 @@ module
 public import TauCeti.KnotTheory.Homfly.Existence
 public import TauCeti.KnotTheory.Jimbo.ReducedTrace
 import TauCeti.KnotTheory.Markov.Skein
+import TauCeti.KnotTheory.Jimbo.Enhancement.Laurent
 
 /-!
 # The HOMFLY polynomial with unknot value one

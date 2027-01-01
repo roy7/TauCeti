@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Yamabe.Compactness
+import TauCeti.Analysis.PDE.Yamabe.Compactness
 import TauCeti.Analysis.SpecialFunctions.Pow.PowSign
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Regularity.BrezisKato
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Regularity.Basic
@@ -15,6 +15,9 @@ import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.MeasureTheory.Integral.AbsRpow
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.MeasureTheory.Measure.OpenPos
+public import TauCeti.Analysis.PDE.Yamabe.Sobolev
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Embedding
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Regularity of weak solutions of the Yamabe equation, and Theorem A

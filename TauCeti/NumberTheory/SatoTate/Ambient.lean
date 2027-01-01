@@ -9,11 +9,15 @@ public import Mathlib.Analysis.Matrix.MeasurableSpace
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
 public import TauCeti.RepresentationTheory.Compact.Haar
 public import TauCeti.RepresentationTheory.SU2.Basic
-public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RankOne
 import TauCeti.LinearAlgebra.Matrix.OfReal
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
+public import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.MeasureTheory.Measure.Haar.Unique
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The ambient groups of Sato–Tate theory: `U(d)`, `USp(d)` and `O(d)`

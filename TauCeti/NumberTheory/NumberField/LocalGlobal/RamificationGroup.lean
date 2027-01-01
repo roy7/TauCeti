@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.RamificationGroup
-public import TauCeti.NumberTheory.LocalField.TamelyRamified.Basic
+import TauCeti.NumberTheory.LocalField.TamelyRamified.Basic
 public import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
-public import TauCeti.RingTheory.Ideal.RamificationGroup
+import TauCeti.RingTheory.Ideal.RamificationGroup
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeExtension
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Global and local ramification groups

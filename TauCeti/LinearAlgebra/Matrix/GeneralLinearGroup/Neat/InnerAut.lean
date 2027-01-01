@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut.Kronecker
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Neat.TwoPrimes
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut.Kronecker
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Neat.TwoPrimes
+public import TauCeti.LinearAlgebra.GeneralLinearGroup.Neat
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # Neatness in the adjoint representation of `PGLₙ` from congruences at two primes

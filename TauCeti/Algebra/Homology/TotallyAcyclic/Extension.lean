@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.CochainComplex.DegreewiseSplit
+import TauCeti.Algebra.Homology.CochainComplex.DegreewiseSplit
 public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
 public import TauCeti.CategoryTheory.Exact.ExtensionClosed
 public import TauCeti.CategoryTheory.Exact.HomologicalComplex
@@ -13,6 +13,8 @@ public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.Algebra.Homology.HomologySequenceLemmas
 import Mathlib.RingTheory.Finiteness.Prod
 public import Mathlib.Algebra.Homology.HomotopyCategory.DegreewiseSplit
+import TauCeti.Algebra.Homology.ShortComplex.Splitting
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Extensions of totally acyclic complexes

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FiniteIsocrystal.Classification.Basic
-public import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock.Simple
+import TauCeti.Algebra.Category.FiniteIsocrystal.Classification.Basic
+import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock.Simple
+import TauCeti.Algebra.Category.FiniteIsocrystal.Simple
+public import TauCeti.Algebra.Category.FiniteIsocrystal.Basic
+public import TauCeti.RingTheory.Isocrystal.DecentBasis.BlockSlopes
+public import Mathlib.CategoryTheory.Simple
 
 /-!
 # Simple finite isocrystals and block slopes

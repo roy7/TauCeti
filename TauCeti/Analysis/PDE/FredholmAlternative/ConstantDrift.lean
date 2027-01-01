@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.Drift
-public import TauCeti.Analysis.PDE.FredholmAlternative.Interval
+import TauCeti.Analysis.PDE.EnergyForm.Drift
+import TauCeti.Analysis.PDE.FredholmAlternative.Interval
 import TauCeti.Analysis.Calculus.Gradient.Exp
 import TauCeti.Analysis.InnerProductSpace.Laplacian.DriftMaximumPrinciple
+import TauCeti.Analysis.PDE.Spectrum.Interval.Basic
+public import TauCeti.Analysis.PDE.IntervalDomain
+public import TauCeti.Analysis.PDE.DirichletProblem
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Constant drifts, exponential weights and the adjoint kernel

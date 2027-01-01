@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.GeneralizedExtremeValue.Basic
-public import TauCeti.Probability.Distributions.Gumbel.Moments
+import TauCeti.Probability.Distributions.Gumbel.Moments
 import TauCeti.Probability.Distributions.Affine
 import TauCeti.Probability.HasLaw
+import TauCeti.Probability.Distributions.Exponential.Basic
 
 /-!
 # Moments of the generalized extreme-value distribution

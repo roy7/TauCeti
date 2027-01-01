@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Simple.Resolution
+import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Simple.Resolution
 public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Module
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 public import Mathlib.CategoryTheory.Adjunction.Limits
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
 public import Mathlib.CategoryTheory.Simple
+public import TauCeti.RepresentationTheory.Quiver.Representation.Simple
+import TauCeti.RepresentationTheory.Quiver.Representation.AsModule
 
 /-!
 # The vertex simple as a path algebra module

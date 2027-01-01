@@ -12,6 +12,7 @@ import Mathlib.Topology.Algebra.InfiniteSum.TsumUniformlyOn
 import TauCeti.Analysis.SpecificLimits.Basic
 import TauCeti.Data.Int.MulPred
 import TauCeti.Topology.Algebra.InfiniteSum.NatInt
+import TauCeti.Analysis.Normed.Ring.Basic
 
 /-!
 # The quintuple product identity

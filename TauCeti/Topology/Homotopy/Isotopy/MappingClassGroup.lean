@@ -7,7 +7,8 @@ module
 
 public import Mathlib.GroupTheory.QuotientGroup.Defs
 public import TauCeti.Topology.Homeomorph.Congr
-public import TauCeti.Topology.Homotopy.Isotopy.Comp
+import TauCeti.Topology.Homotopy.Isotopy.Comp
+public import TauCeti.Topology.Homotopy.Isotopy.Basic
 
 /-!
 # The topological mapping class group

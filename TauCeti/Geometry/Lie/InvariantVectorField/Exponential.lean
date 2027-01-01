@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.Smoothness
-public import TauCeti.Geometry.Manifold.VectorField.Frame.Operations
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+import TauCeti.Geometry.Manifold.VectorField.Frame.Operations
 import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+public import TauCeti.Geometry.Manifold.VectorField.Frame.Deriv
+public import TauCeti.Geometry.Lie.Exponential.Basic
 
 /-!
 # Right differentiation along exponential lines

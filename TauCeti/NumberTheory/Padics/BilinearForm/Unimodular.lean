@@ -23,6 +23,7 @@ import TauCeti.NumberTheory.Padics.DyadicUnits
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Unimodular forms over `ℤ_[2]`

@@ -14,6 +14,8 @@ import Mathlib.Analysis.Analytic.Order
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Topology
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.InvariantDerivation
 import TauCeti.Geometry.Lie.Exponential.Matrix.Coordinate
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Lie algebra of the real points of a closed subgroup of `GLₙ`

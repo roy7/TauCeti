@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.KTheory.TateFiltration.Graded
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Tate's descent of the tame kernel

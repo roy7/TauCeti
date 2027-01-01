@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Group.Action
-public import TauCeti.MeasureTheory.Group.OrbitImage
+import TauCeti.MeasureTheory.Group.OrbitImage
 public import TauCeti.Topology.Algebra.GroupAction.ThickPart.Basic
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Prod
 import Mathlib.Topology.Metrizable.Urysohn
 import Mathlib.Topology.Baire.LocallyCompactRegular
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Measurability and compactness of the thick part

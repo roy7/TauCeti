@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Equiv
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Inertia
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.TameInertia
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Equiv
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Inertia
+import TauCeti.FieldTheory.FunctionField.Place.Extension.TameInertia
 import Mathlib.FieldTheory.Normal.Closure
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Index
+import TauCeti.FieldTheory.FunctionField.Place.Extension.WildInertia
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.ResidueField
+import TauCeti.RingTheory.LocalRing.RamificationGroup.Graded
+public import TauCeti.FieldTheory.FunctionField.Basic
+import TauCeti.RingTheory.Valuation.Ramification.Group
+public import TauCeti.FieldTheory.IntermediateField.ScalarTower
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Abhyankar's lemma

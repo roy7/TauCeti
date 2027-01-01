@@ -8,9 +8,11 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.CupProduct
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Transverse
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.DimensionZero
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.DimensionZero
 import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Unit
 import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ExtremeIndex
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Morse cup product in dimension zero

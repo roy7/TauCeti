@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
-public import TauCeti.Algebra.Category.FGModuleCat.KrullSchmidt
+import TauCeti.Algebra.Category.FGModuleCat.KrullSchmidt
 public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
 
 /-!
 # Radical endomorphisms of the regular module over a local ring

@@ -5,15 +5,26 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.HopfBaseChange
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.HopfBaseChange
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Radical.Descent
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Borel.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Borel.Existence
 import TauCeti.Algebra.AlgebraicGroup.Borel.Radical
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Descent
 import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Isomorphism
+public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Construction
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.FiniteType
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Classification
+public import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Basic
+public import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Quotient
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Descent and base change of the solvable radical

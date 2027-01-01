@@ -5,11 +5,14 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Analysis.Convex.Halfspace
-public import TauCeti.Analysis.Convex.Polyhedron.Rational.Map
-public import TauCeti.Analysis.Convex.Polyhedron.SignCell.Rational
+import TauCeti.Analysis.Convex.Halfspace
+import TauCeti.Analysis.Convex.Polyhedron.Rational.Map
+import TauCeti.Analysis.Convex.Polyhedron.SignCell.Rational
 public import Mathlib.Order.BooleanSubalgebra
 public import Mathlib.Topology.LocallyClosed
+public import TauCeti.Geometry.Toric.Algebraic.IntegralAffine
+public import TauCeti.Analysis.Convex.Polyhedron.Rational.Basic
+public import TauCeti.Analysis.Convex.Polyhedron.SignCell.Basic
 
 /-!
 # Locally closed rational-normal polyhedra and rational semilinear sets

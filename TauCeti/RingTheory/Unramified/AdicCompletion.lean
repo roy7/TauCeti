@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Unramified.Basic
-public import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.AdicCompletion.Algebra
+public import Mathlib.RingTheory.AdicCompletion.Algebra
+public import TauCeti.RingTheory.Ideal.Extended
 
 /-!
 # Maps out of the adic completion of a formally unramified algebra

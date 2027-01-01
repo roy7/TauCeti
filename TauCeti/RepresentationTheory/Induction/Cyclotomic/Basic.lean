@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.LinearCharacter.Descent
-public import TauCeti.RepresentationTheory.Induction.LinearCharacter
+import TauCeti.RepresentationTheory.LinearCharacter.Descent
+import TauCeti.RepresentationTheory.Induction.LinearCharacter
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.CharacterTable.Determined
+import TauCeti.RepresentationTheory.CharacterTable.Determined
 public import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
 public import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
+import TauCeti.RepresentationTheory.Induction.Character
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 
 /-!
 # Cyclotomic realization of induced linear characters

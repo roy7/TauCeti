@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Marcinkiewicz.OffDiagonal
+import TauCeti.MeasureTheory.Integral.Marcinkiewicz.OffDiagonal
 import TauCeti.MeasureTheory.Integral.Lebesgue.Indicator
+import TauCeti.MeasureTheory.Integral.Marcinkiewicz.Superlevel
+import TauCeti.Analysis.SpecialFunctions.Pow.Integral
+import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
 
 /-!
 # Off-diagonal Marcinkiewicz interpolation with an infinite target exponent

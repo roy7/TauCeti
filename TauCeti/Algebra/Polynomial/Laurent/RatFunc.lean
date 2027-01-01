@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Polynomial.Laurent
 public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 public import Mathlib.RingTheory.Localization.FractionRing
-public import TauCeti.Algebra.Polynomial.Laurent.Basic
+import TauCeti.Algebra.Polynomial.Laurent.Basic
 import Mathlib.RingTheory.Localization.LocalizationLocalization
 import TauCeti.Algebra.Polynomial.Laurent.Polynomial
 

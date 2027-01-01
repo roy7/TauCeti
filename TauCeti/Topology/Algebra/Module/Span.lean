@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Module.Submodule
+import TauCeti.Topology.Algebra.Module.Submodule
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+public import Mathlib.Topology.Algebra.Module.Basic
 
 /-!
 # Dense spans

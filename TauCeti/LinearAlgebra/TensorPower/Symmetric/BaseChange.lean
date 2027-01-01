@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
 public import TauCeti.RingTheory.DividedPowerAlgebra.Coproduct
 import TauCeti.Algebra.Module.LinearMap.CompHom
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Scalar extension of symmetric tensors

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.InfinityType.Units
+import TauCeti.NumberTheory.NumberField.Global.InfinityType.Units
 import TauCeti.Algebra.BigOperators.Perm
 import TauCeti.NumberTheory.NumberField.Embeddings
+public import TauCeti.NumberTheory.NumberField.Global.InfinityType.Basic
+public import TauCeti.NumberTheory.NumberField.ComplexConjugation.AlgebraicClosure
 
 /-!
 # The weight of an infinity type from one norm value

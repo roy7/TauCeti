@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.PDE.YangMills.Rough.Bundle.Basic
 public import TauCeti.Analysis.PDE.YangMills.SobolevGauge.Critical
 import TauCeti.MeasureTheory.Function.Gluing
+public import TauCeti.Analysis.PDE.YangMills.SobolevGauge.Group
 
 /-!
 # Equivalence of rough principal bundles

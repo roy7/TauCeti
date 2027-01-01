@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Projection.CoordinateLattice
+import TauCeti.Analysis.InnerProductSpace.Projection.CoordinateLattice
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.ProjectionDenominator
+public import TauCeti.Analysis.InnerProductSpace.Compression
 
 /-!
 # Compression determinants from a projection denominator bound

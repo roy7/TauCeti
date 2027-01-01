@@ -7,11 +7,13 @@ module
 
 public import Mathlib.RingTheory.PowerSeries.Inverse
 public import TauCeti.LowDimTopology.Plumbing.Covector.Cube
-public import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
+import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
 public import TauCeti.RingTheory.PowerSeries.CompletedLinearCombination
 import TauCeti.Algebra.Module.GradedModule.Monomial.PowerSeries
 import TauCeti.RingTheory.PowerSeries.Basic
 import Mathlib.Algebra.Field.ZMod
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.Algebra.Homology.ShortComplex.Exact
 
 /-!
 # The completed lattice complex on characteristic covectors

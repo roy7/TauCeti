@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Norm.Defs
-public import TauCeti.RingTheory.MilnorK.Transfer.Splits
+import TauCeti.RingTheory.MilnorK.Transfer.Splits
 public import TauCeti.RingTheory.Norm.Units
 import Mathlib.FieldTheory.PurelyInseparable.Tower
 import Mathlib.RingTheory.Norm.Transitivity
@@ -22,6 +22,8 @@ import TauCeti.RingTheory.MilnorK.BassTate
 import TauCeti.RingTheory.MilnorK.Transfer.BaseChange
 import TauCeti.RingTheory.MilnorK.Transfer.Norm
 import TauCeti.RingTheory.Polynomial.QuotientSpan
+public import TauCeti.RingTheory.MilnorK.Transfer
+import TauCeti.FieldTheory.IntermediateField.ScalarTower
 
 /-!
 # Transfers along towers of simple extensions

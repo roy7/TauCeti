@@ -12,7 +12,7 @@ public import TauCeti.Geometry.Symplectic.AlmostComplex
 public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Integral.IntegrableOn
-public import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+import TauCeti.MeasureTheory.Measure.Haar.OfBasis
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import TauCeti.Analysis.Calculus.ContDiff.ContinuousAlternatingMap
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousAlternatingMap
@@ -23,6 +23,10 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Comparison
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Geometry.Symplectic.AlmostComplex.Determinant
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.Analysis.CStarAlgebra.Classes
+import TauCeti.Data.Nat.Factorial.Basic
 
 /-!
 # The twisted differential of a real function

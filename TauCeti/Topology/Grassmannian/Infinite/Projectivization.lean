@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Grassmannian.Infinite.Basic
 public import TauCeti.Topology.Grassmannian.Projectivization
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Projective spaces as the finite stages of the rank-one infinite Grassmannian

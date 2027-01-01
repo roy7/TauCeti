@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Monomial
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Normalizer
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Normalizer
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
 
 /-!
 # Determinant-one monomial matrices and the normalizer of the diagonal torus of `SLₙ`

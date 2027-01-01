@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.GorensteinProjective.Transpose
-public import TauCeti.Algebra.Homology.Ext.Syzygy
-public import TauCeti.Algebra.Module.AuslanderReiten.Equivalence
-public import TauCeti.Algebra.Module.AuslanderReiten.RightTorsionfree
-public import TauCeti.CategoryTheory.Exact.Stable.Ext
+import TauCeti.Algebra.Homology.GorensteinProjective.Transpose
+import TauCeti.Algebra.Homology.Ext.Syzygy
+import TauCeti.Algebra.Module.AuslanderReiten.Equivalence
+import TauCeti.Algebra.Module.AuslanderReiten.RightTorsionfree
+import TauCeti.CategoryTheory.Exact.Stable.Ext
 public import TauCeti.RingTheory.IwanagaGorenstein
-public import TauCeti.Algebra.Homology.TotallyAcyclic.FGModuleCat
+import TauCeti.Algebra.Homology.TotallyAcyclic.FGModuleCat
+import TauCeti.Algebra.Homology.TotallyAcyclic.Ext
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian
+import TauCeti.Algebra.Category.FGModuleCat.Projective
+public import TauCeti.CategoryTheory.ObjectProperty.Syzygy
+public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
+public import Mathlib.Algebra.Category.FGModuleCat.Abelian
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Gorenstein-projective modules over Iwanaga–Gorenstein rings

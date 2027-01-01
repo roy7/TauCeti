@@ -10,10 +10,11 @@ public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.MeasureTheory.Group.Measure
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
-public import TauCeti.Topology.Instances.AddCircle.Torus
+import TauCeti.Topology.Instances.AddCircle.Torus
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.MeasureTheory.Group.Measure
+public import TauCeti.Topology.Algebra.Module.Matrix
 
 /-!
 # Toral endomorphisms

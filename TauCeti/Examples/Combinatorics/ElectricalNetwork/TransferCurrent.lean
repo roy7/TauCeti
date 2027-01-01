@@ -10,9 +10,11 @@ import Mathlib.Data.Fin.VecNotation
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.LinearAlgebra.Matrix.Trace
 import Mathlib.Tactic.FinCases
-public import TauCeti.Combinatorics.ElectricalNetwork.Complete
+import TauCeti.Combinatorics.ElectricalNetwork.Complete
 public import TauCeti.Combinatorics.ElectricalNetwork.TransferCurrent
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.CommuteTime
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Transfer currents on small networks

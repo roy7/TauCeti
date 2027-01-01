@@ -11,6 +11,7 @@ public import TauCeti.AlgebraicGeometry.Neron.Model
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
 import TauCeti.AlgebraicGeometry.GroupScheme.WeilExtension.Dedekind
 import TauCeti.AlgebraicGeometry.Neron.BaseChange
+import TauCeti.AlgebraicGeometry.Scheme.Opens
 
 /-!
 # Abelian schemes are Néron models

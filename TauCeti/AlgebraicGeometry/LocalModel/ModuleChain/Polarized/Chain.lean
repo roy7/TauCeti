@@ -8,6 +8,8 @@ module
 public import Mathlib.RingTheory.PicardGroup
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Chain
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Polarized.Polarization
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Polarized chains of modules

@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CharP.ArtinSchreier
+import TauCeti.Algebra.CharP.ArtinSchreier
 public import TauCeti.FieldTheory.FunctionField.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Eisenstein
-public import TauCeti.RingTheory.Valuation.Discrete.PowerSubSelf
+import TauCeti.RingTheory.Valuation.Discrete.PowerSubSelf
 
 import Mathlib.Data.Nat.Prime.Int
 import TauCeti.Algebra.Polynomial.Monic
@@ -16,6 +16,9 @@ import TauCeti.FieldTheory.Minpoly.DegreeBound
 import TauCeti.FieldTheory.ArtinSchreier.Basic
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Independence
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Total ramification at a prime-to-characteristic Artin–Schreier pole

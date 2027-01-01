@@ -12,6 +12,12 @@ import TauCeti.Dynamics.Ergodic.MixingOfOrder.TrivialTail
 import TauCeti.MeasureTheory.Measure.CorrelationApproximation
 import TauCeti.MeasureTheory.MeasurableSpace.Iterate
 import TauCeti.MeasureTheory.SetAlgebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # K-systems are mixing of all orders

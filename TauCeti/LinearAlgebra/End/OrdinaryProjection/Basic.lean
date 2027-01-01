@@ -8,12 +8,13 @@ module
 public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.LinearAlgebra.Projection
 public import Mathlib.RingTheory.Artinian.Module
-public import TauCeti.Dynamics.PeriodicPts.Finite
-public import TauCeti.LinearAlgebra.End.Idempotent
-public import TauCeti.LinearAlgebra.End.RangePow
+import TauCeti.Dynamics.PeriodicPts.Finite
+import TauCeti.LinearAlgebra.End.Idempotent
+import TauCeti.LinearAlgebra.End.RangePow
 import TauCeti.LinearAlgebra.End.Prod
 import TauCeti.LinearAlgebra.LinearMap.Ker
 import TauCeti.LinearAlgebra.LinearMap.Range
+public import Mathlib.Dynamics.PeriodicPts.Defs
 
 /-!
 # Hida's ordinary projector on a finite module

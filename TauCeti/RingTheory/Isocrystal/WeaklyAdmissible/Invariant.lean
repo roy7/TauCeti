@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Isocrystal.WeaklyAdmissible.Basic
-public import TauCeti.LinearAlgebra.LinearMap.Semiconj
+import TauCeti.LinearAlgebra.LinearMap.Semiconj
 import TauCeti.LinearAlgebra.Dimension.Intersection
 import TauCeti.Order.HarderNarasimhan.Basic
 

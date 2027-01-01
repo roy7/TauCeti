@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Frobenius
 public import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.Basic
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Trace and Frobenius-weight comparison between `paramAddRho` and `lowestKType`

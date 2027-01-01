@@ -12,6 +12,8 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Vectors.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Standard
 public import Mathlib.Algebra.Lie.Classical
 public import TauCeti.LinearAlgebra.CliffordAlgebra.CliffordExteriorSquare
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Exterior bivectors and the standard orthogonal Lie algebra

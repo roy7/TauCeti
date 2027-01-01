@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.EvolutionSpace.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Separated energy functions `t ↦ f(t) v`

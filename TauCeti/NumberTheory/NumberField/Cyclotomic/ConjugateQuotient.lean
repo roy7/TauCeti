@@ -7,10 +7,11 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 public import Mathlib.NumberTheory.NumberField.Norm
-public import TauCeti.GroupTheory.OrderOfElement.NegOne
-public import TauCeti.NumberTheory.NumberField.CMField.Basic
+import TauCeti.GroupTheory.OrderOfElement.NegOne
+import TauCeti.NumberTheory.NumberField.CMField.Basic
 
 import TauCeti.NumberTheory.Cyclotomic.NormRelation
+public import Mathlib.NumberTheory.NumberField.CMField
 
 /-!
 # Roots of unity as quotients of relative norm-one units

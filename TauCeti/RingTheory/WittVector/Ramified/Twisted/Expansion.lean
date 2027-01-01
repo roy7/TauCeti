@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.WittVector.Ramified.Twisted.Teichmuller
-public import TauCeti.RingTheory.WittVector.Ramified.Verschiebung
+import TauCeti.RingTheory.WittVector.Ramified.Verschiebung
 public import Mathlib.FieldTheory.Perfect
 public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 import TauCeti.RingTheory.LocalRing.ResidueField.Quotient

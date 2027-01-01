@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Smooth
 public import TauCeti.AlgebraicGeometry.Stack.Immersion
+import TauCeti.AlgebraicGeometry.Stack.Representable.SchemeProperty
 
 /-!
 # Open immersions of stacks are smooth

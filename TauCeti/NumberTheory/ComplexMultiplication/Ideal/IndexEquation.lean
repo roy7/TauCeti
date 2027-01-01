@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ComplexMultiplication.Ideal.Lattice
-public import TauCeti.NumberTheory.ModularForms.LevelOne.MultiplierModularEquation
+import TauCeti.NumberTheory.ModularForms.LevelOne.MultiplierModularEquation
 import Mathlib.NumberTheory.NumberField.Norm
 import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
+public import TauCeti.NumberTheory.ModularForms.LevelOne.CyclicIsogenyPolynomial
+import Mathlib.RingTheory.Radical.NatInt
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Cyclic modular equations for inclusions of fractional ideals

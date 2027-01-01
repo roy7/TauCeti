@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Map.DegreeTwo
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Comparison
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Comparison
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cup products and change of group across universes

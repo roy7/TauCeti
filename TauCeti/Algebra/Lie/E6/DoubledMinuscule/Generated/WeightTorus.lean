@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.Positive.Basic
 public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.StandardComodule
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
 import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
 
 /-!

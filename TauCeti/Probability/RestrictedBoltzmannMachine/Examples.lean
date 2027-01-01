@@ -18,6 +18,8 @@ import TauCeti.Probability.Kernel.Composition.Power
 import TauCeti.Probability.MarkovChain.Dobrushin
 import TauCeti.Probability.Distributions.Bernoulli.Basic
 import TauCeti.Probability.RestrictedBoltzmannMachine.Approximation
+import TauCeti.Probability.Kernel.Composition.TotalVariation
+import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
 
 /-!
 # Restricted Boltzmann machines: examples

@@ -5,11 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmallBalls
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.GeodesicSpheres
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmallBalls
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.GeodesicSpheres
 public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import Mathlib.Topology.Instances.ENNReal.Lemmas
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.Distance
+public import TauCeti.Geometry.Euclidean.Volume.UnitBall
 
 /-!
 # Exact intermediate Riemannian ball volume ratios

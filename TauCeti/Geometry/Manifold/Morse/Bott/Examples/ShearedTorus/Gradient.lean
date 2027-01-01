@@ -7,14 +7,23 @@ module
 
 public import Mathlib.Algebra.Module.ZLattice.Basic
 public import TauCeti.Analysis.Calculus.Morse.ShearedTorus
-public import TauCeti.Geometry.Manifold.Algebra.Quotient
+import TauCeti.Geometry.Manifold.Algebra.Quotient
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Descent
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Descent
 import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
 import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Topology.Algebra.Module.BilinearForm
 import TauCeti.Geometry.Manifold.Riemannian.Coercive
+import TauCeti.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+public import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # The sheared metric on the torus and the negative gradient flow of `cos θ`

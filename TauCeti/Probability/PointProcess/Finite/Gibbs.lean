@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.PointProcess.Finite.Papangelou
+import TauCeti.Probability.PointProcess.Finite.Papangelou
 public import TauCeti.Probability.PointProcess.Finite.Poisson.ConfigLaw
 public import TauCeti.Probability.PointProcess.Gibbs.LocalEnergy
 import TauCeti.Probability.PointProcess.Finite.Normalisability

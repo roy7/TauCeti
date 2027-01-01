@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Bockstein
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Bockstein homomorphisms and the cup product

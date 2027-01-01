@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.NonUMD
-public import TauCeti.MeasureTheory.Function.Lp.DisjointIndicator
+import TauCeti.Analysis.Normed.Module.UMD.NonUMD
+import TauCeti.MeasureTheory.Function.Lp.DisjointIndicator
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+import TauCeti.MeasureTheory.Function.Lp.Indicator
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Infinite-dimensional L¹ spaces fail UMD

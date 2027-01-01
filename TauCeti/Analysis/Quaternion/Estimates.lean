@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
-public import TauCeti.Analysis.Calculus.ContDiff.KernelIntegral
-public import TauCeti.Analysis.Quaternion.Analytic
-public import TauCeti.Analysis.Quaternion.Cauchy.CutoffField
-public import TauCeti.Analysis.Quaternion.Cauchy.Representation
+import TauCeti.Analysis.Calculus.ContDiff.KernelIntegral
+import TauCeti.Analysis.Quaternion.Analytic
+import TauCeti.Analysis.Quaternion.Cauchy.CutoffField
+import TauCeti.Analysis.Quaternion.Cauchy.Representation
 import Mathlib.Analysis.Calculus.ContDiff.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Algebra.Quaternion.Basic
 import TauCeti.Analysis.Quaternion.Reflection
+public import TauCeti.Analysis.Quaternion.Kernel
+public import TauCeti.Analysis.Quaternion.AffineFace
 
 /-!
 # Differentiated Cauchy–Fueter formulas and universal derivative estimates

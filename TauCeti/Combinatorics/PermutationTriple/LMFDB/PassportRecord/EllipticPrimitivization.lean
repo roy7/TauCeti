@@ -8,7 +8,7 @@ module
 public import TauCeti.Combinatorics.PermutationTriple.Examples
 public import TauCeti.Combinatorics.PermutationTriple.LMFDB.BelyiRecord.Label
 public import TauCeti.Combinatorics.PermutationTriple.LMFDB.CertificationLevel
-public import TauCeti.Combinatorics.PermutationTriple.LMFDB.PassportRecord.Label
+import TauCeti.Combinatorics.PermutationTriple.LMFDB.PassportRecord.Label
 public import TauCeti.Combinatorics.PermutationTriple.LMFDB.PassportRecord.Primitivization
 import TauCeti.Combinatorics.PermutationTriple.ComputedInvariants
 import TauCeti.Combinatorics.PermutationTriple.SmallDegrees
@@ -18,6 +18,7 @@ import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Cyclic
 import all Init.Data.List.SplitOn.Basic
 import all Init.Data.ToString.Basic
 import all Init.Data.Repr
+import TauCeti.Data.Multiset.Sort
 
 /-!
 # A genus-two Belyi record and its elliptic primitivization

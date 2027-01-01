@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Homology.Embedding.TruncLEHomology
 public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
-public import TauCeti.Algebra.Homology.Embedding.Boundary
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.Embedding.Boundary
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # Good truncation of complexes

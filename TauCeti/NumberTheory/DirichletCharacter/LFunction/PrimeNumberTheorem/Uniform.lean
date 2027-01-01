@@ -20,6 +20,7 @@ import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.Box
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.PerronHeight
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.VonMangoldt
 import TauCeti.NumberTheory.LFunctions.Zeros.ZeroFreeRegion.ExceptionFree
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 
 /-!
 # A uniform prime number estimate for nonprincipal Dirichlet characters

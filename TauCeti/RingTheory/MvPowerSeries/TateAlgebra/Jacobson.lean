@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Jacobson.Ring
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Distinguished
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Quotient
+import TauCeti.RingTheory.Jacobson.Ring
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Distinguished
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Quotient
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Basis
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+public import Mathlib.RingTheory.MvPowerSeries.Restricted
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.Jacobson.Ring
 
 /-!
 # Tate algebras are Jacobson rings

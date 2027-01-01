@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.Quadratic.WindowSelection
+import TauCeti.NumberTheory.LSeries.Quadratic.WindowSelection
 import Mathlib.NumberTheory.DirichletCharacter.Bounds
 import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.MaximalTwist
+public import TauCeti.NumberTheory.LSeries.Quadratic.PrimeWindowDensity
+public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # From Jacobi cancellation and zero density to Legendre twist selection

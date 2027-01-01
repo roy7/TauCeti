@@ -12,6 +12,7 @@ import TauCeti.Analysis.InnerProductSpace.SingularValues.Projection
 import TauCeti.Analysis.Matrix.Eigenvalues.Gram
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.Matrix.GramFactorization
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Partial diagonal sums of a positive semidefinite matrix

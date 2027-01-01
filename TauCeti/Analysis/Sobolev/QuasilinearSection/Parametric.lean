@@ -6,17 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.ContDiff.UniformFamily
-public import TauCeti.Analysis.Fredholm.Basic
-public import TauCeti.Analysis.Sobolev.QuasilinearSection
+import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Sobolev.QuasilinearSection
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Calculus.BumpFunction.Basic
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Fredholm.LevelSet.Parametric
 import TauCeti.Analysis.Sobolev.QuasilinearSection.Smooth
 import TauCeti.MeasureTheory.Function.Lp.Basic
-import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
+public import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
 import TauCeti.MeasureTheory.Function.Lp.Linfty.Superposition
 import TauCeti.Topology.UniformSpace.Equicontinuity
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 
 /-!
 # Local parametric transversality for quasilinear first-order equations

@@ -10,6 +10,7 @@ import TauCeti.Analysis.Distribution.SchwartzSpace.Lp
 import TauCeti.Analysis.Distribution.SchwartzSpace.Separable
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Topology.MetricSpace.Nonseparable
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Schwartz
 
 /-!
 # Separability of the Besov spaces

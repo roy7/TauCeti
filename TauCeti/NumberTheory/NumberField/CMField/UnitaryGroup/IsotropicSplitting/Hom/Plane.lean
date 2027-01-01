@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting.Kronecker.Plane
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BaseAdapted
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BaseAdapted
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Hom.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Hom.Target
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The splitting of a space of maps over a hyperbolic plane space

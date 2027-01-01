@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.KacMoody.Verma.Induced
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Character
+import TauCeti.Algebra.Lie.KacMoody.Verma.Induced
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Character
 import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Domain
 import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Embedding
+public import TauCeti.Algebra.Lie.KacMoody.Verma
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Verma module of a Kac–Moody algebra is free over `U(n⁻)`

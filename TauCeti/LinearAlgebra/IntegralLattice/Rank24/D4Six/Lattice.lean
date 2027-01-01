@@ -7,8 +7,12 @@ module
 
 public import TauCeti.InformationTheory.Coding.RootDiscriminant
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.D4Six.Glue
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Roots
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Roots
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Triality
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Glued
+import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Naturality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The Niemeier lattice with root system `D₄⁶`

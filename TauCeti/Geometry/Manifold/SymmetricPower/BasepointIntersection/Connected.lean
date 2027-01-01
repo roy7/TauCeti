@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Basic
+import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Basic
 public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Order
 import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Compact
 import TauCeti.Topology.Connected.Basic

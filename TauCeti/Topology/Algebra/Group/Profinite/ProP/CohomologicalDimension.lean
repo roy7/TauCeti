@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.RightExact
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.SingleDegree
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.TrivialFp
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.RightExact
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Devissage
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.RightExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.SingleDegree
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.TrivialFp
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.RightExact
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Devissage
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.ZModTwist
 import TauCeti.RepresentationTheory.Homological.ContCohomology.ConnectingMapComparison
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCoefficients
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The cohomological dimension of a pro-`p` group is detected on `𝔽_p`

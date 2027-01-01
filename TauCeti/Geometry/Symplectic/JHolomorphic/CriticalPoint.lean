@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.UniqueContinuation.VariableStructure
+import TauCeti.Analysis.Complex.CauchyRiemann.UniqueContinuation.VariableStructure
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
 import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.ContDiffStructure
 import TauCeti.Analysis.Complex.CauchyRiemann.Similarity.Weak
@@ -19,6 +19,11 @@ import TauCeti.Analysis.Complex.CauchyRiemann.RealBoundary.VariableStructure
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Complex.Convex
+import TauCeti.Analysis.Sobolev.Local.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Isolated critical points of J-holomorphic curves

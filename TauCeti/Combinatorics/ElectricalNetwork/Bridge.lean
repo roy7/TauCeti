@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
-public import TauCeti.Combinatorics.ElectricalNetwork.NashWilliams
+import TauCeti.Combinatorics.ElectricalNetwork.NashWilliams
+public import TauCeti.Combinatorics.ElectricalNetwork.EffectiveResistance
 
 /-!
 # The effective resistance of a bridge

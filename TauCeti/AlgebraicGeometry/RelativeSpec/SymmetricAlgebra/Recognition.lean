@@ -7,8 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Mod
 public import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Points
-public import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Scalar
+import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Scalar
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.LinearPoints
+public import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Module
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Recognizing linear morphisms of affine linear spectra

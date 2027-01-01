@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Sequence.Vertex
+import TauCeti.Analysis.Convex.Sequence.Vertex
+public import TauCeti.Analysis.Convex.Sequence.Envelope
 
 /-!
 # Restricting a lower convex envelope at contact points

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Automorphism
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Corestrict
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Corestrict
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.LeftResolution.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarExtension.BaseChange
-public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.TensorGeneration
-public import TauCeti.CategoryTheory.Monoidal.TensorPow.MonoidalFunctor
+import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.TensorGeneration
+import TauCeti.CategoryTheory.Monoidal.TensorPow.MonoidalFunctor
+public import TauCeti.CategoryTheory.Monoidal.TensorPow.RetractHull
+public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.Weight
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
 
 /-!
 # Tensor generation for extensions of a finite group by a diagonalizable group

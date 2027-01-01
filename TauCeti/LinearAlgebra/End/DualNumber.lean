@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.DualNumber.Basic
-public import TauCeti.Algebra.DualNumber.TensorProduct
+import TauCeti.Algebra.DualNumber.TensorProduct
 public import TauCeti.LinearAlgebra.End.ScalarExtension
+import TauCeti.LinearAlgebra.TensorProduct.Tower
 
 /-!
 # First-order endomorphisms of a scalar extension to the dual numbers

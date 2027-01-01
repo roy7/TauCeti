@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Entropy.Exp
+import TauCeti.MeasureTheory.Integral.Entropy.Exp
 public import TauCeti.Probability.Moments.SubGamma
 import Mathlib.Probability.Moments.MGFAnalytic
 import TauCeti.Analysis.ODE.ScalarComparison
 import TauCeti.Probability.Moments.Basic
 import TauCeti.Probability.Moments.Convex
+public import TauCeti.MeasureTheory.Integral.Entropy.Basic
 
 /-!
 # Herbst's argument for a single random variable

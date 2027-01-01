@@ -8,11 +8,17 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RealPart.Point
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.RealCoweight
 public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Basic
-public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Weight.Filtration
-public import TauCeti.RepresentationTheory.WeilDeligne.WeightArray
+import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Weight.Filtration
+import TauCeti.RepresentationTheory.WeilDeligne.WeightArray
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.Bounds
 import TauCeti.Algebra.AlgebraicGroup.Representation.WeightCocharacter.Global
 import TauCeti.Algebra.AlgebraicGroup.Representation.WeightCocharacter.RealPart
+public import TauCeti.RepresentationTheory.WeilDeligne.Pure
+public import TauCeti.NumberTheory.WeilNumber.Weight.Array
+public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Basic
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Weight arrays in all representations, and the comparison of two places

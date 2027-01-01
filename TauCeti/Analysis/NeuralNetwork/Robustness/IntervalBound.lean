@@ -17,6 +17,7 @@ import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Interval bound propagation

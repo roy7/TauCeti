@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.Complement.Local
 public import TauCeti.RepresentationTheory.CharacterTable.Dade.Basic
 import TauCeti.Algebra.Group.Subgroup.Normalizer
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Dade data at a set of base points

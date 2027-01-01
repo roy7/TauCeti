@@ -23,6 +23,10 @@ import TauCeti.RingTheory.Ideal.MinimalPrime.Basic
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniqueFactorization
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.WeaklyStable
+import TauCeti.RingTheory.Affinoid.Continuity
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import TauCeti.RingTheory.Huber.Normed
+import Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed
 
 /-!
 # Reduced affinoid algebras are Banach function algebras

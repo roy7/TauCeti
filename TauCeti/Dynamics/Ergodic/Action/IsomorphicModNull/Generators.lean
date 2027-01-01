@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.Action.IsomorphicModNull
-public import TauCeti.Dynamics.Ergodic.Action.Factor.Generators
-public import TauCeti.Dynamics.Ergodic.IsomorphicModNull
+import TauCeti.Dynamics.Ergodic.Action.Factor.Generators
+import TauCeti.Dynamics.Ergodic.IsomorphicModNull
 
 /-!
 # Isomorphism mod 0 of `ℕ`- and `ℤ`-actions

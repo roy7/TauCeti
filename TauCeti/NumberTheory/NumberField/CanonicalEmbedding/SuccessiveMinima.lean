@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.SuccessiveMinima
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.ModuleCovolume
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.ModuleCovolume
 public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.ReducedBasis
 import Mathlib.Analysis.Convex.Measure
 import TauCeti.Analysis.Convex.Gauge.Basic
@@ -14,6 +14,9 @@ import TauCeti.Analysis.Convex.Topology
 import TauCeti.LinearAlgebra.Dimension.Submodule
 import TauCeti.LinearAlgebra.LinearIndependent.Extraction.Basic
 import TauCeti.NumberTheory.GeometryOfNumbers.MinkowskiSecond
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MeasurePi
+public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MixedImage
+public import Mathlib.Algebra.Module.ZLattice.Covolume
 
 /-!
 # Successive minima and Minkowski's second theorem over a number field

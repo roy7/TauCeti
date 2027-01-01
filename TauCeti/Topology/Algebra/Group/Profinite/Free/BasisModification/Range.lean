@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.BasisModification.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Pow
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
 
 /-!
 # The image of the basis-modification map of a free pro-`p` group

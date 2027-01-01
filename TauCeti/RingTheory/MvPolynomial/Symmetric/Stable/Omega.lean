@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.GeneratingSeries
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Map
 import TauCeti.LinearAlgebra.End.Basic
 import TauCeti.RingTheory.PowerSeries.Derivative
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The involution `ω` and the free generation of the symmetric functions by the `h_r`

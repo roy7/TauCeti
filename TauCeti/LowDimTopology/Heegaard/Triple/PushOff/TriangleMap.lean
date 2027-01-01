@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.AreaFiltration
+import TauCeti.LowDimTopology.Heegaard.AreaFiltration
 public import TauCeti.LowDimTopology.Heegaard.Triple.PushOff.Basic
 public import TauCeti.LowDimTopology.Heegaard.Triple.TriangleMap
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.Determinant
 import TauCeti.LinearAlgebra.Basis.Triangular
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The triangle map of the push-off triple is filtered by area

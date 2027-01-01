@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Group.Ultra
-public import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Topology.Order.OrderClosed
 
 /-!
 # Norm estimates for null families in ultrametric groups

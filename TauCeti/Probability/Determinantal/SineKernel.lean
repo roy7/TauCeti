@@ -14,6 +14,7 @@ import TauCeti.Analysis.Fourier.LpSpace
 import TauCeti.Analysis.SpecialFunctions.Integrals.FourierCharacter.Basic
 import TauCeti.Analysis.SpecialFunctions.Integrals.SincSq
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Sinc
+import TauCeti.Analysis.Fourier.Continuous
 
 /-!
 # The sine kernel

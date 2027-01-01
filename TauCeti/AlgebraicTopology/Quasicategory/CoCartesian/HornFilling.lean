@@ -7,13 +7,17 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.CategoryWithFibrations
 public import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.Basic
-public import TauCeti.AlgebraicTopology.Quasicategory.EquivalenceCartesian
+import TauCeti.AlgebraicTopology.Quasicategory.EquivalenceCartesian
 public import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory
-public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Extension
-public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.UnionProd
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Extension
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.UnionProd
+import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
+import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
+import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.HornCriterion
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
+import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
 
 /-!
 # Horn filling along coCartesian edges

@@ -10,6 +10,8 @@ public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Primitive
 public import TauCeti.Analysis.InnerProductSpace.Trace.Basic
 public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Basic
 import TauCeti.Algebra.DirectSum.Internal
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
 
 /-!
 # The Lefschetz operators on alternating forms

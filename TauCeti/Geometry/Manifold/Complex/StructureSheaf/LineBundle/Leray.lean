@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Leray
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Trivialization
-public import TauCeti.Topology.Sheaves.Cohomology.Restriction
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Leray
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Trivialization
+import TauCeti.Topology.Sheaves.Cohomology.Restriction
 import TauCeti.Geometry.Manifold.VectorBundle.MaximalAtlas
+import TauCeti.Topology.Sheaves.Leray.Colimit
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Basic
+public import TauCeti.Topology.Sheaves.Cech.Cofinal
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
+public import TauCeti.Algebra.Category.Grp.FilteredColimits
+public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
 
 /-!
 # Coordinate discs on which a line bundle is trivial are acyclic

@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Components
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Components
 public import TauCeti.Geometry.Lie.Subgroup.OneParameter
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Manifold.Riemannian.Invariant
 import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Restrict
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.LocallyConstant.ConnectedComponents
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Moment maps on the fixed-point set

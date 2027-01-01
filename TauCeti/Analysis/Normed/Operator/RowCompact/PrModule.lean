@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Analysis.Normed.Module.Bases.PotentiallyONable
 public import TauCeti.Analysis.Normed.Operator.RowCompact
-public import TauCeti.Analysis.Normed.Operator.RowCompact.Idempotent
-public import TauCeti.Topology.Algebra.Module.Complement
+import TauCeti.Analysis.Normed.Operator.RowCompact.Idempotent
+import TauCeti.Topology.Algebra.Module.Complement
 import Mathlib.Topology.Homeomorph.Lemmas
 import Mathlib.Topology.MetricSpace.Ultra.Pi
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.IdempotentRange
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Row-compact maps between modules with property (Pr)

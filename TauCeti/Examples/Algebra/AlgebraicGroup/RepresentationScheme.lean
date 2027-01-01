@@ -8,12 +8,13 @@ module
 public import Mathlib.Algebra.CharP.Two
 public import Mathlib.Algebra.DualNumber
 public import Mathlib.GroupTheory.NoncommCoprod
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.RepresentationScheme.Basic
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Data.ZMod.MonoidHomEquiv
 import TauCeti.Data.ZMod.Two
-import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
+public import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 
 /-!
 # Examples of representation schemes

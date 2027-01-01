@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.Transvection.ParameterBaseChange
+public import TauCeti.LinearAlgebra.QuadraticForm.Transvection.Basic
 
 /-!
 # Base change of Eichler transvections

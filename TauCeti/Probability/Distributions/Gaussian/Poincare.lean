@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.IntegrationByParts.Basic
-public import TauCeti.Probability.Concentration.EfronStein
-public import TauCeti.MeasureTheory.Integral.Pi
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
+import TauCeti.Probability.Distributions.Gaussian.IntegrationByParts.Basic
+import TauCeti.Probability.Concentration.EfronStein
+import TauCeti.MeasureTheory.Integral.Pi
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import Mathlib.Analysis.Calculus.Deriv.Pi
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Probability.HasLaw
+import TauCeti.Probability.Distributions.Gaussian.Moments
+import TauCeti.Probability.Distributions.Gaussian.Symmetry
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # The Gaussian Poincaré inequality

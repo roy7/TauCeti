@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Sum.Iterated
-public import TauCeti.LinearAlgebra.PiTensorProduct.Fin
-public import TauCeti.Logic.Equiv.Fin.Basic
+import TauCeti.LinearAlgebra.PiTensorProduct.Fin
+import TauCeti.Logic.Equiv.Fin.Basic
 public import TauCeti.LowDimTopology.Heegaard.StableInvariant
 import TauCeti.LinearAlgebra.Pi
+import Mathlib.LinearAlgebra.PiTensorProduct.Basis
 
 /-!
 # Adding several basepoints: `\widetilde{HF}(D_k) ≅ \widetilde{HF}(D) ⊗ W^{⊗ k}`

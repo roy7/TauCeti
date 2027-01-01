@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Euclidean
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Euclidean
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 
 /-!
 # Examples: the normal connection of a plane in `ℝ⁴`

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Tilted
+import TauCeti.Probability.BrownianMotion.Tilted
 public import TauCeti.Probability.BrownianMotion.WienerMeasure
 import TauCeti.Probability.Independence.Filtration
 import TauCeti.Probability.Independence.WithDensity
+public import TauCeti.Probability.BrownianMotion.Filtered
+public import Mathlib.MeasureTheory.Measure.Tilted
 
 /-!
 # Girsanov's theorem for a constant drift

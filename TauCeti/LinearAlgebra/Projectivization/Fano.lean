@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Projectivization.Collinear
+import TauCeti.LinearAlgebra.Projectivization.Collinear
 import Mathlib.Tactic.Module
 import Mathlib.Tactic.NoncommRing
 import TauCeti.LinearAlgebra.LinearIndependent.Triple
+public import Mathlib.LinearAlgebra.Projectivization.Collinear
+import TauCeti.LinearAlgebra.Projectivization.Basic
 
 /-!
 # Fano's theorem on the diagonal points of a complete quadrangle

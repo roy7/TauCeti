@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.ClosedSpan
-public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.PadicModule
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.ClosedSpan
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.PadicModule
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Basic
 import TauCeti.Algebra.BigOperators.Group.List
 import TauCeti.Topology.Algebra.Group.Profinite.Free.Empty
 import TauCeti.Topology.Algebra.Group.Profinite.Free.ResiduallyP
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Closed
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Lifting peripheral product identities

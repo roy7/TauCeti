@@ -11,6 +11,11 @@ import Mathlib.MeasureTheory.Measure.WithDensity
 public import TauCeti.MeasureTheory.Measure.IntegerValued.Configuration
 import TauCeti.Data.Fintype.Card.Embedding
 import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Factorial powers of a measure

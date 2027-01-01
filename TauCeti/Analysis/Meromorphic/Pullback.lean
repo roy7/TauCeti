@@ -9,6 +9,12 @@ public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.Analysis.Meromorphic.Germ
 public import TauCeti.Topology.OpenPartialHomeomorph.Continuity
 import TauCeti.Analysis.Complex.LocalNormalForm
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Pullback of meromorphic germs

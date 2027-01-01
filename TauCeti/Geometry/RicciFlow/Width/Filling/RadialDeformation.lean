@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Short.Basic
 public import TauCeti.Geometry.RicciFlow.Width.Filling.Basic
 import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.FreeLoop
 import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.Reparametrization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Radial deformation in filling width

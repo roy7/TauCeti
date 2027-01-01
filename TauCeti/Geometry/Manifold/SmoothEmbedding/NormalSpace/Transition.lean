@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Trivialization
-public import TauCeti.Geometry.Manifold.MFDeriv.NormalCoordinates
+import TauCeti.Geometry.Manifold.MFDeriv.NormalCoordinates
 
 /-!
 # Smooth transitions of intrinsic normal coordinates

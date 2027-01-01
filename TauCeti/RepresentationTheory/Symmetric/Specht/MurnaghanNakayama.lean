@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.MurnaghanNakayama
+import TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.MurnaghanNakayama
+public import TauCeti.Combinatorics.Young.RimHook
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Character
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 
 /-!
 # The Murnaghan–Nakayama rule for Specht characters

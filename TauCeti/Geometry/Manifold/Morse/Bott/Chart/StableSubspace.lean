@@ -11,6 +11,8 @@ import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.Analysis.Calculus.Morse.Pi
 import TauCeti.Geometry.Manifold.Morse.Hessian
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # The stable subspace and the index of a Morse–Bott chart

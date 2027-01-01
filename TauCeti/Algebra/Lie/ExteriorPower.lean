@@ -14,6 +14,7 @@ public import TauCeti.LinearAlgebra.ExteriorAlgebra.Derivation.OfEnd
 import TauCeti.LinearAlgebra.Alternating.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
 import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.Order.Hom.PowersetCard
 
 /-!
 # Lie actions on exterior powers

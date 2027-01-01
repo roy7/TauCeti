@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.PathSpace.Moore.Comparison.FreeLoop
 public import TauCeti.Topology.PathSpace.Moore.Truncate
+import TauCeti.Topology.UnitInterval.NNReal
 
 /-!
 # Rotating free Moore loops

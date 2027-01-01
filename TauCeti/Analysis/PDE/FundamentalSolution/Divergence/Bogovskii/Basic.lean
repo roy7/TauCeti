@@ -13,7 +13,7 @@ public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 public import TauCeti.Analysis.Calculus.IteratedFDeriv.DirectionList
-public import TauCeti.Data.List.Sublists
+import TauCeti.Data.List.Sublists
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.MeasureTheory.Function.JacobianOneDim
@@ -29,7 +29,7 @@ import TauCeti.MeasureTheory.Integral.Dilation
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.MeasureTheory.Measure.Comap
-import TauCeti.Topology.Algebra.Module.Trace
+public import TauCeti.Topology.Algebra.Module.Trace
 
 /-!
 # Bogovskii's formula

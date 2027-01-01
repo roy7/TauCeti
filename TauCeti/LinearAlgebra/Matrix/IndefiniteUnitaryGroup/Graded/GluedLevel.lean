@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.GluedBasis
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Extensions of unitary matrices in the glued basis

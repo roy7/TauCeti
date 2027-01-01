@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.MaxComponentSize
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.ComponentSize
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.ComponentSize
 public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.EdgeProb
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.SpecificLimits.NatSub
@@ -14,6 +14,10 @@ import TauCeti.MeasureTheory.Measure.Real
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.LogarithmicComponents
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.SecondMoment
 import TauCeti.Probability.RandomWalk.SubcriticalExploration
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Probability.ProductMeasure
 
 /-!
 # The largest component of a subcritical binomial random graph

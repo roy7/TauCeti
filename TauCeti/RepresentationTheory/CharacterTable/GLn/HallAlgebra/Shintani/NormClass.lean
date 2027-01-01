@@ -10,6 +10,9 @@ public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Shinta
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugacy.Descent
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.TwistedRoot
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Shintani lift and characterization of Shintani descent

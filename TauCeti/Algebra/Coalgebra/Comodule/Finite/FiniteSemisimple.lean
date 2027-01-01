@@ -13,6 +13,8 @@ import TauCeti.Algebra.Category.FGModuleCat.Semisimple
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiberFunctor
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.LinearlyReductive
 import TauCeti.CategoryTheory.Semisimple.Split
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+public import TauCeti.Algebra.Coalgebra.Comodule.Abelian
 
 /-!
 # Finite comodules over a linearly reductive coalgebra form a semisimple category

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Green
-public import TauCeti.NumericalAnalysis.FiniteElement.FacetTrace
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Green
+import TauCeti.NumericalAnalysis.FiniteElement.FacetTrace
 import TauCeti.Analysis.Convex.Combination
 import TauCeti.Analysis.Convex.Measure
 import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import TauCeti.NumericalAnalysis.FiniteElement.Neighbor
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Simplex
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Green's formula on a simplicial mesh

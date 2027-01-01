@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Analysis.MvPolynomial.RaviartThomas.Trace
 public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
-public import TauCeti.Geometry.Euclidean.Altitude
-public import TauCeti.NumericalAnalysis.FiniteElement.TraceEstimate
+import TauCeti.Geometry.Euclidean.Altitude
+import TauCeti.NumericalAnalysis.FiniteElement.TraceEstimate
 import TauCeti.Analysis.Convex.Combination
 import TauCeti.Analysis.Convex.Measure
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
@@ -16,6 +16,13 @@ import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Classical
 import TauCeti.MeasureTheory.Function.Lp.Integral.L2NormSq
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Interpolation
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Simplex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Polynomial approximation with facet errors

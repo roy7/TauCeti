@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LSeries.DirichletContinuation
-public import TauCeti.Analysis.Complex.FiniteOrder
+import TauCeti.Analysis.Complex.FiniteOrder
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.Complex.NormSq
 import TauCeti.Analysis.Complex.PhragmenLindelof.ProductEdge
@@ -18,6 +18,9 @@ import TauCeti.NumberTheory.LFunctions.Continued.Dirichlet
 import TauCeti.NumberTheory.LFunctions.Continued.Growth
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Basic
 import TauCeti.NumberTheory.LSeries.RiemannZeta.FunctionalEquation
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Rademacher's convexity bound for `ζ` and Dirichlet `L`-functions

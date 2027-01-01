@@ -12,6 +12,9 @@ import TauCeti.MeasureTheory.Function.AEEqOfLIntegral.Mul
 import TauCeti.MeasureTheory.OuterMeasure.Basic
 import TauCeti.Probability.Kernel.Invariance
 import TauCeti.Probability.MarkovChain.Cylinder
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.PathLaw.Filtration
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Lumping a Markov chain from a specified initial law

@@ -9,6 +9,7 @@ public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 public import TauCeti.Geometry.Manifold.ExtChartAt.ExtendTrans
 public import TauCeti.Geometry.Manifold.Sobolev.LocalMap.WeakDeriv.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Norm.Chart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Chart bounds on weak differentials from Riemannian bounds

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.CoefficientReflection
-public import TauCeti.LinearAlgebra.RootSystem.HighestRoot.Basic
+import TauCeti.LinearAlgebra.RootSystem.HighestRoot.Basic
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.C.Datum
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.C.Classical
+import TauCeti.Data.Fin.Basic
 
 /-!
 # Simple-root coordinates and the highest root of type C

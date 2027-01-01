@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.Existence
+import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Framed plane vortices at every coupling

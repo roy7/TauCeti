@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Basic
 
 import TauCeti.NumberTheory.LocalField.Anabelian.Slim
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 
 /-!
 # The centre of the local Weil group is trivial

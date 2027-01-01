@@ -11,8 +11,8 @@ public import Mathlib.LinearAlgebra.TensorPower.Basic
 public import TauCeti.Algebra.Algebra.BimoduleCommutator
 public import TauCeti.Algebra.Homology.ModuleCat.Basic
 public import TauCeti.AlgebraicTopology.SimplexCategory.GeneratorsRelations
-public import TauCeti.LinearAlgebra.Multilinear.ContractNth
-public import TauCeti.LinearAlgebra.Multilinear.Curry
+import TauCeti.LinearAlgebra.Multilinear.ContractNth
+import TauCeti.LinearAlgebra.Multilinear.Curry
 public import TauCeti.RingTheory.HochschildCohomology.Coboundary
 import TauCeti.Data.Fin.SuccAbove
 import TauCeti.Data.Fin.Tuple.Basic

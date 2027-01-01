@@ -7,6 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import TauCeti.Analysis.Convex.Width
+import TauCeti.Analysis.InnerProductSpace.Continuous
 
 /-!
 # Hyperplanes and the sets they hit

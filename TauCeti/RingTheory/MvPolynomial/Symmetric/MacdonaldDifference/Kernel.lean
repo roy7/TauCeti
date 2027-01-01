@@ -9,6 +9,7 @@ public import Mathlib.Algebra.BigOperators.Fin
 public import Mathlib.Data.Finset.Powerset
 public import Mathlib.Order.Interval.Finset.Fin
 import TauCeti.LinearAlgebra.Matrix.Determinant.Cauchy
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # The kernel identity for all of Macdonald's difference operators

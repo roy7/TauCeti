@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.FullColumns.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.FullColumns.Basic
 
 import TauCeti.Algebra.MvPolynomial.Coeff
 import TauCeti.Combinatorics.Young.OfRowLens
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Integrality
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Basis
 
 /-!
 # Determinant-shifted standard basis and additive-subgroup integrality

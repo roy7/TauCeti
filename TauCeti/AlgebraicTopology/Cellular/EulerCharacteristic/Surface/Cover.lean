@@ -5,11 +5,14 @@ Authors: Riccardo Brasca
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Covering
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Surface.Basic
-public import TauCeti.Topology.Covering.Degree
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Covering
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Surface.Basic
+import TauCeti.Topology.Covering.Degree
 public import TauCeti.Topology.Covering.IsFiniteCover
-public import TauCeti.Topology.Covering.Proper
+import TauCeti.Topology.Covering.Proper
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Homological
+public import TauCeti.Topology.SeparatedMap
 
 /-!
 # Euler characteristic obstruction for finite covers of surfaces

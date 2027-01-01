@@ -7,8 +7,9 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.ConnectedSum.Basic
 public import TauCeti.Data.Sum.Iterated
-public import TauCeti.Logic.Equiv.Fin.Basic
+import TauCeti.Logic.Equiv.Fin.Basic
 public import TauCeti.LowDimTopology.Heegaard.StableInvariant
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Hat homology and relative gradings of connected sums with `S¹ × S²`

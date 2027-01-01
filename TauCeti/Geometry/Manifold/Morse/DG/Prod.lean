@@ -7,9 +7,15 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.Kunneth.GroupAlgebra
 public import TauCeti.AlgebraicTopology.FundamentalGroup.Product
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.LocalCoefficient.Basic
-public import TauCeti.Geometry.Manifold.Morse.DG.Classical
-public import TauCeti.Geometry.Manifold.Morse.Stable.Pair.Prod
+import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.LocalCoefficient.Basic
+import TauCeti.Geometry.Manifold.Morse.DG.Classical
+import TauCeti.Geometry.Manifold.Morse.Stable.Pair.Prod
+public import TauCeti.Geometry.Manifold.Morse.DG.BarraudCornea
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.Integral
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The truncated Barraud–Cornea cocycle of a product

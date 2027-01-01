@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.PDE.YangMills.Rough.Bundle.Equivalence
 public import TauCeti.Analysis.PDE.YangMills.Rough.Connection.Basic
 import TauCeti.MeasureTheory.Function.Gluing
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The rough connections on an open set and their equivalence

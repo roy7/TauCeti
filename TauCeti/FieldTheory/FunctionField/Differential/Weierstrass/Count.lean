@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Differential.Weierstrass.TotalWeight
-public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.WeierstrassGaps
+import TauCeti.FieldTheory.FunctionField.Differential.Weierstrass.TotalWeight
+import TauCeti.FieldTheory.FunctionField.Hyperelliptic.WeierstrassGaps
 import TauCeti.Data.Nat.Choose.Basic
+public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The number of Weierstrass points

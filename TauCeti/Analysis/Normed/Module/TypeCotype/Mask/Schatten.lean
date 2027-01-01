@@ -15,6 +15,8 @@ import TauCeti.Analysis.OperatorIdeal.Family.Schatten.HilbertSchmidt
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Matrix
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.LinearAlgebra.Matrix.HadamardMatrix
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Mask constants of Schatten classes

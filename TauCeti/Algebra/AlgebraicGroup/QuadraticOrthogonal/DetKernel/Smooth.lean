@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Determinant
+import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Determinant
 public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
 import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Smooth
@@ -15,6 +15,10 @@ import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
 import TauCeti.LinearAlgebra.Matrix.Alternating.Lift
 import TauCeti.LinearAlgebra.Matrix.Congruence
 import TauCeti.LinearAlgebra.QuadraticForm.PolarRepresentation
+import TauCeti.LinearAlgebra.QuadraticForm.DiscrNondegenerate
+public import TauCeti.LinearAlgebra.QuadraticForm.HalfDiscriminant
+public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.DetKernel
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Smoothness of the special orthogonal group scheme in odd rank

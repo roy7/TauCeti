@@ -12,11 +12,13 @@ public import Mathlib.GroupTheory.GroupAction.FixingSubgroup
 public import Mathlib.GroupTheory.Perm.Sign
 public import Mathlib.RepresentationTheory.Basic
 public import Mathlib.RingTheory.HopfAlgebra.Convolution
-public import TauCeti.Algebra.MonoidAlgebra.Antipode
+import TauCeti.Algebra.MonoidAlgebra.Antipode
 public import TauCeti.Combinatorics.Young.StandardTableau.Reading
-public import TauCeti.RepresentationTheory.SubgroupCharSum
+import TauCeti.RepresentationTheory.SubgroupCharSum
 public import TauCeti.RepresentationTheory.Symmetric.RowColumnSubgroup
 public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
+public import TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 
 /-!
 # Young symmetrizers

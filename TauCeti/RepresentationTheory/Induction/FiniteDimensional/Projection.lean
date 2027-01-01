@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
 public import TauCeti.RepresentationTheory.Induction.Projection
+public import TauCeti.RepresentationTheory.FDRep.Basic
 
 /-!
 # The projection formula on finite-dimensional representations

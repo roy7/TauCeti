@@ -12,6 +12,7 @@ import TauCeti.Algebra.BrauerGroup.Division
 import TauCeti.RingTheory.Semisimple.MatrixDivisionRing
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Invariant
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Period
+import TauCeti.Algebra.CentralSimple.Wedderburn
 
 /-!
 # Classification of central simple algebras over a local field

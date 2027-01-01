@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Module.Basic
+import TauCeti.Analysis.CStarAlgebra.Module.Basic
 public import Mathlib.LinearAlgebra.SesquilinearForm.Basic
 public import Mathlib.Analysis.Normed.Operator.Banach
+public import TauCeti.Analysis.CStarAlgebra.Module.Semidef
 
 /-!
 # Adjoint pairs of functions on C⋆-modules

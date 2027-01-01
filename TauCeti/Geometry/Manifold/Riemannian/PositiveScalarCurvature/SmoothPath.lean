@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Concordance
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.CompTime
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.CompTime
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.CompTime
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Smooth paths of metrics of positive scalar curvature give concordances

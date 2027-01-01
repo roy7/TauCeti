@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Rademacher
 import TauCeti.Probability.Distributions.Gaussian.Moments
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
 import TauCeti.Probability.Moments.Variance
+import Mathlib.Topology.Separation.CompletelyRegular
 
 /-!
 # Wasserstein distances to Gaussian laws on the real line

@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.SatoTate.Hodge.Condition
 
 import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
 import TauCeti.NumberTheory.SatoTate.Torus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Hodge circle of weight one

@@ -10,6 +10,10 @@ public import TauCeti.Algebra.Module.Lattice.ElementaryDivisors
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.Algebra.Module.Submodule.Quotient.Diagonal
 import TauCeti.Algebra.Order.Group.Multiset
+import TauCeti.Algebra.Module.Submodule.Quotient.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Recovering relative elementary divisors from the two lattice quotients

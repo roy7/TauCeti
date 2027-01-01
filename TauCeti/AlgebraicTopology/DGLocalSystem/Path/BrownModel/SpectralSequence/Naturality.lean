@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Homology
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Homology
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.SpectralSequence.Fibration
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.SpectralSequence.SecondPage
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Cubical.Serre
+import TauCeti.AlgebraicTopology.Singular.Fibration.Cubical.Serre
+import TauCeti.AlgebraicTopology.Singular.Fibration.MooreReplacement
 
 /-!
 # Naturality of Brown's theorem on spectral sequences

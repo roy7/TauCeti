@@ -10,7 +10,7 @@ public import TauCeti.Algebra.Category.CommAlgCat.TensorModule
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.RingPair
-public import TauCeti.RingTheory.WittVector.Ideal.Basic
+import TauCeti.RingTheory.WittVector.Ideal.Basic
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.AdicCompletion
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.BaseChange
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.ExtendScalars
@@ -23,6 +23,9 @@ import TauCeti.RingTheory.Valuation.AdicSeparated
 import TauCeti.RingTheory.WittVector.Ideal.Tensor.Reduction
 import TauCeti.RingTheory.WittVector.Ideal.Tensor.Regular
 import TauCeti.RingTheory.WittVector.Tensor.Regular
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # From almost coefficients to period coefficients

@@ -14,6 +14,7 @@ import Mathlib.FieldTheory.Finite.Extension
 import Mathlib.Tactic.Ring
 import TauCeti.Algebra.Algebra.Basic
 import TauCeti.FieldTheory.Finite.Minpoly.Orbit
+import TauCeti.FieldTheory.Finite.FrobeniusFixed
 
 /-!
 # Singer's perfect difference sets

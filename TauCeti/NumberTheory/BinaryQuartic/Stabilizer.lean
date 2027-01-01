@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.BinaryQuartic.Projective
 public import TauCeti.GroupTheory.GroupAction.Orbit.Mass
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Card
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Stabilizer weights of integral binary quartics

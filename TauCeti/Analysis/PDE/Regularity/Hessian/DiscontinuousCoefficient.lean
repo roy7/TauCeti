@@ -13,6 +13,7 @@ import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Lp
 import TauCeti.Analysis.Sobolev.Wkp.NormRpow
 import TauCeti.MeasureTheory.Function.Lp.Dilation
 import TauCeti.MeasureTheory.Measure.Haar.Average
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # `W^{2,p}` regularity fails for a discontinuous coefficient

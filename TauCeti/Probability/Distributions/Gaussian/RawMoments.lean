@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.OddMoments
-public import TauCeti.Probability.Distributions.Gaussian.MixedMoments
+import TauCeti.Probability.Distributions.Gaussian.OddMoments
+import TauCeti.Probability.Distributions.Gaussian.MixedMoments
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Probability.Distributions.Gaussian.Fernique
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Noncentered Gaussian mixed moments

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.CyclicCohomology.Normalized.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 public import Mathlib.Data.ZMod.Defs
 public import Mathlib.LinearAlgebra.DFinsupp
 public import TauCeti.Data.DFinsupp.ExtendDomain

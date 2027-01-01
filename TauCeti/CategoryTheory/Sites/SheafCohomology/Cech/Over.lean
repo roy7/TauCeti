@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.DifferentialTransport
-public import TauCeti.CategoryTheory.Abelian.Injective.Resolution.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.DifferentialTransport
+import TauCeti.CategoryTheory.Abelian.Injective.Resolution.Basic
 public import TauCeti.CategoryTheory.Sites.Over.Basic
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.SecondPage
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Over
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.FirstDifferential
+public import TauCeti.CategoryTheory.Sites.Over.Abelian
 
 /-!
 # The Čech-to-cohomology spectral sequence of a covering of an object

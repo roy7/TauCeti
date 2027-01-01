@@ -5,10 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.MultivariateT.Marginal
+import TauCeti.Probability.Distributions.MultivariateT.Marginal
 import TauCeti.Probability.Distributions.StudentT.Moments
 public import TauCeti.Probability.Moments.Covariance.Basic
 import Mathlib.Analysis.Matrix.PosDef
+public import TauCeti.Probability.Distributions.MultivariateT.Basic
+import TauCeti.Probability.Distributions.Affine
+import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Moments of multivariate t laws

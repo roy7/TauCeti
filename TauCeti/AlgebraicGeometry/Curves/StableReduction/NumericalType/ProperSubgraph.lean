@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.IntersectionForm
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.IntersectionForm
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
 import TauCeti.Data.Int.MulEqTwo
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Proper subgraphs of `(-2)`-indices in a numerical type

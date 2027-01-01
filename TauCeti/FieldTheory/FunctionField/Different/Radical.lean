@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Different.Derivative
+import TauCeti.FieldTheory.FunctionField.Different.Derivative
 public import TauCeti.FieldTheory.FunctionField.Different.Divisor
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Radical
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Radical
 import TauCeti.FieldTheory.FunctionField.Different.Tower
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 -- Proof-only: the ramification index is at most the degree of the extension.
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Independence
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Eisenstein
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The different of a radical extension `y ^ n = u`

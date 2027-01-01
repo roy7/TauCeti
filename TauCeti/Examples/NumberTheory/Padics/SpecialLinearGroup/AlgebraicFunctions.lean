@@ -7,6 +7,9 @@ module
 
 import TauCeti.NumberTheory.Padics.SpecialLinearGroup.AlgebraicFunctions
 import TauCeti.NumberTheory.Padics.SpecialLinearGroup.FirstCongruence
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Regression examples: algebraic functions on the first congruence subgroup of `SL₂(ℤ_p)`

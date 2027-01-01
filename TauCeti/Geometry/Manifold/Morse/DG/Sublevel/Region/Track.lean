@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Parametrized
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Parametrized
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Continuation cocycles of regions along a homotopy of evaluation maps

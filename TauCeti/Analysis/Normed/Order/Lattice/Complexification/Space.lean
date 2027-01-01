@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Order.Lattice.Complexification.Basic
+import TauCeti.Analysis.Normed.Order.Lattice.Complexification.Basic
 import TauCeti.Analysis.Normed.Order.Lattice.Basic
 import TauCeti.Algebra.Order.Module.Lattice
 import Mathlib.Analysis.Normed.Module.Normalize
+import TauCeti.Analysis.Normed.Order.Lattice.Power.Complex
+public import TauCeti.Analysis.Normed.Order.Lattice.Power.Basic
+public import TauCeti.Analysis.Normed.Module.Complexification
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Complex Banach lattices

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.CriticalLevel
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.CriticalLevel
 public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Homology
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Fundamental chains of a Latour cell relative to its lower part

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic
-public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Regularity
+import TauCeti.Geometry.Manifold.DeRham.Harmonic
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Regularity
+public import TauCeti.Geometry.Manifold.Riemannian.L2Form.HodgeDecomposition
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The harmonic projection on a compact Riemannian manifold

@@ -6,15 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisCohomology.EvensNorm
-public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.CupNorm
-public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Transfer
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.CupNorm
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Transfer
 public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Class
-public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.QuadraticExtension
+import TauCeti.LinearAlgebra.QuadraticForm.Transfer.QuadraticExtension
 
 import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Evens.Kummer.Value
 import TauCeti.FieldTheory.Separable.PrimeDegree
 import TauCeti.NumberTheory.HilbertSymbol.ExtensionNorm
+public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 
 /-!
 # The Stiefel–Whitney classes of the trace forms of a quadratic extension

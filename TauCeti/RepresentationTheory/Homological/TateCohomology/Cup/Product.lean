@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.NegOnePow
+import TauCeti.Algebra.Ring.NegOnePow
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.ZeroLeft
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.DimensionShift
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Tate cup product in all bidegrees

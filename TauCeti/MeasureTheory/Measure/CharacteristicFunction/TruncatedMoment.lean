@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
-public import TauCeti.Analysis.Asymptotics.RegularVariation.TruncatedMoment
+import TauCeti.Analysis.Asymptotics.RegularVariation.TruncatedMoment
 import TauCeti.Analysis.Bochner.CharFun.Basic
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Slope
 import TauCeti.Analysis.SpecialFunctions.Exp.ImaginaryTaylor
 import TauCeti.Probability.Distributions.Pareto.Basic
 import TauCeti.Probability.Moments.PowerTail
+public import TauCeti.MeasureTheory.Integral.TruncatedMoment
+public import TauCeti.Analysis.Asymptotics.RegularVariation.Basic
 
 /-!
 # Characteristic functions and truncated second moments

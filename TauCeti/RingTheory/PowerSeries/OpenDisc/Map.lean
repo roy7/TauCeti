@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Map
+import TauCeti.RingTheory.PowerSeries.Map
 public import TauCeti.RingTheory.PowerSeries.OpenDisc.Taylor
 import TauCeti.Topology.UniformSpace.AbstractCompletion
+import TauCeti.RingTheory.PowerSeries.OpenDisc.Eval
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Map
+import TauCeti.RingTheory.PowerSeries.Basic
 
 /-!
 # Bounded coefficient maps on power series on an open disc

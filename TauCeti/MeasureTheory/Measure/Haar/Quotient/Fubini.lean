@@ -13,6 +13,8 @@ import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 -- Proof-only: the isomorphism of quotients induced by an isomorphism of topological groups.
 import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+import TauCeti.MeasureTheory.Measure.Haar.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Periodic
 
 /-!
 # Change of variables and Fubini for means over compact quotients

@@ -10,6 +10,8 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Matsumot
 public import TauCeti.RingTheory.DennisStein.SymbolGroup
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Semilocal
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Dennis–Stein presentation of `K₂` of a field

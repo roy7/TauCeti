@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Order.Filter.CardinalInter
 public import Mathlib.SetTheory.Cardinal.Cofinality.Basic
-public import TauCeti.Order.Filter.Ultrafilter
+import TauCeti.Order.Filter.Ultrafilter
+public import Mathlib.Order.Filter.Ultrafilter.Defs
 
 /-!
 # Completeness of an ultrafilter

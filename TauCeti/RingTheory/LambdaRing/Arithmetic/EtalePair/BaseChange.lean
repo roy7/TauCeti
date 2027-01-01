@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.FiberedCategory.Opposite
+import TauCeti.CategoryTheory.FiberedCategory.Opposite
 public import TauCeti.RingTheory.LambdaRing.Arithmetic.EtalePair.Basic
 public import TauCeti.RingTheory.TensorProduct.Along
+public import Mathlib.CategoryTheory.FiberedCategory.Cocartesian
+public import Mathlib.CategoryTheory.FiberedCategory.Fibered
 
 /-!
 # Base change and Adams twists of étale algebras over `Λ`-rings

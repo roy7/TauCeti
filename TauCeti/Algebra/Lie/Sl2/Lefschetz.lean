@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.Associative
-public import TauCeti.LinearAlgebra.Eigenspace.Finite
+import TauCeti.Algebra.Lie.Sl2.Associative
+import TauCeti.LinearAlgebra.Eigenspace.Finite
 import TauCeti.LinearAlgebra.Eigenspace.Anticommute
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Powers of the raising operator between opposite eigenspaces

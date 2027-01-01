@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
-public import TauCeti.Geometry.Lie.Subgroup.Quotient.OrbitProjection
+import TauCeti.Geometry.Lie.Subgroup.Quotient.OrbitProjection
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.Fibration
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.Connection
+public import TauCeti.Geometry.Lie.Subgroup.Quotient
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Submersion
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Sternberg form on the orbit bundle of cotangent reduction

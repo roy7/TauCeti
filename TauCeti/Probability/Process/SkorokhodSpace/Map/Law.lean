@@ -12,6 +12,7 @@ import TauCeti.MeasureTheory.Measure.Tight.Basic
 import TauCeti.Probability.Process.SkorokhodSpace.Complete
 import TauCeti.Probability.Process.SkorokhodSpace.FiniteDimensional
 import TauCeti.Probability.Process.SkorokhodSpace.Measurable
+import TauCeti.Probability.Process.SkorokhodSpace.Separable
 
 /-!
 # Laws of càdlàg paths in a subspace of a larger state space

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.D4.Tripled.GroupScheme
+import TauCeti.Algebra.GroupWithZero.Units.Basic
 
 /-!
 # The centralizer of the tripled type-D₄ weight torus

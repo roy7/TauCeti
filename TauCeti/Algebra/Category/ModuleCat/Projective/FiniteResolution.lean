@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.ProjectiveDimension
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.ProjectiveDimension
 public import TauCeti.CategoryTheory.Exact.Resolution.ProjectiveResolution
+public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.RingTheory.Noetherian.Defs
 
 /-!
 # Finite projective resolutions of modules of finite projective dimension

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
-public import TauCeti.LinearAlgebra.Dimension.Prod
-public import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.LinearAlgebra.Dimension.Prod
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 import TauCeti.LinearAlgebra.Prod
+import TauCeti.Algebra.Module.LinearMap.Index
+import TauCeti.LinearAlgebra.Quotient.Prod
 
 /-!
 # Involutions and the doubling of kernels, cokernels and indices

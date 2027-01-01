@@ -12,10 +12,11 @@ public import Mathlib.CategoryTheory.Functor.OfSequence
 public import Mathlib.CategoryTheory.ObjectProperty.ColimitsOfShape
 public import Mathlib.CategoryTheory.ObjectProperty.EpiMono
 public import Mathlib.RingTheory.Finiteness.Basic
-public import TauCeti.LinearAlgebra.FreeModule.Filtration
+import TauCeti.LinearAlgebra.FreeModule.Filtration
 
 import TauCeti.Algebra.DirectSum.Module
 import TauCeti.CategoryTheory.Limits.Preserves.NatTrans
+public import Mathlib.LinearAlgebra.FreeModule.Basic
 
 /-!
 # Colimits of modules

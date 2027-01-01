@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Node.ExceptionalFiber
-public import TauCeti.RingTheory.Node.PlaneCurve
-public import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.Node.ExceptionalFiber
+import TauCeti.RingTheory.Node.PlaneCurve
+import TauCeti.RingTheory.RegularLocalRing.Basic
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
 import TauCeti.RingTheory.Smooth.Regular
+public import TauCeti.RingTheory.Ideal.AffineBlowup.Basic
+import TauCeti.RingTheory.LocalRing.Coordinates
+public import TauCeti.RingTheory.LocalRing.Hessian
+import TauCeti.RingTheory.LocalRing.Quotient
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.RingTheory.Etale.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The tangent cone of a node

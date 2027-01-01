@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.LowerCentralSeries
-public import TauCeti.LinearAlgebra.Basis.Basic
+import TauCeti.Algebra.Lie.LowerCentralSeries
+import TauCeti.LinearAlgebra.Basis.Basic
+public import Mathlib.Algebra.Lie.Nilpotent
 
 /-!
 # Bases of Lie algebras with the nesting property

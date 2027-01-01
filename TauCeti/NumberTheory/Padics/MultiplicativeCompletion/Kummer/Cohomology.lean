@@ -17,6 +17,7 @@ import all TauCeti.Algebra.Category.ModuleCat.Tower.Basic
 import all TauCeti.Algebra.Category.ModuleCat.Tower.AddCommGroup
 import all TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 import all TauCeti.RepresentationTheory.Homological.ContCohomology.RestrictScalars
+import TauCeti.Topology.Algebra.Group.Neighborhood
 
 /-!
 # Continuous p-adic Kummer theory

@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.SchwartzSpace.LittlewoodPaley
-public import TauCeti.Analysis.Distribution.TemperedDistribution.HomogeneousLittlewoodPaley
-public import TauCeti.Analysis.Distribution.TemperedDistribution.LittlewoodPaley
+import TauCeti.Analysis.Distribution.SchwartzSpace.LittlewoodPaley
+import TauCeti.Analysis.Distribution.TemperedDistribution.HomogeneousLittlewoodPaley
+import TauCeti.Analysis.Distribution.TemperedDistribution.LittlewoodPaley
 public import TauCeti.Analysis.Distribution.TemperedDistribution.RieszDerivBlock
-public import TauCeti.Analysis.Distribution.TemperedDistribution.VanishingAtLowFrequencies
-public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
+import TauCeti.Analysis.Distribution.TemperedDistribution.VanishingAtLowFrequencies
+import TauCeti.Analysis.PDE.HeatKernel.Semigroup
 public import TauCeti.Analysis.PDE.HeatKernel.TemperedDistribution
 import Mathlib.Analysis.Fourier.Convolution
 import TauCeti.Analysis.Bochner.Fourier.Nonneg
@@ -25,6 +25,8 @@ import TauCeti.Analysis.PDE.HeatKernel.Derivatives
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Analysis.SpecialFunctions.Gaussian.Basic
 import TauCeti.Data.Int.Interval
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The heat flow of frequency-localized functions

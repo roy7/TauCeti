@@ -12,6 +12,7 @@ public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
 import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.HolomorphicChart
 import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
 import TauCeti.Geometry.Symplectic.JHolomorphic.RealChart
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
 
 /-!
 # The linearized Floer operator at the end of a PSS plane in a manifold

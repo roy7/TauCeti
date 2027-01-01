@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recoupling.SixJ
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recoupling.SixJ
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recoupling.Pentagon
+public import TauCeti.RepresentationTheory.SU2.ClebschGordan.SixJ.Basic
 
 /-!
 # The Biedenharn–Elliott identity

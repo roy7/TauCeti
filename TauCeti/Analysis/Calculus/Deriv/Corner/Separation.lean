@@ -5,10 +5,11 @@ Authors: Ayush Khaitan, Riccardo Brasca
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Deriv.Basic
-public import TauCeti.Analysis.Normed.Module.Ray
+import TauCeti.Analysis.Calculus.Deriv.Basic
+import TauCeti.Analysis.Normed.Module.Ray
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Separation of arcs at a corner

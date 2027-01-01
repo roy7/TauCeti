@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.ModuleTopology.Basic
+import TauCeti.RingTheory.Huber.ModuleTopology.Basic
 
 import Mathlib.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.Finiteness.Tower
+public import TauCeti.RingTheory.Huber.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Separatedness and closed submodules of finite modules over a Huber ring

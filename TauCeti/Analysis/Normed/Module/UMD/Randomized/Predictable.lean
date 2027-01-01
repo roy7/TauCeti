@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Symmetrization
-public import TauCeti.Probability.Martingale.Transform.Predictable
-public import TauCeti.Probability.RandomSums.Norm.Rademacher
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.Symmetrization
+import TauCeti.Probability.Martingale.Transform.Predictable
+import TauCeti.Probability.RandomSums.Norm.Rademacher
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.Probability.ConditionalProbability
 import TauCeti.Probability.Martingale.Difference.Adapted
 import TauCeti.Probability.RandomSums.Norm.Realification
 import TauCeti.Probability.RandomSums.UnitRandomization
+public import TauCeti.Probability.Martingale.Transform.Basic
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+import TauCeti.Probability.Martingale.Difference.OnCover
+public import TauCeti.Probability.Martingale.OnCover
+public import TauCeti.Probability.RandomSums.Norm
+public import TauCeti.Probability.Distributions.Rademacher.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Predictable contractions via randomized martingale bounds

@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Algebra.Group.Action.Sigma
 public import Mathlib.Order.Sigma
-public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.OrderedMap
-public import TauCeti.Topology.CWComplex.Classical.FreeAction
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.OrderedMap
+import TauCeti.Topology.CWComplex.Classical.FreeAction
 public import TauCeti.Topology.CWComplex.Classical.OrbitSpace
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.Basic
 
 /-!
 # The CW structures on Milnor's countable join and classifying space

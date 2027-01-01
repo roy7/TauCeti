@@ -7,11 +7,15 @@ module
 
 public import Mathlib.NumberTheory.NumberField.ClassNumber
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Above.Basic
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.GlobalArtinMap
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.GlobalArtinMap
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Units.LocalPowers
 import TauCeti.GroupTheory.FiniteAbelian.Generators
 import TauCeti.NumberTheory.NumberField.TotallyPositive
 import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Inertia.Subgroup
+public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Henselian.Basic
+public import Mathlib.FieldTheory.KrullTopology
 
 /-!
 # Finitely many points detect the characters unramified outside a set of places

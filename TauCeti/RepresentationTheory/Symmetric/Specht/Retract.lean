@@ -13,6 +13,10 @@ import TauCeti.RepresentationTheory.BaseChange
 import TauCeti.RepresentationTheory.OfMulAction
 import TauCeti.RepresentationTheory.Symmetric.Specht.Comparison
 import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Idempotent
+import TauCeti.Algebra.MonoidAlgebra.Antipode
+import TauCeti.RepresentationTheory.OfModule
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The complex Specht module as a retract of the regular representation

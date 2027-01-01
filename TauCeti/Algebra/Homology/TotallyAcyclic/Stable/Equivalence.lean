@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Algebra.Homology.GorensteinProjective.CompleteResolution
 public import TauCeti.Algebra.Homology.TotallyAcyclic.Stable.Cycles
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The stable category of Gorenstein-projective modules as a homotopy category

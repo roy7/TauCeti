@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.HolomorphicFrame.Coordinates
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.HolomorphicFrame.Smooth
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.HolomorphicFrame.Coordinates
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.HolomorphicFrame.Smooth
 public import Mathlib.Geometry.Manifold.Diffeomorph
 import TauCeti.Topology.VectorBundle.RestrictScalars
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.HolomorphicFrame.Trivialization
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.MaximalAtlas
+import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The holomorphic bundle of a complex-linear Cauchy–Riemann line operator

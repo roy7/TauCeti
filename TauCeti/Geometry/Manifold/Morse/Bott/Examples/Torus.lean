@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.CircleMappingTorus.Basic
 public import TauCeti.AlgebraicTopology.Singular.Torus.ZLattice
-public import TauCeti.LinearAlgebra.ExteriorPower.Basis
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
 
 /-!
 # The Bott model of `cos θ` on the torus and the homology of the torus

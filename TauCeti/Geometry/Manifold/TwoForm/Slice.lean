@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.TwoForm.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # A two-form on the slices of a family of maps

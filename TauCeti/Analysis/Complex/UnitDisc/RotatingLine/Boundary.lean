@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Analysis.Calculus.Deriv.Polynomial
 public import TauCeti.Algebra.Polynomial.ConjReciprocal
-public import TauCeti.Algebra.Polynomial.Eval.OnSet
-public import TauCeti.Analysis.Complex.PowerSeries.FourierCoeff
+import TauCeti.Algebra.Polynomial.Eval.OnSet
+import TauCeti.Analysis.Complex.PowerSeries.FourierCoeff
 import TauCeti.Analysis.Calculus.Deriv.Polynomial
+public import Mathlib.Analysis.Calculus.DiffContOnCl
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Holomorphic functions on the disc with boundary values on a rotating line

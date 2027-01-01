@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.ModuleTopology
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
 
 import TauCeti.Order.Filter.Pi
 import TauCeti.RingTheory.Ideal.Operations
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 
 /-!
 # Adic topologies and finite module presentations

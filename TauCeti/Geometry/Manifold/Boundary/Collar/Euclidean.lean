@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Local
+import TauCeti.Geometry.Manifold.Boundary.Collar.Local
+import TauCeti.Geometry.Manifold.Boundary.Collar.Basic
+public import TauCeti.Geometry.Manifold.Boundary.Model
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A global collar for the Euclidean half-space

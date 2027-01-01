@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Amplitude.Expansion
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Right quantizations cut off near the diagonal

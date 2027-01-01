@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
 public import Mathlib.Order.LiminfLimsup
 import Mathlib.Topology.Instances.ENNReal.Lemmas
 import TauCeti.Analysis.Normed.Operator.FiniteDimensional
+public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
+public import Mathlib.Analysis.InnerProductSpace.Defs
 
 /-!
 # Approximation numbers under strong convergence

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.ValueDistribution.LogCounting.Basic
+import TauCeti.Analysis.Complex.ValueDistribution.LogCounting.Basic
 public import TauCeti.Analysis.Meromorphic.Counting.Basic
+public import Mathlib.Analysis.Complex.ValueDistribution.LogCounting.Basic
 
 /-!
 # Closed-ball zero counts and logarithmic counting increments

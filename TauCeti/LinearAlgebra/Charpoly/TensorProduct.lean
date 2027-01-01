@@ -8,10 +8,11 @@ module
 public import Mathlib.Algebra.Polynomial.Lifts
 public import Mathlib.LinearAlgebra.Charpoly.Basic
 public import Mathlib.RingTheory.TensorProduct.Finite
-public import TauCeti.LinearAlgebra.Matrix.Kronecker.Charpoly
+import TauCeti.LinearAlgebra.Matrix.Kronecker.Charpoly
 import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 import Mathlib.LinearAlgebra.TensorProduct.Matrix
 import TauCeti.RingTheory.Polynomial.Roots
+public import TauCeti.LinearAlgebra.Matrix.Charpoly.Companion
 
 /-!
 # The characteristic polynomial of a tensor product

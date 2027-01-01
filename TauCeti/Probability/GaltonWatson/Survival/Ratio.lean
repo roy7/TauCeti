@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.Extinction
-public import TauCeti.Probability.GeneratingFunction.Endpoint
+import TauCeti.Probability.GaltonWatson.Extinction
+import TauCeti.Probability.GeneratingFunction.Endpoint
 import TauCeti.MeasureTheory.Measure.Dirac
+public import TauCeti.Probability.GaltonWatson.Process
 
 /-!
 # Ratios of survival probabilities of a Bienaymé–Galton–Watson process

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Augmentation
-public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Grading
+import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Grading
 
 /-!
 # Braided coproduct identities

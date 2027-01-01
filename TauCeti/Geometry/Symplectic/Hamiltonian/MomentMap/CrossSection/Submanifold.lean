@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Coadjoint.Height
-public import TauCeti.Geometry.Manifold.RegularValue.Level.Open
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Basic
+import TauCeti.Geometry.Manifold.RegularValue.Level.Open
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Basic
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Basic
 
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RegularLevel
 import TauCeti.LinearAlgebra.Dual.Annihilator
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Symplectic cross-sections as embedded symplectic submanifolds

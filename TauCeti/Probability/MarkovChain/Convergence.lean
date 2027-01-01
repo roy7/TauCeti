@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Equilibrium
+import TauCeti.Probability.MarkovChain.Equilibrium
 public import TauCeti.Probability.MarkovChain.Invariant
-public import TauCeti.Probability.MarkovChain.Pointwise
+import TauCeti.Probability.MarkovChain.Pointwise
+import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The convergence theorem for irreducible aperiodic chains

@@ -8,10 +8,12 @@ module
 public import Mathlib.Algebra.Polynomial.Laurent
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Corestrict
 public import TauCeti.Algebra.Coalgebra.Comodule.SymmetricAlgebra.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.HilbertIdeal
 import TauCeti.Algebra.Bialgebra.Hom.Basic
 import TauCeti.Algebra.TensorProduct.MapLinear
+public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
+import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # Symmetric algebras of comodules as comodule algebras

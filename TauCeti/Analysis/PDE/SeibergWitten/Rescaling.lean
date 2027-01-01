@@ -9,6 +9,7 @@ public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
 public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
 public import TauCeti.Analysis.PDE.SeibergWitten.QuadraticTwoForm
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Rescaling large-parameter Seiberg–Witten fields to the flat limiting equations

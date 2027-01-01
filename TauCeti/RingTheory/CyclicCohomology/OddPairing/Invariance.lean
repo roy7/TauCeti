@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.Eval.AlgebraMap
-public import TauCeti.LinearAlgebra.Multilinear.Polynomial
+import TauCeti.LinearAlgebra.Multilinear.Polynomial
 public import TauCeti.RingTheory.CyclicCohomology.OddPairing.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
 

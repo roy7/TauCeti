@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.Unitary.Sphere.Orthogonal
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Orthogonal
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Orthogonal
+public import TauCeti.Geometry.Manifold.Instances.Sphere.IsometricSMul
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.MomentMap
+public import TauCeti.Analysis.InnerProductSpace.SpecialOrthogonal
+public import TauCeti.Geometry.Manifold.Instances.Unitary
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Examples: the orthogonal group of the plane acting on the cotangent bundle of the circle

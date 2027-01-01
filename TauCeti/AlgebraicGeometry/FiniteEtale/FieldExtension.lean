@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.SeparableClosure
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
-public import TauCeti.FieldTheory.IntermediateField.FilteredColimit
+import TauCeti.AlgebraicGeometry.FiniteEtale.Basic
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import TauCeti.FieldTheory.IntermediateField.FilteredColimit
 import TauCeti.AlgebraicGeometry.Limits.FieldExtension.Basic
 import Mathlib.RingTheory.Etale.Field
 import TauCeti.AlgebraicGeometry.FiniteEtale.IterateFrobenius
 import TauCeti.AlgebraicGeometry.FiniteEtale.CofilteredLimit
+import TauCeti.AlgebraicGeometry.Limits.BaseChange
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # Finite étale covers descend from algebraic to finite separable field extensions

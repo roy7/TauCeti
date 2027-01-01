@@ -12,6 +12,9 @@ import TauCeti.GroupTheory.Coxeter.DemazureProduct
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Descent
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.ConvexHull
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Dominance
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.Flip
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Bruhat order on extended affine Weyl groups

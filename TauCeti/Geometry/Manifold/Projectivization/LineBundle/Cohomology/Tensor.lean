@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Tensor.Sum
-public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology.Dimension
+import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology.Dimension
+public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology.Sum
 
 /-!
 # Cohomology of a tensor twist of a split projective bundle

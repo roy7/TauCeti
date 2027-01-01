@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.MaximalDiscrepancy
+import TauCeti.Probability.GaltonWatson.MaximalDiscrepancy
 import TauCeti.Examples.Probability.GaltonWatson.LocalLimit.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples: the maximal distance between the height process and the walk of a critical forest

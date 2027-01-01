@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
-public import TauCeti.GroupTheory.GroupAction.Hom
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
+import TauCeti.GroupTheory.GroupAction.Hom
 public import TauCeti.GroupTheory.WildInertialParameter.TwistedCentralizer
 public import TauCeti.RepresentationTheory.Langlands.AdmissibleParameter.Basic
 

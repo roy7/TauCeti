@@ -8,6 +8,9 @@ module
 public import TauCeti.LinearAlgebra.Projectivization.CrossRatio
 public import TauCeti.Topology.Compactification.OnePoint.Division
 import TauCeti.LinearAlgebra.Matrix.Determinant.FinTwo
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The projective cross-ratio of four plane vectors

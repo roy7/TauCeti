@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Completion
 public import Mathlib.Analysis.InnerProductSpace.TensorProduct
-public import TauCeti.Analysis.InnerProductSpace.L2.Product
+import TauCeti.Analysis.InnerProductSpace.L2.Product
 import Mathlib.Analysis.InnerProductSpace.LinearMap
 import Mathlib.Analysis.Normed.Operator.Extend
 import TauCeti.Analysis.Normed.Operator.Completion
+public import TauCeti.MeasureTheory.Function.Lp.Product
 
 /-!
 # `L²` of a product measure is the completed Hilbert tensor product

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Circle.Quotient
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Eigenspace
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Spectrum
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Circle
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Eigenspace
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Spectrum
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Circle
 import TauCeti.Geometry.Manifold.Quotient.Covering
+public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Laplacian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Fourier modes as eigenfunctions of the Laplacian of the circle and its cyclic quotients

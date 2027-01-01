@@ -7,14 +7,14 @@ module
 
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import Mathlib.RepresentationTheory.Rep.Basic
-public import TauCeti.Algebra.BigOperators.AlternatingSum
+import TauCeti.Algebra.BigOperators.AlternatingSum
 public import TauCeti.Algebra.Homology.WordComplex
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Affine
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UnimodularFrame.Basic
-public import TauCeti.LinearAlgebra.Matrix.RowCol
-public import TauCeti.RepresentationTheory.Rep.OfMulAction
-public import TauCeti.RepresentationTheory.Rep.TensorShortExact
+import TauCeti.LinearAlgebra.Matrix.RowCol
+import TauCeti.RepresentationTheory.Rep.OfMulAction
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
 import TauCeti.Algebra.Homology.ChainComplex.Exact
 import TauCeti.Data.List.OfFn
 import TauCeti.LinearAlgebra.Finsupp.Supported

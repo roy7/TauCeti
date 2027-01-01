@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.HeatKernel.Dyadic.Energy
 public import TauCeti.Analysis.PDE.Incompressible.LinearStokes.Heat
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.RestrictIoo
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # An energy estimate in `\dot H^{1/2}` for the linear Stokes system

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
+import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Jet
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.FiberProduct
 import Mathlib.AlgebraicGeometry.Morphisms.Flat

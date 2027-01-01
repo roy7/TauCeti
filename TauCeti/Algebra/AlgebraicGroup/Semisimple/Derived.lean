@@ -5,8 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Semisimple.CommutativeImage
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Perfect
+import TauCeti.Algebra.AlgebraicGroup.Semisimple.CommutativeImage
+import TauCeti.Algebra.AlgebraicGroup.Derived.Perfect
+public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Semisimple groups equal their derived subgroup in characteristic zero

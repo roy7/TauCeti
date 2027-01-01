@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Join
+import TauCeti.Computability.Join
 public import TauCeti.Computability.Problem.Basic
 public import TauCeti.SecondOrderArithmetic.OmegaModels.Basic
 import Mathlib.Data.Fintype.Order

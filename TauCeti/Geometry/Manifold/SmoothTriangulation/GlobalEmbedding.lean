@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Edgewise
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Edgewise
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
 import TauCeti.Topology.MetricSpace.LocalToGlobalInjectivity
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Realization
 
 /-!
 # From starwise injectivity to global secant embeddings

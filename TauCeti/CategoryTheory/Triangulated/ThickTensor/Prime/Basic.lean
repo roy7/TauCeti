@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Order.Filter.Ultrafilter.Defs
 public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Radical
+import TauCeti.CategoryTheory.Monoidal.TensorIdeal
+import TauCeti.CategoryTheory.Monoidal.Subcategory
 
 /-!
 # Prime thick tensor ideals

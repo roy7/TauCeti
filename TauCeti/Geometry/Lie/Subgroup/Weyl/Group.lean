@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Commutative
+import TauCeti.Geometry.Lie.Subgroup.Commutative
 public import TauCeti.Algebra.Group.NormalizerQuotient.Basic
 public import Mathlib.RepresentationTheory.Basic
 import Mathlib.RepresentationTheory.Subrepresentation
 import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Weyl group of a subgroup and its actions

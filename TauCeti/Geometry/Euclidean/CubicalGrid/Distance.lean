@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Basic.Real.Basic
 public import TauCeti.Combinatorics.SimpleGraph.BoxPower
+import Mathlib.Algebra.CharP.Defs
+import Mathlib.Algebra.BigOperators.Ring.Finset
 
 /-!
 # Graph distance in uniform grids of the unit cube

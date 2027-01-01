@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.Adic
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Comap
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.OpenImmersion
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.MorphismSpectral
-public import TauCeti.Topology.Spectral.LocallyProConstructible
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Comap
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.OpenImmersion
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.MorphismSpectral
+import TauCeti.Topology.Spectral.LocallyProConstructible
+import TauCeti.Topology.Spectral.SpectralMap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Quasi-compact morphisms of adic spaces

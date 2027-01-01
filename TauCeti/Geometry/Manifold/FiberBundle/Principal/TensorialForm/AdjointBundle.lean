@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Adjoint
 public import Mathlib.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
 import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
 import TauCeti.Topology.VectorBundle.Trivial
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
+import TauCeti.Geometry.Lie.Adjoint.Smooth
 
 /-!
 # Tensorial forms as forms with values in the adjoint bundle

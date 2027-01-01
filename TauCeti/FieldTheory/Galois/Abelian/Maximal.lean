@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.Abelian.Basic
-public import TauCeti.FieldTheory.Galois.Quotient
-public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import TauCeti.FieldTheory.Galois.Abelian.Basic
+import TauCeti.FieldTheory.Galois.Quotient
+import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.FieldTheory.Galois.FixedField
+public import Mathlib.Topology.Algebra.Group.TopologicalAbelianization
+import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+public import Mathlib.FieldTheory.Galois.Abelian
 
 /-!
 # The maximal abelian extension

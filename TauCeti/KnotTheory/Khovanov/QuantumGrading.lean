@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.GradedAlgebra.Basic
-public import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Graded
+import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Graded
 public import TauCeti.Algebra.DualNumber.Grading
-public import TauCeti.Algebra.Module.GradedModule.Basis
+import TauCeti.Algebra.Module.GradedModule.Basis
 public import TauCeti.Algebra.Module.GradedModule.GradedObject
-public import TauCeti.Algebra.Module.GradedModule.Shift
+import TauCeti.Algebra.Module.GradedModule.Shift
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
-public import TauCeti.Algebra.Module.GradedModule.Trivial
+import TauCeti.Algebra.Module.GradedModule.Trivial
 public import TauCeti.KnotTheory.Khovanov.Frobenius
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The quantum grading of the Khovanov Frobenius algebra

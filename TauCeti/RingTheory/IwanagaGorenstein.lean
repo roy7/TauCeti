@@ -10,15 +10,17 @@ public import Mathlib.Algebra.Field.Opposite
 public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
 public import Mathlib.RingTheory.Ideal.Quotient.Defs
 public import Mathlib.RingTheory.Ideal.Span
-public import TauCeti.Algebra.Module.Injective.DivisionRing
+import TauCeti.Algebra.Module.Injective.DivisionRing
 public import TauCeti.RingTheory.GlobalDimension
-public import TauCeti.RingTheory.Noetherian.MulOpposite
+import TauCeti.RingTheory.Noetherian.MulOpposite
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 import Mathlib.Algebra.Module.Equiv.Opposite
 import Mathlib.RingTheory.Ideal.Quotient.Noetherian
 import TauCeti.Algebra.Homology.Ext.Equivalence
 import TauCeti.RingTheory.GlobalDimension.MulOpposite
 import TauCeti.RingTheory.Regular.InjectiveDimension
+import Mathlib.RingTheory.SimpleModule.WedderburnArtin
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Iwanaga–Gorenstein rings

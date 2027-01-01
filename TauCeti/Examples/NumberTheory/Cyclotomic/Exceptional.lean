@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Exceptional
-public import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
-public import TauCeti.NumberTheory.NumberField.Quadratic.Model
+import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Exceptional
+import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
+import TauCeti.NumberTheory.NumberField.Quadratic.Model
 import TauCeti.NumberTheory.Cyclotomic.Irreducible
 import TauCeti.NumberTheory.Cyclotomic.RootsOfUnity
 import TauCeti.RingTheory.RootsOfUnity.Eighth
+public import Mathlib.Algebra.QuadraticAlgebra.Basic
 
 /-!
 # Checks for exceptional fields

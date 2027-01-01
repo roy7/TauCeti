@@ -13,6 +13,7 @@ import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 import TauCeti.Analysis.Calculus.FDeriv.Div
 import TauCeti.ConsumerTheoryDuality.Shephard
+import TauCeti.ConsumerTheoryDuality.Duality
 
 /-!
 # Worked example: Cobb–Douglas utility

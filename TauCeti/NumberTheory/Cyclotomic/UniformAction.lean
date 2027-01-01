@@ -6,9 +6,11 @@ Authors: Codex
 module
 
 public import Mathlib.Algebra.Ring.Action.Invariant
-public import TauCeti.NumberTheory.Cyclotomic.CyclotomicCharacter
-public import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.NumberTheory.Cyclotomic.CyclotomicCharacter
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
 public import TauCeti.Topology.Algebra.UniformMulAction
+public import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-!
 # Cyclotomic characters on completions and their integer rings

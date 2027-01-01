@@ -10,6 +10,11 @@ public import TauCeti.Algebra.AlgebraicGroup.Dynamic.CompleteReducibility
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.CrossedCocycle.Basic
 public import TauCeti.GroupTheory.CrossedCocycle.Splitting
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.SemidirectProduct
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Parabolic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Semisimple crossed cocycles

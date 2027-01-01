@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Incidence.FiniteDimensional
+import TauCeti.Analysis.Calculus.Incidence.FiniteDimensional
 import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 import Mathlib.MeasureTheory.Measure.Haar.Basic
 import Mathlib.Topology.MetricSpace.Thickening
 import TauCeti.Analysis.Calculus.BumpFunction.DerivativeApproximation
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Coprod
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Group.Measure
+import Mathlib.RingTheory.Finiteness.Prod
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Graphs transverse to a linear subspace

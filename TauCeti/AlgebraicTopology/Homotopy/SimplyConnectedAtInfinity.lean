@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Compactness.SigmaCompact
-public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
-public import TauCeti.Topology.Homotopy.AddCircle
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.Topology.Homotopy.AddCircle
 public import TauCeti.Topology.Homotopy.Proper
-public import TauCeti.Topology.Homotopy.Trans
+import TauCeti.Topology.Homotopy.Trans
 import TauCeti.Topology.Homotopy.StarConvexComplement
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Simple connectivity at infinity

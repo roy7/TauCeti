@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.FDRep
-public import TauCeti.Algebra.Category.FGModuleCat.Pivotal
-public import TauCeti.CategoryTheory.Action.Pivotal
+import TauCeti.Algebra.Category.FGModuleCat.Pivotal
+import TauCeti.CategoryTheory.Action.Pivotal
+public import TauCeti.Algebra.Category.FGModuleCat.Rigid
+import TauCeti.CategoryTheory.Action.Rigid
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Symmetric
+public import Mathlib.LinearAlgebra.Trace
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The standard spherical structure on finite-dimensional representations

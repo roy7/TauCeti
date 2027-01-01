@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ModularLambda.QExpansion
-public import TauCeti.NumberTheory.ModularForms.ModularLambda.WeakForm
+import TauCeti.NumberTheory.ModularForms.ModularLambda.QExpansion
+import TauCeti.NumberTheory.ModularForms.ModularLambda.WeakForm
 public import TauCeti.RingTheory.LaurentSeries.CoeffSubfield
 import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Gamma.Two
 import TauCeti.RingTheory.LaurentSeries.PolynomialPart
+public import TauCeti.NumberTheory.ModularForms.ModularLambda.Basic
+public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
+import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The ring of weakly holomorphic modular functions on `Γ(2)`

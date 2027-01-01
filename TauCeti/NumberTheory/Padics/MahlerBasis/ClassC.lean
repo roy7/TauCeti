@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import TauCeti.NumberTheory.Padics.MahlerBasis.Basic
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
 import TauCeti.NumberTheory.Padics.Basic
 
 /-!

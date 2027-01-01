@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGNerve.Basic
-public import TauCeti.CategoryTheory.DG.Transport
+import TauCeti.CategoryTheory.DG.Transport
 public import TauCeti.AlgebraicTopology.DoldKan.Cochain
 public import TauCeti.AlgebraicTopology.DoldKan.Simplices
 public import TauCeti.AlgebraicTopology.Quasicategory.RightMappingSpace
 import TauCeti.Data.Finset.Basic
-import TauCeti.Order.Interval.Finset.Fin
+public import TauCeti.Order.Interval.Finset.Fin
 
 /-!
 # Right mapping spaces of the differential graded nerve

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
 public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
 
 /-!
 # Determinant square classes of orthogonal transformations

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Complete
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Elementary
+import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Complete
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Elementary
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Algebra
 import TauCeti.RingTheory.GradedAlgebra.DirectSum
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous

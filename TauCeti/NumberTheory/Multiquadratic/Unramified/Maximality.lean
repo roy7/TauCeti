@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Hom
-public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Ramification
-public import TauCeti.NumberTheory.Multiquadratic.Unramified.Basic
-public import TauCeti.NumberTheory.Multiquadratic.Unramified.Subfields
+import TauCeti.Algebra.Algebra.Hom
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Ramification
+import TauCeti.NumberTheory.Multiquadratic.Unramified.Basic
+import TauCeti.NumberTheory.Multiquadratic.Unramified.Subfields
 import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Subfactorization
 import TauCeti.NumberTheory.NumberField.ExistsRamified
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Basic
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Construction
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Factorization
+public import Mathlib.FieldTheory.Galois.Abelian
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.RingTheory.Unramified.Locus
 
 /-!
 # Maximality of the candidate genus field

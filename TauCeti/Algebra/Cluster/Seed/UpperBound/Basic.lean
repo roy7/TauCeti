@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.Seed.Laurent.Basic
+import TauCeti.Algebra.Cluster.Seed.Laurent.Basic
 public import TauCeti.Algebra.Cluster.Seed.Reindex
-public import TauCeti.Algebra.Cluster.Seed.Word
+import TauCeti.Algebra.Cluster.Seed.Word
 public import TauCeti.Algebra.Cluster.UpperBound.Lattice
 
 /-!

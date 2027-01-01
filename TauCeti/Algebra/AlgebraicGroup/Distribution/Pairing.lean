@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Bialgebra.Primitive
-public import TauCeti.Algebra.AlgebraicGroup.Distribution.FirstOrder
+import TauCeti.Algebra.AlgebraicGroup.Distribution.FirstOrder
 public import TauCeti.Algebra.AlgebraicGroup.Distribution.HopfAlgebra
-public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Monoidal
+import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Monoidal
 public import TauCeti.Algebra.HopfAlgebra.SkewHopfPairing
+public import TauCeti.Algebra.Coalgebra.Comodule.Dual
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
 
 /-!
 # The Hopf pairing of distributions with functions

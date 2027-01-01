@@ -11,6 +11,7 @@ public import TauCeti.Algebra.Homology.Ext.Total
 public import TauCeti.RingTheory.Extension.SquareZero.BaerSum
 public import TauCeti.RingTheory.Extension.SquareZero.Pushout
 import TauCeti.Algebra.Homology.Ext.SignComm
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # The degree-two Ext classes of a square-zero extension

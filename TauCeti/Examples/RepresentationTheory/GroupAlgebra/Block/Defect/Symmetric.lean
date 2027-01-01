@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectGroup.Principal
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.TraceMinimality
-public import TauCeti.GroupTheory.Perm.FinThree.Complement
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectGroup.Principal
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.TraceMinimality
+import TauCeti.GroupTheory.Perm.FinThree.Complement
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Defect.Basic
-public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.NormalPSubgroup
+import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.NormalPSubgroup
+public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Basic
+public import Mathlib.GroupTheory.SpecificGroups.Alternating
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The defects of the blocks of `S₃`, and the normal `p`-subgroup route

@@ -7,9 +7,13 @@ module
 
 public import TauCeti.Algebra.Group.CrossedHom
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
 import Mathlib.NumberTheory.Multiplicity
 import TauCeti.NumberTheory.Padics.RingHoms
+public import TauCeti.NumberTheory.Padics.PrincipalUnits
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Crossed homomorphisms of pro-`p` groups into `ℤ_p` along the lower `p`-series

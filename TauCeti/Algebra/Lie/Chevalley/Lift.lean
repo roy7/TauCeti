@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Chevalley.Serre
+import TauCeti.Algebra.Lie.Chevalley.Serre
 import TauCeti.Algebra.Lie.BaseChange.Hom
 import TauCeti.Algebra.Lie.ExtendIdeal
+import TauCeti.Algebra.Lie.Chevalley.Reductive
+public import TauCeti.Algebra.Lie.Chevalley.Basic
+public import TauCeti.Algebra.Lie.Presentation.Serre
+public import Mathlib.LinearAlgebra.RootSystem.CartanMatrix
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Homomorphisms out of a Chevalley Lie algebra over a field of characteristic zero

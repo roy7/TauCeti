@@ -14,6 +14,8 @@ import TauCeti.NumberTheory.DiophantineApproximation.Roth.Auxiliary.NumberField
 import TauCeti.NumberTheory.DiophantineApproximation.Roth.IndexEstimate
 import TauCeti.NumberTheory.DiophantineApproximation.Roth.KeyInequality.NumberField
 import TauCeti.NumberTheory.DiophantineApproximation.Roth.Parameters
+import TauCeti.Algebra.Order.Antidiag.Finsupp.Equiv
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Roth's theorem over a number field

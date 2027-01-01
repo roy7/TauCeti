@@ -7,9 +7,12 @@ module
 
 public import Mathlib.RepresentationTheory.Equiv
 public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Representation
-public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.Projection
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Hom
-public import TauCeti.Algebra.AlgebraicGroup.Representation.TensorProduct
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.Projection
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Hom
+import TauCeti.Algebra.AlgebraicGroup.Representation.TensorProduct
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.Comodule
+public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.Basic
+import TauCeti.Algebra.Bialgebra.Hom.Basic
 
 /-!
 # Maps of representations of a split extension that respect only the normal subgroup

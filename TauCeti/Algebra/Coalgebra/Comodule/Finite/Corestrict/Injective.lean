@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.EssImage
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.EssImage
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 import TauCeti.CategoryTheory.Functor.EpiMono
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Surjective
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Transport
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Exact
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Detecting coalgebra inclusions by corestriction

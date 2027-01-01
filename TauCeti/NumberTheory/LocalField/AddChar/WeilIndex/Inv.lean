@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.AddChar.WeilIndex.Norm
-public import TauCeti.NumberTheory.LocalField.AddChar.WeilIndex.OrthogonalSum
+import TauCeti.NumberTheory.LocalField.AddChar.WeilIndex.Norm
+import TauCeti.NumberTheory.LocalField.AddChar.WeilIndex.OrthogonalSum
+public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalSum
+public import TauCeti.NumberTheory.LocalField.AddChar.WeilIndex
 
 /-!
 # The Weil index of the negative of a form is the inverse

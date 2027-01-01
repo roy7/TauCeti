@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearMap.Splitting
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.LinearAlgebra.BilinearMap.Splitting
+import TauCeti.RepresentationTheory.Subrepresentation
+public import TauCeti.RepresentationTheory.Intertwining
 
 /-!
 # Equivariant splitting along a perfect pairing

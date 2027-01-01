@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
-public import TauCeti.Algebra.Polynomial.ZeroSumFree
-public import TauCeti.RingTheory.Congruence.Nat
+import TauCeti.Algebra.Polynomial.ZeroSumFree
+import TauCeti.RingTheory.Congruence.Nat
 public import TauCeti.RingTheory.Congruence.Saturated
+public import Mathlib.RingTheory.Ideal.NatInt
 
 /-! # The prime spectrum of a quotient by a congruence
 

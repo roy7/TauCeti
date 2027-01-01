@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Plumbing.Covector.Completed
-public import TauCeti.Algebra.Homology.SquareZero
+import TauCeti.Algebra.Homology.SquareZero
 public import TauCeti.LowDimTopology.Plumbing.OneVertex
 import Mathlib.Algebra.CharP.Two
 import Mathlib.Order.Filter.AtTopBot.Basic
 import TauCeti.RingTheory.PowerSeries.Zigzag.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.Archimedean.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The lattice complex of one vertex, and the completed lattice homology of the `(-1)`-framed vertex

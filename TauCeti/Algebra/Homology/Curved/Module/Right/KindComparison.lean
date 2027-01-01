@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Filtration
+import TauCeti.Algebra.Homology.Curved.Module.Right.Filtration
 public import TauCeti.Algebra.Homology.Curved.Module.Right.FirstKind
-public import TauCeti.Algebra.Homology.Curved.Module.Right.GlobalDimension
+import TauCeti.Algebra.Homology.Curved.Module.Right.GlobalDimension
 
 import Mathlib.RingTheory.SimpleModule.WedderburnArtin
 import TauCeti.Algebra.Homology.DG.Module.Right.Truncation
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Acyclic modules of the first and second kind at curvature zero

@@ -5,11 +5,15 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Limits.Descent
+import TauCeti.AlgebraicGeometry.Limits.Descent
 public import TauCeti.FieldTheory.IntermediateField.TensorSquare
 import TauCeti.AlgebraicGeometry.Limits.FieldExtension.DirectedUnion
-import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 import TauCeti.CategoryTheory.MorphismProperty.Limits
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+import Mathlib.AlgebraicGeometry.QuasiAffine
+public import Mathlib.AlgebraicGeometry.Morphisms.Affine
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite stages of algebraic field extensions

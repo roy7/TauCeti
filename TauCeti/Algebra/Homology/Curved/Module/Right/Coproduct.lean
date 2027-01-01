@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Abelian
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Homotopy
+import TauCeti.Algebra.Homology.Curved.Module.Right.Abelian
+import TauCeti.Algebra.Homology.Curved.Module.Right.Homotopy
 public import TauCeti.Algebra.Module.GradedModule.DirectSum
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 
 import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
+public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Basic
 
 /-!
 # Coproducts of curved differential graded right modules

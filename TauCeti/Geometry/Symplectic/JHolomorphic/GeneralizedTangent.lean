@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.Complex.RiemannSurface.LocalMultiplicity
 public import TauCeti.Analysis.Normed.Operator.LeadingFactor
 public import TauCeti.Geometry.Manifold.VectorBundle.Subbundle
-public import TauCeti.Geometry.Symplectic.JHolomorphic.RiemannSurface
+import TauCeti.Geometry.Symplectic.JHolomorphic.RiemannSurface
 import TauCeti.Analysis.Complex.LeadingFactor
 import TauCeti.Analysis.Complex.RiemannSurface.Degree
 import TauCeti.Analysis.Complex.RiemannSurface.IdentityTheorem
@@ -24,6 +24,9 @@ import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
 import TauCeti.Topology.VectorBundle.Pullback
+public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The generalized tangent bundle and critical point orders of a pseudoholomorphic curve

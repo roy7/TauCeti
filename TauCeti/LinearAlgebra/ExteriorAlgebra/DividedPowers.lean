@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.CliffordAlgebra.Even
 public import Mathlib.LinearAlgebra.ExteriorAlgebra.Basic
 public import TauCeti.Algebra.Algebra.PairingDividedPower
 public import TauCeti.LinearAlgebra.ExteriorAlgebra.Even
-public import TauCeti.RingTheory.DividedPowers.RegularFactorial
+import TauCeti.RingTheory.DividedPowers.RegularFactorial
 import Mathlib.Algebra.Module.Torsion.Free
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Conjugation
@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.ExteriorAlgebra.AlgebraMapInv
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.RingTheory.DividedPowers.Induced
+public import Mathlib.RingTheory.DividedPowers.Basic
 
 /-!
 # Divided powers on the even part of an exterior algebra

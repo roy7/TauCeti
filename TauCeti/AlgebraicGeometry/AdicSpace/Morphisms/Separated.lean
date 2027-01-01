@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.Diagonal
-public import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.WeaklyFiniteType
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Diagonal
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.Diagonal
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.WeaklyFiniteType
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Diagonal
+public import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.Basic
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Adic
 
 /-!
 # Separated morphisms of adic spaces

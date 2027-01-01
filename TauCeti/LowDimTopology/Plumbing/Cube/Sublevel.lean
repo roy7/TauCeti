@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Plumbing.Cube.Generator
-public import TauCeti.LowDimTopology.Plumbing.Weight.Sublevel
+import TauCeti.LowDimTopology.Plumbing.Weight.Sublevel
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Characteristic-weight sublevels of plumbing cubes

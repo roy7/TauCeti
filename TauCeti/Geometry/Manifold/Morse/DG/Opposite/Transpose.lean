@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.Coefficients
-public import TauCeti.Algebra.Homology.DG.Twisted.Invertible
-public import TauCeti.Algebra.Homology.DG.Twisted.Map
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
+import TauCeti.Algebra.Homology.DG.Twisted.Invertible
+import TauCeti.Algebra.Homology.DG.Twisted.Map
+import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
 public import TauCeti.Geometry.Manifold.Morse.DG.Opposite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The twisted complex of `-f` is the transposed twisted complex of `f`

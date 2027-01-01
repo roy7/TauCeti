@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Coslice
-public import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
 
 /-!
 # Relative slices and coslices of inner and trivial fibrations

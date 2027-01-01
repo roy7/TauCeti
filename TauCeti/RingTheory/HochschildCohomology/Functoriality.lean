@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Homology.Linear
 public import Mathlib.AlgebraicTopology.SimplexCategory.MorphismProperty
-public import TauCeti.Algebra.Algebra.NonUnitalHom
-public import TauCeti.Algebra.TensorProduct.Module
+import TauCeti.Algebra.Algebra.NonUnitalHom
+import TauCeti.Algebra.TensorProduct.Module
 public import TauCeti.LinearAlgebra.Multilinear.Comp.Basic
 public import TauCeti.RingTheory.HochschildCohomology.Bimodule
 -- The cochain complex and the identification of its terms with the cochains are not exposed; the

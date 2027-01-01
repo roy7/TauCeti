@@ -9,10 +9,12 @@ public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import Mathlib.Probability.IdentDistrib
 public import TauCeti.Probability.Moments.Covariance.Basic
-public import TauCeti.Probability.StochasticApproximation.AsymptoticLinearity
+import TauCeti.Probability.StochasticApproximation.AsymptoticLinearity
 import TauCeti.Probability.CentralLimitTheorem.LinearImage
 import TauCeti.Probability.Independence.Basic
 import TauCeti.Probability.Martingale.Difference.Independent
+public import TauCeti.Probability.StochasticApproximation.StepSize
+public import TauCeti.Probability.StochasticApproximation.IterateAverage
 
 /-!
 # The Polyak–Ruppert central limit theorem

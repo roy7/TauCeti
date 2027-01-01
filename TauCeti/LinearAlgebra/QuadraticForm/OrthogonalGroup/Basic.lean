@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.ToLin
 public import TauCeti.LinearAlgebra.BilinearForm.Isometry
-public import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 import Mathlib.LinearAlgebra.SpecialLinearGroup
 
 /-!

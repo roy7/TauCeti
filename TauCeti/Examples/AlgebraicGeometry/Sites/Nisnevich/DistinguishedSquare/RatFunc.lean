@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.AlgebraicGeometry.Sites.Nisnevich.DistinguishedSquare.EmptyOpen
-public import TauCeti.FieldTheory.RatFunc.PowerTower
+import TauCeti.Examples.AlgebraicGeometry.Sites.Nisnevich.DistinguishedSquare.EmptyOpen
+import TauCeti.FieldTheory.RatFunc.PowerTower
 public import TauCeti.FieldTheory.RatFunc.Transcendental
+public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.DistinguishedSquare
 
 /-!
 # Examples: `K(t) → K(u)`, `t ↦ u²`, is not distinguished with empty open part

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
 public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
-public import TauCeti.Topology.VectorBundle.Orientation.IntersectionNumber
+import TauCeti.Topology.VectorBundle.Orientation.IntersectionNumber
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Linear
 
 /-!
 # The local index of a section in local coordinates

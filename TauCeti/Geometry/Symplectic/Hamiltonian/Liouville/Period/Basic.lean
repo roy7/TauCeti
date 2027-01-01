@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.ZLattice.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.LiouvilleArnold.Torus
+import TauCeti.Geometry.Symplectic.Hamiltonian.LiouvilleArnold.Torus
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Arnold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Smooth period functions near a regular Liouville component

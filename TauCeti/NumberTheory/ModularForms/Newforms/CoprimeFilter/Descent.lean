@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Newforms.CoprimeFilter.Basic
-public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.CharacterSpace
+import TauCeti.NumberTheory.ModularForms.Newforms.CoprimeFilter.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.Descent.CharacterSpace
+public import TauCeti.NumberTheory.ModularForms.DiamondOperators
 
 /-!
 # The coprime filter descends one prime

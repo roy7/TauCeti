@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticStatistics.MonicWeightedBox.Discriminant
+import TauCeti.NumberTheory.ArithmeticStatistics.MonicWeightedBox.Discriminant
 public import TauCeti.NumberTheory.SquareDivisorTail
 import Mathlib.Analysis.PSeries
 import Mathlib.Combinatorics.Enumerative.DoubleCounting
@@ -13,6 +13,8 @@ import TauCeti.Data.Int.CardIntervalMod
 import TauCeti.Data.Int.Interval
 import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+public import TauCeti.NumberTheory.ArithmeticStatistics.MonicWeightedBox.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # Square-divisor tails of monic quadratics

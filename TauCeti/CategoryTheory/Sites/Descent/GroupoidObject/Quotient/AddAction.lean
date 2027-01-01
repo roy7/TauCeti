@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.Canonical
-public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject
-public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.Equivalence
+import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject
+import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.Equivalence
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.Gerbe
-public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.LocalEquivalence
+import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.LocalEquivalence
 public import TauCeti.CategoryTheory.Sites.GroupoidObject.AddAction
 
 /-!

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.VertexConnectivity
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Preservation
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Preservation
+import TauCeti.Combinatorics.Graph.Delete
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Preservation of vertex connectivity in multigraphs

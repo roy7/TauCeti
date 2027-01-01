@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.BoundaryMeanValue
-public import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.SmallHamiltonian
+import TauCeti.Geometry.Symplectic.Floer.Compactness.BoundaryMeanValue
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.SmallHamiltonian
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.Analysis.Calculus.FDeriv.Add
@@ -14,6 +14,8 @@ import TauCeti.Analysis.Calculus.TangentCone.Basic
 import TauCeti.Analysis.Normed.Operator.Prod
 import TauCeti.Geometry.Symplectic.Floer.Compactness.Basic
 import TauCeti.Geometry.Symplectic.Floer.StripAction.Isotropic
+public import TauCeti.Geometry.Symplectic.Floer.Energy
+public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
 
 /-!
 # Floer strips of small energy for small Hamiltonians are time-independent

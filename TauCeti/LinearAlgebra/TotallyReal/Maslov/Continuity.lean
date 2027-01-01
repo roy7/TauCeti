@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.FiniteDimension
+import TauCeti.Analysis.Normed.Module.FiniteDimension
 public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Phase
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
 
 /-!
 # Continuity of the Maslov phase along continuous frames

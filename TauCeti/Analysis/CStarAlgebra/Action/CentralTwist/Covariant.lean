@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Action.CentralTwist.Convolution
 public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Integrated
 public import TauCeti.Analysis.CStarAlgebra.Representation.Nondegenerate
+import TauCeti.Analysis.CStarAlgebra.Representation.Integrated
+import TauCeti.MeasureTheory.Group.ModularCharacter
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Twisted covariant pairs and their vector-valued integrated forms

@@ -7,14 +7,17 @@ module
 
 public import Mathlib.Algebra.CharP.Defs
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
-public import TauCeti.Algebra.Algebra.Subalgebra.Pi
-public import TauCeti.Algebra.MonoidAlgebra.CharEval.Residue
-public import TauCeti.Algebra.MonoidAlgebra.CharGroupRing.Finite
-public import TauCeti.GroupTheory.Complement.Prod
-public import TauCeti.GroupTheory.PGroup.Quotient
-public import TauCeti.RingTheory.AdicCompletion.Finite
+import TauCeti.Algebra.Algebra.Subalgebra.Pi
+import TauCeti.Algebra.MonoidAlgebra.CharEval.Residue
+import TauCeti.Algebra.MonoidAlgebra.CharGroupRing.Finite
+import TauCeti.GroupTheory.Complement.Prod
+import TauCeti.GroupTheory.PGroup.Quotient
+import TauCeti.RingTheory.AdicCompletion.Finite
 import TauCeti.Algebra.CharP.LocalRing
 import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
+public import TauCeti.Algebra.MonoidAlgebra.CharGroupRing.Basic
+public import Mathlib.RingTheory.AdicCompletion.Basic
+public import Mathlib.GroupTheory.Complement
 
 /-!
 # Units, locality, and adic completeness of character group rings

@@ -6,7 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Endpoint
-public import TauCeti.Geometry.Symplectic.Flux.DiagonalChart
+import TauCeti.Geometry.Symplectic.Flux.DiagonalChart
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.DiagonalChart
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Neighborhood
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Graph
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+public import TauCeti.Geometry.Symplectic.Manifold.TwistedProd
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The compactly supported flux of a path of graphs in the Weinstein chart of the diagonal

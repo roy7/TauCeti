@@ -9,6 +9,7 @@ public import TauCeti.CategoryTheory.Exact.QConstruction.KGroup.DirectSum
 public import TauCeti.CategoryTheory.Exact.QConstruction.Opposite
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.FundamentalGroupoid
 import TauCeti.CategoryTheory.Groupoid.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # K-groups of the opposite exact category

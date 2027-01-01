@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Submanifold.ContDiff
-public import TauCeti.Geometry.Manifold.AnalyticSubmanifold.Transport
+import TauCeti.Analysis.Analytic.Submanifold.ContDiff
+import TauCeti.Geometry.Manifold.AnalyticSubmanifold.Transport
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+public import TauCeti.Geometry.Manifold.AnalyticSubmanifold.Basic
+import TauCeti.Analysis.Analytic.Submanifold.Transport
+import TauCeti.Geometry.Manifold.ContMDiff.Analytic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Analytic maps on submanifolds in manifold charts

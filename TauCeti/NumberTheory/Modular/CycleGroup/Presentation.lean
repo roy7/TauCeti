@@ -8,12 +8,13 @@ module
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.GroupTheory.Coprod.Basic
 public import Mathlib.GroupTheory.CoprodI
-public import TauCeti.Data.ZMod.MonoidHomEquiv
+import TauCeti.Data.ZMod.MonoidHomEquiv
 public import TauCeti.NumberTheory.Modular.CycleGroup
 import TauCeti.Algebra.Order.BigOperators.Group.List
 import TauCeti.Analysis.Complex.NormSq
 import TauCeti.GroupTheory.Coprod.PingPong
 import TauCeti.NumberTheory.Modular.CycleGroup.Polygon
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The free-product presentation of a cycle group

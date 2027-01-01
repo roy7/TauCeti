@@ -11,6 +11,8 @@ public import TauCeti.NumberTheory.BinaryQuartic.Basic
 import Mathlib.FieldTheory.Finite.Basic
 import TauCeti.FieldTheory.Finite.BinaryFormDiscriminant
 import TauCeti.NumberTheory.BinaryQuartic.Dehomogenize
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Nonsingular binary quartic forms over a finite field

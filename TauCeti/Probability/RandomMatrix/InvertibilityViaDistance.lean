@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Compressible
-public import TauCeti.MeasureTheory.Integral.Lebesgue.Encard
+import TauCeti.MeasureTheory.Integral.Lebesgue.Encard
 
 import TauCeti.MeasureTheory.Measure.Real
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
 
 /-!
 # Invertibility on incompressible vectors via column distances

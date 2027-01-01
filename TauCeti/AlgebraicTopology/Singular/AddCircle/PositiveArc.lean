@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicTopology.Singular.AddCircle
 public import TauCeti.Topology.Instances.AddCircle.PositiveArc
 import Mathlib.Tactic.Abel
 import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The arcs between marked points of a circle add up to its circuit class

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Regular.RegularSequence
+import TauCeti.RingTheory.Regular.RegularSequence
 public import TauCeti.RingTheory.SerreCondition.Basic
 import TauCeti.RingTheory.Ideal.KrullIntersection
 import TauCeti.RingTheory.Regular.AssociatedGraded

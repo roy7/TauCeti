@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coefficients.Localization.Padic.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coefficients.Localization.Padic.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TopHomologySequence
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # The sequence `T → V → W` and the torsion of lattice cohomology

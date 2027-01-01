@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Immersion
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.BaseChange.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Projection
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.BaseChange.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.Projection
+public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyClosed
 
 /-!
 # Relatively very ample invertible sheaves

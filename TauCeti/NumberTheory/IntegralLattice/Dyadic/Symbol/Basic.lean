@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Logic.Relation
 public import TauCeti.NumberTheory.IntegralLattice.Dyadic.DensityExponent.Basic
-public import TauCeti.NumberTheory.Padics.BilinearForm.Classification.Invariants
+import TauCeti.NumberTheory.Padics.BilinearForm.Classification.Invariants
+public import Mathlib.Data.ZMod.Defs
+public import Mathlib.Order.Interval.Finset.Nat
 
 /-!
 # Conway–Sloane `2`-adic symbols

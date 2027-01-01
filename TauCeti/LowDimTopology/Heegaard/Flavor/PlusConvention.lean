@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.Flavor.Summand
+import TauCeti.LowDimTopology.Heegaard.Flavor.Summand
 public import TauCeti.Algebra.Polynomial.Laurent.Tower
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
+public import TauCeti.LowDimTopology.Heegaard.Flavor.Tower
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # `HF⁺` in the convention of Ozsváth and Szabó

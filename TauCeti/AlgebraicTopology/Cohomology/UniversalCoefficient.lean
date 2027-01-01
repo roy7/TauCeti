@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
-public import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
-public import TauCeti.Algebra.Homology.UniversalCoefficient.Naturality
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.Algebra.Homology.UniversalCoefficient.Naturality
 public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import TauCeti.Algebra.Module.Projective.LinearMap
 import TauCeti.AlgebraicTopology.Singular.Reduced
+public import TauCeti.Algebra.Homology.UniversalCoefficient.Basic
+public import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Dimension
+public import TauCeti.Algebra.Homology.Split
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The universal coefficient theorem for singular cohomology

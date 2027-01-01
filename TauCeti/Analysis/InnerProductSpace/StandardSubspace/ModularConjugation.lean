@@ -5,11 +5,14 @@ Authors: Bora Basa
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.StandardSubspace.Projection
-public import TauCeti.Analysis.InnerProductSpace.Polar.Antilinear
+import TauCeti.Analysis.InnerProductSpace.StandardSubspace.Projection
+import TauCeti.Analysis.InnerProductSpace.Polar.Antilinear
 public import TauCeti.Analysis.InnerProductSpace.ConjOperator
-public import TauCeti.Analysis.InnerProductSpace.StandardSubspace.Uniqueness
+import TauCeti.Analysis.InnerProductSpace.StandardSubspace.Uniqueness
 import TauCeti.Analysis.InnerProductSpace.Projection.Inner
+import TauCeti.Analysis.InnerProductSpace.StandardSubspace.Basic
+public import TauCeti.Analysis.InnerProductSpace.Projection.Complex.Modulus
+public import TauCeti.Analysis.InnerProductSpace.Polar.Bounded
 
 /-!
 # Modular conjugation of a standard real subspace

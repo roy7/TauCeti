@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Hamiltonian
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Velocity.Form
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Velocity.Form
+import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 /-!
 # Hamiltonian isotopies of exact symplectic manifolds are exact

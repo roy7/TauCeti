@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Measure
-public import TauCeti.Analysis.Distribution.Mass.Restriction
+import TauCeti.Analysis.Distribution.Mass.Restriction
+import TauCeti.MeasureTheory.Measure.Subtype
+import TauCeti.Analysis.Distribution.TestFunction.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Restriction of the first variation to an open subset

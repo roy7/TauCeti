@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.Algebra.Polynomial.Derivative
-public import TauCeti.Analysis.ODE.OneStep.Basic
+import TauCeti.Analysis.ODE.OneStep.Basic
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.Polynomial.OfFn
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Module
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Linear multistep methods

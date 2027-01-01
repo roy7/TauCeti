@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveFrobeniusKernel.Scheme
+import TauCeti.Algebra.AlgebraicGroup.AdditiveFrobeniusKernel.Scheme
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.FiniteType
-public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.FixedPoint
-public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Reduced
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.ComapRegular
+import TauCeti.AlgebraicGeometry.GroupAction.Orbit.FixedPoint
+import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Reduced
+import TauCeti.CategoryTheory.Monoidal.Cartesian.ComapRegular
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.OverTensorUnit
+public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Scheme
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Basic
+public import TauCeti.Algebra.AlgebraicGroup.AdditiveFrobeniusKernel.Basic
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Smooth
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Orbits of the infinitesimal group `αₚ`

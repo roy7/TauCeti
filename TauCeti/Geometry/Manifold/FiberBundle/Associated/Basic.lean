@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.GroupCocycle
+import TauCeti.Geometry.Manifold.FiberBundle.GroupCocycle
 public import TauCeti.Topology.FiberBundle.Associated.Basic
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
+public import Mathlib.Geometry.Manifold.Algebra.SMul
 
 /-!
 # Smooth associated bundles

@@ -7,8 +7,10 @@ module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
 public import Mathlib.LinearAlgebra.Basis.SMul
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Separating
-public import TauCeti.FieldTheory.FunctionField.Differential.Kaehler
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Separating
+import TauCeti.FieldTheory.FunctionField.Differential.Kaehler
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Basic
+public import Mathlib.RingTheory.Kaehler.Basic
 
 /-!
 # The invariant differential of an elliptic curve

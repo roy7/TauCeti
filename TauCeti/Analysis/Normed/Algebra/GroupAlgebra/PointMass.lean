@@ -10,6 +10,8 @@ public import TauCeti.MeasureTheory.Measure.Count.Topology
 import TauCeti.Analysis.Normed.Algebra.RealField.CompleteSpace
 import TauCeti.MeasureTheory.Group.ModularCharacter
 import TauCeti.MeasureTheory.Integral.Bochner.SumMeasure
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Point masses in the convolution algebra of a discrete group

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.SecondMoment
+import TauCeti.Analysis.Normed.Module.TypeCotype.SecondMoment
 import TauCeti.Analysis.Normed.Module.TypeCotype.Synthesis.Comparison
+public import TauCeti.Analysis.Normed.Module.GaussianSum.Cotype.Basic
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+import TauCeti.Probability.Distributions.Rademacher.Realization
+public import TauCeti.Probability.Distributions.Rademacher.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Logarithmic Gaussian comparison at cotype two

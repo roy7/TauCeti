@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Galois.Basic
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Limits
+import TauCeti.AlgebraicGeometry.FiniteEtale.Limits
 public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Relative.Basic
 public import TauCeti.AlgebraicGeometry.RelativeSpec.Counit
-public import TauCeti.AlgebraicGeometry.RelativeSpec.MorphismProperties
-public import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
-public import TauCeti.RingTheory.Etale.Equalizer
+import TauCeti.AlgebraicGeometry.RelativeSpec.MorphismProperties
+import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
+import TauCeti.RingTheory.Etale.Equalizer
 import TauCeti.AlgebraicGeometry.EqualizerCarrier
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
@@ -20,6 +20,11 @@ import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.CategoryTheory.Sites.Canonical
 import TauCeti.Topology.Sets.OpenCover
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Basic
+import Mathlib.CategoryTheory.Sites.SubcanonicalOver
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.TargetLocal
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Quotients of finite étale schemes by finite groups

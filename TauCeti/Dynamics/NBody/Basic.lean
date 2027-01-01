@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce
+import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce
 public import Mathlib.Analysis.Calculus.Deriv.Prod
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.Analysis.Calculus.FDeriv.Norm
 import TauCeti.Analysis.Calculus.MeanValue
+public import Mathlib.Analysis.InnerProductSpace.Defs
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # The Newtonian `n`-body problem and its first integrals

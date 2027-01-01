@@ -10,7 +10,7 @@ public import Mathlib.Algebra.DirectSum.Module
 public import Mathlib.Data.Multiset.Fintype
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.LinearAlgebra.Matrix.ToLin
-public import TauCeti.Algebra.Polynomial.Module.AEval
+import TauCeti.Algebra.Polynomial.Module.AEval
 public import TauCeti.Combinatorics.Enumerative.Partition.Basic
 public import TauCeti.RingTheory.Polynomial.Monic.Irreducible
 import Mathlib.Data.FunLike.Fintype
@@ -24,6 +24,7 @@ import TauCeti.Algebra.Module.Torsion.Coprime
 import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
+public import Mathlib.Algebra.Polynomial.Module.AEval
 
 /-!
 # The number of automorphisms commuting with an endomorphism

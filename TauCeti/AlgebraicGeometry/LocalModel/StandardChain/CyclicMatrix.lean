@@ -15,6 +15,7 @@ import TauCeti.AlgebraicGeometry.LocalModel.StandardChain.Columns
 import TauCeti.AlgebraicGeometry.Morphisms.LocalLift
 import TauCeti.RingTheory.LocalRing.Localization
 import TauCeti.RingTheory.LocalRing.RingHom.Span
+import Mathlib.RingTheory.MvPolynomial
 
 /-!
 # The standard chain incidence scheme and cyclic families of matrices

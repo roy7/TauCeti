@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.FreeGroup.GenEq.PartitionTable
 import TauCeti.GroupTheory.FreeGroup.Basic
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
+import TauCeti.GroupTheory.FreeGroup.Reduce
 
 /-!
 # The partition table of a solution

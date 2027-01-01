@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Dominance
+import TauCeti.RepresentationTheory.Symmetric.Specht.Dominance
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Module
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Distinctness of Specht modules

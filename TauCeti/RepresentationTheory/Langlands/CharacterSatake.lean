@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.Langlands.EvalIsobaricTwists
 import Mathlib.Algebra.BigOperators.Pi
 import Mathlib.LinearAlgebra.LinearIndependent.Basic
 import TauCeti.LinearAlgebra.LinearIndependent.Multiset
+import TauCeti.Data.Multiset.Filter
 
 /-!
 # Recovering character blocks from Satake classes

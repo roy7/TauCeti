@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Asymptotic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Asymptotic
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex.ProductTaylor
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Integrand
 
 /-!
 # The second correction to the Schwarz--Christoffel integrand at infinity

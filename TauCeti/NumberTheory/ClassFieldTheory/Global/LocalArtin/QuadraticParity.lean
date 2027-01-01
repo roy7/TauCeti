@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.ProductFormula
-public import TauCeti.FieldTheory.Galois.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.ProductFormula
+import TauCeti.FieldTheory.Galois.Basic
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.RingTheory.Henselian.Basic
+public import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RingTheory.Unramified.Locus
+public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Parity of infinite ramification in quadratic extensions

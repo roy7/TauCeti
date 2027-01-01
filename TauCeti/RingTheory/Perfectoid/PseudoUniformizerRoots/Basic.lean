@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfection
+import TauCeti.RingTheory.Perfection
 public import TauCeti.RingTheory.Huber.Basic
-public import TauCeti.RingTheory.Ideal.Flat
+import TauCeti.RingTheory.Ideal.Flat
 import Mathlib.Algebra.CharP.Reduced
 import TauCeti.RingTheory.Perfect.Basic
+public import Mathlib.RingTheory.Perfection
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Pseudouniformisers with compatible `p`-power roots

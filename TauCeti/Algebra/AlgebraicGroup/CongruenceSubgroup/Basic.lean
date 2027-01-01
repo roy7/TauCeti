@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.Filtration
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 import TauCeti.Algebra.Coalgebra.Convolution.Points
 import TauCeti.GroupTheory.GroupExtension.Quotient.Action
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Principal congruence subgroups of the points of a Hopf algebra

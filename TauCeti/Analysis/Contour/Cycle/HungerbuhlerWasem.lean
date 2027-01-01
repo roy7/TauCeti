@@ -5,15 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Cycle.HomologyCauchy
+import TauCeti.Analysis.Contour.Cycle.HomologyCauchy
 public import TauCeti.Analysis.Contour.Cycle.PrincipalValue
-public import TauCeti.Analysis.Contour.HungerbuhlerWasem
+import TauCeti.Analysis.Contour.HungerbuhlerWasem
 import TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On.AbsolutelyContinuous
 import TauCeti.Analysis.Contour.Residue.Cycle
 import TauCeti.Analysis.Contour.Residue.SingularPart
 import TauCeti.Data.Finset.Basic
 import TauCeti.MeasureTheory.Function.MetricDerivative.ConstantSpeed
 import TauCeti.Topology.Order.IntermediateValue
+import TauCeti.Analysis.Contour.PwC1ImmersionOn.Arclength
+public import TauCeti.Analysis.Contour.RegularityConditions
+public import TauCeti.Analysis.Contour.PwC1ImmersionOn
+public import TauCeti.Analysis.Contour.PolarPart.Decomposition
+import TauCeti.Analysis.Contour.Cycle.Winding
+public import Mathlib.Analysis.ConstantSpeed
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Hungerbühler–Wasem generalized residue theorem for contour cycles

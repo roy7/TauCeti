@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Heisenberg.Fock.Basic
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Translation
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Basic
 
 /-!
 # Exponential actions of finite positive Fock currents

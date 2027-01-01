@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Star
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.PL
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Ball
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.BoundarySphere
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.PL
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Star
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.PL
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Ball
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.BoundarySphere
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.PL
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Homeomorph
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.PL.Basic
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Geometric balls and spheres from combinatorial complexes

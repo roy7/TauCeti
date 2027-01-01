@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Basic
-public import TauCeti.Topology.Algebra.GroupAction.Macbeath.LocallyFinite
+import TauCeti.Topology.Algebra.GroupAction.Macbeath.LocallyFinite
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Sides
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Tessellation
 import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+public import TauCeti.Topology.Algebra.GroupAction.Macbeath.Basic
 
 /-!
 # Macbeath's presentation of the group of a side-paired polygon

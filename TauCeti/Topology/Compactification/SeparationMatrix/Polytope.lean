@@ -18,6 +18,7 @@ import TauCeti.Algebra.Order.BigOperators.Sum.PosPart
 import TauCeti.Algebra.Order.BigOperators.Sum.TotalVariation
 import TauCeti.Analysis.SpecialFunctions.Log.Basic
 import TauCeti.Analysis.SpecialFunctions.Log.SoftMaximum.Basic
+import TauCeti.Analysis.SpecialFunctions.Log.SumExp.Basic
 
 /-!
 # The extended separation matrices and the separation polytope

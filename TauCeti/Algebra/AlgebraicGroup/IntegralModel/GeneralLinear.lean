@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Reductive.Over
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Reductive.Over
 public import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Reductive
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.BaseChange
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The standard integral model of `GL_n`

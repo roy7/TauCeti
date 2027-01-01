@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.DoubleCoset
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.DoubleCoset
 public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Matrix
 
 import TauCeti.Data.ZMod.Units
 import TauCeti.LinearAlgebra.Matrix.Divisibility
 import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.ElementaryDivisors
+public import TauCeti.NumberTheory.HeckeRing.GL2.Delta0
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Atkin–Lehner matrices and the `Γ₀(N)` double cosets

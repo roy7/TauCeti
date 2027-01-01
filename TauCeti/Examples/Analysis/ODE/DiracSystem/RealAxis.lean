@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.RealAxis
+import TauCeti.Analysis.ODE.DiracSystem.RealAxis
 import TauCeti.Examples.Analysis.ODE.DiracSystem.HermiteBiehler
+public import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks for the bounds of the Hermite–Biehler functions on the real axis

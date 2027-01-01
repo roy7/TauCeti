@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
-public import TauCeti.Analysis.Matrix.Trace.Rank
+import TauCeti.Analysis.Matrix.Trace.Rank
 
 import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.Analysis.Matrix.Resolvent.Basic
 
 /-!
 # Low-rank bounds for Hermitian resolvent traces

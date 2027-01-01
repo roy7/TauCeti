@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.CauchyRiemann
+import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.CauchyRiemann
 import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Linear.Basic
 import TauCeti.Analysis.Complex.Determinant
+import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Holomorphic
+public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The zero count for sections solving an anti-Cauchy–Riemann inequality

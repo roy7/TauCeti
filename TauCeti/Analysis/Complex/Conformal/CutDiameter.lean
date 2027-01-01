@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.ImageSimplyConnected
-public import TauCeti.Analysis.Normed.Module.DiamFrontier
+import TauCeti.Analysis.Complex.Conformal.ImageSimplyConnected
+import TauCeti.Analysis.Normed.Module.DiamFrontier
 public import TauCeti.Topology.ClusterSet
 import TauCeti.Topology.MetricSpace.Cut
+import TauCeti.Topology.Frontier
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # The piece a crosscut cuts off, measured by its boundary

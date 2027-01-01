@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.KacMoody.ContravariantDual
+import TauCeti.Algebra.Lie.KacMoody.ContravariantDual
 public import TauCeti.Algebra.Lie.KacMoody.Irreducible
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
 import Mathlib.LinearAlgebra.Quotient.Bilinear
+public import TauCeti.Algebra.Lie.KacMoody.AntiInvolution
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The contravariant form on a Kac–Moody Verma module

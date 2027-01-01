@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.SourceForms
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.LevelPrime.SourceFixedSpace
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.LevelPrime.SourceFixedSpace
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RowLevel.Scalar
 import TauCeti.NumberTheory.ModularForms.ThetaLift.RamifiedCodimension
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.LevelPrime.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.Centralizer
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel.Scalar
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Scalar
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The ramified source forms of an admissible datum

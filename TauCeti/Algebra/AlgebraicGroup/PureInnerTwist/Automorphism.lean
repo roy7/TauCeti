@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.PureInnerTwist.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Twist
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Points and automorphisms of a pure inner twist

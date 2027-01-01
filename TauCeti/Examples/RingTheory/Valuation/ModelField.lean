@@ -7,8 +7,8 @@ module
 
 public import Mathlib.NumberTheory.Padics.LocalField
 public import Mathlib.RingTheory.Valuation.ValuativeRel.Trivial
-public import TauCeti.NumberTheory.LocalField.ModelField
-public import TauCeti.NumberTheory.LocalField.Unramified.ModelField
+import TauCeti.NumberTheory.LocalField.ModelField
+import TauCeti.NumberTheory.LocalField.Unramified.ModelField
 
 /-!
 # Tests for model fields

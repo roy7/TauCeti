@@ -8,8 +8,8 @@ module
 public import Mathlib.Basic.NNReal.Basic
 public import Mathlib.Probability.Distributions.Gaussian.Real
 public import Mathlib.Probability.Independence.Basic
-public import TauCeti.Analysis.Matrix.L2OpNorm
-public import TauCeti.Probability.Moments.SubGaussian.Basic
+import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Probability.Moments.SubGaussian.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.Probability.Distributions.Gaussian.QuadraticForm.Basic
@@ -17,6 +17,13 @@ import TauCeti.Probability.Distributions.Gaussian.Transforms
 import TauCeti.Probability.Moments.IntegrableExpMul
 import TauCeti.Probability.Moments.SubExponential
 import TauCeti.Probability.Moments.SubGaussian.Vector
+import TauCeti.Probability.Distributions.Gaussian.ChiSquared
+import TauCeti.Probability.Moments.Basic
+public import Mathlib.Probability.Moments.SubGaussian
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Squared and directional exponential moments of sub-Gaussian variables

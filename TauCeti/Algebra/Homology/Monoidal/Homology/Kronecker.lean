@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.Kronecker
 public import TauCeti.Algebra.Homology.Monoidal.Cup
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Cross
+import TauCeti.Algebra.Homology.Monoidal.Homology.Tensor
 
 /-!
 # The Kronecker pairing of cross products

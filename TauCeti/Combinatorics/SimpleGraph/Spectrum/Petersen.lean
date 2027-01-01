@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Moore
-public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Multiplicity
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Moore
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Multiplicity
 import TauCeti.Combinatorics.SimpleGraph.Kneser.ErdosKoRado
 import TauCeti.Combinatorics.SimpleGraph.Kneser.RatioBound
 import TauCeti.Combinatorics.SimpleGraph.Spectrum.Johnson
+public import TauCeti.Combinatorics.SimpleGraph.Spectrum
+public import TauCeti.Combinatorics.SimpleGraph.Kneser
 
 /-!
 # The spectrum of the Petersen graph and Hoffman's ratio bound

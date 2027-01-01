@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PiTensorProduct.FiberwiseMul
+import TauCeti.RingTheory.PiTensorProduct.FiberwiseMul
+public import Mathlib.RingTheory.PiTensorProduct
 
 /-!
 # Tensor powers of an algebra with surjective structure map

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Cohomology
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Cohomology
 public import TauCeti.CategoryTheory.AInfinity.Functor.Basic
 public import TauCeti.CategoryTheory.AInfinity.HomotopyCategory
 public import Mathlib.CategoryTheory.Linear.LinearFunctor
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The functor on homotopy categories induced by an A-infinity functor

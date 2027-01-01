@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.WhitneyCutoff
+import TauCeti.Analysis.Fourier.Haar.WhitneyCutoff
 import TauCeti.Analysis.Fourier.LittlewoodPaley.Duality.Weighted
 import TauCeti.Analysis.Normed.Module.SteinhausSum.Lp
 import TauCeti.Analysis.Fourier.Continuous
+import TauCeti.Analysis.Fourier.Haar.Mihlin
+import TauCeti.Analysis.Fourier.Haar.Fourier
+public import TauCeti.Analysis.Fourier.Multiplier.Mihlin
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import TauCeti.Analysis.Fourier.Haar.Basic
 
 /-!
 # Synthesis of a Mihlin multiplier on one Whitney shape

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.ExtraDegeneracy
-public import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Algebra.Homology.Homotopy
 public import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
+import TauCeti.Algebra.Ring.NegOnePow
 
 /-!
 # Augmented cosimplicial objects with an extra codegeneracy

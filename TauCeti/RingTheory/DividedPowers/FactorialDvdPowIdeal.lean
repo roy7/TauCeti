@@ -7,11 +7,14 @@ module
 
 public import Mathlib.RingTheory.DividedPowers.Basic
 public import Mathlib.RingTheory.Jacobson.Ideal
-public import TauCeti.RingTheory.WittVector.AdicLift
+import TauCeti.RingTheory.WittVector.AdicLift
 import Mathlib.Combinatorics.Enumerative.Bell
 import Mathlib.Data.Nat.Choose.Factorization
 import TauCeti.RingTheory.AdicCompletion.Perfection
 import TauCeti.RingTheory.Jacobson.Basic
+public import Mathlib.RingTheory.WittVector.Teichmuller
+public import Mathlib.RingTheory.AdicCompletion.Basic
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # The ideal of elements with divided powers

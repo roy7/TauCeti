@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.LSeries.HurwitzZetaValues
 public import Mathlib.Analysis.PSeries
-public import TauCeti.Analysis.Normed.Ring.InfiniteSum
+import TauCeti.Analysis.Normed.Ring.InfiniteSum
 
 /-!
 # Multiple zeta values

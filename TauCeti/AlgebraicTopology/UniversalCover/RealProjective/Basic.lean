@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Sphere.Connected
+import TauCeti.Geometry.Sphere.Connected
 public import Mathlib.Topology.Covering.Quotient
 public import TauCeti.Analysis.Normed.Module.Ball.IntUnitsAction
 public import TauCeti.Analysis.Normed.Module.Ball.Opens
 public import Mathlib.Topology.Category.TopCat.Basic
 
-import TauCeti.Analysis.InnerProductSpace.PiL2
+public import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Topology.Covering.Quotient
 
 /-!

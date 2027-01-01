@@ -5,9 +5,12 @@ Authors: Codex, Alexander Richard Towell
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.SamplingWithoutReplacement
-public import TauCeti.Probability.PopulationSampling.Discrepancy
-public import TauCeti.Probability.PopulationSampling.Ties
+import TauCeti.Probability.Exchangeability.SamplingWithoutReplacement
+import TauCeti.Probability.PopulationSampling.Discrepancy
+import TauCeti.Probability.PopulationSampling.Ties
+public import TauCeti.Probability.PopulationSampling.Finite
+public import TauCeti.Probability.Exchangeability.Basic
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # Quantitative finite de Finetti approximation

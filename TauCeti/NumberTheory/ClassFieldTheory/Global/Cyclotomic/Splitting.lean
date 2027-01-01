@@ -8,12 +8,13 @@ module
 public import Mathlib.NumberTheory.Cyclotomic.Basic
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.InvariantSum
-public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
 import TauCeti.NumberTheory.NumberField.Cyclotomic.CyclicSubextension
 import TauCeti.NumberTheory.NumberField.Cyclotomic.InfinitePlace.PrimitiveRoot
 import TauCeti.NumberTheory.NumberField.Cyclotomic.LocalDegree
 import TauCeti.NumberTheory.NumberField.LocalGlobal.Completion
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Torsion
+public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 
 /-!
 # Cyclotomic extensions that split a Brauer class locally

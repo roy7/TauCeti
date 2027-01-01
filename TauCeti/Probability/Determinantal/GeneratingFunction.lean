@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Determinantal.ExponentialMoment
+import TauCeti.Probability.Determinantal.ExponentialMoment
 public import TauCeti.Probability.Determinantal.Kernel.Fredholm
 import Mathlib.Data.ENat.BigOperators
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Data.Fintype.Card.Embedding
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+public import TauCeti.Probability.Determinantal.PointProcess
+import TauCeti.Probability.Determinantal.Kernel.Integral
 
 /-!
 # Generating functions of counts of determinantal point processes

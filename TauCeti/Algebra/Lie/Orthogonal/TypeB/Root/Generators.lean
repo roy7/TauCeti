@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.DiagonalCartan
-public import TauCeti.LinearAlgebra.Matrix.ToLin
+import TauCeti.LinearAlgebra.Matrix.ToLin
+import TauCeti.Algebra.Lie.Orthogonal.TypeB.Basic
 
 /-!
 # Simple-root generators for the split orthogonal Lie algebra of type B

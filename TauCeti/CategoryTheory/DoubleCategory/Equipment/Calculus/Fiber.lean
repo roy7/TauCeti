@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Calculus.Comp
 public import TauCeti.CategoryTheory.FiberedCategory.Cocleavage
+import Mathlib.Tactic.SetLike
 
 /-!
 # Restriction and extension as transport in the fibers

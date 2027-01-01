@@ -5,11 +5,20 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Semisimple.LinearlyReductive
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Rigidity
+import TauCeti.Algebra.AlgebraicGroup.Semisimple.LinearlyReductive
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Rigidity
 import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
 import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 import Mathlib.RingTheory.HopfAlgebra.GroupLike
+import TauCeti.Algebra.AlgebraicGroup.Semisimple.Lie
+public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.RingTheory.Bialgebra.GroupLike
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Semisimple groups have no commutative images in characteristic zero

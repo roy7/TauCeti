@@ -11,6 +11,7 @@ import TauCeti.Analysis.Contour.Cycle.Grid
 import TauCeti.Analysis.Contour.Cycle.HomologyCauchy
 import TauCeti.Analysis.Contour.Cycle.Residue
 import Mathlib.Analysis.Complex.Liouville
+import TauCeti.Analysis.Contour.Cycle.Winding
 
 /-!
 # Separation of singularities along a compact set

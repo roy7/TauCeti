@@ -14,6 +14,7 @@ import TauCeti.Analysis.SpecialFunctions.Trigonometric.Cotangent.Sign
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.Fourier.AddCircle
 
 /-!
 # Cotlar's identity and the doubling of exponents for the periodic Hilbert transform

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Gradient.Basic
-public import TauCeti.Analysis.Convex.ClosedProperConvex
+import TauCeti.Analysis.Convex.ClosedProperConvex
 public import TauCeti.Analysis.Convex.Subdifferential.Basic
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Convex.Differentiability
@@ -17,6 +17,8 @@ import TauCeti.Analysis.Convex.Subdifferential.InnerProduct
 import TauCeti.Analysis.Convex.Subdifferential.Intrinsic
 import TauCeti.Analysis.Convex.Subdifferential.Quadratic
 import TauCeti.Analysis.Convex.Subgradient.Image
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Convex functions of Legendre type

@@ -17,6 +17,7 @@ import TauCeti.Data.PNat.Basic
 import TauCeti.RingTheory.HahnSeries.Map
 import TauCeti.RingTheory.MvPolynomial.RestrictSupport
 import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Arithmetic modular forms of level one

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Host.Vacuum.Root
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Host.WeilData
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data.AdelicChar
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data.AdelicChar
 import TauCeti.NumberTheory.NumberField.Discriminant.RootDiscr
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The vacuum scalar of the host

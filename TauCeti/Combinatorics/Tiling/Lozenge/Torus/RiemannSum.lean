@@ -7,12 +7,15 @@ module
 
 public import TauCeti.Combinatorics.Tiling.Lozenge.CharacteristicFunction
 public import TauCeti.Combinatorics.Tiling.Lozenge.GoodTorusSizes
-public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Fourier
+import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Fourier
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.CosSub
 import TauCeti.Combinatorics.Tiling.Lozenge.InverseKernel
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.MeasureTheory.Integral.PartitionRiemannSum
 import Mathlib.Order.SuccPred.IntervalSucc
+public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Kasteleyn
+import TauCeti.Combinatorics.Tiling.Lozenge.Integrable
+public import TauCeti.Analysis.Complex.RootsOfUnity.TwistedRoot
 
 /-!
 # Convergence of the inverse twisted Kasteleyn matrices along good torus sizes

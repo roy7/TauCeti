@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.LevelSet.Manifold
+import TauCeti.Analysis.Fredholm.LevelSet.Manifold
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 import Mathlib.Topology.MetricSpace.UniformConvergence
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation.CompactSupport
+public import TauCeti.Analysis.Fredholm.LevelSet.Basic
 
 /-!
 # The zero set of the conformal Floer section near a regular solution

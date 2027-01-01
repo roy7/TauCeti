@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.ElectricalNetwork.RandomWalk
-public import TauCeti.Probability.MarkovChain.Occupation.Stopped
+import TauCeti.Probability.MarkovChain.Occupation.Stopped
+public import TauCeti.Probability.Process.Markov.Chain
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Expected visits before a return on an electrical network

@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Genus.Nonsmooth
-public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Curve
+import TauCeti.AlgebraicGeometry.Curves.Genus.Nonsmooth
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Curve
+public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Proper
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Nonsmooth places on a regular model when the genus drops

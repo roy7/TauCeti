@@ -8,10 +8,11 @@ module
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 public import Mathlib.Topology.Algebra.Group.Subgroup
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.Topology.Algebra.Group.ContinuousAut.ZHat
-public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.ZMod
+import TauCeti.Topology.Algebra.Group.ContinuousAut.ZHat
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.ZMod
 
-import TauCeti.Algebra.Group.Hom.CompatibleRoots
+public import TauCeti.Algebra.Group.Hom.CompatibleRoots
+public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Pow.Basic
 
 /-!
 # The prime-to-`p` Tate module of the roots of unity

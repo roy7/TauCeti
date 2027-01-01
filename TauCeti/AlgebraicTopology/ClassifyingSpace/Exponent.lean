@@ -6,10 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Exponent
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Prod
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Torsion
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Prod
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Torsion
 import Mathlib.GroupTheory.FiniteAbelian.Basic
 import TauCeti.Algebra.Group.Equiv.Pi
+public import TauCeti.AlgebraicTopology.SerreClass.PowerTorsion
+import TauCeti.RepresentationTheory.Homological.GroupHomology.LocallyFinite
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Basic
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The exponent of an abelian group kills the homology of `K(A, 1)`

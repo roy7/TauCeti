@@ -6,9 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.NumberTheory.ModularForms.ParabolicFundamentalModes.Core
-public import TauCeti.Analysis.Matrix.Exponential.Nilpotent
+import TauCeti.Analysis.Matrix.Exponential.Nilpotent
 import TauCeti.Analysis.Matrix.Exponential.Diagonal
 import TauCeti.Analysis.SpecialFunctions.Gamma.IntegralComplexRate
+public import TauCeti.LinearAlgebra.Matrix.Exponential.Truncated
 
 /-!
 # Jordan-block normalization of parabolic modes

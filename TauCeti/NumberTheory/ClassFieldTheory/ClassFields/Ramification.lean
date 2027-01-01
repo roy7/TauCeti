@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
 import TauCeti.NumberTheory.NumberField.Cyclotomic.IrreducibleOfUnramified
 import Mathlib.RingTheory.Coprime.Lemmas
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Rational ramification and roots of unity in ray class fields

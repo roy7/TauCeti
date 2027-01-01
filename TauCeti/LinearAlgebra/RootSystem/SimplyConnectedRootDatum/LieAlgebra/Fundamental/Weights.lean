@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Fundamental.Lattice
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Comparison
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Comparison
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The weights of the fundamental lattices

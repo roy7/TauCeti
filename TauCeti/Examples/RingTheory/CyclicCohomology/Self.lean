@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.Single
 public import TauCeti.Algebra.Homology.MixedComplex.DegreeZero
-public import TauCeti.RingTheory.CyclicCohomology.Normalized.HKR.Antisymmetrization
+import TauCeti.RingTheory.CyclicCohomology.Normalized.HKR.Antisymmetrization
 public import TauCeti.RingTheory.CyclicCohomology.Normalized.MixedComplex
 
 /-!

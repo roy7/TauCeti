@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.SmoothOpen
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.OfDim
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.OfDim
 public import TauCeti.AlgebraicGeometry.NashModification.UniversalProperty
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Components
 import TauCeti.AlgebraicGeometry.VectorBundle.Epimorphism
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Quasicoherent
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Nash blowup

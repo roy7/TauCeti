@@ -6,11 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialObject.GeometricRealization.Skeleton
-public import TauCeti.Topology.CategoryTheory.CoarseSpace.Restrict
-public import TauCeti.Topology.CategoryTheory.Latching
+import TauCeti.Topology.CategoryTheory.CoarseSpace.Restrict
+import TauCeti.Topology.CategoryTheory.Latching
 import Mathlib.Topology.GDelta.MetrizableSpace
 import Mathlib.Topology.Metrizable.Urysohn
 import TauCeti.Topology.Homeomorph.SetCongr
+import TauCeti.Topology.CategoryTheory.Nerve.FullSubcategory
+public import TauCeti.Topology.CategoryTheory.CoarseSpace
+import TauCeti.Topology.CategoryTheory.ComposableArrows
+public import TauCeti.Topology.CategoryTheory.FullSubcategory
+public import TauCeti.Topology.CategoryTheory.Groupoid.Basic
+import TauCeti.CategoryTheory.ComposableArrows.FullSubcategory
+import TauCeti.AlgebraicTopology.SimplicialObject.TopCat
+import TauCeti.Topology.Compactness.Paracompact
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import Mathlib.Topology.Separation.CompletelyRegular
 
 /-!
 # Thin classifying spaces of topological categories and groupoids

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Normal.Action
-public import TauCeti.Geometry.Symplectic.MinimalCoupling.Bundle.Invariant
+import TauCeti.Geometry.Symplectic.MinimalCoupling.Bundle.Invariant
 import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+public import TauCeti.Geometry.Symplectic.MinimalCoupling.Bundle
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Invariant connections and minimal coupling forms on the symplectic normal bundle

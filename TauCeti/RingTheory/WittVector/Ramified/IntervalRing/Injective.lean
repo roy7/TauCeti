@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Map
 import Mathlib.Analysis.Convex.Continuous
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 import TauCeti.RingTheory.Localization.Away.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Restriction of functions on relative period annuli is injective

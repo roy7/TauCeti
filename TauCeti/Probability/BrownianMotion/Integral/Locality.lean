@@ -8,7 +8,7 @@ module
 public import TauCeti.Probability.BrownianMotion.Integral.L2
 import TauCeti.Probability.Process.ElementaryDensity
 import TauCeti.MeasureTheory.Function.Lp.Holder
-import TauCeti.MeasureTheory.Function.Lp.Indicator
+public import TauCeti.MeasureTheory.Function.Lp.Indicator
 
 /-!
 # Event locality of the predictable L² Brownian integral

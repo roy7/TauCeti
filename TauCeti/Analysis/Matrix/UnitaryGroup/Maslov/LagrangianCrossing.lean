@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Crossing
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Crossing
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 public import TauCeti.Geometry.Symplectic.Lagrangian.Crossing
-public import TauCeti.LinearAlgebra.TotallyReal.Euclidean
+import TauCeti.LinearAlgebra.TotallyReal.Euclidean
 
 import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov
+public import TauCeti.Analysis.Matrix.Hermitian.Signature.Matrix
+public import TauCeti.Analysis.Matrix.Cayley
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Crossing forms of paths of Lagrangian graphs in `ℂⁿ`

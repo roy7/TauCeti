@@ -13,6 +13,7 @@ import TauCeti.Algebra.Polynomial.HasseDeriv
 import TauCeti.Analysis.SpecialFunctions.OrdinaryHypergeometric
 import TauCeti.RingTheory.Polynomial.Jacobi.Derivative
 import TauCeti.RingTheory.Polynomial.Pochhammer
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Jacobi polynomials as terminating `₂F₁`

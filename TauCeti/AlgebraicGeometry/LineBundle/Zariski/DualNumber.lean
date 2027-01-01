@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.LineBundle.Zariski.Infinitesimal
 public import TauCeti.AlgebraicGeometry.TangentSpace.SplitSquareZero
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.AlgebraicGeometry.LineBundle.Zariski.Frame.Restriction
+public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 
 /-!
 # The Picard group over a dual-number thickening

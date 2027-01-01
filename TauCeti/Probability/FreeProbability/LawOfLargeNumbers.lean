@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.FreeProbability.Cumulant.Free
+import TauCeti.Probability.FreeProbability.Cumulant.Free
 public import Mathlib.Analysis.SpecificLimits.Basic
 public import Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal
+import TauCeti.Probability.FreeProbability.Cumulant.Multilinear
+public import TauCeti.Probability.FreeProbability.Cumulant.Basic
+public import TauCeti.Probability.FreeProbability.Variables
 
 /-!
 # The free law of large numbers

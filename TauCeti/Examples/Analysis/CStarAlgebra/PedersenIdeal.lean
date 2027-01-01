@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.l2Space
-public import TauCeti.Analysis.CStarAlgebra.PedersenIdeal.CompactOperator
+import TauCeti.Analysis.CStarAlgebra.PedersenIdeal.CompactOperator
 public import TauCeti.Analysis.Normed.Operator.Compact.OrthogonalProjection
 public import TauCeti.Examples.Analysis.Normed.Lp.Diagonal.HarmonicDiagonal
+public import TauCeti.Analysis.CStarAlgebra.PedersenIdeal
+public import TauCeti.Analysis.Normed.Operator.Compact.Calkin
+import TauCeti.Analysis.Normed.Lp.Basic
 
 /-!
 # The Pedersen ideal of `K(ℓ²)`

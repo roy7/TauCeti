@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.GroupLike
 public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Descent
-public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
+import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
 import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.TensorProduct
+import Mathlib.LinearAlgebra.Dual.BaseChange
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Weights which occur in a comodule over a monoid algebra

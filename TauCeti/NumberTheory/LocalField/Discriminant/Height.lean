@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Different.AlgEquiv
-public import TauCeti.NumberTheory.LocalField.Different.Wild
+import TauCeti.NumberTheory.LocalField.Different.AlgEquiv
+import TauCeti.NumberTheory.LocalField.Different.Wild
 public import TauCeti.NumberTheory.LocalField.Discriminant.Basic
+import TauCeti.NumberTheory.LocalField.Different.Tower
+import TauCeti.NumberTheory.LocalField.Unramified.Factorization
+public import TauCeti.NumberTheory.LocalField.Unramified.Existence
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The height and the mean of an extension of local fields

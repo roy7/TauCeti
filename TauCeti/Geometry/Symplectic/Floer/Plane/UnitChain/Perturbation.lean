@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.ModuliSpace.Output
+import TauCeti.Geometry.Symplectic.Floer.Plane.ModuliSpace.Output
 public import TauCeti.Geometry.Symplectic.Floer.Plane.UnitChain.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Differential
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Geometry.Symplectic.Floer.Plane.End.Data
+public import TauCeti.Geometry.Symplectic.Floer.Plane.ModuliSpace.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
 
 /-!
 # The mod-two unit chain for a perturbation with an output end

@@ -7,10 +7,14 @@ module
 
 public import Mathlib.Topology.JacobsonSpace
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Affine.Submodule
-public import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
-public import TauCeti.RingTheory.Flat.Reduced.ConstantRank
+import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
+import TauCeti.RingTheory.Flat.Reduced.ConstantRank
 import Mathlib.RingTheory.Spectrum.Prime.Jacobson
 import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
+public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
+import TauCeti.Algebra.Module.Projective.Complement
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
+import TauCeti.Algebra.Module.Submodule.Finite
 
 /-!
 # Intersections of subbundles over a reduced Jacobson scheme

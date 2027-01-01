@@ -8,8 +8,9 @@ module
 public import Mathlib.RepresentationTheory.Invariants
 public import Mathlib.RepresentationTheory.Subrepresentation
 public import Mathlib.RingTheory.Invariant.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.GradedMap
+import TauCeti.LinearAlgebra.SymmetricAlgebra.GradedMap
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # The induced action on a symmetric algebra and its invariant subalgebra

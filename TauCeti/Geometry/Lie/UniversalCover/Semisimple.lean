@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Group
+import TauCeti.AlgebraicTopology.UniversalCover.Group
 public import TauCeti.Geometry.Lie.UniversalCover.HomotopyGroup
-public import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.Geometry.Lie.UniversalCover.DerivedFactor
+import TauCeti.Geometry.Lie.UniversalCover.Splitting
 
 /-!
 # The finite cover of a compact Lie group with a compact simply connected covering group

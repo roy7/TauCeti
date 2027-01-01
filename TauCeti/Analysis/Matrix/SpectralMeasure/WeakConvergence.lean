@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpectralMeasure.RankPerturbation
-public import TauCeti.Analysis.Matrix.SpectralMeasure.ResolventStability
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cdf
+import TauCeti.Analysis.Matrix.SpectralMeasure.RankPerturbation
+import TauCeti.Analysis.Matrix.SpectralMeasure.ResolventStability
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cdf
 import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Weak spectral limits under low-rank and Frobenius-small perturbations

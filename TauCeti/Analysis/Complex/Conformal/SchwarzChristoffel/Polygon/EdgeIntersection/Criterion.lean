@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.BoundedArcInjective
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.InfinityIntersection
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.BoundedArcInjective
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.InfinityIntersection
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Boundary
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Basic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.UnboundedEdge
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Compactification
 
 /-!
 # Simplicity from Schwarz--Christoffel side intersections

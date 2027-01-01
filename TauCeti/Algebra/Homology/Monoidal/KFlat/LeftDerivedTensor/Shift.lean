@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Basic
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.Shift
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Shift
-public import TauCeti.CategoryTheory.Shift.CommShift.Localization
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Shift
+import TauCeti.CategoryTheory.Shift.CommShift.Localization
 public import TauCeti.CategoryTheory.Shift.CommShift.Two
-public import TauCeti.CategoryTheory.Shift.CommShift.Zero
+import TauCeti.CategoryTheory.Shift.CommShift.Zero
+import TauCeti.Algebra.Homology.Monoidal.Basic
+import TauCeti.Algebra.Homology.Bifunctor.Single
 
 /-!
 # Shifts and derived tensor products

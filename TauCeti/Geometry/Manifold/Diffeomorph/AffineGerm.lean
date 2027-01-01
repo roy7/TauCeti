@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Diffeomorph.Germ
-public import TauCeti.Analysis.Distribution.TemperateGrowth
-import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
+import TauCeti.Geometry.Manifold.Diffeomorph.Germ
+import TauCeti.Analysis.Distribution.TemperateGrowth
+public import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
+public import Mathlib.Analysis.Distribution.TemperateGrowth
 
 /-!
 # Affine extensions of local diffeomorphisms

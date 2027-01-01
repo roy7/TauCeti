@@ -6,8 +6,9 @@ Authors: Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Independence.DisjointBlocks
-public import TauCeti.Probability.Independence.InfinitePi
+import TauCeti.Probability.Independence.InfinitePi
 public import TauCeti.Probability.LovaszLocalLemma.DependencyDigraph
+public import Mathlib.Probability.ProductMeasure
 
 /-!
 # The dependency digraph of the variable model

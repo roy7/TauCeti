@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 public import Mathlib.Analysis.Normed.Operator.Prod
-public import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Basic
-public import TauCeti.Analysis.Calculus.MeanValue
-public import TauCeti.Analysis.Convex.Prod
+import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Basic
+import TauCeti.Analysis.Calculus.MeanValue
+import TauCeti.Analysis.Convex.Prod
 
 /-!
 # Splicing two maps with a cutoff along a linear functional

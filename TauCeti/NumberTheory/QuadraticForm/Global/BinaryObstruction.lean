@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Binary.Basic
-public import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.LinearAlgebra.QuadraticForm.Binary.Basic
+import TauCeti.NumberTheory.LocalField.Padic
 public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
 public import Mathlib.NumberTheory.Padics.HeightOneSpectrum
 import Mathlib.NumberTheory.LSeries.PrimesInAP

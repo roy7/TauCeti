@@ -13,6 +13,8 @@ public import TauCeti.RingTheory.DedekindDomain.HeightOneSpectrumAction
 import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.RingTheory.Ideal.Pointwise
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Weight-zero tame characters of norm-one ideles

@@ -13,6 +13,8 @@ import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparate
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.Projection
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.GlobalSections
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Frame
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Sections
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Localization
 
 /-!
 # Direct images of the nonnegative twists of a projective bundle

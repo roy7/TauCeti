@@ -7,7 +7,7 @@ module
 
 public import TauCeti.GroupTheory.Perm.FinThree.Dihedral
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.Dihedral.Three
-public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import TauCeti.RepresentationTheory.LinearCharacter.Basic
 public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
 public import TauCeti.RepresentationTheory.Symmetric.Standard
 public import TauCeti.RepresentationTheory.SymmetricPower

@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Analysis.Calculus.ContDiff.UniformFamily
 public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.FiberChart
-public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold.W1p
+import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold.W1p
 import TauCeti.Analysis.Sobolev.QuasilinearSection.Parametric
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Frame
 import TauCeti.LinearAlgebra.Submodule.Quotient
+public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.ConformalJet
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local parametric transversality for Floer solutions in a manifold

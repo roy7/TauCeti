@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Wkp.Norm
+import TauCeti.Analysis.Sobolev.Local.Wkp.Norm
 public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
+public import TauCeti.Analysis.Sobolev.Local.Norm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bounds for the recursive Sobolev norm under change of variables

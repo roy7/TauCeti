@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.Ext.Coyoneda
+import TauCeti.Algebra.Homology.DerivedCategory.Ext.Coyoneda
 public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Adjunction
-public import TauCeti.CategoryTheory.Adjunction.Additive
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
+import TauCeti.CategoryTheory.Adjunction.Additive
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # Hypercohomology of complexes of abelian sheaves

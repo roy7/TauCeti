@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
 
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel.ModEq
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Membership in a level from a congruence of `g⁻¹`

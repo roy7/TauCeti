@@ -8,6 +8,29 @@ module
 import TauCeti.Algebra.Category.ModuleCat.RatAddCircle
 import TauCeti.CategoryTheory.Linear.Endomorphism
 import TauCeti.RingTheory.KoszulComplex.Derived
+import TauCeti.RingTheory.KoszulComplex.MappingCone
+import TauCeti.Algebra.Homology.DerivedCategory.KProjective
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
+import TauCeti.CategoryTheory.ObjectProperty.LimitsOfShape
+import TauCeti.CategoryTheory.ObjectProperty.Small
+import TauCeti.Algebra.Homology.HomotopyCofiber
+import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Prod.Basic
+import TauCeti.Algebra.Homology.EssentiallySmall
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+import TauCeti.CategoryTheory.Shift.ShiftMap
+import TauCeti.Algebra.Homology.Linear
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+import TauCeti.LinearAlgebra.Matrix.BaseChange
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import TauCeti.CategoryTheory.Functor.RingEquivEnd
+import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 
 /-!
 # The cohomology torsion hypothesis for the Koszul generator

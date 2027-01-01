@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Basic
 public import TauCeti.Geometry.Toric.Analytic.Fan.DenseTorus
-public import TauCeti.Geometry.Toric.Analytic.Fan.Topology
+import TauCeti.Geometry.Toric.Analytic.Fan.Topology
 
 /-!
 # Toric maps on the dense complex torus

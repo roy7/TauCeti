@@ -13,6 +13,10 @@ public import TauCeti.RingTheory.NoncommSymmetricFunction.SymmetricFunction
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Family
 import TauCeti.RingTheory.MvPolynomial.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MultiplicativeBasis
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The pairing of the noncommutative symmetric and the quasisymmetric functions

@@ -21,6 +21,8 @@ import TauCeti.Analysis.Convex.Section.Dilation
 import TauCeti.Analysis.Convex.Section.Stopping
 import TauCeti.MeasureTheory.Integral.SelfImprovement
 import TauCeti.MeasureTheory.Measure.Tail
+import TauCeti.Analysis.Convex.MongeAmpere.Engulfing
+import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 /-!
 # The interior `W^{2,1+ε}` estimate on sections

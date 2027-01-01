@@ -7,12 +7,14 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Comap
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.PresentationLimit
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.AdicHom
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.PresentationLimit
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.AdicHom
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Analytic
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Cofinality
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.Basic
+import TauCeti.RingTheory.Huber.OpenIdeal
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Analytic points and the analytic locus of a pre-adic space

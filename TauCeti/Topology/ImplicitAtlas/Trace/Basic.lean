@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.ImplicitAtlas.ObstructionComplex
 public import TauCeti.Topology.ImplicitAtlas.VirtualComplex.Basic
 import TauCeti.Algebra.Homology.Embedding.StupidTrunc
+public import TauCeti.Algebra.Homology.Embedding.Extend
 
 /-!
 # The global relative trace of an implicit atlas

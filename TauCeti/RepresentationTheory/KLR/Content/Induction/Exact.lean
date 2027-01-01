@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Central.TensorProduct
+import TauCeti.Algebra.Central.TensorProduct
 public import TauCeti.RepresentationTheory.KLR.Concatenation.Basis
 public import TauCeti.RepresentationTheory.KLR.Content.Induction
-public import TauCeti.RingTheory.Morita.Corner.Induction.Exact
-public import TauCeti.RingTheory.Idempotents.Corner.TensorProduct
+import TauCeti.RingTheory.Morita.Corner.Induction.Exact
+import TauCeti.RingTheory.Idempotents.Corner.TensorProduct
+public import Mathlib.Algebra.Homology.ShortComplex.Exact
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Induction of fixed-content quiver Hecke modules is exact

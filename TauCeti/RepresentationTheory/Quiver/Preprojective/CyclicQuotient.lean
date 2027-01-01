@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.CyclicQuotient
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Cyclic.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.GradedOrientation
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.GraphOrientation
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Isomorphism
+import TauCeti.Algebra.Algebra.CyclicQuotient
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Cyclic.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.GradedOrientation
+import TauCeti.RepresentationTheory.Quiver.Preprojective.GraphOrientation
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Isomorphism
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.PathAlgebra
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Augmentation
 import TauCeti.RepresentationTheory.Quiver.Preprojective.BaseChange.Basic
 import TauCeti.RepresentationTheory.Quiver.Preprojective.InducedSubgraph
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 
 /-!
 # Cyclic quotients of preprojective algebras from their paths

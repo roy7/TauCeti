@@ -11,6 +11,8 @@ public import TauCeti.NumberTheory.ModularForms.DiamondOperators
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel.LowerRight
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel.Scalar
 import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.Level.Congruence
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 
 /-!
 # Adelization at the levels `K₀(N)` and `K₁(N)`

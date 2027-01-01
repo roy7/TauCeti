@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Basic
-public import TauCeti.LinearAlgebra.Submodule.CompleteFiltration.Closed
+import TauCeti.LinearAlgebra.Submodule.CompleteFiltration.Closed
 public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 public import Mathlib.RingTheory.Noetherian.Basic
-public import TauCeti.Algebra.Module.Projective.Complement
+import TauCeti.Algebra.Module.Projective.Complement
 import Mathlib.Data.Set.Finite.Lemmas
 import Mathlib.RingTheory.Finiteness.Cofinite
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+public import TauCeti.LinearAlgebra.Submodule.CompleteFiltration
+public import Mathlib.Algebra.Module.Projective
 
 /-!
 # Submodules of shifted filtered free modules

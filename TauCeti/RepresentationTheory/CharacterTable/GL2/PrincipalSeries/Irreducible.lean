@@ -15,7 +15,7 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Bruhat
 public import TauCeti.RepresentationTheory.CharacterTable.GL2.PrincipalSeries.Basic
 -- The Mackey irreducibility criterion `TauCeti.simple_indFDRep_iff`, its predicate
 -- `TauCeti.MackeyDisjoint`, and the Mackey subgroup the predicate is stated on.
-public import TauCeti.RepresentationTheory.Induction.Mackey.Split
+import TauCeti.RepresentationTheory.Induction.Mackey.Split
 -- `TauCeti.irreducibleCharacters`, the set the off-diagonal principal series are shown to belong
 -- to.
 public import TauCeti.RepresentationTheory.CharacterTable.Table
@@ -35,6 +35,8 @@ import TauCeti.RepresentationTheory.CharacterTable.Determined
 import Mathlib.Algebra.Field.Shrink
 import Mathlib.Algebra.Ring.Shrink
 import Mathlib.Data.Fintype.Shrink
+public import TauCeti.RepresentationTheory.Induction.Mackey.Irreducible
+import TauCeti.RepresentationTheory.Simple.Basic
 
 /-!
 # The principal series of `GL₂(𝔽_q)` is irreducible exactly off the diagonal

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Wishart.Agreement
-public import TauCeti.Probability.Distributions.Wishart.HasLaw
+import TauCeti.Probability.Distributions.Wishart.Agreement
+import TauCeti.Probability.Distributions.Wishart.HasLaw
 
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.Probability.HasLaw
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.Probability.Distributions.Gaussian.Affine
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The mean absolute determinant of a square Gaussian matrix

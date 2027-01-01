@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Genus.Basic
-public import TauCeti.FieldTheory.FunctionField.Repartition.IndexOfSpecialty
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Genus.Basic
+import TauCeti.FieldTheory.FunctionField.Repartition.IndexOfSpecialty
 import TauCeti.LinearAlgebra.Pi
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.RiemannRoch
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Conorm
+public import TauCeti.FieldTheory.FunctionField.Divisor.Conorm
+public import TauCeti.FieldTheory.FunctionField.ConstantExtension.IntegralBasis
+public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Algebraic
+public import TauCeti.FieldTheory.FunctionField.Differential.CanonicalDivisor
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # The genus drop under a constant field extension, place by place

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Exact.DerivedCategory.Singularity.Basic
 public import TauCeti.CategoryTheory.Exact.Stable.Basic
+import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
 
 /-!
 # From the stable category to the singularity category

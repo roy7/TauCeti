@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Defs
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Neck
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Neck.Tree
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Neck
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Neck.Tree
 import TauCeti.Geometry.Manifold.ContMDiff.HalfCylinder
 import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Germ
@@ -22,6 +22,12 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
 import TauCeti.Order.Filter.AtTopBot.Group
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence.Congr
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.CompactSet
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Floer cylinders breaking off along the neck of plumbed four-punctured spheres, and their orbits

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Assoc
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact.Matrix
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Assoc
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact.Matrix
+public import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact
+public import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 
 /-!
 # Exactness passes to minimal tensor products

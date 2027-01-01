@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Spin.OddStructure
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Spin.OddStructure
+import TauCeti.RepresentationTheory.Irreducible
 -- Private: `IsSimpleModule.toSpanSingleton_surjective` is used only inside proofs.
 import Mathlib.RingTheory.SimpleModule.Basic
 -- Private: the span theorem is used only to pass from group invariance to even-Clifford invariance.
@@ -16,6 +16,12 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.ReflectionLift
 -- proofs.
 import TauCeti.LinearAlgebra.ExteriorAlgebra.End
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Subspace
+import TauCeti.RepresentationTheory.Spin.Structure
+public import TauCeti.RepresentationTheory.Spin.HalfSpin.Basic
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+public import Mathlib.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Intertwining
+public import Mathlib.FieldTheory.IsSepClosed
 
 /-!
 # Invariant subspaces and intertwiners for the spinor and half-spin actions

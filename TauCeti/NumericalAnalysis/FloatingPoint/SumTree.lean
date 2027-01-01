@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.StandardModel
+import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.StandardModel
 public import TauCeti.Algebra.FreeMagma
 public import Mathlib.Data.List.FinRange
 import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.SumError
@@ -15,6 +15,10 @@ import Mathlib.Algebra.Order.BigOperators.Group.Multiset
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.RelativeError
+public import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.Error
+public import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.Basic
+import TauCeti.NumericalAnalysis.FloatingPoint.Spacing
 
 /-!
 # Summation on trees

@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
-public import TauCeti.Geometry.Manifold.LinearSlice
-public import TauCeti.Geometry.Manifold.Projectivization.Polynomial
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Level
+import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
+import TauCeti.Geometry.Manifold.LinearSlice
+import TauCeti.Geometry.Manifold.Projectivization.Polynomial
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Level
 
 import Mathlib.Analysis.Analytic.Polynomial
+public import TauCeti.Geometry.Manifold.Instances.Projectivization
+public import TauCeti.LinearAlgebra.Projectivization.ZeroLocus
+public import TauCeti.Geometry.Manifold.Immersion.NormalSpace.Basic
+public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Smooth projective zero loci are complex submanifolds

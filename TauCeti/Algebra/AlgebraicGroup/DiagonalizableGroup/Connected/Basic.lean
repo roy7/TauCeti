@@ -5,10 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.Connected
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Kernel
+import TauCeti.Algebra.MonoidAlgebra.Connected
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Kernel
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
 import Mathlib.RingTheory.TensorProduct.MonoidAlgebra
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # Connected finite diagonalizable groups and kernels

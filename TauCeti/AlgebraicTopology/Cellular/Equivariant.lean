@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.Augmentation
-public import TauCeti.AlgebraicTopology.Cellular.Map
-public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import TauCeti.AlgebraicTopology.Cellular.Map
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
 public import TauCeti.RepresentationTheory.Rep.HomologicalComplex
+public import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # Cellular chains with a monoid action

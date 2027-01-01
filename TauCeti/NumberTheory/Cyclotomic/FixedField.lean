@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.FixedField
-public import TauCeti.NumberTheory.Cyclotomic.Adjoin
+import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.NumberTheory.Cyclotomic.Adjoin
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # The fixed field of a subgroup meeting the cyclotomic fixers trivially

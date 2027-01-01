@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FullSymbol.Adjoint
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FullSymbol.Composition
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FullSymbol.Adjoint
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FullSymbol.Composition
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FullSymbol.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
+public import TauCeti.Analysis.Pseudodifferential.Adjoint.Weighted
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Operators between bundles modulo order `-∞` as compatible families of full symbols

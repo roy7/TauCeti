@@ -7,8 +7,9 @@ module
 
 public import Mathlib.MeasureTheory.Group.Action
 public import Mathlib.MeasureTheory.Measure.Prod
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 public import TauCeti.Topology.MappingSpace.TranslationFlow
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 
 /-!
 # Invariant measures of the translation flow

@@ -35,6 +35,7 @@ import TauCeti.RingTheory.RegularLocalRing.OfQuotient
 import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 import TauCeti.RingTheory.Unramified.Field
 import TauCeti.RingTheory.Unramified.RootExtraction
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # Kummer splitting and products of standard tamely ramified covers

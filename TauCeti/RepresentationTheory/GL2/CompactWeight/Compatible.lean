@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.Orthogonal.Complex
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.Orthogonal.Matrix
+import TauCeti.Geometry.Lie.Subgroup.Unitary.Orthogonal.Matrix
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.Orthogonal.Rotation
-public import TauCeti.RepresentationTheory.GKModule.Compatible.Constructions
+import TauCeti.RepresentationTheory.GKModule.Compatible.Constructions
 public import TauCeti.RepresentationTheory.GL2.CompactWeight.Orthogonal
 import Mathlib.Analysis.Calculus.LineDeriv.Basic
 import TauCeti.Topology.Algebra.Matrix.OrthogonalGroup.FinTwo
+public import TauCeti.RepresentationTheory.GKModule.Compatible
 
 /-!
 # Compatibility of the action of `O(2)` with the action of `𝔤𝔩₂(ℂ)`

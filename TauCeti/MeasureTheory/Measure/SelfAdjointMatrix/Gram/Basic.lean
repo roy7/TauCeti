@@ -16,6 +16,7 @@ import TauCeti.Analysis.Matrix.Sqrt
 import TauCeti.Analysis.SpecialFunctions.Pow.ENorm
 import TauCeti.MeasureTheory.Measure.Haar.Matrix.Basic
 import TauCeti.MeasureTheory.Measure.Matrix.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Gram matrices and congruence-invariant measures

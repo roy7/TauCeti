@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.RegularLocalRing.GRing
 public import TauCeti.RingTheory.RegularLocalRing.J2
 public import TauCeti.RingTheory.UniversallyCatenary
 import TauCeti.RingTheory.RegularLocalRing.Catenary
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Quasi-excellent and excellent rings

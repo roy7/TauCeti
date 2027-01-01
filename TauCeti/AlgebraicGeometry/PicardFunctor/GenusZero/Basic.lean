@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.FieldValued
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Representability
-public import TauCeti.AlgebraicGeometry.Curves.Genus.BaseChange
+import TauCeti.AlgebraicGeometry.Curves.Genus.BaseChange
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Period
 public import Mathlib.Data.ZMod.Basic
 import TauCeti.AlgebraicGeometry.Curves.Degree.RationalPoint
@@ -17,6 +17,15 @@ import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.PicardFunctor.ProjectiveLine.DegreeComponent
 import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
 import TauCeti.CategoryTheory.Sites.KernelPair
+import TauCeti.AlgebraicGeometry.LineBundle.BaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import Mathlib.CategoryTheory.Limits.Shapes.Connected
+import TauCeti.CategoryTheory.Sites.Whiskering
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Degree components of the genus-zero Picard sheaf, the period and the index

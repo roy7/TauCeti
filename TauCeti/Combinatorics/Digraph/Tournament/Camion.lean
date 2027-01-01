@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Digraph.Tournament.Connectivity
+import TauCeti.Combinatorics.Digraph.Tournament.Connectivity
 import TauCeti.GroupTheory.Perm.Cycle.Induction
 import TauCeti.GroupTheory.Perm.Splice
 import Mathlib.Data.Finset.Max
+public import TauCeti.Combinatorics.Digraph.Tournament.Basic
 
 /-!
 # Camion's theorem

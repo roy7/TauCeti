@@ -8,7 +8,7 @@ module
 public import Mathlib.FieldTheory.Perfect
 public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.RingTheory.Invariant.Basic
 import TauCeti.Algebra.Group.Action.Pi
 import TauCeti.Algebra.Group.Subgroup.Pi
 import TauCeti.RingTheory.Invariant.AdicCompletion
@@ -17,6 +17,7 @@ import TauCeti.RingTheory.LocalRing.FixedPoints.ResidueField
 import TauCeti.RingTheory.RegularLocalRing.Basic
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
 import TauCeti.RingTheory.RegularLocalRing.FiniteAlgebra
+public import Mathlib.RingTheory.Invariant.Defs
 
 /-!
 # Invariants of a product of groups, each moving one parameter of a regular local ring

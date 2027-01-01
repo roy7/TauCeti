@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Corestriction.ConnectingMap
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Corestriction.ConnectingMap
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.AllDegrees
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Coefficient naturality of Tate corestriction

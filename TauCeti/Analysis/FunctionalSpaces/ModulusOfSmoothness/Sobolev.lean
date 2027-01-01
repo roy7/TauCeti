@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.FunctionalSpaces.ModulusOfSmoothness
-public import TauCeti.Analysis.Sobolev.Wkp.IteratedGraph
+import TauCeti.Analysis.Sobolev.Wkp.IteratedGraph
 import TauCeti.Analysis.Sobolev.WeakDeriv.Translation.ForwardDiff
 import TauCeti.MeasureTheory.Function.LpSeminorm.Restrict
+public import TauCeti.Analysis.Sobolev.GraphStep.Iterated
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
 
 /-!
 # Sobolev estimates for the modulus of smoothness

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.GrothendieckAbelian
-public import TauCeti.Algebra.Homology.Embedding.MapExtend
+import TauCeti.Algebra.Homology.Embedding.MapExtend
 public import TauCeti.Algebra.Homology.HomologicalComplex.Colimits
 public import TauCeti.Algebra.Homology.TotalComplex.Colimit
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Shift
 public import TauCeti.Topology.Sheaves.Cech.Hypercohomology.Cofinal
 public import TauCeti.Topology.Sheaves.KSheaf.OpenCoverCech.Basic
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
 
 /-!
 # Compact-cover Čech hypercohomology of the K-presheaf of germs of a complex

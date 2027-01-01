@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.Lie.TropicalVertex.Pairing.Basic
 public import TauCeti.Algebra.Lie.TropicalVertex.Restriction
 public import TauCeti.Algebra.Lie.Graded.PositiveDegreeHom
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Transport of logarithmic fields by a tropical pairing

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Support
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.CompactSupport
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.CompactSupport
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Density.PreferredFrames
 
 /-!
 # Scalar distributions and distribution densities

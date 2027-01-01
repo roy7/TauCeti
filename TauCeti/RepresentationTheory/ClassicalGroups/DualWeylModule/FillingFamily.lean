@@ -8,13 +8,14 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Basis
 public import Mathlib.LinearAlgebra.Trace
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.BaseChange
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.LinearDual
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.RowDegree
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.SchurMatrix
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.LinearDual
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.RowDegree
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.SchurMatrix
 import Mathlib.RingTheory.TensorProduct.IsBaseChangeFree
 import TauCeti.Algebra.MvPolynomial.Monomial
 import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.LinearAlgebra.Basis.Basic
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
 
 /-!
 # Families of fillings whose bideterminants form a basis

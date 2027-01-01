@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.BetaPrime.Basic
-public import TauCeti.Probability.Distributions.Gamma.Beta
+import TauCeti.Probability.Distributions.Gamma.Beta
+import TauCeti.Probability.Distributions.Gamma.Basic
+public import Mathlib.Probability.Distributions.Gamma
 
 /-!
 # Beta-prime laws from independent Gamma variables

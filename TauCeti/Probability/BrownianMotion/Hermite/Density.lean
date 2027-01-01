@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Hermite.Basic
+import TauCeti.Probability.BrownianMotion.Hermite.Basic
 public import TauCeti.Probability.Process.DyadicGrid
 import TauCeti.Probability.BrownianMotion.RightContinuity
+public import TauCeti.Probability.Distributions.Gaussian.Hermite.Pi.Pullback
+public import TauCeti.Probability.BrownianMotion.NormalizedIncrements
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Density of dyadic Hermite products for Brownian claims

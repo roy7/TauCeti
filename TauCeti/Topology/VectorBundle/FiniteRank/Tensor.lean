@@ -8,6 +8,8 @@ module
 public import TauCeti.Topology.VectorBundle.FiniteRank.Pullback
 public import TauCeti.Topology.VectorBundle.TensorProduct.Operations
 public import TauCeti.Analysis.Normed.Operator.Kronecker
+import TauCeti.Topology.VectorBundle.Hom
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Tensor products of finite-rank bundle cores

@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Density
 import Mathlib.Analysis.Complex.RemovableSingularity
 import TauCeti.Analysis.SpecialFunctions.Gaussian.Basic
+import TauCeti.Analysis.Complex.VerticalStrip.Basic
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
 
 /-!
 # Intersection-valued functions approximate the `[X₀, X₁]_θ` norm on `X₀ ∩ X₁` from above

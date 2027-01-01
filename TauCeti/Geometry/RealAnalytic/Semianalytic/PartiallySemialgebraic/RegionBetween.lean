@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.RegionBetween
-public import TauCeti.Geometry.RealAnalytic.Semianalytic.PartiallySemialgebraic.Projection
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.RegionBetween
+import TauCeti.Geometry.RealAnalytic.Semianalytic.PartiallySemialgebraic.Projection
 public import TauCeti.Topology.Order.RegionBetween
+public import TauCeti.Geometry.RealAnalytic.Semianalytic.PartiallySemialgebraic
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Function
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Partial semialgebraicity of band interpolation

@@ -12,6 +12,9 @@ import TauCeti.RepresentationTheory.CharacterTable.Automorphism.Quotient
 import TauCeti.RepresentationTheory.CharacterTable.Coset.Pairing
 import TauCeti.RepresentationTheory.CharacterTable.Coset.Orthogonality
 import TauCeti.RepresentationTheory.CharacterTable.CyclicExtension
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
+import Mathlib.RepresentationTheory.Maschke
+import TauCeti.RepresentationTheory.FDRep.Basic
 
 /-!
 # Detecting constituents by pairing on a prime-index coset

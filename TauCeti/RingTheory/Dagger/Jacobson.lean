@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Dagger.Noetherian
-public import TauCeti.RingTheory.Jacobson.Ring
+import TauCeti.RingTheory.Dagger.Noetherian
+import TauCeti.RingTheory.Jacobson.Ring
+public import TauCeti.RingTheory.Dagger.DaggerAlgebra
+import TauCeti.RingTheory.Dagger.Distinguished
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.Jacobson.Ring
 
 /-!
 # Monsky–Washnitzer algebras are Jacobson rings

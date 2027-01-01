@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.RandomSums.CoefficientLaw
 import TauCeti.Analysis.Normed.Module.RingEquiv
 import TauCeti.Analysis.RCLike.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Unit laws over a general scalar field are signs or phases

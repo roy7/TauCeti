@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Module.ULift
 public import TauCeti.AlgebraicTopology.LocalCoefficient
-public import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+import TauCeti.Topology.Homotopy.Monodromy.Functoriality
 import TauCeti.LinearAlgebra.Pi.SignChange
+public import Mathlib.Topology.Homotopy.Lifting
+public import TauCeti.Logic.Function.Fiber
 
 /-!
 # The sign local system of a covering with an involution

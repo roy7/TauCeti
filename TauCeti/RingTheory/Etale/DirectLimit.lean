@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Etale.Finite
-public import TauCeti.Algebra.Colimit.FinitePresentation
-public import TauCeti.RingTheory.Etale.NoetherianDescent
+import TauCeti.Algebra.Colimit.FinitePresentation
+import TauCeti.RingTheory.Etale.NoetherianDescent
+public import Mathlib.Algebra.Colimit.Ring
 
 /-!
 # Finite étale algebras over directed colimits of rings

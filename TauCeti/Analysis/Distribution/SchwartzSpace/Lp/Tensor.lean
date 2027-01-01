@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Lp
+import TauCeti.Analysis.Distribution.SchwartzSpace.Lp
 import TauCeti.MeasureTheory.Function.Lp.DenseSpan
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
+import TauCeti.MeasureTheory.Function.Lp.Basic
 
 /-!
 # Identifying Bochner operators on Schwartz tensors

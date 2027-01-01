@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.CoordinateDeriv
-public import TauCeti.Analysis.Distribution.WaveFrontSet.DifferentialOperator
+import TauCeti.Analysis.Distribution.WaveFrontSet.DifferentialOperator
 public import TauCeti.Analysis.Holder.Distribution
 import TauCeti.Analysis.Distribution.DifferentialSystem
 import TauCeti.Analysis.Distribution.LineDeriv
@@ -19,6 +19,12 @@ import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Elliptic
 import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
 import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
 import TauCeti.LinearAlgebra.Matrix.OfReal
+import TauCeti.Analysis.Pseudodifferential.InteriorRegularity
+import TauCeti.Analysis.Pseudodifferential.LocalSymbol.Elliptic
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Localization
+public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Basic
+import TauCeti.Analysis.LocallyConvex.PointwiseConvergence
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elliptic regularity of Grothendieck differential operators and square systems on distributions

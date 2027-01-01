@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Bicategory.Span.Adjunction
+import TauCeti.CategoryTheory.Bicategory.Span.Adjunction
 public import Mathlib.CategoryTheory.Bicategory.Functor.Oplax
 public import Mathlib.CategoryTheory.Bicategory.Functor.Pseudofunctor
+public import TauCeti.CategoryTheory.Bicategory.Span.Framed
 
 /-!
 # Oplax and pseudo functoriality of spans

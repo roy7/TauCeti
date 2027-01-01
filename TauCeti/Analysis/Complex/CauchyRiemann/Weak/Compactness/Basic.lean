@@ -10,6 +10,7 @@ import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Comparison
 import TauCeti.Analysis.Complex.HolomorphicFunctions.Montel.Basic
 import TauCeti.Analysis.Complex.IteratedDeriv
 import TauCeti.Analysis.Complex.Wirtinger.Weyl
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compactness for the weak Cauchy–Riemann equation with the standard structure

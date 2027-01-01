@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable.Ideal.ClassMap
 public import TauCeti.RingTheory.MennickeSymbol.Kubota
-public import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
 import TauCeti.RingTheory.MennickeSymbol.SpecialLinear
 import TauCeti.RingTheory.StableRange.Commutative
 

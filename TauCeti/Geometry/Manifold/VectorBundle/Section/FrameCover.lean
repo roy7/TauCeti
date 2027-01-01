@@ -8,10 +8,13 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 public import Mathlib.Geometry.Manifold.VectorBundle.Pullback
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Restriction
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CLMApply
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Restriction
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CLMApply
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
+public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+public import TauCeti.Topology.FiberBundle.Pullback.Atlas
 
 /-!
 # Independence of the frame cover for the native section topology

@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
-public import TauCeti.RingTheory.Invariant.ModuleDescent
+import TauCeti.RingTheory.Invariant.ModuleDescent
 import Mathlib.RingTheory.Finiteness.Descent
 import TauCeti.Algebra.Group.Action.Basic
 import TauCeti.Algebra.Module.Projective.RestrictScalars
 import TauCeti.RingTheory.Invariant.Basic
 import TauCeti.RingTheory.Invariant.Free
 import TauCeti.RingTheory.Spectrum.Prime.Rank.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Twisted invariants of a group acting on a commutative ring

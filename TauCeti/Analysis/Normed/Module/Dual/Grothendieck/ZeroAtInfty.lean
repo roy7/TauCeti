@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.Dual.Grothendieck.Basic
-public import TauCeti.Analysis.Normed.Operator.WeaklyCompact.ZeroAtInfty
+import TauCeti.Analysis.Normed.Operator.WeaklyCompact.ZeroAtInfty
 import TauCeti.Analysis.LocallyConvex.StrongOperatorTopology.Basic
 import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Reflexive
+public import TauCeti.Analysis.Normed.Operator.WeaklyCompact.Basic
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 
 /-!
 # The Grothendieck property and operators into `c₀`

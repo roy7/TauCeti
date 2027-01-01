@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors, Wentao Li
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Bilinear
+import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Bilinear
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 
 /-!

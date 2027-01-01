@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Density in the Sobolev `(0,1)`-forms

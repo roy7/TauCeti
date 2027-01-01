@@ -5,15 +5,29 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.One
-public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
-public import TauCeti.Topology.Homotopy.TopCat.ToSSet
+import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.One
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+import TauCeti.Topology.Homotopy.TopCat.ToSSet
 
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.Realization
 import TauCeti.Data.Set.Function
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeakEquivalence
+public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.Geometry.Convex.ConvexSpace.PathConnectedSpaceStdSimplex
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+public import Mathlib.Topology.Homotopy.TopCat.Basic
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Analysis.Normed.Order.Lattice
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Geometric realization of simplicial homotopies

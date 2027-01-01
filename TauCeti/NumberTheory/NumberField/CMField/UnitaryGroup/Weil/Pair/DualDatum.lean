@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction.WeilRep
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralOn
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Projection
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction.WeilRep
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralOn
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Projection
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.MatrixCoeff
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 import TauCeti.NumberTheory.NumberField.CMField.IsotropicFrame
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ProjectPlaces
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Skew
@@ -17,6 +17,8 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Hom.Int
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicShear
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.WeilRep
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Laws
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The dual datum of a vacuum

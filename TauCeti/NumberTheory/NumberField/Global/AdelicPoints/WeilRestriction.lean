@@ -8,10 +8,13 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.BaseChange
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Basic
-public import TauCeti.Topology.Algebra.PointTopology.WeilRestriction
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Topology
+import TauCeti.Topology.Algebra.PointTopology.WeilRestriction
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Topology
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.WeilRestriction.Basic
 import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.MultiplicativeGroup
+import TauCeti.Topology.Algebra.PointTopology.Prod
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.Topology.Algebra.PointTopology.Group
 
 /-!
 # Restriction of scalars on adelic points

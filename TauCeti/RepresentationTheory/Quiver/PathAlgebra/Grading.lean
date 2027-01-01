@@ -9,11 +9,12 @@ public import Mathlib.Algebra.Algebra.Operations
 public import Mathlib.Algebra.Module.Equiv.Opposite
 public import Mathlib.LinearAlgebra.Basis.Basic
 public import Mathlib.RingTheory.GradedAlgebra.Basic
-public import TauCeti.Algebra.DirectSum.Internal
-public import TauCeti.Combinatorics.Quiver.Path.Weight
+import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Combinatorics.Quiver.Path.Weight
 public import TauCeti.Algebra.Module.GradedModule.Internal
-public import TauCeti.LinearAlgebra.Graded.ExtendByZero
+import TauCeti.LinearAlgebra.Graded.ExtendByZero
 public import TauCeti.RepresentationTheory.Quiver.Radical
+public import Mathlib.Combinatorics.Quiver.Path.Weight
 
 /-!
 # Gradings of a path algebra by arrow weights

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.FiberBundle.Principal.Extension
+import TauCeti.Topology.FiberBundle.Principal.Extension
 public import TauCeti.Topology.FiberBundle.Principal.Prod
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 

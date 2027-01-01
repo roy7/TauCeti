@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.KZero
+import TauCeti.RingTheory.GrothendieckRing
 
 /-!
 # Matrix stability of the projection monoid and of `K₀`

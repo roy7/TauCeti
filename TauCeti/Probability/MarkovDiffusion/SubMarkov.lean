@@ -9,6 +9,8 @@ public import TauCeti.Probability.MarkovDiffusion.Semigroup
 import TauCeti.Algebra.Order.Group.Lattice
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SemiboundedForm.Nonexpansive
 import TauCeti.Probability.MarkovDiffusion.NormalContraction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The semigroup of a diffusion triple is sub-Markov

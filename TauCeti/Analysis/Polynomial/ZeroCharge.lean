@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Polynomial.Roots
 public import TauCeti.Geometry.Symplectic.Manifold.ZeroCharge
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import TauCeti.Analysis.Polynomial.Order
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Zero charges of discs along which a function is a polynomial

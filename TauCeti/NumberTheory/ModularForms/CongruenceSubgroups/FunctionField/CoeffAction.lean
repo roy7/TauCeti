@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.IsAlgClosed.Automorphism
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.QExpansion
+import TauCeti.FieldTheory.IsAlgClosed.Automorphism
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.QExpansion
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Degree
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Fricke
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 
 /-!
 # Automorphisms of `ℂ` acting on the Fourier coefficients of modular functions of level `N`

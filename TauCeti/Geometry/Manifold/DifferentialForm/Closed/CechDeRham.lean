@@ -11,6 +11,8 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.PartitionOfUni
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Basic
 import TauCeti.Topology.PartitionOfUnity.CechSplitting
 import TauCeti.Topology.Sets.OpenCover
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import TauCeti.Topology.Sheaves.Cech.Cocycle.Class
 
 /-!
 # The Čech–de Rham isomorphism in degree two

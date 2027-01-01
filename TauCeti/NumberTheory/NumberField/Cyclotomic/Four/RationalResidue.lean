@@ -10,6 +10,24 @@ public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Cyclotomic
 import TauCeti.Data.Nat.ModEq
 import TauCeti.RingTheory.Ideal.Quotient.Coprime
 import TauCeti.RingTheory.Ideal.Span.Basic
+public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Ideal
+public import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Quadratic
+import TauCeti.NumberTheory.NumberField.Ideal.RootsOfUnity
+import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Invariants
+import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Basic
+import TauCeti.NumberTheory.NumberField.Index.Exponent
+import TauCeti.NumberTheory.NumberField.Index.Discriminant
+import TauCeti.NumberTheory.NumberField.Index.PowerBasis
+import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
+import TauCeti.NumberTheory.NumberField.Discriminant.OfIntegralBasis
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.QuadraticAlgebra
+import TauCeti.NumberTheory.NumberField.Quadratic.Norm
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import TauCeti.FieldTheory.Trace
+import TauCeti.NumberTheory.NumberField.Internal.QuadraticIntegralBasis
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # Quartic residue symbols of rational integers

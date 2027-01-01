@@ -8,7 +8,7 @@ module
 public import Mathlib.FieldTheory.PrimitiveElement
 public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
 public import TauCeti.FieldTheory.ExtensionClass
-public import TauCeti.FieldTheory.IntermediateField.Isomorphic
+import TauCeti.FieldTheory.IntermediateField.Isomorphic
 public import TauCeti.NumberTheory.ArithmeticStatistics.ArithmeticFamily.Basic
 
 /-!

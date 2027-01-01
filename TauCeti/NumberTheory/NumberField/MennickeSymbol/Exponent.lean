@@ -8,7 +8,7 @@ module
 public import Mathlib.NumberTheory.NumberField.Units.Basic
 public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
-public import TauCeti.RingTheory.MennickeSymbol.RelativeK1.Equiv
+import TauCeti.RingTheory.MennickeSymbol.RelativeK1.Equiv
 import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 import TauCeti.Data.Nat.Factorization.PowDvd
 import TauCeti.NumberTheory.Chebotarev.Density.NormCongruence
@@ -20,6 +20,9 @@ import TauCeti.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
 import TauCeti.RingTheory.Localization.Defs
 import TauCeti.RingTheory.MennickeSymbol.Order
 import TauCeti.RingTheory.StableRange.Commutative
+import TauCeti.RingTheory.MennickeSymbol.Dedekind
+public import TauCeti.RingTheory.MennickeSymbol.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable.Ideal.Determinant
 
 /-!
 # The exponent of the universal Mennicke group of an arithmetic ring

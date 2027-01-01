@@ -13,6 +13,9 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Bruhat
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Basic
 -- `TauCeti.AffineGroup` occurs in the statements below.
 public import TauCeti.GroupTheory.SpecificGroups.Affine.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The mirabolic subgroup of `GL₂`

@@ -5,10 +5,15 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Differential.RatFunc.Residue
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Trace
+import TauCeti.FieldTheory.FunctionField.Differential.RatFunc.Residue
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Trace
 import Mathlib.Algebra.Polynomial.Div
 import Mathlib.FieldTheory.KummerPolynomial
+public import TauCeti.FieldTheory.FunctionField.Differential.RatFunc.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Residues of polynomial fractions

@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.StrictHenselization.ResidueField
+import TauCeti.RingTheory.StrictHenselization.ResidueField
 import TauCeti.Algebra.Polynomial.AlgebraMap
+import TauCeti.RingTheory.StrictHenselization.Henselian
+public import TauCeti.RingTheory.StrictHenselization.Algebra
+import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+public import TauCeti.RingTheory.Henselian.Strict
+import TauCeti.FieldTheory.IsSepClosed
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The strict henselization at a point of an affine scheme

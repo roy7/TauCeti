@@ -17,6 +17,7 @@ import TauCeti.Probability.Distributions.Cauchy.Basic
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.Sum.Real
 import TauCeti.Topology.Instances.NNRat
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Stable laws

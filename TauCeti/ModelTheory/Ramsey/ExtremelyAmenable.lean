@@ -13,6 +13,9 @@ import TauCeti.GroupTheory.ExtremelyAmenable.ColouringCriterion
 import TauCeti.ModelTheory.FinitelyGenerated
 import TauCeti.ModelTheory.Fraisse.AutGroup
 import TauCeti.ModelTheory.Ramsey.Compactness
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Kechris–Pestov–Todorčević correspondence

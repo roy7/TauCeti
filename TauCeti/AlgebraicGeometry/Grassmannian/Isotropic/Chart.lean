@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Basic
 public import TauCeti.RingTheory.Grassmannian.Chart.Isotropic.Algebra
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Affine charts on the isotropic Grassmannian

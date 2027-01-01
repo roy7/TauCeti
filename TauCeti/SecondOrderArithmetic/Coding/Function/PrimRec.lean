@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SecondOrderArithmetic.Coding.FiniteSet
+import TauCeti.SecondOrderArithmetic.Coding.FiniteSet
 public import TauCeti.SecondOrderArithmetic.Coding.Function.Basic
 import Mathlib.Tactic.FinCases
 import TauCeti.ModelTheory.Semantics
+import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
 
 /-!
 # Primitive recursion in models of `RCA₀`

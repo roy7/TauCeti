@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
+import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
 import TauCeti.Topology.Algebra.Module.Equiv.SMul
+public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Basic
 
 /-!
 # Rescaling the endpoint norms of a complex interpolation couple

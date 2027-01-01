@@ -8,6 +8,8 @@ module
 public import TauCeti.CategoryTheory.Linear.Free.Rigid
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Functor.Basic
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Linear
+public import TauCeti.CategoryTheory.Linear.Free
+public import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
 
 /-!
 # Pivotal structures on the free linear category

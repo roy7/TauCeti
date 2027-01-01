@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
 public import TauCeti.RepresentationTheory.Langlands.LParameter.Basic
 public import TauCeti.RepresentationTheory.WeilDeligne.Local.CocycleExponential
 import TauCeti.RepresentationTheory.Langlands.LParameter.Weil.Basic
 import TauCeti.RepresentationTheory.WeilDeligne.Local.FGContinuous
+import TauCeti.NumberTheory.LocalField.RootsOfUnity.AlgebraicClosure
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # L-parameters over `ℚ_ℓ` are Weil–Deligne parameters

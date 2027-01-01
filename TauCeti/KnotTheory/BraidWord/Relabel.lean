@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.BraidWord.PDCode
-public import TauCeti.Data.List.Rotate
+import TauCeti.Data.List.Rotate
 
 /-!
 # Closures of braid words with the same crossings along every strand

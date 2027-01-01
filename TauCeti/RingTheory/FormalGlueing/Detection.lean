@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGlueing.Torsion
+import TauCeti.RingTheory.FormalGlueing.Torsion
 public import Mathlib.Algebra.Module.LocalizedModule.Submodule
-public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
-public import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
+public import Mathlib.RingTheory.Localization.Away.Basic
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Joint detection in formal glueing

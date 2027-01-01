@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.Opposites.Products
-public import TauCeti.Algebra.Category.Grp.Products
-public import TauCeti.Algebra.Category.ModuleCat.Products
+import TauCeti.Algebra.Category.Grp.Products
+import TauCeti.Algebra.Category.ModuleCat.Products
 public import TauCeti.AlgebraicTopology.GeneralizedCohomology.Reduced.CohomologyTheory
+public import Mathlib.Algebra.Category.ModuleCat.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+public import Mathlib.Algebra.DirectSum.Module
 
 /-!
 # Reduced homology theories on pointed CW complexes

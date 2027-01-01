@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Huber.StandardEtale.Basic
 import Mathlib.Data.Fin.SuccPred
 import TauCeti.LinearAlgebra.Matrix.CornerMinor
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.GaussValuation
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Polydisc
+import TauCeti.Topology.Algebra.Ring.Ideal
 
 /-!
 # Explicit Jacobian inverses for standard étale presentations

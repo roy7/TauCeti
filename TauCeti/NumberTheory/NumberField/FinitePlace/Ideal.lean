@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.Localization.DenIdeal
 import TauCeti.NumberTheory.Height.Affine
 import TauCeti.NumberTheory.Height.NumberField
 import TauCeti.RingTheory.FractionalIdeal.SpanFinset
+public import Mathlib.RingTheory.FractionalIdeal.Norm
 
 /-!
 # The largest value of a finite place on an ideal

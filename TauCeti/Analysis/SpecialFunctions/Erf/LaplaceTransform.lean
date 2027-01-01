@@ -21,6 +21,7 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.MeasureTheory.Integral.Exp.Complex
 import TauCeti.MeasureTheory.Integral.Exp.Decay
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
+import TauCeti.Analysis.Complex.Sqrt
 
 /-!
 # Laplace and Fourier transforms of the error functions

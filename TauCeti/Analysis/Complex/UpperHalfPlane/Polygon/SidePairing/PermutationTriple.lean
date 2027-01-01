@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Orbit
 public import TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic
 import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Ideal
 
 /-!
 # The permutation triple of a side-paired hyperbolic polygon

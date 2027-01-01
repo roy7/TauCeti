@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Prevertex
-public import TauCeti.Analysis.SpecialFunctions.Pow.Sector
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Prevertex
+import TauCeti.Analysis.SpecialFunctions.Pow.Sector
 
 import TauCeti.Analysis.Complex.Conformal.Reflection.Corner
 import TauCeti.Analysis.Complex.Conformal.Reflection.Injective
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+import TauCeti.Analysis.Complex.Conformal.Reflection.Principle
+public import Mathlib.Analysis.Calculus.LogDeriv
+public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
 
 /-!
 # Straightening a conformal corner

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.FiniteTateIntegral
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ExtendByOneUnits
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ExtendByOneUnits
 public import TauCeti.NumberTheory.ThetaLift.StandardData.Frame
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.PiIntegers
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.PiIntegers
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The line factor shifted by the conjugate of a finite idele

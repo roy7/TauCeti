@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Torsor
+public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Connected.Torsor
+public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Fiber.Transport
 
 /-!
 # Transporting deck fibre torsors

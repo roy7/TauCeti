@@ -5,8 +5,8 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
-public import TauCeti.LinearAlgebra.Matrix.FixedDetMatrices
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import TauCeti.LinearAlgebra.Matrix.FixedDetMatrices
 public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.MatrixModule
 
 /-!

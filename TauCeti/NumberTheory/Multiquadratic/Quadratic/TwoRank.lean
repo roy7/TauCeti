@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.RamifiedPrime.Independence
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.RamifiedPrime.Narrow
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.RamifiedPrime.Independence
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.RamifiedPrime.Narrow
 public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.ElementaryTwoQuotient
 import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.NarrowClassGroup
 import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
@@ -16,6 +16,15 @@ import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.ElementaryTw
 import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.Independence
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Ambiguous.Narrow
+import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Finite
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Ramification
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Factorization
+import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.OfSquarefree
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
+import TauCeti.NumberTheory.NumberField.PrimeIdeal
+public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 
 /-!
 # The `2`-rank of a quadratic class group

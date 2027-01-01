@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.LogCanonical
 public import TauCeti.AlgebraicGeometry.Curves.PointedPrestable.Stable
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Line bundles with the log-canonical degrees on a pointed family of curves

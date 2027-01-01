@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.ClippedSum
+import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.ClippedSum
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.MaximalMeanSquare
 import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.WeightedMeanSquare
+public import TauCeti.MeasureTheory.Integral.IntervalIntegral.ClippedSum
+public import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+public import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
 
 /-!
 # Maximal bounds for clipped quadratic twists of Mangoldt sums

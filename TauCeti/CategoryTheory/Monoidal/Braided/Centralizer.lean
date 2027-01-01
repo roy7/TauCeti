@@ -12,9 +12,9 @@ public import Mathlib.CategoryTheory.ObjectProperty.EpiMono
 public import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
 public import Mathlib.CategoryTheory.ObjectProperty.Retract
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
-public import TauCeti.CategoryTheory.Monoidal.Braided.Basic
-public import TauCeti.CategoryTheory.Monoidal.Epi
-public import TauCeti.CategoryTheory.Monoidal.Mono
+import TauCeti.CategoryTheory.Monoidal.Braided.Basic
+import TauCeti.CategoryTheory.Monoidal.Epi
+import TauCeti.CategoryTheory.Monoidal.Mono
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Subcategory
 import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 

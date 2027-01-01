@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
-public import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
+import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
 public import Mathlib.RingTheory.QuadraticAlgebra
 public import TauCeti.NumberTheory.NumberField.Quadratic.ComplexEmbedding
 public import TauCeti.NumberTheory.NumberField.IntegralSqrt
 import TauCeti.Algebra.Squarefree
 import TauCeti.NumberTheory.NumberField.Quadratic.Units
+import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
 
 /-!
 # The ring of integers of the model `ℚ(√d)`

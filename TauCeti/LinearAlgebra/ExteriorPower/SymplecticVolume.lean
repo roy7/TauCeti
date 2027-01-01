@@ -11,16 +11,17 @@ public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import Mathlib.LinearAlgebra.SymplecticGroup
 public import TauCeti.LinearAlgebra.Determinant.Line
-public import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
 public import TauCeti.LinearAlgebra.Matrix.Pfaffian.Bipartite
-public import TauCeti.LinearAlgebra.Matrix.Pfaffian.Block
-public import TauCeti.LinearAlgebra.Matrix.Pfaffian.Congruence
-public import TauCeti.LinearAlgebra.Matrix.Pfaffian.Determinant
+import TauCeti.LinearAlgebra.Matrix.Pfaffian.Block
+import TauCeti.LinearAlgebra.Matrix.Pfaffian.Congruence
+import TauCeti.LinearAlgebra.Matrix.Pfaffian.Determinant
 import TauCeti.Algebra.Ring.Invertible
 import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.LinearAlgebra.PerfectPairing.Basis
+public import TauCeti.LinearAlgebra.ExteriorPower.Basis
 
 /-!
 # The symplectic volume of an alternating form

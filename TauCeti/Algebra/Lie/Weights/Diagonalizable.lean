@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Weights.RootSystem
-public import TauCeti.Algebra.Lie.Basic
-public import TauCeti.Algebra.Lie.Sl2.Spectrum
-public import TauCeti.Algebra.Lie.Weights.Semisimple
-public import TauCeti.LinearAlgebra.Eigenspace.Semisimple
+import TauCeti.Algebra.Lie.Basic
+import TauCeti.Algebra.Lie.Sl2.Spectrum
+import TauCeti.Algebra.Lie.Weights.Semisimple
+import TauCeti.LinearAlgebra.Eigenspace.Semisimple
 import TauCeti.Algebra.Lie.Killing.Basic
 import TauCeti.Algebra.Lie.Submodule.Finrank
 

@@ -7,10 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Basic
 public import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
-public import TauCeti.AlgebraicTopology.Singular.Coefficients.Sphere
+import TauCeti.AlgebraicTopology.Singular.Coefficients.Sphere
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Linear.Basic
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
 
 /-!
 # Oriented local homology generators are natural in the coefficients

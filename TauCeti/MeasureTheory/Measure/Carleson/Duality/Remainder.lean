@@ -9,6 +9,7 @@ public import TauCeti.MeasureTheory.Integral.MaximalFunction.Uncentered.Enlargem
 public import TauCeti.MeasureTheory.Measure.Carleson.Area.Functional
 public import TauCeti.MeasureTheory.Measure.Carleson.Tent
 import TauCeti.MeasureTheory.Integral.MaximalFunction.Doubling.Basic
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 
 /-!
 # What the stopping-time layers leave out

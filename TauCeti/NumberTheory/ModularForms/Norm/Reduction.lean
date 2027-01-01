@@ -8,6 +8,7 @@ module
 public import Mathlib.NumberTheory.ModularForms.NormTrace
 import TauCeti.NumberTheory.ModularForms.Norm.Trace
 import TauCeti.NumberTheory.ModularForms.QExpansion.BigO
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The coset data of the norm map to level one

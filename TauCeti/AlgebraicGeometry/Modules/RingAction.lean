@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.Basic
-public import TauCeti.Algebra.TensorProduct.Module
-public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+import TauCeti.Algebra.TensorProduct.Module
+import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
-public import TauCeti.AlgebraicGeometry.Modules.Sections
+import TauCeti.AlgebraicGeometry.Modules.Sections
 public import TauCeti.CategoryTheory.Preadditive.Endomorphism
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
 

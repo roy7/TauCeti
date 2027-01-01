@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.PFilter.Map
-public import TauCeti.Order.PrimeIdeal
+import TauCeti.Order.PFilter.Map
+import TauCeti.Order.PrimeIdeal
 public import TauCeti.SetTheory.Forcing.RegularCompletion
-public import TauCeti.SetTheory.Forcing.RegularCompletion.Atoms
+import TauCeti.SetTheory.Forcing.RegularCompletion.Atoms
+public import Mathlib.Order.PrimeIdeal
+public import TauCeti.SetTheory.Forcing.Atomless
+import TauCeti.Order.PFilter
 
 /-!
 # Filters of conditions and the filters they generate in a completion

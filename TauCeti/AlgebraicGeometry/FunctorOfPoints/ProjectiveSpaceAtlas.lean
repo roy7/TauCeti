@@ -9,7 +9,7 @@ public import TauCeti.Algebra.Category.CommAlgCat.ProjectiveSpace
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.EtaleChart.Basic
 
 import TauCeti.LinearAlgebra.Unimodular
-import TauCeti.RingTheory.Ideal.Maps
+public import TauCeti.RingTheory.Ideal.Maps
 
 /-!
 # The standard atlas of projective space

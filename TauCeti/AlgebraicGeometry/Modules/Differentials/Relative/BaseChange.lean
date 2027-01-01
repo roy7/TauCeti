@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Pullback
 import TauCeti.AlgebraicGeometry.Modules.Differentials.Pullback
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Base change of the relative differentials of a morphism

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Transform.Boundedness
+import TauCeti.Probability.Martingale.Transform.Boundedness
 import TauCeti.Probability.Martingale.Transform.OperatorField.IntervalSum
 import TauCeti.Probability.Martingale.Transform.OperatorField.Lp.Extension
 import TauCeti.Probability.Martingale.Transform.OperatorField.OrderedLimits
+public import TauCeti.Probability.Martingale.Transform.OperatorField.Basic
+public import TauCeti.Probability.Martingale.OnCover
+public import TauCeti.MeasureTheory.Function.Lorentz
 
 /-!
 # Ordered limits of bounded martingale transforms

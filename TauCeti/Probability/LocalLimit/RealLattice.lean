@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LocalLimit.Lattice.Basic
+import TauCeti.Probability.LocalLimit.Lattice.Basic
 import Mathlib.MeasureTheory.Function.Floor
+public import TauCeti.Probability.LocalLimit.MaximalSpan.One
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # The lattice local limit theorem for lattice laws of any span

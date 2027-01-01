@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Wkp
-public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Wkp
+import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Semilinear
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CriticalEmbedding.Smooth
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HomMultiplication.Algebra
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Wkp
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Topology.VectorBundle.ContinuousMultilinearMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The regularity bootstrap for semilinear elliptic equations between bundles

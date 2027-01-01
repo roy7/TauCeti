@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.Basic
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.Normed.Operator.LinearIsometryEquiv.UnitaryAntiunitary
+import TauCeti.Analysis.Normed.Operator.LinearIsometryEquiv.UnitaryAntiunitary
 
 /-!
 # Checks for the unitary–antiunitary group

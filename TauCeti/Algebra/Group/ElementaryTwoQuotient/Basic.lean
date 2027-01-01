@@ -11,7 +11,7 @@ public import Mathlib.Algebra.Module.ZMod
 public import Mathlib.FieldTheory.Finiteness
 public import Mathlib.GroupTheory.Index
 public import Mathlib.LinearAlgebra.FreeModule.ModN
-public import TauCeti.Algebra.Group.PowMonoidHom
+import TauCeti.Algebra.Group.PowMonoidHom
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.LinearAlgebra.FreeModule.ModN
 

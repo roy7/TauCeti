@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.Density.SplittingType
-public import TauCeti.NumberTheory.Chebotarev.PrimeCounting.FrobeniusPrimeCount
+import TauCeti.NumberTheory.Chebotarev.Density.SplittingType
+import TauCeti.NumberTheory.Chebotarev.PrimeCounting.FrobeniusPrimeCount
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.NaturalDensity
+public import TauCeti.NumberTheory.Chebotarev.RamifiedPrimes
+public import TauCeti.GroupTheory.Perm.Partition
+public import Mathlib.Algebra.Group.ConjFinite
 
 /-!
 # Natural density of splitting types in nonnormal extensions

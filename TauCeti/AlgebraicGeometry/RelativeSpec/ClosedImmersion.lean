@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 public import TauCeti.AlgebraicGeometry.RelativeSpec.Functor
-public import TauCeti.AlgebraicGeometry.RelativeSpec.MorphismProperties
+import TauCeti.AlgebraicGeometry.RelativeSpec.MorphismProperties
+public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-!
 # Quotient algebras give closed subschemes of relative spectra

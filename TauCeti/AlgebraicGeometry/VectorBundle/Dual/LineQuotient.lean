@@ -6,9 +6,14 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback.Dual
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback.Dual
 import TauCeti.AlgebraicGeometry.LineBundle.BaseIdeal.Basic
 import TauCeti.AlgebraicGeometry.Modules.Reflexive.Pullback
+import TauCeti.AlgebraicGeometry.Modules.Reflexive.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Evaluation
+public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Bidual
+public import TauCeti.AlgebraicGeometry.VectorBundle.Quasicoherent
+public import TauCeti.AlgebraicGeometry.LineBundle.Dual
 
 /-!
 # Invertible dual quotients of fibrewise nonzero lines

@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.GradientFlow
-public import TauCeti.Analysis.Calculus.Morse.OneDimensional
+import TauCeti.Analysis.Calculus.Morse.GradientFlow
+import TauCeti.Analysis.Calculus.Morse.OneDimensional
 public import TauCeti.Analysis.Calculus.Morse.Prod
-public import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 
 /-!
 # The birth–death model of a one-parameter family of functions

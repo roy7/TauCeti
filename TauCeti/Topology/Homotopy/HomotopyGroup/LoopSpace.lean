@@ -7,11 +7,12 @@ module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import TauCeti.Topology.Homotopy.GenLoop.Loop
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
 public import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Homotopy
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homotopy
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.Topology.PathComponent
+import TauCeti.Topology.Homotopy.GenLoop.Homotopic
 
 /-!
 # The loop-space shift for higher homotopy groups

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.CenterEigenspace
 public import TauCeti.RingTheory.Semisimple.CentralCharacter
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Module
+import TauCeti.Algebra.Subalgebra.Center.Basic
 
 /-!
 # Central characters of Lie modules

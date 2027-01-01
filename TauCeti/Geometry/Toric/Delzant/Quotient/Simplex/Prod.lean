@@ -9,9 +9,10 @@ public import TauCeti.Geometry.Toric.Delzant.Hirzebruch
 public import TauCeti.Geometry.Toric.Delzant.Quotient.Naturality
 public import TauCeti.Geometry.Toric.Delzant.Quotient.Prod
 public import TauCeti.Geometry.Toric.Delzant.Quotient.Simplex.Symplectic
-public import TauCeti.Geometry.Symplectic.Manifold.Prod
+import TauCeti.Geometry.Symplectic.Manifold.Prod
 import TauCeti.Algebra.Group.Pi.Lemmas
 import TauCeti.Geometry.Manifold.Diffeomorph.Prod
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Delzant quotients of products of simplices

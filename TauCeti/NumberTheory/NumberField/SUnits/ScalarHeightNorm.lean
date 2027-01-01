@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Height.ScalarSum
-public import TauCeti.NumberTheory.NumberField.SUnits.ExponentHeight
+import TauCeti.NumberTheory.NumberField.SUnits.ExponentHeight
 public import Mathlib.Analysis.Normed.Module.Seminorm.Norm
+import TauCeti.NumberTheory.NumberField.SUnits.Height
+import TauCeti.NumberTheory.Height.NumberField
+public import TauCeti.NumberTheory.NumberField.SUnits.LogEmbedding
 
 /-!
 # The scalar-height norm in logarithmic coordinates

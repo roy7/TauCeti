@@ -7,11 +7,16 @@ module
 
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Mackey
 public import TauCeti.RepresentationTheory.CharacterTable.CentralIdempotent
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Radical
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Radical
 import TauCeti.GroupTheory.Coset.Fiber
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
 import TauCeti.RepresentationTheory.Character.CosetAverage
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Frobenius
+public import TauCeti.RingTheory.Idempotents.Radical
+public import TauCeti.LinearAlgebra.Matrix.Idempotent.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Unipotent radical sums for Hall-cuspidal characters

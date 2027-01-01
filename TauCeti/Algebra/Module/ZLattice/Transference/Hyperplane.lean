@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Module.ZLattice.Dual
 import TauCeti.Algebra.Order.Ring.Abs
+import TauCeti.Algebra.Module.ZLattice.Basic
 
 /-!
 # Dual tests on a hyperplane section

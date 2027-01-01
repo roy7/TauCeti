@@ -13,7 +13,7 @@ public import Mathlib.AlgebraicGeometry.OrderOfVanishing.DVR
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
 public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
-public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 import Mathlib.AlgebraicGeometry.Properties
 import Mathlib.RingTheory.Ideal.UFD
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Dimension
@@ -25,6 +25,8 @@ import TauCeti.AlgebraicGeometry.Scheme.Stalk.Specializes
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
 import TauCeti.RingTheory.Localization.Away.Basic
 import TauCeti.RingTheory.Localization.Ideal
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Prime divisors on locally factorial schemes are effective Cartier

@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.Normed.Group.BallSphere
 public import Mathlib.Analysis.Normed.Module.Ball.Action
-public import TauCeti.Analysis.Normed.Module.FiniteDimension
-public import TauCeti.Topology.PathComponent
+import TauCeti.Analysis.Normed.Module.FiniteDimension
+import TauCeti.Topology.PathComponent
+public import Mathlib.Topology.Connected.PathConnected
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The zero-sphere

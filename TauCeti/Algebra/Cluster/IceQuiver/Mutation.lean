@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.IceQuiver.Basic
-public import TauCeti.Data.Int.Cast.Basic
+import TauCeti.Data.Int.Cast.Basic
 public import TauCeti.Algebra.Cluster.ExchangeMatrix.Mutation.Basic
 
 import Mathlib.Tactic.Ring

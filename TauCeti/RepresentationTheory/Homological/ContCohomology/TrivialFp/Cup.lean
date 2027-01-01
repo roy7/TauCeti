@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.GroupAction.Trivial
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.RestrictScalars
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.RestrictScalars
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialFp.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The cup product with trivial `𝔽_p` coefficients on the explicit models

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.NormalizedValuation
-public import TauCeti.RingTheory.Valuation.Basic
+import TauCeti.RingTheory.Valuation.Basic
 import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
 
 /-!

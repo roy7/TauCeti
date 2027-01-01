@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Module.Injective
 public import Mathlib.RingTheory.AdicCompletion.Algebra
-public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 import TauCeti.Algebra.Module.Torsion.ArtinRees
 import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.AdicCompletion.Torsion
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # Injective ideal-power-torsion modules over the completion

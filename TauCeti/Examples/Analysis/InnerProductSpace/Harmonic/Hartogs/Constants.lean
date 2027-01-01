@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.Superharmonic
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Superharmonic
+public import TauCeti.MeasureTheory.Integral.Average.Ball
 
 /-!
 # Hartogs' dichotomy needs a subsequence: the constants `0, 1, 0, 2, 0, 3, …`

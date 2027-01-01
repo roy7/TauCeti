@@ -6,6 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.SequentCalculus.Soundness
+public import Mathlib.ModelTheory.Basic
+import TauCeti.ModelTheory.Substitution
+import TauCeti.ModelTheory.Infinitary.FreeVarSupport
+import TauCeti.ModelTheory.Semantics
+import TauCeti.ModelTheory.Syntax
 
 /-!
 # Examples: derivations of the sequent calculus `LK` and their soundness

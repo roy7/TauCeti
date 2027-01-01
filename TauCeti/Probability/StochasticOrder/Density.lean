@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Hazard
+import TauCeti.Probability.Hazard
 public import TauCeti.Probability.StochasticOrder.HazardRate
+import TauCeti.Probability.Cdf.Density
+import TauCeti.Probability.Cdf
 
 /-!
 # The hazard rate order for laws with densities

@@ -16,6 +16,8 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.Postcomposition
 import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.VolumeFactor
 import TauCeti.Analysis.PDE.Vortex.Divisor.Velocity.Decay
 import TauCeti.Analysis.PDE.Vortex.FramedGauge.GaugeLaplacian
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The residual of the corrected moving vortices

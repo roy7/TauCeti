@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Generation
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Generation
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.SimplyConnected
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Closure
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.ClosedImmersion
 import TauCeti.FieldTheory.IsAlgClosed.Units
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The canonical ambient group of a valid Lie-type index

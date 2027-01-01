@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.LogDeriv
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
 
 import TauCeti.NumberTheory.LFunctions.Dirichlet.LogDeriv
+public import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
+public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Logarithmic derivatives of completed Dirichlet functions

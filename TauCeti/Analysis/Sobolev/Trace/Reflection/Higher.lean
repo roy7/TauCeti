@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Trace.Reflection.Coefficients
-public import TauCeti.Analysis.Calculus.ContDiff.GlueHalfLine
-public import TauCeti.MeasureTheory.Function.Lp.Dilation
+import TauCeti.Analysis.Calculus.ContDiff.GlueHalfLine
+import TauCeti.MeasureTheory.Function.Lp.Dilation
 import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
 import TauCeti.Analysis.Calculus.IteratedDeriv.Within
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Matching the normal derivatives of a higher-order reflection

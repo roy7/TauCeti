@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.Hausdorff
-public import TauCeti.MeasureTheory.OptimalTransport.Brenier.SmallSet
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Barycenter.Uniqueness.Basic
+import TauCeti.MeasureTheory.Measure.Haar.Hausdorff
+import TauCeti.MeasureTheory.OptimalTransport.Brenier.SmallSet
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Barycenter.Uniqueness.Basic
 import TauCeti.MeasureTheory.Measure.Dirac
+public import TauCeti.MeasureTheory.Measure.FrechetMean.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
+import TauCeti.Analysis.InnerProductSpace.OrthogonalLine.HausdorffDimension
+public import Mathlib.Topology.MetricSpace.HausdorffDimension
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Uniqueness of quadratic Euclidean barycenters

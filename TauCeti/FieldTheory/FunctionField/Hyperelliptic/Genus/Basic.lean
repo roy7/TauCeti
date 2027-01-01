@@ -7,8 +7,8 @@ module
 
 public import TauCeti.FieldTheory.FunctionField.Different.Divisor
 public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Eisenstein
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Eisenstein
 public import TauCeti.FieldTheory.FunctionField.Radical.Basic
 -- Proof-only: the Hurwitz genus formula over `k(x)` and the conorm degree formula.
 import TauCeti.FieldTheory.FunctionField.Different.Hurwitz
@@ -24,6 +24,15 @@ import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Unramified
 -- Proof-only: the degree of a radical extension from the order of the radicand.
 import TauCeti.FieldTheory.Kummer.Extension
+import TauCeti.FieldTheory.FunctionField.Divisor.Conorm
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
+import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import TauCeti.FieldTheory.Separable.PrimeDegree
+import TauCeti.FieldTheory.RatFunc.Transcendental
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The genus of `y ^ 2 = f(x)`

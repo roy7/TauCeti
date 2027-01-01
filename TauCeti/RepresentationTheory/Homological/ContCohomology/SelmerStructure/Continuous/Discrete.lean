@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SelmerStructure.Continuous.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SelmerStructure.Comparison
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Selmer structures on discrete representations

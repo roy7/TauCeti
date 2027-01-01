@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.BaseChange.Basic
+import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.Algebra.Category.FGModuleCat.Basic
 
 /-!
 # Base change of matrix factorizations on homotopy categories

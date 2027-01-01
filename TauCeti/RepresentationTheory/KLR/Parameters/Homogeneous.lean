@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.KLR.Parameters.Basic
 public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 import Mathlib.Data.Fin.VecNotation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Homogeneous quiver Hecke parameters

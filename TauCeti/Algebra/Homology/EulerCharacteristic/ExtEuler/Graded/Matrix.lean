@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Sesquilinear
-public import TauCeti.LinearAlgebra.BilinearMap.Gram.Congruence
+import TauCeti.LinearAlgebra.BilinearMap.Gram.Congruence
+public import TauCeti.LinearAlgebra.SesquilinearForm.LaurentSpecialization
 
 /-!
 # Matrices of the graded Ext--Euler pairing

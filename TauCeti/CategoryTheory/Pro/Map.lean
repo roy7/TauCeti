@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Pro.Hom
+import TauCeti.CategoryTheory.Pro.Hom
+public import TauCeti.CategoryTheory.Pro.Basic
 
 /-!
 # Prolongation of functors to pro-objects

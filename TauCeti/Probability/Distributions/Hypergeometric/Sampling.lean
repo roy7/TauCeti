@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Hypergeometric.Basic
-public import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 public import Mathlib.Probability.HasLaw
 public import TauCeti.Probability.PopulationSampling.Finite
 import TauCeti.Data.Finset.Powerset

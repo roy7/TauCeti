@@ -9,6 +9,8 @@ public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import TauCeti.Geometry.Neuromanifold.LinearAutoencoder.Basic
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.LinearAlgebra.Matrix.Rank.Factorization
+import TauCeti.LinearAlgebra.Matrix.Rank
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Fibres of the linear autoencoder and the general linear group

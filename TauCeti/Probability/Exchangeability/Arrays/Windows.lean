@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Exchangeability.Arrays.Basic
-public import TauCeti.Probability.Process.Array.Block
-public import TauCeti.Algebra.GroupAction.FiniteSupportPerm
+import TauCeti.Probability.Process.Array.Block
+import TauCeti.Algebra.GroupAction.FiniteSupportPerm
 
 /-!
 # Block independence of a jointly exchangeable array law along consecutive windows

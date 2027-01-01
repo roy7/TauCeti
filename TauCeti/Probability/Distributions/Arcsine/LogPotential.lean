@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PositiveDefinite.Kernel.Logarithmic
-public import TauCeti.Probability.Distributions.Arcsine.Geometry
+import TauCeti.Analysis.PositiveDefinite.Kernel.Logarithmic
+import TauCeti.Probability.Distributions.Arcsine.Geometry
 import TauCeti.Analysis.SpecialFunctions.Integrability.Log
 import TauCeti.Analysis.SpecialFunctions.Integrals.Trigonometric.LogAbsCosSubCos
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.LevelSet
+public import TauCeti.Probability.Distributions.Arcsine.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The arcsine law is the logarithmic equilibrium measure of the unit interval

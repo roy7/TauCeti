@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.InfinitelyDivisible.IidArray
-public import TauCeti.Probability.Process.SkorokhodSpace.RandomWalk
+import TauCeti.Probability.InfinitelyDivisible.IidArray
+import TauCeti.Probability.Process.SkorokhodSpace.RandomWalk
 import TauCeti.Probability.Approximation.Poisson.Limit
 import TauCeti.Probability.BrownianMotion.WienerMeasure
 import TauCeti.Probability.Distributions.Gaussian.Sum.Real
 import TauCeti.Probability.LevyProcesses.Poisson.Basic
 import TauCeti.Probability.Process.SkorokhodSpace.Continuous
+public import TauCeti.Probability.InfinitelyDivisible.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Checks: random walks converging to a Lévy process

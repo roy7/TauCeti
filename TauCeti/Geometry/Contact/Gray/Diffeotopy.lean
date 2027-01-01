@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Gray.Relative
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Flow
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Flow
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype.Cutoff
+import TauCeti.Geometry.Contact.Family
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gray stability on closed manifolds, as a diffeotopy

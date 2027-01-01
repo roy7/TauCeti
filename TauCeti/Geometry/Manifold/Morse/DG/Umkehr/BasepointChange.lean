@@ -18,6 +18,8 @@ import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Family.Continuation
 import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Reversal
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Pairing.Augmentation
 import TauCeti.Geometry.Manifold.Morse.DG.Cochain.Augmentation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Umkehr maps of DG Morse homology are natural in the basepoint

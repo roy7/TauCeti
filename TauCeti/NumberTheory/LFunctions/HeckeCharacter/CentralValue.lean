@@ -10,6 +10,9 @@ public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Ideal
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.UnitaryWeight
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.Analytic.IsolatedZeros
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Primitive Euler factors and central values of Hecke characters

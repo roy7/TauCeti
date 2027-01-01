@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.Sites.Etale
 public import Mathlib.CategoryTheory.Sites.Over
-public import TauCeti.AlgebraicGeometry.Sites.Small
+import TauCeti.AlgebraicGeometry.Sites.Small
 public import Mathlib.CategoryTheory.Sites.Hypercover.Zero
 
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen

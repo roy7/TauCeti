@@ -14,6 +14,7 @@ import Mathlib.Analysis.Normed.Module.HahnBanach
 import TauCeti.Geometry.Manifold.IsManifold.Prod
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The order along a curve flattened by a slice chart

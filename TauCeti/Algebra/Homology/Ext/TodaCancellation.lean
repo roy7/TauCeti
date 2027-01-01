@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.PushoutEquiv
+import TauCeti.Algebra.Homology.Ext.PushoutEquiv
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExtClass
+public import TauCeti.Algebra.Homology.Ext.Total
+import Mathlib.CategoryTheory.Abelian.Exact
 
 /-!
 # The Toda cancellation lemma

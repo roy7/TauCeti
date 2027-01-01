@@ -15,6 +15,8 @@ import TauCeti.Geometry.MeasureTheory.Varifold.Euclidean
 import TauCeti.Analysis.InnerProductSpace.Trace.OpNorm
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The first variation of a varifold on an open subset of a Euclidean space

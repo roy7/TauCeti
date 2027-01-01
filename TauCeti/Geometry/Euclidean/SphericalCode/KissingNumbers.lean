@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Euclidean.SphericalCode.LinearProgramming
+import TauCeti.Geometry.Euclidean.SphericalCode.LinearProgramming
 import Mathlib.Data.List.GetD
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Geometry.Euclidean.SphericalCode.MinimalVectors
 import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.MinimalVectors
 import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Roots
+public import TauCeti.Geometry.Euclidean.SphericalCode.Basic
+public import TauCeti.Analysis.SpecialFunctions.Zonal.Polynomial
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Kissing numbers in dimensions eight and twenty-four

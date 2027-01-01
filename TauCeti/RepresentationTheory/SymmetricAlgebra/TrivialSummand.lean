@@ -8,7 +8,10 @@ module
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
 public import Mathlib.RingTheory.TensorProduct.MvPolynomial
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Prod
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.BaseChange
+import TauCeti.RepresentationTheory.SymmetricAlgebra.BaseChange
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+public import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Polynomial invariants in the presence of fixed directions

@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.LocalRing.Basic
 public import TauCeti.CategoryTheory.Projective.Cover
 import TauCeti.CategoryTheory.Preadditive.Projective.Basic
 import TauCeti.CategoryTheory.Preadditive.Radical.Basic
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Biproduct
 
 /-!
 # Projective covers and local endomorphism rings

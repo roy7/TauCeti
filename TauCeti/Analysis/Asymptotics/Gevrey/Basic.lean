@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.Floor.Div
-public import TauCeti.Analysis.SpecialFunctions.Pow.Factorial
+import TauCeti.Analysis.SpecialFunctions.Pow.Factorial
 import TauCeti.Algebra.Order.Floor.Div
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Gevrey series

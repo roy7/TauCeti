@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.CircleMethod.Arcs
-public import TauCeti.NumberTheory.CircleMethod.MinorArc
+import TauCeti.NumberTheory.CircleMethod.MinorArc
+public import TauCeti.NumberTheory.CircleMethod.PrimeExpSum
 
 /-!
 # The cubic moment on the minor arcs

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.ColumnDiagram
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.FullColumns
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.FullColumns
 public import TauCeti.NumberTheory.NumberField.CMType.WeightJumps
 import TauCeti.NumberTheory.AlgebraicWeight.Coordinates
 import TauCeti.RepresentationTheory.DiscreteSeries.RegularParameter.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.Weight
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Column weights as Young diagrams

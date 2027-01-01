@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Algebra.NilHecke.Spanning
 public import TauCeti.Algebra.NilHecke.Polynomial.Basic
-public import TauCeti.RingTheory.MvPolynomial.Demazure.Independent
+import TauCeti.RingTheory.MvPolynomial.Demazure.Independent
 public import Mathlib.RingTheory.AlgebraTower
+public import TauCeti.RingTheory.MvPolynomial.Demazure.Perm
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The nilHecke basis and faithful polynomial representation

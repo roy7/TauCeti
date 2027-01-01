@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Coalgebra.Basic
-public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Primitive
+import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Primitive
 
 import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Antimultiplicative
+public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Augmentation
 
 /-!
 # Coalgebras and antipodes from braided coproducts

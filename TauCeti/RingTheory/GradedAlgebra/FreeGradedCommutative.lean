@@ -12,15 +12,15 @@ public import Mathlib.Data.Multiset.Sort
 public import Mathlib.RingTheory.GradedAlgebra.Basic
 public import Mathlib.RingTheory.MvPolynomial.Basic
 public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
-public import TauCeti.Data.Finsupp.Multiset
+import TauCeti.Data.Finsupp.Multiset
 public import TauCeti.Algebra.BigOperators.Finsupp.StandardMonomial
-public import TauCeti.Data.Multiset.Sort
+import TauCeti.Data.Multiset.Sort
 public import Mathlib.Algebra.TrivSqZeroExt.Basic
 public import TauCeti.RingTheory.GradedAlgebra.Generators
 public import TauCeti.Algebra.Algebra.Subalgebra.Adjoin
 public import TauCeti.RingTheory.GradedAlgebra.PositivePart
 public import TauCeti.RingTheory.GradedAlgebra.Subalgebra
-public import TauCeti.RingTheory.GradedAlgebra.Supercommutativity.Basic
+import TauCeti.RingTheory.GradedAlgebra.Supercommutativity.Basic
 import TauCeti.Algebra.DirectSum.Internal
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.RingTheory.GradedAlgebra.Supercommutativity.Generators

@@ -10,6 +10,7 @@ public import Mathlib.CategoryTheory.Preadditive.Projective.Resolution
 public import Mathlib.RepresentationTheory.Coinduced
 public import TauCeti.RepresentationTheory.Augmentation.Basic
 import TauCeti.Data.Fin.PartialProd
+import TauCeti.Algebra.MonoidAlgebra.Basis
 
 /-!
 # The standard and bar resolutions along a group homomorphism

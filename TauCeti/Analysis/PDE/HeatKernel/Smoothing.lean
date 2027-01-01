@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.HeatKernel.OffDiagonal
-public import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
+import TauCeti.Analysis.PDE.HeatKernel.OffDiagonal
+import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.Analysis.Convolution.Young
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.PDE.HeatKernel.Derivatives
+public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
+import TauCeti.Analysis.PDE.HeatKernel.Bounds
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Smoothing by the heat semigroup

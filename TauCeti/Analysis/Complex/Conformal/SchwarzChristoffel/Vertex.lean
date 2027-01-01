@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Primitive
-public import TauCeti.Analysis.InnerProductSpace.SegmentDistIntegral
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import TauCeti.Analysis.InnerProductSpace.SegmentDistIntegral
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 import TauCeti.Topology.ClusterSet
 
 /-!

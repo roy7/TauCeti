@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Leray
+import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Leray
+public import TauCeti.AlgebraicGeometry.Cohomology.Leray
+public import TauCeti.AlgebraicGeometry.Cohomology.Pullback
 
 /-!
 # The map from the cohomology of a direct image over an open

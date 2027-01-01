@@ -7,8 +7,9 @@ module
 
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
 public import TauCeti.Algebra.Homology.LinearYoneda
-public import TauCeti.RepresentationTheory.Homological.ChangeOfGroups
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Resolution
+import TauCeti.RepresentationTheory.Homological.ChangeOfGroups
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Resolution
+public import TauCeti.RepresentationTheory.Homological.Resolution
 
 /-!
 # Change of groups for group cohomology computed by resolutions

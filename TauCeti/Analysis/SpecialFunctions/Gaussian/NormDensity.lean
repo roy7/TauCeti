@@ -7,10 +7,11 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Fourier
+import TauCeti.Analysis.SpecialFunctions.Gamma.Fourier
 import Mathlib.MeasureTheory.Integral.Pi
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Analysis.SpecialFunctions.Gaussian.Reproducing
+public import Mathlib.Analysis.Complex.Circle
 
 /-!
 # Complex Gaussian norm-density integral

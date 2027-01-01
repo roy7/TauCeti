@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.LeavingCoordinate
+import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.LeavingCoordinate
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.Sign
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Gluing
+import TauCeti.Geometry.Manifold.Morse.Boundary.Gluing
 import TauCeti.Data.Set.Card
 import TauCeti.Geometry.Manifold.Boundary.EndpointCoordinate
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 import TauCeti.Geometry.Manifold.Morse.Stable.Frame
 import TauCeti.Topology.Closure
 import TauCeti.Topology.ContinuousOn.PuncturedNhds
+import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.End
+import TauCeti.Geometry.Manifold.Morse.Boundary.OrientingCoordinates
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Compactification
+public import TauCeti.Geometry.Manifold.Boundary.OrientingCoordinates
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The integral Morse boundary squares to zero

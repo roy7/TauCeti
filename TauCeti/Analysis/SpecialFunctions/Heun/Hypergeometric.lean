@@ -11,6 +11,7 @@ import Mathlib.Analysis.Analytic.Uniqueness
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.SpecialFunctions.OrdinaryHypergeometric
+import TauCeti.Analysis.Analytic.OfScalars
 
 /-!
 # Reductions of the local Heun function to the Gauss hypergeometric function

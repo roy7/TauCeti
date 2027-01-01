@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.NoetherNormalization
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.KrullDimension
+import TauCeti.RingTheory.Affinoid.NoetherNormalization
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.KrullDimension
 import Mathlib.RingTheory.IntegralClosure.Algebra.Basic
 import Mathlib.RingTheory.IntegralClosure.GoingDown
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
@@ -17,6 +17,9 @@ import TauCeti.RingTheory.KrullDimension.Quotient
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniqueFactorization
 import TauCeti.RingTheory.QuasiFinite.Height
+public import TauCeti.RingTheory.Affinoid.Basic
+import TauCeti.RingTheory.IntegralClosure.GoingDown
+public import Mathlib.RingTheory.Ideal.Height
 
 /-!
 # Krull dimension of affinoid algebras

@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.HermitianMatrix.Jacobian
+import TauCeti.MeasureTheory.Measure.HermitianMatrix.Jacobian
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 public import TauCeti.LinearAlgebra.Complex.Module
 public import TauCeti.Analysis.Matrix.SkewAdjoint
-public import TauCeti.MeasureTheory.Measure.Haar.Matrix.SkewAdjoint
+import TauCeti.MeasureTheory.Measure.Haar.Matrix.SkewAdjoint
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
 import Mathlib.MeasureTheory.Measure.Haar.Unique
-import TauCeti.Algebra.Star.SelfAdjoint.BaseChange
+public import TauCeti.Algebra.Star.SelfAdjoint.BaseChange
 import TauCeti.Logic.Equiv.StrictUpper
 import TauCeti.MeasureTheory.MeasurableSpace.Embedding
+public import TauCeti.MeasureTheory.Measure.HermitianMatrix.Lebesgue
+public import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
 
 /-!
 # Lebesgue measure on skew-Hermitian matrices

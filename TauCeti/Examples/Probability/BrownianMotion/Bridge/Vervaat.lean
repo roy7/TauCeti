@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.Tree.Plane.StepPath
 public import TauCeti.Probability.BrownianMotion.Bridge.Vervaat
 
 import TauCeti.Probability.BrownianMotion.Bridge.Minimum
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Examples: rotated random walks converging to the Vervaat transform of the Brownian bridge

@@ -6,7 +6,8 @@ Authors: Jin-Cheng Guu
 module
 
 public import TauCeti.MeasureTheory.Function.BoundedBorel.Basic
-public import TauCeti.Analysis.Normed.Module.Normalize.Measurable
+import TauCeti.Analysis.Normed.Module.Normalize.Measurable
+public import Mathlib.Analysis.Normed.Module.Normalize
 
 /-!
 # Bounded phases of measurable complex functions

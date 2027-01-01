@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.DirectSum.Module
-public import TauCeti.Algebra.Coalgebra.Comodule.Hom
+import TauCeti.Algebra.Coalgebra.Comodule.Hom
+public import TauCeti.Algebra.Coalgebra.Comodule.Basic
 
 /-!
 # Direct sums of comodules

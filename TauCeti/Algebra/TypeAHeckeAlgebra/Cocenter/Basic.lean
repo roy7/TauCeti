@@ -7,8 +7,12 @@ module
 
 public import Mathlib.Combinatorics.Enumerative.Partition.Basic
 public import TauCeti.Algebra.Algebra.CyclicQuotient
-public import TauCeti.Algebra.Algebra.Subalgebra.Equalizer
+import TauCeti.Algebra.Algebra.Subalgebra.Equalizer
 public import TauCeti.Algebra.TypeAHeckeAlgebra.CycleWord
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Embedding
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cycle-block words span the cocenter of a Hecke stage

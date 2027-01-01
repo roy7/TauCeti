@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.SimpleModule.Basic
-public import TauCeti.Algebra.SkewMonoidAlgebra.Action
+import TauCeti.Algebra.SkewMonoidAlgebra.Action
 import Mathlib.Algebra.SkewMonoidAlgebra.Lift
 import TauCeti.Algebra.Category.EquivariantModuleCat.Basic
 import TauCeti.Algebra.Module.LinearMap.Semilinear.Average
 import TauCeti.RingTheory.SimpleModule.InjectiveProjective
+import TauCeti.Algebra.SkewMonoidAlgebra.Basic
+public import Mathlib.Algebra.SkewMonoidAlgebra.Basic
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # Maschke's theorem for skew group algebras

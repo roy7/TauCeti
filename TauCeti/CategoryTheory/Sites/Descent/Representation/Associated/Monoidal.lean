@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.Representation.Monoidal
 import TauCeti.CategoryTheory.Monoidal.Functor.LiftFaithful
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
 
 /-!
 # Tensor products of associated objects

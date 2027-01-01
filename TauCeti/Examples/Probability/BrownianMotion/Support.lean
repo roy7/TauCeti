@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Bridge.Support
-public import TauCeti.Probability.BrownianMotion.Support
+import TauCeti.Probability.BrownianMotion.Bridge.Support
+import TauCeti.Probability.BrownianMotion.Support
+public import TauCeti.Probability.BrownianMotion.Bridge.Standard
 
 /-!
 # Open sets of paths under Wiener measure and under the Brownian bridge law

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Model
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Tangential
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Model
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Tangential
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
+public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Basic
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # All Jacobi fields in constant curvature

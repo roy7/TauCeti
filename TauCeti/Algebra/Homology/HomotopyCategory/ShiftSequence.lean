@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.HomotopyCategory.ShiftSequence
-public import TauCeti.CategoryTheory.Shift.ShiftMap
+import TauCeti.CategoryTheory.Shift.ShiftMap
 
 /-!
 # Exactness, cycles and homology of shifted cochain complexes

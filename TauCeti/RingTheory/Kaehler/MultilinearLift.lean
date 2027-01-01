@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Kaehler.Basic
-public import TauCeti.LinearAlgebra.SymmetricPower.Lift
+import TauCeti.LinearAlgebra.SymmetricPower.Lift
 import TauCeti.LinearAlgebra.Multilinear.ScalarTower
 import TauCeti.LinearAlgebra.TensorProduct.Basic
+public import Mathlib.LinearAlgebra.TensorPower.Symmetric
 
 /-!
 # Multilinear and symmetric maps on Kähler differentials from multiderivations

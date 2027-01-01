@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Extension.Ext.Basic
 public import TauCeti.Analysis.CStarAlgebra.Multiplier.Corona.KTheory
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Orthogonal
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The index map as a homomorphism on the Ext monoid

@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Order.Group.Indicator
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Topology.Algebra.Projectivization
 import TauCeti.Analysis.Normed.Group.Basic
+public import Mathlib.Topology.Algebra.Projectivization
+public import TauCeti.LinearAlgebra.Projectivization.AffineChart
 
 /-!
 # Reciprocal affine distance on projective space

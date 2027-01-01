@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Algebra
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Extension
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Grading
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # The bar coderivation of the coaugmented tensor coalgebra

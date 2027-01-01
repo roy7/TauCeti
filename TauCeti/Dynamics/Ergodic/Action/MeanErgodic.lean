@@ -11,6 +11,8 @@ public import TauCeti.Dynamics.Ergodic.Action.Koopman
 import TauCeti.Analysis.Semigroups.Group.MeanErgodic
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Group.ErgodicExtreme
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Ergodicity and the Koopman group of a flow

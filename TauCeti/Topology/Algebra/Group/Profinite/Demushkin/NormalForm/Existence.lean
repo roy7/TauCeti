@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Image
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.CupSquare
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.IsDemushkin
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Prescription
-public import TauCeti.Topology.Algebra.Group.Profinite.Index.PadicUnits
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Image
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.CupSquare
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.IsDemushkin
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Prescription
+import TauCeti.Topology.Algebra.Group.Profinite.Index.PadicUnits
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.QInvariant
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Empty
+import TauCeti.NumberTheory.Padics.GeneratedClosedSubgroups
+public import TauCeti.NumberTheory.Padics.DyadicUnits
+public import TauCeti.Topology.Algebra.Group.Profinite.Index.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The existence theorem of the classification of Demushkin groups

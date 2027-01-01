@@ -10,7 +10,8 @@ import TauCeti.RingTheory.LaurentSeries.Basic
 public import TauCeti.RingTheory.LaurentSeries.Rescale
 import TauCeti.RingTheory.LaurentSeries.Matrix.Jet
 import TauCeti.RingTheory.LaurentSeries.Multiplication
-public import TauCeti.RingTheory.PowerSeries.Matrix.Jet
+import TauCeti.RingTheory.PowerSeries.Matrix.Jet
+public import TauCeti.RingTheory.PowerSeries.Jet.Rescale
 
 /-!
 # Testing formal horizontal maps on finite jets

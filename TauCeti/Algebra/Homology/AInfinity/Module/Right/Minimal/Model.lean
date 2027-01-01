@@ -7,8 +7,12 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Iso
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Minimal.Basic
-public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Transfer
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Transfer
 public import TauCeti.Algebra.Homology.Contraction.Linear.Homology.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Minimal models of right A-infinity modules

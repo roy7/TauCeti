@@ -10,6 +10,9 @@ public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.Basic.ENNReal.Real
 public import TauCeti.Analysis.Asymptotics.WeightedSup
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weighted seminorms on vertical strips

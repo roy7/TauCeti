@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.InformationComplexity.MinimalError
+import TauCeti.NumericalAnalysis.InformationComplexity.MinimalError
 public import TauCeti.NumericalAnalysis.InformationComplexity.Tractability
 public import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 import Mathlib.Algebra.Order.Floor.Extended
 import TauCeti.Analysis.PSeries
 import TauCeti.Analysis.PSeries.Antitone
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
+public import TauCeti.NumericalAnalysis.InformationComplexity.Basic
+public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
+public import Mathlib.Analysis.InnerProductSpace.Defs
 
 /-!
 # Tractability of linear problems via approximation numbers

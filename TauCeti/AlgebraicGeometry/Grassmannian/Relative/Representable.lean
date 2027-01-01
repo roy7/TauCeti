@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Classified
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.QuotientsFunctor
 import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Functor
 import TauCeti.CategoryTheory.Subfunctor.Representable
+import TauCeti.CategoryTheory.Subobject.Basic
 
 /-!
 # The Grassmannian functor and its representability

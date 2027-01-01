@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.Convolution
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.Petersson
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
 
 /-!
 # Adjoints for the Petersson product on adelic unitary groups

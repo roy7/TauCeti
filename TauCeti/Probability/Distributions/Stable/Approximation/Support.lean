@@ -5,13 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Support
-public import TauCeti.MeasureTheory.Measure.WithDensity
-public import TauCeti.Probability.Distributions.Affine
-public import TauCeti.Probability.Distributions.CompoundPoisson.Support
+import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Probability.Distributions.Affine
+import TauCeti.Probability.Distributions.CompoundPoisson.Support
 public import TauCeti.Probability.Distributions.Stable.Approximation.Basic
-public import TauCeti.Topology.Instances.Real.AddSubmonoid
+import TauCeti.Topology.Instances.Real.AddSubmonoid
 import TauCeti.Algebra.Order.Interval.Set.Group
+public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Support of compensated compound-Poisson stable approximations

@@ -10,9 +10,10 @@ public import TauCeti.NumberTheory.Modular.CosetTriple
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Projective.Basic
 import TauCeti.Data.ZMod.GCD
 import TauCeti.GroupTheory.GroupAction.Transitive
-import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.LinearAlgebra.Unimodular.Card
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Width
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The cosets of `Γ₀(N)` as the projective line `ℙ¹(ℤ/N)`

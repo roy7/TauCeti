@@ -12,6 +12,7 @@ public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 import Mathlib.NumberTheory.NumberField.ClassNumber
 import Mathlib.NumberTheory.NumberField.Units.Regulator
 import TauCeti.NumberTheory.NumberField.Units.Balanced
+public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 
 /-!
 # Large generators of principal ideal powers

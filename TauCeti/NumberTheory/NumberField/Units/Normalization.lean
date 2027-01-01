@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Units.GeneratorCriterion
-public import TauCeti.NumberTheory.NumberField.Units.Basic
+import TauCeti.NumberTheory.NumberField.Units.GeneratorCriterion
+import TauCeti.NumberTheory.NumberField.Units.Basic
+import TauCeti.NumberTheory.NumberField.Units.Regulator.Basic
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 
 /-!
 # Normalizing a competing unit at a real place

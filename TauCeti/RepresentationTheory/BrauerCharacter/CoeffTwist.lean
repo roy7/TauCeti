@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.BrauerCharacter.Recognition
+import TauCeti.RepresentationTheory.BrauerCharacter.Recognition
 public import TauCeti.RepresentationTheory.CoeffTwist.Charpoly
 import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Frobenius
+public import TauCeti.RepresentationTheory.BrauerCharacter.Basic
+import TauCeti.RepresentationTheory.BrauerNesbitt
+public import TauCeti.RepresentationTheory.Semisimplification
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Galois stability of modular representations

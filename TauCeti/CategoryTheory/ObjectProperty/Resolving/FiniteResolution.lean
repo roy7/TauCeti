@@ -7,9 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
-public import TauCeti.CategoryTheory.ObjectProperty.Approximation.Special
-public import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.ExtOrthogonal
-public import TauCeti.CategoryTheory.ObjectProperty.Resolving.ExtOrthogonal
+import TauCeti.CategoryTheory.ObjectProperty.Approximation.Special
+import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.ExtOrthogonal
+import TauCeti.CategoryTheory.ObjectProperty.Resolving.ExtOrthogonal
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+public import TauCeti.CategoryTheory.ObjectProperty.Resolving.Basic
+public import TauCeti.CategoryTheory.ObjectProperty.Approximation
+public import Mathlib.CategoryTheory.ObjectProperty.HasFiniteResolution.Basic
 
 /-!
 # Finite (co)resolutions by objects in Ext orthogonals

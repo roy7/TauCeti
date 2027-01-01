@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Basic
-public import TauCeti.Analysis.Calculus.ContDiff.TaylorInverse
+import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Basic
+import TauCeti.Analysis.Calculus.ContDiff.TaylorInverse
 public import TauCeti.Analysis.Calculus.ContDiff.TendstoAt
-public import TauCeti.Analysis.Calculus.FDeriv.Equiv
-public import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import TauCeti.Analysis.Calculus.FDeriv.Equiv
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
+public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ApproximatesLinearOn
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # The inverse function theorem for converging families

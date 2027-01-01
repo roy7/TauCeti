@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.PolyhedralCochain.Coorientation
+import TauCeti.Geometry.Convex.PolyhedralCochain.Coorientation
 public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Trivialization
 import TauCeti.Geometry.Convex.PolyhedralCochain.Complex
 import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Chambers
+public import TauCeti.Geometry.Convex.PolyhedralCochain.Basic
 
 /-!
 # Chamber-defect cochains of directed scattering diagrams

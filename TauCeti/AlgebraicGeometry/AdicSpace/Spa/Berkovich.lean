@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.NormedField
 import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.ResidueField
+import TauCeti.RingTheory.Huber.Normed
 
 /-!
 # The map from the Berkovich spectrum to the adic spectrum

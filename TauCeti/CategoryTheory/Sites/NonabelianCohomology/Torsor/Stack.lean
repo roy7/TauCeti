@@ -8,6 +8,8 @@ module
 public import TauCeti.CategoryTheory.Sites.Descent.IsGerbe
 public import TauCeti.CategoryTheory.Sites.Descent.PseudofunctorSheafOver
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Over
+import TauCeti.CategoryTheory.Sites.PseudofunctorSheafOver
+import TauCeti.CategoryTheory.Sites.Over.Basic
 
 /-!
 # The stack of torsors

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.DerivedCategory.Basic
-public import TauCeti.CategoryTheory.Exact.Functor
+import TauCeti.CategoryTheory.Exact.Functor
 public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Functor
-public import TauCeti.CategoryTheory.Localization.Triangulated
+import TauCeti.CategoryTheory.Localization.Triangulated
 
 /-!
 # Conflation-exact functors on bounded derived categories

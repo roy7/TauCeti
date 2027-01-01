@@ -9,6 +9,10 @@ public import TauCeti.Algebra.AlgebraicGroup.Derived.Semisimple
 public import TauCeti.Geometry.Shimura.ShimuraData.CenterQuotient
 public import TauCeti.Geometry.Shimura.ShimuraData.Connected.Basic
 import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Connected Shimura data and pure Shimura data

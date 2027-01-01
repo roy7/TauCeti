@@ -7,17 +7,26 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Distribution
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
-public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Besov
-public import TauCeti.Analysis.Pseudodifferential.ProperSupport.BesselPotential
-public import TauCeti.Analysis.Pseudodifferential.ProperSupport.LittleBesov
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalBesov
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet.SingularSupport
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet
+import TauCeti.Analysis.Pseudodifferential.ProperSupport.Besov
+import TauCeti.Analysis.Pseudodifferential.ProperSupport.BesselPotential
+import TauCeti.Analysis.Pseudodifferential.ProperSupport.LittleBesov
+import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalBesov
+import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet.SingularSupport
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.LittleBesov
 import TauCeti.Geometry.Manifold.IsManifold.MaximalAtlas
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Dual
+import TauCeti.Analysis.Pseudodifferential.ProperSupport.Microlocality
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Local.ChangeOfVariables
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.ChangeOfVariables
+import TauCeti.Analysis.Distribution.WaveFrontSet.ChangeOfVariables
+import TauCeti.Analysis.Distribution.WaveFrontSet.SingularSupport
+import TauCeti.Analysis.Distribution.TestFunction.Postcomp
+import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pseudodifferential operators between bundles do not enlarge wave front sets

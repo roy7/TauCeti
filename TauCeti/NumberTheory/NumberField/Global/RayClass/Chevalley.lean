@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Product
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Local
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Product
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Local
 import TauCeti.Algebra.Group.PowerClassGroup.Basic
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
 import TauCeti.NumberTheory.NumberField.LocalGlobal.Powers
@@ -14,6 +14,10 @@ import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.Saturation
 import TauCeti.Analysis.Normed.Field.Powers
 import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Modulus
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.RingTheory.DedekindDomain.SInteger.Power
+import Mathlib.GroupTheory.FiniteAbelian.Basic
 
 /-!
 # Chevalley's congruence theorem away from finitely many places

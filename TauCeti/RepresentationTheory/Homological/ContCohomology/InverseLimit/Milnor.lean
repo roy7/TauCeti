@@ -5,10 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.InverseLimit.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExactCochains.Lifting
+import TauCeti.RepresentationTheory.Homological.ContCohomology.InverseLimit.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ExactCochains.Lifting
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Milnor.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Tower.MittagLeffler.Basic
+public import TauCeti.RepresentationTheory.Continuous.TopRep.Products
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Functoriality
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Tate's inverse-limit sequence for continuous cohomology

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Module.DoubleDual
 public import Mathlib.Topology.ApproximateUnit
-public import TauCeti.Analysis.Normed.Module.CohenFactorization.Basic
+import TauCeti.Analysis.Normed.Module.CohenFactorization.Basic
 public import TauCeti.Analysis.Normed.Module.TensorProduct.Completion
 import TauCeti.Analysis.Normed.Module.Dual.Bilinear
 import TauCeti.Analysis.Normed.Module.Dual.ClusterPt

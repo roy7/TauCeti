@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Quantile
+import TauCeti.Probability.Quantile
 public import Mathlib.MeasureTheory.Measure.Prod
 import TauCeti.Probability.Distributions.Uniform.Basic
+import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+import TauCeti.Probability.Cdf
+public import Mathlib.Probability.CDF
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The distributional transform

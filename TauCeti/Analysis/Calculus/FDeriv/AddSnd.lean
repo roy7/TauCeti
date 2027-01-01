@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Topology.Sets.Opens
-public import TauCeti.Analysis.InnerProductSpace.ProdL2
+import TauCeti.Analysis.InnerProductSpace.ProdL2
 import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # The submersion `(x, y) ↦ f x + y`

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.Zigzag
-public import TauCeti.Analysis.InnerProductSpace.Burkholder.Kernel
-public import TauCeti.Analysis.SpecialFunctions.Pow.Burkholder.Integral
+import TauCeti.Analysis.InnerProductSpace.Burkholder.Kernel
+import TauCeti.Analysis.SpecialFunctions.Pow.Burkholder.Integral
+public import TauCeti.Analysis.SpecialFunctions.Pow.Burkholder.Majorization
+public import Mathlib.Analysis.InnerProductSpace.Defs
 
 /-!
 # Concavity of the radial Burkholder function

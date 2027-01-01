@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Bicategory.SemistrictMonoidal.Functor
 public import TauCeti.CategoryTheory.Bicategory.SemistrictMonoidal.SingleObj
 public import TauCeti.CategoryTheory.Monoidal.Braided.BraidExponent
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 
 /-!
 # A nontrivial one-object tensorator

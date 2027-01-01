@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.LocallyConvex.DoubleDual
-public import TauCeti.Analysis.LocallyConvex.WeakDual.Annihilator
-public import TauCeti.Analysis.LocallyConvex.WeakDual.BanachAlaoglu
+import TauCeti.Analysis.LocallyConvex.DoubleDual
+import TauCeti.Analysis.LocallyConvex.WeakDual.Annihilator
+import TauCeti.Analysis.LocallyConvex.WeakDual.BanachAlaoglu
 import Mathlib.Analysis.LocallyConvex.AbsConvexOpen
 import Mathlib.Analysis.RCLike.Lemmas
 import Mathlib.Analysis.LocallyConvex.BalancedCoreHull
@@ -22,6 +22,16 @@ import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import TauCeti.Topology.Algebra.Group.Baire
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Restrict
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+import TauCeti.Analysis.LocallyConvex.Bipolar
+import TauCeti.Analysis.LocallyConvex.WeakDual.Basic
+import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
+import TauCeti.Topology.Algebra.OpenMapping.Complete
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
+public import Mathlib.Analysis.LocallyConvex.WithSeminorms
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Closed-range transposition for Fréchet spaces and strong-dual open mapping

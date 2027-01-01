@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Dynamics.Ergodic.Action.Joining
 public import Mathlib.MeasureTheory.Measure.Prokhorov
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Action
-public import TauCeti.MeasureTheory.OptimalTransport.Compactness
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Action
+import TauCeti.MeasureTheory.OptimalTransport.Compactness
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # The set of joinings of continuous actions

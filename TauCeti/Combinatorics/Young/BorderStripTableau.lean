@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.Young.StandardTableau.Skew.Basic
 
 import TauCeti.Combinatorics.Young.Partitions
 import TauCeti.Combinatorics.Young.StandardTableau.Skew.Chain
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Border-strip tableaux and skew characters

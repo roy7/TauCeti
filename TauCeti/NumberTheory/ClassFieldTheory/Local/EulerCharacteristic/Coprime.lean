@@ -6,13 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.DegreeTwo
+import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.DegreeTwo
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Kummer.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Kummer.Invariants
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Shapiro
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
+import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Kummer.Invariants
+import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Shapiro
+import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
 import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.Tensor
+import TauCeti.NumberTheory.ClassFieldTheory.FiniteCohomology.DegreeTwo
+public import TauCeti.RingTheory.Huber.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RepresentationTheory.Dual
+import TauCeti.FieldTheory.IsSepClosed
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Tate's local Euler characteristic formula, prime-to-`ℓ` case

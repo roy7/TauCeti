@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Set.Pairwise.Lattice
 public import Mathlib.SetTheory.Cardinal.Aleph
-public import TauCeti.SetTheory.Forcing.Antichain
+import TauCeti.SetTheory.Forcing.Antichain
 public import TauCeti.SetTheory.Forcing.RegularCompletion
 
 /-!

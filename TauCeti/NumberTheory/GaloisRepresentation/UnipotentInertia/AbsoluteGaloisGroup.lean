@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.UnipotentInertia.DeformationRing
-public import TauCeti.NumberTheory.GaloisRepresentation.WildInertia
-public import TauCeti.RingTheory.Deformation.Problem.Unipotent
+import TauCeti.NumberTheory.GaloisRepresentation.WildInertia
+import TauCeti.RingTheory.Deformation.Problem.Unipotent
 
 /-!
 # Lifts with unipotent inertia of the absolute Galois group

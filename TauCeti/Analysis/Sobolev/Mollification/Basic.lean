@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 public import Mathlib.Analysis.Calculus.ContDiff.Convolution
-public import TauCeti.Analysis.Convolution.Jensen
+import TauCeti.Analysis.Convolution.Jensen
 import TauCeti.Analysis.Convolution.Basic
 import TauCeti.Analysis.Distribution.TestFunction.Translation
 

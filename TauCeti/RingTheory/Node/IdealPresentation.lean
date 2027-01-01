@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Node.MatrixFactorization
+import TauCeti.RingTheory.Node.MatrixFactorization
 public import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 import TauCeti.LinearAlgebra.TensorProduct.TensorKer
+public import TauCeti.RingTheory.Node.PointedSection
 
 /-!
 # The cokernel presentation of the section ideal of a pointed node

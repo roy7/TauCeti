@@ -9,10 +9,12 @@ public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
 public import TauCeti.Analysis.Sobolev.ContinuousW1p.Basic
 public import TauCeti.Geometry.Manifold.Instances.CayleySlice
 public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Endomorphism.Chart
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff.EndomorphismField
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap
 import TauCeti.Analysis.Sobolev.ContinuousW1p.Quasilinear
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The universal Cauchy–Riemann section on a domain in the plane

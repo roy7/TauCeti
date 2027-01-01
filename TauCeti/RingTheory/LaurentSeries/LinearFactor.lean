@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.Basic
-public import TauCeti.RingTheory.PowerSeries.Dvd
+import TauCeti.RingTheory.LaurentSeries.Basic
+import TauCeti.RingTheory.PowerSeries.Dvd
 import TauCeti.RingTheory.PowerSeries.Jacobson
+public import Mathlib.RingTheory.LaurentSeries
 
 /-!
 # Linear factors and moving poles over a commutative ring

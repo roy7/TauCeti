@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA
-public import TauCeti.LowDimTopology.Bordered.TypeDA.Hom
+import TauCeti.LowDimTopology.Bordered.TypeDA.Hom
 import TauCeti.Data.Fin.Tuple.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The block matrix of a mapping cone

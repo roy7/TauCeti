@@ -14,6 +14,11 @@ import TauCeti.AlgebraicGeometry.Cohomology.OpenImmersion
 import TauCeti.AlgebraicGeometry.Modules.Localization
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.AddCommGrp
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Comparison
+import TauCeti.Topology.Sheaves.Cech.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.MayerVietoris
+import TauCeti.CategoryTheory.Limits.Shapes.BinaryProducts
+import Mathlib.Algebra.Category.Grp.Zero
+import TauCeti.AlgebraicGeometry.Scheme.Opens
 
 /-!
 # Serre's vanishing theorem on affine opens

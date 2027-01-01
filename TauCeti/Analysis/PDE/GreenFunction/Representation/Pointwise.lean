@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Harmonic.SemicontinuousSubharmonic
-public import TauCeti.Analysis.PDE.GreenFunction.Greenian.Disk
-public import TauCeti.Analysis.PDE.GreenFunction.Potential
-public import TauCeti.Analysis.PDE.GreenFunction.Superharmonic
+import TauCeti.Analysis.PDE.GreenFunction.Greenian.Disk
+import TauCeti.Analysis.PDE.GreenFunction.Potential
+import TauCeti.Analysis.PDE.GreenFunction.Superharmonic
 import TauCeti.MeasureTheory.Integral.Kernel.Potential
+public import TauCeti.Analysis.PDE.GreenFunction.Greenian
+public import TauCeti.Analysis.PDE.GreenFunction.Disk
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Riesz representation on a ball at every point

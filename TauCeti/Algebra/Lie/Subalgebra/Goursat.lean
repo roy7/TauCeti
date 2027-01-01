@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Graph
 import TauCeti.Algebra.Lie.Prod
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Goursat's dichotomy for two Lie algebras

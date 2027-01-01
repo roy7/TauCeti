@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Nat.Totient
-public import TauCeti.NumberTheory.Mertens.Basic
+import TauCeti.NumberTheory.Mertens.Basic
 import TauCeti.Data.Nat.Totient.LowerBound
+public import Mathlib.NumberTheory.Harmonic.EulerMascheroni
 
 /-!
 # The minimal order of the totient

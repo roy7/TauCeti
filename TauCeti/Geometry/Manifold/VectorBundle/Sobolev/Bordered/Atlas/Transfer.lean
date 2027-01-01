@@ -11,6 +11,7 @@ import TauCeti.Analysis.Sobolev.Local.Locality
 import TauCeti.Analysis.Sobolev.Local.SmoothCoefficients.HalfDisc
 import TauCeti.Analysis.Sobolev.Local.Wkp.HalfDisc
 import TauCeti.Analysis.Sobolev.Wkp.Restriction
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sobolev sections over a surface with boundary in every half-plane chart

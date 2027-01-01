@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Classification
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Coordinate
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Coordinate
 public import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.BaseChange
+public import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Base change of the closed subgroup scheme cut out by a Hopf ideal

@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Ext.QuotSMulTop
-public import TauCeti.Algebra.Homology.Ext.Basic
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Homology
+import TauCeti.Algebra.Category.ModuleCat.Ext.QuotSMulTop
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Homology
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
 import TauCeti.AlgebraicTopology.Cohomology.Cup.SquareModTwo
 import TauCeti.RingTheory.QuotSMulTop
+public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Basic
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # The singular cohomology of real projective space

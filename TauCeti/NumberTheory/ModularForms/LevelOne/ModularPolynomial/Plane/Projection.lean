@@ -8,11 +8,15 @@ module
 public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Plane.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
-public import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 import Mathlib.RingTheory.KrullDimension.Polynomial
 import Mathlib.RingTheory.IsAdjoinRoot
 import Mathlib.RingTheory.Polynomial.Quotient
 import TauCeti.RingTheory.KrullDimension.Integral
+import TauCeti.LinearAlgebra.Matrix.PrimitiveRepsCard
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.RingTheory.KrullDimension.Field
 
 /-!
 # The plane modular equation over the source $j$-line

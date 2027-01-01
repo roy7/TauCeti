@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.WalkRecords
+import TauCeti.Combinatorics.Tree.Plane.WalkRecords
 import Mathlib.Tactic.NormNum
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Examples: weak records of the walk of a plane forest

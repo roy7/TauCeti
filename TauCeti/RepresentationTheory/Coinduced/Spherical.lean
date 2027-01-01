@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Coinduced
-public import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.RepresentationTheory.Stabilizer
 import TauCeti.RepresentationTheory.EquivariantExtension
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Spherical vectors in coinduced representations under an Iwasawa decomposition

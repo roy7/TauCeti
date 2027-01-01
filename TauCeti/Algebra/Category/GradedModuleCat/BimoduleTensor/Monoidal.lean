@@ -8,8 +8,10 @@ module
 public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Associator
 public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Unit
 public import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
-public import TauCeti.Algebra.Homology.Bifunctor.Homotopy
+import TauCeti.Algebra.Homology.Bifunctor.Homotopy
 public import Mathlib.CategoryTheory.Monoidal.Category
+public import Mathlib.Algebra.Homology.Bifunctor
+public import Mathlib.Algebra.Homology.Homotopy
 
 /-!
 # Coherence for graded bimodule tensor composition

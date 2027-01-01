@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Meromorphic.Order
-public import TauCeti.Analysis.Complex.Laurent.Expansion
+import TauCeti.Analysis.Complex.Laurent.Expansion
+public import TauCeti.Analysis.Complex.Laurent.Series
 
 /-!
 # Isolated singularities and Laurent coefficients

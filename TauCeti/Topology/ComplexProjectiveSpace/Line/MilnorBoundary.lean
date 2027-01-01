@@ -5,19 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary.Comm
-public import TauCeti.Analysis.Fourier.AddCircle.FourierUnit
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary.Comm
+import TauCeti.Analysis.Fourier.AddCircle.FourierUnit
 public import TauCeti.Analysis.Fourier.Winding.Units
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DeterminantK1
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.StableComponent.Basic
 public import TauCeti.Topology.ComplexProjectiveSpace.AffineFrame
 public import TauCeti.Topology.ComplexProjectiveSpace.Line.DiscPushout
 public import TauCeti.Topology.VectorBundle.ContinuousSection.FiniteProjective
-public import TauCeti.Topology.VectorBundle.Pushout.MilnorBoundary
+import TauCeti.Topology.VectorBundle.Pushout.MilnorBoundary
 
 import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary.Exact
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent.Circle
+public import TauCeti.Topology.VectorBundle.Pushout.Basic
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Map
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.CommRing
 
 /-!
 # The boundary of the degree-one clutching function is the Bott class

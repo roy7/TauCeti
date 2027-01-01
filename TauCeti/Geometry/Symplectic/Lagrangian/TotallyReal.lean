@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.AlmostComplex
+import TauCeti.Geometry.Symplectic.AlmostComplex
 public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
-public import TauCeti.LinearAlgebra.TotallyReal.Finrank
+import TauCeti.LinearAlgebra.TotallyReal.Finrank
+public import TauCeti.LinearAlgebra.TotallyReal.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lagrangian subspaces of a tame pair are maximal totally real

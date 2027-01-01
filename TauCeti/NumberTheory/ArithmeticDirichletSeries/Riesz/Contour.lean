@@ -12,6 +12,7 @@ import TauCeti.Analysis.Contour.Residue.Rectangle
 import TauCeti.Analysis.Contour.Residue.SimplePole
 import TauCeti.Analysis.MellinTransform.EdgeBounds
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Finite-height contour shift for first Riesz sums

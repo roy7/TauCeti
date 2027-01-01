@@ -7,6 +7,85 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.GradedPair.AdjacentRank
 public import TauCeti.RepresentationTheory.Quiver.GradedPair.Generic.CommutingType
+public import TauCeti.RepresentationTheory.Quiver.Multisegment.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Bound
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
+import TauCeti.LinearAlgebra.Matrix.Rank.Matching
+import TauCeti.LinearAlgebra.End.GenericRank
+import TauCeti.RepresentationTheory.Quiver.GradedPair.BlockCoordinates
+import TauCeti.RepresentationTheory.Quiver.GradedPair.Reconstruction
+import TauCeti.RepresentationTheory.Quiver.TypeA.Classification
+import TauCeti.RepresentationTheory.Quiver.TypeA.EulerForm
+import TauCeti.RepresentationTheory.Quiver.Representation.KrullSchmidt
+import TauCeti.RepresentationTheory.Quiver.Representation.HomDifferential
+import TauCeti.RepresentationTheory.Quiver.Reflection.Uniqueness
+import TauCeti.RepresentationTheory.Quiver.Reflection.Root
+import TauCeti.RepresentationTheory.Quiver.Acyclic.TitsForm
+import TauCeti.RepresentationTheory.Quiver.Reflection.Descent
+import TauCeti.RepresentationTheory.Quiver.Reflection.EulerForm
+import TauCeti.Analysis.Normed.Operator.PiTranspose
+import TauCeti.RepresentationTheory.Quiver.Reflection.FullyFaithful
+import TauCeti.RepresentationTheory.Quiver.Reflection.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Acyclic.TopologicalSort
+import TauCeti.Combinatorics.SimpleGraph.Copy
+import TauCeti.RepresentationTheory.Quiver.LastArrow
+import TauCeti.RepresentationTheory.Quiver.Representation.Subrepresentation
+import TauCeti.RepresentationTheory.Quiver.FirstArrow
+import TauCeti.Algebra.Category.ModuleCat.KrullSchmidt
+import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.FullSubcategory
+import TauCeti.CategoryTheory.Functor.LocalEnd
+import TauCeti.Algebra.Category.ModuleCat.Indecomposable
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.Topology.Algebra.Module.Equiv.Fin
+import TauCeti.Combinatorics.Quiver.Path.Weight
+import TauCeti.Combinatorics.Quiver.Symmetric
+import TauCeti.Topology.Algebra.Module.Equiv.Pi
+import TauCeti.Analysis.Normed.Module.FiniteDimension
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.LinearAlgebra.Matrix.Rank.Polynomial
+import TauCeti.RingTheory.KrullSchmidt.DirectSum
+import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.Algebra.Category.ModuleCat.Quotient
+import TauCeti.Algebra.Homology.ShortComplex.Opposite
+import TauCeti.CategoryTheory.Preadditive.Mono
+import TauCeti.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.CategoryTheory.EqToHom
+import TauCeti.LinearAlgebra.End.Nilpotent.Basic
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.CategoryTheory.Functor.RingEquivEnd
+import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.CategoryTheory.Adjunction.Additive
+import TauCeti.CategoryTheory.Limits.Shapes.Kernels
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+import TauCeti.Algebra.Module.SpanRank
+import TauCeti.Order.Chain
+import TauCeti.Data.List.ProdOfFn
+import TauCeti.LinearAlgebra.Pi
+import TauCeti.Algebra.Group.Equiv.Pi
+import TauCeti.Data.Finset.Pi
+import TauCeti.Logic.Function.Extend
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.Logic.Equiv.Pi
+import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.RingTheory.KrullSchmidt.Existence
+import TauCeti.RingTheory.KrullSchmidt.Uniqueness
+import TauCeti.Logic.Equiv.Option
+import TauCeti.RingTheory.KrullSchmidt.Exchange
+import TauCeti.LinearAlgebra.Projection
+import TauCeti.Order.SupIndep
+import TauCeti.RingTheory.Idempotents.Primitive.Basic
+import TauCeti.Algebra.Group.Idempotent
+import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Checks for multisegment duality

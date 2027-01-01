@@ -6,9 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
-public import TauCeti.Algebra.MonoidAlgebra.Basic
-public import TauCeti.NumberTheory.LocalField.TameFrameModule.Rational
-public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.TameFrameExponents
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.NumberTheory.LocalField.TameFrameModule.Rational
+import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.TameFrameExponents
+public import TauCeti.NumberTheory.LocalField.TameFrameModule.Basic
+public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Basic
+public import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
+import TauCeti.Algebra.MonoidAlgebra.TwoGeneratorQuotient
+public import TauCeti.Algebra.Module.Presentation.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Torsion of the tame-frame module

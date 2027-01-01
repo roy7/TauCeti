@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Multiset.UnionInter
-public import TauCeti.Data.Multiset.Rel
-public import TauCeti.RingTheory.Polynomial.Vieta
+import TauCeti.Data.Multiset.Rel
+import TauCeti.RingTheory.Polynomial.Vieta
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.FieldTheory.Separable
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure

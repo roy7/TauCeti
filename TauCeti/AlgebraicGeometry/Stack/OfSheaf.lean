@@ -8,7 +8,8 @@ module
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 public import Mathlib.CategoryTheory.Sites.Subcanonical
 public import TauCeti.AlgebraicGeometry.Stack.StackInGroupoids
-public import TauCeti.CategoryTheory.Sites.Descent.Discrete.TwoFiberProduct
+import TauCeti.CategoryTheory.Sites.Descent.Discrete.TwoFiberProduct
+public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct
 
 /-!
 # The stack in setoids of an fppf sheaf

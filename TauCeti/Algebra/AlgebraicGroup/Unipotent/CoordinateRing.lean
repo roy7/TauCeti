@@ -9,6 +9,11 @@ public import Mathlib.RingTheory.Bialgebra.SymmetricAlgebra
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Logarithm
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The coordinate ring of a unipotent group in characteristic zero

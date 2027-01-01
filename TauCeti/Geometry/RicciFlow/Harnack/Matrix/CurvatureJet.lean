@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.RicciFlow.Harnack.ThreeTensor
 public import TauCeti.Geometry.RicciFlow.Harnack.Matrix.PrescribedJet
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.DifferentiatedSymmetries
 
 /-!
 # Curvature derivative cancellation in the Harnack quadratic

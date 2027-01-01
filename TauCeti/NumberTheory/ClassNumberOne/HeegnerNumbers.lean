@@ -9,9 +9,13 @@ public import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
 public import Mathlib.Algebra.Squarefree.Basic
 public import Mathlib.NumberTheory.FundamentalDiscriminant
 public import Mathlib.NumberTheory.NumberField.ClassNumber
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.ClassNumber
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.ClassNumber
 import TauCeti.NumberTheory.FundamentalDiscriminant
 import TauCeti.NumberTheory.NumberField.Quadratic.ClassNumber
+public import TauCeti.NumberTheory.BinaryQuadraticForm.PrimitiveReduced
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+public import TauCeti.Algebra.Order.Ring.Square
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The nine imaginary quadratic fields of class number one

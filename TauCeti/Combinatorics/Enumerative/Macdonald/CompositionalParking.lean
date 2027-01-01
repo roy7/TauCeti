@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.DyckWord.AreaSequence
+import TauCeti.Combinatorics.Enumerative.DyckWord.AreaSequence
 public import TauCeti.Combinatorics.Enumerative.Macdonald.StableParking
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.Combinatorics.Enumerative.Composition
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Compositional parking polynomials

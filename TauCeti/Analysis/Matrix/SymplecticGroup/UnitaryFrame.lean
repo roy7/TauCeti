@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TotallyReal.Lagrangian
+import TauCeti.LinearAlgebra.TotallyReal.Lagrangian
 public import TauCeti.LinearAlgebra.TotallyReal.RealCoord
-public import TauCeti.Topology.Algebra.SymplecticGroup
+import TauCeti.Topology.Algebra.SymplecticGroup
 import TauCeti.Geometry.Symplectic.WittExtension
 import TauCeti.LinearAlgebra.Dimension.Intersection
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Unitary frames of images of Lagrangians under symplectic matrices

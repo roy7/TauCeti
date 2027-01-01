@@ -13,6 +13,9 @@ import TauCeti.Analysis.Convex.Combination
 import TauCeti.Analysis.Convex.Measure
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.NumericalAnalysis.FiniteElement.SobolevSeminorm
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Cellwise sums of energies on a simplicial mesh

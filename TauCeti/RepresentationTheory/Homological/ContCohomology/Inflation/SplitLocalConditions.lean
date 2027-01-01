@@ -9,6 +9,8 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.
 public import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Unramified
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.NormalClosure
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Inflation with split local conditions

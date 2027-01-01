@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Incid
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Pullback
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Reparametrizing a real Cauchy–Riemann operator

@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Basis.Fin
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Basis
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Basic
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # Bases of zigzag component algebras

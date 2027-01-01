@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.AddChar.SelfDualMeasure
-public import TauCeti.NumberTheory.LocalField.TateZeta.Nonarchimedean
+import TauCeti.NumberTheory.LocalField.AddChar.SelfDualMeasure
+import TauCeti.NumberTheory.LocalField.TateZeta.Nonarchimedean
 import Mathlib.Analysis.Calculus.FDeriv.Add
 import Mathlib.Analysis.Calculus.FDeriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Mul
@@ -19,6 +19,17 @@ import TauCeti.NumberTheory.LocalField.Units.FormMeasure
 import TauCeti.NumberTheory.LocalField.Units.Shell
 import TauCeti.Topology.Algebra.AddChar
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+public import TauCeti.NumberTheory.LocalField.QuasiCharacter
+public import TauCeti.NumberTheory.LocalField.AddChar.Conductor
+public import TauCeti.NumberTheory.LocalField.TateZeta.Basic
+public import Mathlib.Analysis.Fourier.FourierTransform
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+public import Mathlib.MeasureTheory.Measure.Haar.Unique
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.Topology.Algebra.Group.Units
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Tate's local functional equation over a nonarchimedean local field

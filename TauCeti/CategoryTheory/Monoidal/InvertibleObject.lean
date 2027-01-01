@@ -10,12 +10,14 @@ public import Mathlib.CategoryTheory.Monoidal.CoherenceLemmas
 public import Mathlib.CategoryTheory.Monoidal.Discrete
 public import Mathlib.CategoryTheory.Monoidal.Linear
 public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
-public import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
-public import TauCeti.CategoryTheory.Monoidal.Action.Basic
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Closed
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
+import TauCeti.CategoryTheory.Monoidal.Action.Basic
+import TauCeti.CategoryTheory.Monoidal.Rigid.Closed
 public import TauCeti.CategoryTheory.Monoidal.Scalar
-public import TauCeti.CategoryTheory.Monoidal.Skeleton
+import TauCeti.CategoryTheory.Monoidal.Skeleton
 import Mathlib.CategoryTheory.Bicategory.SingleObj
+public import Mathlib.CategoryTheory.Monoidal.Skeleton
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Invertible objects of a monoidal category

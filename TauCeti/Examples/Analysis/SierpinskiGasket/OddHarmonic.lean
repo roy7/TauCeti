@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SierpinskiGasket.Symmetry.Harmonic
+import TauCeti.Analysis.SierpinskiGasket.Symmetry.Harmonic
+import TauCeti.Analysis.SierpinskiGasket.Symmetry.Basic
+public import TauCeti.Analysis.SierpinskiGasket.Harmonic
+public import Mathlib.Geometry.Euclidean.Projection
 
 /-!
 # Odd harmonic functions on the Sierpiński gasket

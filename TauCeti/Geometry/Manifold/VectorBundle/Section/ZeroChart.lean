@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization
-public import TauCeti.Analysis.Fredholm.LevelSet.Smooth
+import TauCeti.Analysis.Fredholm.LevelSet.Smooth
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 
 /-!
 # Local charts for regular zeros of bundle sections

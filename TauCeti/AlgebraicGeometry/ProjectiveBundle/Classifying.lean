@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.BaseChange.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Map
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.RankOne
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.Map
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.RankOne
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Factorization
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.TwistingSheaf
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Classifying maps of invertible quotients

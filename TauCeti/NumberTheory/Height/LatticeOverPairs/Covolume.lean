@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.Height.LatticeOverPairs.Basic
 
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.PosDef.Rank
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Covolume bounds for twisted lattices

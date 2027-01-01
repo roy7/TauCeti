@@ -7,15 +7,19 @@ module
 
 public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 public import TauCeti.Analysis.Fourier.ComplexMeasure.Basic
-public import TauCeti.Analysis.Fourier.Continuous
-public import TauCeti.Analysis.Fourier.Multiplier.ScalarL1
+import TauCeti.Analysis.Fourier.Continuous
+import TauCeti.Analysis.Fourier.Multiplier.ScalarL1
 import TauCeti.Analysis.Fourier.Convolution
 import TauCeti.Analysis.Fourier.Multiplier.Duality
 import TauCeti.Analysis.Distribution.SchwartzSpace.Lp
 import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.ZeroAtInfty
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
-public import TauCeti.MeasureTheory.Function.Lp.Translation
+import TauCeti.MeasureTheory.Function.Lp.Translation
 import TauCeti.MeasureTheory.Integral.MinkowskiIntegral
+import TauCeti.Analysis.Fourier.Multiplier.AffineChangeOfVariables
+public import TauCeti.Analysis.Fourier.Multiplier.Norm
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Fourier–Stieltjes multipliers

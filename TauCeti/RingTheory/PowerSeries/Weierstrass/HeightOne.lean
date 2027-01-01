@@ -9,10 +9,12 @@ public import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 public import Mathlib.RingTheory.Polynomial.UniqueFactorization
 public import Mathlib.RingTheory.PowerSeries.Ideal
 public import Mathlib.RingTheory.UniqueFactorizationDomain.Ideal
-public import TauCeti.RingTheory.PowerSeries.Ideal
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.DiscreteValuationRing
+import TauCeti.RingTheory.PowerSeries.Ideal
+import TauCeti.RingTheory.PowerSeries.Weierstrass.DiscreteValuationRing
 
 import TauCeti.RingTheory.Polynomial.Distinguished
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Distinguished
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The prime elements and height-one primes of `O⟦X⟧`

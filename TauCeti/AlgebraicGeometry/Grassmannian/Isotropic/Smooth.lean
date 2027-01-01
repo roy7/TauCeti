@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Basic
 import TauCeti.AlgebraicGeometry.Grassmannian.Arnold
 import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Chart
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Lagrangian Grassmannian is smooth

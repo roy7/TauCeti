@@ -12,6 +12,8 @@ public import TauCeti.CategoryTheory.GrothendieckGroup.Abelian
 public import TauCeti.CategoryTheory.GrothendieckGroup.QuasiIso.Basic
 import TauCeti.Algebra.Homology.Embedding.CochainComplex
 import TauCeti.Algebra.Homology.EulerCharacteristic.HomologySequence
+import TauCeti.Algebra.Homology.HomologicalComplex.Double
+public import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # The homology class of a complex, and `K₀` of bounded complexes

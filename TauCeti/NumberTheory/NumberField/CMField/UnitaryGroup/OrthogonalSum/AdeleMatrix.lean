@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdeleMatrix
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdeleMatrix
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.Data.Matrix.Block
 
 /-!
 # Adelic matrices of an orthogonal sum

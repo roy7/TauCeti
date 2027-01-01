@@ -17,6 +17,7 @@ import TauCeti.Dynamics.BirkhoffSum.Basic
 import TauCeti.LinearAlgebra.End.Basic
 import TauCeti.LinearAlgebra.Matrix.Irreducible.PositiveEntries
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Convergence
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Ruelle transfer operator of a one-sided subshift of finite type

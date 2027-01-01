@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.LKJ.PartialCorrelation
-public import TauCeti.LinearAlgebra.Matrix.Cholesky.Topology
+import TauCeti.Probability.Distributions.LKJ.PartialCorrelation
+import TauCeti.LinearAlgebra.Matrix.Cholesky.Topology
 import TauCeti.Probability.Distributions.Beta.Symmetric
+public import TauCeti.Probability.Distributions.LKJ.Basic
+public import TauCeti.Probability.Distributions.LKJ.CoordinateIntegral
+import TauCeti.Analysis.Matrix.PosDef.Measurable
 
 /-!
 # The Cholesky-factor law of an LKJ matrix

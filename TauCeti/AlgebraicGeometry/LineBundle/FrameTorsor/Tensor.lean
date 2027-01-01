@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor
 public import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.ContractedProduct
 import TauCeti.AlgebraicGeometry.Modules.Tensor.GlobalSections
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The frame torsor of a tensor product

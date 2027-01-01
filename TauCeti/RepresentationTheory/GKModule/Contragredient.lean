@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GKModule.Hom
+public import TauCeti.RepresentationTheory.Intertwining
 
 /-!
 # Contragredients of `(𝔤, K)`-modules

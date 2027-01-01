@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.AMax.Theta
-public import TauCeti.RingTheory.WittVector.ArtinSchreier.Basic
+import TauCeti.RingTheory.Perfectoid.AMax.Theta
+import TauCeti.RingTheory.WittVector.ArtinSchreier.Basic
 
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Module.Basic
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.Perfectoid.AMax.Frobenius.Twist
+public import TauCeti.RingTheory.Perfectoid.AMax
+public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Frobenius equations on `A_max` and `B⁺_max`

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.ComplexOrder
+import TauCeti.Analysis.Sobolev.BesselPotential.ComplexOrder
 public import TauCeti.Analysis.Sobolev.BesselPotential.Extension
 import Mathlib.Analysis.Complex.Hadamard
 import Mathlib.Analysis.Normed.Operator.Extend

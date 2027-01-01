@@ -9,6 +9,28 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.Quaternion
 public import Mathlib.Tactic.FunProp
 public import TauCeti.Topology.VectorBundle.Projectivization.Basic
+import Mathlib.Analysis.CStarAlgebra.Classes
+import TauCeti.Topology.FiberBundle.Associated.Section
+import TauCeti.Topology.FiberBundle.Proper
+import TauCeti.Algebra.Group.Action.Opposite
+import TauCeti.LinearAlgebra.Projectivization.Action
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.FiberBundle.Pullback.Atlas
+import TauCeti.Analysis.Normed.Module.Seminorm.Comparison
+import TauCeti.Topology.Maps.LocalSections
+import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.IsOpenUnits
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.Topology.Constructions.Basic
+import TauCeti.Algebra.GroupWithZero.Fin.Tuple
+import TauCeti.Algebra.Group.Equiv.Pi
+import TauCeti.Data.Finset.Pi
+import TauCeti.Logic.Function.Extend
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.Logic.Equiv.Pi
 
 /-!
 # Fibres and degenerate cases of Hermitian projective bundles

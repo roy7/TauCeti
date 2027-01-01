@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.StronglyMeasurable.ScalarTests
-public import TauCeti.Analysis.LocallyConvex.WeakDual.Separating
+import TauCeti.Analysis.LocallyConvex.WeakDual.Separating
 import Mathlib.Analysis.RCLike.Lemmas
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # Weak-star dense scalar tests and the norm-Borel σ-algebra

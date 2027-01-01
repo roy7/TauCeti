@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Character
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Character
 
 import TauCeti.LinearAlgebra.Charpoly.DirectSum
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Smul
 import TauCeti.RepresentationTheory.Character.Charpoly.Basic
 import TauCeti.RepresentationTheory.ClassicalGroups.Rational.Charpoly
+public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.LaurentFunctions
+public import TauCeti.RepresentationTheory.ClassicalGroups.Rational
+public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basic
+import TauCeti.Algebra.GroupWithZero.Units.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Eigenvalues and characters of a rational representation at every element

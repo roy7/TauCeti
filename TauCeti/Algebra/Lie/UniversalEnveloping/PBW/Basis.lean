@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finset.Sort
-public import TauCeti.Data.Finsupp.Multiset
+import TauCeti.Data.Finsupp.Multiset
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Evaluation
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Ordered
+public import Mathlib.Data.Finsupp.Weight
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The ordered Poincaré--Birkhoff--Witt basis

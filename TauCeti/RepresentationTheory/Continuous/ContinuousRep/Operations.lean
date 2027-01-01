@@ -9,8 +9,10 @@ public import Mathlib.LinearAlgebra.Contraction
 public import Mathlib.RepresentationTheory.Invariants
 public import TauCeti.RepresentationTheory.Character.Twist
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Hom
-public import TauCeti.RepresentationTheory.LinHom.Basic
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.RepresentationTheory.LinHom.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
 
 /-!
 # Operations on jointly continuous representations

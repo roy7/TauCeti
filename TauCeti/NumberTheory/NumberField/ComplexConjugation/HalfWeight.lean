@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.ComplexConjugation.MaximalRealOrCMSubfield
+public import TauCeti.RingTheory.IntegralClosure.Subfield
 
 /-!
 # `2 m(τ) = w` at places where some `δ` acts as complex conjugation on `E_K`

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
 public import TauCeti.LowDimTopology.DehnSurgery.Framing
-public import TauCeti.LowDimTopology.Heegaard.FundamentalGroup
-public import TauCeti.LowDimTopology.SolidTorusNeighborhood.Meridian
+import TauCeti.LowDimTopology.Heegaard.FundamentalGroup
+import TauCeti.LowDimTopology.SolidTorusNeighborhood.Meridian
+public import TauCeti.LowDimTopology.Heegaard.Splitting
 
 /-!
 # The first homology of a manifold with a Heegaard splitting

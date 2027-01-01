@@ -8,7 +8,8 @@ module
 import Mathlib.NumberTheory.NumberField.ClassNumber
 public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Rank
+import TauCeti.RingTheory.DedekindDomain.SInteger.Rank
+public import Mathlib.RingTheory.DedekindDomain.SInteger
 
 /-!
 # Dirichlet's S-unit rank formula

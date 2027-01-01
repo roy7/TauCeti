@@ -9,7 +9,7 @@ public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 public import TauCeti.MeasureTheory.Function.Lp.Translation
 public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Basic
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import Mathlib.Analysis.Calculus.BumpFunction.Normed
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.Analysis.Distribution.TestFunction.Lp
@@ -24,6 +24,9 @@ import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.LipschitzCurve
 import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Universal
 import TauCeti.Topology.Algebra.Support
 import TauCeti.Topology.MetricSpace.Lipschitz.Compact
+import TauCeti.Analysis.Sobolev.WeakDeriv.Local
+import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bounded difference quotients and the Radon–Nikodým property

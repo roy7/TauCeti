@@ -13,6 +13,7 @@ import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Splitting.Twist
 import TauCeti.NumberTheory.NumberField.Global.Ideles.CM
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Galois.Invariance
 import TauCeti.Topology.Algebra.InfiniteSum.Group
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Theta values along a line, and Poisson's formula in an idele variable

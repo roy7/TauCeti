@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Automorphism.GeometricGenusOne
-public import TauCeti.FieldTheory.FunctionField.Automorphism.LargeCharacteristic
+import TauCeti.FieldTheory.FunctionField.Automorphism.GeometricGenusOne
+import TauCeti.FieldTheory.FunctionField.Automorphism.LargeCharacteristic
 public import TauCeti.FieldTheory.FunctionField.ConstantExtension.CharThreeGenusDrop
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.GenusTwo
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.GenusTwo
+public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Genus.Two
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite automorphism groups of two genus-two fields over imperfect constants

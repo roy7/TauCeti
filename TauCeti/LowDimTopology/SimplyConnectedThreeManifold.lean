@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.TopHomology
 import TauCeti.Algebra.Group.ZMultiples
 import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.CodimensionOne
@@ -14,6 +14,13 @@ import TauCeti.AlgebraicTopology.Singular.LocalHomology.Noncompact
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
 import TauCeti.Topology.Instances.Shrink
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Comparison
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
+import TauCeti.Geometry.Manifold.ModelTransport.Finrank
+public import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
+public import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
 
 /-!
 # Closed simply connected three-manifolds and the three-sphere

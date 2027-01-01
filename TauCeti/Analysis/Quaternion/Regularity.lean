@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Analytic.Basic
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
-public import TauCeti.Analysis.Quaternion.Forms
+import TauCeti.Analysis.Quaternion.Forms
 public import TauCeti.Analysis.Quaternion.Fueter
 import Mathlib.Analysis.Analytic.Uniqueness
 import Mathlib.Analysis.Calculus.FDeriv.Analytic

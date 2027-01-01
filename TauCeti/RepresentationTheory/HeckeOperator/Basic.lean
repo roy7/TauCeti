@@ -16,6 +16,7 @@ import TauCeti.GroupTheory.DoubleCoset.Basic
 import TauCeti.RepresentationTheory.Basic
 import TauCeti.RepresentationTheory.Coset
 import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
+import TauCeti.GroupTheory.Coset.Card
 
 /-!
 # Hecke operators of a representation

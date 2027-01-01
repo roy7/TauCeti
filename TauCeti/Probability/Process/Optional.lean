@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Process.Filtration.Optional
 import Mathlib.MeasureTheory.Function.Piecewise
 import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.Probability.Process.Progressive
 
 /-!
 # Optional processes

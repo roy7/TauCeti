@@ -9,6 +9,8 @@ public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Lp
 import Mathlib.Analysis.InnerProductSpace.Trace
 import Mathlib.Analysis.Normed.Lp.SmoothApprox
 import TauCeti.Analysis.Distribution.TestFunction.Inner
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 
 /-!
 # The Leray projection of a divergence

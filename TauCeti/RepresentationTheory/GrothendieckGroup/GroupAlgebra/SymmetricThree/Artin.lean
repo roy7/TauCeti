@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.FinThree.ArtinCoefficient
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Artin
+import TauCeti.GroupTheory.Perm.FinThree.ArtinCoefficient
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Artin
+import TauCeti.GroupTheory.Perm.FinThree.Subgroup
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Induction
+import TauCeti.GroupTheory.Perm.FinThree.Basic
+public import Mathlib.GroupTheory.SpecificGroups.Alternating
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The explicit Artin identity for `S₃` in every characteristic

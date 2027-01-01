@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Variational.ScalarElectrodynamics.Fields
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Stabilizers of a charged scalar configuration

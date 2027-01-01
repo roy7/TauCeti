@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Hom
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Polarized.Polarization
 
 import Mathlib.Algebra.Polynomial.AlgebraMap
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The adjoint of an endomorphism of a polarized periodic system

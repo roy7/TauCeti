@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Criterion
+import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Criterion
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Basic
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Kernel
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Support
+public import TauCeti.Algebra.Module.ProjectiveCover.Support
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The least adapted order presenting a family of standards

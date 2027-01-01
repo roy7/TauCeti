@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Jordan.CrossRatio
-public import TauCeti.Analysis.Complex.Conformal.Jordan.Unbounded
+import TauCeti.Analysis.Complex.Conformal.Jordan.CrossRatio
+import TauCeti.Analysis.Complex.Conformal.Jordan.Unbounded
 import TauCeti.Analysis.Complex.Conformal.ImageSimplyConnected
 import TauCeti.Analysis.Complex.PlaneSeparation.RiemannSphere
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 import TauCeti.Analysis.Normed.Field.Inversion
+public import TauCeti.Topology.JordanCurve.Basic
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+public import Mathlib.Topology.Compactification.OnePoint.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Two-point normalization of conformal maps onto unbounded Jordan domains

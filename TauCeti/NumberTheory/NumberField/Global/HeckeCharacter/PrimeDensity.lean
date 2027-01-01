@@ -7,12 +7,19 @@ module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.PrimeDensity
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Frobenius
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteComponent
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteComponent
 import TauCeti.Analysis.Complex.RealIdentity
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Convergence
 import TauCeti.NumberTheory.Chebotarev.Density.SplitsCompletely
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Artin
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.ContinuationAtOne
+public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Shift
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.BoundaryNonvanishing
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Basic
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Counting
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Prime density of a Hecke character

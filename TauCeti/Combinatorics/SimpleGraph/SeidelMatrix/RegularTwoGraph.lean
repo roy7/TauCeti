@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.SimpleGraph.TwoGraph
 public import Mathlib.Combinatorics.SimpleGraph.StronglyRegular
 import TauCeti.Combinatorics.SimpleGraph.SeidelMatrix.TwoGraph
 import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.RestrictedEigenvalues
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 
 /-!
 # Regular graphs in regular two-graphs

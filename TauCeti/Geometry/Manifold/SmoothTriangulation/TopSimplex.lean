@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Dimension
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Dimension
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
 import TauCeti.Analysis.Convex.StdSimplex.Directions
 import TauCeti.Geometry.Manifold.ContMDiff.Submodule
 import TauCeti.Geometry.Manifold.MFDeriv.Translation
+public import TauCeti.Geometry.Manifold.SmoothTriangulation.Basic
+public import TauCeti.InformationTheory.Coding.Elementary.Basic
 
 /-!
 # Top simplices of smooth triangulations

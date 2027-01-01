@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Depth.Basic
-public import TauCeti.RingTheory.Ideal.AssociatedPrime.Injectivity
+import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Injectivity
 public import Mathlib.Algebra.Module.LocalizedModule.Exact
 public import Mathlib.Algebra.Module.LocalizedModule.Submodule
+public import Mathlib.RingTheory.Depth.Basic
 
 /-!
 # Bijectivity from local depth conditions

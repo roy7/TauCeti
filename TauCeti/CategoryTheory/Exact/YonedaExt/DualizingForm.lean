@@ -7,8 +7,15 @@ module
 
 public import TauCeti.CategoryTheory.Exact.YonedaExt.LocalDuality
 public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Biproduct
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Biproduct
 import TauCeti.CategoryTheory.Exact.YonedaExt.Vanishing
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Dualizing forms on `Ext¹`

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ExponentialSum
+import TauCeti.Analysis.InnerProductSpace.ExponentialSum
 public import TauCeti.Analysis.PDE.Schrodinger.BoundedPotential
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 
 /-!
 # Schrödinger operators with quasi-periodic trigonometric potentials

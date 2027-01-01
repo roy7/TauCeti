@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.Henselian.Strict
 public import TauCeti.RingTheory.StrictHenselization.Lift
 import TauCeti.RingTheory.StrictHenselization.Map
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Pointed étale colimits over henselian local rings

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Action
+import TauCeti.Geometry.Symplectic.Floer.Action
 public import TauCeti.Geometry.Symplectic.Floer.Continuation
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.AlmostComplex
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet
@@ -17,6 +17,8 @@ import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet.Ch
 import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet.Ends
 import TauCeti.Geometry.Symplectic.Floer.LocalUniqueness
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.InjectivityEstimate
+import TauCeti.Geometry.Symplectic.Floer.QuadraticEstimate
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Finiteness of rigid continuation cylinders

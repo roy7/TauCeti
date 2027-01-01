@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Group.Action.Sigma
 public import Mathlib.FieldTheory.RatFunc.Basic
 public import TauCeti.Dynamics.RationalMap.HomogeneousLift
+import TauCeti.Algebra.Polynomial.Homogenize.Basic
 
 /-!
 # Rational self-maps of the projective line

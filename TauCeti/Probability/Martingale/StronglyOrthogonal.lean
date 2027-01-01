@@ -5,9 +5,14 @@ Authors: Rémy Degenne, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.ExpectedStoppedValue
+import TauCeti.Probability.Martingale.ExpectedStoppedValue
 import TauCeti.Analysis.InnerProductSpace.LinearMap
 import TauCeti.MeasureTheory.Function.Holder
+import TauCeti.Probability.Martingale.CountableStopping
+import TauCeti.Probability.Martingale.Basic
+import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.Data.Set.Countable
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Strongly orthogonal martingales

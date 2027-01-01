@@ -9,6 +9,8 @@ public import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 public import TauCeti.Analysis.Sobolev.Homogeneous.Basic
 import TauCeti.Analysis.Sobolev.BesselPotential.HomogeneousEmbedding
 import TauCeti.Topology.Instances.ENNReal.ToReal
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The energy of semilinear wave and Klein–Gordon equations

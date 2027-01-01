@@ -7,14 +7,18 @@ module
 
 public import TauCeti.Geometry.Lie.Subgroup.BalancedProduct
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.MomentMap
-public import TauCeti.Geometry.Symplectic.Manifold.Descent
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.MomentMap
+import TauCeti.Geometry.Symplectic.Manifold.Descent
 public import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
 import TauCeti.Geometry.Lie.FundamentalVectorField.Coadjoint
 import TauCeti.Geometry.Manifold.GroupAction.BalancedProduct
 import TauCeti.Geometry.Manifold.MFDeriv.ContinuousLinearMap
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Descent
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Symplectic induction: the induced form on `G ×_K N`

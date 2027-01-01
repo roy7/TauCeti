@@ -14,6 +14,9 @@ import Mathlib.Topology.Covering.Quotient
 import TauCeti.Analysis.Complex.UpperHalfPlane.Isometry.Quotient
 import TauCeti.Topology.Algebra.ConstMulAction.TorsionFree
 import TauCeti.Topology.Covering.Homotopy
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction.Discrete
+import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Projective lifts of hyperbolic quotient isometries homotopic to the identity

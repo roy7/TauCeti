@@ -11,6 +11,7 @@ import Mathlib.Analysis.Complex.OperatorNorm
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.MeasureTheory.Integral.Lebesgue.MeasureCauchySchwarz
 import TauCeti.MeasureTheory.VectorMeasure.Variation.Basic
+import Mathlib.MeasureTheory.VectorMeasure.WithDensityVec
 
 /-!
 # The sharp variation estimate for polarized spectral measures

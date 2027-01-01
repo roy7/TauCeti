@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.Mul
-public import TauCeti.RingTheory.Polynomial.Factors
+import TauCeti.NumberTheory.NewtonPolygon.Mul
+import TauCeti.RingTheory.Polynomial.Factors
 
 import TauCeti.Algebra.Polynomial.Coeff.Basic
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
+import TauCeti.RingTheory.Valuation.AddValuation
+public import Mathlib.RingTheory.Polynomial.UniqueFactorization
+public import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # Irreducibility of pure polynomials with integral valuations

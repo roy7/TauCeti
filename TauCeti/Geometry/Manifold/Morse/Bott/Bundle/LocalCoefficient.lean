@@ -8,7 +8,10 @@ module
 public import TauCeti.Algebra.DirectSum.Internal
 public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.OrientationChange
 public import TauCeti.Geometry.Manifold.Morse.Bott.Bundle.SecondPage
-public import TauCeti.Geometry.Manifold.Morse.Bott.Filtration.Naturality
+import TauCeti.Geometry.Manifold.Morse.Bott.Filtration.Naturality
+import TauCeti.Algebra.Homology.HomologicalComplex.HomologyIsoOfScMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The index spectral sequence of a bundle with coefficients in the fibre homology

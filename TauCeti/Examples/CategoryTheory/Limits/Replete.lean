@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.Projective
-public import TauCeti.Algebra.Category.ModuleCat.Replete
-public import TauCeti.CategoryTheory.Preadditive.Projective.Replete
+import TauCeti.Algebra.Category.ModuleCat.Replete
+import TauCeti.CategoryTheory.Preadditive.Projective.Replete
 
 /-!
 # Repleteness of module categories, two ways

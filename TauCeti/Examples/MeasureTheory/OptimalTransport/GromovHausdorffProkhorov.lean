@@ -8,6 +8,28 @@ module
 import Mathlib.MeasureTheory.Measure.DiracProba
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Space
 import TauCeti.Topology.MetricSpace.GromovHausdorff.Diameter
+import Mathlib.Probability.Moments.Variance
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Separation
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Realization
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov
+import TauCeti.Topology.MetricSpace.GromovHausdorff.Basic
+import TauCeti.MeasureTheory.Function.LpSeminorm.EDist
+import TauCeti.MeasureTheory.OptimalTransport.Existence.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Compactness
+import TauCeti.MeasureTheory.OptimalTransport.Gluing
+import TauCeti.Topology.EMetricSpace.Rpow
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
+import TauCeti.MeasureTheory.Function.Lusin
+import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
+import TauCeti.Topology.MetricSpace.Thickening
+import TauCeti.MeasureTheory.MeasurableSpace.Embedding
+import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
+import TauCeti.Topology.MetricSpace.Kuratowski
+import TauCeti.MeasureTheory.Measure.Prod
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.Topology.MetricSpace.HausdorffDistance
 
 /-!
 # Examples for the Gromov–Hausdorff–Prokhorov space

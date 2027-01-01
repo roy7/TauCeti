@@ -10,7 +10,7 @@ public import Mathlib.CategoryTheory.Bicategory.Functor.LocallyDiscrete
 public import Mathlib.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
 public import Mathlib.CategoryTheory.Center.Basic
 public import Mathlib.CategoryTheory.SingleObj
-public import TauCeti.CategoryTheory.Category.Cat
+import TauCeti.CategoryTheory.Category.Cat
 
 /-!
 # Central compositors of pseudofunctors and `2`-cocycles

@@ -10,6 +10,10 @@ public import TauCeti.Geometry.Lie.RankOne
 public import TauCeti.Geometry.Lie.Subgroup.Torus.Root.Character
 public import TauCeti.RepresentationTheory.SU2.MaximalTorus
 import TauCeti.RepresentationTheory.SU2.NormalSubgroup
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Algebra.Lie.InvariantForm.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Checks: the root, coroot and rank-one homomorphism of `SU(2)`

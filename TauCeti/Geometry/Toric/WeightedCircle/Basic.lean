@@ -9,11 +9,12 @@ public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
 public import Mathlib.RingTheory.IntegralDomain
 public import Mathlib.Topology.Homeomorph.Quotient
-public import TauCeti.Algebra.Group.Coprime
-public import TauCeti.RingTheory.RootsOfUnity.Basic
-public import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Algebra.Group.Coprime
+import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.Topology.Algebra.Projectivization
 import TauCeti.Algebra.Order.Ring.Int.Mul
 import TauCeti.Analysis.Complex.Circle.Basic
+public import Mathlib.Topology.Algebra.Projectivization
 
 /-!
 # The weighted circle action on `ℂ²` and its ellipsoid quotient

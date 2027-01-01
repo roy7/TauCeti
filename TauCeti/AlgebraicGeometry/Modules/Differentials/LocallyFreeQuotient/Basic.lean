@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Restriction
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Stalk
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.OfDim
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Restriction
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Stalk
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.OfDim
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
 import TauCeti.AlgebraicGeometry.Modules.Stalk
 import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+public import TauCeti.Topology.PureDimension
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Locally free quotients of the sheaf of differentials

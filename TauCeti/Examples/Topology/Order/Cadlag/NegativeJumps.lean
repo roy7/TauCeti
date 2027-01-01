@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Order.Cadlag
-public import TauCeti.Topology.Order.Cadlag.NegativeJumps
+import TauCeti.Topology.Order.Cadlag
+import TauCeti.Topology.Order.Cadlag.NegativeJumps
 import TauCeti.Topology.Order.LeftRightLim
 
 /-!

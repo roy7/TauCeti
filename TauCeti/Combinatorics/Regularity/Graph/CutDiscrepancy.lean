@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Density
+import TauCeti.Combinatorics.SimpleGraph.Density
 public import TauCeti.Order.Partition.Finpartition
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
+public import Mathlib.Combinatorics.SimpleGraph.Density
+public import Mathlib.Combinatorics.SimpleGraph.Maps
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Stepped counts and the cut discrepancy of a partition

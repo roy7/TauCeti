@@ -8,10 +8,15 @@ module
 public import Mathlib.Probability.Distributions.Bernoulli
 public import Mathlib.Probability.Kernel.Invariance
 public import Mathlib.Probability.Process.HittingTime
-public import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.Kernel.Composition.Power
 public import TauCeti.Probability.MarkovChain.Invariant
-public import TauCeti.Probability.MarkovChain.MarkovProperty
-public import TauCeti.Probability.MarkovChain.TransientLaw
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.MarkovChain.TransientLaw
+import TauCeti.Probability.MarkovChain.Visits
+public import Mathlib.Probability.Distributions.Geometric
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # An absorbing two-state chain

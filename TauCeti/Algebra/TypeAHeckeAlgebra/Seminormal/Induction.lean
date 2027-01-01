@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.PathBranching
-public import TauCeti.RingTheory.Idempotents.BalancedExtension
-public import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.RingTheory.Idempotents.BalancedExtension
+import TauCeti.RingTheory.Idempotents.Module
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import TauCeti.RingTheory.Idempotents.Primitive.Basic
 
 /-!
 # Induction of seminormal path ideals

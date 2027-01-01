@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisGroups.Label
-public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Root
+import TauCeti.FieldTheory.GaloisGroups.Resolvent.Root
+public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Spec
+import TauCeti.FieldTheory.GaloisGroups.Degree
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Resolvents and transitive-group labels

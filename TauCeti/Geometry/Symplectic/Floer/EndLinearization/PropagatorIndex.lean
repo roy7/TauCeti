@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Propagator
 public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.LinearizedFlow
+import TauCeti.Geometry.Symplectic.Hamiltonian.LinearizedFlow
 public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder
+public import TauCeti.Geometry.Manifold.Flow.TimeDependent.Linearized
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of a propagator carried by a frame

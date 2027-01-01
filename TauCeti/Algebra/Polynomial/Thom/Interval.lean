@@ -10,6 +10,9 @@ public import TauCeti.Algebra.Polynomial.Thom.Basic
 import TauCeti.Algebra.Polynomial.Derivative
 import TauCeti.Algebra.Polynomial.RealClosed.Sign
 import TauCeti.FieldTheory.RealClosure.AbstractRolle
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.NormNum.GCD
 
 /-! # Thom's lemma: sign conditions on all derivatives are empty, a point, or an open interval
 

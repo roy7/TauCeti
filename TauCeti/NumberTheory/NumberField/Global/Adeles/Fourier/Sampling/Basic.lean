@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Poisson.Translation
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Poisson.Translation
 public import Mathlib.Topology.Semicontinuity.Defs
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Poisson.Basic
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.SchwartzBruhat.Translation
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.SelfDual
 
 /-!
 # One-sided adelic Poisson summation

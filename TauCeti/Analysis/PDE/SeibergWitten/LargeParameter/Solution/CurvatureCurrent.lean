@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Solution.Symplectic
-public import TauCeti.Geometry.Manifold.Current.Mass.FormCurrent
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Solution.Symplectic
+import TauCeti.Geometry.Manifold.Current.Mass.FormCurrent
 import TauCeti.Geometry.Manifold.Riemannian.FormMetric
+public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Solution.Basic
+public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.Energy
+public import TauCeti.Geometry.Manifold.Current.FormCurrent
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
+public import TauCeti.Geometry.Manifold.Current.Mass
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The mass of the curvature current of a large-parameter solution

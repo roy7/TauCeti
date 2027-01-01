@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.LowerRange
+import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.LowerRange
 import TauCeti.Analysis.PDE.EnergyForm.HolderConjugate
 import TauCeti.Analysis.Sobolev.W1p.Hardy
+import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.GlobalEstimate
+public import TauCeti.Analysis.InnerProductSpace.ReifenbergFlat
+import TauCeti.Analysis.PDE.DirichletProblem
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The `W^{1,p}` Dirichlet problem on Reifenberg-flat domains, `1 < p < ∞`

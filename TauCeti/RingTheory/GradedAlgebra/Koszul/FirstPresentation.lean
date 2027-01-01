@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.GradedAlgebra.Koszul.Generators
+import TauCeti.RingTheory.GradedAlgebra.Koszul.Generators
 public import TauCeti.RingTheory.GradedAlgebra.RightInduced.Basic
 public import TauCeti.RingTheory.GradedAlgebra.MultiplicationStrand
 import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Relations
+public import TauCeti.RingTheory.GradedAlgebra.Koszul.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The first graded presentation of the positive right ideal

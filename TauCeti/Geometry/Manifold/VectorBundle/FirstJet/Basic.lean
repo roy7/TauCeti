@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.MDifferentiable
 public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
-public import TauCeti.Analysis.Calculus.Jet.FirstOrder
-public import TauCeti.Geometry.Manifold.ExtChartAt
+import TauCeti.Analysis.Calculus.Jet.FirstOrder
+import TauCeti.Geometry.Manifold.ExtChartAt
 public import TauCeti.Geometry.Manifold.FiberBundle.Basic
 public import TauCeti.Topology.VectorBundle.Trivialization
 import TauCeti.Analysis.Calculus.FDeriv.Add

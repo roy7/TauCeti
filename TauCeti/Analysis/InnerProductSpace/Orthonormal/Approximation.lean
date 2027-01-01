@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.GramSchmidt.Ortho
+import TauCeti.Analysis.InnerProductSpace.GramSchmidt.Ortho
 import TauCeti.Analysis.Normed.Module.LinearIndependent
+public import Mathlib.Analysis.InnerProductSpace.Orthonormal
 
 /-!
 # Orthonormal approximation in a dense subspace

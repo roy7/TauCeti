@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Basic
 public import TauCeti.Analysis.PDE.Incompressible.Sobolev
 import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Commute
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Leray projection on `H¹`

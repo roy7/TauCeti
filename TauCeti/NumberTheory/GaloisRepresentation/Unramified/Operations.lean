@@ -7,8 +7,9 @@ module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.Unramified.Basic
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Operations
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Smul
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Smul
 import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
 
 /-!
 # Unramified tensor products, twists and Hom representations

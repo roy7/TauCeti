@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
 public import TauCeti.RepresentationTheory.InvariantForm
 public import TauCeti.RepresentationTheory.Normalizer
 import TauCeti.Algebra.Group.Subgroup.ZPowers
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The normalizer of an absolutely irreducible representation and an invariant form

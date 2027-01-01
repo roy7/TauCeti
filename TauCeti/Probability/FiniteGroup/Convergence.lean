@@ -17,6 +17,7 @@ import TauCeti.Probability.Distributions.Uniform.Finite.TotalVariation
 import TauCeti.Probability.Kernel.Reachability
 import TauCeti.Probability.RandomWalk.Group.Irreducible
 import TauCeti.Probability.MarkovChain.Equilibrium
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Convergence of a random walk on a finite group to the uniform law

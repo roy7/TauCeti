@@ -13,6 +13,7 @@ import Mathlib.Order.Lattice.Nat
 import Mathlib.Tactic.ComputeDegree
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.NormNum
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The `p`-rank of an integer polynomial and ordinary Weil polynomials

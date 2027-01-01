@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Module.LinearTopology.Tate.Basic
-public import TauCeti.Topology.Algebra.Module.LinearTopology.TopologicallyNilpotent.LaurentSeries
+import TauCeti.Topology.Algebra.Module.LinearTopology.TopologicallyNilpotent.LaurentSeries
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.TopologicallyNilpotent
+public import TauCeti.RingTheory.LaurentSeries.Lattice
+public import Mathlib.RingTheory.PowerSeries.PiTopology
 
 /-!
 # Topologically nilpotent endomorphisms of Tate modules

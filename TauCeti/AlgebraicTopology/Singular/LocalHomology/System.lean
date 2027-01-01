@@ -12,6 +12,10 @@ public import TauCeti.Topology.OpenPartialHomeomorph.Basic
 import TauCeti.Algebra.Group.ULift
 import TauCeti.Geometry.Manifold.ModelTransport.Finrank
 import TauCeti.Topology.OpenPartialHomeomorph.ClosedBall
+public import TauCeti.AlgebraicTopology.Singular.Triple
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # The local homology system of a manifold

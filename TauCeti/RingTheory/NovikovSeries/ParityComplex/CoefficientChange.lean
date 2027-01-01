@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.NovikovSeries.CoefficientChange
 public import TauCeti.RingTheory.NovikovSeries.ParityComplex.SignRefined
+public import Mathlib.GroupTheory.FiniteAbelian.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The parity torsions under a change of coefficients

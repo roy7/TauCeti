@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.PreAdicSpace
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Comap
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Comap
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.PairEquiv
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Support
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Support
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Lift
+import TauCeti.RingTheory.Huber.Henselian.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Morphisms from affinoid untilts into the period domain `𝒴`

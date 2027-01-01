@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
 public import TauCeti.AlgebraicTopology.Singular.Pontryagin.HSpace
 import Mathlib.RingTheory.Flat.TorsionFree
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 
 /-!
 # Integral indecomposables of the homology of an H-space

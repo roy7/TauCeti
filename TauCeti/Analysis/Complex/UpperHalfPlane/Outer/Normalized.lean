@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Outer.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Normalized
 import TauCeti.Analysis.Complex.UpperHalfPlane.Outer.Unique
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Outer functions normalized at infinity

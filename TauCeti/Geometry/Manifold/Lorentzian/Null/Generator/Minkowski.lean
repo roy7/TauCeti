@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Lorentzian.Null.Generator.Basic
-public import TauCeti.Geometry.Manifold.Lorentzian.Null.Minkowski
+import TauCeti.Geometry.Manifold.Lorentzian.Null.Generator.Basic
+import TauCeti.Geometry.Manifold.Lorentzian.Null.Minkowski
 import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Geometry.Manifold.Lorentzian.Model.Minkowski.LeviCivita
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.IntegralCurve
 import TauCeti.Geometry.Manifold.VectorField.Regularity
 import Mathlib.Analysis.Calculus.LineDeriv.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv
+public import TauCeti.Geometry.Manifold.Lorentzian.Model.Minkowski
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Normal
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pregeodesic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Null generators of null planes and light cones

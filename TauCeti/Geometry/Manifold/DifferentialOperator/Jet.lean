@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Section
-public import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Jet.VanishingIdeal
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Jet.VanishingIdeal
+public import TauCeti.Geometry.Manifold.VectorBundle.Jet.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Section.VanishingIdeal
+public import TauCeti.RingTheory.Derivation.DifferentialOperator
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 
 /-!
 # Differential operators factor fibrewise through jets

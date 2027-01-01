@@ -7,7 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.D.SpinWeight
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Representation
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.RootGenerators
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.RootGenerators
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.RootBivectors
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Generators
 
 /-!
 # Concrete type-D Cartan weights on spinors

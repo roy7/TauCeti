@@ -7,10 +7,17 @@ module
 
 public import TauCeti.RingTheory.DiscreteValuationRing.Invariant
 public import TauCeti.RingTheory.LocalRing.RamificationGroup.Basic
-public import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
-public import TauCeti.RingTheory.Valuation.AddValuation
+import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
+import TauCeti.RingTheory.Valuation.AddValuation
 import TauCeti.Algebra.Algebra.Subalgebra.Adjoin
 import TauCeti.RingTheory.LocalRing.FixedPoints.ResidueField
+import TauCeti.RingTheory.DiscreteValuationRing.Monogenic
+import TauCeti.RingTheory.Ideal.Inertia
+import TauCeti.Algebra.Ring.Action.End
+import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.RingTheory.Invariant.Basic
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # Lower-index coset formulas on discrete valuation rings

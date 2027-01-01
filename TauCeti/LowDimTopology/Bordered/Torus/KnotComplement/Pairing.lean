@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SquareZero.Matrix
+import TauCeti.Algebra.Homology.SquareZero.Matrix
 public import TauCeti.LowDimTopology.Bordered.Torus.KnotComplement.Bounded
 public import TauCeti.LowDimTopology.Bordered.Torus.TypeA
 import TauCeti.Algebra.BigOperators.Pi
 import TauCeti.Data.Fin.Basic
 import TauCeti.LowDimTopology.Bordered.TypeA.Homology
 import TauCeti.LinearAlgebra.Matrix.Triangular
+public import Mathlib.LinearAlgebra.Matrix.Rank
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Filling knot complements with solid tori

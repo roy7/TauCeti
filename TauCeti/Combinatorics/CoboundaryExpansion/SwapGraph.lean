@@ -23,6 +23,7 @@ import TauCeti.Data.Fin.Basic
 import TauCeti.GroupTheory.Perm.DistErr.Invariance
 import TauCeti.GroupTheory.Perm.Fin
 import TauCeti.GroupTheory.Perm.ParityRetract
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # Transposition-labelled graph cochains, cut-minimality, and cross-degree gauge bounds

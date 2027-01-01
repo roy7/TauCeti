@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Flat.EquationalCriterion
-public import TauCeti.RingTheory.Flat.Pi
+import TauCeti.RingTheory.Flat.Pi
 public import TauCeti.RingTheory.NovikovSeries.Basic
 
 /-!

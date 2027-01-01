@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Companion.Cyclic
-public import TauCeti.Algebra.Group.TwistedPeriodic
+import TauCeti.Algebra.Group.TwistedPeriodic
 public import TauCeti.RingTheory.Robba.PuncturedDisc.CoeffFrobenius
 import Mathlib.Analysis.Normed.Group.Indicator
 import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean

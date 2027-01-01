@@ -7,6 +7,11 @@ module
 
 public import TauCeti.FieldTheory.FunctionField.Gonality.Basic
 import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Gonality over the field of constants

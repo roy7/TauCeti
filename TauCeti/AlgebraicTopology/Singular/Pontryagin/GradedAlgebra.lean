@@ -10,6 +10,10 @@ public import TauCeti.Algebra.Category.ModuleCat.Monoidal.GradedRing
 public import TauCeti.AlgebraicTopology.Singular.Graded
 public import TauCeti.AlgebraicTopology.Singular.Pontryagin.CompactlyGenerated
 public import TauCeti.CategoryTheory.GradedObject.MonObj
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Basic
+public import Mathlib.CategoryTheory.Monoidal.Limits.Preserves
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The graded algebra structure on the homology of a monoid

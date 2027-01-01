@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.Basic
+import TauCeti.RingTheory.Flat.QuotientRegular
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Sums of relative effective Cartier divisors

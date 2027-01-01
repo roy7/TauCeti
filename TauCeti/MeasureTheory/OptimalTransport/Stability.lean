@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
-public import TauCeti.MeasureTheory.Measure.Prokhorov
-public import TauCeti.MeasureTheory.OptimalTransport.Compactness
-public import TauCeti.MeasureTheory.OptimalTransport.Cost.Basic
+import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
+import TauCeti.MeasureTheory.Measure.Prokhorov
+import TauCeti.MeasureTheory.OptimalTransport.Compactness
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Cost.CyclicalMonotonicity
 -- Proof-only: the order-topology criterion turning a `liminf`/`limsup` sandwich into convergence.
 import Mathlib.Topology.Order.LiminfLimsup

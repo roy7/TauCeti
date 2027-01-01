@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.SymmetricFour.Basic
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Rational.Solver
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.CentralCharacterCount
+public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Prime
 
 /-!
 # Rational Dixon search for the symmetric group on four letters

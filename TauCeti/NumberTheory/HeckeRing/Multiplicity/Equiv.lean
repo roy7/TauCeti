@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.Associativity
+import TauCeti.NumberTheory.HeckeRing.Associativity
 
 import Mathlib.Tactic.Group
 import TauCeti.GroupTheory.Coset.Basic
@@ -13,6 +13,8 @@ import TauCeti.GroupTheory.DoubleCoset.Inv
 import TauCeti.GroupTheory.DoubleCoset.Map
 import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
 import TauCeti.NumberTheory.HeckeRing.StabConjugation
+public import TauCeti.NumberTheory.HeckeRing.Multiplicity.Basic
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # Transporting Hecke multiplicities along group equivalences, inclusions and inversion

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Localization
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Localization
 public import TauCeti.RingTheory.Huber.StableUniform
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Completion.RationalSubset
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Transport
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Stable uniformity and the structure presheaf

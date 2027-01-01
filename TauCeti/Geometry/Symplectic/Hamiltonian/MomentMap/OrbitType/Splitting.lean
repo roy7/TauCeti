@@ -8,8 +8,11 @@ module
 public import Mathlib.Topology.Homotopy.Contractible
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Linear
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.OrbitPreimage
-public import TauCeti.Geometry.Symplectic.Invariants
-public import TauCeti.Topology.Algebra.GroupAction.FixedSummand
+import TauCeti.Geometry.Symplectic.Invariants
+import TauCeti.Topology.Algebra.GroupAction.FixedSummand
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The reduced space of a linear symplectic representation splits off its fixed vectors

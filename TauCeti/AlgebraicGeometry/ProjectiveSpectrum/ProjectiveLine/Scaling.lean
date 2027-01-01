@@ -10,6 +10,8 @@ public import Mathlib.Algebra.Polynomial.Laurent
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Coordinate.Map
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.GlobalCoordinates
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import TauCeti.AlgebraicGeometry.Geometrically.Integral
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Scaling the native projective line

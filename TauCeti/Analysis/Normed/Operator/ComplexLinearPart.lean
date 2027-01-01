@@ -12,7 +12,7 @@ public import Mathlib.Analysis.Normed.Operator.Mul
 public import Mathlib.Topology.Algebra.Module.Complement
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 public import TauCeti.LinearAlgebra.Complex.LinearPart
-public import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.LinearAlgebra.Complex.Module
 public import TauCeti.Topology.Algebra.Module.ComplexSmulI
 import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic

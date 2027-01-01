@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.ExteriorPower.Recovery
-public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Wedge.Minima
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Wedge.Minima
 
 import Mathlib.Data.Nat.Choose.Bounds
 import TauCeti.Algebra.Order.Floor.Ring
@@ -15,6 +15,12 @@ import TauCeti.LinearAlgebra.LinearIndependent.Unitriangular
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Properness
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Wedge.Rank
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Rank
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.SuccessiveMinima.Basic
+public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.SuccessiveMinima
+public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Span
+public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Volume
 
 /-!
 # Finitely many wedge domains for all large levels

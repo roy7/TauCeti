@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.OfMulCoalgHom
-public import TauCeti.Algebra.Bialgebra.Tensor.Product
+import TauCeti.Algebra.Bialgebra.Tensor.Product
 public import TauCeti.Algebra.Coalgebra.Convolution.Conjugation
-import Mathlib.RingTheory.Bialgebra.GroupLike
+public import Mathlib.RingTheory.Bialgebra.GroupLike
 
 /-!
 # The cocycle twist of a bialgebra

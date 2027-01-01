@@ -7,13 +7,14 @@ module
 
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Curvature.ScalarAverage
-public import TauCeti.Geometry.Manifold.Riemannian.Scaling
-public import TauCeti.Geometry.RicciFlow.Volume.FixedSet
+import TauCeti.Geometry.Manifold.Riemannian.Scaling
+import TauCeti.Geometry.RicciFlow.Volume.FixedSet
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Conformal
+public import TauCeti.Geometry.RicciFlow.Equation
 
 /-!
 # The volume-normalized Ricci flow

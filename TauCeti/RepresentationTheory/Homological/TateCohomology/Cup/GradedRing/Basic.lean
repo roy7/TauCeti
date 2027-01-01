@@ -8,10 +8,13 @@ module
 public import Mathlib.Algebra.Algebra.Subalgebra.Operations
 public import Mathlib.Algebra.DirectSum.Algebra
 public import TauCeti.Algebra.Category.ModuleCat.Monoidal.GradedRing
-public import TauCeti.Algebra.DirectSum.Ring
+import TauCeti.Algebra.DirectSum.Ring
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.RingCoefficients
 import TauCeti.Algebra.Ring.Action.Invariant
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Linear
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Tate cohomology ring `Ĥ*(G, R)`

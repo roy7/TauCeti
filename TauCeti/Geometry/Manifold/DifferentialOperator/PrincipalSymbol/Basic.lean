@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.Derivation.PrincipalSymbol
 import Mathlib.Data.Nat.Choose.Cast
 import TauCeti.Geometry.Manifold.MFDeriv.Localized
 import TauCeti.LinearAlgebra.Multilinear.Polarization
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The principal symbol of a differential operator on smooth functions

@@ -6,12 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Group.Units
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Basic
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Projective
-public import TauCeti.MeasureTheory.Group.ModularCharacter
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Basic
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Projective
+import TauCeti.MeasureTheory.Group.ModularCharacter
 public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
 import TauCeti.MeasureTheory.Group.ModularCharacter.ProperMap
 import TauCeti.MeasureTheory.Measure.Haar.Unique
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Projective
+import TauCeti.Analysis.Matrix.SkewAdjoint
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Algebra.Lie.Orthogonal.Basic
+public import TauCeti.Topology.MetricSpace.Polish.Matrix
+public import Mathlib.MeasureTheory.Group.ModularCharacter
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+public import TauCeti.Topology.Instances.Matrix
+public import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # `U(p, q)` and `PU(p, q)` are unimodular

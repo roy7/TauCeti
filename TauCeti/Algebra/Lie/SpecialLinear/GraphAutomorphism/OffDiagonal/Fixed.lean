@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.SpecialLinear.GraphAutomorphism.OffDiagonal.Cycles
-public import TauCeti.LinearAlgebra.WeightedCycle.Family.Signed
+import TauCeti.LinearAlgebra.WeightedCycle.Family.Signed
+import TauCeti.LinearAlgebra.FixedSubmodule
+public import Mathlib.LinearAlgebra.FixedSubmodule
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Fixed off-diagonal matrices for the type-A graph automorphism

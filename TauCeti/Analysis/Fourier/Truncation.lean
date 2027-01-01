@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.AddCircle
+import TauCeti.Analysis.Fourier.AddCircle
 import TauCeti.Analysis.Normed.Lp.WeightedSum
+public import Mathlib.Analysis.Fourier.AddCircle
 
 /-!
 # Truncation of a Fourier series in the maximum norm

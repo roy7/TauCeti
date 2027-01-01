@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TestFunction.Schwartz
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
-public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Basic
+import TauCeti.Analysis.Distribution.TestFunction.Schwartz
+import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
+import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Basic
 public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Schwartz
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.ComplexModule
+import TauCeti.Geometry.Manifold.VectorBundle.Section.ComplexModule
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.TestFunction
 public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
@@ -22,6 +22,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
 import TauCeti.Topology.Algebra.Support.EqOne
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cut-off frames of a vector bundle

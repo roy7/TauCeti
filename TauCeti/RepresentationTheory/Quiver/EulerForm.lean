@@ -12,12 +12,13 @@ public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 public import TauCeti.Combinatorics.Quiver.UnderlyingGraph
 public import TauCeti.Combinatorics.SimpleGraph.AdditiveFunction
-public import TauCeti.LinearAlgebra.QuadraticForm.PosDef
-public import TauCeti.RepresentationTheory.Quiver.FirstArrow
-public import TauCeti.RepresentationTheory.Quiver.LastArrow
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+import TauCeti.RepresentationTheory.Quiver.FirstArrow
+import TauCeti.RepresentationTheory.Quiver.LastArrow
 import Mathlib.Algebra.Order.Star.Rat
 import Mathlib.Tactic.Ring
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+public import Mathlib.Combinatorics.Quiver.Path
 
 /-!
 # Euler and Tits forms of a finite quiver

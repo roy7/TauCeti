@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SingularHomology.HomotopyInvariance
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+public import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
+public import Mathlib.Algebra.Homology.QuasiIso
+public import Mathlib.Topology.Homotopy.Equiv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Homotopy invariance of cubical singular chains

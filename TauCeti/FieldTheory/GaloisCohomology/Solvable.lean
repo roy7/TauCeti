@@ -11,6 +11,9 @@ public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Hilbert90
 public import Mathlib.RepresentationTheory.Invariants
 import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Solvable
+import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Reducing the bound on `H²(Gal(L/K), Lˣ)` to subextensions of prime degree

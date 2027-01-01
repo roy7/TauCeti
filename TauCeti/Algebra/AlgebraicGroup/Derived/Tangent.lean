@@ -8,15 +8,22 @@ module
 public import Mathlib.Algebra.Lie.Solvable
 public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
 public import Mathlib.RingTheory.RingHom.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Abelianization
+import TauCeti.Algebra.AlgebraicGroup.Derived.Abelianization
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Tangent
-public import TauCeti.Algebra.Lie.Quotient
+import TauCeti.Algebra.Lie.Quotient
 import TauCeti.Algebra.AlgebraicGroup.Derived.Geometric
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Exactness
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.FiniteType
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Smooth
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Tangent
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.FormallySmooth
+public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Quotient
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Tangent spaces of the affine abelianization

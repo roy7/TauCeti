@@ -14,6 +14,10 @@ import TauCeti.Algebra.CharP.Two
 import TauCeti.LinearAlgebra.Complex.Finrank
 import TauCeti.Topology.VectorBundle.Projectivization.Chern.FirstChernClass
 import TauCeti.Topology.VectorBundle.Projectivization.Realification.LineClass
+public import TauCeti.Topology.FiberBundle.Proper
+import TauCeti.Topology.FiberBundle.Separation
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Stiefel–Whitney classes of complex vector bundles

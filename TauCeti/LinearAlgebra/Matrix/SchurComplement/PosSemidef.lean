@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.PosSemidef
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
 import TauCeti.Data.Matrix.Block
+public import Mathlib.Analysis.Matrix.Order
 
 /-!
 # Albert's criterion and the shorted matrix

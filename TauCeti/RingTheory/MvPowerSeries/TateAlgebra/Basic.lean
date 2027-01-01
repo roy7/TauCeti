@@ -13,7 +13,7 @@ public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
 public import Mathlib.Analysis.Normed.Module.Basic
 public import Mathlib.Data.Finsupp.MonomialOrder
 public import Mathlib.RingTheory.Finiteness.Defs
-public import TauCeti.RingTheory.MvPowerSeries.NormCoeff
+import TauCeti.RingTheory.MvPowerSeries.NormCoeff
 import Mathlib.LinearAlgebra.Dimension.Finite
 import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 import Mathlib.RingTheory.MvPolynomial.Basic
@@ -22,6 +22,7 @@ import TauCeti.Topology.UniformSpace.UniformConvergence.Weighted
 import TauCeti.Data.Finsupp.MonomialOrder.Basic
 import TauCeti.Topology.Order.OrderClosed
 import TauCeti.RingTheory.MvPowerSeries.Rename
+public import Mathlib.RingTheory.MvPowerSeries.Equiv
 
 /-!
 # The Gauss norm on multivariate restricted power series

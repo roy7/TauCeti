@@ -9,6 +9,8 @@ public import Mathlib.FieldTheory.Finite.Basic
 public import TauCeti.RingTheory.Polynomial.Monic.Squarefree
 public import TauCeti.RingTheory.Polynomial.Resultant.FormDiscriminant
 import Mathlib.FieldTheory.Perfect
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Binary forms with nonzero discriminant over a finite field

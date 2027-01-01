@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.Bounded.ToContinuousMap
-public import TauCeti.Topology.PathSpace.Moore.Metrizable
+import TauCeti.Topology.ContinuousMap.Bounded.ToContinuousMap
+import TauCeti.Topology.PathSpace.Moore.Metrizable
 public import Mathlib.Analysis.Normed.Lp.ProdLp
 public import Mathlib.Topology.ContinuousMap.Bounded.Basic
 public import Mathlib.Topology.MetricSpace.Polish
+public import TauCeti.Topology.PathSpace.Moore
 
 /-!
 # The stopped-path metric on Moore paths

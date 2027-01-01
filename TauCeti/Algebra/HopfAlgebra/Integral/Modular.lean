@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
+import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 public import TauCeti.Algebra.HopfAlgebra.Frobenius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The modular character and the Hopf form of the Nakayama automorphism

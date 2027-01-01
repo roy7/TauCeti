@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Langlands.LGroup.Parabolic.GeneralLinear
+import TauCeti.RepresentationTheory.Langlands.LGroup.Parabolic.GeneralLinear
+public import TauCeti.RepresentationTheory.Langlands.LGroup.Parabolic.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Stable
 
 /-!
 # Checks for parabolic subgroups of the L-group

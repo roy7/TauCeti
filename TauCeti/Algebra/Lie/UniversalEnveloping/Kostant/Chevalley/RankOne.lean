@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RankOne
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Chevalley.OppositeRoot
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootNormalization
-public import TauCeti.LinearAlgebra.RootSystem.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Chevalley.OppositeRoot
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootNormalization
+import TauCeti.LinearAlgebra.RootSystem.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
 import TauCeti.Logic.Equiv.Sum
+import TauCeti.Algebra.Lie.Chevalley.BaseChange
+public import TauCeti.Algebra.Lie.Chevalley.Basic
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+public import Mathlib.Algebra.Lie.BaseChange
 
 /-!
 # Rank-one Kostant bases for the full Chevalley lattice

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Module.Projective
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Prod.Basic
-import Mathlib.LinearAlgebra.Contraction
+public import Mathlib.LinearAlgebra.Contraction
 import Mathlib.LinearAlgebra.TensorProduct.Prod
 import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
 

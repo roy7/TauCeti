@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.Sorted
 public import TauCeti.Geometry.Manifold.Complex.DdbarHermitianForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Eigenvalue functions and the complex Laplacian on a Hermitian manifold

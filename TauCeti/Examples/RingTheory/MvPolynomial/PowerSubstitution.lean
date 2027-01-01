@@ -9,6 +9,9 @@ import Mathlib.Algebra.CharP.Algebra
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Algebra.QuadraticAlgebra.Basic
 import TauCeti.RingTheory.MvPolynomial.PowerSubstitution
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Native examples of power substitution and Frobenius graphs

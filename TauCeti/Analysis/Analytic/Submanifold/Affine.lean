@@ -8,11 +8,12 @@ module
 public import Mathlib.Analysis.Convex.Intrinsic
 public import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
 public import TauCeti.Analysis.Analytic.Submanifold.Basic
-public import TauCeti.Analysis.Convex.StdSimplex
+import TauCeti.Analysis.Convex.StdSimplex
 import TauCeti.Analysis.Analytic.Submanifold.Transport
 import TauCeti.Analysis.Convex.Intrinsic
 import TauCeti.Analysis.Convex.OpenSimplex
 import TauCeti.Topology.Algebra.Module.SubspaceExchange
+public import TauCeti.Analysis.Convex.StdSimplex.Boundary
 
 /-!
 # Affine subspaces, intrinsic interiors, and open simplices as analytic submanifolds

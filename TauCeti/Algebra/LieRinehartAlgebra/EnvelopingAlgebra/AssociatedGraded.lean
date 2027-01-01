@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.LieRinehartAlgebra.EnvelopingAlgebra.Filtration
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear
-public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Rees
+import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Rees
 import TauCeti.Algebra.DirectSum.Internal
-import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Map
+public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Map
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The associated graded algebra of the enveloping algebra of a Lie–Rinehart algebra

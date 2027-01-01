@@ -12,6 +12,7 @@ import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Induced.Basic
 import TauCeti.RepresentationTheory.Rep.Flat
 import TauCeti.RepresentationTheory.Rep.Projective
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Group homology with projective and flat coefficients

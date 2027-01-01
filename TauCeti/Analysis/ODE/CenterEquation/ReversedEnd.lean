@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.Shift
-public import TauCeti.Analysis.Distribution.TestFunction.Transport.Lp
+import TauCeti.Analysis.Distribution.TestFunction.Transport.Lp
 public import TauCeti.Analysis.ODE.CenterEquation.SobolevSection
 public import Mathlib.MeasureTheory.Measure.Haar.Unique
-public import TauCeti.MeasureTheory.Function.Lp.PointReflection
+import TauCeti.MeasureTheory.Function.Lp.PointReflection
+public import TauCeti.Analysis.Distribution.TestFunction.LinearEquiv
 
 /-!
 # The weighted spaces in the reversed coordinate and at a degenerate end at `-∞`

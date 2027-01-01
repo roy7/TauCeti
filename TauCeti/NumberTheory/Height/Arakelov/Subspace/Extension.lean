@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Height.Arakelov.Subspace.Basic
-public import TauCeti.NumberTheory.Height.Arakelov.Extension
+import TauCeti.NumberTheory.Height.Arakelov.Extension
 
 import TauCeti.LinearAlgebra.Basis.Submodule
 import Mathlib.LinearAlgebra.LinearIndependent.BaseChange

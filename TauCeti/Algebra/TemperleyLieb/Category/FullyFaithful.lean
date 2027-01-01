@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.Category.Rigid
+import TauCeti.Algebra.TemperleyLieb.Category.Rigid
 import TauCeti.CategoryTheory.Monoidal.Rigid.Functor.Bending
+public import TauCeti.Algebra.TemperleyLieb.Category.Monoidal
 
 /-!
 # Full faithfulness of monoidal functors out of the Temperley–Lieb category

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.State.IdealExtension
-public import TauCeti.Analysis.CStarAlgebra.State.AmenableTrace.Basic
+import TauCeti.Analysis.CStarAlgebra.State.IdealExtension
+import TauCeti.Analysis.CStarAlgebra.State.AmenableTrace.Basic
 public import TauCeti.Analysis.CStarAlgebra.Matrix.VectorState
+public import TauCeti.Analysis.CStarAlgebra.State.Tracial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks for the extension of tracial states from closed ideals

@@ -8,6 +8,9 @@ module
 public import Mathlib.Data.Nat.Factorization.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Reduction.Conductor
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The reduced level `M₀` of an elliptic curve over `ℚ`

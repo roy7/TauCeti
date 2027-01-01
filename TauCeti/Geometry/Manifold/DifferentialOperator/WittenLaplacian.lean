@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialOperator.BundleTest.Forms
 public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Witten Laplacian as a differential operator of Laplace type

@@ -9,6 +9,7 @@ public import TauCeti.Analysis.BoundedVariation.TotalVariation
 import TauCeti.Analysis.BoundedVariation.Compactness
 import TauCeti.MeasureTheory.Function.TimeCompactness
 import TauCeti.Topology.Compactness.SigmaCompact
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Compactness in `C([0, T]; L¹_loc)`

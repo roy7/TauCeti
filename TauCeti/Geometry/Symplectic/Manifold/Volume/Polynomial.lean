@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Integration.WedgePow
+import TauCeti.Geometry.Manifold.DeRham.Integration.WedgePow
 public import TauCeti.Geometry.Symplectic.Manifold.Volume
+public import TauCeti.Geometry.Manifold.DeRham.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Symplectic volumes of an affine family of cohomology classes

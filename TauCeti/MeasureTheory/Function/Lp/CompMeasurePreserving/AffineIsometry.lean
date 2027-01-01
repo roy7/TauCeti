@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.CompLp
-public import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.CompLp
+import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
+public import Mathlib.Analysis.Normed.Affine.Isometry
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Rigid motions on `L^p` of an additive Haar measure

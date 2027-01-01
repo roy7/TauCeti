@@ -9,6 +9,8 @@ public import Mathlib.LinearAlgebra.Finsupp.LSum
 public import TauCeti.NumberTheory.HeckeRing.One
 
 import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.NumberTheory.HeckeRing.Multiplicity.Support
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # Hecke rings: associativity

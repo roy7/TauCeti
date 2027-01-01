@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Semicircle.Moments
+import TauCeti.Probability.Distributions.Semicircle.Moments
 public import TauCeti.Probability.FreeProbability.Law.Basic
 public import TauCeti.Probability.FreeProbability.Semicircular.Basic
+import TauCeti.Probability.FreeProbability.Cumulant.Multilinear
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
 
 /-!
 # The law of a semicircular element

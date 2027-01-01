@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.NewtonPolygon.IwasawaInvariants
 public import TauCeti.RingTheory.Valuation.NormNormalization
 public import TauCeti.Topology.Algebra.Valued.NormedValued
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Basic.SetLike.Basic
 
 /-!
 # Weierstrass preparation over the valuation ring of a complete discretely valued field

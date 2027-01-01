@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.ExtOrthogonal.Dimension
-public import TauCeti.CategoryTheory.Filtration.FiniteFlag.InjectiveDimension
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Envelope
+import TauCeti.CategoryTheory.Exact.ExtOrthogonal.Dimension
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.InjectiveDimension
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Envelope
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Flag
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Closure
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Basic
+public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Injective dimension criteria for costandards

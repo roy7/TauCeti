@@ -13,6 +13,7 @@ import TauCeti.RingTheory.Derivation.Basic
 import TauCeti.RingTheory.Derivation.LogDeriv
 import TauCeti.RingTheory.Derivation.PCurvature.RankOne
 import TauCeti.RingTheory.Kaehler.DeRham.LieDerivative.Basic
+import TauCeti.RingTheory.Kaehler.Basic
 
 /-!
 # Logarithmic forms of degree one

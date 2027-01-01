@@ -7,9 +7,13 @@ module
 
 public import Mathlib.RingTheory.Localization.FractionRing
 public import Mathlib.RingTheory.PrincipalIdealDomain
-public import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
 import TauCeti.Algebra.Module.Injective.PrincipalIdealRing
 import TauCeti.Algebra.Module.Submodule.LinearMap.Basic
+import TauCeti.RingTheory.Length
+import TauCeti.Algebra.Module.Torsion.QuotientLinearMap
+public import Mathlib.RingTheory.Length
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Matlis duality over a principal ideal domain

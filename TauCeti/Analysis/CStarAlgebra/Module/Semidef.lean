@@ -10,8 +10,9 @@ public import Mathlib.Analysis.CStarAlgebra.Module.Constructions
 public import Mathlib.Analysis.InnerProductSpace.Completion
 public import Mathlib.Analysis.Normed.Group.NullSubmodule
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Isometric
-public import TauCeti.Analysis.Normed.Operator.LinearIsometry
-public import TauCeti.Topology.Algebra.NonUnitalStarAlgebra
+import TauCeti.Analysis.Normed.Operator.LinearIsometry
+import TauCeti.Topology.Algebra.NonUnitalStarAlgebra
+public import TauCeti.Algebra.Star.Opposite
 
 /-!
 # Positive semidefinite C⋆-modules, dense `⋆`-subalgebra actions, and separated quotients

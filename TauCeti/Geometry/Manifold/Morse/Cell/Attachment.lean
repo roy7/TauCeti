@@ -5,16 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.AdmissibleCharts
-public import TauCeti.Geometry.Manifold.Morse.Deformation
-public import TauCeti.Geometry.Manifold.Morse.HandleRetraction
-public import TauCeti.Geometry.Manifold.Morse.MilnorFunction
+import TauCeti.Geometry.Manifold.Morse.AdmissibleCharts
+import TauCeti.Geometry.Manifold.Morse.Deformation
+import TauCeti.Geometry.Manifold.Morse.HandleRetraction
+import TauCeti.Geometry.Manifold.Morse.MilnorFunction
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.Morse.QuadraticHandle
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Topology.Homotopy.DeformationRetract
 import TauCeti.Topology.OpenPartialHomeomorph.Basic
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import TauCeti.Analysis.InnerProductSpace.PiL2
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Homotopy.Basic
 
 /-!
 # Cell and handle attachment across a critical level

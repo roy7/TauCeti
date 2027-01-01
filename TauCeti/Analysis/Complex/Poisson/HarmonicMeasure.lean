@@ -11,6 +11,8 @@ public import TauCeti.MeasureTheory.Group.Circle
 import TauCeti.Analysis.Bochner.Herglotz
 import TauCeti.Analysis.Complex.Poisson.Integral
 import Mathlib.Analysis.Calculus.FDeriv.Pow
+import TauCeti.Analysis.Complex.Poisson.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Harmonic measure on the unit circle

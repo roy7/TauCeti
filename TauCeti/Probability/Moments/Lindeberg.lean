@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Taylor.Basic
-public import TauCeti.MeasureTheory.Integral.Pi
-public import TauCeti.MeasureTheory.Integral.Prod.Basic
+import TauCeti.Analysis.Calculus.Taylor.Basic
+import TauCeti.MeasureTheory.Integral.Pi
+import TauCeti.MeasureTheory.Integral.Prod.Basic
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Lindeberg replacement

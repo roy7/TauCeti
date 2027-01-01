@@ -8,8 +8,9 @@ module
 public import Mathlib.FieldTheory.Finite.GaloisField
 public import Mathlib.FieldTheory.PurelyInseparable.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.UniversalHomeomorphism
-public import TauCeti.AlgebraicGeometry.Morphisms.UniversallyInjective.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.UniversallyInjective.Basic
 import TauCeti.RingTheory.MonomialCurve.TwoGenerator
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Examples of universal homeomorphisms

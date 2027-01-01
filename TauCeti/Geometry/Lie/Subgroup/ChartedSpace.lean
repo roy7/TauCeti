@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.TranslatedChart
+import TauCeti.Geometry.Lie.Subgroup.TranslatedChart
+public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
 
 /-!
 # Charted spaces on subgroup slices

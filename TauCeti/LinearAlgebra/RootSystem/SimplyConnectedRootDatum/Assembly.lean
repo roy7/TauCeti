@@ -16,6 +16,8 @@ public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E8.Datum
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Basic
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.Basic
 import TauCeti.LinearAlgebra.RootSystem.RootSpan
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Basic
 
 /-!
 # The pinned simply connected root datum of a Dynkin type

@@ -7,8 +7,10 @@ module
 
 public import Mathlib.RingTheory.Frobenius
 public import TauCeti.NumberTheory.NumberField.AutomorphismAction
-public import TauCeti.NumberTheory.NumberField.ComplexConjugation.Friendly.Conjugation
-public import TauCeti.RingTheory.Ideal.Pointwise
+import TauCeti.NumberTheory.NumberField.ComplexConjugation.Friendly.Conjugation
+import TauCeti.RingTheory.Ideal.Pointwise
+public import TauCeti.NumberTheory.NumberField.ComplexConjugation.Friendly.Basic
+public import TauCeti.RingTheory.IntegralClosure.Subfield
 
 /-!
 # Friendly places through decomposition groups

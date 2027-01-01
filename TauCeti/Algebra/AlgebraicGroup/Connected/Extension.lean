@@ -6,11 +6,14 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
-public import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Coordinate
+import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Coordinate
 import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.BaseChange
-public import TauCeti.RingTheory.RingHom.FaithfullyFlat
+import TauCeti.RingTheory.RingHom.FaithfullyFlat
 import TauCeti.AlgebraicGeometry.AugmentationPoint.ConnectedComponent
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Connected extensions of affine groups

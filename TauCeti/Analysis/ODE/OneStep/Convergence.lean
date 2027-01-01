@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.OneStep.Stability
+import TauCeti.Analysis.ODE.OneStep.Stability
 import Mathlib.Analysis.SpecificLimits.Basic
+public import TauCeti.Analysis.ODE.OneStep.Basic
+public import Mathlib.Analysis.ODE.Gronwall
 
 /-!
 # The convergence theorem for one-step methods

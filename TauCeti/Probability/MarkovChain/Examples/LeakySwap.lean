@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Bernoulli
-public import TauCeti.Probability.MarkovChain.Classification
+import TauCeti.Probability.MarkovChain.Classification
+import TauCeti.Probability.MarkovChain.ClosedClass
+public import TauCeti.Probability.MarkovChain.Invariant
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # A transient state leaking into a closed two-cycle

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Log.ERealExp
-public import TauCeti.Analysis.Convex.Sequence.Asymptotic
-public import TauCeti.NumberTheory.NewtonPolygon.GaussNorm
+import TauCeti.Analysis.Convex.Sequence.Asymptotic
+import TauCeti.NumberTheory.NewtonPolygon.GaussNorm
 public import TauCeti.RingTheory.PowerSeries.Radius
+public import TauCeti.NumberTheory.NewtonPolygon.Basic
+public import Mathlib.Analysis.Asymptotics.LinearGrowth
 
 /-!
 # The radius of a power series from its Newton polygon

@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
 public import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Basic
 import TauCeti.Algebra.AlgebraicGroup.VectorExtension.KernelAction
 import TauCeti.Algebra.AlgebraicGroup.VectorExtension.Splitting
+import TauCeti.Algebra.Coalgebra.Comodule.GroupLike
 
 /-!
 # Extensions of linearly reductive groups by the additive group split

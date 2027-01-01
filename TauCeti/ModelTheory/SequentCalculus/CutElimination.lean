@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Nat.Tower
-public import TauCeti.ModelTheory.SequentCalculus.Structural
+import TauCeti.ModelTheory.SequentCalculus.Structural
 import TauCeti.Data.Nat.Pow
+public import TauCeti.ModelTheory.SequentCalculus.Derivation
 
 /-!
 # Cut elimination for the sequent calculus `LK`

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.Decomposition.Atomic
-public import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel.Transport
+import TauCeti.MeasureTheory.Measure.AtomlessStandardBorel.Transport
 public import Mathlib.Probability.HasLaw
 public import Mathlib.MeasureTheory.Measure.Sub
 

@@ -9,7 +9,7 @@ public import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 public import Mathlib.Data.Matrix.Basis
 public import Mathlib.LinearAlgebra.Matrix.Rank
 public import Mathlib.LinearAlgebra.Matrix.Trace
-public import TauCeti.Algebra.Star.StarAlgHom
+import TauCeti.Algebra.Star.StarAlgHom
 import Mathlib.Data.Matrix.Block
 import TauCeti.Algebra.GroupWithZero.Pi
 import TauCeti.Algebra.Lie.GeneralLinear.Embedding

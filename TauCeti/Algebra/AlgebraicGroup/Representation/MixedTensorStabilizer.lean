@@ -6,11 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectorStabilizer
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Finite
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.TensorAlgebra
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectorStabilizer
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Finite
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.TensorAlgebra
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FiniteType
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Pi
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorAlgebra.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Representation.VectorStabilizer
+import Mathlib.RingTheory.RegularLocalRing.Defs
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearHom.Basic
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.Finiteness.Prod
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Linearly reductive subgroups as stabilizers of mixed tensors

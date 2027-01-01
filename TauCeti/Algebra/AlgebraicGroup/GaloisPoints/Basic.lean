@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
-public import TauCeti.FieldTheory.KrullTopology
+import TauCeti.FieldTheory.KrullTopology
 import TauCeti.Algebra.Algebra.Subalgebra.CodRestrictBase
 import TauCeti.FieldTheory.Galois.Restriction
 import Mathlib.FieldTheory.Galois.Infinite
@@ -14,6 +14,11 @@ public import Mathlib.FieldTheory.Galois.Basic
 public import Mathlib.RingTheory.FiniteType
 public import Mathlib.RingTheory.Invariant.Defs
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
+public import Mathlib.FieldTheory.KrullTopology
+public import TauCeti.Algebra.GroupAction.AlgHom
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Points of an affine group with their Galois action

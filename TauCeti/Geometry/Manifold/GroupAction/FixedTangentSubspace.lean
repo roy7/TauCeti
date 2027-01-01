@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.GroupTheory.GroupAction.FixedPoints
 import TauCeti.GroupTheory.GroupAction.Hom
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The fixed tangent subspace of a group action

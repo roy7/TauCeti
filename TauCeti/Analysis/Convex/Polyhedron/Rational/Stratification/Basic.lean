@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Analysis.Convex.Polyhedron.Rational.LocallyClosed
-public import TauCeti.Analysis.Convex.Polyhedron.SignCell.Interior
+import TauCeti.Analysis.Convex.Polyhedron.SignCell.Interior
+public import Mathlib.Analysis.Convex.Intrinsic
 
 /-!
 # Common stratifications of rational semilinear domains

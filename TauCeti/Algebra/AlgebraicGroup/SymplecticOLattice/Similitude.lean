@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.Equivariant.Congruence
+import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.Equivariant.Congruence
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.MultiplierKernel
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude
@@ -16,6 +16,9 @@ import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 import TauCeti.LinearAlgebra.Matrix.ToLin
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.Equivariant
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The similitude group scheme of a symplectic `O`-lattice

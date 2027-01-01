@@ -9,6 +9,7 @@ public import TauCeti.KnotTheory.PDCode.Alexander.Basic
 public import TauCeti.KnotTheory.PDCode.Trefoil
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The elementary ideals of the trefoil diagram

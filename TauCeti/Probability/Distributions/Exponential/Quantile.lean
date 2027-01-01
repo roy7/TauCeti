@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Exponential.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
 public import TauCeti.Probability.Quantile
 public import Mathlib.Topology.Instances.EReal.Lemmas
 import TauCeti.Probability.Distributions.Gamma.Quantile
+public import Mathlib.Probability.Distributions.Exponential
 
 /-!
 # Quantiles of exponential laws

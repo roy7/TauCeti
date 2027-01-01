@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Beta.Quantile
-public import TauCeti.Probability.Distributions.Binomial.Complement
-public import TauCeti.Probability.Distributions.Binomial.Tail
+import TauCeti.Probability.Distributions.Beta.Quantile
+import TauCeti.Probability.Distributions.Binomial.Complement
+import TauCeti.Probability.Distributions.Binomial.Tail
 public import TauCeti.Statistics.Experiments.ConfidenceSets
+public import Mathlib.Probability.Distributions.Binomial
+public import Mathlib.Probability.Distributions.Beta
+public import TauCeti.Probability.Quantile
 
 /-!
 # Clopper–Pearson lower confidence bounds

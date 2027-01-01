@@ -7,9 +7,11 @@ module
 
 import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.TensorProduct
 public import TauCeti.Algebra.Coalgebra.Comodule.Antipode
-public import TauCeti.Algebra.Coalgebra.Comodule.EnoughInjectives
+import TauCeti.Algebra.Coalgebra.Comodule.EnoughInjectives
 public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
 public import Mathlib.RingTheory.SimpleModule.InjectiveProjective
+public import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Basic
+public import Mathlib.CategoryTheory.Preadditive.Injective.Basic
 
 /-!
 # Tensor products with cofree and injective comodules

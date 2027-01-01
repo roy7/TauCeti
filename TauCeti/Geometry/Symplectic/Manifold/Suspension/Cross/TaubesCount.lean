@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.IsManifold.Prod
+import TauCeti.Geometry.Manifold.IsManifold.Prod
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.TaubesCount
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Lefschetz
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.SquareZeroTorus
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.OrbitTorus.Label
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Lefschetz
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.SquareZeroTorus
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.OrbitTorus.Label
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Family
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.EmbeddedCount
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Zeta
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Orientation
+public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Taubes's invariant count on a symplectic suspension is the zeta function

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.Selmer.Datum
-public import TauCeti.GroupTheory.Commutator.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Sah
+import TauCeti.GroupTheory.Commutator.Basic
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Sah
 
 import TauCeti.LinearAlgebra.Matrix.Module
 import TauCeti.LinearAlgebra.Matrix.Spanning

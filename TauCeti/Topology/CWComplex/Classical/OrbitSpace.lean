@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Topology.CWComplex.Classical.CellAction.Basic
 public import TauCeti.Topology.CWComplex.Classical.FreeAction
-public import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
-public import TauCeti.Topology.Covering.Quotient
+import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
+import TauCeti.Topology.Covering.Quotient
 
 /-!
 # The CW structure on the orbit space of a free cellular action

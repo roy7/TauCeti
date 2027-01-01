@@ -7,10 +7,10 @@ module
 
 public import Mathlib.Data.Set.Countable
 public import Mathlib.Order.CountableDenseLinearOrder
-public import TauCeti.Order.CompleteLattice.OfIsLUB
-public import TauCeti.Order.Completion
-public import TauCeti.Order.ConditionallyCompleteLattice.WithTop
-public import TauCeti.Order.WithBotTop
+import TauCeti.Order.CompleteLattice.OfIsLUB
+import TauCeti.Order.Completion
+import TauCeti.Order.ConditionallyCompleteLattice.WithTop
+import TauCeti.Order.WithBotTop
 
 /-!
 # Cantor's isomorphism theorem for complete linear orders

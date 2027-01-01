@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Comma.Adjunction
-public import TauCeti.CategoryTheory.Preadditive.Comma
+import TauCeti.CategoryTheory.Preadditive.Comma
+public import Mathlib.CategoryTheory.Preadditive.Comma
 
 /-!
 # Additivity of the comma equivalence

@@ -8,14 +8,15 @@ module
 public import Mathlib.FieldTheory.Galois.IsGaloisGroup
 public import Mathlib.LinearAlgebra.UnitaryGroup
 public import Mathlib.NumberTheory.NumberField.CMField
-public import TauCeti.Analysis.Complex.Basic
-public import TauCeti.FieldTheory.Galois.Hilbert90
-public import TauCeti.RingTheory.Norm.Quadratic
+import TauCeti.Analysis.Complex.Basic
+import TauCeti.FieldTheory.Galois.Hilbert90
+import TauCeti.RingTheory.Norm.Quadratic
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 import TauCeti.NumberTheory.NumberField.AutomorphismAction
 import TauCeti.RingTheory.Ideal.Pointwise
+import TauCeti.FieldTheory.Galois.Basic
 
 /-!
 # CM fields: a Galois-free criterion, Hilbert's Theorem 90 and real-times-power decompositions

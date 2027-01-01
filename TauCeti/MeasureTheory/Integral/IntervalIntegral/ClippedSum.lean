@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.Indicator
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.Indicator
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Clipped finite sums and their slopes

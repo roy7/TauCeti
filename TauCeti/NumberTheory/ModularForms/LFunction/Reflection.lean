@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LFunction.Sign
+import TauCeti.NumberTheory.ModularForms.LFunction.Sign
 import TauCeti.Analysis.Analytic.IsolatedZeros
+public import TauCeti.NumberTheory.ModularForms.Newforms.Fricke
+public import Mathlib.NumberTheory.ModularForms.LFunction
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Reflection of ratios of newform L-functions

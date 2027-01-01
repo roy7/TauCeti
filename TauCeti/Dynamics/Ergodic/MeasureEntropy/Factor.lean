@@ -9,6 +9,7 @@ public import TauCeti.Dynamics.Ergodic.IsomorphicModNull
 public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.FinitePartition
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Iterate
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
 
 /-!
 # Measure entropy of factors and of isomorphic systems

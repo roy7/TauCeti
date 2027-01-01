@@ -10,6 +10,7 @@ public import Mathlib.CategoryTheory.Center.Preadditive
 public import Mathlib.RingTheory.Idempotents
 public import TauCeti.CategoryTheory.Preadditive.OrthogonalDecomposition.Basic
 import Mathlib.CategoryTheory.Adjunction.FullyFaithful
+import Mathlib.CategoryTheory.Limits.Shapes.RegularMono
 
 /-!
 # The components of an object in an orthogonal decomposition

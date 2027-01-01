@@ -8,8 +8,11 @@ module
 public import Mathlib.Topology.Algebra.Group.TopologicalAbelianization
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ArtinMap
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.AbelianLayer
-public import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
-public import TauCeti.Topology.Algebra.Group.Profinite.Limit
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import TauCeti.Topology.Algebra.Group.Profinite.Limit
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The absolute Artin map of a class formation

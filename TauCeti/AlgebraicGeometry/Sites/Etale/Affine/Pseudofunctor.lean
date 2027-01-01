@@ -13,6 +13,7 @@ public import TauCeti.AlgebraicGeometry.Sites.Etale.Pseudofunctor
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
 import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
+import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
 
 /-!
 # Affine étale base change

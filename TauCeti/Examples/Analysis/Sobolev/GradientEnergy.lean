@@ -10,6 +10,8 @@ public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Analysis.Calculus.FDeriv.Hessian.Energy
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # The solenoidal gradient-energy identity fails for gradient fields

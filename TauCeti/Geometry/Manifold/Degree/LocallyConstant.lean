@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Degree.Basic
 import TauCeti.Geometry.Manifold.RegularValue.Covering
+import TauCeti.Geometry.Manifold.RegularValue.Fibre
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Local constancy of the degree on the regular values

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.CoprimeValue
+import TauCeti.NumberTheory.BinaryQuadraticForm.CoprimeValue
 public import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
 public import Mathlib.NumberTheory.LegendreSymbol.ZModChar
 import Mathlib.Data.ZMod.Units
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Content
 
 /-!
 # Genus characters of binary quadratic forms

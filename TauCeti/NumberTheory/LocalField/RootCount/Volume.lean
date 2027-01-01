@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.IntegerRing.Volume
-public import TauCeti.NumberTheory.LocalField.RootCount.Fibre
+import TauCeti.NumberTheory.LocalField.IntegerRing.Volume
+import TauCeti.NumberTheory.LocalField.RootCount.Fibre
+public import TauCeti.NumberTheory.LocalField.Discriminant.Basic
+public import TauCeti.MeasureTheory.Group.LocalFieldScaling
+public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 
 /-!
 # The volume of the polynomials with a root near a uniformizer

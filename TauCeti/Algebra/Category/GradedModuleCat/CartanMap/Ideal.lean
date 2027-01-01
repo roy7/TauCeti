@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Basic
 public import TauCeti.Algebra.Category.GradedModuleCat.Ideal
+import TauCeti.RingTheory.Idempotents.Projective
 
 /-!
 # The classes of the graded projectives `Af` in `K₀^gr(proj A)`

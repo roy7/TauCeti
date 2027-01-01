@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Recursion
 import TauCeti.Analysis.Complex.Conformal.PseudoHyperbolic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Christoffel-Darboux formula on the unit circle

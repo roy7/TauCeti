@@ -5,9 +5,12 @@ Authors: Jin-Cheng Guu
 -/
 module
 
-public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Abelian
-public import TauCeti.Algebra.Category.HopfModuleCat.Projective
+import TauCeti.Algebra.Category.FiniteHopfModuleCat.Abelian
+import TauCeti.Algebra.Category.HopfModuleCat.Projective
 import TauCeti.Algebra.Category.FGModuleCat.Projective
+public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Enough projectives for finite-dimensional modules over a finite-dimensional algebra

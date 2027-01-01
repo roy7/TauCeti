@@ -12,6 +12,8 @@ import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Fpqc
 import TauCeti.AlgebraicGeometry.Morphisms.Thickening
 import TauCeti.AlgebraicGeometry.Sites.Zariski.Pair
 import TauCeti.AlgebraicGeometry.VectorBundle.Thickening.Affine
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Fpqc
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 
 /-!
 # Lifting vector bundles on a scheme covered by two affine opens

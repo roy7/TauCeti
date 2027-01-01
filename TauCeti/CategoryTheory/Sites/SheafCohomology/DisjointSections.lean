@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
+import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
 
 import TauCeti.CategoryTheory.Limits.ConcreteCategory.Basic
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
+import TauCeti.Algebra.Homology.Single.Kernel
+public import Mathlib.CategoryTheory.Preadditive.Injective.Resolution
 
 /-!
 # Detection of cohomology by disjoint restrictions

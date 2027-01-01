@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Domain
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Domain
 import TauCeti.Topology.FiberBundle.Separation
+public import TauCeti.Geometry.Manifold.VectorBundle.Euler
+public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Shells of covectors: the outward direction on a disconnected boundary

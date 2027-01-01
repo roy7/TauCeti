@@ -7,15 +7,19 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Projectivization
 public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.EuclideanMetric
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Diffeomorph
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Gradient
-public import TauCeti.Geometry.Manifold.Projectivization.Map
-public import TauCeti.Geometry.Manifold.Riemannian.Invariant
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Diffeomorph
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Gradient
+import TauCeti.Geometry.Manifold.Projectivization.Map
+import TauCeti.Geometry.Manifold.Riemannian.Invariant
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.Radial.Chart
 import TauCeti.Data.Set.Card
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Isometry
 import TauCeti.InformationTheory.Coding.Equivalence
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pseudo-gradients on real projective space invariant under the sign changes

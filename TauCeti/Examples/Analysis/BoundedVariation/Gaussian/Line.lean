@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.OneDimensional.GaussianIsoperimetry
-public import TauCeti.Analysis.BoundedVariation.OneDimensional.Weighted
+import TauCeti.Analysis.BoundedVariation.OneDimensional.GaussianIsoperimetry
+import TauCeti.Analysis.BoundedVariation.OneDimensional.Weighted
 import TauCeti.MeasureTheory.Covering.EssentialBoundary.Ball
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+public import TauCeti.Probability.Distributions.Gaussian.IsoperimetricProfile
+public import TauCeti.MeasureTheory.Covering.EssentialBoundary.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regression examples: the Gaussian perimeter on the line counts essential boundary points

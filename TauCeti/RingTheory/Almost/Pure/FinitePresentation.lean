@@ -14,6 +14,10 @@ import TauCeti.Algebra.Exact.Split
 import TauCeti.Algebra.Module.FinitePresentation
 import TauCeti.Algebra.Module.Projective.Schanuel
 import TauCeti.LinearAlgebra.TensorProduct.Dual
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.LinearAlgebra.TensorProduct.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Almost pure maps and finitely presented modules

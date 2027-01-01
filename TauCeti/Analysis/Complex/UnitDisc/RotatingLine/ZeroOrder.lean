@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.UnitDisc.RotatingLine.Diagonal
 import TauCeti.Analysis.Fredholm.CompactPerturbation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Real Cauchy–Riemann operators on the disc with a diagonal boundary condition

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Moebius.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Moebius.Basic
 public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import Mathlib.Tactic.Ring
+public import TauCeti.Topology.VectorBundle.Moebius
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import TauCeti.Topology.VectorBundle.Coordinates
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Angular coefficients of smooth sections of the Möbius line

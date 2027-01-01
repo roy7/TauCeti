@@ -8,6 +8,9 @@ module
 public import Mathlib.Topology.Category.CompHaus.Basic
 public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum
 public import TauCeti.Analysis.Normed.Ring.SeminormedCommRingCat
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The Berkovich spectrum as a functor on seminormed rings

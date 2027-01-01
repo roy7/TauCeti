@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ShortComplex.Splitting
+import TauCeti.Algebra.Homology.ShortComplex.Splitting
+public import Mathlib.Algebra.Homology.HomologicalComplex
+public import Mathlib.Algebra.Homology.ShortComplex.Exact
+public import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-!
 # Linear maps out of a degreewise split short complex of cochain complexes of modules

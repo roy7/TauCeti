@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.RemovableSingularity
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Removable
+import TauCeti.Geometry.Symplectic.JHolomorphic.RemovableSingularity
+import TauCeti.Analysis.Sobolev.WeakDeriv.Removable
 public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
 import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.HigherIntegrability
 import TauCeti.Analysis.Normed.Field.Inversion
@@ -14,6 +14,10 @@ import TauCeti.Analysis.Calculus.FDeriv.Inv
 import TauCeti.Analysis.Complex.Conformal.Area
 import TauCeti.Analysis.RCLike.OperatorNorm
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Weak differentiation of a filled pseudoholomorphic puncture

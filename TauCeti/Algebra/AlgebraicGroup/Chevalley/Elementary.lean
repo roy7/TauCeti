@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Generation
-public import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Generation
+import TauCeti.Algebra.Group.Subgroup.Pointwise
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Weyl
 import TauCeti.GroupTheory.Commutator.Subgroup
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Coroot
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.GroupTheory.IsPerfect
 
 /-!
 # Elementary groups and the actual torus of a Chevalley datum

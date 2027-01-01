@@ -10,6 +10,8 @@ import TauCeti.Analysis.InnerProductSpace.Projection.Approximation
 import TauCeti.Analysis.InnerProductSpace.Projection.EuclideanSpace
 import TauCeti.Analysis.Normed.Group.Tannery
 import TauCeti.Analysis.Normed.Operator.Compact.StrongConvergence
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Density of finite-rank operators in the Schatten classes

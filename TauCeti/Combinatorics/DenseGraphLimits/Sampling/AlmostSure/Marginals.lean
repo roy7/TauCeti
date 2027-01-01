@@ -5,8 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Summability
+import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Summability
 import TauCeti.MeasureTheory.OuterMeasure.BorelCantelli
+public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Finite
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Finite
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Almost-sure density convergence from graphon sampling marginals

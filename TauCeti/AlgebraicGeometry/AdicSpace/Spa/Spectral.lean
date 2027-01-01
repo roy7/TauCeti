@@ -6,8 +6,13 @@ Authors: Chris Birkbeck
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Cont.OfIdeal
-public import TauCeti.AlgebraicGeometry.AdicSpace.SpvOfIdeal.Spectral
+import TauCeti.AlgebraicGeometry.AdicSpace.Cont.OfIdeal
+import TauCeti.AlgebraicGeometry.AdicSpace.SpvOfIdeal.Spectral
+public import TauCeti.AlgebraicGeometry.AdicSpace.SpvOfIdeal.Basic
+public import TauCeti.RingTheory.Huber.Basic
+public import TauCeti.Topology.Spectral.ProConstructible
+import TauCeti.Topology.Spectral.SpectralMap
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The adic spectrum is spectral: Wedhorn's Theorem 7.35

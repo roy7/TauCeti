@@ -10,6 +10,7 @@ public import TauCeti.LowDimTopology.Heegaard.Knot.LinkSurgery
 public import TauCeti.RingTheory.MvPowerSeries.LinearMap
 import Mathlib.Algebra.Field.ZMod
 import TauCeti.RingTheory.MvPowerSeries.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The completed complexes `𝔄⁻(H, s)` of the link surgery formula over `𝔽₂⟦U_q⟧`

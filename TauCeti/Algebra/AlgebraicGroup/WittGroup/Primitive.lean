@@ -8,9 +8,10 @@ module
 public import Mathlib.RingTheory.Bialgebra.Primitive
 public import TauCeti.Algebra.AlgebraicGroup.WittGroup.Transition
 public import TauCeti.Algebra.Bialgebra.Hom.Convolution
-public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Primitive
-public import TauCeti.Algebra.Bialgebra.Tensor.Product
+import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Primitive
+import TauCeti.Algebra.Bialgebra.Tensor.Product
 import TauCeti.Algebra.AlgebraicGroup.Product.Homomorphism
+public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
 
 /-!
 # Primitive Witt vectors and homomorphisms to the Witt group

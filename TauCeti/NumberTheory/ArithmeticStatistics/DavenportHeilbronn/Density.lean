@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticStatistics.DavenportHeilbronn.SplittingSymbol
+import TauCeti.NumberTheory.ArithmeticStatistics.DavenportHeilbronn.SplittingSymbol
 import Mathlib.Algebra.Group.Pointwise.Set.Card
 import Mathlib.RingTheory.ZMod.LocalRing
 import TauCeti.Algebra.Polynomial.Cubic.Basic
@@ -14,6 +14,9 @@ import TauCeti.Algebra.Polynomial.Cubic.SplittingSymbol.RepeatedFactor
 import TauCeti.Algebra.Polynomial.Cubic.ZMod
 import TauCeti.Data.Set.Card
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Lift
+public import TauCeti.NumberTheory.ArithmeticStatistics.DavenportHeilbronn.Basic
+public import TauCeti.Algebra.Polynomial.Cubic.SplittingSymbol.Basic
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Densities of the Davenport–Heilbronn sets by splitting symbol

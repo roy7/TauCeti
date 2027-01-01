@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
-public import TauCeti.NumberTheory.QuadraticForm.Global.ArchimedeanSymbol
+import TauCeti.NumberTheory.QuadraticForm.Global.ArchimedeanSymbol
 import TauCeti.NumberTheory.HilbertSymbol.ExtensionNorm
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.NumberTheory.QuadraticForm.Global.HilbertSymbol
+public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
+import TauCeti.NumberTheory.HilbertSymbol.Archimedean
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Completion
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # The Hilbert character of the idele group

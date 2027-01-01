@@ -10,10 +10,10 @@ public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
 public import Mathlib.RingTheory.RamificationInertia.Inertia
 public import Mathlib.RingTheory.RamificationInertia.Ramification
 public import TauCeti.NumberTheory.NumberField.ComplexConjugation.MaximalRealOrCMSubfield
-public import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
-public import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
-public import TauCeti.NumberTheory.RamificationInertia.Tower
-public import TauCeti.RingTheory.RamificationInertia.Bijective
+import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
+import TauCeti.NumberTheory.RamificationInertia.Tower
+import TauCeti.RingTheory.RamificationInertia.Bijective
 import TauCeti.NumberTheory.NumberField.CMField.Basic
 
 /-!

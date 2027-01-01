@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.EquivEven
-public import TauCeti.RepresentationTheory.Spin.Polarization.OddVolume
-public import TauCeti.RepresentationTheory.Spin.OddStructure
+import TauCeti.RepresentationTheory.Spin.Polarization.OddVolume
+import TauCeti.RepresentationTheory.Spin.OddStructure
 import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Intertwiner
 import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
 import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Eigenspace
+public import TauCeti.RepresentationTheory.Spin.Polarization.CliffordAction
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension
+public import TauCeti.Data.Fin.Basic
 
 /-!
 # Odd spinor modules as restricted half-spinors

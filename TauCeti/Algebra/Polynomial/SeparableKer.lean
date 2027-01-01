@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.FieldTheory.Separable
-public import TauCeti.RingTheory.Ideal.Radical
+import TauCeti.RingTheory.Ideal.Radical
 
 /-!
 # Radicality and root-determined vanishing for kernels of polynomial homomorphisms

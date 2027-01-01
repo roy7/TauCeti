@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.HeatKernel.Zygmund
+import TauCeti.Analysis.PDE.HeatKernel.Zygmund
+public import TauCeti.Analysis.PDE.HeatKernel.Besov
+import TauCeti.Analysis.Holder.Zygmund.Little
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The heat flow of the cusp in `𝒞^{1/2}(ℝ)`

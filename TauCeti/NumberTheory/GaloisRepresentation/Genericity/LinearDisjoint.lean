@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GaloisRepresentation.Genericity.Restriction
+import TauCeti.NumberTheory.GaloisRepresentation.Genericity.Restriction
 import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
 import TauCeti.NumberTheory.Chebotarev.SplitsCompletely
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.NumberTheory.NumberField.SplitsCompletely.GaloisClosure
+public import TauCeti.NumberTheory.GaloisRepresentation.Genericity.DecomposedGeneric
+import TauCeti.NumberTheory.NumberField.Frobenius.Restriction
+import TauCeti.NumberTheory.NumberField.Frobenius
+import TauCeti.FieldTheory.Galois.FixedField
 
 /-!
 # Decomposed genericity over a linearly disjoint extension

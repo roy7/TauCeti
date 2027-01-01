@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Schrodinger.Sobolev
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.FormalAdjoint
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.InnerProduct
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.FormalAdjoint
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.InnerProduct
 import TauCeti.Geometry.Manifold.Riemannian.Laplacian.Differential
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.BesselPotential
 import TauCeti.Topology.Algebra.Module.Complement
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.LeftInverse
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.InnerProduct.Integral
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Surjective
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Linear gauge slices of the Seiberg–Witten equations on Sobolev spaces

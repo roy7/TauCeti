@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Chart
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.EndChart.ThinNeck
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.EndChart.ThinNeck
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Domain
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.ThinNeck
+public import TauCeti.Geometry.Symplectic.Floer.Action
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+public import TauCeti.Analysis.Complex.ThricePuncturedSphere.Plumbing
 
 /-!
 # Thin necks of solutions on plumbed spheres converging to two broken pairs of pants

@@ -12,6 +12,7 @@ import TauCeti.Probability.Distributions.Beta.Basic
 import TauCeti.Probability.GeneratingFunction
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Moments.IntegrableExpMul
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Moments of Fisher's F distribution

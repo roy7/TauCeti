@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution.NormalizedIndicator
-public import TauCeti.RepresentationTheory.HeckeAlgebra.Convolution
+import TauCeti.RepresentationTheory.HeckeAlgebra.Convolution
 public import TauCeti.RingTheory.Idempotents.Corner.Basic
+public import TauCeti.RepresentationTheory.HeckeAlgebra.FunctionAlgebra
 
 /-!
 # Hecke functions as the corner of the Hecke algebra

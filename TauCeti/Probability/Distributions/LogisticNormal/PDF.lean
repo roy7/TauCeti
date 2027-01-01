@@ -10,6 +10,8 @@ public import TauCeti.Probability.Distributions.Gaussian.Density
 public import TauCeti.Probability.Distributions.LogisticNormal.Basic
 
 import TauCeti.LinearAlgebra.Matrix.OneSubVecMulVec
+import TauCeti.MeasureTheory.Measure.WithDensity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The density of the simplex logistic-normal law in a simplex chart

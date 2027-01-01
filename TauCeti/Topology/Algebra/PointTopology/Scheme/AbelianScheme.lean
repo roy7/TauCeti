@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.AbelianScheme.MulBy
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.Group
 import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
 import TauCeti.Topology.Algebra.PointTopology.Scheme.Surjective
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # Multiplication by an integer on the points of an abelian scheme

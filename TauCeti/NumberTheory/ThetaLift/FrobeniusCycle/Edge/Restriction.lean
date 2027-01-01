@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Valuation.ValuationRing
 public import TauCeti.Algebra.Module.Submodule.Saturation
-public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Forms
+import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Forms
 public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.HalfwayLattice
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.Matrix.Adjugate

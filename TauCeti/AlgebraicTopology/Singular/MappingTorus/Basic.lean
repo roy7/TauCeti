@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Topology.MappingTorus.Basic
 public import Mathlib.AlgebraicTopology.SingularHomology.HomotopyInvariance
-public import TauCeti.Algebra.Homology.HomotopyCofiber
-public import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.Algebra.Homology.HomotopyCofiber
+import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import Mathlib.Algebra.Homology.HomotopyCofiber
 
 /-!
 # Singular chains of a mapping torus

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Compatibility
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Integral
+import TauCeti.Analysis.Fredholm.Compatibility
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Integral
 import TauCeti.Topology.VectorBundle.Riemannian.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
+public import TauCeti.Geometry.Manifold.Measure.PositiveDensity
+public import Mathlib.Topology.VectorBundle.Riemannian
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `L²`-orthogonal complement of a finite-dimensional space of sections in `W^{k,p}(V)`

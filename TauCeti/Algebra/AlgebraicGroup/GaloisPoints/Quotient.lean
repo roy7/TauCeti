@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.FaithfullyFlat
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.FiniteType
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
+import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.FaithfullyFlat
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Central.Action
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Takeuchi.Kernel
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
+public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Quotient
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Quotients by central closed subgroups on points and on nonabelian `H¹`

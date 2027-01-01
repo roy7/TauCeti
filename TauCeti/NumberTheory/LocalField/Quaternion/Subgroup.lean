@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Quaternion.Subgroup
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.AnisotropicQuaternary
+import TauCeti.NumberTheory.LocalField.QuadraticForm.AnisotropicQuaternary
 import TauCeti.GroupTheory.Index.Indicator
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # The quaternion subgroup over a local field

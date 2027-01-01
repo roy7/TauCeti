@@ -11,6 +11,9 @@ public import TauCeti.RingTheory.Valuation.GeometricPrimeDivisor
 import TauCeti.FieldTheory.FunctionField.Place.Degree
 import TauCeti.FieldTheory.FunctionField.Place.Existence
 import TauCeti.FieldTheory.FunctionField.Place.OfValuationSubring
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Places of an algebraic function field are geometric prime divisors

@@ -7,10 +7,11 @@ module
 
 public import Mathlib.GroupTheory.SpecificGroups.Dihedral
 public import Mathlib.GroupTheory.SpecificGroups.Quaternion
-public import TauCeti.Algebra.Group.Subgroup.ZPowers
-public import TauCeti.Examples.RepresentationTheory.CharacterTable.Automorphism
-public import TauCeti.GroupTheory.CoprimeAction.FixedPoints
-public import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.Algebra.Group.Subgroup.ZPowers
+import TauCeti.Examples.RepresentationTheory.CharacterTable.Automorphism
+import TauCeti.GroupTheory.CoprimeAction.FixedPoints
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks for fixed classes under a coprime action

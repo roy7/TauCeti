@@ -8,9 +8,9 @@ module
 public import Mathlib.FieldTheory.Galois.Abelian
 public import Mathlib.NumberTheory.NumberField.ExistsRamified
 public import Mathlib.RingTheory.Spectrum.Maximal.Defs
-public import TauCeti.FieldTheory.Galois.IsGaloisGroup
+import TauCeti.FieldTheory.Galois.IsGaloisGroup
 public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
-public import TauCeti.NumberTheory.RamificationInertia.Galois
+import TauCeti.NumberTheory.RamificationInertia.Galois
 import Mathlib.FieldTheory.AlgebraicClosure
 import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.FieldTheory.Galois.SquareRoot.Basic

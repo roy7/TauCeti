@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 public import TauCeti.Topology.VectorBundle.Complex.Structure
+public import Mathlib.Topology.VectorBundle.ContinuousAlternatingMap
+public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The complex structure of the bundle of complex-valued forms

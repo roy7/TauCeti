@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.Extension.Ball
+import TauCeti.Topology.Homotopy.Extension.Ball
 public import TauCeti.Topology.Homotopy.Cube.Basic
-public import TauCeti.Topology.Homotopy.Cube.Radius
+import TauCeti.Topology.Homotopy.Cube.Radius
+public import TauCeti.Topology.Homotopy.Extension.Basic
 
 /-!
 # The boundary of a cube is a closed cofibration

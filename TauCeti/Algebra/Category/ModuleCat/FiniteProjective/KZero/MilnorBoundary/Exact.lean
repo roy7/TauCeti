@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Prod
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Prod
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.AlgebraicK1
 public import TauCeti.RingTheory.MilnorSquare.Idempotent
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Map
+import TauCeti.LinearAlgebra.Matrix.Idempotent.Equivalence
 
 /-!
 # The Milnor boundary at the projective K₀ of a pullback

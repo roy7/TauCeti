@@ -14,7 +14,8 @@ public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Restrict
 public import Mathlib.Topology.ContinuousMap.Basic
 public import Mathlib.Topology.Order.IntermediateValue
 public import Mathlib.Topology.UniformSpace.HeineCantor
-public import TauCeti.Analysis.Normed.Module.HahnBanach.Basic
+import TauCeti.Analysis.Normed.Module.HahnBanach.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Short arcs of a regular curve are graphs over their chords

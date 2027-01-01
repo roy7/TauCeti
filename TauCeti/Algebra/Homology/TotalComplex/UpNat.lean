@@ -9,11 +9,12 @@ public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.Algebra.Homology.TotalComplex
 public import Mathlib.CategoryTheory.GradedObject.Monoidal
 public import TauCeti.Algebra.Homology.ComplexShape.Signs
-public import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Basic
+import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Basic
 public import TauCeti.Algebra.Homology.Embedding.Add
-public import TauCeti.Algebra.Homology.HomologySequenceLemmas
-public import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.CategoryTheory.Limits.Shapes.Products
 import TauCeti.Algebra.Homology.TotalComplex.Basic
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Total complexes of first-quadrant bicomplexes with cohomological differentials

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Hermitian.Congruence
+import TauCeti.LinearAlgebra.Matrix.Hermitian.Congruence
 public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
-public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Determinant
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Determinant
 import TauCeti.Algebra.Star.Basic
+public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Basic
+import TauCeti.LinearAlgebra.BilinearMap.Gram.Congruence
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The skew-adjoint endomorphisms of a signed hermitian space

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoxIntegral.Oriented.Hake
+import TauCeti.Analysis.BoxIntegral.Oriented.Hake
 import TauCeti.Topology.Algebra.IsUniformGroup.SeparatedLimits
 import Mathlib.Analysis.Normed.Module.Completion
+public import TauCeti.Analysis.BoxIntegral.Oriented.Basic
 
 /-!
 # Two-sided improper Henstock integrals

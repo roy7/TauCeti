@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.SpecialOrthogonal.Plane
+import TauCeti.Analysis.InnerProductSpace.SpecialOrthogonal.Plane
 public import TauCeti.Geometry.Lie.Subgroup.Torus
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.Adjoint
+import TauCeti.Geometry.Lie.Subgroup.Unitary.Adjoint
 import TauCeti.Analysis.CStarAlgebra.Basic
+public import TauCeti.Analysis.InnerProductSpace.SpecialOrthogonal
+public import TauCeti.Geometry.Manifold.Instances.Unitary
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The orthogonal group of a plane and its coadjoint orbits

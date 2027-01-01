@@ -7,9 +7,10 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Units.Log.Hyperplane
 public import TauCeti.Geometry.Euclidean.SimplexTangent
-public import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 public import Mathlib.LinearAlgebra.Matrix.SchurComplement
 public import Mathlib.NumberTheory.NumberField.Units.Regulator
+public import Mathlib.Analysis.InnerProductSpace.GramMatrix
 
 /-!
 # Euclidean covolume of the full weighted logarithmic unit lattice

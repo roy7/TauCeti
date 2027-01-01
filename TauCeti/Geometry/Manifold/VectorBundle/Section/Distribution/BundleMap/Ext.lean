@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundleMap
 import TauCeti.Geometry.Manifold.BumpFunction
-import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Gluing
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Distributional sections are determined by their contractions

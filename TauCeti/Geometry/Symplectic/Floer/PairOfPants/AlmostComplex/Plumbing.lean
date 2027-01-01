@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Basic
 public import TauCeti.Analysis.Complex.ThricePuncturedSphere.Plumbing
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Almost complex data on plumbed pairs of pants

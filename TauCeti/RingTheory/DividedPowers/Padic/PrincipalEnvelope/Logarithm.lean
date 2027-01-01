@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope.Map
 public import TauCeti.RingTheory.DividedPowers.Logarithm
+import TauCeti.RingTheory.AdicCompletion.Algebra
 
 /-!
 # The logarithmic series in the completed Fontaine envelope

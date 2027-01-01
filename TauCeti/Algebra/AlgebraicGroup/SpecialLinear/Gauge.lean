@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Gauge
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Gauge
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Basic
+public import TauCeti.RingTheory.Derivation.Matrix.Basic
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Basic
 
 /-!
 # The gauge action of the special linear group on trace-zero connection matrices

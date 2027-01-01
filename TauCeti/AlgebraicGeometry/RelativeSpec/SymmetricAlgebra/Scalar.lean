@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.Monoidal.Cartesian.Mod
 public import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Points
 public import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Module
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Scalar
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Affine coordinates of scalar multiplication on a linear spectrum

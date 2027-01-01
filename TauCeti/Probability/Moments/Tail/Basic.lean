@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.Convolution.Tail
+import TauCeti.MeasureTheory.Group.Convolution.Tail
 public import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
+import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!
 # Power-law tails under integrable perturbations

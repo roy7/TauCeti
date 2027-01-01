@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Unitary
-public import TauCeti.Analysis.Matrix.UnitaryGroup.SchurHorn
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Weyl
+import TauCeti.Analysis.Matrix.UnitaryGroup.SchurHorn
+import TauCeti.Analysis.Matrix.UnitaryGroup.Weyl
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+public import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
+import TauCeti.Analysis.Matrix.EuclideanLin
+public import Mathlib.Analysis.Matrix.Spectrum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 
 /-!
 # Kostant's convexity theorem for the coadjoint orbits of `U(n)`

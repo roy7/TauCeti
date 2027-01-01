@@ -7,6 +7,10 @@ module
 
 public import TauCeti.CategoryTheory.AInfinity.Functor.QuasiEquivalence
 public import TauCeti.CategoryTheory.AInfinity.Transfer.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The A-infinity functors of homological transfer

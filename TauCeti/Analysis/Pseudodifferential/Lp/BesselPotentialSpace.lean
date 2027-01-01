@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.BesselPotentialSpace
-public import TauCeti.Analysis.Pseudodifferential.Lp.CalderonZygmund
-public import TauCeti.Analysis.Pseudodifferential.Symbol.UniformlySmoothing
+import TauCeti.Analysis.Pseudodifferential.Lp.CalderonZygmund
+import TauCeti.Analysis.Pseudodifferential.Symbol.UniformlySmoothing
 import TauCeti.Analysis.Pseudodifferential.Frequency.BesselConjugation
 
 /-!

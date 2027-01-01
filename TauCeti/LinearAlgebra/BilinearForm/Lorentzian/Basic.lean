@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Real
+import TauCeti.LinearAlgebra.QuadraticForm.Real
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
 import TauCeti.LinearAlgebra.Dimension.Submodule
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.LinearAlgebra.QuadraticForm.LightCone
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+public import Mathlib.LinearAlgebra.BilinearForm.IsometryEquiv
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Lorentzian bilinear forms

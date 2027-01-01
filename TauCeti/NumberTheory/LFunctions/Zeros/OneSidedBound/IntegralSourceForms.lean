@@ -7,9 +7,13 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.SourceForms
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.IntegralForms.FreeLevel
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.IntegralForms.Lattice
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.IntegralForms.Lattice
 import TauCeti.Algebra.Module.Lattice.ValuationRing
 import TauCeti.Analysis.Normed.Ring.IntegralScalars
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.RingTheory.SimpleModule.Basic
+public import Mathlib.Algebra.Module.Lattice.Full
 
 /-!
 # The integral source forms of an admissible datum

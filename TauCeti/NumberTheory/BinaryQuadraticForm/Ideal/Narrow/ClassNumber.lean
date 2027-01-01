@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Class
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Class
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Narrow.Equivalence
 public import TauCeti.NumberTheory.BinaryQuadraticForm.IndefiniteReduction.Cycles
-public import TauCeti.NumberTheory.NumberField.Global.Orders.Maximal
+import TauCeti.NumberTheory.NumberField.Global.Orders.Maximal
 public import Mathlib.NumberTheory.NumberField.ClassNumber
 public import Mathlib.RingTheory.UniqueFactorizationDomain.Defs
 import Mathlib.Tactic.IntervalCases
@@ -17,6 +17,7 @@ import TauCeti.NumberTheory.FundamentalDiscriminant
 import TauCeti.NumberTheory.NumberField.ClassNumber.RingEquiv
 import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Finite
 import TauCeti.NumberTheory.QuadraticOrder.Field
+public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Basic
 
 /-!
 # Narrow class numbers of real quadratic orders from cycles of reduced forms

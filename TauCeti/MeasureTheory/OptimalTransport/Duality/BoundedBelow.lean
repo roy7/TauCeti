@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.OptimalTransport.Cost.BoundedBelow
-public import TauCeti.MeasureTheory.OptimalTransport.Duality.LowerSemicontinuous
+import TauCeti.MeasureTheory.OptimalTransport.Duality.LowerSemicontinuous
+public import TauCeti.MeasureTheory.OptimalTransport.Duality.Basic
 
 /-!
 # Kantorovich duality for costs bounded below

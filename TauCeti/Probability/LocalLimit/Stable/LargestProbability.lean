@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import TauCeti.Analysis.Bochner.CharFun.Inversion
 public import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Lattice.Law
-public import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.Dirac
 public import TauCeti.Probability.LocalLimit.MaximalSpan.Basic
 import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Norming
 import TauCeti.Probability.LocalLimit.LargestProbability

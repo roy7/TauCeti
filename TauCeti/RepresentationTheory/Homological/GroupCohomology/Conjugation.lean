@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
-public import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
 
 /-!
 # Conjugation on group cohomology

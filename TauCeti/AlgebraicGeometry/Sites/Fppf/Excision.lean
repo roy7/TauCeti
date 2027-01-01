@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.Relative
+import TauCeti.Algebra.Homology.Ext.Relative
 public import TauCeti.AlgebraicGeometry.Sites.Fppf.Cohomology
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.AlgebraicGeometry.Sites.Zariski.Pair

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl
-public import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl
+import TauCeti.CategoryTheory.Linear.Endomorphism
 public import TauCeti.CategoryTheory.Linear.Karoubi
 public import TauCeti.CategoryTheory.Monoidal.Envelope.Karoubi.Basic
 import TauCeti.Algebra.TemperleyLieb.EndomorphismAction
+public import TauCeti.Algebra.TemperleyLieb.JonesWenzl
+public import TauCeti.Algebra.TemperleyLieb.Category.Presentation
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # The Jones–Wenzl objects and the morphisms between them

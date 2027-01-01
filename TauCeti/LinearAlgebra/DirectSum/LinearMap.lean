@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.DirectSum.Module
 public import Mathlib.RingTheory.Finiteness.Defs
 
-import TauCeti.Data.DFinsupp.Basic
+public import TauCeti.Data.DFinsupp.Basic
 
 /-!
 # Linear maps into a direct sum

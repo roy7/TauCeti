@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Exp.Negative
+import TauCeti.Analysis.SpecialFunctions.Exp.Negative
 public import TauCeti.Probability.Percolation.BallUnion.BooleanLaw
 public import TauCeti.Probability.Percolation.BallUnion.RadiusTail
 import Mathlib.Analysis.SpecificLimits.Basic

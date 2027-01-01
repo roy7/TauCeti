@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.IntegralFrame
+import TauCeti.LinearAlgebra.Matrix.IntegralFrame
 public import TauCeti.NumberTheory.ThetaLift.StandardData.Frame
 import TauCeti.Logic.Equiv.Sum
+public import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
 
 /-!
 # Standard row data in two integral frames

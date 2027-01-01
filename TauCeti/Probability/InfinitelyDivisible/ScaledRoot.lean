@@ -8,6 +8,8 @@ module
 public import TauCeti.Probability.InfinitelyDivisible.Convergence
 public import TauCeti.Probability.InfinitelyDivisible.Poisson
 import TauCeti.Probability.InfinitelyDivisible.IidArray
+public import TauCeti.Probability.InfinitelyDivisible.Basic
+import TauCeti.Analysis.Bochner.CharFun.Basic
 
 /-!
 # The Lévy measure as the limit of scaled roots

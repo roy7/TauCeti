@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Diagonal.NonDiscrete.Basic
+import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Diagonal.NonDiscrete.Basic
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Transvection
 import TauCeti.Topology.Discrete
 import TauCeti.Topology.Algebra.RestrictedProduct.ContinuousRng
 import TauCeti.NumberTheory.Padics.Factorial
+public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Diagonal.Finite
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Rational Spin points accumulate in the finite adeles

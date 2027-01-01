@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Brown
+import TauCeti.Geometry.Manifold.Boundary.Collar.Brown
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Local
-public import TauCeti.Geometry.Manifold.Boundary.Invariance
-public import TauCeti.Topology.Instances.Real.IcoScale
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+import TauCeti.Topology.Instances.Real.IcoScale
+public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The topological collar of the boundary of a manifold

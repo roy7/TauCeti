@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Rademacher.Moment
+import TauCeti.Probability.Distributions.Rademacher.Moment
 import TauCeti.Analysis.Normed.Module.RademacherSum.Levy
 import TauCeti.MeasureTheory.Function.LpSeminorm.TailComparison
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
+import Mathlib.Probability.Moments.Variance
+import TauCeti.MeasureTheory.Group.Arithmetic
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
 
 /-!
 # Moments of maximal partial Rademacher sums

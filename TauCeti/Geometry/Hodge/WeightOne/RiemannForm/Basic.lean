@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Hodge.WeightOne.Lattice.Basic
-public import TauCeti.Geometry.Hodge.WeightOne.Polarization
+import TauCeti.Geometry.Hodge.WeightOne.Polarization
 import Mathlib.RingTheory.Flat.TorsionFree
+import TauCeti.Geometry.Hodge.HodgeForm
 
 /-!
 # Riemann forms polarize the weight-one Hodge structure of a lattice

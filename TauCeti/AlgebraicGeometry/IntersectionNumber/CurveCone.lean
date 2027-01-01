@@ -11,6 +11,9 @@ public import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Space
 public import TauCeti.LinearAlgebra.SesquilinearForm.NumericalQuotient.Basic
 import TauCeti.Geometry.Convex.Cone.Face.Simplicial
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+public import TauCeti.AlgebraicGeometry.Curves.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Numerical classes of 1-cycles `N₁(X/S)` and the cone of curves `NE(X/S)`

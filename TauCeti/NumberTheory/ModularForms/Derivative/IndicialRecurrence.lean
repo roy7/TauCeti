@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.E2.QExpansion
 public import TauCeti.RingTheory.PowerSeries.Basic
-public import TauCeti.RingTheory.PowerSeries.Derivative
+import TauCeti.RingTheory.PowerSeries.Derivative
 
 import Mathlib.Tactic
 

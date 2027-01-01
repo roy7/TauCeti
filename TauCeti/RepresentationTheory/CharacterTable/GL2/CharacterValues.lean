@@ -12,9 +12,11 @@ public import TauCeti.RepresentationTheory.CharacterTable.GL2.Steinberg
 -- re-exports `Matrix.GeneralLinearGroup.diagonal`, `TauCeti.jordanGL` and
 -- `TauCeti.GL2NonSplitTorusHom`, which occur
 -- in the statements.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjectiveLine
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjectiveLine
 -- The boundary principal-series row is the general principal-series row at `α = β = 1`.
-public import TauCeti.RepresentationTheory.CharacterTable.GL2.PrincipalSeries.CharacterValues
+import TauCeti.RepresentationTheory.CharacterTable.GL2.PrincipalSeries.CharacterValues
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonSplitTorus.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ScalarUnipotent
 
 /-!
 # The Steinberg character of `GL₂(𝔽_q)` on the four families of conjugacy classes

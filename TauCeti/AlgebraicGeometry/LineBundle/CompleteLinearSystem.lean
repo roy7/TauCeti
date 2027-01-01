@@ -5,10 +5,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
-public import TauCeti.AlgebraicGeometry.LineBundle.Hom.Pullback
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
+import TauCeti.AlgebraicGeometry.LineBundle.Hom.Pullback
 public import TauCeti.AlgebraicGeometry.Modules.Pushforward.BaseChange
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.QuotientOfMap.ClassifyingMap
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Image.Basic
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
 
 /-!
 # The tautological evaluation of a complete linear system

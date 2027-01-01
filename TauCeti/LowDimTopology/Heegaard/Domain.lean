@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Field.Rat
 public import Mathlib.Algebra.Group.Subgroup.Defs
 public import Mathlib.Algebra.Order.Pi
-public import TauCeti.Algebra.Group.AddSubgroup.NonnegativeCoset
-public import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.Algebra.Group.AddSubgroup.NonnegativeCoset
+import TauCeti.GroupTheory.Perm.Basic
 public import TauCeti.LowDimTopology.Heegaard.Generator
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Tactic.Abel

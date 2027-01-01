@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Preimage
 public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Basic
 public import Mathlib.GroupTheory.GroupAction.Quotient
 public import Mathlib.CategoryTheory.Subfunctor.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 
 /-!
 # Iwahori cosets and the fibre over the positive-loop coset

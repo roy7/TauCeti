@@ -8,7 +8,8 @@ module
 public import TauCeti.NoncommutativeGeometry.SmoothTorus.Derivation
 public import TauCeti.NoncommutativeGeometry.SmoothTorus.Topology
 public import TauCeti.RingTheory.CyclicCohomology.Continuous.Cohomology
-public import TauCeti.RingTheory.CyclicCohomology.Continuous.Derivation
+import TauCeti.RingTheory.CyclicCohomology.Continuous.Derivation
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Continuous cyclic cocycles of the smooth noncommutative torus

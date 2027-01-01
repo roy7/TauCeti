@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Residual
 import TauCeti.LinearAlgebra.FreeModule.BoxPoints
 import TauCeti.LinearAlgebra.Quotient.IntPointCard
+import Mathlib.Analysis.Complex.Trigonometric
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The subgroup obstruction of Waldschmidt's rank argument

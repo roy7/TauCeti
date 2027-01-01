@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.Representability.ConnectionMatrix
-public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Structural
+import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Structural
 import Mathlib.Data.Finset.Sym
 import TauCeti.LinearAlgebra.Matrix.PosSemidef
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Constructions.Pi.Sum
 import TauCeti.MeasureTheory.Integral.Pi
 import TauCeti.MeasureTheory.Integral.PosSemidef
+public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Basic
 
 /-!
 # Homomorphism densities satisfy the representability axioms

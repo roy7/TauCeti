@@ -9,7 +9,7 @@ public import Mathlib.Analysis.LocallyConvex.SeparatingDual
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Measure.Regular
 import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
-import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.Topology.ContinuousMap.StoneWeierstrass
 
 /-!

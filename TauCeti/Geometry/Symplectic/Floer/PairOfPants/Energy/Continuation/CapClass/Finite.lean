@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Continuation
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Continuation.CapClass
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Continuation.CapClass
 import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.PairOfPants.Finite
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Continuation.Closed
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Continuation.FormIntegral
 import TauCeti.Topology.Instances.Real.Periodic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CapClass
+public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Finitely many classes of the pair-of-pants continuation family below every area level

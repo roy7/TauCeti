@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Determinant.DirectSum
 import TauCeti.LinearAlgebra.Prod
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
 
 /-!
 # Determinant lines of products of short exact sequences

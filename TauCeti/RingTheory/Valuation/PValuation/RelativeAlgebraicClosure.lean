@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Valuation.PValuation.Characterization
-public import TauCeti.RingTheory.Valuation.RelativeAlgebraicClosure
+import TauCeti.RingTheory.Valuation.PValuation.Characterization
+import TauCeti.RingTheory.Valuation.RelativeAlgebraicClosure
 import TauCeti.RingTheory.Valuation.PValuation.Comap
 import TauCeti.RingTheory.Valuation.PValuation.Eisenstein
 import TauCeti.RingTheory.Valuation.PValuation.Invariants
@@ -15,6 +15,9 @@ import TauCeti.RingTheory.Valuation.PrincipalMaximalIdeal
 import TauCeti.RingTheory.Valuation.ValuationSubring
 import TauCeti.RingTheory.Valuation.ValuationSubring.Presburger
 import TauCeti.RingTheory.Valuation.ValuesBelowOne
+public import TauCeti.RingTheory.Valuation.PValuation.PadicallyClosed
+public import TauCeti.Algebra.Order.Group.Presburger
+public import Mathlib.FieldTheory.AlgebraicClosure
 
 /-!
 # Relatively algebraically closed subfields of p-adically closed fields

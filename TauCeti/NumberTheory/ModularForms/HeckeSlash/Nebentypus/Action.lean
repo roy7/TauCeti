@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.AtkinLehner
-public import TauCeti.NumberTheory.HeckeRing.LinearExtension
-public import TauCeti.NumberTheory.HeckeRing.Multiplicity.Equiv
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Composition
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.AtkinLehner
+import TauCeti.NumberTheory.HeckeRing.LinearExtension
+import TauCeti.NumberTheory.HeckeRing.Multiplicity.Equiv
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Composition
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.ModularForm
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.One
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.One
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.CharRing
+import TauCeti.NumberTheory.HeckeRing.Associativity
 
 /-!
 # The Hecke-ring action on nebentypus spaces

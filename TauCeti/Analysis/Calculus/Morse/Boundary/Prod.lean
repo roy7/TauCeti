@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.Boundary.Basic
-public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Prod
-public import TauCeti.LinearAlgebra.DirectSum.Finsupp
+import TauCeti.Analysis.Calculus.Morse.MorseSmale.Prod
+import TauCeti.LinearAlgebra.DirectSum.Finsupp
 import TauCeti.Analysis.Calculus.Morse.Boundary.Square
 import TauCeti.Analysis.Calculus.Morse.Stable
+public import TauCeti.Analysis.Calculus.Morse.Prod
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The mod-two Morse complex of a separated sum

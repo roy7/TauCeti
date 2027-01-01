@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Schrodinger.MixedNorm
-public import TauCeti.Analysis.PDE.Wave.Sobolev.Seminorm
-public import TauCeti.Analysis.PDE.Wave.TimeExponentTwo
+import TauCeti.Analysis.PDE.Schrodinger.MixedNorm
+import TauCeti.Analysis.PDE.Wave.Sobolev.Seminorm
+import TauCeti.Analysis.PDE.Wave.TimeExponentTwo
 import TauCeti.Data.ENNReal.Inv
+public import TauCeti.Analysis.PDE.Wave.Propagator
+public import TauCeti.Analysis.PDE.Schrodinger.Basic
+public import TauCeti.Analysis.Sobolev.Homogeneous.Basic
+public import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Admissible pairs of the Schrödinger and wave equations in dimensions one to four

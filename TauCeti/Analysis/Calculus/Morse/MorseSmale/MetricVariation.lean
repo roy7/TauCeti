@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Fredholm
+import TauCeti.Analysis.Calculus.Morse.Fredholm
 public import TauCeti.Analysis.ODE.TrajectoryOperator.FreeEndpoint
 import TauCeti.Analysis.Calculus.BumpFunction.Path
 import TauCeti.Analysis.InnerProductSpace.Projection.Completeness
 import TauCeti.Analysis.InnerProductSpace.RankOne
 import TauCeti.LinearAlgebra.Submodule.Quotient
 import TauCeti.MeasureTheory.Function.L2Space
+import TauCeti.Analysis.ODE.EnergyEstimate.WeightCrossing
+import TauCeti.Analysis.ODE.EnergyEstimate.Cokernel
+import TauCeti.Analysis.Calculus.Morse.GradientFlow
+public import TauCeti.Analysis.Calculus.Morse.Linearization
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.Analysis.ODE.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Localized metric variations make the linearized gradient trajectory equation onto

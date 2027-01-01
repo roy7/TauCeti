@@ -9,13 +9,15 @@ public import TauCeti.AlgebraicTopology.DGLocalSystem.Fibration
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Homology
 public import TauCeti.AlgebraicTopology.Singular.Fibration.LocalSystem
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Cohomology
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
-public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.ReplacementFiber
-public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Sphere2
-public import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
-public import TauCeti.Topology.PathSpace.Moore.Replacement.Transport
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
+import TauCeti.Topology.ComplexProjectiveSpace.Hopf.ReplacementFiber
+import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Sphere2
+import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
+import TauCeti.Topology.PathSpace.Moore.Replacement.Transport
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Circle
+public import TauCeti.Topology.ComplexProjectiveSpace.Sphere2
+public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Basic
 
 /-!
 # The cohomology of the DG local system of a Hurewicz fibration

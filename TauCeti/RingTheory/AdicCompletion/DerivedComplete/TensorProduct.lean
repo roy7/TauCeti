@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.InternalHom.Adjunction
+import TauCeti.Algebra.Homology.DerivedCategory.InternalHom.Adjunction
 public import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivedTensorHom
 public import TauCeti.Algebra.Homology.ModuleCat.KFlat.RestrictScalars
 public import TauCeti.CategoryTheory.Adjunction.ReflectedBifunctor
-public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Localization
+import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Localization
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.RestrictScalars
 import TauCeti.Algebra.Homology.Monoidal.Linear
 import TauCeti.CategoryTheory.Linear.Endomorphism

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.TwistMap.DeviatesRight
-public import TauCeti.Topology.Instances.AddCircle.Annulus
+import TauCeti.Topology.Instances.AddCircle.Annulus
 import TauCeti.Order.Monotone.Basic
 
 /-!

@@ -7,10 +7,14 @@ module
 
 public import TauCeti.Geometry.Shimura.ShimuraData.Pure
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Basic
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.TotallyDisconnected
-public import TauCeti.Topology.Algebra.Group.ContinuousAut.CompactOpenSubgroup
-public import TauCeti.Topology.Algebra.PointTopology.Separation
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.TotallyDisconnected
+import TauCeti.Topology.Algebra.Group.ContinuousAut.CompactOpenSubgroup
+import TauCeti.Topology.Algebra.PointTopology.Separation
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+public import TauCeti.Topology.Algebra.Group.CompactOpenSubgroup
+public import TauCeti.Topology.Algebra.PointTopology.Group
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The category of levels of a pure Shimura datum

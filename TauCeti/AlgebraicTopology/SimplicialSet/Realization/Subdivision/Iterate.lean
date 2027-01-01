@@ -7,7 +7,18 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Subdivision.Nonsingular
 public import TauCeti.AlgebraicTopology.SimplicialSet.Subdivision.Nonsingular
-public import TauCeti.Topology.Homotopy.Homotopic.Rel
+import TauCeti.Topology.Homotopy.Homotopic.Rel
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Tactic.Bound
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Iterated barycentric realization of nonsingular simplicial sets

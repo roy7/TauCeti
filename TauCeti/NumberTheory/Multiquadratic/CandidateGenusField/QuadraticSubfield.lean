@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
-public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.QuadraticSubfield
+import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.QuadraticSubfield
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
 
 /-!
 # Quadratic subfields of the candidate genus field

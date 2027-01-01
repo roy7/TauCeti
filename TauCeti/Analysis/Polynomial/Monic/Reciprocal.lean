@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Monic.Normalization
-public import TauCeti.RingTheory.Polynomial.Resultant.Normalization
-public import TauCeti.RingTheory.Polynomial.Resultant.RootCoordinates
+import TauCeti.Analysis.Polynomial.Monic.Normalization
+import TauCeti.RingTheory.Polynomial.Resultant.Normalization
+import TauCeti.RingTheory.Polynomial.Resultant.RootCoordinates
 import Mathlib.Analysis.Analytic.Polynomial
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Monic preparation in reciprocal root coordinates

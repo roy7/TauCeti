@@ -10,6 +10,12 @@ public import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact
 import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+public import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
+public import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Algebra.Star.Unitary
+import Mathlib.MeasureTheory.Measure.Haar.Unique
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # The maximal compact subgroup `K_ε` is `U(p) × U(q)`

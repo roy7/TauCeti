@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Eisenstein.RamificationPolygon.Basic
+import TauCeti.NumberTheory.LocalField.Eisenstein.RamificationPolygon.Basic
 import TauCeti.NumberTheory.NewtonPolygon.LocalField
+public import TauCeti.NumberTheory.LocalField.Eisenstein.RamificationPolygon.Polynomial
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
+public import TauCeti.NumberTheory.LocalField.Monogenic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Rams of an Eisenstein extension

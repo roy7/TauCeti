@@ -5,10 +5,11 @@ Authors: Bastiaan J Braams
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Complex.Arg
+import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 public import Mathlib.Analysis.Normed.Module.Convex
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.Complex.SlitPlane
+public import Mathlib.Analysis.SpecialFunctions.Complex.Arg
 
 /-!
 # Slit-plane bounds for cubic transformations

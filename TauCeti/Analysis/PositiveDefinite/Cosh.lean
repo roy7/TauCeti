@@ -11,6 +11,7 @@ import TauCeti.Analysis.Bochner.CharFun.PositiveDefinite
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.EulerCosineProd
 import TauCeti.Probability.Distributions.Laplace.Basic
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Positive definiteness of hyperbolic cosine quotients

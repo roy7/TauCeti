@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent.Riemannian
+import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent.Riemannian
 import TauCeti.Analysis.Distribution.Flat.Simplex.Boundary
 import TauCeti.Analysis.Distribution.Flat.Simplex.Pushforward
+public import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent
+import TauCeti.Analysis.Distribution.Support
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Boundary of chart-local simplex currents

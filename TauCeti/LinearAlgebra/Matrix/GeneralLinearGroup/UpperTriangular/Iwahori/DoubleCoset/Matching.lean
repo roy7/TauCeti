@@ -10,7 +10,7 @@ public import Mathlib.GroupTheory.DoubleCoset
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 public import Mathlib.Topology.Algebra.Valued.ValuationTopology
 public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Valuation
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Valuation
 
 import Mathlib.LinearAlgebra.Lagrange
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Diagonal
@@ -20,6 +20,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.D
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.TwistedConjugacy
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Iwahori
 import TauCeti.RingTheory.Valuation.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
 
 /-!
 # Pro-`p` Iwahori double-coset matching polynomials

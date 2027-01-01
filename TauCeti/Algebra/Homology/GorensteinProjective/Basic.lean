@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
-public import TauCeti.CategoryTheory.Exact.ExtensionClosed
+import TauCeti.CategoryTheory.Exact.ExtensionClosed
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import Mathlib.RingTheory.Noetherian.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The additive category of Gorenstein-projective modules

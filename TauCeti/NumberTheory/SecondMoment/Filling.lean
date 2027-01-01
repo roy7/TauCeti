@@ -8,10 +8,10 @@ module
 public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
 public import Mathlib.RingTheory.DedekindDomain.Different
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.System
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
+import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
-public import TauCeti.NumberTheory.NumberField.CMType.Basic
+import TauCeti.NumberTheory.NumberField.CMType.Basic
 public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
 import TauCeti.NumberTheory.NumberField.Discriminant.RootDiscr
 import TauCeti.RingTheory.DedekindDomain.Different.Basic

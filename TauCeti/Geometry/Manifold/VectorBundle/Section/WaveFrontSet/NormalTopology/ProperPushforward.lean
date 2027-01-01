@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Pushforward
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Pushforward
 import TauCeti.Analysis.Normed.Module.Cone
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Density
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Pushforward
+public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Pushforward
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Pushforward
+import TauCeti.Analysis.Distribution.Gluing
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the pushforward of distribution densities along a map proper on a fixed support

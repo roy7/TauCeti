@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Coadjoint.Height
-public import TauCeti.Algebra.Lie.InvariantForm.RootPlane
+import TauCeti.Algebra.Lie.InvariantForm.RootPlane
 import Mathlib.Algebra.Module.Submodule.Union
 import TauCeti.Algebra.Lie.MaximalCommuting
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Root-plane decompositions from maximal abelian subspaces

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Comparison
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.AllDegrees
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The two Shapiro maps agree on compact groups

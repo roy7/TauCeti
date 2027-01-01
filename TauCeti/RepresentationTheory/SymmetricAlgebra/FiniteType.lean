@@ -11,6 +11,7 @@ import Mathlib.Data.Set.Finite.List
 import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Reynolds
 import TauCeti.RingTheory.Invariant.FiniteType
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Noether finiteness for the invariants of a finite linear group

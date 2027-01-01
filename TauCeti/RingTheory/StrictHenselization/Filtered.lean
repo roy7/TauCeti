@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.StrictHenselization.Neighbourhood
-public import TauCeti.RingTheory.Unramified.Diagonal
+import TauCeti.RingTheory.Unramified.Diagonal
 public import Mathlib.CategoryTheory.Filtered.Basic
 
 import TauCeti.RingTheory.Etale.Basic

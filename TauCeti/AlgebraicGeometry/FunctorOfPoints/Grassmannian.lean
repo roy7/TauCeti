@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.LocallyRepresentable.Basic
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Subfunctor
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Subfunctor
 public import TauCeti.CategoryTheory.Subfunctor.Basic
-public import TauCeti.RingTheory.Grassmannian.Chart.Locus
-public import TauCeti.RingTheory.Grassmannian.Localization
+import TauCeti.RingTheory.Grassmannian.Chart.Locus
+import TauCeti.RingTheory.Grassmannian.Localization
+public import TauCeti.RingTheory.Grassmannian.Chart.Basic
 
 /-!
 # The Grassmannian as a functor on the affine site

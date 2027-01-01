@@ -11,6 +11,7 @@ import TauCeti.QuantumGroups.HalfAlgebra.Serre.Strings
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
 import TauCeti.RingTheory.GradedAlgebra.Basic
+import TauCeti.QuantumGroups.HalfAlgebra.Serre.Decomposition
 
 /-!
 # Least-height vectors in the Serre kernel

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.PiTopology
-public import TauCeti.Algebra.Ring.QPochhammer.Basic
+import TauCeti.Algebra.Ring.QPochhammer.Basic
 public import TauCeti.RingTheory.Polynomial.Monic.Irreducible
-public import TauCeti.RingTheory.PowerSeries.Expand
+import TauCeti.RingTheory.PowerSeries.Expand
 public import TauCeti.RingTheory.QCalculus.Series
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
@@ -16,6 +16,8 @@ import TauCeti.LinearAlgebra.Matrix.Charpoly.Card
 import TauCeti.RingTheory.Polynomial.Monic.EulerProduct
 import TauCeti.RingTheory.Polynomial.Monic.Multiplicative
 import TauCeti.SetTheory.Cardinal.Finite
+public import Mathlib.RingTheory.PowerSeries.Expand
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The cycle index of the matrix algebra at size weights

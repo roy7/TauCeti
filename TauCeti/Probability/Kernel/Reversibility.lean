@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.Invariance
-public import TauCeti.Probability.Kernel.Posterior
+import TauCeti.Probability.Kernel.Invariance
+import TauCeti.Probability.Kernel.Posterior
+public import Mathlib.Probability.Kernel.Posterior
+public import Mathlib.Probability.Kernel.Invariance
 
 /-!
 # Reversibility and posterior kernels

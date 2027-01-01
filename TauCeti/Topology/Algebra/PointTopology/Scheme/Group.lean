@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.Points
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
-public import TauCeti.AlgebraicGeometry.GroupScheme.Reduction
+import TauCeti.AlgebraicGeometry.GroupScheme.Reduction
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # The group of points of a group scheme

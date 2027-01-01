@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.IsotypicBlock.Isotypic
+import TauCeti.RepresentationTheory.Compact.IsotypicBlock.Isotypic
 public import TauCeti.RepresentationTheory.Compact.Character.Isotypic.Basic
+public import TauCeti.RepresentationTheory.Compact.IsotypicBlock.Basic
 
 /-!
 # Strong character averages are the Peter–Weyl projections

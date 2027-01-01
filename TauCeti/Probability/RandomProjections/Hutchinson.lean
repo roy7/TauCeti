@@ -6,7 +6,7 @@ Authors: Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Rademacher.Basic
-public import TauCeti.Probability.Independence.Integration
+import TauCeti.Probability.Independence.Integration
 import TauCeti.Probability.Moments.QuadraticForm.SecondMoment
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.Analysis.Matrix.DotProduct

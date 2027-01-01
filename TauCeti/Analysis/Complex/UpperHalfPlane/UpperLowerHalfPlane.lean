@@ -14,6 +14,7 @@ public import TauCeti.Analysis.SpecialFunctions.Trigonometric.MatrixFinTwo.Basic
 public import TauCeti.Topology.ConnectedComponents
 import Mathlib.Analysis.Complex.UpperHalfPlane.ProperAction
 import Mathlib.Analysis.SpecialFunctions.Complex.Arg
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Möbius action of `GL(2, ℝ)` on `ℍ^± = ℂ ∖ ℝ`

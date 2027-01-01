@@ -5,7 +5,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Hom.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Hom.Basic
+public import Mathlib.AlgebraicGeometry.Fiber
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Line-bundle functionals on residue-field fibres

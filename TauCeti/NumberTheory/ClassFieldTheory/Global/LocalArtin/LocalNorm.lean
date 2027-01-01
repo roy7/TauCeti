@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Semilocal
+import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Semilocal
 public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.LocalNorm
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.FinitePlace
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.InfinitePlace
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Local norms and the local Artin symbol

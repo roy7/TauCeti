@@ -11,6 +11,8 @@ import TauCeti.FieldTheory.Finite.Card
 import TauCeti.FieldTheory.Finite.LinearPow
 import TauCeti.Algebra.Polynomial.XPow.Span
 import TauCeti.Algebra.Polynomial.Eval.Degree
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The linear polynomials over a finite field

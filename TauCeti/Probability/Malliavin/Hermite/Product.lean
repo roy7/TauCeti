@@ -11,6 +11,7 @@ public import TauCeti.Probability.Distributions.Gaussian.Hermite.Pi.Pullback
 public import TauCeti.Probability.Malliavin.Isonormal
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Hermite products of an isonormal Gaussian process

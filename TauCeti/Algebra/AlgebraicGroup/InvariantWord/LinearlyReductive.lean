@@ -23,6 +23,7 @@ import TauCeti.GroupTheory.CrossedCocycle.FreeGroup.Functor
 import TauCeti.GroupTheory.CrossedCocycle.Restriction.CoordinateRing
 import TauCeti.LinearAlgebra.Dual.BaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 
 /-!
 # The invariant word algebra of a linearly reductive group

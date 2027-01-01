@@ -19,6 +19,7 @@ import TauCeti.Probability.BrownianMotion.Predictable
 import TauCeti.Probability.Finance.SimpleStrategy.Energy
 import TauCeti.Probability.Martingale.ContinuousLimit
 import TauCeti.Probability.Martingale.MaximalInequality.Lp
+import TauCeti.MeasureTheory.Constructions.BorelSpace.RightContinuous
 
 /-!
 # Existence of the Itô integral for square-integrable integrands and the Itô isometry

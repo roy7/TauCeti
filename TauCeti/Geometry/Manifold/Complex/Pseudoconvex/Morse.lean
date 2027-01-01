@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.Pseudoconvex.Strong
-public import TauCeti.Geometry.Manifold.Complex.SquaredDistance
+import TauCeti.Geometry.Manifold.Complex.Pseudoconvex.Strong
+import TauCeti.Geometry.Manifold.Complex.SquaredDistance
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
-public import TauCeti.Geometry.Manifold.Morse.Generic.Strong
+import TauCeti.Geometry.Manifold.Morse.Generic.Strong
 import TauCeti.Algebra.Order.Group.Bounds
 import TauCeti.Topology.Maps.Proper.Basic
 import TauCeti.Topology.Maps.Proper.Metric
+public import TauCeti.Geometry.Manifold.Complex.LeviForm
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Strong
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Morse approximation of pseudoconvex functions and exhaustions

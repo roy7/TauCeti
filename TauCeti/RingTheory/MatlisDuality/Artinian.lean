@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MatlisDuality.Endomorphism
-public import TauCeti.RingTheory.AdicCompletion.Noetherian
-public import TauCeti.RingTheory.Artinian.Module
+import TauCeti.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Artinian.Module
+public import TauCeti.Algebra.Module.Torsion.ResidueField
+import TauCeti.Algebra.Module.Injective.Cogenerator.LocalRing
 
 /-!
 # Artinian modules and their Matlis duals

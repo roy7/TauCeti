@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
+import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 public import TauCeti.Geometry.Symplectic.Cayley.Smooth
-public import TauCeti.Geometry.Symplectic.ExistsCompatible
+import TauCeti.Geometry.Symplectic.ExistsCompatible
 public import Mathlib.Topology.Homotopy.Contractible
 import TauCeti.Topology.Homotopy.DeformationRetract
 import TauCeti.Topology.UnitInterval
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The tame and compatible complex structures form contractible spaces

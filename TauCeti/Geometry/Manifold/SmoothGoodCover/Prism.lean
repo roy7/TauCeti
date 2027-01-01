@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.SmoothGoodCover.Basic
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Topology.LocallyFinite.Basic
+import Mathlib.Geometry.Manifold.Algebra.Structures
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Smooth good covers of products and of prisms `M × [a, b]`

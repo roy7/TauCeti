@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Set.PowersetCard
-public import TauCeti.InformationTheory.Coding.EuclideanDual
+import TauCeti.Data.Set.PowersetCard
+import TauCeti.InformationTheory.Coding.EuclideanDual
 public import TauCeti.LinearAlgebra.ExteriorPower.LinearForms
 
 import TauCeti.LinearAlgebra.Dual.Lemmas

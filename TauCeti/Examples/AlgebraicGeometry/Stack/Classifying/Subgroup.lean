@@ -7,6 +7,37 @@ module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import TauCeti.AlgebraicGeometry.Stack.Classifying.ContinuousMap
+import Mathlib.Data.EReal.Inv
+import TauCeti.CategoryTheory.Sites.GroupoidObject.ActionHom
+import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.LocalEquivalence
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.FullyFaithful
+import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Composition
+import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.TwoFiberProduct
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.Equivalence
+import TauCeti.CategoryTheory.Sites.Descent.Gerbe.LocalCovers
+import TauCeti.CategoryTheory.Sites.Descent.Over
+import TauCeti.CategoryTheory.Comma.Over.IteratedSlice
+import TauCeti.CategoryTheory.Sites.CoverPreserving
+import TauCeti.CategoryTheory.Sites.Descent.LocalImage
+import TauCeti.CategoryTheory.Sites.Descent.TwoFiberProduct
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Equivalence
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Groupoid
+import TauCeti.CategoryTheory.Sites.Precoverage
+import TauCeti.CategoryTheory.Aut.Conjugation
+import TauCeti.CategoryTheory.Center.Basic
+import TauCeti.CategoryTheory.Sites.Sieves.Basic
+import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
+import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.CategoryTheory.Sites.LocallyBijective
+import TauCeti.Topology.Spectral.SpectralMap
+import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.Algebra.Group.Prod
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # `BH ⟶ BG` is not a relative gerbe for a proper subgroup `H` of `G`

@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Resolution
-public import TauCeti.AlgebraicGeometry.Cohomology.Flasque
+import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Resolution
+import TauCeti.AlgebraicGeometry.Cohomology.Flasque
 public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 import TauCeti.AlgebraicGeometry.Cohomology.InjectiveResolution
+public import TauCeti.AlgebraicGeometry.Cohomology.Pullback
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
+public import TauCeti.Algebra.Homology.Single.Kernel
+public import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+public import TauCeti.CategoryTheory.Sites.Limits
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cohomology of an open as cohomology of the open subscheme

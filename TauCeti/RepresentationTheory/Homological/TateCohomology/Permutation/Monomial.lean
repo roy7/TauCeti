@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.DirectSum.Module
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Linear
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Linear
 public import TauCeti.RepresentationTheory.Rep.MonomialBasis
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.GroupTheory.GroupAction.Free
 import TauCeti.LinearAlgebra.End.DiagonalAction
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
+public import Mathlib.RepresentationTheory.Coinduced
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tate cohomology of monomial representations: free orbits do not contribute

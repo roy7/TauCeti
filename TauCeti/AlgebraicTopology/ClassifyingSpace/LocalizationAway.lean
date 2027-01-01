@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.LocalizationAway
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
+import TauCeti.RepresentationTheory.Homological.GroupHomology.LocalizationAway
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.RingTheory.Localization.Away.Basic
 
 /-!
 # The homology of the classifying space of `ℤ[1/m]`

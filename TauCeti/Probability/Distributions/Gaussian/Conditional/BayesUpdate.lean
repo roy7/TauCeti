@@ -15,6 +15,7 @@ import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Probability.Distributions.Gaussian.Sum.Multivariate
 import TauCeti.Probability.Kernel.Randomization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The isotropic Gaussian Bayes update

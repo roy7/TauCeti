@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.End.MonodromyFiltration.Grading
+import TauCeti.LinearAlgebra.End.MonodromyFiltration.Grading
 public import TauCeti.NumberTheory.WeilNumber.Weight.IotaDecomposition
 public import TauCeti.RepresentationTheory.IotaBounded.Basic
 public import TauCeti.RepresentationTheory.Langlands.ArthurHom.Nilpotent
@@ -14,6 +14,7 @@ import Mathlib.LinearAlgebra.Eigenspace.Charpoly
 import Mathlib.LinearAlgebra.Eigenspace.Semisimple
 import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
 import TauCeti.RepresentationTheory.Langlands.ArthurHom.Weights
+import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # The Weil–Deligne parameter of a homomorphism from `W × SL₂`

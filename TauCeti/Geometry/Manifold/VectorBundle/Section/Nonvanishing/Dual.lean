@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.DoubleDual.Line
-public import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+import TauCeti.Geometry.Manifold.VectorBundle.DoubleDual.Line
+import TauCeti.Geometry.Manifold.VectorBundle.Trivial
 import Mathlib.RingTheory.SimpleModule.Rank
 import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
+public import Mathlib.Topology.VectorBundle.Hom
+public import Mathlib.Geometry.Manifold.VectorBundle.Basic
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Nowhere-vanishing sections of a line bundle and of its dual

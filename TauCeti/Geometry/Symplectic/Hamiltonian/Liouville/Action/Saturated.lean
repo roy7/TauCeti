@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Integrable
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Chart
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Chart
 import TauCeti.Topology.ConnectedComponents
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Neighborhood
+public import TauCeti.Geometry.Manifold.Flow.Complete
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Saturated neighbourhoods of a compact regular Liouville torus

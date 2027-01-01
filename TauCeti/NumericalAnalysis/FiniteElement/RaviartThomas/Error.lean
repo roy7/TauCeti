@@ -13,6 +13,10 @@ import TauCeti.Analysis.PDE.EnergyForm.L2
 import TauCeti.MeasureTheory.Function.L2Space.Integral
 import TauCeti.NumericalAnalysis.FiniteElement.PolynomialNorm
 import TauCeti.NumericalAnalysis.Galerkin.QuasiOptimality
+import TauCeti.Analysis.PDE.EnergyForm.Measurability
+import TauCeti.MeasureTheory.Function.Holder
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Flux and pressure comparison for the mixed Poisson method

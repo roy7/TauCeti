@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Determinant.Projective.MatrixAlgebra
+import TauCeti.LinearAlgebra.Determinant.Projective.MatrixAlgebra
 public import TauCeti.RingTheory.Grassmannian.DeterminantLocus
-public import TauCeti.RingTheory.Grassmannian.Pi
+import TauCeti.RingTheory.Grassmannian.Pi
 
 import TauCeti.LinearAlgebra.Matrix.Module.Submodule
 import TauCeti.LinearAlgebra.Submodule.Pi.Coordinate
+import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.Matrix.Module
 
 /-!
 # Grassmannian points stable under a product of matrix algebras

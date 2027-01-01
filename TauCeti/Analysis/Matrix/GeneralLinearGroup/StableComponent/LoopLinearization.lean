@@ -15,6 +15,7 @@ import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.CompanionPencil
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Flatten
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.StableComponent.Flatten
 import TauCeti.Topology.ContinuousMap.Algebra
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Linearization of invertible loops

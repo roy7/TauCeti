@@ -18,6 +18,9 @@ import TauCeti.NumberTheory.Padics.Exp.Disc
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.Length.Determinant
 import TauCeti.RingTheory.Valuation.AddValuation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.Henselian
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # Centres for the cokernel lengths of cyclotomic twists

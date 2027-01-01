@@ -5,8 +5,19 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Cohomology.HighDegree.Family
-public import TauCeti.AlgebraicGeometry.Curves.Degree.Twist
+import TauCeti.AlgebraicGeometry.Curves.Cohomology.HighDegree.Family
+import TauCeti.AlgebraicGeometry.Curves.Degree.Twist
+public import TauCeti.AlgebraicGeometry.Cohomology.BaseChange.Canonical
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+public import TauCeti.AlgebraicGeometry.LineBundle.Power
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # High-degree twists of line-bundle families

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.ExchangeMatrix.Grading
-public import TauCeti.Algebra.Cluster.Seed.Homogeneous
+import TauCeti.Algebra.Cluster.Seed.Homogeneous
+public import TauCeti.Algebra.Cluster.Seed.Mutation
+public import TauCeti.Algebra.Cluster.BasedChart.Grading
+import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # Seed gradings and homogeneous polynomial exchanges

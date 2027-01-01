@@ -11,7 +11,7 @@ public import Mathlib.Topology.Maps.Proper.Basic
 public import Mathlib.Topology.Sets.BaseChangeNhds
 public import Mathlib.Topology.Sets.Compacts
 public import Mathlib.Topology.Compactness.LocallyCompact
-public import TauCeti.Topology.Sets.Opens
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Images and preimages of compact sets

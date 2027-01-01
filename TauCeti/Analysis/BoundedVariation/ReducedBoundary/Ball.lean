@@ -13,6 +13,7 @@ import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Covering.EssentialBoundary.Ball
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # The reduced boundary of a ball

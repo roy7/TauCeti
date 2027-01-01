@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Integrated
-public import TauCeti.Analysis.CStarAlgebra.Representation.HilbertSum
-public import TauCeti.Analysis.Normed.Lp.Basic
-public import TauCeti.Analysis.Normed.Lp.Map
+import TauCeti.Analysis.CStarAlgebra.Representation.HilbertSum
+import TauCeti.Analysis.Normed.Lp.Basic
+import TauCeti.Analysis.Normed.Lp.Map
 public import TauCeti.RepresentationTheory.Continuous.Unitary.HilbertSum
+public import Mathlib.Analysis.Normed.Lp.lpHolder
+public import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Hilbert direct sums of covariant representations

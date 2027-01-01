@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.IntegralNullVector
-public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Recognition
+import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.IntegralNullVector
+import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Recognition
+public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Integral matrices with a positive null vector are negative affine Cartan matrices

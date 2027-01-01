@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Group.Quotient
-public import TauCeti.Algebra.Lie.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.Action
+import TauCeti.Algebra.Lie.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.AlgebraicTopology.UniversalCover.Countable
-public import TauCeti.Geometry.Lie.Adjoint.Compact
-public import TauCeti.Geometry.Lie.UniversalCover.Compact
-public import TauCeti.Geometry.Lie.UniversalCover.Splitting
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
-public import TauCeti.Topology.Algebra.Group.Covering
+import TauCeti.Geometry.Lie.Adjoint.Compact
+import TauCeti.Geometry.Lie.UniversalCover.Compact
+import TauCeti.Geometry.Lie.UniversalCover.Splitting
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
+import TauCeti.Topology.Algebra.Group.Covering
+import TauCeti.Geometry.Lie.UniversalCover
+public import TauCeti.Geometry.Manifold.Instances.UniversalCover
+public import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
+public import Mathlib.Algebra.Lie.Solvable
 
 /-!
 # The semisimple factor of a simply connected cover of a compact group is compact

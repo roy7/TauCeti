@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.TracePairing.Basic
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Order
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Trace pairings and the order of `K₀`

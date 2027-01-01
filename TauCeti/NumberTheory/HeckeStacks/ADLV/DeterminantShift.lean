@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ProjectiveLattice
-public import TauCeti.NumberTheory.HeckeStacks.ADLV.Framing
+import TauCeti.Algebra.Module.ProjectiveLattice
+import TauCeti.NumberTheory.HeckeStacks.ADLV.Framing
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Superbasic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ValuationSubring
+import TauCeti.NumberTheory.HeckeStacks.ADLV.HodgeType
 
 /-!
 # The determinant components of the superbasic locus

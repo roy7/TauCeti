@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Affine
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Affine
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InfinityPlace.Basic
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Degree
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Compatibility of the class-group point map with places

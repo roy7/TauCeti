@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.BilinearForm.Lagrangian.Leray.Reduction
 public import TauCeti.RepresentationTheory.ClassicalGroups.Symplectic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks for the Leray quadratic form

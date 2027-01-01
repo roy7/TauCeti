@@ -8,9 +8,9 @@ module
 public import TauCeti.Algebra.Homology.SpectralSequence.Bounded
 public import TauCeti.Algebra.Homology.SpectralSequence.Comparison
 public import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Basic
-public import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
-public import TauCeti.Algebra.Homology.SpectralSequence.NextPage
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+import TauCeti.Algebra.Homology.SpectralSequence.NextPage
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 public import TauCeti.CategoryTheory.Filtration.Concentrated
 
 /-!

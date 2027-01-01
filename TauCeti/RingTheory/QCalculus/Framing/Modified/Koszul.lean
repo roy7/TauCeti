@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.KoszulComplex.Twist
+import TauCeti.RingTheory.KoszulComplex.Twist
 public import TauCeti.RingTheory.QCalculus.Framing.Modified
+public import TauCeti.RingTheory.KoszulComplex.CochainComplex
 
 /-!
 # The Koszul complex of a modified `q`-framing

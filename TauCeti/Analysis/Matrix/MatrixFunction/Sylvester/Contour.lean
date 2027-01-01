@@ -12,6 +12,8 @@ import Mathlib.FieldTheory.IsAlgClosed.Spectrum
 import TauCeti.Analysis.Matrix.MatrixFunction.Sylvester.Cycle
 import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Cycle
 import TauCeti.LinearAlgebra.Matrix.Resolvent
+import TauCeti.Analysis.Contour.Cycle.Circle
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The contour solution of the Sylvester equation

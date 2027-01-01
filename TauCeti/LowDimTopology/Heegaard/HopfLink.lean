@@ -14,6 +14,7 @@ import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Qify
 import TauCeti.GroupTheory.Perm.Fin
 import TauCeti.RingTheory.MvPolynomial.Prime
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The genus-zero Heegaard diagram of the Hopf link

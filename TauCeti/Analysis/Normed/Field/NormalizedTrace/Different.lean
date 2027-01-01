@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Valuation.Discrete.NormalizedTrace
+import TauCeti.RingTheory.Valuation.Discrete.NormalizedTrace
 public import TauCeti.RingTheory.Valuation.Spectral
+public import Mathlib.FieldTheory.NormalizedTrace
+public import TauCeti.RingTheory.Valuation.Ramification.Idx
+public import Mathlib.RingTheory.DedekindDomain.Different
+public import TauCeti.RingTheory.Valuation.ValuationSubring
 
 /-!
 # Spectral norm bounds for normalized traces from the different

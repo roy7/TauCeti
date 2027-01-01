@@ -17,6 +17,7 @@ import TauCeti.NumberTheory.GaussSum.Basic
 import TauCeti.NumberTheory.MulChar.Real
 import TauCeti.RingTheory.Ideal.Span.Basic
 import TauCeti.Topology.Algebra.Ring.Subring
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The tame local Gauss sum

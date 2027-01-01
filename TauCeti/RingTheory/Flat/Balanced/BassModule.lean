@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Algebra.Module.BassModule
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Bass
-public import TauCeti.RingTheory.Flat.Balanced.SingleObj
+import TauCeti.RingTheory.Flat.Balanced.SingleObj
 
 import TauCeti.CategoryTheory.SingleObj
+public import TauCeti.RingTheory.Flat.Balanced.Basic
+public import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Bass's module is flat, and projective only under a chain condition

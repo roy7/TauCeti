@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.CompositionFactors
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.CompositionFactors
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.SimplePairing
 public import TauCeti.Algebra.Category.GradedModuleCat.ChainConditions
+public import TauCeti.CategoryTheory.Abelian.Subobject.JordanHolder
 
 /-!
 # Composition factors of the graded projectives of primitive idempotents

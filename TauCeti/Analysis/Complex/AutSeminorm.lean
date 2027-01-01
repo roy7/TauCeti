@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm
+import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm
+public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
 
 /-!
 # The seminorm of an automorphism of `ℂ`

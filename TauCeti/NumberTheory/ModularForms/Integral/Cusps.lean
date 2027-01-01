@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Integral.Basic
-public import TauCeti.NumberTheory.ModularForms.Integral.BoundedDenominators
+import TauCeti.NumberTheory.ModularForms.Integral.BoundedDenominators
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.GaloisConjugate
 import TauCeti.NumberTheory.ModularForms.CuspComplementDescent
 import TauCeti.Algebra.Module.Torsion.Basic
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Coefficient fields and denominators at every cusp

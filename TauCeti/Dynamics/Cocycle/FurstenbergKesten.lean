@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Dynamics.Ergodic.Ergodic
 public import TauCeti.Dynamics.Cocycle.LyapunovExponent
-public import TauCeti.Dynamics.Cocycle.VolumeGrowth
+import TauCeti.Dynamics.Cocycle.VolumeGrowth
 import Mathlib.Dynamics.Ergodic.Function
 import TauCeti.Dynamics.BirkhoffSum.Integrable
 import TauCeti.Probability.Ergodic.Kingman
+import TauCeti.Dynamics.Cocycle.Measure
 
 /-!
 # The Furstenberg–Kesten theorem

@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
-public import TauCeti.CategoryTheory.Abelian.Injective.SimpleSocle
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Support
+import TauCeti.CategoryTheory.Abelian.Injective.SimpleSocle
+import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Support
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Basic
+import TauCeti.Algebra.Module.Injective.Envelope.ModuleCat
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Maps between proper costandards

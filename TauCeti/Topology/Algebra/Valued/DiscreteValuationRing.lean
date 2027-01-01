@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Polynomial.Roots
 public import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 public import Mathlib.Topology.Algebra.Valued.LocallyCompact
-public import TauCeti.Topology.Algebra.Valued.Integer
+import TauCeti.Topology.Algebra.Valued.Integer
 import Mathlib.RingTheory.Valuation.Discrete.RankOne
 
 /-!

@@ -7,7 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Continuous.Character
 public import TauCeti.RepresentationTheory.Continuous.Square.Basic
-public import TauCeti.RepresentationTheory.Tensor.Square
+import TauCeti.RepresentationTheory.Tensor.Square
+public import TauCeti.RepresentationTheory.ExteriorPower
+public import TauCeti.RepresentationTheory.SymmetricPower
 
 /-!
 # The characters of the two squares of a continuous representation

@@ -8,7 +8,9 @@ module
 public import TauCeti.Dynamics.Ergodic.Action.Koopman
 public import TauCeti.Analysis.Semigroups.Group.Eigenspace
 public import Mathlib.Dynamics.Ergodic.Action.Basic
-public import TauCeti.MeasureTheory.Group.ErgodicExtreme
+import TauCeti.MeasureTheory.Group.ErgodicExtreme
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Measurable eigenfunctions of an ergodic action of `ℝ`

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Algebra.Hom
-public import TauCeti.Algebra.Group.Action.Opposite
+import TauCeti.Algebra.Group.Action.Opposite
 
 /-!
 # Scalar actions on linear maps

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpectralMeasure.ConjugateGradient.LowerBound
+import TauCeti.Analysis.Matrix.SpectralMeasure.ConjugateGradient.LowerBound
 import Mathlib.Tactic.NormNum
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Analysis.Matrix.SpectralMeasure.Vector.Diagonal
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+public import TauCeti.Analysis.Matrix.IterativeMethods.ConjugateGradient
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Vector
+public import TauCeti.Analysis.Polynomial.LebesgueConstant
 
 /-!
 # Checks for the lower bound for Krylov methods

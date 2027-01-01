@@ -9,13 +9,14 @@ public import Mathlib.LinearAlgebra.Vandermonde
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 public import TauCeti.Algebra.MvPolynomial.HasseDeriv.Basic
-public import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.LinearAlgebra.Determinant.Basic
 import Mathlib.RingTheory.MvPolynomial.Tower
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.GroupTheory.Perm.FiberSubgroup
 import TauCeti.LinearAlgebra.Matrix.CornerMinor
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Alternants

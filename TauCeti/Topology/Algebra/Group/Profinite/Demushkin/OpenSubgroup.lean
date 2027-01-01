@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.OpenSubgroup
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Duality.Twisted
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Finite
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomologicalDimension
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.EulerCharacteristic.ThreeTerm
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Duality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.OpenSubgroup
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Duality.Twisted
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Finite
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomologicalDimension
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.EulerCharacteristic.ThreeTerm
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Duality
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteCohomology
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Duality.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Equiv
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.ZMod
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Cup
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomFp
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Open subgroups of Demushkin groups

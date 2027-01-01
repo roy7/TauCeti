@@ -9,7 +9,7 @@ public import TauCeti.Algebra.Ring.NegOnePow
 public import Mathlib.Data.Fin.VecNotation
 import Mathlib.Data.Fin.Tuple.Reflection
 public import TauCeti.LinearAlgebra.Graded.Multilinear
-public import TauCeti.Data.List.ProdOfFn
+import TauCeti.Data.List.ProdOfFn
 public import TauCeti.Data.Nat.SeqBlock
 
 /-!

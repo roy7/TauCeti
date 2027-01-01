@@ -6,15 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.Fredholm.CompactPerturbation
-public import TauCeti.Analysis.Fredholm.Prod
+import TauCeti.Analysis.Fredholm.CompactPerturbation
+import TauCeti.Analysis.Fredholm.Prod
 public import Mathlib.Topology.Algebra.Module.Equiv.Submodule
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.IdempotentRange
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.IdempotentRange
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Range
 
 import TauCeti.Algebra.Ring.Commutator
 import TauCeti.Analysis.Normed.Operator.ApproximateInverse
 import TauCeti.Analysis.Normed.Operator.Compact.Basic
+import TauCeti.Analysis.Fredholm.Basic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import TauCeti.Analysis.Normed.Lp.ProdLp
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Compressions of operators between ranges of idempotents

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.Field
+import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.Field
 public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.QuotientGroup
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
 import TauCeti.CategoryTheory.Comma.Over
+public import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.MultiplicativeType
+import TauCeti.Algebra.HopfAlgebra.GroupLike.FiniteGeneration
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Quotients of diagonalizable group schemes

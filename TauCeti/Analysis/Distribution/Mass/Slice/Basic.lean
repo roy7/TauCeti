@@ -13,6 +13,8 @@ import TauCeti.Analysis.Calculus.BumpFunction.SmoothApprox.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Basic
 import TauCeti.Analysis.Normed.Module.Alternating.SecondCountable
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
+import TauCeti.Analysis.Distribution.Mass.SmulLeft
+import TauCeti.Analysis.Distribution.Support
 
 /-!
 # Slicing currents by a function

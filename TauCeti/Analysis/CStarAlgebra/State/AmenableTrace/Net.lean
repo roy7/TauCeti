@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.CStarAlgebra.State.AmenableTrace.Basic
 import Mathlib.Topology.MetricSpace.UniformConvergence
 import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.AsymptoticDomain
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Nets and sequences of approximants for amenable traces

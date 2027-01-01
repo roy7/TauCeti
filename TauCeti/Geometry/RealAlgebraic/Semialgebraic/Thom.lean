@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Thom.Roots
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.RootCount
-public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Thom
+import TauCeti.Algebra.Polynomial.Thom.Roots
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.RootCount
+import TauCeti.Geometry.RealAlgebraic.SignDetermination.Thom
 import TauCeti.Algebra.MvPolynomial.Rename
 import TauCeti.FieldTheory.RealClosure.AbstractRolle
 import TauCeti.Geometry.RealAlgebraic.SignDetermination.Specialization
 import TauCeti.RingTheory.Polynomial.Subresultant.TarskiQuery
+public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Defs
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Semialgebraic Thom encodings and ordered-root regions in polynomial families

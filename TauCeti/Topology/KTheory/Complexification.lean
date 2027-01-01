@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.KTheory.CoordinateFunctor.Ring
+import TauCeti.Topology.KTheory.CoordinateFunctor.Ring
 public import TauCeti.Topology.KTheory.Realification
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Complexification
+public import TauCeti.Topology.KTheory.CoordinateFunctor
+public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
 
 /-!
 # Complexification on topological `K⁰`

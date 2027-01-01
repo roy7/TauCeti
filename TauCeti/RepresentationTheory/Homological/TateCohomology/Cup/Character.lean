@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Algebra.AddCircle
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Character
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Connecting.GroupHomology
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Connecting.LowDegree
 import TauCeti.RepresentationTheory.Coinduced
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+public import TauCeti.RepresentationTheory.Rep.TensorShortExact
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The low-degree Tate pairing with a character class

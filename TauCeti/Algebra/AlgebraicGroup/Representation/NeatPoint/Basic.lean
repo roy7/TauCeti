@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Eigenvalue
+import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Eigenvalue
 public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Basic
 public import TauCeti.LinearAlgebra.GeneralLinearGroup.Neat
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.GroupTheory.Finiteness
 import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
+import Mathlib.LinearAlgebra.Eigenspace.Minpoly
+public import Mathlib.RingTheory.TensorProduct.Free
 
 /-!
 # Neat points of an affine group

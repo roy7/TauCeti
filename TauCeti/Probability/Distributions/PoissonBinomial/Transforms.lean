@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Moments.IntegrableExpMul
-public import TauCeti.Probability.Distributions.PoissonBinomial.Moments
+import TauCeti.Probability.Distributions.PoissonBinomial.Moments
 import TauCeti.Probability.Distributions.Bernoulli.Basic
+public import TauCeti.Probability.Distributions.PoissonBinomial.Basic
+import Mathlib.Probability.Independence.CharacteristicFunction
 
 /-!
 # Transforms of the Poisson-binomial distribution

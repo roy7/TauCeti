@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.LinearSystem
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Pencil
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.LinearSystem
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Pencil
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Coordinate.Point
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
 
 /-!
 # Pencils through an effective Cartier divisor

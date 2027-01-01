@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.BigOperators.Intervals
 public import Mathlib.Data.Nat.Factorial.BigOperators
 public import TauCeti.Combinatorics.Young.Corner
+public import TauCeti.Combinatorics.Young.Diagram
 
 /-!
 # Hooks and hook lengths of a Young diagram

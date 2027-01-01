@@ -9,6 +9,8 @@ public import TauCeti.Examples.RepresentationTheory.BrauerNesbitt
 public import TauCeti.NumberTheory.GaloisRepresentation.ResidualHypotheses
 public import TauCeti.RepresentationTheory.Character.Twist
 import Mathlib.Algebra.CharP.Two
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Checks for the explicit local condition of Fouquet–Wan

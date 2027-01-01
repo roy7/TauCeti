@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.DG
-public import TauCeti.Algebra.Homology.AInfinity.Curved.Algebra
+import TauCeti.Algebra.Homology.AInfinity.Curved.Algebra
 public import TauCeti.Algebra.Homology.Curved.Algebra.Defs
 
 /-!

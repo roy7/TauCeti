@@ -5,10 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Polar.Basic
-public import TauCeti.Topology.IsLocalHomeomorph.CompactLifting
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Polar.Basic
+import TauCeti.Topology.IsLocalHomeomorph.CompactLifting
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Topology.IsLocalHomeomorph.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Lifting short curves through nonsingular exponential balls

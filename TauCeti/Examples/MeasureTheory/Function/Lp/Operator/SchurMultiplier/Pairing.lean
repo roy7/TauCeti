@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Examples.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Basic
 public import TauCeti.Examples.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Finite
-public import TauCeti.MeasureTheory.Function.Lp.Indicator
+import TauCeti.MeasureTheory.Function.Lp.Indicator
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Duality
 import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Pairing
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Examples: lower semicontinuity and trace duality of Schur multiplier norms

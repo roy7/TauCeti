@@ -11,6 +11,7 @@ public import TauCeti.LinearAlgebra.Matrix.Charpoly.Hyperbolic
 import TauCeti.Analysis.Normed.Operator.BoundedOrbit
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.Topology.Instances.AddCircle.UnitAddTorus.Lift
+import TauCeti.Topology.Instances.AddCircle.UnitAddTorus
 
 /-!
 # Topological conjugacies of hyperbolic toral automorphisms are affine

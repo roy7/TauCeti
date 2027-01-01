@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Curve.Jet
 public import TauCeti.Geometry.Manifold.FiberBundle.Jet.Trivial
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Curve jets as jets of coordinate sections

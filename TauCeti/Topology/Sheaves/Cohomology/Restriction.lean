@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Equivalence
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Over
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Equivalence
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Over
 public import TauCeti.Topology.Sheaves.Cohomology.Instances
-public import TauCeti.CategoryTheory.Abelian.RightDerived
+import TauCeti.CategoryTheory.Abelian.RightDerived
 public import TauCeti.Topology.Sheaves.ExtensionByZero
-public import TauCeti.Topology.Sheaves.Over
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
+import TauCeti.Topology.Sheaves.Over
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
+public import TauCeti.Algebra.Homology.HomologicalComplex.FunctorCategory
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
+public import Mathlib.CategoryTheory.Abelian.RightDerived
+public import TauCeti.CategoryTheory.Sites.Over.Basic
+public import TauCeti.CategoryTheory.Sites.Preadditive
+public import TauCeti.CategoryTheory.Sites.Limits
+public import TauCeti.CategoryTheory.Sites.GlobalSections
 
 /-!
 # Cohomology depends only on the restricted sheaf

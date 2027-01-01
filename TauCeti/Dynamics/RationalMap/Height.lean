@@ -8,7 +8,8 @@ module
 public import Mathlib.NumberTheory.Height.MvPolynomial
 public import Mathlib.NumberTheory.Height.Projectivization
 public import TauCeti.Dynamics.RationalMap.Action
-public import TauCeti.NumberTheory.Height.ProjectiveForms
+import TauCeti.NumberTheory.Height.ProjectiveForms
+public import Mathlib.RingTheory.Nullstellensatz
 
 /-!
 # Heights and rational maps of the projective line

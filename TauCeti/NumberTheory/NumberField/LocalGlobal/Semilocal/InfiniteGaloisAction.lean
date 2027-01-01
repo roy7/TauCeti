@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Coinduced
 public import TauCeti.NumberTheory.NumberField.Global.Places.Semilocal
 public import TauCeti.Algebra.TensorProduct.BaseChange
 public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.DecompositionGroup
 
 import Mathlib.Algebra.Group.Pi.Units
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # The Galois action on the semi-local algebra at an infinite place

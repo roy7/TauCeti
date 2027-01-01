@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.ChevalleyRestriction
-public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Injective
+import TauCeti.Algebra.Lie.HighestWeight.ChevalleyRestriction
+import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Injective
+public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Linear
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Surjectivity of the Harish-Chandra projection

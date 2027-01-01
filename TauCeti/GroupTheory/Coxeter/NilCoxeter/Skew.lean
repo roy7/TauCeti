@@ -9,9 +9,10 @@ public import Mathlib.Algebra.Module.LinearMap.End
 public import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 public import Mathlib.LinearAlgebra.Dimension.Finite
 public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
-public import TauCeti.GroupTheory.Coxeter.Length
+import TauCeti.GroupTheory.Coxeter.Length
 public import Mathlib.Algebra.Algebra.Tower
 public import Mathlib.LinearAlgebra.Finsupp.LSum
+public import Mathlib.GroupTheory.Coxeter.Length
 
 /-!
 # NilCoxeter algebras with moving coefficients

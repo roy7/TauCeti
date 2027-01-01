@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.Bauer.Basic
+import TauCeti.NumberTheory.Chebotarev.Bauer.Basic
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Bauer's inclusion criterion at rational primes

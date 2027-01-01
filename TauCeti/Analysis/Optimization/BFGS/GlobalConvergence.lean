@@ -10,6 +10,9 @@ public import TauCeti.Analysis.Optimization.BFGS.Basic
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import TauCeti.Analysis.Convex.Function.Minimizer
 import TauCeti.Analysis.Convex.Hessian
+import TauCeti.Analysis.Convex.Strong
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Global convergence of the BFGS method

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.PiTensorProduct.Flat
+import TauCeti.LinearAlgebra.PiTensorProduct.Flat
 public import TauCeti.LinearAlgebra.TensorPower.Symmetric.Basic
 import Mathlib.Data.Fintype.Perm
 import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Independent permutation invariance in tensor powers

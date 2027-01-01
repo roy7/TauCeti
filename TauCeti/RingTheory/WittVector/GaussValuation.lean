@@ -7,10 +7,13 @@ module
 
 public import Mathlib.RingTheory.WittVector.Domain
 public import Mathlib.Topology.Instances.NNReal.Lemmas
-public import TauCeti.RingTheory.Valuation.Integers
-public import TauCeti.RingTheory.Valuation.Continuous.Adic
+import TauCeti.RingTheory.Valuation.Integers
+import TauCeti.RingTheory.Valuation.Continuous.Adic
 public import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
 import TauCeti.RingTheory.WittVector.Teichmuller.Valuation
+public import TauCeti.RingTheory.Valuation.Continuous.Basic
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
+public import Mathlib.RingTheory.Valuation.Integers
 
 /-!
 # Gauss valuations on Witt vectors

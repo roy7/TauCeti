@@ -16,6 +16,11 @@ import TauCeti.Algebra.CubicDiscriminant
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
 -- Proof-only: a multiple of `ϖ` in the valuation ring has value less than `1`.
 import TauCeti.RingTheory.Valuation.PrincipalMaximalIdeal
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.SingularReduction
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Points with singular reduction at the reduction symbol `I₀*`

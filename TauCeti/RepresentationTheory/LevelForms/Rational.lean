@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HeckeRing.InvariantsAction
-public import TauCeti.RepresentationTheory.Coinduced.Invariants
+import TauCeti.RepresentationTheory.Coinduced.Invariants
 public import TauCeti.RepresentationTheory.LevelForms.LeftHecke
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # Gross's rational model of level forms

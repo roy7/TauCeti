@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HalfPlane.Reflection
-public import TauCeti.Analysis.Sobolev.Local.Trace.OddReflection
+import TauCeti.Analysis.Sobolev.Local.Trace.OddReflection
+public import TauCeti.Analysis.Sobolev.Local.Trace.FlatSegment
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Recovery of the real-axis boundary trace from the reflected equation

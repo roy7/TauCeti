@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Regular.Matrix
-public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.GroupAlgebra
+import TauCeti.Algebra.TypeAHeckeAlgebra.Regular.Matrix
+import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.GroupAlgebra
+public import TauCeti.GroupTheory.Coxeter.Hecke.Matrix
+public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Finite
+public import TauCeti.GroupTheory.Perm.Coxeter
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Continuous additive Jucys–Murphy matrices

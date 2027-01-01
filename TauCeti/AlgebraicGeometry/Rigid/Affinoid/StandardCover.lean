@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.AdicComparison
+import TauCeti.AlgebraicGeometry.Rigid.Affinoid.AdicComparison
 import TauCeti.Algebra.Category.Grp.IsSheafFor
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StandardCover.Cech
 import TauCeti.RingTheory.Affinoid.QuotientNorm
+public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Site
+public import TauCeti.RingTheory.Affinoid.SupSeminorm
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
+import TauCeti.RingTheory.Huber.Normed
+public import Mathlib.Topology.Sheaves.Presheaf
 
 /-!
 # Tate acyclicity for standard rational covers

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.Invariants
-public import TauCeti.AlgebraicGeometry.Restrict
-public import TauCeti.AlgebraicGeometry.RelativeSpec.Affine
+import TauCeti.AlgebraicGeometry.Descent.Invariants
+import TauCeti.AlgebraicGeometry.Restrict
+import TauCeti.AlgebraicGeometry.RelativeSpec.Affine
 public import TauCeti.AlgebraicGeometry.RelativeSpec.Coequalizer
 import TauCeti.AlgebraicGeometry.Scheme.Opens
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.DescentDatum
 
 /-!
 # The descended scheme of a descent datum on an affine morphism

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.ODE.DiracSystem.Basic
 import TauCeti.Analysis.ODE.Propagator.CoshSinh
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The fundamental matrix of a constant potential

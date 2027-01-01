@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.LocalField.AdditiveCharacter
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Locally `σ`-analytic additive characters of a `p`-adic field

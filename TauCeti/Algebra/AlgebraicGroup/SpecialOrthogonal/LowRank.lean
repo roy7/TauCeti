@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Reductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Reductive.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Special orthogonal groups in ranks zero and one

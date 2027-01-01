@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.Gluing
-public import TauCeti.Analysis.Distribution.Support
+import TauCeti.Analysis.Distribution.Gluing
+import TauCeti.Analysis.Distribution.Support
 import TauCeti.Analysis.Calculus.ContDiff.Gluing
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import Mathlib.Analysis.Distribution.Support
 
 /-!
 # The singular support of a distribution

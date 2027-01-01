@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.SymmetricPower.Basic
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Symmetric powers and restriction of scalars

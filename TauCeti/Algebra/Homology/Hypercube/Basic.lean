@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Finset.Interval
 public import TauCeti.LinearAlgebra.Pi.Blocks
-public import TauCeti.LinearAlgebra.Pi.Idempotent
+import TauCeti.LinearAlgebra.Pi.Idempotent
 public import TauCeti.RingTheory.Idempotents.Triangular
 import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 import TauCeti.Algebra.BigOperators.Finset.Powerset

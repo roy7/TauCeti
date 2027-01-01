@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Basic
 public import TauCeti.LinearAlgebra.Determinant.Complement
 import TauCeti.LinearAlgebra.Determinant.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The target rescaling preserves the harmonic orientation of the deformation operator

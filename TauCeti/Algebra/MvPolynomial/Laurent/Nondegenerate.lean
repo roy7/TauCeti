@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.MvPolynomial.Laurent.EulerDerivation
 public import TauCeti.Algebra.MvPolynomial.Laurent.Newton.Polytope
-public import TauCeti.Analysis.Convex.Exposed
+import TauCeti.Analysis.Convex.Exposed
+public import Mathlib.Analysis.Convex.Exposed
 
 /-!
 # Face polynomials and Newton nondegeneracy of a Laurent polynomial

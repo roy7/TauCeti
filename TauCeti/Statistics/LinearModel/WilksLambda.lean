@@ -11,6 +11,7 @@ import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
 import TauCeti.Analysis.InnerProductSpace.Gram.Basic
 import TauCeti.Analysis.InnerProductSpace.Gram.ChangeOfFamily
 import TauCeti.Analysis.InnerProductSpace.Projection.Completeness
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Wilks' ratio and the matrices of projected columns

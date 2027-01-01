@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.ConnectionEnergy.Laplacian
-public import TauCeti.Combinatorics.SimpleGraph.ConnectionEnergy.Vanishing
+import TauCeti.Combinatorics.SimpleGraph.ConnectionEnergy.Laplacian
+import TauCeti.Combinatorics.SimpleGraph.ConnectionEnergy.Vanishing
 public import Mathlib.Data.Fin.VecNotation
+public import TauCeti.Combinatorics.SimpleGraph.ConnectionEnergy.Defect
 
 /-!
 # Regression examples: connection energies

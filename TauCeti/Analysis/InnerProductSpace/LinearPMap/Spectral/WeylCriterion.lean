@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.EssentialSpectrum
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedRange
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Bounded
@@ -13,6 +13,9 @@ import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.EssentialSpectrum
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Sequence
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.WeakSpace
 import TauCeti.Topology.Algebra.Module.LinearPMap.Shift
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Weyl's criterion for the essential spectrum

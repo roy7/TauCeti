@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.HomologicalComplexBiprod
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
+import Mathlib.Algebra.Homology.HomologySequenceLemmas
+import Mathlib.Algebra.Homology.HomologicalComplexAbelian
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+import Mathlib.CategoryTheory.Abelian.FunctorCategory
 
 /-!
 # Čech complexes of two-member covers

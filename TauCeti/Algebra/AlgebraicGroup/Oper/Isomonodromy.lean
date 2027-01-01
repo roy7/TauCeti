@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Isomonodromy
 public import TauCeti.Algebra.AlgebraicGroup.Oper.Basic
 import TauCeti.Algebra.AlgebraicGroup.Oper.Normalization
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The isomonodromy groupoid of opers

@@ -15,6 +15,7 @@ import TauCeti.RingTheory.KrullDimension.LocalRing
 import TauCeti.RingTheory.Valuation.AdicSeparated
 import TauCeti.RingTheory.Valuation.Integers
 import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The valued fraction field of a complete rank-one valuation base

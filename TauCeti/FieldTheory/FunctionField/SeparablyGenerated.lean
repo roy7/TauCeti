@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Basic
-public import TauCeti.FieldTheory.Separable.Regular
-public import TauCeti.FieldTheory.Separable.TranscendenceDegreeOne
+import TauCeti.FieldTheory.Separable.Regular
+import TauCeti.FieldTheory.Separable.TranscendenceDegreeOne
 import TauCeti.FieldTheory.FunctionField.Automorphism.FixedField
+public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
 
 /-!
 # Separably generated and regular algebraic function fields

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.Basic
 public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Euler class of the underlying real bundle of a complex vector bundle

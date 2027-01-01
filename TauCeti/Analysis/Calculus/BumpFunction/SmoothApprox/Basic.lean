@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors, Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.Calculus.BumpFunction.Convolution
-public import TauCeti.Topology.MetricSpace.Lipschitz.Extension
+import TauCeti.Analysis.Calculus.BumpFunction.Convolution
+import TauCeti.Topology.MetricSpace.Lipschitz.Extension
 import TauCeti.Analysis.Convolution.Basic
 import TauCeti.Topology.MetricSpace.Lipschitz.Compact
 import Mathlib.Analysis.Calculus.ContDiff.Convolution
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.Geometry.Manifold.SmoothApprox
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 /-!
 # Smooth approximation retaining Lipschitz constants

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.BinaryQuadraticForm.NormalizedAction.Basic
 import TauCeti.Algebra.QuadraticDiscriminant
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Positive semidefinite binary quadratic forms

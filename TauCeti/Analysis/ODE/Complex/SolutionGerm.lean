@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.Complex.LinearEquation
-public import TauCeti.Analysis.Calculus.IteratedDeriv.Germ
+import TauCeti.Analysis.Calculus.IteratedDeriv.Germ
 import TauCeti.Analysis.ODE.Complex.OrdinaryPoint
 
 /-!

@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.RingHom.Pure
 import Mathlib.RingTheory.LocalRing.Basic
 import TauCeti.RingTheory.Flat.Annihilator
 import TauCeti.RingTheory.Ideal.KrullIntersection
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Krull detection along faithfully flat algebras with an idempotent ideal

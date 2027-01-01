@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Jump.Iterate
+import TauCeti.Computability.Jump.Iterate
 import TauCeti.Computability.Jump.Compiler.Reduction
+public import TauCeti.Computability.Jump.Basic
 
 /-!
 # The `ω`-jump of a set

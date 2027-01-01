@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Homotopy.Relative.Pair.SingularCube
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Normalized
 import TauCeti.Data.Fin.Tuple.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The face relation for relative homotopy classes of singular cubes

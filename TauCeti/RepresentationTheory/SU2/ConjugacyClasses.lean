@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.TorusConjugacy
+import TauCeti.RepresentationTheory.SU2.TorusConjugacy
+public import TauCeti.RepresentationTheory.SU2.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The conjugacy classes of `SU(2)` are classified by the trace

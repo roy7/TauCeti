@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Data.Fintype.Perm
 public import Mathlib.RingTheory.PowerSeries.Basic
-public import TauCeti.Algebra.Order.Antidiag.Pi
+import TauCeti.Algebra.Order.Antidiag.Pi
 public import TauCeti.Combinatorics.Enumerative.PPartition
 import TauCeti.Combinatorics.Enumerative.LinearExtension.Basic
 import TauCeti.Combinatorics.Enumerative.PPartition.Cone
 import TauCeti.RingTheory.PowerSeries.ProdOneSubXPow
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The generating function of P-partitions

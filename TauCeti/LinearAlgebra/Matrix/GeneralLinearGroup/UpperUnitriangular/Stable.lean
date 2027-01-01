@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.RegularCharacter
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Stabilization of upper-unitriangular matrices

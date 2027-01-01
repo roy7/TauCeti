@@ -10,9 +10,12 @@ public import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Augment
 public import Mathlib.Algebra.BigOperators.Fin
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Chains
+import TauCeti.AlgebraicTopology.Singular.Cubical.Chains
 public import Mathlib.LinearAlgebra.Finsupp.LSum
 import Mathlib.Tactic
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # Literal triangulation on native singular chains

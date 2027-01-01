@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Topology.MetricSpace.RealTree.Basic
+import TauCeti.Topology.MetricSpace.RealTree.Basic
 import Mathlib.Analysis.InnerProductSpace.Convex
 import TauCeti.Topology.MetricSpace.RealTree.NormedSpace
 

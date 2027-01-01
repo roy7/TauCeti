@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.FiniteMeasure.UniformIntegrable
-public import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
-public import TauCeti.MeasureTheory.Measure.Portmanteau
-public import TauCeti.MeasureTheory.OptimalTransport.Cost.WeakConvergence
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.WeakConvergence
-public import TauCeti.Topology.MetricSpace.DisplacementTail
+import TauCeti.MeasureTheory.Measure.FiniteMeasure.UniformIntegrable
+import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
+import TauCeti.MeasureTheory.Measure.Portmanteau
+import TauCeti.MeasureTheory.OptimalTransport.Cost.WeakConvergence
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.WeakConvergence
+import TauCeti.Topology.MetricSpace.DisplacementTail
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
+import TauCeti.MeasureTheory.Function.LpSeminorm.EDist
+import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 
 /-!
 # Wasserstein convergence and convergence of moments

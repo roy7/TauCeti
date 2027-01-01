@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.CompletelyPositive
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Scalar
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Scalar
 
 /-!
 # Tensor products of completely positive functionals

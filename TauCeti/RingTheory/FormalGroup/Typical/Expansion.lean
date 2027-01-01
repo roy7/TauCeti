@@ -9,6 +9,12 @@ public import TauCeti.RingTheory.FormalGroup.Curve.Expansion
 public import TauCeti.RingTheory.FormalGroup.Typical
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.Algebra.Algebra.NatCast
+import TauCeti.RingTheory.FormalGroup.Logarithm.Naturality
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Expansions of curves in the degrees `p ^ i`

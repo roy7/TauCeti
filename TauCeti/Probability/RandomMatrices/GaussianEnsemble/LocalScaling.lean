@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Determinantal.Correlation
+import TauCeti.Probability.Determinantal.Correlation
 public import TauCeti.Probability.Determinantal.Count
-public import TauCeti.Probability.Determinantal.ExponentialMoment
+import TauCeti.Probability.Determinantal.ExponentialMoment
 public import TauCeti.Probability.Determinantal.Kernel.Fredholm
-public import TauCeti.Probability.Determinantal.Map
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
+import TauCeti.Probability.Determinantal.Map
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
 import TauCeti.Probability.Determinantal.GeneratingFunction
+public import TauCeti.Probability.RandomMatrices.BetaEnsemble.Determinantal
+public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Measure
+public import TauCeti.Probability.Determinantal.PointProcess
+import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
+public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 
 /-!
 # Rescaled GUE eigenvalues

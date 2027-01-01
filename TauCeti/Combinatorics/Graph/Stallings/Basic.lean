@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Serre.Basic
-public import TauCeti.Combinatorics.Graph.Serre.Path.Basic
+import TauCeti.Combinatorics.Graph.Serre.Basic
+import TauCeti.Combinatorics.Graph.Serre.Path.Basic
 public import TauCeti.Combinatorics.Graph.Serre.Tree
-public import TauCeti.Combinatorics.Quiver.Path.Weight
+import TauCeti.Combinatorics.Quiver.Path.Weight
 public import Mathlib.GroupTheory.FreeGroup.Basic
 public import Mathlib.GroupTheory.Finiteness
 public import Mathlib.Algebra.Group.End

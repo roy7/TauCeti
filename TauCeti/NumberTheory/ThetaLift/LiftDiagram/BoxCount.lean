@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ThetaLift.LiftDiagram
 import TauCeti.Algebra.BigOperators.Finset.Range
+import TauCeti.Combinatorics.Young.Diagram
+import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 
 /-!
 # Box counts in theta-lift diagrams

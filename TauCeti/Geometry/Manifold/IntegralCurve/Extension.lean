@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.IntegralCurve.UniformTime
-public import TauCeti.Analysis.ODE.UniformTime
-public import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import TauCeti.Analysis.ODE.UniformTime
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Order.Interval.Set.Piecewise
 
 /-!

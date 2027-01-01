@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ShortComplex.Splice
-public import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Ext
+import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Ext
 public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
-public import TauCeti.CategoryTheory.Exact.Resolution.Complete.Horseshoe
+import TauCeti.CategoryTheory.Exact.Resolution.Complete.Horseshoe
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # Extensions of Gorenstein-projective objects

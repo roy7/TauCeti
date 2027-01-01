@@ -10,6 +10,8 @@ import TauCeti.Analysis.Calculus.FDeriv.Norm
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.MeasureTheory.Function.L2Space
+import TauCeti.Analysis.PDE.Vortex.EllipticRegularity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elliptic estimates on the Sobolev scale for the gauge-fixed vortex operator

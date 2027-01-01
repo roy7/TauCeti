@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Grading.MarkingCount
+import TauCeti.KnotTheory.Grid.Grading.MarkingCount
 public import TauCeti.LowDimTopology.Heegaard.HatDifferential
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.Order.Group.Indicator
@@ -16,6 +16,9 @@ import TauCeti.GroupTheory.Perm.ProdCongr
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
 import TauCeti.KnotTheory.Grid.Rectangle.Count
 import TauCeti.KnotTheory.Grid.StateCardinality
+import TauCeti.KnotTheory.Grid.Rectangle.Squares
+public import TauCeti.KnotTheory.Grid.Rectangle.Basic
+public import TauCeti.KnotTheory.Grid.Gradings
 
 /-!
 # The multi-pointed Heegaard diagram of a grid diagram

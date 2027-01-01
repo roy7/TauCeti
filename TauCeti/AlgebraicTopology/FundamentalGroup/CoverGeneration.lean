@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
-public import TauCeti.AlgebraicTopology.FundamentalGroupoid.CoverGeneration
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.CoverGeneration
+public import TauCeti.Topology.Homotopy.Path
 
 /-!
 # Covers with path-connected overlaps generate the fundamental group

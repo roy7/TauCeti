@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.Flow.TimeDependent.LocalDiffeomorph
 import TauCeti.Geometry.Symplectic.Floer.EndLinearization.PropagatorIndex
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pullback
 import TauCeti.Topology.FiberBundle.Separation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Unitary frames near the orbits on the ends of a surface

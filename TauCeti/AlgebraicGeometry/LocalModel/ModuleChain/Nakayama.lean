@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Periodicity
+import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Periodicity
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.PeriodicSystem
 import Mathlib.RingTheory.Nakayama
 import TauCeti.RingTheory.Ideal.OneAddLocalisation
 import TauCeti.RingTheory.Ideal.Operations
+public import TauCeti.RingTheory.IntegralOrder.Uniformizer
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Nakayama's lemma for periodic systems of modules

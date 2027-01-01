@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.Functoriality
-public import TauCeti.MeasureTheory.Integral.CompactlySupported
+import TauCeti.MeasureTheory.Integral.CompactlySupported
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Dense range of equivariant convolution maps

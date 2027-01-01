@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.RegularLocalRing.Flat
-public import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
+import TauCeti.RingTheory.RegularLocalRing.Flat
+import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
 
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Quotient
+import TauCeti.RingTheory.KrullDimension.Fiber
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.RingTheory.Ideal.GoingDown
+public import Mathlib.RingTheory.Regular.RegularSequence
 
 /-!
 # Lifting regular parameters from the closed fibre

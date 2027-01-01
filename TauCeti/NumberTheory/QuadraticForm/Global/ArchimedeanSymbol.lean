@@ -8,9 +8,11 @@ module
 import TauCeti.FieldTheory.SquareClassGroup.Real
 import TauCeti.NumberTheory.HilbertSymbol.IsAlgClosed
 public import Mathlib.NumberTheory.NumberField.Completion.InfinitePlace
-public import TauCeti.NumberTheory.HilbertSymbol.Archimedean
-public import TauCeti.NumberTheory.QuadraticForm.Global.HilbertSymbol
+import TauCeti.NumberTheory.HilbertSymbol.Archimedean
+import TauCeti.NumberTheory.QuadraticForm.Global.HilbertSymbol
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
+public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
 
 /-!
 # The archimedean Hilbert symbol

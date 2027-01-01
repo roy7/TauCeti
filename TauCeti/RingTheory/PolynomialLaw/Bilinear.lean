@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PolynomialLaw.Homogeneous
-public import TauCeti.LinearAlgebra.BilinearMap.BaseChange
+import TauCeti.LinearAlgebra.BilinearMap.BaseChange
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # The polynomial law of a bilinear map

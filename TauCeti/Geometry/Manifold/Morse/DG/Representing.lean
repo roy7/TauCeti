@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Excision
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Excision
 public import TauCeti.Geometry.Manifold.Morse.DG.Diffeomorph
-public import TauCeti.Geometry.Manifold.Morse.DG.TwistedComplex
-public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Representing
+import TauCeti.Geometry.Manifold.Morse.DG.TwistedComplex
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Representing
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Manifold
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Corner.Chart
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Representing chain systems of the Morse trajectory spaces are unique up to homotopy

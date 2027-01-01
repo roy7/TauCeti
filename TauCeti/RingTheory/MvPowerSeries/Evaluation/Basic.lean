@@ -7,13 +7,14 @@ module
 
 public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.RingTheory.MvPowerSeries.Evaluation
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 import Mathlib.RingTheory.AdicCompletion.Completeness
 import Mathlib.RingTheory.AdicCompletion.Functoriality
 import Mathlib.RingTheory.AdicCompletion.Topology
 import TauCeti.RingTheory.AdicCompletion.RingHom
 import TauCeti.RingTheory.MvPowerSeries.Ideal.Basic
 import TauCeti.Data.Finsupp.Weight
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 
 /-!
 # Congruences, continuity and adic bounds for multivariate power-series evaluation

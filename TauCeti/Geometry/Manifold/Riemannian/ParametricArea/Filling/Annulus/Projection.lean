@@ -6,10 +6,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.Annulus.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Prod
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Distance
+import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Prod
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Distance
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Topology.EMetricSpace.Lipschitz
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Area contraction for projected annuli

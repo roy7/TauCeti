@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Lattice.Endomorphism
+import TauCeti.Algebra.Module.Lattice.Endomorphism
 public import TauCeti.NumberTheory.ModularForms.Integral.Diamond
 public import TauCeti.NumberTheory.ModularForms.LevelOne.Newform
 import TauCeti.NumberTheory.ModularForms.FiniteDimensional
+public import TauCeti.NumberTheory.ModularForms.SturmBound
+import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
+import TauCeti.Algebra.Ring.Int.Finite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.Algebra.Module.Lattice
+public import Mathlib.Algebra.Module.Lattice.Full
 
 /-!
 # The Deligne–Serre lattice is a full lattice in `S_k(Γ₁(N))`

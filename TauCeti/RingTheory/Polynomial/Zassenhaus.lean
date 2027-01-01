@@ -8,12 +8,18 @@ module
 public import Mathlib.RingTheory.Polynomial.Content
 public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.Analysis.Polynomial.SupNorm.Factor
+import TauCeti.Analysis.Polynomial.SupNorm.Factor
 import TauCeti.Algebra.Polynomial.Div
 import TauCeti.Algebra.Polynomial.Map.ZMod
 import TauCeti.Algebra.Polynomial.Monic
 import TauCeti.RingTheory.Polynomial.HenselLift
 import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Analysis.Normed.Ring.Lemmas
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Balanced residues and Zassenhaus recombination

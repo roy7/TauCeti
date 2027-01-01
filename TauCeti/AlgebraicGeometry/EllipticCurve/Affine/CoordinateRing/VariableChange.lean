@@ -9,7 +9,7 @@ public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
 -- Proof-only: the monomial basis of the coordinate ring.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing.Basis
 -- Proof-only: `equation_X_root`, the equation satisfied by the coordinate functions.
-import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval
 -- Proof-only: the Weierstrass equation under a change of variables.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.VariableChange
 -- Proof-only: `VariableChange.toMatrix_injective`, a change of variables is determined by its

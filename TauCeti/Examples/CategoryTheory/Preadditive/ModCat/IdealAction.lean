@@ -7,9 +7,17 @@ module
 
 public import Mathlib.Algebra.Field.Rat
 import Mathlib.GroupTheory.Divisible
-public import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.SingleObj
-public import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.TNilpotent
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.TNilpotent.SingleObj
+import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.SingleObj
+import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.TNilpotent
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.TNilpotent.SingleObj
+public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.TNilpotent.Basic
+public import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.Basic
+public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.SingleObj
+public import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
+public import TauCeti.RingTheory.Jacobson.TNilpotent
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The action of `2ℤ` on `ℚ` is not superfluous

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.OrderAdic
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.OrderAdic
 
 import Mathlib.RingTheory.AdicCompletion.LocalRing
 import TauCeti.RingTheory.AdicCompletion.Basic
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # The order-adic presentation of the integral Habiro ring

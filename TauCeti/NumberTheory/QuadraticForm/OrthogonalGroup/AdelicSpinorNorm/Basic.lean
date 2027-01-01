@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.FiniteAdelic
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.SpinorNormImage
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinorNorm
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.LowRank
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The finite adelic spinor norm

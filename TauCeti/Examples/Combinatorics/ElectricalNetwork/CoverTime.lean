@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.CoverTime
+import TauCeti.Combinatorics.ElectricalNetwork.CoverTime
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.EffectiveResistance
 import TauCeti.Combinatorics.ElectricalNetwork.Complete
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 import TauCeti.Probability.MarkovChain.MatthewsBound
 import TauCeti.Probability.MarkovChain.SpanningTreeBound
+public import TauCeti.Probability.MarkovChain.CoverTime
+import TauCeti.Combinatorics.ElectricalNetwork.CommuteTime
+import TauCeti.Combinatorics.ElectricalNetwork.ResistanceMetric
+public import Mathlib.NumberTheory.Harmonic.Defs
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Mean cover times of small networks and complete graphs

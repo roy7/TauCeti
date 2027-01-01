@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.Quantile
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cdf
+import TauCeti.MeasureTheory.Function.Monotone
+import TauCeti.Probability.Cdf
 
 /-!
 # Weak convergence on the real line through quantile functions

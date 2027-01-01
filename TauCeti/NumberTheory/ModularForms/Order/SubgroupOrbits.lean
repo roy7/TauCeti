@@ -7,12 +7,17 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.Order.OfVanishing
 
-public import TauCeti.GroupTheory.DoubleCoset.Fiber
+import TauCeti.GroupTheory.DoubleCoset.Fiber
 public import TauCeti.NumberTheory.Modular.Stabilizer
-public import TauCeti.NumberTheory.ModularForms.Norm.Order
+import TauCeti.NumberTheory.ModularForms.Norm.Order
 
 import Mathlib.Algebra.FiniteSupport.Basic
 import Mathlib.NumberTheory.ModularForms.ArithmeticSubgroups
+import TauCeti.NumberTheory.ModularForms.Basic
+public import Mathlib.NumberTheory.ModularForms.NormTrace
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+public import TauCeti.GroupTheory.DoubleCoset.Orbits
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # The order divisor at general level, on the orbit space

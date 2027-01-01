@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-import TauCeti.RingTheory.Morita.ModuleEnd
+public import TauCeti.RingTheory.Morita.ModuleEnd
 import TauCeti.Analysis.InnerProductSpace.TensorProduct.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Sesquilinear forms across Morita evaluation

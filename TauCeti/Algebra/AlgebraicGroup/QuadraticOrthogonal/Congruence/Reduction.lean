@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Reduction
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Congruence.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Change of basis for the reduced quadratic orthogonal group

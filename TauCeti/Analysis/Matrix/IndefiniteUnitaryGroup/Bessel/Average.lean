@@ -12,6 +12,7 @@ import Mathlib.Topology.Instances.Matrix
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.MeasureTheory.Group.Arithmetic
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Bessel
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bessel averages of kernels are Bessel functions

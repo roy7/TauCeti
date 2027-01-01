@@ -7,7 +7,9 @@ module
 
 public import TauCeti.FieldTheory.GaloisCohomology.EquivariantKummer
 public import TauCeti.NumberTheory.ClassFieldTheory.FiniteQuotient
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.Tensor
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.Tensor
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Semilinear
+import TauCeti.RepresentationTheory.RankOneTwist
 
 /-!
 # Equivariant Kummer theory on a finite Galois quotient of `G_F`

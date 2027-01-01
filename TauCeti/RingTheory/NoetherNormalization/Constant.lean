@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.RingTheory.NoetherNormalization.AffineChart
+import TauCeti.RingTheory.NoetherNormalization.AffineChart
 import TauCeti.RingTheory.Valuation.FinsetDvd
 import TauCeti.RingTheory.Valuation.ValuationSubring
+public import TauCeti.RingTheory.NoetherNormalization.Cone.Basic
 
 /-!
 # Maps to the affine line are constant on the cone of a field-valued tuple

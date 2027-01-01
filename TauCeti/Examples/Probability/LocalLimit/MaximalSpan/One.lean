@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LocalLimit.MaximalSpan.One
+import TauCeti.Probability.LocalLimit.MaximalSpan.One
 public import Mathlib.Probability.UniformOn
-public import TauCeti.Probability.Distributions.Bernoulli.Basic
+import TauCeti.Probability.Distributions.Bernoulli.Basic
 
 /-!
 # Examples of integer laws with and without maximal span one

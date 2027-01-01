@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Module
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.BinaryProduct
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.External
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.BinaryProduct
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.External
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Unit
 
 /-!
 # The four components of the quadratic generator square of a product

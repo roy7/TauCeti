@@ -7,9 +7,17 @@ module
 
 public import TauCeti.Algebra.Homology.BalancedTor.Basic
 public import TauCeti.Algebra.Module.AuslanderReiten.Transpose
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Transpose
-public import TauCeti.RingTheory.Morita.FiniteProjective.Dual
+import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Transpose
+import TauCeti.RingTheory.Morita.FiniteProjective.Dual
 import TauCeti.CategoryTheory.Linear.LinearFunctor
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Proj.Transpose
+public import TauCeti.RingTheory.Morita.FiniteProjective.Basic
+public import TauCeti.CategoryTheory.Exact.Stable.Basic
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # `Tor` of the Auslander–Reiten transpose over a ring

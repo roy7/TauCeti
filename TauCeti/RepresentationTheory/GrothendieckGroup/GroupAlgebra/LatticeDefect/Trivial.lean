@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.Basic
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
 public import TauCeti.Algebra.Module.Torsion.Int
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The lattice defect of the trivial module `ℤ`

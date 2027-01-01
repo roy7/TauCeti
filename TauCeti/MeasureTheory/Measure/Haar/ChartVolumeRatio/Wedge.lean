@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorPower.Basis
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
 public import TauCeti.MeasureTheory.Measure.Haar.ChartVolumeRatio.Basic
+public import Mathlib.LinearAlgebra.ExteriorPower.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Chart volume ratio and the image of a transported wedge

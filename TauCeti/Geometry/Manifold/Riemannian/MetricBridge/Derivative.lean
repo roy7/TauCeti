@@ -5,8 +5,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.MetricBridge
+import TauCeti.Geometry.Manifold.Riemannian.MetricBridge
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
 
 /-!
 # Derivative bound for Lipschitz maps into Riemannian manifolds

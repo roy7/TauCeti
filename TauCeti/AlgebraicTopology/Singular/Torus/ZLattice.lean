@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Quotient
-public import TauCeti.AlgebraicTopology.Singular.Torus.Exterior
+import TauCeti.Algebra.Module.ZLattice.Quotient
+import TauCeti.AlgebraicTopology.Singular.Torus.Exterior
 public import TauCeti.AlgebraicTopology.Singular.Torus.Lattice
 public import TauCeti.Topology.Category.TopCat.MonObj
-public import TauCeti.Topology.Circle.AddCircle
+import TauCeti.Topology.Circle.AddCircle
+public import TauCeti.AlgebraicTopology.Singular.Pontryagin.Exterior
+public import Mathlib.Algebra.Module.ZLattice.Basic
+public import Mathlib.Analysis.Convex.Contractible
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+public import TauCeti.Topology.Algebra.Module.Quotient
 
 /-!
 # The homology of a lattice quotient is the exterior algebra on the lattice

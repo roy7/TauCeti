@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Algebra.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
-public import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # Points act on comodule algebras by algebra maps

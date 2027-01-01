@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Representing
-public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Collar
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Collar
 public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Corner
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ChainSystem.Coefficients
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.FundamentalChainSystem
@@ -14,6 +14,13 @@ import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.Totally
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical.Coefficients
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical.Prod
 import TauCeti.Geometry.Manifold.ModelTransport.Finrank
+public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Face
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Face.Basic
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.OrientedChainSystem
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Data.Set.Prod
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Fundamental classes of the Latour cells and representing cell chain systems

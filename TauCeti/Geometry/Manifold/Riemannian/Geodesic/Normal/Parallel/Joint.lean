@@ -9,6 +9,11 @@ public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Parallel
 import TauCeti.Analysis.ODE.DysonSeries.ContDiff
 import Mathlib.Analysis.Convex.PathConnected
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Frame.Connection.Joint
+import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Smooth radial parallel transport

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Cohomology
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Selmer cocycles normalised at an element without fixed vectors

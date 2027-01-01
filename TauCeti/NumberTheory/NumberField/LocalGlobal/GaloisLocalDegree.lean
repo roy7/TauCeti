@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.NumberField.FiniteGaloisIntermediateField
 public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
 import TauCeti.NumberTheory.Cyclotomic.Adjoin
 import TauCeti.NumberTheory.NumberField.Cyclotomic.LocalDegree
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
 
 /-!
 # Large local degrees at finite Galois levels

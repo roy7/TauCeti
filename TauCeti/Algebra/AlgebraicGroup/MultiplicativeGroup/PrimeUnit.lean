@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Topology
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Topology
 public import TauCeti.Algebra.AlgebraicGroup.PrimeUnit
 import Mathlib.NumberTheory.Padics.ProperSpace
 import TauCeti.NumberTheory.NumberField.SUnits.Rat.Structure
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
+import Mathlib.Tactic.ArithMult.Init
 
 /-!
 # Prime-units of the multiplicative group

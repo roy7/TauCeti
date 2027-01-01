@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.CharacterAnnihilator
-public import TauCeti.NumberTheory.LocalField.AddChar.DualLattice
-public import TauCeti.NumberTheory.LocalField.Lattice
+import TauCeti.Analysis.Fourier.CharacterAnnihilator
+import TauCeti.NumberTheory.LocalField.AddChar.DualLattice
+import TauCeti.NumberTheory.LocalField.Lattice
 public import TauCeti.Topology.LocallyConstant.CompactSupport
 import Mathlib.MeasureTheory.Group.Integral
 import TauCeti.Analysis.Fourier.ChangeOfVariables
@@ -15,6 +15,10 @@ import TauCeti.Analysis.Fourier.FinsetSum
 import TauCeti.NumberTheory.LocalField.Haar.Module
 import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.Topology.Algebra.AddChar
+public import Mathlib.Analysis.Fourier.FourierTransform
+public import TauCeti.Algebra.Group.AddSubgroup.CharacterAnnihilator
+public import TauCeti.NumberTheory.LocalField.NormalizedValuation
+public import Mathlib.Algebra.Module.Lattice.Full
 
 /-!
 # The Fourier transform of Schwartz–Bruhat functions over a nonarchimedean local field

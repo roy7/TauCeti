@@ -9,6 +9,10 @@ public import TauCeti.Algebra.Lie.Current.AffinePoisson
 public import TauCeti.Algebra.Lie.Derivation.Gauge.Coordinate
 import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.LinearAlgebra.Eigenspace.IntCast
+import TauCeti.RingTheory.Poisson.Extension
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Coordinate invariance of the affine Poisson bracket

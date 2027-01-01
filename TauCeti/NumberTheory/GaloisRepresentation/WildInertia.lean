@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Tame.Presentation
-public import TauCeti.NumberTheory.LocalField.WildInertia.Basic
+import TauCeti.NumberTheory.LocalField.WildInertia.Basic
 public import TauCeti.RingTheory.Deformation.ContinuousLift
 
 import TauCeti.Algebra.Ring.Card

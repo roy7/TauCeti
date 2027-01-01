@@ -7,10 +7,14 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Adams.Basic
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.HallInner
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Omega
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Omega
 import TauCeti.Algebra.BigOperators.NatAntidiagonal
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MultiplicativeBasis
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Specialization
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Verschiebung operators on the symmetric functions

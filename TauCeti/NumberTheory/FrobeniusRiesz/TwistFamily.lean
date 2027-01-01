@@ -7,10 +7,11 @@ module
 
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.CyclicFamily.Basic
 public import TauCeti.NumberTheory.DirichletCharacter.FrobeniusCoset
-public import TauCeti.GroupTheory.FiniteAbelian.QuadraticTwists
+import TauCeti.GroupTheory.FiniteAbelian.QuadraticTwists
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.LegendreTwist
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+import TauCeti.NumberTheory.DirichletCharacter.Quadratic
 
 /-!
 # Recognizing untwisted characters by their primitive conductors

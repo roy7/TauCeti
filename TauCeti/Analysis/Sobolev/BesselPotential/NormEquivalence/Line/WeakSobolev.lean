@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Line.Basic
+import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Line.Basic
 public import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.EvenOrder
 import TauCeti.Analysis.Sobolev.WeakDeriv.TemperedDistribution
 import TauCeti.MeasureTheory.Function.Lp.CastMeasure

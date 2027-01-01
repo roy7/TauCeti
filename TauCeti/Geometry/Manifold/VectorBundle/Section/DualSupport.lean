@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Neighborhood
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Neighborhood
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
 
 /-!
 # Continuous linear maps on smooth sections have compact support

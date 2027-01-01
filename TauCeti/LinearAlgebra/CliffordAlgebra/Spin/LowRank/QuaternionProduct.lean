@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Quaternion
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.SplitCenter
+import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Quaternion
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.SplitCenter
 
 import TauCeti.LinearAlgebra.CliffordAlgebra.OddSplitting
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalBasis
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Four
+import TauCeti.LinearAlgebra.CliffordAlgebra.CentralSimple.Even
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
+public import TauCeti.Algebra.Quaternion.NormForm
+import TauCeti.Algebra.Star.Unitary.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Reverse
 
 /-!
 # Quaternion factors of quaternary Spin groups with split center

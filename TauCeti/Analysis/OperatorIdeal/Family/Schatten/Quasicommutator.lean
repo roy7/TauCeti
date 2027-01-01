@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
-public import TauCeti.Analysis.Normed.Operator.Quasicommutator
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
+import TauCeti.Analysis.Normed.Operator.Quasicommutator
 public import Mathlib.Algebra.Star.Orthogonal
 import Mathlib.Algebra.Order.Star.Orthogonal
 import TauCeti.Algebra.Ring.Idempotent.Basic
 import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Pinching
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.RealAlgebra
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Quasicommutator
+public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
+import Mathlib.Analysis.Calculus.Deriv.Polynomial
+public import Mathlib.Algebra.Polynomial.Derivative
 
 /-!
 # Schatten estimates for polynomial quasicommutators

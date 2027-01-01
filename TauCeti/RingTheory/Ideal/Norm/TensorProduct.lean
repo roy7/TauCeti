@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Quotient.Card
 public import Mathlib.RingTheory.Ideal.Norm.RelNorm
-public import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
 
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import Mathlib.RingTheory.Flat.TorsionFree

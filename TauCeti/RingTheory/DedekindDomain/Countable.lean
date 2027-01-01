@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
-public import TauCeti.RingTheory.Noetherian.Countable
+import TauCeti.RingTheory.Noetherian.Countable
 
 /-!
 # Countably many height-one primes

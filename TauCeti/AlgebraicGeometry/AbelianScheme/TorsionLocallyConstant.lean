@@ -8,8 +8,12 @@ module
 public import Mathlib.Analysis.Normed.Field.Lemmas
 public import TauCeti.AlgebraicGeometry.AbelianScheme.BaseChange
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.GaloisAction
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
 import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.LocallyConstant
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Torsion of abelian schemes is locally constant in the analytic topology

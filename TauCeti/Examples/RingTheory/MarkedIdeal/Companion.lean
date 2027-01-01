@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.Basic
-public import TauCeti.RingTheory.MarkedIdeal.Companion
+import TauCeti.RingTheory.MarkedIdeal.Companion
 
 /-!
 # Examples of companions of marked ideals

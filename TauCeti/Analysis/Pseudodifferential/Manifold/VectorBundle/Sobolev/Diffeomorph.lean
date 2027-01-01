@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Semilinear
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.Pullback
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bundle maps covering diffeomorphisms acting on the Sobolev spaces of sections

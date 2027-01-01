@@ -5,11 +5,13 @@ Authors: Wentao Li
 -/
 module
 public import TauCeti.NumberTheory.IntegralLattice.Binary.NormForm
-public import TauCeti.LinearAlgebra.IntegralLattice.Index
-public import TauCeti.LinearAlgebra.IntegralLattice.Restriction
-public import TauCeti.LinearAlgebra.IntegralLattice.Examples
+import TauCeti.LinearAlgebra.IntegralLattice.Index
+import TauCeti.LinearAlgebra.IntegralLattice.Restriction
+import TauCeti.LinearAlgebra.IntegralLattice.Examples
 public import TauCeti.LinearAlgebra.IntegralLattice.Unit
 public import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Binary lattice examples

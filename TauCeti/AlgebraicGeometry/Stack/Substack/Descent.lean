@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Stack.Substack
-public import TauCeti.AlgebraicGeometry.Stack.Immersion.Descent
+import TauCeti.AlgebraicGeometry.Stack.Immersion.Descent
 
 /-!
 # Descent of substacks

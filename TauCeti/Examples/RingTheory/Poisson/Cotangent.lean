@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Poisson.Cotangent
+import TauCeti.RingTheory.Poisson.Cotangent
 public import TauCeti.RingTheory.Poisson.MvPolynomial
 import Mathlib.Algebra.DualNumber
 

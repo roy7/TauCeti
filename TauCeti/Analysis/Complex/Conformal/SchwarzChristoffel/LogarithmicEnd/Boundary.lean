@@ -7,6 +7,15 @@ module
 
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Boundary
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.LogarithmicEnd.Basic
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Asymptotic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Analysis.InnerProductSpace.SegmentDistIntegral
+import TauCeti.Analysis.SpecialFunctions.Pow.LogDeriv
+import TauCeti.Analysis.Complex.UpperHalfPlane.Primitive
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cpow
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import TauCeti.Analysis.Normed.Field.AtInfinity
 
 /-!
 # The two boundary levels of a logarithmic Schwarz--Christoffel end

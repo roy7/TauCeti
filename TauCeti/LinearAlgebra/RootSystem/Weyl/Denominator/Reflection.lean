@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.WeylGroup
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.WeylGroup
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Reflections of the Weyl denominator

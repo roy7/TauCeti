@@ -11,6 +11,8 @@ import TauCeti.RingTheory.Polynomial.Monic.Count
 import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.ZMod
 import TauCeti.RingTheory.Polynomial.Monic.Squarefree
 import TauCeti.RingTheory.Polynomial.Resultant.DoubleRoot
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The proportion of monic polynomials with discriminant of valuation one

@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 public import TauCeti.MeasureTheory.MeasurableSpace.PavingAnalytic.Basic
 
-import Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal
+public import Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Order
 import TauCeti.Topology.Compactness.CompactSystem
 import TauCeti.Topology.Order.Interval.Exhaustion

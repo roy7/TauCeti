@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.EvenReflection
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.MeanValueInequality
+import TauCeti.Analysis.InnerProductSpace.Laplacian.MeanValueInequality
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The mean-value inequality on half-discs with a Neumann condition

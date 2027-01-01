@@ -8,10 +8,16 @@ module
 public import Mathlib.FieldTheory.KrullTopology
 public import Mathlib.Topology.LocallyConstant.Basic
 public import TauCeti.FieldTheory.FunctionField.Belyi.Model.Basic
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.GaloisDescent
-public import TauCeti.FieldTheory.RatFunc.Transcendental
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.GaloisDescent
+import TauCeti.FieldTheory.RatFunc.Transcendental
 import Mathlib.Topology.Algebra.OpenSubgroup
 import TauCeti.FieldTheory.FunctionField.Belyi.BaseChange
+import TauCeti.FieldTheory.Galois.SemilinearDescent
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weil descent of algebraic Belyi pairs

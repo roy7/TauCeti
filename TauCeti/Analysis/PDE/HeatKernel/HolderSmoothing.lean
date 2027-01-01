@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
+import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+public import TauCeti.Analysis.PDE.HeatKernel.Basic
+public import Mathlib.Topology.MetricSpace.Holder
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Parabolic Hölder bounds at positive times for the heat flow of Hölder data

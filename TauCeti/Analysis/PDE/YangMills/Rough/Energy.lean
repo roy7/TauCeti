@@ -12,6 +12,7 @@ import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.HilbertSchmidt
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.MeasureTheory.Integral.Dilation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The energy of a rough connection potential

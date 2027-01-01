@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
-public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.BaseChange
-public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.Ring
+import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
+import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.BaseChange
+import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.Ring
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Character
-public import TauCeti.Topology.VectorBundle.Thom.IntegralCoefficients
+import TauCeti.Topology.VectorBundle.Thom.IntegralCoefficients
+public import TauCeti.AlgebraicTopology.Cohomology.BaseChange
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern class of the Hopf line generates `H²(CPⁿ; ℤ)`

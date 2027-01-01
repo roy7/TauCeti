@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.TemperleyLieb.Category.Algebra.BaseChange
 public import TauCeti.Algebra.TemperleyLieb.Conj
+import TauCeti.Algebra.TemperleyLieb.Category.MarkovTrace
+public import TauCeti.Algebra.TemperleyLieb.Category.Presentation
 
 /-!
 # The analytic adjoint on the Temperley–Lieb diagram algebras

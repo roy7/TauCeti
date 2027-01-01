@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.PrincipalBranch.Basic
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Products
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # Product identities for the principal branch of the Gauss hypergeometric function

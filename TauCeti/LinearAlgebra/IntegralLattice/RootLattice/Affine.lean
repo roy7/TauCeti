@@ -8,9 +8,12 @@ module
 public import TauCeti.LinearAlgebra.IntegralLattice.RadicalQuotient
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Dynkin
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.ZeroSum
-public import TauCeti.LinearAlgebra.IntegralLattice.Scaling
+import TauCeti.LinearAlgebra.IntegralLattice.Scaling
 public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Deletion
 import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.PositiveSemidefinite
+import TauCeti.LinearAlgebra.IntegralLattice.StandardCoordinates
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The affine root lattice and its radical quotient

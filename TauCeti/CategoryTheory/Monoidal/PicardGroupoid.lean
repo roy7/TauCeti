@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Groupoid
 public import TauCeti.CategoryTheory.Monoidal.Core
-public import TauCeti.CategoryTheory.Monoidal.Scalar
+import TauCeti.CategoryTheory.Monoidal.Scalar
 
 /-!
 # Picard groupoids

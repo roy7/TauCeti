@@ -10,8 +10,11 @@ public import Mathlib.Analysis.Normed.MulAction
 public import Mathlib.Data.Set.Card.Arithmetic
 public import Mathlib.Topology.Algebra.IsUniformGroup.Basic
 public import Mathlib.Topology.MetricSpace.Pseudo.Real
-public import TauCeti.Topology.MetricSpace.DiscreteAddSubgroup
+import TauCeti.Topology.MetricSpace.DiscreteAddSubgroup
 public import TauCeti.Topology.MetricSpace.Lipschitz.Parametrizable
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Topology.Bornology.BoundedOperation
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Counting points of a discrete subgroup near a dilated Lipschitz-parametrizable set

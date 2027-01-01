@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Fourier.AddCircle
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
 public import TauCeti.Topology.Instances.AddCircle.MobiusModule.Basic
 
 /-!

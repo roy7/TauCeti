@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule
 public import TauCeti.Algebra.Coalgebra.Comodule.RestrictScalars
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Comodules over a scalar extension as relative Hopf modules

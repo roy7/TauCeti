@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Basic
-public import TauCeti.Analysis.PDE.Vortex.Uniqueness
+import TauCeti.Analysis.PDE.Vortex.Uniqueness
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniqueness in the smooth framed gauge group

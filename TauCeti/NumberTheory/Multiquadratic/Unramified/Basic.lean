@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.SquareClass.Rational
-public import TauCeti.NumberTheory.NumberField.Inertia
+import TauCeti.NumberTheory.Multiquadratic.SquareClass.Rational
+import TauCeti.NumberTheory.NumberField.Inertia
+public import Mathlib.FieldTheory.Galois.Abelian
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.RingTheory.Unramified.Locus
 
 /-!
 # Unramified abelian extensions of quadratic fields are multiquadratic

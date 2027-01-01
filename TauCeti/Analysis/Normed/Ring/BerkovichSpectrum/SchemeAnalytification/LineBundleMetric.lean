@@ -11,7 +11,7 @@ public import Mathlib.Topology.ContinuousMap.Algebra
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
 public import TauCeti.AlgebraicGeometry.LineBundle.Stalk
 public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.SchemeAnalytification
-import TauCeti.Algebra.Module.Equiv.SpanSingleton
+public import TauCeti.Algebra.Module.Equiv.SpanSingleton
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Iso
 
 /-!

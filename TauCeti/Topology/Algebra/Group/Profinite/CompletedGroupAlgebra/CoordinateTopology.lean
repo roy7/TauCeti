@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.ProcyclicProdCoordinate
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Prod.PadicIntCoordinate
-public import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.Algebra.MonoidAlgebra.Basic
 
 /-!
 # Topology of the power-series coordinates with finite group-ring coefficients

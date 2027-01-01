@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Line
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.MixedDeriv
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Line
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.MixedDeriv
 public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
-public import TauCeti.Algebra.Group.BackwardDiff
+import TauCeti.Algebra.Group.BackwardDiff
 public import TauCeti.Algebra.Group.InwardDifference
 
 import Mathlib.Algebra.Group.Pointwise.Set.BigOperators
 import TauCeti.Algebra.BigOperators.Finset.Superset
 import TauCeti.Algebra.Order.Floor.Abs
+public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Basic
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
 
 /-!
 # Rademacher bounds for lattice hat extensions

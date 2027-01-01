@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ImplicitFunction.Contracting
+import TauCeti.Analysis.Calculus.ImplicitFunction.Contracting
+public import TauCeti.Topology.MetricSpace.Contracting
+public import TauCeti.Analysis.Calculus.ParametricFDeriv
+import TauCeti.Analysis.Calculus.FDeriv.Prod
 
 /-!
 # First-order and one-step approximations of the fixed-point hypergradient

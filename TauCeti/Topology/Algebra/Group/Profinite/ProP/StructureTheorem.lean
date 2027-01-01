@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.ZMod
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompactModule
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompactModule
 import Mathlib.NumberTheory.Padics.ProperSpace
 import Mathlib.Topology.Separation.Connected
 import TauCeti.Algebra.Group.Prod
 import TauCeti.Algebra.Module.DiscreteValuationRing.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import TauCeti.Topology.Algebra.Group.Generation.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The structure theorem for topologically finitely generated abelian pro-`p` groups

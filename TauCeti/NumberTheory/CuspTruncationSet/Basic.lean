@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Data.Set.Card
 public import Mathlib.Order.Interval.Set.Nat
-public import TauCeti.NumberTheory.FrobeniusNumber
-public import TauCeti.NumberTheory.NumericalSemigroup.TwoGenerator
+import TauCeti.NumberTheory.FrobeniusNumber
+import TauCeti.NumberTheory.NumericalSemigroup.TwoGenerator
 public import TauCeti.RingTheory.WittVector.Big.TruncationSet.Basic
+public import Mathlib.Order.Filter.AtTopBot.Defs
+public import Mathlib.Algebra.Group.Submonoid.Basic
 
 /-!
 # The cusp counting function and the cusp truncation sets

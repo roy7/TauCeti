@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.AtiyahBott.Circle.Reduced
+import TauCeti.Geometry.Symplectic.AtiyahBott.Circle.Reduced
 public import TauCeti.Geometry.Symplectic.AtiyahBott.PrincipalBundle
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Geometry.Manifold.DeRham.Components
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.MapCoeff
+public import TauCeti.Geometry.Symplectic.AtiyahBott.TrivialBundle
 
 /-!
 # The Atiyah–Bott form for a commutative structure group

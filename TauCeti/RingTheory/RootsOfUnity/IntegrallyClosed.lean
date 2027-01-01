@@ -7,7 +7,8 @@ module
 
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 public import Mathlib.RingTheory.RootsOfUnity.Basic
-public import TauCeti.GroupTheory.Torsion.Map
+import TauCeti.GroupTheory.Torsion.Map
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Roots of unity do not leave an integrally closed subring

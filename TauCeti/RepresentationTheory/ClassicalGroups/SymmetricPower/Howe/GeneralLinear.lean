@@ -11,6 +11,12 @@ import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Howe.Cauchy.B
 import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.Rectangular
 import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality
 import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.Product
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Polynomial Howe duality for a pair of complex general linear groups

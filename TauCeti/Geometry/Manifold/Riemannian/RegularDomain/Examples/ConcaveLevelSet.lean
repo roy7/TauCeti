@@ -10,6 +10,9 @@ import TauCeti.Geometry.Manifold.MFDeriv.Inner
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Riemannian.Hessian.NormSq
 import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.ChainRule
+public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Level sets concave from the superlevel sets: Checks with a nonpositive Hessian

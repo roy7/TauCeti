@@ -9,6 +9,11 @@ public import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.Basic
 
 import Mathlib.Data.List.OfFn
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Staged Satake recursion and unnormalized factorization of the `GL_N` Hecke polynomial

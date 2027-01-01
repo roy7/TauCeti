@@ -11,6 +11,9 @@ import TauCeti.RingTheory.Affinoid.ContractiveRenorming
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.RingTheory.Huber.Normed
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Polynomial
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniversalProperty
+import TauCeti.RingTheory.Affinoid.Continuity
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
 
 /-!
 # Small perturbations of affinoid generators

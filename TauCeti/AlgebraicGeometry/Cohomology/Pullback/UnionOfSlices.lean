@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Pullback
+import TauCeti.AlgebraicGeometry.Cohomology.Pullback
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
 public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 import TauCeti.AlgebraicGeometry.Cohomology.Pullback.IdealSheaf
@@ -18,6 +18,10 @@ import TauCeti.AlgebraicGeometry.Scheme.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.StructureSheaf
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import Mathlib.Algebra.Field.Equiv
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyClosed
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The ideal of the two slices of a product has no first cohomology

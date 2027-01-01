@@ -11,6 +11,7 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Type
 import TauCeti.Algebra.Algebra.Subalgebra.LinearMap
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Generators
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `U_k`-linear maps between type-1 modules are graded

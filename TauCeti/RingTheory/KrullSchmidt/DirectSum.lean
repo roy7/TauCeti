@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.KrullSchmidt.Existence
-public import TauCeti.RingTheory.KrullSchmidt.Uniqueness
+import TauCeti.RingTheory.KrullSchmidt.Existence
+import TauCeti.RingTheory.KrullSchmidt.Uniqueness
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.LinearAlgebra.DirectSum.Pi
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 
 /-!
 # The Krull-Schmidt theorem for external direct sums

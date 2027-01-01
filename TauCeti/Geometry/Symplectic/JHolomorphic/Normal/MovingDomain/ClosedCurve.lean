@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.LinearMap.Index
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
 public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Incidence
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.MovingDomain.Basic
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Incidence
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.MovingDomain.Basic
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
 import TauCeti.Algebra.Module.SnakeLemma
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
@@ -17,6 +17,13 @@ import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.RiemannRoch
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.SmoothCokernel
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Index
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Vanishing
+public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MovingDomain
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Quotient
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Closed embedded curves with moving domain: the index and automatic regularity

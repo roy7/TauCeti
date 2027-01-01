@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Algebra.Epi
 public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
 public import Mathlib.RingTheory.Frobenius
 import TauCeti.Algebra.Algebra.Epi
-import TauCeti.Algebra.CharP.Frobenius.PowRingHom
+public import TauCeti.Algebra.CharP.Frobenius.PowRingHom
 import TauCeti.NumberTheory.NumberField.Unramified.LocalizationAway
 import TauCeti.RingTheory.Ideal.LiesOver
 import TauCeti.RingTheory.Localization.Action

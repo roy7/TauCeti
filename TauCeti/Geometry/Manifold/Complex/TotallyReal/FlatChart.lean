@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
-public import TauCeti.Analysis.Calculus.AdaptedChart
+import TauCeti.Analysis.Calculus.AdaptedChart
 public import TauCeti.Analysis.Calculus.FDeriv.PullbackEnd
 public import TauCeti.Geometry.Symplectic.Standard.L2
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Parametrization
+public import TauCeti.LinearAlgebra.TotallyReal.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Equiv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Flat charts along a totally real submanifold

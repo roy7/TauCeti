@@ -8,11 +8,13 @@ module
 public import Mathlib.RingTheory.AdicCompletion.Functoriality
 public import Mathlib.Algebra.Regular.SMul
 public import Mathlib.RingTheory.Regular.RegularSequence
-public import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.RingTheory.Localization.Away.Basic
 
 import Mathlib.RingTheory.Coprime.Lemmas
 import TauCeti.Algebra.Regular.NatCast
 import TauCeti.RingTheory.Regular.Pair
+public import Mathlib.GroupTheory.MonoidLocalization.Away
+public import Mathlib.RingTheory.OreLocalization.Ring
 
 /-!
 # Regularity and `ℤ`-torsion-freeness on principal-adic completions

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Convex.Basic
 public import TauCeti.Probability.Finance.DiscreteTime.Basic
-public import TauCeti.Probability.Martingale.Basic
+import TauCeti.Probability.Martingale.Basic
 
 /-!
 # Martingale measures and the pricing of attainable claims

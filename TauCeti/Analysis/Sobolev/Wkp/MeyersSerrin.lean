@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.Extension
-public import TauCeti.Analysis.Sobolev.Wkp.Local.Approximation
-public import TauCeti.Analysis.Sobolev.Wkp.Multiplication
+import TauCeti.Analysis.Sobolev.Wkp.Extension
+import TauCeti.Analysis.Sobolev.Wkp.Local.Approximation
+import TauCeti.Analysis.Sobolev.Wkp.Multiplication
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.SmoothSeries
+public import TauCeti.Analysis.Sobolev.Wkp.Zero
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth functions are dense in `W^{k,p}(Ω)` (Meyers–Serrin)

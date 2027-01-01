@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PowerRayTower.Filtration
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Torsion.Free
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Split
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PowerRayTower.Filtration
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Torsion.Free
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Split
 import TauCeti.NumberTheory.NumberField.Quadratic.Units
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PowerRayTower.Torsion
+public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PowerRayTower.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Torsion.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteGeneration
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.Group.Profinite.Rank
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
 
 /-!
 # The `ℤ_p`-structure of the Galois group of `K(p^∞ 𝔣)`

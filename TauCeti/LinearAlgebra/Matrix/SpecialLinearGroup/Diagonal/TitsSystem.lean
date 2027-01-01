@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.TitsSystem.Comap
-public import TauCeti.GroupTheory.TitsSystem.TypeA
+import TauCeti.GroupTheory.TitsSystem.TypeA
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.TitsSystem
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Monomial
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Monomial
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Bruhat
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
 
 /-!
 # The standard Tits systems of the special linear groups

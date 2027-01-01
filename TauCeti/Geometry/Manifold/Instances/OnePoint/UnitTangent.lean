@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Sphere
-public import TauCeti.Geometry.Manifold.Instances.Stiefel.UnitTangent
-public import TauCeti.Geometry.Manifold.Diffeomorph.Tangent
+import TauCeti.Geometry.Manifold.Instances.Stiefel.UnitTangent
+import TauCeti.Geometry.Manifold.Diffeomorph.Tangent
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup.RotationGroup
+public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Frame
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The unit tangent bundle of the Riemann sphere is `SO(3)`

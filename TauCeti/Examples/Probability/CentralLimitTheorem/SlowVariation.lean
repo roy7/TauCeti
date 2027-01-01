@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.CentralLimitTheorem.SlowVariation
+import TauCeti.Probability.CentralLimitTheorem.SlowVariation
 public import Mathlib.Probability.Distributions.Pareto
 import TauCeti.Probability.Distributions.Pareto.Basic
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Examples: the central limit theorem for the symmetric Pareto law

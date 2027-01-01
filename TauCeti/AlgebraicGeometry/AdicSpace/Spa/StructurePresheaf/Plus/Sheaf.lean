@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Plus.Basic
-public import TauCeti.Topology.Category.TopCommRingCat.CompleteSeparated.Limits
+import TauCeti.Topology.Category.TopCommRingCat.CompleteSeparated.Limits
 public import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
+import TauCeti.Topology.Category.TopCommRingCat.Limits
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The sheaf condition for integral sections

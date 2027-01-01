@@ -6,13 +6,24 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Basic
-public import TauCeti.Geometry.Manifold.Morse.Bott.SpectralSequence
+import TauCeti.Geometry.Manifold.Morse.Bott.SpectralSequence
 public import TauCeti.Geometry.Manifold.Morse.Bott.TwistedBettiNumber
 import Mathlib.Order.SuccPred.IntervalSucc
 import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
 import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Finrank
 import TauCeti.Geometry.Manifold.Morse.Bott.Family.TwistedHomology
 import TauCeti.Geometry.Manifold.Morse.CWModel
+import TauCeti.Geometry.Manifold.Morse.Bott.Thom.TwistedHomology
+import TauCeti.Geometry.Manifold.Morse.Bott.Inequalities
+import TauCeti.Geometry.Manifold.Morse.Generic.Inequalities
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.HopkinsLevitzki
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Dimensions of the Morse–Bott critical-band spectral sequence

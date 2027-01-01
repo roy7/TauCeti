@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.CoherentFormalModule.CompletionSections
-public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.CoherentFormalModule.Kernels
+import TauCeti.AlgebraicGeometry.AdicThickeningSystem.CoherentFormalModule.CompletionSections
+import TauCeti.AlgebraicGeometry.AdicThickeningSystem.CoherentFormalModule.Kernels
 import Mathlib.RingTheory.AdicCompletion.Exactness
 import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.AlgebraicGeometry.AdicThickeningSystem.CoherentFormalModule.FlatPullback
+public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.CoherentFormalModule.Basic
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 
 /-!
 # Exactness of the completion functor on a locally noetherian scheme

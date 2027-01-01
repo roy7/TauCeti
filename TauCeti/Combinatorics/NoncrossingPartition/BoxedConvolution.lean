@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.NoncrossingPartition.Mobius
-public import TauCeti.Combinatorics.NoncrossingPartition.PowerSeries
+import TauCeti.Combinatorics.NoncrossingPartition.Mobius
+import TauCeti.Combinatorics.NoncrossingPartition.PowerSeries
+public import TauCeti.Combinatorics.NoncrossingPartition.Kreweras
+public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
+public import Mathlib.RingTheory.PowerSeries.Substitution
 
 /-!
 # Boxed convolution of formal power series

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.MaximalTorus
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.StandardComodule
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Centralizer
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.MaximalTorus
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.StandardComodule
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Centralizer
 import TauCeti.Algebra.Lie.E6.DoubledMinuscule.PointsFunctor
+public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Centralizer.Basic
 
 /-!
 # Schematic self-centralization of the doubled E₆ weight torus

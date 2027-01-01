@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.HeckeSymbol
 public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Boundary
+import TauCeti.NumberTheory.ModularForms.Cusps.ModularGroup
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Hecke eigenvalue of the Eisenstein period polynomial

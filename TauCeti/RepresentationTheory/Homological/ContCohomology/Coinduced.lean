@@ -9,7 +9,7 @@ public import Mathlib.Topology.Algebra.ConstMulAction
 public import Mathlib.GroupTheory.Index
 public import Mathlib.Algebra.Module.Pi
 public import TauCeti.Topology.Algebra.Group.LocallyConstant
-public import TauCeti.Topology.Algebra.Group.Profinite.Section
+import TauCeti.Topology.Algebra.Group.Profinite.Section
 
 import Mathlib.Algebra.BigOperators.GroupWithZero.Action
 

@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ModuleCat.Exact
-public import TauCeti.LinearAlgebra.Charpoly.Degree
-public import TauCeti.LinearAlgebra.Charpoly.Quotient
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Zeta
-public import TauCeti.LinearAlgebra.Trace.Exact
+import TauCeti.LinearAlgebra.Charpoly.Degree
+import TauCeti.LinearAlgebra.Charpoly.Quotient
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Zeta
+import TauCeti.LinearAlgebra.Trace.Exact
 import TauCeti.Algebra.Polynomial.Reverse
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.LinearAlgebra.Charpoly.Projective
+public import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+public import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import TauCeti.LinearAlgebra.Determinant.Projective.Basic
+public import Mathlib.RingTheory.PowerSeries.Exp
+public import Mathlib.LinearAlgebra.Trace
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The Hopf trace formula and its determinant form

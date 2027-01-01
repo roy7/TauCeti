@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
-public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Relative
-public import TauCeti.Data.Set.Function
-public import TauCeti.LinearAlgebra.Submodule.LineExtension
+import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Relative
+import TauCeti.Data.Set.Function
+import TauCeti.LinearAlgebra.Submodule.LineExtension
+public import TauCeti.AlgebraicTopology.Singular.Relative
 
 /-!
 # Relative homology modulo the preimage of the complement of a subspace

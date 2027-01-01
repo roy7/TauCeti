@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Exponential.Unitary.Commutant
-public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.KHighest
+import TauCeti.Analysis.Matrix.Exponential.Unitary.Commutant
+import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.KHighest
 import TauCeti.Analysis.Matrix.Normed
 import TauCeti.Analysis.Matrix.PrincipalMinorProd
 import TauCeti.Analysis.Matrix.UnitaryGroup.PrincipalMinor.ParametricIntegral
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.Representation
+public import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.KDominant
+import Mathlib.MeasureTheory.Group.Integral
+import Mathlib.Analysis.Calculus.Deriv.Comp
+import Mathlib.Analysis.Calculus.FDeriv.Analytic
 
 /-!
 # Means against products of principal minors are lowered like highest weight vectors

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootCollection.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootCollection.Basic
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.B.RankTwo
+public import TauCeti.Algebra.Lie.Chevalley.Basic
+import TauCeti.LinearAlgebra.RootSystem.Finite.DoubleChain
+public import Mathlib.Algebra.Lie.UniversalEnveloping
+public import TauCeti.RingTheory.DividedPowers.Associative
+public import Mathlib.Algebra.Lie.BaseChange
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # A short–long B₂ collection calculation

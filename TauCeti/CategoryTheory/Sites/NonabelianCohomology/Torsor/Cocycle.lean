@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.H1
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.H1
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Basic
+public import Mathlib.CategoryTheory.Sites.NonabelianCohomology.H1
 
 /-!
 # The cocycle of a family of local sections of a torsor

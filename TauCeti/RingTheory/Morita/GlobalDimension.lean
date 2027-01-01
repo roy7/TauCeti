@@ -7,6 +7,7 @@ module
 
 public import Mathlib.RingTheory.Morita.Matrix
 public import TauCeti.RingTheory.GlobalDimension
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Morita invariance of the global dimension

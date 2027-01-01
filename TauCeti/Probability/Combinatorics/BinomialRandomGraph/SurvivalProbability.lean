@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
 public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.EdgeProb
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.ComponentSize
 public import TauCeti.Probability.GaltonWatson.Extinction
@@ -18,6 +18,9 @@ import TauCeti.Analysis.SpecialFunctions.Log.ScaledExp
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.TotalProgeny
 import TauCeti.Probability.GaltonWatson.BorelTail
 import TauCeti.Probability.GaltonWatson.PoissonExtinction
+import TauCeti.Probability.Distributions.Binomial.StochasticOrder
+import TauCeti.Probability.GaltonWatson.ProgenyTail
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
 
 /-!
 # Large components of a sparse random graph and the survival of a branching process

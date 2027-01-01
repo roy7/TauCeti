@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The singular homology of classifying spaces is naturally group homology

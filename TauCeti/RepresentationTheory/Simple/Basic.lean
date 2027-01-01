@@ -9,8 +9,8 @@ public import Mathlib.Algebra.Category.ModuleCat.Simple
 public import Mathlib.RepresentationTheory.FDRep
 public import Mathlib.RepresentationTheory.Irreducible
 public import Mathlib.RepresentationTheory.Rep.Iso
-public import TauCeti.CategoryTheory.Skeletal
-public import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
 
 /-!
 # Simple objects of `Rep k G` and `FDRep k G`, and their isomorphism classes

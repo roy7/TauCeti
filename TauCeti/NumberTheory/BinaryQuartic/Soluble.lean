@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.BinaryQuartic.Projective
 public import Mathlib.Basic.Real.Basic
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Soluble binary quartic forms

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Basis
-public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Dimension
-public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Shift
+import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Dimension
+import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Shift
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylDimension.Basic
 
 /-!
 # The dual Weyl lattice of a dominant weight

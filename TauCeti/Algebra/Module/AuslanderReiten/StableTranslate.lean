@@ -8,6 +8,12 @@ module
 public import TauCeti.Algebra.Module.AuslanderReiten.Functor
 public import TauCeti.Algebra.Category.ModuleCat.MatlisDuality.Stable.Basic
 import Mathlib.Algebra.Category.ModuleCat.Projective
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Auslander–Reiten translate as a functor

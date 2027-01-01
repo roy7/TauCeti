@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.ModelExistence.LowenheimSkolem
+import TauCeti.ModelTheory.ModelExistence.LowenheimSkolem
 public import TauCeti.ModelTheory.Infinitary.Satisfiability
-public import TauCeti.ModelTheory.Infinitary.Sublanguage
+import TauCeti.ModelTheory.Infinitary.Sublanguage
+import TauCeti.ModelTheory.Basic
 
 /-!
 # Countable models of countable `L_{ω₁ω}` theories

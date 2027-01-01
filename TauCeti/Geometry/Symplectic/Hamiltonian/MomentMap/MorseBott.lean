@@ -7,14 +7,22 @@ module
 
 public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 public import TauCeti.Geometry.Manifold.Morse.Bott.Intrinsic
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Submanifold
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Hessian
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Submanifold
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Hessian
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson
 import TauCeti.Geometry.Manifold.MFDeriv.Opens
 import TauCeti.Geometry.Manifold.Riemannian.Invariant
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Slice.MomentMap
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
 import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+public import TauCeti.Geometry.Manifold.GroupAction.FixedTangentSubspace
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Isotropy
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.Subgroup.OneParameter
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Components of a moment map are Morse–Bott

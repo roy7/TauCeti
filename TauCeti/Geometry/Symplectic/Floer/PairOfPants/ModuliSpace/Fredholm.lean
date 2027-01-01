@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder.Linearization
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder.Linearization
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Class
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Height
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Height
 import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
+public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.ConformalJet
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Frame
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized operator at a point of the moduli space of Floer pairs of pants

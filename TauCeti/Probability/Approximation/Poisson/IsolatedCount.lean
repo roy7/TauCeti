@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 public import Mathlib.Probability.Distributions.Poisson.Basic
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.IsolatedCount
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.IsolatedCount
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.Analysis.SpecialFunctions.Exp.BinomialApproximation
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
@@ -22,6 +22,9 @@ import TauCeti.Probability.Approximation.Poisson.Zero
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Threshold
 import TauCeti.Probability.Distributions.Poisson.Basic
 import TauCeti.Probability.Distributions.Poisson.TotalVariation
+public import TauCeti.Combinatorics.SimpleGraph.IsolatedCount
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Poisson approximation of the number of isolated vertices of `G(n, p)`

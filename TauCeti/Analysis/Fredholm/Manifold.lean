@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Open
 public import Mathlib.Geometry.Manifold.ContMDiffMap
-public import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 
 /-!
 # The manifold of Fredholm operators

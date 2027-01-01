@@ -6,10 +6,13 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.VonMises.Basic
-public import TauCeti.Probability.Moments.IntegrableExpMul
+import TauCeti.Probability.Moments.IntegrableExpMul
 public import TauCeti.Probability.Quantile
 import TauCeti.MeasureTheory.Measure.AddCircle
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+public import Mathlib.Probability.Moments.IntegrableExpMul
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Probability.Cdf
 
 /-!
 # The von Mises law in the fixed angle chart

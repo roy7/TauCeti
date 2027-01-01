@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.Extension.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.Extension.Basic
 public import Mathlib.RingTheory.DedekindDomain.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.LastInterchange
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.RankThree
 import TauCeti.RingTheory.StableRange.Commutative
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.Normalizer
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.ReflectedTranspose
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
 
 /-!
 # The conditions of Bass, Milnor and Serre for extending homomorphisms on `GLₙ(A, I)`

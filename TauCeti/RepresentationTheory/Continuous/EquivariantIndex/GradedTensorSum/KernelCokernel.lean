@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.Basic
-public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.GradedTensorSum
-public import TauCeti.RepresentationTheory.Continuous.GraphSpace.Cokernel
-public import TauCeti.RepresentationTheory.Continuous.Intertwining
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Continuous.Basic
+import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.GradedTensorSum
+import TauCeti.RepresentationTheory.Continuous.GraphSpace.Cokernel
+import TauCeti.RepresentationTheory.Continuous.Intertwining
+import TauCeti.RepresentationTheory.Intertwining
 public import TauCeti.RepresentationTheory.Tensor.External
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedRange
+public import TauCeti.RepresentationTheory.Continuous.TensorProduct.Completion
+public import TauCeti.RepresentationTheory.Continuous.HermitianDilation
+public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.ExternalProductBlock
+import TauCeti.Topology.Algebra.Module.LinearPMap.ArrowCongr
+import TauCeti.RepresentationTheory.Continuous.Unitary.HilbertSum
+import TauCeti.RepresentationTheory.Continuous.Transport
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The kernel and cokernel of the external product block, equivariantly

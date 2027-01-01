@@ -9,6 +9,10 @@ public import TauCeti.Analysis.Fourier.Torus.CauchyRiemannOperator
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.ClosedDisc
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Basic
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Conjugate coefficients on the plane, bordered disc, and torus

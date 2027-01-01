@@ -13,6 +13,8 @@ import TauCeti.Geometry.Manifold.Topology
 import TauCeti.MeasureTheory.Integral.ConnectedComponent
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.Topology.ConnectedComponents
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Componentwise normalized Hamiltonians

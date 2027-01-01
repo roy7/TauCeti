@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Manifold.PositiveCohomologyAssignment
 import TauCeti.Topology.Compactness.Compact
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Continuity of the charges along a family of discs

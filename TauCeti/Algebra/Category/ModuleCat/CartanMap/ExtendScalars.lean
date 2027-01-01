@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
-public import TauCeti.CategoryTheory.Exact.Functor
+import TauCeti.CategoryTheory.Exact.Functor
 
 /-!
 # Extension of scalars on `K₀(proj R)`

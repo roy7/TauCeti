@@ -6,6 +6,8 @@ Authors: Jin-Cheng Guu
 module
 public import TauCeti.NumberTheory.ModularForms.CertifiedComputation.CoefficientAdmissibility
 public import Mathlib.Topology.Algebra.InfiniteSum.Basic
+public import Mathlib.Analysis.Complex.Basic
+import Mathlib.Analysis.Complex.Trigonometric
 /-!
 # Integer lifts of full vector expansions
 

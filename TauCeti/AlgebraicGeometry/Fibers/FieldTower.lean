@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.BaseChangeSection
 public import TauCeti.AlgebraicGeometry.Morphisms.UniversalHomeomorphism
-public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Base changes along a tower of rings

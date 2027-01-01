@@ -7,9 +7,9 @@ module
 
 public import TauCeti.Analysis.PDE.Vortex.Divisor.Normalized
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Atlas
-public import TauCeti.Analysis.Polynomial.SymmetricPower
+import TauCeti.Analysis.Polynomial.SymmetricPower
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Geometry.Manifold.SymmetricPower.ElementarySymmetric
+import TauCeti.Geometry.Manifold.SymmetricPower.ElementarySymmetric
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions
@@ -26,6 +26,8 @@ import TauCeti.Analysis.PDE.Vortex.ModulusBound
 import TauCeti.Analysis.Polynomial.Monic.OfCoeff
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Geometry.Manifold.Diffeomorph.RestrictScalars
+public import TauCeti.Geometry.Manifold.SymmetricPower
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The vortex moduli space is diffeomorphic to the divisor space

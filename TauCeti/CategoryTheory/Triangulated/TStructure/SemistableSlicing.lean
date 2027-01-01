@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Abelian.HNFiltration
-public import TauCeti.CategoryTheory.Triangulated.TStructure.Slicing
+import TauCeti.CategoryTheory.Triangulated.TStructure.Slicing
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import TauCeti.CategoryTheory.Triangulated.Slicing.TStructure
+public import TauCeti.CategoryTheory.Triangulated.Slicing.HeartSlice
+import TauCeti.CategoryTheory.Triangulated.Slicing.Filtration
+import TauCeti.CategoryTheory.Triangulated.Triangle.Iso
+import TauCeti.CategoryTheory.Triangulated.TStructure.Bounded
+import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
 
 /-!
 # The slicing of a bounded heart with Harder–Narasimhan filtrations

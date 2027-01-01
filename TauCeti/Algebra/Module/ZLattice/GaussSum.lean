@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.FrickePartner
-public import TauCeti.Algebra.Module.ZLattice.Quotient
-public import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
+import TauCeti.Algebra.Module.ZLattice.Quotient
+import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 public import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.GroupTheory.Coset.Fiber
 import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol
 import TauCeti.NumberTheory.QuadraticForm.GaussSum
+import TauCeti.Algebra.Module.ZLattice.Scaling
 
 /-!
 # Gauss sums of an even lattice

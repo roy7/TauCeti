@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule
 public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Reynolds
 import TauCeti.LinearAlgebra.Projection.IdealSMul
+import TauCeti.Algebra.Coalgebra.Comodule.Cointegral
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Coinvariants of relative Hopf modules for a normalized left cointegral

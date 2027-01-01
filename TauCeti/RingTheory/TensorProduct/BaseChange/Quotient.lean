@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.TensorProduct.IsBaseChange
 import Mathlib.RingTheory.TensorProduct.IsBaseChangeRightExact
 import TauCeti.LinearAlgebra.LinearMap.Range
+import Mathlib.LinearAlgebra.TensorProduct.Quotient
+public import Mathlib.LinearAlgebra.Quotient.Basic
 
 /-!
 # Quotients by the image of a module under scalar extension

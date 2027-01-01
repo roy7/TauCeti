@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.ClosedSubmodule
-public import TauCeti.Topology.Algebra.Module.Finite
+import TauCeti.RingTheory.Huber.ClosedSubmodule
+import TauCeti.Topology.Algebra.Module.Finite
+public import TauCeti.RingTheory.Huber.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The canonical topology on a finite module over a Tate ring

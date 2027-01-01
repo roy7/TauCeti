@@ -5,12 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.SmallJump.Basic
-public import TauCeti.Probability.Distributions.CompoundPoisson.Moments
+import TauCeti.Probability.Distributions.Stable.SmallJump.Basic
+import TauCeti.Probability.Distributions.CompoundPoisson.Moments
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.Probability.ConditionalProbability
 import TauCeti.Probability.Distributions.CompoundPoisson.Intensity
 import TauCeti.Probability.Distributions.Affine
+public import TauCeti.Probability.Distributions.Stable.LevyMeasure.Basic
+public import TauCeti.Probability.Distributions.CompoundPoisson.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Finite small-jump remainders for scalar stable laws

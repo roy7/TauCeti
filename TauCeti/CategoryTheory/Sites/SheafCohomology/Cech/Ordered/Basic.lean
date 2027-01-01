@@ -7,11 +7,13 @@ module
 
 public import Mathlib.SetTheory.Cardinal.Finite
 public import TauCeti.Algebra.Homology.OrderedCech
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
 import Mathlib.Order.Hom.PowersetCard
 import TauCeti.CategoryTheory.Limits.Shapes.Products
 import TauCeti.Data.Finset.Sort
 import TauCeti.Order.Hom.Basic
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
+public import Mathlib.Algebra.Homology.Opposite
 
 /-!
 # The ordered Čech complex

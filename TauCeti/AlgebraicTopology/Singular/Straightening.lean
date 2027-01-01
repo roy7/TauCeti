@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
 public import TauCeti.Geometry.Convex.ConvexRetract
+public import Mathlib.AlgebraicTopology.SingularSet
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homotopy
 
 /-!
 # Straightening singular simplices in a retract of a convex set

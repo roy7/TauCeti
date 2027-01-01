@@ -7,6 +7,12 @@ module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.Rational.PolynomialAction
 public import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.Product
+public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Homogeneous.Action
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.RepresentationTheory.Irreducible
+public import Mathlib.Basic.Complex.Basic
+public import Mathlib.Algebra.Star.Unitary
 
 /-!
 # The unitary restriction of forms on rectangular matrices

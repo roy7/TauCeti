@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Process.Indistinguishable
-public import TauCeti.Probability.Process.Debut
+import TauCeti.Probability.Process.Debut
 import Mathlib.MeasureTheory.Measure.WithDensityFinite
 import TauCeti.MeasureTheory.MeasurableSpace.Uniformization
 import TauCeti.MeasureTheory.Measure.Regular.SetAlgebra
 import TauCeti.MeasureTheory.Order.EssentialSupremum
 import TauCeti.Probability.Process.Indistinguishable
 import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
+public import TauCeti.Probability.Process.StochasticInterval
+import TauCeti.Topology.MetricSpace.Polish.OpenEmbedding
 
 /-!
 # The abstract section theorem

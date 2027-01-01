@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Category.Grp.Adjunctions
 public import Mathlib.Algebra.Category.Grp.EquivalenceGroupAddGroup
 public import Mathlib.Algebra.Category.Ring.Adjunctions
-public import TauCeti.GroupTheory.Divisible.Basic
+import TauCeti.GroupTheory.Divisible.Basic
+public import Mathlib.GroupTheory.Divisible
 
 /-!
 # The additive units functor on commutative rings

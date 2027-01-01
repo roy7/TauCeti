@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BaseChange
 import TauCeti.Algebra.Group.End
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Rational points of standard definite spaces over CM fields

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Compactness.SigmaCompact
-public import TauCeti.Topology.Sets.Opens
+import TauCeti.Topology.Sets.Opens
 
 import TauCeti.Order.CompleteLattice.Basic
 import TauCeti.Order.SupClosed
+public import Mathlib.Topology.Sets.Opens
 
 /-!
 # Mayer–Vietoris induction on open sets

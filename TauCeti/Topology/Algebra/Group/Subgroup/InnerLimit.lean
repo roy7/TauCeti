@@ -10,6 +10,10 @@ public import Mathlib.Algebra.Group.Subgroup.Basic
 public import TauCeti.Topology.Sets.OuterInnerLimit
 public import TauCeti.Topology.Algebra.Group.Connected
 import Mathlib.Order.Filter.AtTopBot.Group
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Inner limits of subgroups

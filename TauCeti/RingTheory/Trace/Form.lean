@@ -7,8 +7,8 @@ module
 
 public import Mathlib.RingTheory.Discriminant
 public import Mathlib.RingTheory.Spectrum.Maximal.Basic
-public import TauCeti.LinearAlgebra.BilinearForm.Prod
-public import TauCeti.RingTheory.NormTrace.Pi
+import TauCeti.LinearAlgebra.BilinearForm.Prod
+import TauCeti.RingTheory.NormTrace.Pi
 import Mathlib.RingTheory.Artinian.Module
 
 /-!

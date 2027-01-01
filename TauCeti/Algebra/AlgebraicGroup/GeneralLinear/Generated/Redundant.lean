@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Generated.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Equalizer
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Equalizer
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
 
 /-!

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.UniversalProperty
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.UniversalProperty
 public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Structure
-public import TauCeti.AlgebraicGeometry.LineBundle.TranslationLift
+import TauCeti.AlgebraicGeometry.LineBundle.TranslationLift
+public import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Kernel
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Exponent bounds for translations lifting to a theta structure

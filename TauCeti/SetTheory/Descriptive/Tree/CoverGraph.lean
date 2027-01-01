@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Acyclic
+import TauCeti.Combinatorics.SimpleGraph.Acyclic
 public import TauCeti.SetTheory.Descriptive.Tree.Order
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # The cover graph of a tree order

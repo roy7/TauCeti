@@ -5,14 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Genus.ConstantExtension
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Genus
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.Curves.Genus.ConstantExtension
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Genus
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FunctionField
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Smooth.Basic
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Map.ConstantExtension
 import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 import TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Model
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Elliptic function fields under constant field extension

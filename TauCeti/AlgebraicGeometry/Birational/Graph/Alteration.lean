@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Birational.Graph.Degree
-public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Alteration
+import TauCeti.AlgebraicGeometry.Birational.Graph.Degree
+import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Alteration
+public import TauCeti.AlgebraicGeometry.Morphisms.Alteration
+public import TauCeti.AlgebraicGeometry.Birational.Graph.Basic
+public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The second projection of a graph is an alteration

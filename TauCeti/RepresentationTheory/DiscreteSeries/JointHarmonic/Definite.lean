@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.DiscreteSeries.JointHarmonic.Basic
 public import TauCeti.RepresentationTheory.DiscreteSeries.RegularParameter.Basic
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.RepresentationTheory.DiscreteSeries.RegularParameter.LowestKType
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The joint harmonic of a definite pair

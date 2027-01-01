@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.DiracSystem.WeylFunction
+import TauCeti.Analysis.ODE.DiracSystem.ZeroFree
+import TauCeti.Analysis.ODE.DiracSystem.ChristoffelDarboux
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The boundary circle of a Weyl disc

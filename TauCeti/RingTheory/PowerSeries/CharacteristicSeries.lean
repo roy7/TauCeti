@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Bernoulli
-public import TauCeti.Algebra.Algebra.NatCast
-public import TauCeti.RingTheory.PowerSeries.Exp.Basic
-public import TauCeti.RingTheory.PowerSeries.Log.Basic
+import TauCeti.Algebra.Algebra.NatCast
+import TauCeti.RingTheory.PowerSeries.Exp.Basic
+import TauCeti.RingTheory.PowerSeries.Log.Basic
 import TauCeti.RingTheory.PowerSeries.Derivative
+public import Mathlib.RingTheory.PowerSeries.Log
 
 /-!
 # The characteristic power series of the Todd, Â and L genera

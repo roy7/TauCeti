@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.PrescribedAction
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Linearization
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.BandChart
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Isolation.Quadratic
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
 
 /-!
 # The quadratic estimate for Floer pairs of pants

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Reflection.Bound
+import TauCeti.Analysis.Sobolev.Local.Reflection.Bound
+public import TauCeti.Analysis.Sobolev.Local.Reflection
+public import TauCeti.Analysis.Sobolev.Local.Norm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of higher-order reflection in local Sobolev norms

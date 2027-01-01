@@ -13,6 +13,7 @@ import TauCeti.Algebra.Cluster.ExchangePolynomial.Polynomial
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.Algebra.MonoidAlgebra.CosetBasis
 import TauCeti.Algebra.Polynomial.Laurent.Regular
+import TauCeti.Algebra.Group.UniqueProds.TorsionFree
 
 /-!
 # Regular exchange numerators

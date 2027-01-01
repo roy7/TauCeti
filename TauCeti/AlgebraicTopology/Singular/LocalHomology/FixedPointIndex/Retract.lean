@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Commutativity
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Commutativity
 public import TauCeti.Topology.EuclideanNeighborhoodRetract
 import TauCeti.Topology.ContinuousOn.Extension
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Basic
 
 /-!
 # The fixed-point index of self-maps of Euclidean neighbourhood retracts

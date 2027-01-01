@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Interpolation
+import TauCeti.Analysis.Holder.Interpolation
 public import TauCeti.Analysis.InnerProductSpace.Graph.Patch
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.Normed.Operator.BallBound
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
+public import Mathlib.Topology.MetricSpace.Holder
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Interpolation inequalities up to the boundary

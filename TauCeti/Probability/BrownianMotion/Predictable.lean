@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.BrownianMotion.Filtered
-public import TauCeti.Probability.Process.Predictable.Basic
+import TauCeti.Probability.Process.Predictable.Basic
 import TauCeti.Probability.BrownianMotion.Regularity
+public import Mathlib.Probability.Process.Predictable
+public import Mathlib.Probability.Process.Indistinguishable
 
 /-!
 # Predictable versions of filtered Brownian motion

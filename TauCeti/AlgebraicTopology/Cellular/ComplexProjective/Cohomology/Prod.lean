@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.Ring
-public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Product
+import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.Ring
+import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Product
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
+public import TauCeti.Topology.ComplexProjectiveSpace.Basic
+import TauCeti.Algebra.DirectSum.Pow
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The even cohomology ring of a product with complex projective space

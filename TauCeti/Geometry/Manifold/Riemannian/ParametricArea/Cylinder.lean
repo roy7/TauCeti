@@ -6,7 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Distance.Energy
+import TauCeti.Geometry.Manifold.Riemannian.Distance.Energy
 public import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
 
 import Mathlib.MeasureTheory.Integral.Prod
@@ -15,6 +15,10 @@ import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Geometry.Manifold.MFDeriv.Curve
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.MeasureTheory.Integral.Rectangle
+import TauCeti.Geometry.Manifold.Riemannian.ArcLength
+public import TauCeti.Geometry.Manifold.Riemannian.Energy
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Energy bounds on a cylinder in rectangular coordinates

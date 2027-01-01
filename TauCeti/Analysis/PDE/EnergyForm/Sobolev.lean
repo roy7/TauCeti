@@ -5,16 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.Integrability
+import TauCeti.Analysis.PDE.EnergyForm.Integrability
 public import TauCeti.Analysis.PDE.EnergyForm.Integrated.Basic
-public import TauCeti.Analysis.PDE.EnergyForm.Integrated.Symmetry
-public import TauCeti.Analysis.PDE.EnergyForm.VariableLp
-public import TauCeti.Analysis.Sobolev.Poincare.W1p0
+import TauCeti.Analysis.PDE.EnergyForm.Integrated.Symmetry
+import TauCeti.Analysis.PDE.EnergyForm.VariableLp
+import TauCeti.Analysis.Sobolev.Poincare.W1p0
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.Analysis.PDE.EnergyForm.Measurability
+import TauCeti.Analysis.PDE.EnergyForm.Continuity
+import TauCeti.Analysis.PDE.EnergyForm.Linearity
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import TauCeti.MeasureTheory.Function.Holder
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The divergence-form energy form on `H¹(Ω)`

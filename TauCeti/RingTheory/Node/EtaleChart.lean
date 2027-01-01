@@ -10,9 +10,11 @@ public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.RingTheory.Etale.StandardEtale
 public import TauCeti.RingTheory.Kaehler.FormallyEtale
 public import TauCeti.RingTheory.Node.Basic
-public import TauCeti.RingTheory.RingHom.Quotient
-public import TauCeti.RingTheory.Spectrum.Prime.Point
+import TauCeti.RingTheory.RingHom.Quotient
+import TauCeti.RingTheory.Spectrum.Prime.Point
 import TauCeti.RingTheory.RingHom.Etale
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Étale charts of a node from a split quadratic equation

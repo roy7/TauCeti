@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.GroupAction.FixedSum
 public import TauCeti.LinearAlgebra.PiTensorProduct.Decomposition
 public import TauCeti.LinearAlgebra.PiTensorProduct.KoszulReindex
 public import TauCeti.RepresentationTheory.Symmetric.TensorAction.FactorPerm
+import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 
 /-!
 # The representation of a group permuting the factors of a graded tensor power

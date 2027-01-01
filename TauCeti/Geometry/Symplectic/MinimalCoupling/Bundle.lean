@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
-public import TauCeti.Geometry.Manifold.TwoForm.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Connector
+import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Manifold.TwoForm.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Connector
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.Geometry.Manifold.DifferentialForm.VectorField
@@ -19,6 +19,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Submersion
 import TauCeti.Geometry.Symplectic.Manifold.Flat
 import TauCeti.Topology.FiberBundle.Separation
+public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Connector
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The minimal coupling form of a connection on a vector bundle

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.Action.Opposite
-public import TauCeti.Algebra.GroupAction.CosetRepresentation
-public import TauCeti.GroupTheory.Perm.Centralizer.Orbit
+import TauCeti.Algebra.GroupAction.CosetRepresentation
+import TauCeti.GroupTheory.Perm.Centralizer.Orbit
 import TauCeti.GroupTheory.GroupAction.Centralizer
-import TauCeti.GroupTheory.GroupAction.Transitive
+public import TauCeti.GroupTheory.GroupAction.Transitive
 import TauCeti.GroupTheory.Perm.Subgroup
+import TauCeti.GroupTheory.Perm.Centralizer.Basic
+import TauCeti.GroupTheory.Perm.PermCongr
+public import TauCeti.Algebra.Group.NormalizerQuotient.Basic
 
 /-!
 # The centralizer of a transitive group action

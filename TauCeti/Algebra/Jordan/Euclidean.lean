@@ -13,6 +13,9 @@ import TauCeti.Algebra.Algebra.Unitization
 import TauCeti.Algebra.Jordan.Unitization
 import TauCeti.Algebra.Order.Ring.Ordering.Semireal
 import TauCeti.LinearAlgebra.BilinearForm.Basic
+import TauCeti.Algebra.Jordan.Basic
+import TauCeti.Algebra.Ring.IsFormallyReal
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
 
 /-!
 # The Euclidean condition for Jordan algebras

@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.QuadraticForm.Global.Realization.Basic
+import TauCeti.NumberTheory.QuadraticForm.Global.Realization.Basic
 import TauCeti.NumberTheory.QuadraticForm.Global.ProductFormula
+import TauCeti.NumberTheory.QuadraticForm.Global.Classification
+import TauCeti.NumberTheory.QuadraticForm.Global.Discriminant
+public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Hasse
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
 
 /-!
 # Existence with prescribed local quadratic forms

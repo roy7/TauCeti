@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.Hyperbolic
-public import TauCeti.Topology.Algebra.Group.Connected
-public import TauCeti.Topology.Algebra.Group.Units.Real
+import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.Group.Units.Real
 public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 import TauCeti.LinearAlgebra.QuadraticForm.Transvection.Basic
 import Mathlib.Analysis.Normed.Field.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The special orthogonal group of the hyperbolic plane as a topological group

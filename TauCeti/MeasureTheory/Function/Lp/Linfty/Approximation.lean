@@ -12,6 +12,8 @@ import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.SimpleFunc.Dense
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.CountablyValued
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.FiniteLimit
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Approximation in Bochner `L∞`

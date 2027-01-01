@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.RingTheory.Grassmannian.Map
-public import TauCeti.RingTheory.Grassmannian.Comap
+import TauCeti.RingTheory.Grassmannian.Comap
 
 import TauCeti.Algebra.Module.Projective.Complement
+import TauCeti.LinearAlgebra.TensorProduct.Range
+import TauCeti.LinearAlgebra.TensorProduct.Kernel
 
 /-!
 # Refining an interval of a flag over an affine base

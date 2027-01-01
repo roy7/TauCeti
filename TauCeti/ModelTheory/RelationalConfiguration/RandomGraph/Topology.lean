@@ -8,8 +8,12 @@ module
 public import Mathlib.Topology.GDelta.Basic
 public import TauCeti.Combinatorics.SimpleGraph.ExtensionProperty
 public import TauCeti.Combinatorics.SimpleGraph.RelationalConfiguration
-public import TauCeti.ModelTheory.RelationalConfiguration.Topology
+import TauCeti.ModelTheory.RelationalConfiguration.Topology
 import TauCeti.ModelTheory.Scott.RandomGraph
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Rado graph isomorphism class is Gδ

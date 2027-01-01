@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.UniformSpace.Completion
 public import Mathlib.Topology.UniformSpace.CompleteSeparated
-public import TauCeti.Topology.UniformSpace.Separation
+import TauCeti.Topology.UniformSpace.Separation
 
 /-!
 # Neighbourhoods, fibres and range of the map to the separated completion

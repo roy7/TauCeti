@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfect.AlmostDescent.TensorExact
+import TauCeti.RingTheory.Perfect.AlmostDescent.TensorExact
 public import TauCeti.Algebra.Category.CommAlgCat.Perfect.TensorModule
-public import TauCeti.RingTheory.Perfect.BlowupCharts
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Tensor.Push.Maximal
+import TauCeti.RingTheory.Perfect.BlowupCharts
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Tensor.Push.Maximal
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.RingTheory.Ideal.TensorProduct
 import TauCeti.RingTheory.Perfect.ValuationRing
 import Mathlib.Algebra.Category.Grp.Zero
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Tensor.Push
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange
+import TauCeti.Algebra.Category.CommAlgCat.Perfect.Colimits
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Detecting almost cohomology classes on perfect valuation rings

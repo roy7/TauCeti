@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Differential.Residue
+import TauCeti.FieldTheory.FunctionField.Differential.Residue
+public import TauCeti.FieldTheory.FunctionField.Differential.Comparison
+public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.CoefficientField
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Trace residues of Weil differentials

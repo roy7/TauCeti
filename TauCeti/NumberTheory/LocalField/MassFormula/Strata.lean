@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.MassFormula.Main
+import TauCeti.NumberTheory.LocalField.MassFormula.Main
 import TauCeti.Data.ENat.ENNReal
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+public import TauCeti.NumberTheory.LocalField.MassFormula.Representative
+import TauCeti.NumberTheory.LocalField.MassFormula.Finite
 
 /-!
 # Wild-exponent strata of totally ramified extensions

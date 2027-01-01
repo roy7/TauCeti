@@ -10,6 +10,7 @@ public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.Analysis.Complex.PowerSeries.FourierCoeff
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fourier coefficients of `1 / (b + c e^{iθ})`

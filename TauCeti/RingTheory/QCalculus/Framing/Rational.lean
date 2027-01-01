@@ -8,13 +8,14 @@ module
 public import TauCeti.RingTheory.Derivation.FormalFlow
 public import TauCeti.RingTheory.KoszulComplex.Twist
 public import TauCeti.RingTheory.PowerSeries.Derivation.MapCoeffs
-public import TauCeti.RingTheory.PowerSeries.Operator
+import TauCeti.RingTheory.PowerSeries.Operator
 public import TauCeti.RingTheory.QCalculus.Framing.Basic
 public import Mathlib.RingTheory.PowerSeries.Log
 import TauCeti.Combinatorics.Enumerative.ExponentialFormula.StirlingFirst
 import TauCeti.RingTheory.Derivation.Basic
 import TauCeti.RingTheory.Polynomial.Pochhammer
 import TauCeti.RingTheory.PowerSeries.Dvd
+import TauCeti.RingTheory.PowerSeries.Basic
 
 /-!
 # The framed `q`-derivatives over a `ℚ`-algebra

@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CompactRealForm.Commute
-public import TauCeti.Algebra.Lie.EigenbasisScale.Inner
+import TauCeti.Algebra.Lie.CompactRealForm.Commute
+import TauCeti.Algebra.Lie.EigenbasisScale.Inner
+public import TauCeti.Algebra.Lie.CompactRealForm.Basic
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Conjugating a compact conjugation to commute with a conjugation by an inner automorphism

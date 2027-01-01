@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum
-public import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.Smoothing
+import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.Smoothing
+public import Mathlib.Analysis.Normed.Unbundled.SmoothingSeminorm
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Berkovich's spectral formula and nonemptiness of the Berkovich spectrum

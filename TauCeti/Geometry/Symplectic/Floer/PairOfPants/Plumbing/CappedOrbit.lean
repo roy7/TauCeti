@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CappedOrbit
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Asymptotic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Asymptotic
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.GluedDisc
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Defs
 
 /-!
 # The energy of a plumbed four-punctured sphere at its capped asymptotic orbits

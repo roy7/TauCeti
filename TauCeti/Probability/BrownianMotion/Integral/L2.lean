@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Integral.Covariance
+import TauCeti.Probability.BrownianMotion.Integral.Covariance
 public import TauCeti.Probability.Process.Predictable.Measure
 public import Mathlib.Probability.Martingale.Basic
 import TauCeti.Probability.Process.ElementaryDensity
@@ -15,6 +15,8 @@ import TauCeti.MeasureTheory.Function.Lp.Indicator
 import TauCeti.Probability.BrownianMotion.Martingale
 import TauCeti.Probability.Martingale.Basic
 import TauCeti.Probability.Martingale.ContinuousLimit
+import TauCeti.Probability.BrownianMotion.Integral.Elementary
+public import TauCeti.Probability.BrownianMotion.Filtered
 
 /-!
 # The finite-horizon predictable L² Brownian integral

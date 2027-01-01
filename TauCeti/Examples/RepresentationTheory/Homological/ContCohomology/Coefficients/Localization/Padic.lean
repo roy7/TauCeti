@@ -9,6 +9,43 @@ import TauCeti.NumberTheory.Padics.Cohomology.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Coefficients.Localization.Padic.Basic
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
 import TauCeti.LinearAlgebra.Quotient.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.NumberTheory.Padics.ContinuousHom
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coefficients.Localization.Basic
+import TauCeti.NumberTheory.Padics.ContinuousMapLattice
+import TauCeti.Topology.Algebra.Module.ContinuousMapLocalization
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.ZMod
+import TauCeti.Algebra.Module.Submodule.Divisible
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
+import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
+import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
+import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.TypeTags
+import TauCeti.Algebra.Homology.Linear
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import TauCeti.Algebra.Module.LocalizedModule.Basic
+import TauCeti.RingTheory.TensorProduct.Quotient
+import TauCeti.RingTheory.TensorProduct.MvPolynomial
+import TauCeti.Topology.Algebra.Module.Quotient
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.Topology.Discrete
+import TauCeti.Data.Setoid.Basic
+import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
+import TauCeti.Algebra.Group.Prod
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Checks: rationalisation of lattice cohomology

@@ -8,10 +8,13 @@ module
 public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
 public import Mathlib.RepresentationTheory.Intertwining
-public import TauCeti.Algebra.MonoidAlgebra.Twisted.Finite
-public import TauCeti.GroupTheory.SemidirectProduct
-public import TauCeti.RepresentationTheory.Intertwining
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Basic
+import TauCeti.Algebra.MonoidAlgebra.Twisted.Finite
+import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.Basic
+public import Mathlib.GroupTheory.SemidirectProduct
+import TauCeti.Algebra.Module.Equiv.Basic
+import TauCeti.Algebra.Group.Coprime
 
 /-!
 # Gallagher's normalized extension to a semidirect product

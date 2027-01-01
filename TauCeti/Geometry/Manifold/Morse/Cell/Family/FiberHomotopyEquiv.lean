@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Cell.Family.Reattachment
+import TauCeti.Geometry.Manifold.Morse.Cell.Family.Reattachment
+public import TauCeti.Topology.CWComplex.Abstract.FiberwiseCell.Reattachment.Inv
+import TauCeti.Geometry.Manifold.Morse.Cell.CharacteristicHomotopy
+public import TauCeti.Analysis.InnerProductSpace.Polar.Bounded
+public import TauCeti.Geometry.Manifold.Morse.Cell.Map
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Milnor's comparison of Morse cells for compact families of charts

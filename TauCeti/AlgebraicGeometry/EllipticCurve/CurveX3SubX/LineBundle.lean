@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.CurveX3SubX
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Picard.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Picard.BaseChange
 public import Mathlib.LinearAlgebra.Complex.Module
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.Hom
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.PicZero
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.Complex.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The line bundle of the point `(0, 0)` on `y² = x³ - x`

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Weyl.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Products of Weyl elements

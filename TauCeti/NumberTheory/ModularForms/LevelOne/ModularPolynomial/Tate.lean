@@ -11,6 +11,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.QExpansion
 import TauCeti.Algebra.Polynomial.Bivariate.Evaluation
 import TauCeti.NumberTheory.ModularForms.QExpansion.PolynomialRelation
 import TauCeti.NumberTheory.ModularForms.QExpansion.Scale
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
 
 /-!
 # The formal modular equation

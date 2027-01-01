@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.AlgebraicTopology.Singular.Contractible
 public import TauCeti.Geometry.Manifold.Morse.Projectivization
-public import TauCeti.Geometry.Manifold.Morse.SpectralSequence
+import TauCeti.Geometry.Manifold.Morse.SpectralSequence
 import TauCeti.Order.Fin.Basic
 import TauCeti.Order.Monotone.Basic
+public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Basic
+import TauCeti.Geometry.Manifold.Morse.Cell.Homology
+public import TauCeti.Topology.Order.Sublevel
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The critical-band spectral sequence of real projective space

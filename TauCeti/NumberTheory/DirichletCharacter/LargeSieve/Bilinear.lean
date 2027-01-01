@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LargeSieve.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LargeSieve.Basic
 import TauCeti.Analysis.Real.Sqrt
 import Mathlib.Algebra.Field.GeomSum
 import TauCeti.Algebra.BigOperators.Intervals
+public import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
 
 /-!
 # Bilinear large sieve over dyadic bands

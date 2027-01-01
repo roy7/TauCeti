@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # Cyclic presentations of ideal-power torsion modules

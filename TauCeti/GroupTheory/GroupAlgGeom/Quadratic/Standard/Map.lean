@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Regular
 import Mathlib.GroupTheory.Commutator.Basic
 import TauCeti.GroupTheory.GroupAlgGeom.Separated
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Standard quadratic equations under a change of the coefficient group

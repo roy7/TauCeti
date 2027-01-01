@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AugmentationPoint.ClosedPoints
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.HomogeneousLocalization
+import TauCeti.AlgebraicGeometry.AugmentationPoint.ClosedPoints
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.HomogeneousLocalization
+public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Scheme
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Grading
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Closed points of projective space

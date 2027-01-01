@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Hom
+import TauCeti.LinearAlgebra.TensorProduct.Hom
 
 /-!
 # Scalar extension of tensor space and its place action

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ShortComplex.Limit
-public import TauCeti.Algebra.Homology.TotalComplex.MappingCone
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.BoundedBelow
+import TauCeti.Algebra.Homology.ShortComplex.Limit
+import TauCeti.Algebra.Homology.TotalComplex.MappingCone
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.BoundedBelow
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Colimit
 
 import Mathlib.Data.Int.Interval

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Basic
-public import TauCeti.Analysis.Sobolev.Wkp.Local.Approximation
-public import TauCeti.Analysis.Sobolev.Wkp.Mollification
+import TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Basic
+import TauCeti.Analysis.Sobolev.Wkp.Local.Approximation
+import TauCeti.Analysis.Sobolev.Wkp.Mollification
 import TauCeti.Analysis.InnerProductSpace.WeakOperatorTopology
 import TauCeti.Analysis.Normed.Module.FiniteDimension
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
@@ -15,6 +15,10 @@ import TauCeti.MeasureTheory.Integral.Lebesgue.Subsequence
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Measure.InterBall
 import TauCeti.Topology.MetricSpace.Thickening
+public import TauCeti.Analysis.PDE.MaximumPrinciple.ContactSet
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import TauCeti.Analysis.Calculus.Gradient
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # The Aleksandrov–Bakelman–Pucci estimate for strong solutions

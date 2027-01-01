@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.MellinInversion
 public import Mathlib.Analysis.Convolution
 public import Mathlib.MeasureTheory.Group.Convolution
-public import TauCeti.Analysis.MellinTransform.Basic
+import TauCeti.Analysis.MellinTransform.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Convolution
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Analysis.Calculus.ContDiff.Indicator

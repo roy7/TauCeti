@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.Infinite.Tree.Basic
+import TauCeti.Combinatorics.ElectricalNetwork.Infinite.Tree.Basic
 public import TauCeti.Combinatorics.Tree.BranchingNumber
 import TauCeti.Combinatorics.ElectricalNetwork.Infinite.NashWilliams
 import TauCeti.Data.List.Infix
+public import TauCeti.Combinatorics.ElectricalNetwork.Infinite.Current
 
 /-!
 # Biased networks on trees

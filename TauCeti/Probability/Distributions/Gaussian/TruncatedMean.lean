@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.Gaussian.MillsRatio
 import TauCeti.Analysis.Calculus.MeanValue
+import TauCeti.Probability.Distributions.Gaussian.Cdf
 
 /-!
 # The median and mean of a truncated Gaussian

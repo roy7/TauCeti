@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Multiplier.Norm
-public import TauCeti.Analysis.Fourier.Multiplier.Periodic
-public import TauCeti.Analysis.Fourier.Multiplier.TorusRestriction
+import TauCeti.Analysis.Fourier.Multiplier.Periodic
+import TauCeti.Analysis.Fourier.Multiplier.TorusRestriction
 import TauCeti.Analysis.Fourier.Torus.FourierCoeff
 import TauCeti.Analysis.Fourier.Torus.TrigonometricSeries
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.IntegerPoints
+public import Mathlib.Analysis.Fourier.AddCircleMulti
 
 /-!
 # The periodic multiplier norm

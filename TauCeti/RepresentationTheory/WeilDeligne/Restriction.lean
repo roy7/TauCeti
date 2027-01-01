@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.WeilDeligne.Determinant
 public import TauCeti.RepresentationTheory.WeilDeligne.Subquotient
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Restriction of raw Weil–Deligne parameters

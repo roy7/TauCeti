@@ -7,6 +7,8 @@ module
 
 public import TauCeti.GroupTheory.TriangleGroup.Regular
 public import TauCeti.Combinatorics.PermutationTriple.Examples
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples of regular triples and triangle groups

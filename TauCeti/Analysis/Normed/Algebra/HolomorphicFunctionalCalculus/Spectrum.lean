@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Spectrum
+import TauCeti.Algebra.Algebra.Spectrum
 public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Units and spectra under the holomorphic calculus

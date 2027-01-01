@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Pair
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The boundary of the fundamental class of the cube at the points of its faces

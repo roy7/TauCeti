@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.GromovProduct
+import TauCeti.Topology.MetricSpace.GromovProduct
 public import TauCeti.Topology.MetricSpace.RealTree.Basic
 import TauCeti.Topology.MetricSpace.RealTree.FourPoint
 

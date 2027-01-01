@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Schrodinger.LocalCompactness
+import TauCeti.Analysis.PDE.Schrodinger.LocalCompactness
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.CompactPerturbation
+public import TauCeti.Analysis.PDE.Schrodinger.BoundedPotential
+public import TauCeti.MeasureTheory.Function.VanishesAtInfinity
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 
 /-!
 # The essential spectrum of `-Δ + V` for a potential vanishing at infinity

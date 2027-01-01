@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Frobenius
+import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Frobenius
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Basic
 import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.Reciprocity
+public import TauCeti.NumberTheory.NumberField.Ideal.ArtinMap
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The quadratic character of the idele class group

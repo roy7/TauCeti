@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Faithful
-public import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.EssentialImage
+import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Faithful
+import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.EssentialImage
+public import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Functoriality
 
 /-!
 # Tori and Galois lattices over arbitrary fields

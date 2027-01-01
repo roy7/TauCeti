@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Coherence
+import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Coherence
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Evaluation
 public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Bidual
 public import TauCeti.AlgebraicGeometry.VectorBundle.Functoriality
-public import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.Pullback
+import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.Pullback
+import TauCeti.CategoryTheory.Monoidal.Closed.Basic
 
 /-!
 # Pullback of dual vector bundles

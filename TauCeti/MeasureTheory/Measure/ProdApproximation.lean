@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.MeasureTheory.MeasurableSpace.Prod
+import TauCeti.MeasureTheory.MeasurableSpace.Prod
 public import Mathlib.MeasureTheory.Measure.MeasuredSets
-public import TauCeti.MeasureTheory.Measure.Prod
+import TauCeti.MeasureTheory.Measure.Prod
 import TauCeti.MeasureTheory.Measure.ApproximateLabel
+public import Mathlib.MeasureTheory.Measure.Prod
 
 /-!
 # Approximation by measurable rectangles

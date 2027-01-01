@@ -11,6 +11,7 @@ import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Sum
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.Analysis.Matrix.Spectrum
 
 /-!
 # Support of a scalar matrix spectral measure

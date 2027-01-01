@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.LocalConstancy
-public import TauCeti.Analysis.Distribution.TestFunction.DualEquiv
+import TauCeti.Analysis.Distribution.LocalConstancy
+import TauCeti.Analysis.Distribution.TestFunction.DualEquiv
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.Analysis.Distribution.Regularization
 import TauCeti.Analysis.Distribution.TestFunction.Convolution
 import TauCeti.Analysis.Distribution.TestFunction.Integral
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+public import Mathlib.Analysis.Distribution.Distribution
 
 /-!
 # Constancy of distributions with vanishing derivatives

@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.FlatLimit
-public import TauCeti.Analysis.PDE.SeibergWitten.HolomorphicGauge
+import TauCeti.Analysis.PDE.SeibergWitten.HolomorphicGauge
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Hurwitz
 import TauCeti.Analysis.PDE.SeibergWitten.LogModulusRatio
 import TauCeti.Data.Fin.VecNotation
+import TauCeti.Analysis.PDE.Vortex.ScalarEquation
+import TauCeti.Analysis.PDE.Vortex.Zeros
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Confined flat limits are plane vortices, zero-free ones the vacuum

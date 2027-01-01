@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.TitsSystem.Parabolic.Classification
+import TauCeti.GroupTheory.TitsSystem.Parabolic.Classification
+public import TauCeti.GroupTheory.TitsSystem.Parabolic.Basic
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Length
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Subword
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Uniqueness
 
 /-!
 # Conjugating parabolic subgroups of a Tits system

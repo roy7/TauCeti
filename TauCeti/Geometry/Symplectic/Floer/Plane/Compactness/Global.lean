@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.Closed
+import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.Closed
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Geometry.Symplectic.Floer.Compactness.EndWindow
 import TauCeti.Data.ENNReal.NatCastDiv
@@ -15,6 +15,17 @@ import TauCeti.MeasureTheory.Measure.BubblingSet
 import TauCeti.Topology.Compactness.LocallyCompact
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence.Compact
+import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.Basic
+import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.Plane.CappedAction
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Analysis.Complex.RealChart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compactness of PSS planes on the whole plane in a closed manifold

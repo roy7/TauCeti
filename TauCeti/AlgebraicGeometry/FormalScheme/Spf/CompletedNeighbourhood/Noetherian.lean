@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedAtPrime.Basic
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedAtPrime.Basic
+public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedNeighbourhood
+import TauCeti.RingTheory.AdicCompletion.Noetherian
 
 /-!
 # Noetherianity of the completed localisations at an open prime

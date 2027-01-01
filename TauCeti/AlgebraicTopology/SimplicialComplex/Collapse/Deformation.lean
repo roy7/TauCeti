@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Geometry
+import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Geometry
 public import TauCeti.AlgebraicTopology.SimplicialComplex.ElementaryCollapse
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Homotopy
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Homotopy
 import TauCeti.Topology.Homotopy.DeformationRetract
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Coordinates
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+public import Mathlib.Topology.Homotopy.Basic
 
 /-!
 # Elementary collapse as a strong deformation retraction

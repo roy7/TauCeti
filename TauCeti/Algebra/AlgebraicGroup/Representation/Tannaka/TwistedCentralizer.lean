@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Hopf.TwistedCentralizer
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Semilinear.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Equivalence
+import TauCeti.GroupTheory.FixedSubgroup.InnerTwist
 
 /-!
 # Twisted centralizers as tensor automorphisms commuting with a Frobenius

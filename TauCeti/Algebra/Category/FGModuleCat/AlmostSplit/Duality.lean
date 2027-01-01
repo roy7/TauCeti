@@ -10,6 +10,7 @@ public import TauCeti.CategoryTheory.Exact.YonedaExt.AuslanderReitenDuality
 import TauCeti.Algebra.Category.FGModuleCat.Ext.FiniteLength
 import TauCeti.CategoryTheory.Exact.YonedaExt.Abelian.Basic
 import TauCeti.Algebra.Category.FGModuleCat.KrullSchmidt
+public import TauCeti.RingTheory.MatlisDuality.Semilocal
 
 /-!
 # Auslander–Reiten duality on finitely generated modules over Artin algebras

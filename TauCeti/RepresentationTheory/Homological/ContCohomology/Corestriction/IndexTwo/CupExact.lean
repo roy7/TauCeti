@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.IndexTwo.Exact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.IndexTwo.Exact
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Character
 
@@ -13,6 +13,9 @@ import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Pairing
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.ConnectingMap.AllDegrees
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Unit
 import TauCeti.RepresentationTheory.Homological.ContCohomology.ConnectingMapComparison
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.IndexTwo
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The index-two cup--restriction exact sequence

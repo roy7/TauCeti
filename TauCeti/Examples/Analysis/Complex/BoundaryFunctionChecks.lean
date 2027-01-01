@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Boundary.Function
 public import Mathlib.Analysis.SpecialFunctions.Log.ENNRealLog
 import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Checks for boundary functions of bounded holomorphic functions on the half-plane

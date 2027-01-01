@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.TorusSurgery.Slope
-public import TauCeti.LowDimTopology.TorusSurgery.ThreeTorus
+import TauCeti.LowDimTopology.TorusSurgery.Slope
+import TauCeti.LowDimTopology.TorusSurgery.ThreeTorus
 
 /-!
 # Examples of linear maps of the three-torus

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.AdjoinPair
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.FiniteSupport
+import TauCeti.NumberTheory.NumberField.AdjoinPair
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.FiniteSupport
 
 import TauCeti.GroupTheory.Subgroup.AdditiveRank
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+public import Mathlib.RingTheory.DedekindDomain.SInteger
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # S-unit models of finitely generated groups of algebraic tuples

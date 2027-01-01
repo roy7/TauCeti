@@ -5,11 +5,14 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.FiniteGraph
+import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.FiniteGraph
 public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Pullback.Basic
 import TauCeti.Combinatorics.DenseGraphLimits.Kernel.Pullback
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.MeasureTheory.Measure.UnitIntervalMap
+import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Constant
+public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.FiniteGraph.Basic
+import TauCeti.Combinatorics.DenseGraphLimits.AEEqFun.Basic
 
 /-!
 # The map form of the cut distance to constant and point-mass graphons

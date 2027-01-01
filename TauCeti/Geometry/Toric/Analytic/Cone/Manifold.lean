@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 public import TauCeti.Geometry.Toric.Analytic.Cone.Chart
+import TauCeti.Analysis.Calculus.ContDiffZPow
 
 /-!
 # The complex manifold of a regular affine toric cone

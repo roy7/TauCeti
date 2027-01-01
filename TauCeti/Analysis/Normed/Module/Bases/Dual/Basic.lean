@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.Bases.Reflexive
-public import TauCeti.Analysis.Normed.Module.Bases.Map
+import TauCeti.Analysis.Normed.Module.Bases.Map
 import Mathlib.Topology.Algebra.Module.Equiv.Submodule
+import TauCeti.Analysis.Normed.Module.Bases.Basic
 
 /-!
 # The dual basic sequence of a Schauder basis

@@ -9,6 +9,8 @@ public import Mathlib.LinearAlgebra.Transvection.Basic
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Power
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Coordinate.Map
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Translations of the projective line

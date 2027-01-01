@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.LevelCrossing
-public import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.Direction
+import TauCeti.Dynamics.Flow.LevelCrossing
+import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.Direction
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.OrientingCoordinates
 import TauCeti.Geometry.Manifold.Morse.Stable.Breaking
+import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.SourceBroken
+import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.TargetBroken
+public import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.Orientation
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The orientation of a family of pairs near its broken ends follows the crossing time

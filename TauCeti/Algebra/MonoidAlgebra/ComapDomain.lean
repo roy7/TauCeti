@@ -9,7 +9,7 @@ public import Mathlib.Algebra.MonoidAlgebra.MapDomain
 public import Mathlib.Algebra.MonoidAlgebra.Module
 public import Mathlib.Order.Filter.TendstoCofinite
 public import Mathlib.RepresentationTheory.Basic
-import TauCeti.LinearAlgebra.Finsupp.TendstoCofinite
+public import TauCeti.LinearAlgebra.Finsupp.TendstoCofinite
 
 /-!
 # Pulling coefficients of a monoid algebra back along a map

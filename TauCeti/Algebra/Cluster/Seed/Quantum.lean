@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.Seed.Exchange
+import TauCeti.Algebra.Cluster.Seed.Exchange
 public import TauCeti.Algebra.Polynomial.Laurent.Basic
 public import Mathlib.Data.Rat.Cast.CharZero
+public import TauCeti.Algebra.Cluster.Seed.Mutation
 
 /-!
 # Ordinary quantum seeds

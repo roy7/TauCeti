@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.GaussianCutoff.Basic
+import TauCeti.NumberTheory.LSeries.GaussianCutoff.Basic
+public import Mathlib.NumberTheory.LSeries.Basic
 
 /-!
 # The two outer ranges of a Gaussian cutoff

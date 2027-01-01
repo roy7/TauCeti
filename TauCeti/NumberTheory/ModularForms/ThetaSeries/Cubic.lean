@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.JacobiTheta.OneVariable
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Inversion
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Inversion
 import TauCeti.Analysis.Normed.Ring.InfiniteSum
 import TauCeti.NumberTheory.ModularForms.ThetaSeries.Functoriality
+public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Basic
+public import Mathlib.NumberTheory.ModularForms.SlashActions
 
 /-!
 # Theta series of cubic lattices

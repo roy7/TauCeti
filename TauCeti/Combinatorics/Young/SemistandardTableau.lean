@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.Young.SemistandardTableau
-public import TauCeti.Combinatorics.Young.Diagram
+import TauCeti.Combinatorics.Young.Diagram
 
 import Mathlib.Basic.Finite.Prod
 import Mathlib.Data.Fintype.BigOperators

@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.ComposableArrows.Basic
 public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
 public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
 import TauCeti.CategoryTheory.ComposableArrows.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Powers of the radical and chains of non-isomorphisms

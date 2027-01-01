@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Ideal.Annihilator
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Surjective
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Surjective
 import Mathlib.Topology.Sheaves.LocallySurjective
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Presentation
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination.Ker
 import TauCeti.LinearAlgebra.Span.Pi
 import TauCeti.Topology.Sheaves.ClosedEmbedding
 import TauCeti.Topology.Sheaves.Stalks.FiniteFamilies
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
 
 /-!
 # Direct images of sheaves of modules along closed embeddings

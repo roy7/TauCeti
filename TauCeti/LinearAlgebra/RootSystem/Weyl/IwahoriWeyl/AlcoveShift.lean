@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
+import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
 public import TauCeti.GroupTheory.Coxeter.DiagramAutomorphism
 public import TauCeti.LinearAlgebra.AffineSpace.BaseChange
-public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Hom
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Hom
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.Length
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.Parity
 import Mathlib.Data.ZMod.Basic
 import TauCeti.GroupTheory.Coxeter.DiagramAutomorphism.Length
 import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The shift of the fundamental alcove along a root

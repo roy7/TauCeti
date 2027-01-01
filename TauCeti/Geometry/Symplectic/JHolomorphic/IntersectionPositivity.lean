@@ -14,6 +14,7 @@ import TauCeti.Geometry.Symplectic.Complex.Module.Conjugacy
 import TauCeti.Geometry.Symplectic.Complex.Module.Hom
 import TauCeti.Geometry.Symplectic.Finrank
 import TauCeti.LinearAlgebra.Complex.Determinant
+import Mathlib.Analysis.Calculus.ContDiff.RCLike
 
 /-!
 # Positivity of intersections with an immersed pseudoholomorphic disc

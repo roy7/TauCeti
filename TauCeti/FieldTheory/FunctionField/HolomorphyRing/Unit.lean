@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.AffineModel.SInteger
+import TauCeti.FieldTheory.FunctionField.AffineModel.SInteger
 public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Basic
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.ClassNumber
 import Mathlib.LinearAlgebra.Dimension.Torsion.Finite
@@ -14,6 +14,14 @@ import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
 import TauCeti.GroupTheory.Subgroup.AdditiveRank
 import TauCeti.FieldTheory.FunctionField.RiemannRoch.AffineClassNumber
 import TauCeti.RingTheory.DedekindDomain.SInteger.Rank
+import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+public import TauCeti.FieldTheory.FunctionField.Place.Adic
+import TauCeti.FieldTheory.FunctionField.ConstantField
+public import Mathlib.RingTheory.DedekindDomain.SInteger
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Units of holomorphy rings and the `S`-unit theorem for function fields

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.YangMills.SobolevGauge.Group
+import TauCeti.Analysis.PDE.YangMills.SobolevGauge.Group
 public import TauCeti.Analysis.Sobolev.GraphStep.Convergence
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
 public import TauCeti.MeasureTheory.Function.Lp.BoundedConvergence
 import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.CriticalProduct
 import TauCeti.Data.ENNReal.NatCastDiv
+public import TauCeti.Analysis.PDE.YangMills.SobolevGauge.Basic
 
 /-!
 # Continuity of the group operations on the critical gauge class

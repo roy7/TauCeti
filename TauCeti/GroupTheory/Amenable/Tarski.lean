@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Amenable.Content
-public import TauCeti.GroupTheory.Amenable.DiscreteFoelner
-public import TauCeti.GroupTheory.Amenable.Expansion
-public import TauCeti.MeasureTheory.Group.Paradoxical
+import TauCeti.GroupTheory.Amenable.Content
+import TauCeti.GroupTheory.Amenable.DiscreteFoelner
+import TauCeti.GroupTheory.Amenable.Expansion
+import TauCeti.MeasureTheory.Group.Paradoxical
+public import TauCeti.Algebra.Group.Action.Paradoxical
+import TauCeti.GroupTheory.Amenable.Average
+public import TauCeti.GroupTheory.Amenable.Foelner
+public import TauCeti.GroupTheory.Amenable.Basic
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tarski's alternative for the left regular action

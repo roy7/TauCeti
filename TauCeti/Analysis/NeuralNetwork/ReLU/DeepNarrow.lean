@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.NeuralNetwork.ReLU.Constructions
-public import TauCeti.Analysis.Real.AffineOffFinset
+import TauCeti.Analysis.NeuralNetwork.ReLU.Constructions
+import TauCeti.Analysis.Real.AffineOffFinset
 public import Mathlib.Topology.MetricSpace.Bounded
 import Mathlib.Topology.Instances.Matrix
 import Mathlib.Topology.Order.Compact
 import TauCeti.Data.Fin.Tuple.Basic
+public import TauCeti.Analysis.NeuralNetwork.ReLU.Basic
+public import TauCeti.Analysis.NeuralNetwork.ReLU.Breakpoints
 
 /-!
 # Deep narrow ReLU networks

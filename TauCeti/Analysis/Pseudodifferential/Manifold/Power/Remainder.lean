@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Power.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.Power.Basic
 public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.ChartQuantization.Basic
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Remainder
-public import TauCeti.Geometry.Manifold.ContMDiffMap.L2
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Remainder
+import TauCeti.Geometry.Manifold.ContMDiffMap.L2
 import TauCeti.Algebra.Group.Semiconj
 import TauCeti.Analysis.Pseudodifferential.Manifold.Inverse
+public import TauCeti.Analysis.Pseudodifferential.Manifold.L2
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Smoothing
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
 
 /-!
 # Powers agreeing with classical operators modulo remainders are classical

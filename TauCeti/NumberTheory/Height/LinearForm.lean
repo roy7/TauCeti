@@ -7,8 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 public import TauCeti.NumberTheory.Height.Affine
-public import TauCeti.NumberTheory.Height.Basic
-public import TauCeti.NumberTheory.Height.FundamentalInequality
+import TauCeti.NumberTheory.Height.Basic
+import TauCeti.NumberTheory.Height.FundamentalInequality
 
 import all Mathlib.NumberTheory.Height.Basic
 import Mathlib.Algebra.Order.AbsoluteValue.Int

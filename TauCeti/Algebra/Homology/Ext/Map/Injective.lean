@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
-public import TauCeti.Algebra.Homology.Ext.Realization
+import TauCeti.Algebra.Homology.Ext.Realization
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Detecting degree-one extension classes by an exact functor

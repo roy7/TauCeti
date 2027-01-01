@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut.Charpoly
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut.Charpoly
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
 
 /-!

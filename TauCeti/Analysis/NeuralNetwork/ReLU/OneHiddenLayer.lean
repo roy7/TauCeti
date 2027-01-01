@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.NeuralNetwork.ReLU.Constructions
-public import TauCeti.Analysis.Real.AffineOffFinset
+import TauCeti.Analysis.NeuralNetwork.ReLU.Constructions
+import TauCeti.Analysis.Real.AffineOffFinset
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.Analysis.NeuralNetwork.ReLU.Basic
+public import TauCeti.Analysis.NeuralNetwork.ReLU.Breakpoints
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # One hidden layer suffices in one variable

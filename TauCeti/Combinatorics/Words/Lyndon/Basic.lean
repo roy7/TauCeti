@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.List.Lex
+import TauCeti.Data.List.Lex
 public import Mathlib.Data.List.Rotate
 import Mathlib.Data.Fintype.Lattice
 import Mathlib.Data.List.TakeDrop
+public import Mathlib.Data.List.Lex
+public import Mathlib.Order.BoundedOrder.Basic
+public import Mathlib.Order.Lattice
 
 /-!
 # Lyndon words

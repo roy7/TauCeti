@@ -7,14 +7,18 @@ module
 
 public import Mathlib.CategoryTheory.CommSq
 public import Mathlib.CategoryTheory.Limits.Final
-public import TauCeti.CategoryTheory.EqToHom
+import TauCeti.CategoryTheory.EqToHom
 public import TauCeti.CategoryTheory.Sites.Preadditive
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.LongExactSequence
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Reindex
-public import TauCeti.Topology.Sheaves.Cech.Colimit
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.LongExactSequence
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Reindex
+import TauCeti.Topology.Sheaves.Cech.Colimit
 public import TauCeti.Topology.Sheaves.Cech.Functoriality
 public import TauCeti.Topology.Sheaves.Cech.LongExactSequence
 public import TauCeti.Topology.Sheaves.Homeomorph
+public import TauCeti.Topology.Sheaves.Cohomology.Instances
+public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+public import TauCeti.Topology.Category.TopCat.Opens
+public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 
 /-!
 # Čech cohomology under a homeomorphism

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.GaloisClosure
-public import TauCeti.NumberTheory.RamificationInertia.HilbertTheory.Compositum
+import TauCeti.FieldTheory.Galois.GaloisClosure
+import TauCeti.NumberTheory.RamificationInertia.HilbertTheory.Compositum
 import TauCeti.NumberTheory.RamificationInertia.Galois
 import TauCeti.RingTheory.IsGaloisGroup.Dedekind
+public import Mathlib.FieldTheory.Galois.Basic
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Complete splitting in the Galois closure over a Dedekind base

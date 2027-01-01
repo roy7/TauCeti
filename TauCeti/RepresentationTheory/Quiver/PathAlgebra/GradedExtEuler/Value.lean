@@ -5,10 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GradedExtEuler.Admissible
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ExtEuler.Basic
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GradedExtEuler.Admissible
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ExtEuler.Basic
 
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GradedSimple
+import TauCeti.RepresentationTheory.Quiver.Acyclic.PathAlgebra
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Additivity
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Shift
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The q-Euler values of graded quiver vertex simples

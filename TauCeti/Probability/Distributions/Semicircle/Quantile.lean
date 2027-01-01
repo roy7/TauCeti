@@ -5,8 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Semicircle.Cdf
-public import TauCeti.Probability.Distributions.Beta.Quantile
+import TauCeti.Probability.Distributions.Semicircle.Cdf
+import TauCeti.Probability.Distributions.Beta.Quantile
+public import TauCeti.Probability.Distributions.Semicircle.Basic
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
+import TauCeti.Probability.Distributions.Affine
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of the semicircle law

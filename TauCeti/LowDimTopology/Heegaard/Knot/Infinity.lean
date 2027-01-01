@@ -8,9 +8,9 @@ module
 public import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 public import Mathlib.Order.UpperLower.Basic
 public import Mathlib.RingTheory.MvPolynomial.Basic
-public import TauCeti.Algebra.MvPolynomial.Fin.Two
+import TauCeti.Algebra.MvPolynomial.Fin.Two
 public import TauCeti.LowDimTopology.Heegaard.Knot.Differential
-public import TauCeti.RingTheory.MvPolynomial.Basic
+import TauCeti.RingTheory.MvPolynomial.Basic
 import TauCeti.LowDimTopology.Heegaard.Flavor.ExactSequence
 
 /-!

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GroupAlgebra.TieIdeal
+import TauCeti.RepresentationTheory.GroupAlgebra.TieIdeal
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Character
 public import TauCeti.RingTheory.FittingIdeal.TriangleCost
 import TauCeti.Algebra.Module.FunctionModule
@@ -15,6 +15,9 @@ import TauCeti.LinearAlgebra.Submodule.CommonUnitRow
 import TauCeti.RingTheory.FittingIdeal.Determinant
 import TauCeti.RingTheory.FittingIdeal.Span
 import TauCeti.RingTheory.MvPolynomial.RestrictSupport
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Tied rows for the characters

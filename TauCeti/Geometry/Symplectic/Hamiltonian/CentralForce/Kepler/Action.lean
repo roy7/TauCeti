@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Period.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Period.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Torus
 public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Frequency
 import Mathlib.Analysis.Calculus.Deriv.Abs
@@ -14,6 +14,7 @@ import TauCeti.Analysis.SpecialFunctions.Sqrt
 import TauCeti.Geometry.Euclidean.Circle
 import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Rotation
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Kepler actions generate `2π`-periodic flows

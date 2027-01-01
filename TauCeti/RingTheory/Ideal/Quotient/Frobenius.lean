@@ -8,12 +8,14 @@ module
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import Mathlib.RingTheory.Localization.AtPrime.Basic
 public import Mathlib.RingTheory.Perfection
-public import TauCeti.RingTheory.Ideal.Quotient.PowLift
+import TauCeti.RingTheory.Ideal.Quotient.PowLift
 public import TauCeti.RingTheory.Ideal.Span.Basic
-public import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
 public import TauCeti.RingTheory.IntegralClosure.PRootClosure
 import TauCeti.Algebra.Algebra.IsUnit
 import TauCeti.RingTheory.Localization.Defs
+import TauCeti.RingTheory.Perfection
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-!
 # Frobenius between quotient rings

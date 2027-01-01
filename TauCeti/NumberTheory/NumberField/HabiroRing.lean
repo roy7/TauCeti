@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.Etale.HabiroRing
 public import TauCeti.NumberTheory.NumberField.Unramified.LocalizationAway
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The Habiro ring of a number field

@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisCohomology.Norm.One
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.LocalH2Bound
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.LocalH2Bound
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+public import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import Mathlib.NumberTheory.LocalField.Basic
+public import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The first cohomology of the quadratic norm-one torus over a local field

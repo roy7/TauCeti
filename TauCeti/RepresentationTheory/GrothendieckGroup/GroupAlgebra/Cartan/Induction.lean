@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Induction
-public import TauCeti.RepresentationTheory.Induction.BalancedExtension
+import TauCeti.RepresentationTheory.Induction.BalancedExtension
 import TauCeti.Algebra.Category.ModuleCat.CartanMap.KZeroRestrictScalars
+import TauCeti.RepresentationTheory.OfModule
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Cartan map commutes with induction and restriction for group algebras

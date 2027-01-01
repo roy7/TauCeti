@@ -12,6 +12,8 @@ import TauCeti.Algebra.Module.ZLattice.Basic
 import TauCeti.Algebra.Module.ZLattice.Scaling
 import TauCeti.Analysis.Convex.Body
 import TauCeti.Analysis.Normed.Module.Homogeneous
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Star bodies and admissible lattices

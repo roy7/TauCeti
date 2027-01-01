@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.HopfAlgebra.GroupLike
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Semisimple
-public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Commuting
-public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Naturality
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
-public import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Semisimple
+import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Commuting
+import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
 import TauCeti.Algebra.AlgebraicGroup.FiniteType.Product
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Hom
 import TauCeti.Algebra.Coalgebra.Comodule.Transport
@@ -20,6 +20,12 @@ import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
 import TauCeti.RingTheory.FiniteType.PointSeparation
 import TauCeti.RingTheory.FiniteType.Tensor.Product
+public import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Basic
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
+public import TauCeti.Algebra.Coalgebra.Subcoalgebra.GroupLike
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The semisimple-part endomorphism of a commutative affine group

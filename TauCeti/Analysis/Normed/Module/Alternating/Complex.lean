@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
-public import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.AlmostComplexType
-public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Uncurry
+import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
+import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.AlmostComplexType
+import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Uncurry
+public import TauCeti.Topology.Algebra.Module.Alternating.AlmostComplexType
+import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.Fin
+public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Basic
+public import Mathlib.Analysis.Normed.Module.Alternating.Uncurry.Fin
+public import TauCeti.Topology.Algebra.Module.ComplexSmulI
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 
 /-!
 # Complex contractions and coefficients of real one-forms

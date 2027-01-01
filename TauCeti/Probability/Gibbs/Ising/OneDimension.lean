@@ -9,6 +9,7 @@ public import TauCeti.Probability.Gibbs.Ising.Basic
 import TauCeti.Combinatorics.SimpleGraph.LatticeGraph.Interval
 import TauCeti.Data.Fintype.Pi
 import TauCeti.Probability.Gibbs.Potential.Boundary
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Uniqueness of the Ising Gibbs measure in one dimension

@@ -18,6 +18,9 @@ import TauCeti.NumberTheory.LSeries.Quadratic.Pair.Bounds
 import TauCeti.NumberTheory.LSeries.Quadratic.Pair.Residue
 import TauCeti.NumberTheory.LSeries.SmoothedSum.Basic
 import TauCeti.NumberTheory.LSeries.Twist
+import TauCeti.Analysis.SpecialFunctions.Gamma.Order
+import TauCeti.NumberTheory.DirichletCharacter.Basic
+import TauCeti.NumberTheory.MulChar.Basic
 
 /-!
 # Smoothed Mellin contour shift and error bound for the four-factor L-function product

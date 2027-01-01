@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Weyl.RealRoot
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Weyl.TitsCone
 import TauCeti.LinearAlgebra.Basis.SumExtend
 import Mathlib.Algebra.Group.Pointwise.Set.Card
+public import Mathlib.GroupTheory.Coxeter.Inversion
+import TauCeti.LinearAlgebra.Reflection
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Real coroots and the convexity of the Tits cone

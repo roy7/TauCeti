@@ -8,6 +8,11 @@ module
 public import TauCeti.AlgebraicGeometry.VectorBundle.ModificationChain.Transition
 import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Opens
 import TauCeti.Order.Fin.Induction
+import TauCeti.AlgebraicGeometry.VectorBundle.DenseOpen
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Recovering the intermediate bundles of a chain of modifications

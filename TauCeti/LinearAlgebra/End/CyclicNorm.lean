@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.OrderOfElement
-public import TauCeti.LinearAlgebra.End.CompositionRange
+import TauCeti.LinearAlgebra.End.CompositionRange
 import Mathlib.Algebra.Ring.GeomSum
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.LinearAlgebra.End.Basic
+public import Mathlib.LinearAlgebra.Quotient.Defs
+public import Mathlib.Algebra.Module.Submodule.Range
 
 /-!
 # Cyclic norms of endomorphisms

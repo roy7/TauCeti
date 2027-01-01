@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Cube.MappingCone
+import TauCeti.Algebra.Homology.Cube.MappingCone
 public import TauCeti.KnotTheory.Khovanov.Resolution.ResolveCrossing
+import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
+public import Mathlib.Algebra.Homology.HomotopyCategory.Pretriangulated
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The skein mapping cone of the unnormalized Khovanov complex

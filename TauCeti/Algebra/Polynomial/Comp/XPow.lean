@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Polynomial.Expand
 import Mathlib.Algebra.Polynomial.FieldDivision
 import TauCeti.Algebra.Polynomial.Comp.Descent
 import TauCeti.Algebra.Polynomial.Comp.Translation
+import TauCeti.Algebra.Polynomial.Degree.Comp
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The power `X ^ n` in decompositions of polynomials

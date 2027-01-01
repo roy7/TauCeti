@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Complex.DegeneratingKahler
 public import TauCeti.Geometry.Manifold.Complex.HessianEquation
 import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction.Continuity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The energy of a complex Hessian equation with degenerating background

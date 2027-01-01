@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Computability.SAT.Encoding
 public import TauCeti.Computability.SAT.ThreeSAT.Variable
-public import TauCeti.Computability.TuringMachine.CountedTransducer.Computable
+import TauCeti.Computability.TuringMachine.CountedTransducer.Computable
 public import TauCeti.Logic.Propositional.ThreeCNF
+public import TauCeti.Computability.PolyTime
+import TauCeti.Computability.BinaryNumeral
 
 /-!
 # Streaming clause splitting on encoded formulas

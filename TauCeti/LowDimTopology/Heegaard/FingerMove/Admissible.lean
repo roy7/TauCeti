@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.AlphaComponent
-public import TauCeti.LowDimTopology.Heegaard.FingerMove.Connected
+import TauCeti.LowDimTopology.Heegaard.AlphaComponent
+import TauCeti.LowDimTopology.Heegaard.FingerMove.Connected
 public import TauCeti.LowDimTopology.Heegaard.Periodic.Transport
 import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 import Mathlib.Combinatorics.SimpleGraph.Paths
+public import TauCeti.LowDimTopology.Heegaard.RegionBoundary
 
 /-!
 # Admissible diagrams by finger moves

@@ -5,10 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Ring.Ordering.QuadraticModule.Positivstellensatz
+import TauCeti.Algebra.Order.Ring.Ordering.QuadraticModule.Positivstellensatz
 import Mathlib.Algebra.MvPolynomial.CommRing
 import Mathlib.Topology.Order.Compact
 import TauCeti.Algebra.MvPolynomial.Farkas
+public import TauCeti.Algebra.Order.Ring.Ordering.QuadraticModule.MvPolynomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Order.Lattice
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.Algebra.MvPolynomial.Degrees
 
 /-!
 # Handelman's Positivstellensatz on compact polyhedra

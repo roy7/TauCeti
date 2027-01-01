@@ -11,6 +11,94 @@ public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
 public import TauCeti.RepresentationTheory.Weyl.Reflections
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Degrees
 import TauCeti.RepresentationTheory.SymmetricAlgebra.ShephardTodd
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Inertia
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Jacobian
+import TauCeti.RepresentationTheory.SymmetricAlgebra.ProductOfDegrees
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Chamber
+import TauCeti.RepresentationTheory.Dual
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.LinearAlgebra.Charpoly.Basic
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Hyperplane.Product
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Hyperplane.Character
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Prime
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Jacobian
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Ramification
+import TauCeti.RingTheory.Invariant.SemiInvariant
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.RegularEigenvector
+import TauCeti.RepresentationTheory.SymmetricAlgebra.FaithfulImage
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Flat
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Pseudoreflection
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Tor
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Tor.Basic
+import TauCeti.Algebra.Category.ModuleCat.Projective.QuotientResolution
+import TauCeti.CategoryTheory.Monoidal.Tor.Basic
+import TauCeti.Algebra.Homology.Functor.AsFunctor
+import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+import TauCeti.Algebra.Homology.Single.Basic
+import TauCeti.CategoryTheory.ObjectProperty.Homology
+import TauCeti.RepresentationTheory.SymmetricAlgebra.RegularLocalRing
+import TauCeti.LinearAlgebra.Dimension.FixedSubmodule
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Molien
+import TauCeti.RepresentationTheory.SymmetricAlgebra.KrullDimension
+import TauCeti.RepresentationTheory.SymmetricAlgebra.FiniteType
+import TauCeti.RepresentationTheory.SymmetricAlgebra.HilbertIdeal
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Reynolds
+import TauCeti.RingTheory.GradedAlgebra.HilbertSeries
+import TauCeti.RingTheory.PowerSeries.ProdOneSubXPow
+import TauCeti.RingTheory.PowerSeries.Expand
+import TauCeti.RingTheory.PowerSeries.PiTopology
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Noetherian
+import TauCeti.RingTheory.Ideal.Inertia
+import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.LinearAlgebra.RootSystem.BraidRelation
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.Classification
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.Algebra.Group.Subgroup.Normalizer
+import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import TauCeti.LinearAlgebra.FixedSubmodule
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.GroupTheory.Coxeter.Length
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.GroupTheory.Coxeter.Matrix
+import TauCeti.LinearAlgebra.Reflection
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+import TauCeti.RingTheory.Polynomial.Chebyshev.Growth
+import TauCeti.RepresentationTheory.Tensor.External
+import TauCeti.Algebra.Homology.Linear
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import TauCeti.LinearAlgebra.Charpoly.Dual
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Basic
+import TauCeti.RingTheory.PicardGroup.Contraction
+import TauCeti.LinearAlgebra.End.TensorProduct
+import TauCeti.LinearAlgebra.End.LocallyNilpotent.Commute
+import TauCeti.LinearAlgebra.Dual.Basic
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.RingTheory.PowerSeries.CoeffProd
+import TauCeti.RingTheory.GradedAlgebra.Basic
+import TauCeti.Algebra.Ring.SquareZero
+import TauCeti.Algebra.Algebra.Operations
+import TauCeti.LinearAlgebra.Dual.Lemmas
 
 /-!
 # Polynomial invariants, degrees, and Jacobian of a Weyl group

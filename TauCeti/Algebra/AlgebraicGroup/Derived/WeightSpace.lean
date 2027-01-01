@@ -5,9 +5,13 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Character
-public import TauCeti.Algebra.AlgebraicGroup.Derived.FreeBaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.SubgroupWeights.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Derived.Character
+import TauCeti.Algebra.AlgebraicGroup.Derived.FreeBaseChange
+import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.SubgroupWeights.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.SubgroupWeights
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
+public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
 
 /-!
 # The derived subgroup fixes weight vectors

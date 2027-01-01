@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Augmentation.Projection
+import TauCeti.RepresentationTheory.Augmentation.Projection
 public import TauCeti.Algebra.MonoidAlgebra.ScalarExtension
 import Mathlib.LinearAlgebra.Charpoly.BaseChange
 import Mathlib.RingTheory.TensorProduct.IsBaseChangeRightExact
+public import TauCeti.RepresentationTheory.Augmentation.Basic
+import TauCeti.Algebra.MonoidAlgebra.Basis
 
 /-!
 # Scalar extension of the augmentation representation

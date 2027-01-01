@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Probability.Determinantal.Ensemble
 public import TauCeti.Probability.Determinantal.PointProcess
-public import TauCeti.MeasureTheory.Measure.PointMeasure.Tuple
+import TauCeti.MeasureTheory.Measure.PointMeasure.Tuple
 public import TauCeti.Probability.PointProcess.ConsistentDensity
 import Mathlib.Analysis.Matrix.PosDef
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Correlation functions of finite determinantal ensembles

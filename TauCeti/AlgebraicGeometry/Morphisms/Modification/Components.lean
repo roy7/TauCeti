@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.MaximallyDominating
-public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Centre
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.Centre
 public import Mathlib.AlgebraicGeometry.Noetherian
-public import TauCeti.Topology.Sober
+import TauCeti.Topology.Sober
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.Topology.Closure
+public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Irreducible components along a modification

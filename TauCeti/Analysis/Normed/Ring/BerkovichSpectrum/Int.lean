@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.AbsoluteValue.FractionRing
+import TauCeti.Algebra.Order.AbsoluteValue.FractionRing
 public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum
 public import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.Rpow
 public import Mathlib.NumberTheory.Ostrowski
@@ -18,6 +18,7 @@ import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.RingTheory.Int.Basic
 import TauCeti.Analysis.Normed.Group.Seminorm
 import TauCeti.NumberTheory.Padics.PadicVal.Int
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Berkovich spectrum of `ℤ`

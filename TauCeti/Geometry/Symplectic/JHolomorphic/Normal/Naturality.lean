@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.FDeriv.Normal.Quotient
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Naturality
+import TauCeti.Geometry.Symplectic.JHolomorphic.Naturality
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Linearization
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Coordinate covariance of the normal Cauchy–Riemann operator

@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Category.Orbibundle
 public import TauCeti.Geometry.Manifold.Groupoid.Functor
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 import TauCeti.Topology.VectorBundle.Pullback
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Pullbacks of orbibundles along smooth functors

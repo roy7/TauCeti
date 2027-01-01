@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.ClassNumber
-public import TauCeti.NumberTheory.Padics.TensorPrimaryComponent
+import TauCeti.NumberTheory.Padics.TensorPrimaryComponent
 import TauCeti.Algebra.Group.Primary.Card
+public import Mathlib.NumberTheory.Padics.PadicIntegers
 
 /-!
 # The p-primary class module of a number field

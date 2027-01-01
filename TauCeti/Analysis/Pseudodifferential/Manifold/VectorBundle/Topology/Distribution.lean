@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology.Compact
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology.Localization
@@ -15,6 +15,10 @@ import TauCeti.Topology.Algebra.Module.RealAdditive
 import Mathlib.Analysis.LocallyConvex.AbsConvexOpen
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Frechet
 import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Distribution
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.DensityTranspose
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.DoubleDual
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The action on bundle tests and distributional sections depends continuously on the operator

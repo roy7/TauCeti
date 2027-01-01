@@ -8,6 +8,30 @@ module
 public import TauCeti.RepresentationTheory.Smooth.FinitelyGenerated
 import Mathlib.LinearAlgebra.Dimension.Finite
 import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
+import TauCeti.RepresentationTheory.Smooth.Abelian
+import TauCeti.Topology.LocallyConstant.CompactSupport
+import TauCeti.Topology.Sets.CompactOpens
+import TauCeti.RepresentationTheory.FinitelyGenerated
+import TauCeti.GroupTheory.GroupAction.PiTransport
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.RepresentationTheory.OfMulAction
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+import TauCeti.Topology.Algebra.MulAction.Discrete
+import TauCeti.Topology.Algebra.Group.Quotient.RightRel
+import TauCeti.Topology.LocallyConstant.Basic
+import TauCeti.Topology.LocallyConstant.Compact
+import TauCeti.Data.Setoid.Basic
+import TauCeti.LinearAlgebra.Exact
+import TauCeti.LinearAlgebra.Dimension.RankNullity
+import TauCeti.GroupTheory.GroupAction.Orbit.Basic
+import TauCeti.Algebra.Group.Action.Basic
 
 /-!
 # Examples of finitely generated smooth representations

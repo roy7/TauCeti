@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Par
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Twist
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.AutomorphicOfTame
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Conductor
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Ratios and ratio products of critical pairs

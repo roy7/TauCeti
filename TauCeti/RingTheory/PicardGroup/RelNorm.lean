@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.Steinitz.Determinant
+import TauCeti.RingTheory.DedekindDomain.Steinitz.Determinant
 public import TauCeti.RingTheory.PicardGroup.Norm
+import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.Picard
+import TauCeti.RingTheory.PicardGroup.ClassGroup
+public import TauCeti.RingTheory.ClassGroup.RelNorm
+public import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant
+import TauCeti.LinearAlgebra.ExteriorPower.Invertible
+import TauCeti.RingTheory.PicardGroup.RankOne
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+public import TauCeti.RingTheory.FractionalIdeal.Projective
 
 /-!
 # The relative norm on Picard groups of Dedekind domains

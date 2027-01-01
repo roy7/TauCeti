@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Basic
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Basic
 public import TauCeti.GroupTheory.Divisible.Basic
 import TauCeti.AlgebraicGeometry.AbelianVariety.End.Etale
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Ample
@@ -14,6 +14,10 @@ import TauCeti.AlgebraicGeometry.AbelianVariety.TateModule.Divisibility
 import TauCeti.AlgebraicGeometry.RationalPoint.Image
 import TauCeti.GroupTheory.Divisible.Torsion
 import TauCeti.GroupTheory.OrderOfElement.Basic
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Divisibility of the prime-to-characteristic torsion of an abelian variety

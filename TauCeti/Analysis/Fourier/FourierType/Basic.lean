@@ -20,6 +20,8 @@ import TauCeti.MeasureTheory.Function.Lp.Indicator
 import TauCeti.MeasureTheory.Function.Lp.Operator.Extension
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.MeasureTheory.Function.SimpleFunc.Dense
+import TauCeti.Analysis.Fourier.LpSpace
+import TauCeti.Analysis.Fourier.Continuous
 
 /-!
 # Fourier type of a Banach space

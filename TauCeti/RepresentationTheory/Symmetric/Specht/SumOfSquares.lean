@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.Specht.HookLength
+import TauCeti.RepresentationTheory.Symmetric.Specht.HookLength
 
 import TauCeti.Combinatorics.Young.HookLength.DropRows
 import TauCeti.RepresentationTheory.Symmetric.Specht.Orthogonality
+import TauCeti.Combinatorics.Young.HookLength.Formula
+import TauCeti.RepresentationTheory.Symmetric.Specht.StandardBasis
+public import TauCeti.Combinatorics.Young.HookLength.Basic
+public import TauCeti.Combinatorics.Young.StandardTableau.Basic
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 
 /-!
 # The sum of the squares of the numbers of standard Young tableaux

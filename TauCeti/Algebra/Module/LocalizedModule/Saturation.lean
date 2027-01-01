@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Module.LocalizedModule.Submodule
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.RingTheory.Localization.BaseChange
 public import TauCeti.Algebra.Module.Submodule.Saturation
-public import TauCeti.Algebra.Module.LocalizedModule.Submodule
+import TauCeti.Algebra.Module.LocalizedModule.Submodule
 public import TauCeti.Order.GaloisConnection.Closeds
 
 import Mathlib.LinearAlgebra.Dimension.Localization

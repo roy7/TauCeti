@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Measure.AEMeasurableMap
 public import TauCeti.Geometry.Manifold.Measure.Chart.MeasurableMFDeriv
-public import TauCeti.Geometry.Manifold.Measure.PositiveDensity
+import TauCeti.Geometry.Manifold.Measure.PositiveDensity
 public import TauCeti.Geometry.Manifold.MFDeriv.Norm
 import TauCeti.Geometry.Manifold.Measure.AEMeasurableMap.Density
 import TauCeti.Geometry.Manifold.Measure.Chart.PreimageDomain

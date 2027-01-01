@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HomMultiplication.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HomMultiplication.Basic
 import TauCeti.Analysis.Normed.Module.Multilinear.SeparatelyContinuous
 import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Atlas.Transfer
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HomMultiplication.Algebra
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HomMultiplication.Infinity
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.ContinuousMultilinearMap
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuous multilinear maps on Sobolev sections

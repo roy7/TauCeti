@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Representation
+import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Representation
 public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Multiplier
+public import TauCeti.Analysis.CStarAlgebra.Representation.Nondegenerate
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Nondegenerate representations of the full crossed product come from covariant pairs

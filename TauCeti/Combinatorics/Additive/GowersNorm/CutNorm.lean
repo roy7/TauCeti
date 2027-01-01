@@ -11,6 +11,7 @@ import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Combinatorics.Additive.GowersNorm.CauchySchwarz
 import TauCeti.Combinatorics.Additive.GowersNorm.Seminorm
 import TauCeti.MeasureTheory.Integral.PiSystem
+import TauCeti.InformationTheory.Hamming
 
 /-!
 # Box norms control the cut norm

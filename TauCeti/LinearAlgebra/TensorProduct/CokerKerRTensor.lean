@@ -10,6 +10,8 @@ public import Mathlib.Topology.Instances.AddCircle.Defs
 import TauCeti.Algebra.Module.SnakeLemma
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The cokernel of an isogeny as the kernel of its tensor product

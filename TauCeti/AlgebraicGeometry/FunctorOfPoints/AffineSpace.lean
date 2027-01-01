@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.CommRing
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.LocallyRepresentable.Basic
+import TauCeti.CategoryTheory.Subfunctor.Representable
 
 /-!
 # Affine space as a functor of points

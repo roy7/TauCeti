@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Boundary
 import TauCeti.Analysis.Complex.Conformal.LocalDegree
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Complex.CauchyIntegral
 
 /-!
 # Local continuation across a regular Schwarz--Christoffel edge

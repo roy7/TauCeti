@@ -17,6 +17,7 @@ import TauCeti.NumberTheory.Padics.DyadicUnits
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Oddity fusion on dyadic Jordan splittings

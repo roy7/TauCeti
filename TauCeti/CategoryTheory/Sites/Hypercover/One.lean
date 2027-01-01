@@ -13,6 +13,9 @@ import Mathlib.Basic.Finite.Sigma
 import Mathlib.Basic.Finite.Prod
 import Mathlib.Data.Fintype.Shrink
 import TauCeti.CategoryTheory.Sites.Whiskering
+import Mathlib.Algebra.Group.End
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Basic properties of `PreOneHypercover` and `OneHypercover`

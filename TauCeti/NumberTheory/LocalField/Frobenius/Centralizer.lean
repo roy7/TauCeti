@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.LocalField.Unramified.Factorization
 public import TauCeti.LinearAlgebra.End.SemilinearCentralizer
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
 
 /-!
 # Frobenius centralizers in an unramified tower

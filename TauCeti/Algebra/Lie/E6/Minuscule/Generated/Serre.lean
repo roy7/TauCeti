@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E6.Minuscule.Generated.RootWeight
-public import TauCeti.Algebra.Lie.Presentation.Serre.IntegralCast
+import TauCeti.Algebra.Lie.Presentation.Serre.IntegralCast
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent.Map
+public import TauCeti.Algebra.Lie.Matrix.IntegralCast
 
 /-!
 # Serre generators in the Lie algebra of the generated E₆ group

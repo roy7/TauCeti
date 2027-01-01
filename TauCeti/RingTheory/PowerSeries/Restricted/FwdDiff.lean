@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Group.ForwardDiff
 public import TauCeti.RingTheory.PowerSeries.EvalAt
 import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.RingTheory.PowerSeries.GaussNorm
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Forward differences of restricted power series

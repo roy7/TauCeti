@@ -15,6 +15,7 @@ import TauCeti.Analysis.Complex.Asymptotics
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Combinatorics.Enumerative.Partition.MinorArc
 import TauCeti.Combinatorics.Enumerative.Partition.ModularTransformation
+import TauCeti.Analysis.Complex.Sqrt
 
 /-!
 # The Hardy–Ramanujan formula

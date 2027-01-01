@@ -10,14 +10,16 @@ import Mathlib.Algebra.Group.TypeTags.Finite
 public import Mathlib.FieldTheory.Galois.Infinite
 public import Mathlib.FieldTheory.Galois.Abelian
 public import Mathlib.FieldTheory.Relrank
-public import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
 import TauCeti.FieldTheory.Galois.OpenSubgroup
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 public import TauCeti.FieldTheory.Galois.Restriction
-public import TauCeti.FieldTheory.KrullTopology
+import TauCeti.FieldTheory.KrullTopology
 public import Mathlib.FieldTheory.Galois.Profinite
+import TauCeti.Algebra.Group.Subgroup.Ker
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # `ℤ_p`-extensions and their layers

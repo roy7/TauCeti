@@ -11,6 +11,7 @@ import TauCeti.Algebra.DirectSum.BaseChange
 import TauCeti.LinearAlgebra.End.DiagonalAction
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # Basic identities for Lie algebra base change and scalar restriction

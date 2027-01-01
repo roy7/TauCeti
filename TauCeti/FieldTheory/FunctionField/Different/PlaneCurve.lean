@@ -9,9 +9,9 @@ public import Mathlib.Algebra.MvPolynomial.PDeriv
 public import Mathlib.Algebra.Polynomial.Bivariate
 public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 public import TauCeti.Algebra.MvPolynomial.Fin.Two
-public import TauCeti.FieldTheory.FunctionField.Different.Derivative
+import TauCeti.FieldTheory.FunctionField.Different.Derivative
 public import TauCeti.FieldTheory.FunctionField.Different.Divisor
-public import TauCeti.FieldTheory.FunctionField.Divisor.RatFunc
+import TauCeti.FieldTheory.FunctionField.Divisor.RatFunc
 import TauCeti.FieldTheory.FunctionField.Divisor.Conorm
 import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
@@ -20,6 +20,12 @@ import TauCeti.FieldTheory.RatFunc.Transcendental
 import TauCeti.RingTheory.Algebraic.Basic
 import TauCeti.RingTheory.Algebraic.LinearIndependent
 import TauCeti.RingTheory.RegularLocalRing.Hypersurface
+public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
+import Mathlib.RingTheory.Polynomial.IsIntegral
+import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The different of a smooth plane curve

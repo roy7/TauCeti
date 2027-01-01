@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.CommAlgCat.Monoidal
-public import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic
+import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic
+public import Mathlib.CategoryTheory.MorphismProperty.Representable
 
 /-!
 # Affine morphisms of functors on the algebraic affine site

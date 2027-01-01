@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Category.TopCat.Sphere
-public import TauCeti.AlgebraicTopology.Singular.JordanBrouwer
-public import TauCeti.Geometry.Manifold.LocallyFlat.Finite
-public import TauCeti.Geometry.Manifold.LocallyFlat.Separation
+import TauCeti.AlgebraicTopology.Singular.JordanBrouwer
+import TauCeti.Geometry.Manifold.LocallyFlat.Finite
+import TauCeti.Geometry.Manifold.LocallyFlat.Separation
 public import TauCeti.Geometry.Manifold.LocallyFlat.Sphere
 import Mathlib.Analysis.Normed.Module.Ball.RadialEquiv
 import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 import TauCeti.Geometry.Manifold.CoordinateBall
+import TauCeti.AlgebraicTopology.Sphere.Zero
+import Mathlib.Analysis.Normed.Module.Connected
 
 /-!
 # Brown's bicollaring theorem and dimension forcing for spheres

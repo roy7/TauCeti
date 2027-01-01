@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Module.Rat
 public import Mathlib.RingTheory.Derivation.Basic
-public import TauCeti.RingTheory.Nilpotent.Exp.Basic
+import TauCeti.RingTheory.Nilpotent.Exp.Basic
 import Mathlib.Tactic.Ring
 import TauCeti.Algebra.Group.Action.Pow
 import TauCeti.RingTheory.Derivation.Basic
+public import Mathlib.RingTheory.Nilpotent.Exp
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Exponentials of scaled derivations

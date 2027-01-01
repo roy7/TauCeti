@@ -6,14 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.MonoidAlgebra.RelationModule.Basic
-public import TauCeti.NumberTheory.LocalField.TameFrameModule.Torsion
-public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Rational
+import TauCeti.NumberTheory.LocalField.TameFrameModule.Torsion
+import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Rational
 import Mathlib.LinearAlgebra.TensorProduct.Prod
 import TauCeti.Algebra.MonoidAlgebra.Maschke
 import TauCeti.NumberTheory.Padics.GroupAlgebra.RelationModule
 import TauCeti.NumberTheory.Padics.GroupAlgebra.StableIsomorphism
 import TauCeti.NumberTheory.Padics.GroupAlgebra.Transpose
 import TauCeti.RingTheory.Flat.FractionRing
+import TauCeti.NumberTheory.LocalField.TameFrameModule.Rational
+public import TauCeti.NumberTheory.LocalField.TameFrameModule.Basic
+import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.TameFrameExponents
+public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Basic
+public import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
+public import TauCeti.Algebra.Module.Presentation.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.FieldTheory.Galois.Basic
 
 /-!
 # The integral decomposition of an extension of the augmentation ideal by `A(L)`

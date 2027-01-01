@@ -7,8 +7,14 @@ module
 
 public import Mathlib.CategoryTheory.ObjectProperty.OrthogonalLimits
 public import Mathlib.CategoryTheory.Triangulated.Orthogonal
-public import TauCeti.Algebra.Category.GradedModuleCat.Injective
+import TauCeti.Algebra.Category.GradedModuleCat.Injective
 public import TauCeti.Algebra.Homology.Curved.Module.Right.SecondKind
+import TauCeti.Algebra.Homology.Curved.Module.Right.Homotopy
+import TauCeti.Algebra.Homology.Curved.Module.Right.Abelian
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded-injective curved modules and coacyclic objects

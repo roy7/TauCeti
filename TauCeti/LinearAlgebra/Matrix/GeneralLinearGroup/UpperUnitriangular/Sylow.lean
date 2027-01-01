@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Sylow
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjectiveLine
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjectiveLine
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Normalizer
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Card
 import TauCeti.LinearAlgebra.Matrix.UnitriangularP
 import TauCeti.GroupTheory.GroupAction.Transitive
 import TauCeti.GroupTheory.GroupAction.Hom
 import Mathlib.GroupTheory.GroupAction.FixedPoints
+public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
 
 /-!
 # Sylow subgroups of general linear groups in defining characteristic

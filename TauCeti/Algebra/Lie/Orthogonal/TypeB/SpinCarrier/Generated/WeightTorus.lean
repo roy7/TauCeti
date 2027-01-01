@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Generated.StandardComodule
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Generated.Positive.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
 import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.WeightTorus
 import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The closed weight torus of the generated type-B spin subgroup

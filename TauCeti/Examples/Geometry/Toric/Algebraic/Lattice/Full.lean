@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.Counterexamples
-public import TauCeti.Geometry.Toric.Algebraic.Lattice.Full
+import TauCeti.Geometry.Toric.Algebraic.Lattice.Full
+public import Mathlib.Algebra.Module.Lattice.Full
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Examples: integral lattices and full lattices

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic
 import TauCeti.Topology.Maps.Proper.Basic
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Maps between compactified Fuchsian quotients

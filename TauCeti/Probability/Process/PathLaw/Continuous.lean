@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ContinuousMap
+import TauCeti.MeasureTheory.Measure.ContinuousMap
+import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+public import TauCeti.Topology.MappingSpace.Based
 
 /-!
 # Realizing continuous processes on path space

@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Instances.EuclideanProd
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.IsometricAction
 public import TauCeti.Geometry.Manifold.VectorBundle.IsometricAction
+import TauCeti.Geometry.Manifold.VectorBundle.Prod
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Smooth families of tensor products of fibre maps

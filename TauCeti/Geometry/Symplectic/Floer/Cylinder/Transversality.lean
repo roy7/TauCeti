@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cylinder.Linearization
+import TauCeti.Geometry.Symplectic.Floer.Cylinder.Linearization
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold
 import TauCeti.Analysis.Fredholm.ClosedRange
 import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold.Strip
 import TauCeti.LinearAlgebra.Submodule.Quotient
 import TauCeti.Topology.Algebra.Order.Floor
+public import TauCeti.Geometry.Symplectic.Floer.Cylinder.End
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hamiltonian variations make the operator of a Floer cylinder in a manifold onto

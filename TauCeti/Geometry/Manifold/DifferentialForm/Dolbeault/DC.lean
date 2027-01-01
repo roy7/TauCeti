@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ComplexManifold
+import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ComplexManifold
+public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The real operator dᶜ on complex-valued forms

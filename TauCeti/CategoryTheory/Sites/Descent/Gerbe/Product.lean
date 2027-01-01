@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.IsGerbe
-public import TauCeti.CategoryTheory.Sites.Descent.Pi
-public import TauCeti.CategoryTheory.Sites.Grothendieck
+import TauCeti.CategoryTheory.Sites.Descent.Pi
+import TauCeti.CategoryTheory.Sites.Grothendieck
+public import TauCeti.CategoryTheory.Bicategory.Functor.Pi
 
 /-!
 # Products of gerbes

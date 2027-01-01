@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.HomologicalComplex
-public import TauCeti.Algebra.Homology.ModuleCat.IsoOfLinearEquiv
+import TauCeti.Algebra.Homology.ModuleCat.IsoOfLinearEquiv
 public import TauCeti.LowDimTopology.Heegaard.Knot.Full.Grading
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Maslov-graded full complex of a multi-pointed Heegaard diagram and its subcomplexes

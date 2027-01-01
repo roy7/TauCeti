@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
 public import TauCeti.Algebra.Bialgebra.Hom.Basic
 public import TauCeti.Algebra.Bialgebra.ModuleAlgebra.Compatibility
-public import TauCeti.Algebra.Coalgebra.MonoidAlgebra
+import TauCeti.Algebra.Coalgebra.MonoidAlgebra
 import TauCeti.Algebra.MonoidAlgebra.Basic
 
 /-!

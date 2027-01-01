@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
-public import TauCeti.AlgebraicGeometry.Modules.Stalk
+import TauCeti.AlgebraicGeometry.Modules.Stalk
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Flat
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Vanishing of the stalks of a pullback

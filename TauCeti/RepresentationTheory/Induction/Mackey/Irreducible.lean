@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.FinGroupCharZero
-public import TauCeti.GroupTheory.DoubleCoset.Identity
-public import TauCeti.RepresentationTheory.Induction.Mackey.Intertwining
+import TauCeti.GroupTheory.DoubleCoset.Identity
+import TauCeti.RepresentationTheory.Induction.Mackey.Intertwining
 public import TauCeti.RepresentationTheory.Intertwining.IntertwiningSet
 import TauCeti.CategoryTheory.Simple.Endomorphism
 import TauCeti.CategoryTheory.Preadditive.Indecomposable
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Mackey disjointness and the necessary condition for irreducibility

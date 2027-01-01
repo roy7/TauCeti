@@ -13,6 +13,10 @@ import TauCeti.NumberTheory.LocalField.QuadraticForm.AnisotropicQuaternary
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Real
 import TauCeti.NumberTheory.QuadraticForm.Global.Isometry
 import TauCeti.NumberTheory.Quaternion.Localization
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.Algebra.Quaternion.BaseChange
+import TauCeti.Algebra.Quaternion.AlgEquiv
 
 /-!
 # Quaternion algebras over a number field are determined by their ramified places

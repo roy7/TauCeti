@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.ComplexPoints
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Centralizer.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Basic
+import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.ComplexPoints
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Centralizer.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.InverseTranspose
-public import TauCeti.Geometry.Hodge.Dual.Basic
-public import TauCeti.Geometry.Hodge.Morphism
+import TauCeti.Geometry.Hodge.Dual.Basic
+import TauCeti.Geometry.Hodge.Morphism
 public import TauCeti.Geometry.Hodge.MumfordTate.Basic
 import Mathlib.Algebra.Algebra.Hom.Rat
 import Mathlib.LinearAlgebra.Matrix.Dual
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Centralizer.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
 
 /-!
 # The Mumford–Tate group through complex points

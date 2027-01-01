@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.HomotopyCofiber.HomologySequence
 public import TauCeti.Algebra.Homology.Involution.WuClass
 public import TauCeti.CategoryTheory.Preadditive.Comma
 import TauCeti.Algebra.Homology.ModuleCat.HomotopyCofiber
+import TauCeti.Algebra.Homology.Homotopy
 
 /-!
 # Symmetric structures on pairs and the relative Wu class

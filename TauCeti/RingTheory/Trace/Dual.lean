@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Trace.Basic
-public import TauCeti.LinearAlgebra.Dual.Transfer
+import TauCeti.LinearAlgebra.Dual.Transfer
 import TauCeti.Algebra.Algebra.Frobenius.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 
 /-!
 # Linear forms over a separable extension, through the trace

@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.SemiFredholm
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Adjoint
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Cokernel
+import TauCeti.Analysis.Fredholm.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Adjoint
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Cokernel
 import TauCeti.Analysis.Calculus.BumpFunction.Punctured.Plane
 import TauCeti.Analysis.Complex.RealChart
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Domain
 import TauCeti.MeasureTheory.Function.Jacobian
 import TauCeti.Topology.UniformSpace.UniformConvergence.Bounded
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Sobolev
 
 /-!
 # The linearized operator along the input-exchange family capped at `0` is Fredholm

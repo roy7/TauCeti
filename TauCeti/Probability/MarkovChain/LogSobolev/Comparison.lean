@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Probability.MarkovChain.LogSobolev.Basic
 public import TauCeti.Probability.MarkovChain.Lumpability
-public import TauCeti.MeasureTheory.Integral.Entropy.Finite.Comparison
+import TauCeti.MeasureTheory.Integral.Entropy.Finite.Comparison
 
 import Mathlib.Tactic.Ring
+import TauCeti.MeasureTheory.Integral.Entropy.Finite.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Comparing finite-chain logarithmic Sobolev constants

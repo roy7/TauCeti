@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.Isomorphism.Walk
+import TauCeti.Combinatorics.Network.Isomorphism.Walk
 public import TauCeti.Combinatorics.Network.Subnetwork
+public import TauCeti.Combinatorics.Network.Isomorphism.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Sym.Sym2.Init
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Subnetworks under network isomorphisms

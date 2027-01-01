@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Implicit.Basic
-public import TauCeti.CategoryTheory.DoubleCategory.Functor
+import TauCeti.CategoryTheory.DoubleCategory.Functor
 
 /-!
 # Generator-preserving implicit double functors

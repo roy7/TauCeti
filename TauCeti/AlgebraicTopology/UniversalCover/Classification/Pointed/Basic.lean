@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Conjugation
-public import TauCeti.Topology.Homotopy.Covering
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Conjugation
+import TauCeti.Topology.Homotopy.Covering
+public import Mathlib.Topology.Covering.Deck
+public import Mathlib.Topology.Covering.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+public import Mathlib.Topology.Connected.LocallyPathConnected
 
 /-!
 # Pointed connected covers are determined by the subgroup they recover

@@ -7,6 +7,9 @@ module
 
 import TauCeti.Combinatorics.Enumerative.ExponentialStructure.GeneratingFunction
 import TauCeti.Order.Partition.ProductFactors
+import TauCeti.Combinatorics.Enumerative.ExponentialStructure.Count
+import TauCeti.Order.Partition.Finpartition
+import TauCeti.RingTheory.PowerSeries.CoeffProd
 
 /-!
 # The exponential structure of partition lattices

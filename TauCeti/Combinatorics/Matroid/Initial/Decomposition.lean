@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Combinatorics.Matroid.Sum
 public import TauCeti.Combinatorics.Matroid.Initial.Flag
-public import TauCeti.Combinatorics.Matroid.Minor.Contract
+import TauCeti.Combinatorics.Matroid.Minor.Contract
 import Mathlib.Order.Disjointed
 import Mathlib.Order.WellFoundedSet
 import TauCeti.Order.Chain
+public import Mathlib.Combinatorics.Matroid.Minor.Contract
 
 /-!
 # Direct sums for flag initial matroids

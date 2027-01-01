@@ -9,6 +9,11 @@ public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 import TauCeti.Algebra.Bialgebra.BaseChange
 import TauCeti.Algebra.HopfAlgebra.Adjoin
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The coordinate ring of an integral model in the generic fibre

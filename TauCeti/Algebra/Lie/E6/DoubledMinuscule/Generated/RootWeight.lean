@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Differential
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Differential
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.ClosedRootSubgroup
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Differential
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Differential
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.ClosedRootSubgroup
 public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.StandardComodule
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Map
 
 /-!
 # Root vectors and adjoint weights of the generated doubled E₆ subgroup

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CappedOrbit
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CompactCore
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CompactCore
 
 /-!
 # The energy of a pair of pants with core perturbations at its capped asymptotic orbits

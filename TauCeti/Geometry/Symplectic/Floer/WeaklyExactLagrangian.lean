@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.ExactBubble
+import TauCeti.Geometry.Symplectic.Floer.ExactBubble
 public import TauCeti.Geometry.Symplectic.Manifold.TwistedProd
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Line
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Weak exactness of the diagonal and of graphs, by doubling discs

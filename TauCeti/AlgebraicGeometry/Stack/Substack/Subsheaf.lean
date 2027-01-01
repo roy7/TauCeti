@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Stack.IsomGroupoid
 public import TauCeti.AlgebraicGeometry.Stack.Substack.Descent
 import TauCeti.CategoryTheory.Sites.IsSheafFor
 import TauCeti.CategoryTheory.Sites.Subsheaf
+import TauCeti.AlgebraicGeometry.Stack.Representable.SchemeProperty
 
 /-!
 # Substacks and invariant subspaces of a presentation

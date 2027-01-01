@@ -5,10 +5,18 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Metric.Jets
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Pullback.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Metric.Jets
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Pullback.Curvature
 import TauCeti.Analysis.Convex.Topology
 import TauCeti.Analysis.Normed.MulAction
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.ParameterJets
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Pullback.Basic
+public import TauCeti.Analysis.Normed.Operator.NormedSpace
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Derivative.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Norm.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # First derivatives in exponential coordinates

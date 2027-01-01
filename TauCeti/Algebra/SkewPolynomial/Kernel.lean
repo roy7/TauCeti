@@ -11,6 +11,8 @@ import Mathlib.FieldTheory.Galois.IsGaloisGroup
 import TauCeti.Algebra.SkewPolynomial.Division
 import TauCeti.FieldTheory.Finite.FrobeniusFixed
 import TauCeti.RingTheory.Invariant.AdditivePolynomial
+import TauCeti.FieldTheory.Finite.LinearOver
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Kernels and right divisors of twisted polynomials

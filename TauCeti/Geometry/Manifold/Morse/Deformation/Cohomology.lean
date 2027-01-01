@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
-public import TauCeti.AlgebraicTopology.Cohomology.Triple
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Cohomology.Triple
 public import TauCeti.Geometry.Manifold.Morse.Deformation.Homology
+import TauCeti.Geometry.Manifold.Morse.Deformation
+public import TauCeti.AlgebraicTopology.Cohomology.Relative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Relative cohomology of bands with regular collars

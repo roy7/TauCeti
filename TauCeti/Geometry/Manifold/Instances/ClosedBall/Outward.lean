@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Inclusion
 public import TauCeti.Geometry.Manifold.Boundary.Orientation
 public import Mathlib.Analysis.Calculus.LocalExtr.Basic
+import TauCeti.Geometry.Manifold.Boundary.Charts
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.LinearAlgebra.Dual.Lemmas
 
 /-!
 # The radial vector is outward for the closed ball

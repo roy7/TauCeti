@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.DynkinType
-public import TauCeti.QuantumGroups.RootOfUnity.DotOrbit
+import TauCeti.QuantumGroups.RootOfUnity.DotOrbit
 import TauCeti.LinearAlgebra.RootSystem.Chamber
 import TauCeti.LinearAlgebra.RootSystem.Duality
 import TauCeti.LinearAlgebra.RootSystem.Evaluation
@@ -22,6 +22,11 @@ import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.ShiftedDominant
 import TauCeti.QuantumGroups.RootOfUnity.Alcove.LowerWall
 import TauCeti.QuantumGroups.RootOfUnity.LevelAlcove
 import TauCeti.QuantumGroups.RootOfUnity.LevelPairing.HighestRoot
+public import TauCeti.QuantumGroups.RootOfUnity.LevelPairing.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Alcove
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Dominant weights on the affine wall and on lower walls, for every simple type

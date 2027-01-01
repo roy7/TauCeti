@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-public import TauCeti.Algebra.MonoidAlgebra.Exactness
+import TauCeti.Algebra.MonoidAlgebra.Exactness
 import TauCeti.LinearAlgebra.FreeModule.PID
+public import TauCeti.Algebra.MonoidAlgebra.Augmentation.Basic
+public import Mathlib.LinearAlgebra.FreeModule.Basic
 
 /-!
 # The relation module of a family of group elements

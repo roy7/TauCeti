@@ -10,8 +10,8 @@ public import Mathlib.Algebra.MvPolynomial.PDeriv
 public import Mathlib.Algebra.Polynomial.Derivative
 public import Mathlib.Algebra.Polynomial.HasseDeriv
 public import TauCeti.Algebra.MvPolynomial.HasseDeriv.Basic
-public import TauCeti.RingTheory.MvPolynomial.Kronecker
-public import TauCeti.RingTheory.MvPolynomial.RestrictSupport
+import TauCeti.RingTheory.MvPolynomial.Kronecker
+import TauCeti.RingTheory.MvPolynomial.RestrictSupport
 public import Mathlib.Algebra.Polynomial.Basis
 public import Mathlib.RingTheory.Polynomial.DegreeLT
 
@@ -21,6 +21,11 @@ import Mathlib.Data.ZMod.Basic
 import TauCeti.Algebra.Polynomial.Expand
 import TauCeti.Algebra.Polynomial.HasseDeriv
 import TauCeti.Data.Finsupp.Weight
+import TauCeti.RingTheory.MvPolynomial.Lazard.Valuation
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+public import Mathlib.RingTheory.MvPolynomial.Basic
 
 /-!
 # The power substitution `F ↦ F(X, X ^ B)` and jets on the Frobenius graph

@@ -6,14 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.MeasurableSpace
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Chart
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Chart
 public import TauCeti.RepresentationTheory.Compact.Haar
 public import TauCeti.RepresentationTheory.DiscreteSeries.Flag.Density
-public import TauCeti.RepresentationTheory.DiscreteSeries.Flag.Jacobian
+import TauCeti.RepresentationTheory.DiscreteSeries.Flag.Jacobian
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Unitary.GroupOf
 import TauCeti.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Topology.Algebra.Star.Unitary
+public import TauCeti.RepresentationTheory.DiscreteSeries.Flag.Orbit
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Basic
+import TauCeti.Analysis.Matrix.SkewAdjoint
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+public import TauCeti.Topology.Algebra.UnitaryGroup
+public import TauCeti.Algebra.Star.Unitary.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Integrals of densities on flags

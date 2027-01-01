@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Convergence
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Deriv
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.PowerIndex
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Convergence
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Deriv
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.PowerIndex
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.VonMangoldt
+import TauCeti.Analysis.Complex.PowerSeries.Log.Deriv
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Coeff
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Regroup
 
 /-!
 # The logarithmic derivative as a von Mangoldt Dirichlet series

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.BaseChange
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.BaseChange
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Basic
 
 /-!

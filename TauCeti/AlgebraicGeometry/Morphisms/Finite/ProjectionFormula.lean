@@ -9,14 +9,22 @@ public import Mathlib.AlgebraicGeometry.Properties
 public import Mathlib.RingTheory.Localization.AtPrime.Extension
 public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Basic
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Rank
-public import TauCeti.AlgebraicGeometry.Morphisms.Affine.Degree
-public import TauCeti.RingTheory.Intersection.ProjectionFormula
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.AlgebraicGeometry.IdealSheaf.Rank
+import TauCeti.AlgebraicGeometry.Morphisms.Affine.Degree
+import TauCeti.RingTheory.Intersection.ProjectionFormula
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Order
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
 import TauCeti.AlgebraicGeometry.Morphisms.CodimensionOne.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Fiber
+public import Mathlib.AlgebraicGeometry.OrderOfVanishing.Basic
+import TauCeti.RingTheory.OrderOfVanishing.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import TauCeti.AlgebraicGeometry.ResidueDegree
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.RingTheory.Length
+import TauCeti.Algebra.BigOperators.Finprod
 
 /-!
 # The projection formula for finite dominant morphisms

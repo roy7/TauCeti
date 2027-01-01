@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
-public import TauCeti.AlgebraicTopology.LocalCoefficient
+import TauCeti.AlgebraicTopology.LocalCoefficient
 public import TauCeti.AlgebraicTopology.LocalCoefficient.RestrictScalars
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Transport
 

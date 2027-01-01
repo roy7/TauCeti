@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.FactorialFactorization.Basic
+import TauCeti.NumberTheory.FactorialFactorization.Basic
 import Mathlib.Tactic.IntervalCases
 
 /-!

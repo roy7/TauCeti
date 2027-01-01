@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Torsor
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Orbit
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Torsor
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Orbit
 import TauCeti.AlgebraicGeometry.AlgebraicSpace.QuotientSheaf.Slice
 import TauCeti.AlgebraicGeometry.Descent.Fppf
 import TauCeti.AlgebraicGeometry.Pullback.Carrier
@@ -15,6 +15,11 @@ import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
 import TauCeti.CategoryTheory.Monoidal.Grp.Translation.EquivalenceRelation
 import TauCeti.CategoryTheory.MorphismProperty.Local
 import TauCeti.CategoryTheory.Sites.Subcanonical
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Orbit
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Basic
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
+import TauCeti.CategoryTheory.Sites.Canonical
+import TauCeti.CategoryTheory.Sites.LocallyBijective
 
 /-!
 # Homogeneous quotients covered by translates of an open cell

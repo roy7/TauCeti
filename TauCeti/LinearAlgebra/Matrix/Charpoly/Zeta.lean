@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Newton
-public import TauCeti.RingTheory.PowerSeries.Log.Basic
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Newton
+import TauCeti.RingTheory.PowerSeries.Log.Basic
 import TauCeti.LinearAlgebra.Matrix.Charpoly.FinTwo
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
+import TauCeti.RingTheory.PowerSeries.Exp.Subst
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+public import Mathlib.RingTheory.PowerSeries.Log
+public import Mathlib.LinearAlgebra.Charpoly.Basic
+public import Mathlib.LinearAlgebra.Trace
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The trace–determinant formula and Lefschetz zeta functions

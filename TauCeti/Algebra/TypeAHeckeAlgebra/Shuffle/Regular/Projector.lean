@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.Regular.Basic
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Regular.RightProjector
-public import TauCeti.LinearAlgebra.Matrix.Rank.Continuous
+import TauCeti.LinearAlgebra.Matrix.Rank.Continuous
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Reverse
+public import TauCeti.Analysis.Real.Sqrt
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Continuous Young and path projections on the regular shuffle carrier

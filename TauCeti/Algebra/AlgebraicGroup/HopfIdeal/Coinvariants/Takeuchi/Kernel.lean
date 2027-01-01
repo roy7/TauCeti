@@ -16,6 +16,9 @@ import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
 import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.BaseChange.Coinvariants
 import TauCeti.Algebra.TensorProduct.MapLinear
 import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.FiniteType
+import Mathlib.Topology.Sheaves.Presheaf
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The kernel of the quotient by a normal closed subgroup

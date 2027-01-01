@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.ExtensionProperty
-public import TauCeti.ModelTheory.BackAndForth.Countable
-public import TauCeti.ModelTheory.BackAndForth.ExtensionPair
+import TauCeti.ModelTheory.BackAndForth.Countable
+import TauCeti.ModelTheory.BackAndForth.ExtensionPair
 public import TauCeti.ModelTheory.BackAndForth.Graph
-public import TauCeti.ModelTheory.BackAndForth.Karp
-public import TauCeti.ModelTheory.Graph.BoundedExtension
-public import TauCeti.ModelTheory.Scott.ExtensionPair
-public import TauCeti.ModelTheory.Scott.PotentialIso
+import TauCeti.ModelTheory.BackAndForth.Karp
+import TauCeti.ModelTheory.Graph.BoundedExtension
+import TauCeti.ModelTheory.Scott.ExtensionPair
+import TauCeti.ModelTheory.Scott.PotentialIso
+public import TauCeti.ModelTheory.Scott.Rank
+import TauCeti.ModelTheory.BackAndForth.Presentation
+public import TauCeti.ModelTheory.BackAndForth.PotentialIso
+public import TauCeti.ModelTheory.Scott.Sentence
 
 /-!
 # Scott analysis of the random graph

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Perm.Basic
-public import TauCeti.RepresentationTheory.Smooth.Exponent.UOperator
+import TauCeti.RepresentationTheory.Smooth.Exponent.UOperator
 
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
 import TauCeti.GroupTheory.Perm.AdjacentSwap.Sort
+public import TauCeti.RepresentationTheory.Smooth.Exponent
+public import TauCeti.RepresentationTheory.Smooth.UOperator.Basic
 
 /-!
 # Sorting smooth-representation exponents by adjacent swaps

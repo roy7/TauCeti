@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.HomotopyCategory.Plus
-public import TauCeti.Algebra.Homology.HomotopyCategory.Linear
-public import TauCeti.CategoryTheory.Linear.LinearFunctor
+import TauCeti.Algebra.Homology.HomotopyCategory.Linear
+import TauCeti.CategoryTheory.Linear.LinearFunctor
 
 /-!
 # Linearity on bounded below complexes and their homotopy categories

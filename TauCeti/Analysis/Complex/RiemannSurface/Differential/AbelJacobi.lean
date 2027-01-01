@@ -5,13 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.PeriodLattice
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.PeriodLattice
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.Algebra.Quotient
+import TauCeti.Geometry.Manifold.Algebra.Quotient
 import Mathlib.RingTheory.SimpleModule.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.Genus
 import TauCeti.Geometry.Manifold.Complex.InverseFunction
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.GenusOne
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Primitive
+public import TauCeti.Geometry.Manifold.DeRham.Developing
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.Analysis.Complex.RiemannSurface.Differential.RealForm
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import TauCeti.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Surfaces of genus one are complex tori

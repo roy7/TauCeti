@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.TwoRank
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.TwoRank
 public import TauCeti.NumberTheory.Multiquadratic.MinusFive.Basic
 import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
+public import TauCeti.RingTheory.ClassGroup.ElementaryTwoQuotient
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Ramification
 
 /-!
 # The `2`-rank of the class group of `ℚ(√-5)`

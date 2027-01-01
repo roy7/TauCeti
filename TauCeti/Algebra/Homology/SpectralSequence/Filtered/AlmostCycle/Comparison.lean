@@ -9,7 +9,8 @@ public import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Sequence
 public import TauCeti.Algebra.Homology.Embedding.ExtendSubobject
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.AlmostCycle
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Indexing
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Page
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Page
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # The almost-cycle pages are the pages of the spectral sequence of the filtration

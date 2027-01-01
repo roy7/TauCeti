@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.RootCount
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.RootCount
 import TauCeti.Algebra.MvPolynomial.Rename
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Algebra.Polynomial.Roots
 
 /-!
 # Semialgebraic descriptions of shared roots

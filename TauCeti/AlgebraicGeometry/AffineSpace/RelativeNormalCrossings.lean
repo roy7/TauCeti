@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.NormalCrossings.Relative
-public import TauCeti.AlgebraicGeometry.AffineSpace.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
+import TauCeti.AlgebraicGeometry.AffineSpace.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
 import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Relative normal crossings of the polynomial coordinate divisor

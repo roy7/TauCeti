@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NewtonPolygon.Basic
-public import TauCeti.RingTheory.PowerSeries.Valuation
+import TauCeti.RingTheory.PowerSeries.Valuation
 
 /-!
 # Newton polygons of sums

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.TubularNeighborhood.DiscSphere.Basic
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Noncompact
-public import TauCeti.Topology.Algebra.Group.Pointwise
-public import TauCeti.Topology.Maps.IsEmpty
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Noncompact
+import TauCeti.Topology.Algebra.Group.Pointwise
+import TauCeti.Topology.Maps.IsEmpty
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Topology.ContinuousMap.Algebra
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Closed normal discs over noncompact submanifolds

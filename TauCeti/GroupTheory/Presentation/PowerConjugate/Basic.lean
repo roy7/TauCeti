@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Subgroup.CyclicExtension
+import TauCeti.GroupTheory.Subgroup.CyclicExtension
 public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
 
 /-!
 # Bounded normal forms and upper bounds from power-conjugate relations

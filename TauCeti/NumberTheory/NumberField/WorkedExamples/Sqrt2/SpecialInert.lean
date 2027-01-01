@@ -7,8 +7,8 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Ideal.KummerDedekind
 public import TauCeti.NumberTheory.NumberField.Ideal.SpecialInert
-public import TauCeti.NumberTheory.NumberField.Index.Basic
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt2.Basic
+import TauCeti.NumberTheory.NumberField.Index.Basic
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt2.Basic
 import Mathlib.Algebra.Polynomial.Eval.Irreducible
 import Mathlib.Tactic.NoncommRing
 import Mathlib.Tactic.NormNum.Prime

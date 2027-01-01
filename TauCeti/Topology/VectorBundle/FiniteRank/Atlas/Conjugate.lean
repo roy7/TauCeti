@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Kronecker.Conjugate
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Complexification
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Kronecker.Conjugate
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Complexification
 public import TauCeti.Topology.VectorBundle.FiniteRank.Conjugate
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.CoordinateFunctor.Tensor
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.CoordinateFunctor
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.WhitneySum
+public import TauCeti.Topology.VectorBundle.FiniteRank.Realification
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Monoidal
+public import TauCeti.Analysis.Complex.CoordinateRealification.Conjugate
 
 /-!
 # Conjugation of variable-rank bundle atlases

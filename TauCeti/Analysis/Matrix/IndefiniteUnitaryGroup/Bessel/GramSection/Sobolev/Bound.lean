@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.GramSection.Sobolev.Basic
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.ConvolutionDeriv
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.SchurBound
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.GramSection.Sobolev.Basic
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.ConvolutionDeriv
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.SchurBound
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Unipotent.Volume
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.CosetMeasure
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.GramSection.Isometry
+public import TauCeti.MeasureTheory.Measure.HermitianMatrix.SkewHermitian
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.System
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.FreeEntries
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Basic
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The `L²` bound for convolutions at the Gram section

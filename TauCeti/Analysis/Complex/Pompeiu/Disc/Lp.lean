@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Pompeiu.Disc.Regularity
-public import TauCeti.MeasureTheory.Integral.NormRpow
+import TauCeti.Analysis.Complex.Pompeiu.Disc.Regularity
+import TauCeti.MeasureTheory.Integral.NormRpow
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
 public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 import Mathlib.MeasureTheory.Function.LpSeminorm.SMul
+import TauCeti.Analysis.Complex.Pompeiu.Disc.Basic
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # Sharp global integrability for the disc indicator Cauchy integral

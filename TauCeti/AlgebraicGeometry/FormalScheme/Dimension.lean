@@ -14,6 +14,7 @@ public import Mathlib.Topology.KrullDimension
 import Mathlib.AlgebraicGeometry.Properties
 import TauCeti.RingTheory.CohenMacaulay.Codimension
 import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Stalk
 
 /-!
 # The dimension of a formal scheme

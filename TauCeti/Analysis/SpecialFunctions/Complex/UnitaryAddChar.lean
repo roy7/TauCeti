@@ -10,6 +10,9 @@ public import Mathlib.Analysis.Distribution.TemperateGrowth
 public import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Geometry.Lie.Exponential.Units.Complex
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Continuous unitary characters of finite-dimensional real vector spaces

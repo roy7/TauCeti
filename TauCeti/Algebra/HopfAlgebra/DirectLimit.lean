@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Bialgebra.DirectLimit
 public import TauCeti.Algebra.HopfAlgebra.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Directed colimits of Hopf algebras

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Inclusion
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Inclusion
 public import TauCeti.Topology.CWComplex.Classical.RealProjective.Grassmannian
-public import TauCeti.Topology.Grassmannian.Infinite.Connectivity
+import TauCeti.Topology.Grassmannian.Infinite.Connectivity
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Connectivity of the stages `RPᴺ → RP∞`

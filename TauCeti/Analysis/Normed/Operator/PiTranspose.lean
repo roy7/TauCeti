@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.FiniteDimension
+import TauCeti.Analysis.Normed.Module.FiniteDimension
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Kronecker
 public import Mathlib.LinearAlgebra.Matrix.ToLin
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 /-!
 # Transposes of continuous linear maps between coordinate spaces

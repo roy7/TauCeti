@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Artinian.Defs
 public import Mathlib.RingTheory.Ideal.Operations
-public import TauCeti.Algebra.Algebra.Operations
+import TauCeti.Algebra.Algebra.Operations
 
 import Mathlib.RingTheory.Artinian.Module
 

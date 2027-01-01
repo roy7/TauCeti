@@ -7,6 +7,10 @@ module
 
 public import TauCeti.MeasureTheory.Integral.RieszPotential.Energy
 public import TauCeti.MeasureTheory.Integral.RieszPotential.Kelvin
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Inversion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Kelvin invariance of Riesz energy

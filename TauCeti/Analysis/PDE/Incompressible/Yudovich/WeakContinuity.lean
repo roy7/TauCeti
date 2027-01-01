@@ -20,6 +20,7 @@ import TauCeti.MeasureTheory.Integral.SetIntegralBound
 import TauCeti.MeasureTheory.Integral.WeakContinuity
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Topology.Algebra.Support.Prod
+import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 /-!
 # Weakly continuous representatives of Yudovich solutions

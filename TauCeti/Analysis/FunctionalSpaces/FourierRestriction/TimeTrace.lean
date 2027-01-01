@@ -14,6 +14,7 @@ import TauCeti.Analysis.Fourier.Prod
 import TauCeti.Analysis.SpecialFunctions.Beta.Basic
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Lp
 import TauCeti.Topology.Compactness.SigmaCompact
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity in time of Fourier restriction spaces

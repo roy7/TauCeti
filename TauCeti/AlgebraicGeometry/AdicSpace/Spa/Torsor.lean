@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.FiniteAlgebra
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Generalizing
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.FiniteAlgebra
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Generalizing
 public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Action
 public import TauCeti.RingTheory.Etale.Torsor.Basic
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Invariant.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.HuberPair
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The adic spectrum of a finite étale torsor

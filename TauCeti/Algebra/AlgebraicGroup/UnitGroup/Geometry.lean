@@ -7,10 +7,11 @@ module
 
 public import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
-public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.UnitGroup.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Group
-public import TauCeti.RingTheory.KrullDimension.FiniteType
-public import TauCeti.RingTheory.Spectrum.Prime.Polynomial
+import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.RingTheory.Spectrum.Prime.Polynomial
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Geometry of the unit group

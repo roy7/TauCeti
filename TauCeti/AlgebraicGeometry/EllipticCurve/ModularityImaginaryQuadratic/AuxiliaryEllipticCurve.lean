@@ -9,6 +9,10 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularityImaginaryQuadrat
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.PicZero
 import TauCeti.AlgebraicGeometry.Curves.Genus.One.Weierstrass
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Translation
+public import TauCeti.AlgebraicGeometry.Curves.Projectivity
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The auxiliary elliptic curve of the cubic cover

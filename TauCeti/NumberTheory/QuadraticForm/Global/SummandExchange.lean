@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.QuadraticForm.Global.Classification
-public import TauCeti.NumberTheory.QuadraticForm.Global.Operations
+import TauCeti.NumberTheory.QuadraticForm.Global.Classification
+import TauCeti.NumberTheory.QuadraticForm.Global.Operations
 import TauCeti.LinearAlgebra.QuadraticForm.Witt.Cancellation
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Classification
+public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Exchanging orthogonal summands at a place

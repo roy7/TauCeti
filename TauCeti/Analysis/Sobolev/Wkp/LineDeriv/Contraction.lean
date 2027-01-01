@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Calculus.IteratedGradient.Multilinear
 public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Iterated
 import TauCeti.MeasureTheory.Function.Lp.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Contractions and all-order symmetry of iterated directional derivatives on `W^{k,p}`

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.Graph.Serre.Convex.Basic
 public import TauCeti.Combinatorics.Graph.Serre.Dist
+import TauCeti.Combinatorics.Graph.Serre.Reduction
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Induced subgraphs of Serre graphs

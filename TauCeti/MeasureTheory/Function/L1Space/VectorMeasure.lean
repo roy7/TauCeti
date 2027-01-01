@@ -12,6 +12,8 @@ import TauCeti.MeasureTheory.Function.Lp.Indicator
 import TauCeti.MeasureTheory.Function.LpSeminorm.Support
 import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.MeasureTheory.VectorMeasure.WithDensity
+import TauCeti.MeasureTheory.VectorMeasure.Integral
+import TauCeti.MeasureTheory.VectorMeasure.Operations
 
 /-!
 # Operators on scalar `L¹` and dominated vector measures

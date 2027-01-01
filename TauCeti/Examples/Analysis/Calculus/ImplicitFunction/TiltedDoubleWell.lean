@@ -13,6 +13,7 @@ import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import Mathlib.Topology.Order.IntermediateValue
 import TauCeti.Analysis.Analytic.Inverse
+import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Examples: the tilted double well, a branch of minimizers against the global minimizer

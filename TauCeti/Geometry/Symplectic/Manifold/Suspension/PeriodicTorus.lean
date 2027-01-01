@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.AddCircle
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.AlmostComplex
-public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
+import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Periodic tori in symplectic suspensions

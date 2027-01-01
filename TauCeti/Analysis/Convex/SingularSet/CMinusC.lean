@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.FDeriv.Defs
 public import Mathlib.MeasureTheory.Measure.MeasureSpaceDef
 public import TauCeti.Analysis.Convex.Subdifferential.Basic
-public import TauCeti.Analysis.InnerProductSpace.LinearIsometry
+import TauCeti.Analysis.InnerProductSpace.LinearIsometry
 import Mathlib.Analysis.Convex.Continuous
 import TauCeti.Analysis.Convex.EpigraphOperations
 import TauCeti.Analysis.Convex.Function.Topology
@@ -18,6 +18,8 @@ import TauCeti.Analysis.Convex.Subgradient.Image
 import TauCeti.Analysis.Convex.Subgradient.Lipschitz
 import TauCeti.Analysis.Convex.Subgradient.Series
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+public import Mathlib.Analysis.InnerProductSpace.Orthogonal
 
 /-!
 # Convex-minus-convex hypersurfaces

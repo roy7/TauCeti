@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Localization
-public import TauCeti.Algebra.Category.ModuleCat.Subobject
+import TauCeti.Algebra.Category.ModuleCat.Subobject
 public import TauCeti.Algebra.Homology.HomologicalComplex.OfSubobjects
 public import TauCeti.Algebra.Homology.ModuleCat.Decalage.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Subobject
 
 /-!
 # Décalage inside the localized complex

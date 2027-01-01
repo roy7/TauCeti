@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.EvenUnimodular
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Indecomposable
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.WeylGroup
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Indecomposable
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.WeylGroup
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Irreducible
 import TauCeti.LinearAlgebra.IntegralLattice.StandardCoordinates
+public import TauCeti.LinearAlgebra.BilinearForm.Indecomposable
+public import TauCeti.LinearAlgebra.IntegralLattice.CoordinatePower
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The isometry groups of `E₈ ⊕ E₈` and of the coordinate powers of `E₈`

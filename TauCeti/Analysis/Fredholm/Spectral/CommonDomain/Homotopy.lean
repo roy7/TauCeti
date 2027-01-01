@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Fredholm.Spectral.CommonDomain
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.Perturbation
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.Spectrum
 import TauCeti.Topology.LocallyConstant.Preconnected
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Homotopy invariance of the spectral flow on a compactly embedded common domain

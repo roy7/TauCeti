@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Generator.OrbitDerivative
-public import TauCeti.Analysis.Semigroups.GrowthBound
+import TauCeti.Analysis.Semigroups.Generator.OrbitDerivative
+import TauCeti.Analysis.Semigroups.GrowthBound
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+public import TauCeti.Analysis.Semigroups.Generator.Basic
 
 /-!
 # The generator determines the semigroup

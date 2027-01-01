@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Constructions.DoubleAlong.Basic
-public import TauCeti.Analysis.Normed.Operator.IntrinsicStar
+import TauCeti.Analysis.Normed.Operator.IntrinsicStar
+public import Mathlib.Topology.Algebra.Star.LinearMap
+public import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Extending an operator-valued function to the double by conjugation

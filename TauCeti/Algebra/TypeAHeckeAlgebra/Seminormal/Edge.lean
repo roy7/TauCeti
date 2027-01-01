@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Branching
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Branching
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Tail
 import TauCeti.Combinatorics.Young.StandardTableau.Reading
+import TauCeti.LinearAlgebra.ExtendByZero
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Young-edge idempotents in the split Hecke tower

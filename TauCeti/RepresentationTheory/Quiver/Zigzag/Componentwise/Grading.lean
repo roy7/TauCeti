@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.DualNumber.Grading
-public import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.Algebra.Module.GradedModule.Internal
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Grading
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Decomposition
+import TauCeti.LinearAlgebra.Graded.ExtendByZero
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # The grading of the componentwise zigzag algebra

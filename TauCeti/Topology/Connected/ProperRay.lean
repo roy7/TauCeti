@@ -11,6 +11,8 @@ import Mathlib.Topology.Separation.Hausdorff
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.FilledHull
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Locally finite proper rays

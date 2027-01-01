@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure
 public import TauCeti.Geometry.Symplectic.Prequantization.Operator
 import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure.Divergence
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Formal symmetry of prequantum operators

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.HighestWeight.Freudenthal
-public import TauCeti.Algebra.Lie.Sl2.HighestWeight
-public import TauCeti.Algebra.Lie.Sl2.Killing
+import TauCeti.Algebra.Lie.Sl2.HighestWeight
+import TauCeti.Algebra.Lie.Sl2.Killing
 import Mathlib.Algebra.BigOperators.Field
 import TauCeti.Algebra.Lie.HighestWeight.Character
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Algebra.Lie.Submodule.Atom
+public import TauCeti.Algebra.Lie.Sl2.DiagonalCartan
+public import TauCeti.Algebra.Lie.Sl2.Standard
+import TauCeti.Algebra.Lie.Submodule.Finrank
 
 /-!
 # Freudenthal's recursion for `sl₂`

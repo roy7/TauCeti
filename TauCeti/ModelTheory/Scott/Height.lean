@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.BackAndForth.Countable
+import TauCeti.ModelTheory.BackAndForth.Countable
 public import TauCeti.ModelTheory.Scott.Rank
 public import Mathlib.SetTheory.Cardinal.Ordinal
+import TauCeti.ModelTheory.BackAndForth.AllLevels
 
 /-!
 # External stabilization and the Scott height

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.SplitCoordinates.Growth
+import TauCeti.Topology.Algebra.Group.SplitCoordinates.Growth
+public import TauCeti.Topology.Algebra.Group.SplitCoordinates.Basic
 
 /-!
 # Quantitative bounds in split coordinates

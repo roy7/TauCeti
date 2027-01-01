@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Dual
-public import TauCeti.Analysis.Normed.Lp.Dual
+import TauCeti.Analysis.Normed.Lp.Dual
 public import Mathlib.Analysis.Normed.Module.DoubleDual
 import TauCeti.Analysis.Normed.Operator.LinearIsometry
 

@@ -5,10 +5,13 @@ Authors: Codex, Claude
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Restriction
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Range comparisons for finite-layer Tate cohomology

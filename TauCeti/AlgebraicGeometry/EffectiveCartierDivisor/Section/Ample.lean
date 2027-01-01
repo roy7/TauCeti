@@ -7,13 +7,18 @@ module
 
 public import Mathlib.AlgebraicGeometry.Geometrically.Connected
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Section.LineBundle
-public import TauCeti.AlgebraicGeometry.Hilbert.RelativeDivisor
+import TauCeti.AlgebraicGeometry.Hilbert.RelativeDivisor
 public import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple
 import TauCeti.AlgebraicGeometry.Curves.Degree.Criterion
 import TauCeti.AlgebraicGeometry.Curves.Projectivity
 import TauCeti.AlgebraicGeometry.Hilbert.RelativelyAmple
 import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple.AmpleLocus
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A section of a family of curves is relatively ample

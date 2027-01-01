@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.VectorExtension
-public import TauCeti.Algebra.AlgebraicGroup.VectorExtension.Section
-public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Averaging
+import TauCeti.Algebra.AlgebraicGroup.VectorExtension.Section
+import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Averaging
 
 /-!
 # Splittings of vector extensions and their conjugacy

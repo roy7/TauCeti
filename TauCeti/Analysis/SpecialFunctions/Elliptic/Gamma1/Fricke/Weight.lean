@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.VariableChange
-public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Weight
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.VariableChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Weight
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.Fricke.Marking
 import TauCeti.NumberTheory.ModularForms.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The Fricke weight factor on the quotient with its multiplicative marking

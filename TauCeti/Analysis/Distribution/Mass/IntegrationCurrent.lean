@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Distribution.Mass.Measure
 public import TauCeti.Analysis.Distribution.TestFunction.IntegrationCurrent
 import TauCeti.Analysis.Distribution.TestFunction.TopDegree
 import TauCeti.Analysis.InnerProductSpace.Comass
+import TauCeti.Analysis.Distribution.TestFunction.NormDuality
 
 /-!
 # The mass of the oriented integration current

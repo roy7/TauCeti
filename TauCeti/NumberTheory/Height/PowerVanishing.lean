@@ -13,6 +13,7 @@ import Mathlib.LinearAlgebra.Vandermonde
 import TauCeti.NumberTheory.NumberField.AdjoinPair
 import TauCeti.RingTheory.MvPolynomial.Abv.Eval
 import TauCeti.RingTheory.MvPolynomial.Expand
+import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # Power vanishing for points of small height

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.UniversalCoefficient
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Relative
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.UniversalCoefficient
+import TauCeti.AlgebraicTopology.Singular.Twisted.Relative
 public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
 public import TauCeti.Topology.Homotopy.SerreFibration.Basic
 public import TauCeti.Topology.VectorBundle.EulerClass
@@ -14,6 +14,9 @@ import TauCeti.AlgebraicTopology.Singular.Homotopy.ConnectedMap
 import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
 import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
 import TauCeti.Topology.VectorBundle.Trivialization
+public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Kronecker
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
 
 /-!
 # Connectivity of the Thom pair and its twisted homology below the rank

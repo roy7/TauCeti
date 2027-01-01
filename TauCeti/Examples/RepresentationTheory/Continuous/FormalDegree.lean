@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Compact.Circle
-public import TauCeti.RepresentationTheory.Compact.FormalDegree.Basic
+import TauCeti.RepresentationTheory.Compact.FormalDegree.Basic
+public import TauCeti.RepresentationTheory.Continuous.Unitary.FormalDegree
+import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Checks for formal degrees

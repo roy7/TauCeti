@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.Singular.Cubical.Basic
 public import Mathlib.Topology.Homeomorph.Lemmas
 
 import TauCeti.Data.Fin.Basic
+import TauCeti.Data.Fin.SuccAbove
 
 /-!
 # Cross products of singular cubes

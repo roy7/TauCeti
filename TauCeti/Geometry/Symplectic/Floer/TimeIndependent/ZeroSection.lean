@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Basic
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Basic
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 import TauCeti.Analysis.Calculus.Gradient
@@ -14,6 +14,9 @@ import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.SmallHamiltonian
 import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
 import TauCeti.Geometry.Symplectic.Hamiltonian.Transport
 import TauCeti.Geometry.Symplectic.Standard.L2
+public import TauCeti.Geometry.Symplectic.Floer.Energy
+public import TauCeti.Analysis.Calculus.Morse.FlowExistence
+public import TauCeti.Geometry.Symplectic.Standard.Compatible
 
 /-!
 # Floer strips of a small Hamiltonian on the zero section are gradient lines

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Basic
-public import TauCeti.Geometry.Manifold.Morse.DG.Circle.Basic
+import TauCeti.Geometry.Manifold.Morse.DG.Circle.Basic
 public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Representing
 import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Augmentation
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.TotallyDisconnected
@@ -14,6 +14,11 @@ import TauCeti.Geometry.Manifold.Morse.Boundary.OneDimensional
 import TauCeti.Geometry.Manifold.Morse.DG.Circle.PathLoop
 import TauCeti.Geometry.Manifold.Morse.DG.Fibration.Homology
 import TauCeti.Geometry.Manifold.Morse.DG.Unbroken
+public import TauCeti.Geometry.Manifold.Morse.DG.BarraudCornea
+public import TauCeti.Geometry.Manifold.Morse.Examples.Circle.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # A chain system of fundamental classes on the circle that does not extend to the Latour cells

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule.ContractedProduct
-public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.TensorProduct
+import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.TensorProduct
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule
+public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Basic
 
 /-!
 # The weight decomposition of a contracted product

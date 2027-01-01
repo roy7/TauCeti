@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
 
 /-!
 # Simplicial isomorphisms permute CW cells

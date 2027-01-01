@@ -9,8 +9,8 @@ public import Mathlib.Analysis.Normed.Operator.Basic
 public import Mathlib.Analysis.RCLike.Lemmas
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
 public import Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
-public import TauCeti.Analysis.Normed.Module.Dual.Norming
-public import TauCeti.MeasureTheory.Function.StronglyMeasurable.Metric
+import TauCeti.Analysis.Normed.Module.Dual.Norming
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.Metric
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import Mathlib.MeasureTheory.MeasurableSpace.CountablyGenerated

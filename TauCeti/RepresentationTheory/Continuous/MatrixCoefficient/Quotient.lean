@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
-public import TauCeti.RepresentationTheory.Continuous.Char.Twist
+import TauCeti.RepresentationTheory.Continuous.Char.Twist
 public import TauCeti.RepresentationTheory.Continuous.Unitary.SquareIntegrable.ModCenter.Basic
 import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Integrability of matrix coefficients modulo a subgroup

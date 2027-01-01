@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Basic
 public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 public import Mathlib.Algebra.Category.FGModuleCat.Basic
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Coherent sheaves on the spectrum of a Noetherian ring

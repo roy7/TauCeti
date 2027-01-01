@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Polynomial.DegreeLT
-public import TauCeti.Analysis.Polynomial.Integral
+import TauCeti.Analysis.Polynomial.Integral
 import Mathlib.Topology.Algebra.Polynomial
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.MeanInequalities
 import TauCeti.RingTheory.Polynomial.DegreeLT
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # The scalar discontinuous Galerkin time step

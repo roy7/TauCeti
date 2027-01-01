@@ -14,6 +14,21 @@ public import TauCeti.RepresentationTheory.Dihedral
 import Mathlib.Tactic.NormNum.Prime
 import TauCeti.Data.ZMod.Pow
 import TauCeti.NumberTheory.LegendreSymbol.AddCharacter
+public import TauCeti.NumberTheory.GaloisRepresentation.GoodDihedral.Basic
+public import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
+import TauCeti.NumberTheory.GaloisRepresentation.GoodDihedral.Image
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Solvable
+import TauCeti.RepresentationTheory.Irreducible.ConjugatePow
+import TauCeti.RepresentationTheory.Irreducible.Spanning
+import TauCeti.LinearAlgebra.Matrix.Spanning
+import TauCeti.LinearAlgebra.Eigenspace.ConjugatePow
+import TauCeti.RepresentationTheory.Intertwining.Conj
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.Algebra.Group.Subgroup.ZPowers
 
 /-!
 # Examples of good-dihedral primes

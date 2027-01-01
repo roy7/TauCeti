@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Martingale.Basic
-public import TauCeti.Probability.Process.LocalProperty
+import TauCeti.Probability.Process.LocalProperty
 import TauCeti.Probability.Process.Stopping
 import TauCeti.Probability.Martingale.RightLimit
+public import Mathlib.Probability.Process.LocalProperty
 
 /-!
 # Martingales on the right-continuous hull of a filtration

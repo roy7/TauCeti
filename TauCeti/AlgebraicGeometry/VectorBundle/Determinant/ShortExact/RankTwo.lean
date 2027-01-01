@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.InternalHom
-public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.ShortExact.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.ShortExact.Basic
 import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.DegreeOne
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Exact
 import TauCeti.AlgebraicGeometry.Modules.Tensor.HomExt
+public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Sections
 
 /-!
 # Homomorphisms from the sub to the quotient of a rank-two extension

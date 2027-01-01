@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.Transfer
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Basic
+import TauCeti.CategoryTheory.Preadditive.ModCat.Basic
 public import TauCeti.CategoryTheory.Preadditive.ModCat.UnderlyingPresheaf
 public import TauCeti.CategoryTheory.Preadditive.Opposite
 public import TauCeti.CategoryTheory.Preadditive.SmallModel

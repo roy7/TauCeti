@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Essential
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Essential
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Criterion
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Basic
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Comparison
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Essential
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Quasiheredity and the essential order

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.ChartQuantization.Balakrishnan
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Expansion.NegativePower
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.ChartQuantization.Balakrishnan
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Expansion.NegativePower
+public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Expansion.Parametrix
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.ChartQuantization.Basic
 
 /-!
 # Balakrishnan integrals of chart quantizations of expansion parametrices are classical

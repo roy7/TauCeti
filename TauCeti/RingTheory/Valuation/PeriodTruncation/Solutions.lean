@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FilteredFrobeniusModule.Basis
+import TauCeti.Algebra.Category.FilteredFrobeniusModule.Basis
 public import TauCeti.RingTheory.Valuation.PeriodTruncation.FilteredFrobeniusModule
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 import Mathlib.RingTheory.Valuation.ValuationRing
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+public import TauCeti.Algebra.Category.FilteredFrobeniusModule.Generators
 
 /-!
 # Reduction of Fontaine's period solutions

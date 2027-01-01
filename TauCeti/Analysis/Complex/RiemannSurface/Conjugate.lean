@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Basic
+import TauCeti.Analysis.Complex.Basic
 public import TauCeti.Analysis.Normed.Module.Conjugate
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
-public import TauCeti.Geometry.Manifold.Complex.Analytic
+import TauCeti.Geometry.Manifold.Complex.Analytic
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback
 
 import Mathlib.Analysis.Calculus.Deriv.Star
@@ -19,6 +19,8 @@ import TauCeti.Geometry.Manifold.Complex.Orientation.Determinant
 import TauCeti.Geometry.Manifold.ContMDiff.Groupoid
 import TauCeti.Geometry.Manifold.Diffeomorph.ChartLinear
 import TauCeti.Topology.OpenPartialHomeomorph.Composition
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The conjugate of a Riemann surface

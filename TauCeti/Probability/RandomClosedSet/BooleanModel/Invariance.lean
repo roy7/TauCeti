@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomClosedSet.BooleanModel.Capacity
+import TauCeti.Probability.RandomClosedSet.BooleanModel.Capacity
 public import TauCeti.Probability.RandomClosedSet.Invariance
 
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import TauCeti.Probability.RandomClosedSet.BooleanModel.Basic
 
 /-!
 # Stationarity and isotropy of the Boolean model

@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Wang
-public import TauCeti.AlgebraicTopology.Singular.Reduced
-public import TauCeti.LinearAlgebra.FreeModule.CardQuotient
-public import TauCeti.LinearAlgebra.Determinant.Basic
-public import TauCeti.Algebra.Module.Torsion.Basic
-public import TauCeti.LinearAlgebra.FreeModule.Smith.Subquotient
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.Wang
+import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.LinearAlgebra.FreeModule.CardQuotient
+import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.LinearAlgebra.FreeModule.Smith.Subquotient
 public import Mathlib.RingTheory.Ideal.Int
+public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # The torsion of the homology of a mapping torus

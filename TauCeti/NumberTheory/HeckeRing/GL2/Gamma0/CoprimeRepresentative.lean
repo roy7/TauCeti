@@ -5,10 +5,11 @@ Authors: Chris Birkbeck, Claude
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Basic
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Basic
 import Mathlib.Data.Nat.ChineseRemainder
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 public import Mathlib.RingTheory.Int.Basic
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 
 /-!
 # Coprime representatives under the two-sided `Γ₀(N)` action

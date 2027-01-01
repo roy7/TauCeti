@@ -7,8 +7,8 @@ module
 
 public import Mathlib.RingTheory.Etale.Locus
 public import Mathlib.RingTheory.Invariant.Defs
-public import TauCeti.Algebra.Group.Subgroup.Actions
-public import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.Algebra.Group.Subgroup.Actions
+import TauCeti.RingTheory.Invariant.Basic
 public import TauCeti.RingTheory.Localization.Action
 import Mathlib.LinearAlgebra.Lagrange
 import TauCeti.RingTheory.Etale.Locus

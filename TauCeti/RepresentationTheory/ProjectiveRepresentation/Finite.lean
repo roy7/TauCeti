@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ProjectiveRepresentation.SchurMultiplier
-public import TauCeti.Algebra.MonoidAlgebra.Twisted.Finite
+import TauCeti.Algebra.MonoidAlgebra.Twisted.Finite
 import Mathlib.RingTheory.RootsOfUnity.Basic
 
 /-!

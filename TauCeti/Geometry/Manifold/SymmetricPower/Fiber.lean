@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.FiberMultiset
-public import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
+import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
 import TauCeti.Analysis.Analytic.Multiset
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.Branch.TotallyRamified
@@ -14,6 +14,10 @@ import TauCeti.Data.Set.Restrict
 import Mathlib.Analysis.Analytic.Constructions
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 import TauCeti.Geometry.Manifold.Diffeomorph.ChartLinear
+public import TauCeti.Geometry.Manifold.SymmetricPower
+import TauCeti.Data.Multiset.Filter
+public import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The unordered fibres of a finite holomorphic map as a holomorphic map to a symmetric power

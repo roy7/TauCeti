@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FixedSubmodule.Norm
-public import TauCeti.GroupTheory.Perm.Partition
+import TauCeti.LinearAlgebra.FixedSubmodule.Norm
+import TauCeti.GroupTheory.Perm.Partition
 public import Mathlib.GroupTheory.Index
+public import TauCeti.LinearAlgebra.FixedSubmodule.Permutation
+import TauCeti.GroupTheory.Perm.Cycle.Enumeration
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The lattice of orbit averages

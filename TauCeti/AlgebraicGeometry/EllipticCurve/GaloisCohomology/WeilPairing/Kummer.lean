@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Cohomology
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Descent
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Galois
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Surjective
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Place
-public import TauCeti.FieldTheory.GaloisCohomology.CupCoboundary
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Descent
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Galois
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Surjective
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Place
+import TauCeti.FieldTheory.GaloisCohomology.CupCoboundary
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
 import TauCeti.FieldTheory.FunctionField.Divisor.Automorphism
+import TauCeti.FieldTheory.KrullTopology
+import TauCeti.Algebra.Algebra.NatCast
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Kummer classes are isotropic for the Weil cup product

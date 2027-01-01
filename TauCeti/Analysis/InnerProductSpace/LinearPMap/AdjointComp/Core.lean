@@ -6,8 +6,9 @@ Authors: Jin Guu
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.AdjointComp
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.GraphProjection
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.GraphSpace
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.GraphProjection
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.GraphSpace
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.GraphSpace
 
 /-!
 # The composition domain as a graph core

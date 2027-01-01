@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Points
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Points
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Emptiness
-public import TauCeti.RingTheory.Huber.Padic.Field
-public import TauCeti.RingTheory.Huber.Prod
+import TauCeti.RingTheory.Huber.Padic.Field
+import TauCeti.RingTheory.Huber.Prod
+public import TauCeti.RingTheory.Huber.AdicHom.Basic
+import TauCeti.RingTheory.Huber.Normed
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Checks for point lifting to completed tensors

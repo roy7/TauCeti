@@ -16,6 +16,7 @@ import TauCeti.Analysis.SpecialFunctions.Trigonometric.CosSub
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.HalfAngle
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Orthogonality
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Jackson's theorem

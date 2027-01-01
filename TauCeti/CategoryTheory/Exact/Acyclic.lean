@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Glue
+import TauCeti.CategoryTheory.Exact.Glue
 public import TauCeti.CategoryTheory.Exact.Functor
 public import Mathlib.Algebra.Homology.HomotopyCategory.MappingCone
 public import Mathlib.Algebra.Homology.HomotopyCategory.Shift
 public import Mathlib.CategoryTheory.ObjectProperty.Shift
 public import Mathlib.Algebra.Homology.Embedding.CochainComplex
-public import TauCeti.CategoryTheory.Exact.Abelian
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.CategoryTheory.Exact.Abelian
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.CategoryTheory.Exact.Biproduct
 
 /-!
 # Acyclic complexes over an exact category

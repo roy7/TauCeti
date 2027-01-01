@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
 public import TauCeti.AlgebraicTopology.DoldKan.Cosimplicial.Normalized
-public import TauCeti.Topology.Sheaves.Stalks.Specialization
+import TauCeti.Topology.Sheaves.Stalks.Specialization
 public import TauCeti.Topology.Spectral.SpecializationChain.Basic
+public import TauCeti.Topology.Sheaves.Stalks.Pullback
+public import TauCeti.Topology.Sheaves.Functors
+public import TauCeti.Topology.Sheaves.Stalks.Support
 
 /-!
 # Sections of a sheaf on the spaces of specialization chains

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Symplectic.Liouville.IdealBoundary.Cylindrical
 public import TauCeti.Geometry.Symplectic.Liouville.Radial.Stop.Basic
+import TauCeti.Geometry.Manifold.Flow.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Boundary at infinity of a radial product

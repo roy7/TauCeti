@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Hilbertian.LocalConditions
-public import TauCeti.FieldTheory.Hilbertian.SeveralParameters.Basic
+import TauCeti.FieldTheory.Hilbertian.LocalConditions
+import TauCeti.FieldTheory.Hilbertian.SeveralParameters.Basic
+public import TauCeti.Analysis.AbsoluteValue.Place
+import TauCeti.FieldTheory.Hilbertian.NumberField
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # Hilbert irreducibility in several parameters over number fields, with local conditions

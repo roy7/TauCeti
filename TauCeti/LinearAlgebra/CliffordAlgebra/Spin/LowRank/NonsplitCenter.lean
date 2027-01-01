@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.NonsplitCenter
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Four
+import TauCeti.LinearAlgebra.CliffordAlgebra.Even.NonsplitCenter
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Four
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
+public import TauCeti.Algebra.Quaternion.NormForm
+import TauCeti.Algebra.Subalgebra.Center.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Spin groups from quaternion models over nonsplit quaternary Clifford centers

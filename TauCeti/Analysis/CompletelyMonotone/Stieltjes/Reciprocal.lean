@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.CompletelyMonotone.Stieltjes.CompleteBernstein
 import TauCeti.Analysis.CompletelyMonotone.Stieltjes.Holomorphic
 import TauCeti.Analysis.CompletelyMonotone.Stieltjes.Pick
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Reciprocals of Stieltjes and complete Bernstein functions

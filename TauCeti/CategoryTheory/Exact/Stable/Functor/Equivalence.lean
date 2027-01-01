@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Stable.Functor.Triangulated
+import TauCeti.CategoryTheory.Exact.Stable.Functor.Triangulated
 public import Mathlib.CategoryTheory.Triangulated.Adjunction
+public import TauCeti.CategoryTheory.Exact.Stable.Functor.Shift
+public import TauCeti.CategoryTheory.Exact.Stable.Pretriangulated
 
 /-!
 # Triangle equivalences of Frobenius stable categories

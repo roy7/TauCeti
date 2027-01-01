@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.ProjectionFamily.LpSeries
-public import TauCeti.Analysis.Normed.Module.SteinhausSum.Bochner
+import TauCeti.Analysis.Normed.Module.ProjectionFamily.LpSeries
+import TauCeti.Analysis.Normed.Module.SteinhausSum.Bochner
+public import TauCeti.Analysis.Normed.Module.ProjectionFamily.Basic
+public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
 
 /-!
 # Steinhaus series of projection families

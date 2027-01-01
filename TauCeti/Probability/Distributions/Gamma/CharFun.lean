@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gamma.Basic
-public import TauCeti.Probability.Moments.ComplexMGF
+import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.Probability.Moments.ComplexMGF
+public import Mathlib.Probability.Distributions.Gamma
+public import Mathlib.Probability.Moments.ComplexMGF
 
 /-!
 # Characteristic function of the gamma distribution

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.IsManifold.Pi
-public import TauCeti.Geometry.Manifold.Sard.Basic
+import TauCeti.Geometry.Manifold.IsManifold.Pi
+import TauCeti.Geometry.Manifold.Sard.Basic
+public import TauCeti.Geometry.Manifold.Measure
 
 /-!
 # Generic points meet a family of maps in few points

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.Presentation.Serre.SignedAction
 public import TauCeti.QuantumGroups.Frobenius.Contraction
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.SignedAction
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Frobenius contraction as an action of the Chevalley generators up to signs

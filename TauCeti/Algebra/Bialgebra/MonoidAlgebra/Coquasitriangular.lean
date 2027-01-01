@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Form
 public import TauCeti.Algebra.Bialgebra.Coquasitriangular
+import TauCeti.Algebra.Coalgebra.Convolution
 
 /-!
 # The coquasitriangular structure of a bicharacter

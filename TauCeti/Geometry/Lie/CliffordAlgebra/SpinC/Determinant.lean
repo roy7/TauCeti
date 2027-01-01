@@ -8,8 +8,14 @@ module
 public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Basic
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
 public import Mathlib.Algebra.Exact.Basic
-public import TauCeti.Geometry.Lie.Adjoint.Conjugation
-public import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
+import TauCeti.Geometry.Lie.Adjoint.Conjugation
+import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Linear
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+import TauCeti.Geometry.Lie.Exponential.Trotter
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # The infinitesimal determinant of Spinᶜ

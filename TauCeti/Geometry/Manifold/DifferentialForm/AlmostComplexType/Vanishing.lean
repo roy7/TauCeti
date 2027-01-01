@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.AlmostComplexType
 import TauCeti.Topology.Algebra.Module.Alternating.AlmostComplexType.Vanishing
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth forms of type `(p,q)` vanish beyond the complex dimension

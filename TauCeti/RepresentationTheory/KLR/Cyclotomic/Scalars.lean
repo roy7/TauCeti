@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.BaseChange.Basic
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.GradedFinite
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Finite
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.BaseChange.Basic
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.GradedFinite
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Finite
 public import TauCeti.RepresentationTheory.KLR.Parameters.Universal.Basic
-public import TauCeti.RingTheory.Idempotents.Corner.Projective
+import TauCeti.RingTheory.Idempotents.Corner.Projective
 import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Projective
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Analysis.Normed.Ring.Lemmas
 
 /-!
 # Cyclotomic quiver Hecke algebras over their coefficient rings

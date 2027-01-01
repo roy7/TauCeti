@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.Invariants
+import TauCeti.RepresentationTheory.Compact.Invariants
 import TauCeti.RepresentationTheory.Invariants
-public import TauCeti.RepresentationTheory.SU2.Exhaustion
-public import TauCeti.RepresentationTheory.SU2.Weyl.Orthogonality
+import TauCeti.RepresentationTheory.SU2.Exhaustion
+import TauCeti.RepresentationTheory.SU2.Weyl.Orthogonality
+public import TauCeti.RepresentationTheory.SU2.Borel
+public import TauCeti.RepresentationTheory.SU2.SymmetricPower
+public import TauCeti.RepresentationTheory.Compact.Averaging
+import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # The Weyl integration formula for `SU(2)`

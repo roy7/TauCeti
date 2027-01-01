@@ -6,8 +6,11 @@ Authors: jcguu95
 -- Prepared by jcguu95@gmail.com, aided by Muse Spark, Codex, Claude.
 module
 
-public import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Quadratic.Field
-public import TauCeti.Algebra.Vertex.Borcherds.Basic
+import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Quadratic.Field
+import TauCeti.Algebra.Vertex.Borcherds.Basic
+public import TauCeti.Algebra.Lie.Heisenberg.Fock.Quadratic.Defs
+public import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Quadratic Fock commutators from finite identity contraction

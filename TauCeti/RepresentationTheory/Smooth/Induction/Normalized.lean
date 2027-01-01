@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Smooth.Induction.Exact
+import TauCeti.RepresentationTheory.Smooth.Induction.Exact
 public import TauCeti.RepresentationTheory.Smooth.Induction.Parabolic
 public import TauCeti.RepresentationTheory.Smooth.Twist
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Modulus.Character
@@ -13,6 +13,8 @@ import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
 import TauCeti.RepresentationTheory.Smooth.Induction.Twist
 import TauCeti.RepresentationTheory.Smooth.Twist.Res
 import TauCeti.Topology.Algebra.Group.ContinuousAut.Modulus.Extension
+import TauCeti.RepresentationTheory.Smooth.Induction.Inflation
+import TauCeti.RepresentationTheory.Smooth.Induction.Transitivity
 
 /-!
 # Normalized smooth parabolic induction

@@ -15,6 +15,7 @@ import TauCeti.Analysis.SpecialFunctions.Struve.AngerWeber.Series
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Deriv
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.DivSinPi
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.TwoMulIntMulPi
+import TauCeti.Analysis.Complex.IntegerCompl
 
 /-!
 # The Anger–Weber function `𝐀_ν`

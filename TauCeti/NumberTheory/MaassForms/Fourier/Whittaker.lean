@@ -13,6 +13,9 @@ import TauCeti.Analysis.SpecialFunctions.Bessel.K.SolutionSpace
 import TauCeti.Analysis.SpecialFunctions.Bessel.LargeArgument.K
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.Topology.LimUnder
+import Mathlib.RingTheory.Radical.NatInt
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Fourier–Whittaker expansion of a Maass form

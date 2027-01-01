@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Infinitary.LanguageMap
-public import TauCeti.ModelTheory.Semantics
-public import TauCeti.ModelTheory.Syntax
+import TauCeti.ModelTheory.Semantics
+import TauCeti.ModelTheory.Syntax
 
 /-!
 # The free-variable support of an infinitary formula

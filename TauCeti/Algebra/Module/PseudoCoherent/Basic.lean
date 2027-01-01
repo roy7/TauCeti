@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Module.FinitePresentation
 public import Mathlib.Data.ENat.Basic
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 public import Mathlib.RingTheory.Noetherian.Basic
-public import TauCeti.Algebra.Module.Projective.Schanuel
+import TauCeti.Algebra.Module.Projective.Schanuel
 public import TauCeti.RingTheory.Coherent.Basic
 
 import Mathlib.LinearAlgebra.Basis.Prod

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Spectral.Projection
-public import TauCeti.Analysis.InnerProductSpace.Spectral.FiniteRank
+import TauCeti.Analysis.Fredholm.Spectral.Projection
+import TauCeti.Analysis.InnerProductSpace.Spectral.FiniteRank
 import TauCeti.Analysis.Fredholm.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.Topology.Algebra.Indicator
 import TauCeti.Topology.LocallyConstant.Preconnected
 import TauCeti.Topology.Order.Interval.Basic
+import TauCeti.Analysis.InnerProductSpace.Spectral.ContinuousFunctionalCalculus
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Isometric
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # The spectral flow of a path of self-adjoint Fredholm operators

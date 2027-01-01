@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Height.NumberField
-public import TauCeti.NumberTheory.Height.LinearForm
-public import TauCeti.NumberTheory.NumberField.Global.Places.Height
-public import TauCeti.RingTheory.MvPolynomial.Abv.Eval
+import TauCeti.NumberTheory.Height.LinearForm
+import TauCeti.NumberTheory.NumberField.Global.Places.Height
+import TauCeti.RingTheory.MvPolynomial.Abv.Eval
 import TauCeti.Analysis.MvPolynomial.L1Norm
 
 /-!

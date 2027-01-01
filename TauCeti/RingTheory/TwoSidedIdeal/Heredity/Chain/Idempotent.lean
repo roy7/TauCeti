@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Chain.Recursion
-public import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Corner
+import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Chain.Recursion
+import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Corner
 import TauCeti.RingTheory.TwoSidedIdeal.Idempotent
+public import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Chain.Basic
+public import TauCeti.RingTheory.Morita.Corner.Multiplication.Basic
+public import TauCeti.RingTheory.Jacobson.Semilocal
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Idempotents and heredity chains

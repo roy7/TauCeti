@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.BaseChange
+import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.BaseChange
 public import TauCeti.Algebra.Lie.Current.Sugawara.OperCharacter
+public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The critical categories of families of opers

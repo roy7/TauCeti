@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
-public import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
+import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
+import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Geometry.Manifold.IsManifold.Interior.Chart
+public import Mathlib.Geometry.Manifold.IsManifold.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Topological dimension and invariance of interior in manifolds

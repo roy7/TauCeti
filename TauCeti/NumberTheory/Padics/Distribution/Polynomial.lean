@@ -9,6 +9,9 @@ public import Mathlib.Algebra.Polynomial.Module.Basic
 public import TauCeti.NumberTheory.Padics.Distribution.AnalyticStage
 
 import TauCeti.NumberTheory.Padics.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Polynomial coefficients in an analytic stage

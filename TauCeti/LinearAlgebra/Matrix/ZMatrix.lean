@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.Group.PosPart
-public import TauCeti.LinearAlgebra.Matrix.QuadraticForm
+import TauCeti.LinearAlgebra.Matrix.QuadraticForm
 import Mathlib.Topology.Instances.Matrix
 import Mathlib.Topology.Instances.Real.Lemmas
 import Mathlib.Topology.Order.Compact
@@ -14,6 +14,7 @@ import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 import TauCeti.LinearAlgebra.Matrix.PosSemidef
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # Symmetric Z-matrices, nonnegative vectors and nonnegative inverses

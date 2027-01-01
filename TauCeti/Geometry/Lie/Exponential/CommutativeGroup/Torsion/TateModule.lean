@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.TateModule.Snake
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Torsion.Lattice
+import TauCeti.Algebra.Module.Torsion.TateModule.Snake
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Torsion.Lattice
+public import TauCeti.NumberTheory.Padics.PadicInt.AdicCompletion
+public import TauCeti.Algebra.Module.Torsion.TateModule
+public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
+import TauCeti.Algebra.Module.Rat
 
 /-!
 # The Tate module of a commutative Lie group

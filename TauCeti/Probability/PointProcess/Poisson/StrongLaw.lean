@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.PointProcess.Poisson.Count
-public import TauCeti.Probability.Process.Poisson.StrongLaw
+import TauCeti.Probability.PointProcess.Poisson.Count
+import TauCeti.Probability.Process.Poisson.StrongLaw
+public import TauCeti.Probability.PointProcess.Poisson.Basic
+public import TauCeti.MeasureTheory.Measure.NNReal
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Algebra.Order.Floor.Extended
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The long-run intensity of homogeneous temporal Poisson measures

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Polar
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples: the tangential momentum is not conjugate to the polar angle

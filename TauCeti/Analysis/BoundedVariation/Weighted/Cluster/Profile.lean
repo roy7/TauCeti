@@ -13,6 +13,8 @@ import TauCeti.Analysis.BoundedVariation.Submodularity
 import TauCeti.Analysis.BoundedVariation.Weighted.Frontier
 import TauCeti.MeasureTheory.Measure.Ball.Radius
 import TauCeti.Topology.Instances.ENNReal
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # The isoperimetric profile of clusters

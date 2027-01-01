@@ -14,6 +14,10 @@ import TauCeti.Algebra.Homology.Ext.LowDegree
 import TauCeti.CategoryTheory.Limits.Shapes.Kernels
 import TauCeti.Data.Fin.PartialProd
 import TauCeti.RingTheory.Length.Free
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Data.Finsupp.Multiset
+import TauCeti.LinearAlgebra.Exact
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Multiplicities in finite flags from dimensions and lengths of Hom modules

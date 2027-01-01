@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.Padics.LocallyAnalyticRepresentations.Weights
 import TauCeti.Algebra.BigOperators.ZPow
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The central character of the locally algebraic principal series of `GL_n`

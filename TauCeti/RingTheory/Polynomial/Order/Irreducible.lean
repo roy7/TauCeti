@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Polynomial.Cyclotomic.Roots
-public import TauCeti.RingTheory.Polynomial.Order
+import TauCeti.RingTheory.Polynomial.Order
 import Mathlib.FieldTheory.Minpoly.Field
 import Mathlib.RingTheory.Adjoin.Polynomial.Basic
 import TauCeti.RingTheory.AdjoinRoot.Basic
+public import TauCeti.Algebra.Polynomial.Order
 
 /-!
 # Orders of irreducible polynomials and their roots

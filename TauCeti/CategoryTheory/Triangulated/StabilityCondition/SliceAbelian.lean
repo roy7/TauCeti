@@ -8,13 +8,15 @@ module
 public import Mathlib.CategoryTheory.Abelian.SerreClass.Basic
 public import Mathlib.CategoryTheory.Abelian.Subcategory
 public import Mathlib.CategoryTheory.Abelian.Transfer
-public import TauCeti.CategoryTheory.ObjectProperty.Extensions
+import TauCeti.CategoryTheory.ObjectProperty.Extensions
 public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 public import TauCeti.CategoryTheory.Triangulated.Slicing.TStructure
 public import TauCeti.CategoryTheory.Triangulated.StabilityCondition.PreStability
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.ObjectProperty.Kernels
 import TauCeti.CategoryTheory.Triangulated.Slicing.GrothendieckGroup
+public import TauCeti.CategoryTheory.Triangulated.ExtensionClosed
+public import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 
 /-!
 # The slices of a pre-stability condition are abelian

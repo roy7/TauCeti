@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Calculus.Morse.SplitModel
 import TauCeti.Dynamics.LambdaLemma
+import TauCeti.Topology.Algebra.Module.Equiv.SMul
+import Mathlib.Analysis.Calculus.ContDiff.Comp
 
 /-!
 # The λ-lemma for the split hyperbolic flow

@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Riemannian
-public import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
-public import TauCeti.Topology.VectorBundle.Complex.Structure.Prod
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Additive
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Riemannian
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+import TauCeti.Topology.VectorBundle.Complex.Structure.Prod
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Additive
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CompatibleMetric
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The tangent and normal bundles of a pseudoholomorphic embedding

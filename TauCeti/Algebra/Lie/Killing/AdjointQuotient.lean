@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.ChevalleyRestriction
+import TauCeti.Algebra.Lie.HighestWeight.ChevalleyRestriction
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.HilbertIdeal
+import TauCeti.Algebra.Lie.Killing.ChevalleyRestriction
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+public import Mathlib.LinearAlgebra.RootSystem.WeylGroup
+public import Mathlib.Algebra.Lie.Weights.RootSystem
+public import TauCeti.Algebra.Lie.Killing.Basic
 
 /-!
 # The adjoint quotient restricted to a Cartan subalgebra

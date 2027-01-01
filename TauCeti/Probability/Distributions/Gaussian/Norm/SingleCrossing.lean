@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.SInequality
+import TauCeti.Probability.Distributions.Gaussian.SInequality
 import TauCeti.MeasureTheory.Integral.Lebesgue.TailCrossing
 import TauCeti.Probability.Distributions.Gaussian.Norm.Basic
 import TauCeti.Probability.Distributions.Gaussian.Scaling
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.Probability.Cdf
+public import Mathlib.Probability.CDF
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Single crossing of Gaussian seminorm tails

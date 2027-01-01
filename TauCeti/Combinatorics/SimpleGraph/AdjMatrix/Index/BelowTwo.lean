@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.DynkinIndex
-public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Smith
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.DynkinIndex
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Smith
 public import TauCeti.Combinatorics.SimpleGraph.SpectralDetermination
+import TauCeti.Combinatorics.SimpleGraph.PathGraph.AdjSpectrum
+public import Mathlib.Combinatorics.SimpleGraph.Hasse
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Connected graphs with index below two are determined by their spectrum

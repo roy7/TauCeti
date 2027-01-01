@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Banach
 public import TauCeti.Analysis.PDE.HeatKernel.Resolvent
-public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import TauCeti.Analysis.Sobolev.Wkp.Basic
 public import TauCeti.Analysis.Sobolev.Wkp.Laplacian
 import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakLaplacianLp
 import TauCeti.Analysis.PDE.HeatKernel.Generator
 import TauCeti.Analysis.PDE.Regularity.Hessian.Poisson
-import TauCeti.MeasureTheory.Function.Lp.CastMeasure
+public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
 import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # `W^{2,p}` solutions of `u - Δu = f` on the whole space

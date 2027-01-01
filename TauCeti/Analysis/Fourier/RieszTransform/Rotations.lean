@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
-public import TauCeti.Probability.Distributions.Uniform.Sphere.SignedInner
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
+import TauCeti.Probability.Distributions.Uniform.Sphere.SignedInner
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import TauCeti.Probability.Distributions.Uniform.Sphere.AbsInner
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The method of rotations for Riesz symbols

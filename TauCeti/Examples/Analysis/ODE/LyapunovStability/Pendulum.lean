@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import Mathlib.LinearAlgebra.Matrix.Notation
 public import Mathlib.LinearAlgebra.Matrix.PosDef
-public import TauCeti.Analysis.ODE.LyapunovStability.IndirectMethod
+import TauCeti.Analysis.ODE.LyapunovStability.IndirectMethod
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
@@ -18,6 +18,7 @@ import TauCeti.Dynamics.Flow.OfLipschitz
 import TauCeti.LinearAlgebra.Matrix.Charpoly.FinTwo
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
 import TauCeti.Topology.EMetricSpace.Lipschitz
+public import TauCeti.Analysis.ODE.LyapunovStability.Basic
 
 /-!
 # Exponential stability of the damped pendulum

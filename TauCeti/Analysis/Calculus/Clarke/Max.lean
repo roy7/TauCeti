@@ -12,6 +12,7 @@ import Mathlib.Data.Fintype.Order
 import TauCeti.Analysis.Calculus.Clarke.SmoothConvex
 import TauCeti.Analysis.Convex.DualHull
 import TauCeti.Topology.Order.Lattice
+import TauCeti.Topology.Algebra.Module.NhdsProdNhdsGT
 
 /-!
 # The max rule for Clarke's generalized gradient

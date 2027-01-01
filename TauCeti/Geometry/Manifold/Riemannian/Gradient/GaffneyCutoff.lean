@@ -12,6 +12,8 @@ import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Compactness
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.ChainRule
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Lipschitz.SmoothApproximation
 import TauCeti.Topology.MetricSpace.ThickenedIndicator
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Gaffney cutoffs on a complete Riemannian manifold

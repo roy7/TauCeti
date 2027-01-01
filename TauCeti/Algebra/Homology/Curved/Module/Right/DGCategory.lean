@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Composition
+import TauCeti.Algebra.Homology.Curved.Module.Right.Composition
 public import TauCeti.CategoryTheory.DG.ClosedCategory
 public import TauCeti.CategoryTheory.DG.HomComplexData
+public import TauCeti.Algebra.Homology.Curved.Module.Right.HomComplex
+public import TauCeti.Algebra.Homology.DG.Module.Right.Composition
 
 /-!
 # The differential graded category of curved differential graded right modules

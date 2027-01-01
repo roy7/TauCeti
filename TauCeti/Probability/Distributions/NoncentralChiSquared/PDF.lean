@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.Distributions.NoncentralChiSquared.Basic
 public import TauCeti.Analysis.SpecialFunctions.Bessel.I
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Densities of noncentral chi-squared laws

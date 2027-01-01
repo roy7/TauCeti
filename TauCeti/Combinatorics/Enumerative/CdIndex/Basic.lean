@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.Enumerative.CdIndex.AbIndex
 public import TauCeti.Combinatorics.Enumerative.CdIndex.Substitution
 public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.EulerianPoset
 import TauCeti.Combinatorics.Enumerative.CdIndex.Existence
+import TauCeti.LinearAlgebra.FreeAlgebra
 
 /-!
 # The cd-index of an Eulerian poset

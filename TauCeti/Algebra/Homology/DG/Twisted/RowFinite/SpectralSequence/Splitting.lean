@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
-public import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Category.ModuleCat.AB
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Splitting
-public import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
 
 /-!
 # The first page of a row-finite index spectral sequence

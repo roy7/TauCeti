@@ -8,13 +8,14 @@ module
 public import Mathlib.CategoryTheory.Triangulated.Adjunction
 public import TauCeti.CategoryTheory.Recollement.Basic
 public import TauCeti.CategoryTheory.Triangulated.Recollement.Basic
-public import TauCeti.CategoryTheory.Triangulated.UnitTriangle
+import TauCeti.CategoryTheory.Triangulated.UnitTriangle
 import TauCeti.CategoryTheory.Adjunction.Full
 import TauCeti.CategoryTheory.EssentialImage
 import TauCeti.CategoryTheory.Minimal
 import TauCeti.CategoryTheory.ObjectProperty.Shift
 import TauCeti.CategoryTheory.Triangulated.Orthogonal.Adjunction
 import TauCeti.CategoryTheory.Triangulated.Triangle.Iso
+import Mathlib.CategoryTheory.Localization.Bousfield
 
 /-!
 # The distinguished triangles of a recollement

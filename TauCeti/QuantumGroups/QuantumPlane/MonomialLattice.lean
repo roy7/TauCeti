@@ -9,6 +9,8 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.WeylLattic
 public import TauCeti.QuantumGroups.QuantumPlane.HomogeneousModule
 
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IntegralForm
+import Mathlib.CategoryTheory.Category.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The monomial lattice in the quantum plane

@@ -6,18 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
-public import TauCeti.AlgebraicGeometry.LineBundle.Stalk
-public import TauCeti.AlgebraicGeometry.LineBundle.Power
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.ResidueField
-public import TauCeti.AlgebraicGeometry.Modules.Sections
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.Stalk
+import TauCeti.AlgebraicGeometry.LineBundle.Power
+import TauCeti.AlgebraicGeometry.Modules.Pullback.ResidueField
+import TauCeti.AlgebraicGeometry.Modules.Sections
 public import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
-public import TauCeti.AlgebraicGeometry.Scheme.Opens
-public import TauCeti.RingTheory.LocalRing.Module
+import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.RingTheory.LocalRing.Module
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
 import Mathlib.Order.Preorder.Finite
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.LocalBasis
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
+public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
+public import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.AlgebraicGeometry.Modules.Localization
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The nonvanishing locus of a section of an invertible sheaf
@@ -161,6 +166,8 @@ a global section of `L` therefore vanishes either everywhere or nowhere.
   (`X_s` is open) and [Tag 01PV](https://stacks.math.columbia.edu/tag/01PV) (affine if `U` is).
 * R. Hartshorne, *Algebraic Geometry*, Chapter II, Section 7.
 -/
+
+set_option linter.style.longFile 1700
 
 public section
 

@@ -8,6 +8,7 @@ module
 public import Mathlib.Combinatorics.Matroid.IndepAxioms
 public import Mathlib.Combinatorics.Matroid.Loop
 public import TauCeti.Combinatorics.Matroid.MaxWeightBase
+import TauCeti.Combinatorics.Matroid.SymmExchange
 
 /-!
 # Maximum-weight initial matroids

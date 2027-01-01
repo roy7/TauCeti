@@ -6,13 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Algebra.OrderedGroup.Language
-public import TauCeti.ModelTheory.Algebra.Group.TermWord
+import TauCeti.ModelTheory.Algebra.Group.TermWord
 public import Mathlib.Algebra.Order.Monoid.Defs
 public import Mathlib.GroupTheory.Divisible
 public import Mathlib.ModelTheory.Order
 public import TauCeti.Algebra.Order.Group.Presburger
-public import TauCeti.GroupTheory.Divisible.Basic
-public import TauCeti.ModelTheory.Semantics
+import TauCeti.GroupTheory.Divisible.Basic
+import TauCeti.ModelTheory.Semantics
 import Mathlib.Algebra.Order.Monoid.TypeTags
 import Mathlib.Algebra.Order.Ring.Rat
 

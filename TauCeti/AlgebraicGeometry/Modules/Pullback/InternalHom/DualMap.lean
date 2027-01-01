@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Coherence
+import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Coherence
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Evaluation
+public import TauCeti.CategoryTheory.Monoidal.Rigid.DoubleDual
+import TauCeti.CategoryTheory.Monoidal.Closed.Basic
 
 /-!
 # The dual of a map into a pullback

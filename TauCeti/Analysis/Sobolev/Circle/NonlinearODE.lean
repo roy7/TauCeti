@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ContinuousMap.Family
+import TauCeti.Analysis.Calculus.ContinuousMap.Family
 public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Basic
 
 /-!

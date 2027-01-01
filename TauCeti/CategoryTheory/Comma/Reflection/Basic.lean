@@ -8,9 +8,10 @@ module
 public import Mathlib.CategoryTheory.Abelian.Images
 public import Mathlib.CategoryTheory.Adjunction.Limits
 public import Mathlib.CategoryTheory.MorphismProperty.Comma
-public import TauCeti.CategoryTheory.Limits.Shapes.NormalEpi.Basic
-public import TauCeti.CategoryTheory.Limits.Shapes.NormalMono.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.NormalEpi.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.NormalMono.Basic
 import TauCeti.CategoryTheory.Comma.Groupoid
+public import Mathlib.CategoryTheory.Limits.Shapes.NormalMono.Basic
 
 /-!
 # Reflection functors on comma categories

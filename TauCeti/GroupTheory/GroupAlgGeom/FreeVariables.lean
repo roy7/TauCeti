@@ -10,6 +10,7 @@ public import Mathlib.Algebra.Group.Commutator
 import TauCeti.GroupTheory.Coprod.NormalForm
 import TauCeti.GroupTheory.FreeGroup.Basic
 import TauCeti.GroupTheory.FreeGroup.CSA
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Systems of equations with free variables

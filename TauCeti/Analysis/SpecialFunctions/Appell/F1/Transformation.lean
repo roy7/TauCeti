@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Appell.F1.Joint
+import TauCeti.Analysis.SpecialFunctions.Appell.F1.Joint
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex.OneSubMul
+public import TauCeti.Analysis.SpecialFunctions.Appell.F1.PrincipalBranch
 
 /-!
 # The transformation of Appell's `F₁` under `(x, y) ↦ (x / (x - 1), y / (y - 1))`

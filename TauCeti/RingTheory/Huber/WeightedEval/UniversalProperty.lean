@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.WeightedEval.Continuous
+import TauCeti.RingTheory.Huber.WeightedEval.Continuous
 public import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Polynomial
+public import TauCeti.RingTheory.Huber.WeightedEval.Hom
 
 /-!
 # The universal property of `A⟨X⟩_T`

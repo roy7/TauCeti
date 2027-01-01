@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Lie.Ado.CharacteristicZero
-public import TauCeti.RepresentationTheory.Lie.Ado.PositiveCharacteristic
-public import TauCeti.RepresentationTheory.Lie.FiniteTarget
-public import TauCeti.RepresentationTheory.Lie.MatrixTarget
+import TauCeti.RepresentationTheory.Lie.Ado.CharacteristicZero
+import TauCeti.RepresentationTheory.Lie.Ado.PositiveCharacteristic
+import TauCeti.RepresentationTheory.Lie.FiniteTarget
+import TauCeti.RepresentationTheory.Lie.MatrixTarget
+public import TauCeti.Algebra.Lie.Nilradical
+public import Mathlib.Algebra.Lie.UniversalEnveloping
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Ado–Iwasawa theorem over an arbitrary field

@@ -8,7 +8,7 @@ module
 public import Mathlib.GroupTheory.Perm.Cycle.Type
 public import Mathlib.GroupTheory.SpecificGroups.Dihedral
 public import Mathlib.GroupTheory.Subgroup.Centralizer
-public import TauCeti.GroupTheory.Sylow.Basic
+import TauCeti.GroupTheory.Sylow.Basic
 import Mathlib.Data.Finite.Perm
 import Mathlib.Tactic.IntervalCases
 import TauCeti.Algebra.Group.Conj

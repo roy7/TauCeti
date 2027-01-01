@@ -26,6 +26,7 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Trace
 import TauCeti.InformationTheory.KullbackLeibler.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.MeasureTheory.Integral.Exp.StrongConvex
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Entropy dissipation along classical Fokker–Planck flows

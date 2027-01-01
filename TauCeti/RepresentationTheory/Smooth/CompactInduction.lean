@@ -7,10 +7,11 @@ module
 
 public import TauCeti.GroupTheory.Coset.InvPreimage
 public import TauCeti.RepresentationTheory.Coinduced
-public import TauCeti.RepresentationTheory.Smooth.Abelian
+import TauCeti.RepresentationTheory.Smooth.Abelian
 public import TauCeti.RepresentationTheory.Smooth.Category
-public import TauCeti.Topology.Algebra.Group.Quotient.RightRel
-public import TauCeti.Topology.LocallyConstant.CompactSupport
+import TauCeti.Topology.Algebra.Group.Quotient.RightRel
+import TauCeti.Topology.LocallyConstant.CompactSupport
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Compact induction of smooth representations

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.JacobiTrudi
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The Schur function `s_{(2, 1)}` under Jacobi--Trudi and `ω`

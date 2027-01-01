@@ -7,14 +7,16 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.TStructure
 public import TauCeti.Algebra.Homology.DerivedCategory.CoefficientBiduality.Basic
-public import TauCeti.Algebra.Homology.DerivedCategory.Homology.Qh
+import TauCeti.Algebra.Homology.DerivedCategory.Homology.Qh
 public import TauCeti.Algebra.Homology.LinearHomComplex.Biduality
-public import TauCeti.Algebra.Module.Injective.Bidual
+import TauCeti.Algebra.Module.Injective.Bidual
 
 import Mathlib.CategoryTheory.Linear.Yoneda
 import Mathlib.CategoryTheory.Localization.Opposite
 import Mathlib.RingTheory.Noetherian.Basic
 import TauCeti.Algebra.Homology.ModuleCat.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Cohomology and bounds of the derived coefficient dual

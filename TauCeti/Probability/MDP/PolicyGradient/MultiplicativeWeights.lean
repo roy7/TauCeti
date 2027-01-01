@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
-public import TauCeti.Analysis.Convex.StdSimplex.ProbabilitySimplex
+import TauCeti.Analysis.Convex.StdSimplex.ProbabilitySimplex
 public import TauCeti.Probability.MDP.PolicyGradient.Value
 import TauCeti.Analysis.MeanInequalities.LogSum
 

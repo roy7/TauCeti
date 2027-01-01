@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.Coeff
-public import TauCeti.RingTheory.Invariant.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
+import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
 import Mathlib.Data.Nat.Factorial.NatCast
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.Algebra.MvPolynomial.Coeff
+public import Mathlib.RingTheory.Invariant.Defs
+import TauCeti.Algebra.Algebra.Subalgebra.Basic
+public import Mathlib.Data.Finsupp.Weight
+public import Mathlib.RingTheory.FiniteType
 
 /-!
 # Finite generation of invariant algebras of finite groups

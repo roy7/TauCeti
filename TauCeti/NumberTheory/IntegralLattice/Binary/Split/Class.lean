@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Split.Composition
 public import TauCeti.NumberTheory.IntegralLattice.Binary.Orientation
 public import TauCeti.NumberTheory.IntegralLattice.Binary.Examples
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Split.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Split proper classes of binary lattices

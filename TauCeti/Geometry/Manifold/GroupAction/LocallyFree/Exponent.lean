@@ -12,6 +12,8 @@ public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType.LocallyFinite
 import TauCeti.Topology.FiberBundle.Principal.OrbitExtension.Compact
+import TauCeti.Topology.Algebra.ProperAction.Basic
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The stabilizers of a locally free action have a common exponent

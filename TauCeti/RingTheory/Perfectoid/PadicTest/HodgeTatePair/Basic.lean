@@ -12,6 +12,9 @@ public import TauCeti.RingTheory.Perfectoid.PadicTest.Basic
 
 import TauCeti.LinearAlgebra.Basis.Semilinear
 import TauCeti.LinearAlgebra.ExteriorAlgebra.AlgebraMapInv
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The category of Hodge–Tate pairs and the contraction 1-cocycle

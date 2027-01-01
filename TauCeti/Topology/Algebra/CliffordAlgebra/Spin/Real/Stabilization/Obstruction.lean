@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Stabilization.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Stabilization.Basic
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Covering.Obstruction
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Stabilization
+public import TauCeti.Topology.Algebra.QuadraticForm.SpecialOrthogonal
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Continuous lift obstructions for real Spin stabilization and one-block embeddings

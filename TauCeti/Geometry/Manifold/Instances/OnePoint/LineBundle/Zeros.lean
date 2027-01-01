@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.Analysis.Polynomial.Order
+import TauCeti.Analysis.Polynomial.Order
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.LineBundle.Sections
 import TauCeti.Algebra.Polynomial.Roots
 import TauCeti.RingTheory.Polynomial.DegreeLT
+public import Mathlib.Analysis.Analytic.Order
+import TauCeti.Algebra.Polynomial.Reverse
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Zeros and point evaluations of holomorphic sections of `𝒪(n)`

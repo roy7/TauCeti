@@ -10,6 +10,8 @@ public import TauCeti.Topology.MetricSpace.CATZero
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Analysis.Matrix.AffineInvariantDistance.NonpositiveCurvature
 import TauCeti.Analysis.Matrix.Exponential.Log
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The positive definite cone is a complete CAT(0) space

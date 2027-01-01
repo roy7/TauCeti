@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.ResidueField
-import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
+public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+public import TauCeti.NumberTheory.Padics.Complex.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.NumberTheory.LocalField.Unramified.Maximal
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Inertia on the roots of a uniformizer and on roots of unity

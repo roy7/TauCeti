@@ -5,9 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Center.Basic
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Center.Basic
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Semisimple
 public import TauCeti.Algebra.AlgebraicGroup.Adjoint.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The projective general linear group is adjoint

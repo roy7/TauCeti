@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Resolvent.Outlier
+import TauCeti.Analysis.Matrix.Resolvent.Outlier
 public import TauCeti.Probability.Distributions.MarchenkoPastur.Companion
 import TauCeti.Analysis.Matrix.Eigenvalues.Order
 import TauCeti.Topology.Order.Lattice
+public import Mathlib.Analysis.Matrix.Spectrum
 
 /-!
 # The secular equation of a spike above the Marchenko–Pastur edge

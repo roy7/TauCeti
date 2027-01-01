@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.PolyaUrn.Basic
-public import TauCeti.Probability.Distributions.DirichletMultinomial.Aggregation
+import TauCeti.Probability.Distributions.DirichletMultinomial.Aggregation
 import Mathlib.MeasureTheory.Measure.Dirac.Basic
 import Mathlib.MeasureTheory.Measure.Real
 import TauCeti.Data.Nat.Choose.Multinomial
+public import TauCeti.Probability.Distributions.DirichletMultinomial.Basic
+public import TauCeti.Probability.Distributions.BetaBinomial.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Pólya urns: the laws of the colour counts

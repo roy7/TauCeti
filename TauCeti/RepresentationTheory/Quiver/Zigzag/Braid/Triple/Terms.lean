@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.PairTerms
 public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
+import TauCeti.Algebra.Homology.Bifunctor.Support
+import TauCeti.Algebra.Homology.ComplexShape.Signs
 
 
 /-!

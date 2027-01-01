@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.FiniteGaloisIntermediateField
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import TauCeti.LinearAlgebra.LinearMap.JointlyInjective
 import TauCeti.NumberTheory.Chebotarev.Density.ResidueDegree
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Chebotarev selection of primes with injective joint localization

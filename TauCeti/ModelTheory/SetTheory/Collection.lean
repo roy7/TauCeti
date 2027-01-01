@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SetTheory.Rank
+import TauCeti.ModelTheory.SetTheory.Rank
+import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.Definability.Basic
+public import TauCeti.ModelTheory.SetTheory.ZFSet
 
 /-!
 # Collection in a transitive model of ZF

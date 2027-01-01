@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Pi.Interval
+import TauCeti.Data.Pi.Interval
 public import TauCeti.Probability.LatticeFieldTheory.FiniteVolume
 
 import TauCeti.Algebra.Order.Interval.Finset.Group
+public import Mathlib.Data.Pi.Interval
 
 /-!
 # Lattice boxes and their Gibbs measures

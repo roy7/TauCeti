@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TemperedDistribution.FourierMultiplier
-public import TauCeti.Analysis.InnerProductSpace.Complexification
-public import TauCeti.Analysis.PDE.HeatKernel.TemperedDistribution
-public import TauCeti.Analysis.Sobolev.WeakDeriv.TemperedDistribution
+import TauCeti.Analysis.Distribution.TemperedDistribution.FourierMultiplier
+import TauCeti.Analysis.InnerProductSpace.Complexification
+import TauCeti.Analysis.PDE.HeatKernel.TemperedDistribution
+import TauCeti.Analysis.Sobolev.WeakDeriv.TemperedDistribution
+public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The heat semigroup commutes with weak derivatives

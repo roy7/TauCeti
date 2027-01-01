@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Probability.GaltonWatson.ConditionedTree
-public import TauCeti.Probability.GaltonWatson.Forest
+import TauCeti.Probability.GaltonWatson.Forest
 import TauCeti.MeasureTheory.Group.Convolution.Nat
 import TauCeti.Probability.ProductMeasure
 import TauCeti.Topology.UnitInterval.Half
+public import TauCeti.Combinatorics.Tree.Plane.FirstPassage
 
 /-!
 # Examples: depth-first words of Bienaymé–Galton–Watson trees and forests

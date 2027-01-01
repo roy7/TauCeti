@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.AssociationScheme
+import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.AssociationScheme
 public import TauCeti.Combinatorics.SimpleGraph.DistanceGraph
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
+public import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Basic
+import TauCeti.Combinatorics.SimpleGraph.Diam
+import TauCeti.Combinatorics.SimpleGraph.Metric
 
 /-!
 # Smith's theorem on imprimitive distance-regular graphs

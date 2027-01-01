@@ -5,10 +5,12 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ThetaLift.SlopeLedger
+import TauCeti.NumberTheory.ThetaLift.SlopeLedger
 public import Mathlib.Analysis.Convex.Combination
 import TauCeti.NumberTheory.ThetaLift.ChainErrorBudget
 import TauCeti.NumberTheory.ThetaLift.SlopeSpread
+public import TauCeti.NumberTheory.FrobeniusRiesz.CharacterAverage
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The pointwise Frobenius Riesz bound from a theta-chain slope ledger

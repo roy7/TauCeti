@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Symplectic.Floer.Manifold
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
 import Mathlib.MeasureTheory.Group.LIntegral
 import Mathlib.MeasureTheory.Measure.Prod
+import Mathlib.MeasureTheory.Function.Jacobian
 
 /-!
 # The curvature of perturbation data on the cylindrical ends of the pair of pants

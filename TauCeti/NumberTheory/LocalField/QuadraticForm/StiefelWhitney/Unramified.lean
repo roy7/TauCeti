@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.QuadraticExtension
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Cup.Unramified
+import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.QuadraticExtension
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Cup.Unramified
 
 import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Evens.Kummer.Value
 import TauCeti.FieldTheory.Separable.PrimeDegree
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Cup.Basic
+public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Class
+public import TauCeti.FieldTheory.GaloisCohomology.EvensNorm
+public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Basic
+import TauCeti.NumberTheory.LocalField.QuadraticForm.UnramifiedClass
+public import TauCeti.NumberTheory.LocalField.Squares
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The trace form of the unramified quadratic extension of a dyadic field

@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Grassmannian.Map
 
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
+public import TauCeti.AlgebraicGeometry.Grassmannian.IdealLocus
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
 
 /-!
 # Closed Grassmannian embeddings induced by injections

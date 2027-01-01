@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Ring.Rat
 public import Mathlib.Order.Filter.AtTopBot.Defs
 public import Mathlib.RingTheory.AdicCompletion.LocalRing
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.RingTheory.Length
+import TauCeti.RingTheory.Length
 
 import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.Ideal.HilbertSamuel

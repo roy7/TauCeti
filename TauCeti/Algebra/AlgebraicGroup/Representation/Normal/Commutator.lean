@@ -5,9 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.Weights
+import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.Weights
 import Mathlib.LinearAlgebra.Determinant
 import TauCeti.RepresentationTheory.Charpoly
+public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Normal.Finite
+import TauCeti.RingTheory.FiniteType.FiniteRange
+public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Joint weights of the commutator subgroup

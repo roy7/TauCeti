@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
-public import TauCeti.Analysis.InnerProductSpace.NormPow
-public import TauCeti.Analysis.InnerProductSpace.Gram.Pair
+import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
+import TauCeti.Analysis.InnerProductSpace.NormPow
+import TauCeti.Analysis.InnerProductSpace.Gram.Pair
 public import Mathlib.Analysis.Calculus.Deriv.Inv
 public import Mathlib.Analysis.Calculus.Deriv.Mul
 public import Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic
 import TauCeti.Analysis.Calculus.FDeriv.ConstantDirection
 import TauCeti.Analysis.Calculus.MeanValue
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Basic
+public import TauCeti.Geometry.Symplectic.Standard.Compatible
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Central forces and the Kepler problem

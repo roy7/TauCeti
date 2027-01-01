@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.RingTheory.Idempotents.Module
+public import TauCeti.RingTheory.Idempotents.Primitive.Basic
 
 /-!
 # A principal left ideal as a finite direct power of another

@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Wang
 public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
 public import Mathlib.LinearAlgebra.Determinant
 import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
 
 /-!
 # The fibre class of a mapping torus

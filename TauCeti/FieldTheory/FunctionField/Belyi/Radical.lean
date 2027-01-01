@@ -11,6 +11,10 @@ public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.XPowSubCX
 import TauCeti.FieldTheory.FunctionField.Different.Radical
 import TauCeti.FieldTheory.FunctionField.Radical.Genus
 import TauCeti.FieldTheory.RatFunc.Transcendental
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Radical algebraic Belyi pairs

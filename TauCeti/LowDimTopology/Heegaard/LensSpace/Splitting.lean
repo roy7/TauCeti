@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.LensSpace.FundamentalGroup
-public import TauCeti.Geometry.Manifold.Instances.LensSpace
-public import TauCeti.LowDimTopology.Heegaard.Clifford
-public import TauCeti.LowDimTopology.Heegaard.FundamentalGroup
-public import TauCeti.LowDimTopology.Heegaard.LensSpace.Embedding
+import TauCeti.AlgebraicTopology.UniversalCover.LensSpace.FundamentalGroup
+import TauCeti.Geometry.Manifold.Instances.LensSpace
+import TauCeti.LowDimTopology.Heegaard.Clifford
+import TauCeti.LowDimTopology.Heegaard.FundamentalGroup
+import TauCeti.LowDimTopology.Heegaard.LensSpace.Embedding
 import TauCeti.Analysis.InnerProductSpace.PiL2
+public import TauCeti.LowDimTopology.Heegaard.Splitting
+public import TauCeti.AlgebraicTopology.UniversalCover.LensSpace.Basic
+import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
 
 /-!
 # The genus-one Heegaard splitting of a lens space

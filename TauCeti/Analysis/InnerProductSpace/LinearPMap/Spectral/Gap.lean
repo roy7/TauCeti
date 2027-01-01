@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 public import Mathlib.Analysis.CStarAlgebra.Spectrum
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectralMapping
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectralMapping
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
+import TauCeti.Analysis.Normed.Operator.Resolvent.LowerBound
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 
 /-!
 # Resolvents of self-adjoint partial linear maps across a spectral gap

@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
-public import TauCeti.Combinatorics.SimpleGraph.Copy
-public import TauCeti.Combinatorics.SimpleGraph.CycleGraph
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.GraphOrientation
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.MatrixRepresentation
+import TauCeti.Combinatorics.SimpleGraph.Copy
+import TauCeti.Combinatorics.SimpleGraph.CycleGraph
+import TauCeti.RepresentationTheory.Quiver.Preprojective.GraphOrientation
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.MatrixRepresentation
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Grading
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
+import TauCeti.LinearAlgebra.Matrix.Trace.CyclicQuotient
+import TauCeti.Data.Fin.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Nonzero cyclic classes from cycles in simple graphs

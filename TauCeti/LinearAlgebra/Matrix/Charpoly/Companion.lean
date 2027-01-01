@@ -23,6 +23,7 @@ import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.RingTheory.AdjoinRoot.Minpoly
 -- `TauCeti.Polynomial.monicOfCoeff`: the monic polynomial with prescribed lower coefficients.
 import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+import TauCeti.RingTheory.Polynomial.DegreeLT
 
 /-!
 # The companion matrix of a polynomial

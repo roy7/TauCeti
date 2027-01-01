@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.BasePointTranslation
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.EffectiveLocus.Translate
 public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Jacobian
@@ -15,6 +15,10 @@ import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
 import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.EffectiveLocus.Dimension
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.RepresentableBy
 import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+import Mathlib.AlgebraicGeometry.Morphisms.WeaklyEtale
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The theta divisor of a curve

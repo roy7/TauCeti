@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.LpSection.Action.HermitianSum
-public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.ArrowCongr
+import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.ArrowCongr
+import TauCeti.RepresentationTheory.Continuous.GraphSpace.ArrowCongr
+public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex
+public import TauCeti.LinearAlgebra.LinearPMap.ArrowCongr
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Equivariant operators between `L²` sections of orthogonal direct sums

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.Polynomial
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.Polynomial
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Character
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.DominantWeight
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.FullColumns.Divisibility
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.LeadingTerm
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.UpperTriangular.Basic
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.UpperTriangular.Invertible
+import Mathlib.RingTheory.PiTensorProduct
 
 /-!
 # Dual Weyl modules are the induced modules of `GLₙ`

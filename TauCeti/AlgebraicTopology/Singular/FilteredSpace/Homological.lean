@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Indexing
 public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Range
 import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+import TauCeti.Algebra.Homology.SpectralSequence.Comparison
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The homological spectral sequence of a filtered space

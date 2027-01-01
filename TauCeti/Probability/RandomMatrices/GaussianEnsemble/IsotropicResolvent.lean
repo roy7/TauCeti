@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Resolvent.Integrable
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Concentration
+import TauCeti.Analysis.Matrix.Resolvent.Integrable
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Concentration
 import TauCeti.Analysis.Matrix.Resolvent.Secular
 import TauCeti.Analysis.Matrix.Resolvent.Stability
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Unitary
@@ -15,6 +15,15 @@ import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
 import TauCeti.Probability.Concentration.Poincare.Gaussian.LogSobolev.AlmostSure
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Conjugation
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LargeDeviation
+public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Basic
+import TauCeti.Probability.Concentration.Poincare.Gaussian.LogSobolev.Multivariate
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
+public import TauCeti.Analysis.Matrix.Resolvent.NormalizedTrace
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Algebra.Order.Floor.Extended
 
 /-!
 # The isotropic resolvent of the GOE and GUE

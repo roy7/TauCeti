@@ -7,8 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.FiltrationParabolic
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge.Adjoint
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Weights
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Weights
+import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Representability
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Lie algebra of the parabolic of a Hodge filtration

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ChangeOfSigns
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ChangeOfSigns
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SignType
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 
 /-!
 # The change of signs permutes the orbits of marked triples

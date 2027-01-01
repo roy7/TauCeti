@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Density.PrincipalSymbol
+import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Density.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Density.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The density transpose of an elliptic operator is elliptic

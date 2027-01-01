@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.SetTheory.Cardinal.Regular
-public import TauCeti.SetTheory.Forcing.Antichain
+import TauCeti.SetTheory.Forcing.Antichain
 public import TauCeti.SetTheory.Forcing.ChainCondition
 public import TauCeti.SetTheory.Forcing.PName.Forces
-public import TauCeti.SetTheory.ZFC.PSet
+import TauCeti.SetTheory.ZFC.PSet
 
 /-!
 # The deciding antichain of a name forced into a ground set

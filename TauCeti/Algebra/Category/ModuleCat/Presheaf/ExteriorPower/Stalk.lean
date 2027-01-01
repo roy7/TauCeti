@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.Presheaf.ExteriorPower.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Stalk
-public import TauCeti.Topology.Sheaves.Stalks.FiniteFamilies
+import TauCeti.Topology.Sheaves.Stalks.FiniteFamilies
+import TauCeti.Algebra.Category.ModuleCat.ExteriorPower.RestrictScalars
 
 /-!
 # Exterior powers commute with stalks

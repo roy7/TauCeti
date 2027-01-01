@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Real.Basic
-public import TauCeti.LinearAlgebra.End.OrbitType.Realization
+import TauCeti.LinearAlgebra.End.OrbitType.Realization
 import Mathlib.Tactic.ComputeDegree
 import TauCeti.Algebra.Polynomial.XPow.SubC
+public import TauCeti.LinearAlgebra.End.OrbitType.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Which families of partitions are orbit types of matrices

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
 import TauCeti.LinearAlgebra.RootSystem.Base.RankOne
+import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+public import Mathlib.LinearAlgebra.RootSystem.Base
 
 /-!
 # The affine Weyl group in semisimple rank one

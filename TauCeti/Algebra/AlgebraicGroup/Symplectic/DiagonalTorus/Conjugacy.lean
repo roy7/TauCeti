@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Conjugacy
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.Maximal
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Conjugacy
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.Maximal
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Diagonal.Diagonalization
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.ClosedImmersion
+import TauCeti.Algebra.AlgebraicGroup.Torus.Conjugation
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
 
 /-!
 # Conjugating diagonalizable subgroups of `Sp₂ₘ` into the diagonal torus

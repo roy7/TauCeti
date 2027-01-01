@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.FrameClass
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PlaceProduct
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SignType
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SignType
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SignType.Eigenbasis
 
 /-!

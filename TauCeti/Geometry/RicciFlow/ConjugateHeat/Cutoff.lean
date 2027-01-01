@@ -5,11 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.ConjugateHeat.Basic
+import TauCeti.Geometry.RicciFlow.ConjugateHeat.Basic
 import TauCeti.Analysis.Calculus.Deriv.MeanValue
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.CompactSupport
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
+public import TauCeti.Geometry.RicciFlow.Equation
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 
 /-!
 # Conjugate heat and compact spatial cutoffs

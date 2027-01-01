@@ -8,8 +8,9 @@ module
 public import Mathlib.RingTheory.PowerSeries.Derivative
 public import Mathlib.RingTheory.PowerSeries.Order
 public import Mathlib.RingTheory.PowerSeries.Trunc
-public import TauCeti.RingTheory.MvPowerSeries.Inverse
+import TauCeti.RingTheory.MvPowerSeries.Inverse
 import Mathlib.Algebra.Ring.Identities
+public import Mathlib.RingTheory.PowerSeries.Inverse
 
 /-!
 # Truncations and finite expansions of power series

@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Basic
-public import TauCeti.Geometry.Manifold.Complex.EulerClass
-public import TauCeti.Topology.VectorBundle.Conjugate
+import TauCeti.Geometry.Manifold.Complex.EulerClass
+import TauCeti.Topology.VectorBundle.Conjugate
 import TauCeti.Topology.VectorBundle.Orientation.Complex.Conjugate
 import TauCeti.Topology.VectorBundle.Orientation.Complex.DisjointZeros
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Generic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.RestrictScalars
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern class of the bundle of `(0,1)`-forms on a Riemann surface

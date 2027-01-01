@@ -10,6 +10,8 @@ public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdor
 public import TauCeti.Topology.MetricSpace.DistanceMatrix
 import TauCeti.MeasureTheory.Constructions.Pi.ApproximateDomination
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.LowerBounds
+public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov
+import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
 
 /-!
 # The law of the distances between sampled points

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.IsManifold.Basic
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Divisor
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.Divisor
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.SmoothChart
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.SymmetricPower
 import TauCeti.Analysis.PDE.Vortex.FramedGauge.SobolevOrder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The atlas and the divisor of the Sobolev moduli of framed plane vortices

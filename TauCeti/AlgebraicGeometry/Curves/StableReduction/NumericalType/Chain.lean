@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.ProperSubgraph
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.ProperSubgraph
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Topology
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Data.Fintype.Card.LT
@@ -13,6 +13,8 @@ import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.IntersectionForm
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Chains of `(-2)`-indices of arbitrary length

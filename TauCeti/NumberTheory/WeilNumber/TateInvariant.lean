@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RamificationInertia.Ramification
-public import TauCeti.NumberTheory.WeilNumber.Norm
-public import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+import TauCeti.NumberTheory.WeilNumber.Norm
+import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 
 import Mathlib.Data.Nat.Factorization.PrimePow
 import Mathlib.RingTheory.DedekindDomain.Factorization
@@ -15,6 +15,9 @@ import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.RamificationInertia.Basic
 import TauCeti.RingTheory.RamificationInertia.Bijective
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
+public import TauCeti.NumberTheory.WeilNumber.Basic
+public import Mathlib.RingTheory.RamificationInertia.Inertia
 
 /-!
 # Tate's local invariants of a Weil number

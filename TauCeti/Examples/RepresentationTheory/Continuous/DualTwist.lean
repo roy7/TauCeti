@@ -9,6 +9,7 @@ import Mathlib.Data.ZMod.Defs
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 import Mathlib.LinearAlgebra.Matrix.Notation
 import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Operations
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Examples: contragredients of character lines and the inverse transpose

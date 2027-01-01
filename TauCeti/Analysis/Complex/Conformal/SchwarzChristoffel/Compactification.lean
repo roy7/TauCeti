@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Boundary
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Basic
-public import TauCeti.Topology.JordanCurve.OnePoint
+import TauCeti.Topology.JordanCurve.OnePoint
 -- Non-public: the fibre-sum bound is used only to spread integrability off the prevertices.
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
+public import TauCeti.Topology.JordanCurve.Basic
+public import Mathlib.Topology.Compactification.OnePoint.Basic
 
 /-!
 # The compactified Schwarz--Christoffel boundary

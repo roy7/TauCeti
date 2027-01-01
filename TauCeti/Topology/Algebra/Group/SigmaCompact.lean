@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Group.Subgroup.Pointwise
 public import Mathlib.Topology.Algebra.Group.Pointwise
 public import Mathlib.Topology.Algebra.Group.Quotient
-public import TauCeti.Topology.Compactness.Compact
+import TauCeti.Topology.Compactness.Compact
 
 /-!
 # σ-compact subgroups of topological groups

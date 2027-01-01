@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Descent
-public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
-public import TauCeti.Analysis.Complex.Fuchsian.Ramification
+import TauCeti.Analysis.Complex.Fuchsian.Descent
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
+import TauCeti.Analysis.Complex.Fuchsian.Ramification
 public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
-public import TauCeti.Analysis.Complex.UpperHalfPlane.LocalMultiplicity
+import TauCeti.Analysis.Complex.UpperHalfPlane.LocalMultiplicity
+public import TauCeti.Analysis.Complex.Fuchsian.CoarseQuotient
+public import TauCeti.Analysis.Complex.Fuchsian.ProperAction
+public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+public import TauCeti.Analysis.Complex.RiemannSurface.LocalMultiplicity
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # The modular invariant on the level-one quotient

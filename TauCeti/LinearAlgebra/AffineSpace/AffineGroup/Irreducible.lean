@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.RepresentationTheory.Irreducible
-public import TauCeti.LinearAlgebra.AffineSpace.AffineGroup.Subgroups
+import TauCeti.LinearAlgebra.AffineSpace.AffineGroup.Subgroups
 import TauCeti.RepresentationTheory.Subrepresentation
+public import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+public import Mathlib.GroupTheory.GroupAction.Primitive
 
 /-!
 # Primitive groups of affine maps and irreducible groups of linear maps

@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Basic
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.FlatBoundary.Corrector
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Basic
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.FlatBoundary.Corrector
 import TauCeti.Analysis.Normed.Module.Ball.Retraction
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Reflection
 import TauCeti.Analysis.PDE.Perron.Poisson
+import TauCeti.Analysis.InnerProductSpace.Euclidean.CoordinateHyperplane
+import TauCeti.Analysis.Holder.HalfSpace.Basic
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Topology.MetricSpace.Holder
 /-!
 # Schauder regularity up to a flat boundary for Poisson's equation
 

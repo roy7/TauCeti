@@ -14,6 +14,7 @@ import TauCeti.RingTheory.MvPolynomial.Symmetric.Discriminant
 import TauCeti.RingTheory.MvPolynomial.Symmetric.JackLaplaceBeltrami.Alternant
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Schur polynomials are eigenfunctions of the Laplace–Beltrami operator at `α = 1`

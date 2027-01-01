@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Degeneracy
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Degeneracy
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
+public import TauCeti.NumberTheory.ModularForms.Degeneracy
 
 /-!
 # `U_q` on the image of the two degeneracy maps

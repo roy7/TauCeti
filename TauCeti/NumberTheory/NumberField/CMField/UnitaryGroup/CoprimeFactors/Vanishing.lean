@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Cuspidal
-public import TauCeti.RepresentationTheory.Smooth.CompactSupport
+import TauCeti.RepresentationTheory.Smooth.CompactSupport
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Idempotent.Iwasawa
@@ -27,6 +27,11 @@ import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.ValuationSubring
 import TauCeti.Topology.Instances.Matrix
 import TauCeti.Topology.LocallyConstant.CompactSupport.Eval
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.Topology.Algebra.ValuationSubring
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import TauCeti.Algebra.Group.Submonoid.Units
 
 /-!
 # Vanishing of invariant distributions on classes with coprime factors at a split place

@@ -9,6 +9,8 @@ public import TauCeti.Probability.Approximation.Poisson.ChenStein
 public import TauCeti.Probability.MarkovChain.Examples.TwoState
 import TauCeti.MeasureTheory.Measure.TotalVariation.Countable
 import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.MeasureTheory.Measure.Bool
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Three steps of a two-state Markov chain and the Poisson law

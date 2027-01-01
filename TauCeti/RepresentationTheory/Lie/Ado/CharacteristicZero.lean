@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.LeviDecomposition.Solvable
-public import TauCeti.Algebra.Lie.Prod
-public import TauCeti.RepresentationTheory.Lie.Abelian
+import TauCeti.Algebra.Lie.LeviDecomposition.Solvable
+import TauCeti.Algebra.Lie.Prod
+import TauCeti.RepresentationTheory.Lie.Abelian
 import TauCeti.RepresentationTheory.Lie.AdNilpotent
-public import TauCeti.RepresentationTheory.Lie.EnvelopingExtension.Nilrepresentation
+import TauCeti.RepresentationTheory.Lie.EnvelopingExtension.Nilrepresentation
 import TauCeti.LinearAlgebra.End.Prod
+import TauCeti.Algebra.Lie.Derivation.Solvable
+import TauCeti.Algebra.Lie.NilpotentExtension
+public import TauCeti.Algebra.Lie.Nilradical
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Ado's theorem in characteristic zero

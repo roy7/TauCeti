@@ -10,6 +10,8 @@ public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Basic
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
 import TauCeti.NumberTheory.NumberField.Discriminant.Basic
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
 
 /-!
 # The functional equation of the continued Dedekind zeta function

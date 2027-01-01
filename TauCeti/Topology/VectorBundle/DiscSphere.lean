@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 public import Mathlib.Topology.OpenPartialHomeomorph.Basic
 import TauCeti.Topology.FiberBundle.Prod
+public import Mathlib.Topology.VectorBundle.Riemannian
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Closed fibre discs and the frontier of their images

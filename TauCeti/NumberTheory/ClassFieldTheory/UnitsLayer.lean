@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Norm
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Norm
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.GroundNorm
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.NormLimitation
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.NormLimitation
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Units
 public import TauCeti.RingTheory.Norm.Units
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ClassFormation
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The layer of a finite Galois extension in the formation of units

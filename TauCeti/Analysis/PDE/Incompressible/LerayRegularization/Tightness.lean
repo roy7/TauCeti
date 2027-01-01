@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.LerayRegularization.Bounds
+import TauCeti.Analysis.PDE.Incompressible.LerayRegularization.Bounds
 public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Sobolev
 public import TauCeti.MeasureTheory.Function.Lp.TailWeight
 import TauCeti.Analysis.Normed.Operator.Banach
@@ -21,6 +21,9 @@ import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Lp.HilbertSchmidt
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+public import TauCeti.Analysis.PDE.Incompressible.LerayRegularization.Solution
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Spatial tightness of Leray's regularized solutions

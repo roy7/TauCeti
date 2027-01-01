@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.Combinatorics.Enumerative.Partition.Multiplicity
+import TauCeti.Combinatorics.Enumerative.Partition.Multiplicity
 import Mathlib.Basic.Finite.Sigma
 import TauCeti.Data.Finsupp.MapRange
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.Data.Finsupp.Weight.Curry
+import TauCeti.Combinatorics.Enumerative.Partition.Basic
+public import Mathlib.Data.Finsupp.Weight
+public import Mathlib.Combinatorics.Enumerative.Partition.Basic
 
 /-!
 # Finitely supported families of partitions

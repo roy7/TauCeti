@@ -9,7 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.l2Space
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Schrodinger.Inverse
 public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Schrodinger.Spectrum
-public import TauCeti.LinearAlgebra.BilinearForm.NegativeIndex
+import TauCeti.LinearAlgebra.BilinearForm.NegativeIndex
 import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Index
 import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.SuccessiveMinima
 import TauCeti.Analysis.InnerProductSpace.Variational.Form.Index
@@ -18,6 +18,7 @@ import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Rellich
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Schrodinger.Rayleigh
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.InfiniteDimensional
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Spectrum and Morse index of a Schrödinger operator on a closed manifold

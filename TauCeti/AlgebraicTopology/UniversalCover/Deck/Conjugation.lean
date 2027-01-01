@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Basic
+public import Mathlib.Topology.Covering.Deck
 
 /-!
 # Conjugating deck transformations

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Complex.AutSeminorm
 public import TauCeti.LinearAlgebra.Finsupp.BoundedCombination
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The integral vacuum and vacuum combinations

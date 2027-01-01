@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.CoaugmentedBar
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Completed.LengthBound
+import TauCeti.LinearAlgebra.TensorCoalgebra.Completed.LengthBound
+public import TauCeti.LinearAlgebra.TensorCoalgebra.Completed.Map
 
 /-!
 # Completing finite-arity bar differentials

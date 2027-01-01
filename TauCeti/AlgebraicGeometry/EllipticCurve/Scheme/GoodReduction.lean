@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.AbelianScheme
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.AbelianScheme
 public import TauCeti.AlgebraicGeometry.GoodReduction.AbelianVariety
 
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.AbelianVariety
 
 /-!
 # Good reduction and smoothness of the projective integral model

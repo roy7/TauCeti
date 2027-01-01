@@ -5,10 +5,12 @@ Authors: Tau Ceti
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.L0.Complete
+import TauCeti.MeasureTheory.Function.L0.Complete
 import Mathlib.MeasureTheory.Measure.WithDensityFinite
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
+import TauCeti.MeasureTheory.Function.L0.Convergence
+public import TauCeti.MeasureTheory.Function.L0.Basic
 
 /-!
 # Local convergence in measure on σ-finite measure spaces

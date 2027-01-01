@@ -18,6 +18,7 @@ import TauCeti.RepresentationTheory.Homological.GroupHomology.BlockTriangular
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.ProjectiveLine.Basic
 import TauCeti.RepresentationTheory.Homological.GroupHomology.InhomogeneousChains
 import TauCeti.RepresentationTheory.Homological.GroupHomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
 
 /-!
 # The boundary of the Bloch group through the bar complex of `GL₂`

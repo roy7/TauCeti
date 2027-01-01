@@ -5,8 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Degree.Global
+import TauCeti.Geometry.Manifold.Degree.Global
 public import TauCeti.Geometry.Manifold.Orientation.Quotient
+public import TauCeti.Geometry.Manifold.Degree.Basic
+import TauCeti.Geometry.Manifold.Instances.Quotient
 
 /-!
 # Degree of an orbit projection

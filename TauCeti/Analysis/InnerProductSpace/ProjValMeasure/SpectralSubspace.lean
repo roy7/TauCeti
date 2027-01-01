@@ -13,6 +13,8 @@ import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
 import TauCeti.MeasureTheory.Measure.Decomposition.Lebesgue
 import TauCeti.MeasureTheory.Measure.Decomposition.NullPart
 import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralType
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Null
 
 /-!
 # The pure point, absolutely continuous and singular continuous subspaces

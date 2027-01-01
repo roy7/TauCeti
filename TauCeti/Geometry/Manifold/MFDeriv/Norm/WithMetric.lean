@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.MFDeriv.Norm.Comparison
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Comparison
+import TauCeti.Geometry.Manifold.MFDeriv.Norm.Comparison
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Comparison
 import TauCeti.Geometry.Manifold.Measure.Chart.MeasurableMFDeriv.Norm
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.WithMetric
+public import TauCeti.Geometry.Manifold.Measure.Chart.MeasurableMFDeriv
+public import TauCeti.Geometry.Manifold.MFDeriv.Norm
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 
 /-!
 # Differential norms for comparable Riemannian metrics

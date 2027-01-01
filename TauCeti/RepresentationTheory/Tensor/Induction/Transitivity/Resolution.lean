@@ -7,8 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.Resolution
 public import TauCeti.RepresentationTheory.Tensor.Induction.Transitivity.Discrete
-public import TauCeti.RepresentationTheory.Tensor.Induction.Transitivity.Differential
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.ChangeOfGroup
+import TauCeti.RepresentationTheory.Tensor.Induction.Transitivity.Differential
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.ChangeOfGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Transitivity of the norm of a cocycle on tensor-induced resolutions

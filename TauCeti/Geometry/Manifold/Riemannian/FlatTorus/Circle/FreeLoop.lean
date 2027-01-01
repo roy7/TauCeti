@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Circle.Cut
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.HomotopyClass
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.HomotopyClass
 public import TauCeti.Topology.PathSpace.Moore.Comparison.FreeLoop
 import TauCeti.AlgebraicTopology.UniversalCover.Torus.LoopSpace
 import TauCeti.Topology.Covering.Convex
 import TauCeti.Topology.PathSpace.Moore.Covering
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Broken
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Topology.PathComponent
 
 /-!
 # The free loop space of the flat circle from its broken-geodesic approximation

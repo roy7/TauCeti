@@ -5,8 +5,9 @@ Authors: Wentao Li
 -/
 module
 public import Mathlib.RingTheory.QuadraticAlgebra
-public import TauCeti.RingTheory.Etale.Discriminant
+import TauCeti.RingTheory.Etale.Discriminant
 import Mathlib.Algebra.QuadraticAlgebra.IsQuadraticExtension
+public import Mathlib.RingTheory.Etale.Basic
 
 /-!
 # Quadratic étale algebras

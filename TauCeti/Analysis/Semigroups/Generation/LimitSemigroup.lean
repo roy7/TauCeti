@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Generation.Yosida.Basic
+import TauCeti.Analysis.Semigroups.Generation.Yosida.Basic
 import TauCeti.Analysis.Normed.Operator.Exponential
 import TauCeti.Topology.Order.Interval.Basic
 import Mathlib.Topology.UniformSpace.UniformApproximation
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.Yosida
+public import TauCeti.Analysis.Semigroups.Dissipative.Basic
+import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Limits of Yosida semigroups

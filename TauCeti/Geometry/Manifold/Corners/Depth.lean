@@ -9,8 +9,8 @@ public import Mathlib.Analysis.Calculus.LocalExtr.Basic
 public import Mathlib.Analysis.LocallyConvex.Separation
 public import Mathlib.Geometry.Manifold.Instances.Real
 public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
-public import TauCeti.Analysis.Calculus.TangentCone.Basic
-public import TauCeti.Analysis.Calculus.TangentCone.Prod
+import TauCeti.Analysis.Calculus.TangentCone.Basic
+import TauCeti.Analysis.Calculus.TangentCone.Prod
 
 /-!
 # The depth of a point of a manifold with corners

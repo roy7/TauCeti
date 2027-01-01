@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Composition
+import TauCeti.Geometry.Diffeomorphism.Composition
 public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
-public import TauCeti.Geometry.Diffeomorphism.Inversion
+import TauCeti.Geometry.Diffeomorphism.Inversion
+import TauCeti.Topology.Homeomorph.Family
+public import TauCeti.Geometry.Diffeomorphism.Topology
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Diffeomorphisms supported in a fixed compact set

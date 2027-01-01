@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Transport
-public import TauCeti.Algebra.Coalgebra.Graded.Basic
-public import TauCeti.RingTheory.GradedAlgebra.TensorProduct
+import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Transport
+import TauCeti.Algebra.Coalgebra.Graded.Basic
+import TauCeti.RingTheory.GradedAlgebra.TensorProduct
+public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
+public import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Handle
+public import Mathlib.RingTheory.Coalgebra.TensorProduct
+public import Mathlib.RingTheory.GradedAlgebra.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Graded Frobenius coalgebras

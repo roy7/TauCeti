@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.AlmostSplit.Irreducible.Basic
-public import TauCeti.CategoryTheory.AlmostSplit.Minimal
+import TauCeti.CategoryTheory.AlmostSplit.Irreducible.Basic
+import TauCeti.CategoryTheory.AlmostSplit.Minimal
+public import TauCeti.CategoryTheory.AlmostSplit.Sequence
 
 /-!
 # Irreducible components of almost-split sequences

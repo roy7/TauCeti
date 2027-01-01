@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.Nullstellensatz
 public import TauCeti.RingTheory.Ideal.RealRadical
 import TauCeti.Geometry.RealAlgebraic.ArtinLang
 import TauCeti.RingTheory.Nullstellensatz
+import TauCeti.Algebra.Order.Ring.Ordering.Semireal
 
 /-!
 # The real Nullstellensatz

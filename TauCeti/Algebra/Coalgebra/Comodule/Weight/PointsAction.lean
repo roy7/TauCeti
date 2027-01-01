@@ -8,13 +8,17 @@ module
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
 public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
-public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Decomposition
-public import TauCeti.Algebra.Coalgebra.Comodule.Weight.ScalarAut
+import TauCeti.Algebra.Coalgebra.Comodule.Weight.Decomposition
+import TauCeti.Algebra.Coalgebra.Comodule.Weight.ScalarAut
 public import TauCeti.Algebra.Coalgebra.GroupLike.ScalarAut
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
-public import TauCeti.Algebra.Bialgebra.GroupLike.ScalarTower
+import TauCeti.Algebra.Bialgebra.GroupLike.ScalarTower
 import TauCeti.Algebra.Coalgebra.Comodule.Weight.BaseChange
 import TauCeti.RingTheory.TensorProduct.LiftEquiv
+public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Space
+public import TauCeti.Algebra.Coalgebra.Subcoalgebra.GroupLike
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Point actions on weight spaces and character values

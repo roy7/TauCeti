@@ -10,6 +10,7 @@ public import Mathlib.InformationTheory.Hamming
 public import TauCeti.Analysis.Normed.Group.ConjInvariant
 import TauCeti.Algebra.Group.Basic
 import TauCeti.GroupTheory.Perm.Basic
+public import Mathlib.GroupTheory.Perm.Support.Finset.Basic
 
 /-!
 # The moved-point norm on finite permutation groups

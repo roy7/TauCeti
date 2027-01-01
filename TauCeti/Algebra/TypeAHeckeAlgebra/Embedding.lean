@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Basis
-public import TauCeti.GroupTheory.Coxeter.Restriction
-public import TauCeti.GroupTheory.Perm.Coxeter
+import TauCeti.Algebra.TypeAHeckeAlgebra.Basis
+import TauCeti.GroupTheory.Coxeter.Restriction
+import TauCeti.GroupTheory.Perm.Coxeter
+public import TauCeti.Algebra.TypeAHeckeAlgebra.ReducedWord
+public import TauCeti.GroupTheory.Coxeter.Hecke.Operator
+public import TauCeti.GroupTheory.Coxeter.Basic
+public import TauCeti.GroupTheory.Coxeter.Matrix
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
+public import Mathlib.LinearAlgebra.FreeModule.Basic
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # The finite type-A Hecke algebras embed in the infinite one

@@ -14,6 +14,8 @@ import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.NormalCoordinate
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Regularity
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Nondegenerate pseudoholomorphic tori are isolated

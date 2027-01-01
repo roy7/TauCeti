@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SetTheory.HereditarilyLT
+import TauCeti.ModelTheory.SetTheory.HereditarilyLT
 import Mathlib.SetTheory.Cardinal.Continuum
+public import TauCeti.SetTheory.ZFC.HereditarilyLT
+import TauCeti.SetTheory.ZFC.VonNeumann
+import TauCeti.SetTheory.ZFC.Cardinal
+public import TauCeti.ModelTheory.SetTheory.Function
+import TauCeti.SetTheory.ZFC.Ordinal
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Examples: natural models `V_ λ` and `H_ κ`

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.InfiniteResidueField
+import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.InfiniteResidueField
 import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.TensorProduct.Sections
 import TauCeti.CategoryTheory.Thin
 import TauCeti.Topology.Sheaves.Presheaf
+public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
 
 /-!
 # The base-point-free pencil trick

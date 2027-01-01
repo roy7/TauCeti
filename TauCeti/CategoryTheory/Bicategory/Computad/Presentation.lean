@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Bicategory.Computad.Linear
 public import TauCeti.CategoryTheory.Bicategory.Linear.TwoIdeal.Quotient
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 
 /-!
 # Strict linear 2-categories presented by generators and relations

@@ -6,8 +6,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Radius.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Distance
-public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Distance
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+public import Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic
 
 /-!
 # Intrinsic distance on a round sphere of positive radius

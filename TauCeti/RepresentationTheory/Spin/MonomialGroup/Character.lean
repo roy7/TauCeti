@@ -7,12 +7,15 @@ module
 
 public import Mathlib.GroupTheory.FiniteAbelian.Duality
 public import TauCeti.LinearAlgebra.CliffordAlgebra.MonomialGroup.Basic
-public import TauCeti.RepresentationTheory.Induction.Restriction
+import TauCeti.RepresentationTheory.Induction.Restriction
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
-public import TauCeti.RepresentationTheory.Spin.MonomialGroup.Spinor
+import TauCeti.RepresentationTheory.Spin.MonomialGroup.Spinor
 -- Non-public: `TauCeti.instHasEnoughRootsOfUnityTwo` supplies the square roots of unity of a
 -- field in which `2` is invertible.
 import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.RepresentationTheory.Irreducible
+public import Mathlib.FieldTheory.IsSepClosed
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The characters of the group of signed monomials on which `ε` acts trivially

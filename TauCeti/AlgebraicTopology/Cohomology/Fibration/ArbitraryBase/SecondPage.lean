@@ -9,7 +9,8 @@ public import TauCeti.AlgebraicTopology.Cohomology.Fibration.ArbitraryBase
 public import TauCeti.AlgebraicTopology.Cohomology.Fibration.BaseRow
 public import TauCeti.AlgebraicTopology.Cohomology.Fibration.FiberComponents.LocalCoefficients
 public import TauCeti.AlgebraicTopology.Cohomology.Fibration.ZeroColumn.LocalCoefficients
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Cohomology.WeakHomotopyEquivalence
 
 /-!
 # The second page of the cohomological Serre spectral sequence over an arbitrary base

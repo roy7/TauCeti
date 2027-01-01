@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.Rescale
-public import TauCeti.LinearAlgebra.Matrix.SemilinearMap
+import TauCeti.LinearAlgebra.Matrix.SemilinearMap
+public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
 
 /-!
 # Laurent expansion and iterates of semilinear germ matrices

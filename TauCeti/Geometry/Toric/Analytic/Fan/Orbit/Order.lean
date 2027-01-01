@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Specialization
 public import TauCeti.Geometry.Toric.Analytic.Fan.Orbit.Basic
-public import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # The orbit–cone correspondence as an order isomorphism

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.ConditionalLabelEntropy
+import TauCeti.InformationTheory.ConditionalLabelEntropy
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!

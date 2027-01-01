@@ -13,6 +13,7 @@ import TauCeti.Analysis.InnerProductSpace.QuadraticForm.TwoVector
 import Mathlib.Analysis.Calculus.Deriv.ZPow
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import Mathlib.Analysis.Calculus.MeanValue
+import TauCeti.Analysis.InnerProductSpace.NormPow
 
 /-!
 # Radial reduction of central-force motion

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SecondOrderArithmetic.Coding.Sequence.Construction
+import TauCeti.SecondOrderArithmetic.Coding.Sequence.Construction
+public import TauCeti.SecondOrderArithmetic.Coding.Sequence.Basic
+import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
 
 /-!
 # Total coded sequences and constant finite sequence codes in models of `RCA₀`

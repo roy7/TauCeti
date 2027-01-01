@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Quotient
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Quotient
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.RelationModule.Basic
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Basic
-public import TauCeti.Topology.Algebra.GroupExtension.Comparison
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Basic
+import TauCeti.Topology.Algebra.GroupExtension.Comparison
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Extension
+public import TauCeti.Topology.Algebra.GroupExtension.Cohomology
 
 /-!
 # Free class-module extensions over their presented quotient

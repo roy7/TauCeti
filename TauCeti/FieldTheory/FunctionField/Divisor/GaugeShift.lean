@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Divisor.RatFunc
+import TauCeti.FieldTheory.FunctionField.Divisor.RatFunc
 public import TauCeti.LinearAlgebra.Matrix.Polynomial.GaugeShift.Basic
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Roots
+public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
+public import TauCeti.LinearAlgebra.Matrix.Charpoly.RatFunc
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Determinant divisors of the right-factor gauge

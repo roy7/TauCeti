@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.AlmostComplexType
-public import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus
-public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus
+import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.AlmostComplex
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The circle and time forms of a symplectic suspension

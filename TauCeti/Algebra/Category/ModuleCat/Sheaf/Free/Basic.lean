@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Category.ModuleCat.Presheaf.OfCommRing
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Free
 public import Mathlib.LinearAlgebra.StdBasis
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Biproducts
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Defs
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Defs
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Monoidal
 
 /-!

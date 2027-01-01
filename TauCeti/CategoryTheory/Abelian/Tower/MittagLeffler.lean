@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Replete
+import TauCeti.CategoryTheory.Abelian.Replete
 public import TauCeti.CategoryTheory.Abelian.Tower.SixTerm
-public import TauCeti.CategoryTheory.Functor.StableImageSubtower
+import TauCeti.CategoryTheory.Functor.StableImageSubtower
+public import TauCeti.CategoryTheory.Functor.MittagLefflerTower
+public import TauCeti.CategoryTheory.Limits.Replete
 
 /-!
 # `lim¹` of Mittag–Leffler towers in a replete abelian category

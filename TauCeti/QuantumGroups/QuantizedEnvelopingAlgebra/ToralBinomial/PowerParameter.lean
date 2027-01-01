@@ -6,9 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.ToralBinomial.Straightening
-public import TauCeti.Algebra.Polynomial.Laurent.Parity
-public import TauCeti.LinearAlgebra.Span.NatIndexed
-public import TauCeti.Data.ZMod.Two
+import TauCeti.Algebra.Polynomial.Laurent.Parity
+import TauCeti.LinearAlgebra.Span.NatIndexed
+import TauCeti.Data.ZMod.Two
+import TauCeti.Algebra.MonoidAlgebra.Grading
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
+public import Mathlib.Algebra.MonoidAlgebra.Grading
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Toral binomials in a power of the parameter

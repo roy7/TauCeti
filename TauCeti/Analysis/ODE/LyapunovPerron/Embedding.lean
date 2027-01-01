@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.LyapunovPerron.Local
-public import TauCeti.Topology.Algebra.Module.ProjectionGraph
-public import TauCeti.Topology.Homeomorph.SetCongr
+import TauCeti.Topology.Algebra.Module.ProjectionGraph
+import TauCeti.Topology.Homeomorph.SetCongr
 
 /-!
 # Embedded local Lyapunov--Perron graphs

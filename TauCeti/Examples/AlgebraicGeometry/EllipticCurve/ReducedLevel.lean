@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ReducedLevel
 import Mathlib.Tactic.Simproc.Factors
 import Mathlib.Data.Nat.Squarefree
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Examples of the reduced level `M₀`

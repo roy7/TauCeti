@@ -15,6 +15,7 @@ import TauCeti.Analysis.SpecialFunctions.QPochhammer
 import TauCeti.Combinatorics.Enumerative.Pentagonal.PowerSeries
 import TauCeti.Data.Nat.Cast.Order.Field
 import TauCeti.RingTheory.PowerSeries.Radius
+import TauCeti.Analysis.Normed.Ring.Basic
 
 /-!
 # The Euler function: real values and Taylor series

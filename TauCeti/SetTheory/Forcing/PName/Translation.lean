@@ -7,8 +7,9 @@ module
 
 public import TauCeti.SetTheory.Forcing.BName.Truth
 public import TauCeti.SetTheory.Forcing.PName
-public import TauCeti.SetTheory.Forcing.RegularCompletion.Antichain
-public import TauCeti.SetTheory.Forcing.RegularCompletion.Filter
+import TauCeti.SetTheory.Forcing.RegularCompletion.Antichain
+import TauCeti.SetTheory.Forcing.RegularCompletion.Filter
+public import TauCeti.SetTheory.Forcing.RegularCompletion
 
 /-!
 # Translating Boolean-weighted names into poset names

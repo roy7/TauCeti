@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
 
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RegularLevel
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Kirillov–Kostant–Souriau form and the Lie–Poisson structure

@@ -7,15 +7,16 @@ module
 
 public import Mathlib.RepresentationTheory.Character
 public import Mathlib.RepresentationTheory.Semisimple
-public import TauCeti.RepresentationTheory.AsModule
-public import TauCeti.RepresentationTheory.Character.Basic
-public import TauCeti.RepresentationTheory.Subrepresentation
-public import TauCeti.RingTheory.Semisimple.Multiplicity
-public import TauCeti.RingTheory.Semisimple.Trace.Basic
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RingTheory.Semisimple.Multiplicity
+import TauCeti.RingTheory.Semisimple.Trace.Basic
 import TauCeti.RingTheory.Semisimple.HomDimension
 -- Non-public: used only inside the proofs about the image of `k[G]`.
 import TauCeti.RingTheory.SimpleModule.Basic
 import TauCeti.RingTheory.SimpleModule.Subalgebra
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Semisimple representations are determined by their characters

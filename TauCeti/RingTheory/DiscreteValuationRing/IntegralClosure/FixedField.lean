@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
-public import TauCeti.RingTheory.IntegralClosure.FixedField
+import TauCeti.RingTheory.IntegralClosure.FixedField
 import TauCeti.RingTheory.DiscreteValuationRing.Invariant
+public import Mathlib.FieldTheory.Galois.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Discrete valuation ring instances for integral closures in Galois fixed fields

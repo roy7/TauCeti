@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Image
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.NeTwo
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Odd.Image
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Endpoint
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Twisted
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.UnitsPlusMinus
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Image
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.NeTwo
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Odd.Image
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Endpoint
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Twisted
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.UnitsPlusMinus
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Criterion
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.QInvariant
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Uniqueness of Demushkin groups

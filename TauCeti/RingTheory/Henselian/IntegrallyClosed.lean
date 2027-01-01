@@ -14,6 +14,8 @@ public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
 import Mathlib.Algebra.Polynomial.Lifts
 import Mathlib.RingTheory.Valuation.Integral
 import TauCeti.RingTheory.Polynomial.Monic.Irreducible
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Integrally closed local domains with separably closed fraction field

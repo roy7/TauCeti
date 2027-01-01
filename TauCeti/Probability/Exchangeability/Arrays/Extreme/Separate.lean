@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.Extreme.Basic
-public import TauCeti.Probability.Exchangeability.Arrays.AldousHoover.Decomposition
+import TauCeti.Probability.Exchangeability.Arrays.Extreme.Basic
+import TauCeti.Probability.Exchangeability.Arrays.AldousHoover.Decomposition
+import TauCeti.Probability.Exchangeability.Arrays.Ergodic
+public import TauCeti.Probability.Exchangeability.Arrays.Dissociated
+public import TauCeti.Probability.Process.Array.FinitaryAction
+public import TauCeti.MeasureTheory.Group.ErgodicExtreme
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!
 # Extreme separately exchangeable array laws

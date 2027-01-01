@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Beurling.Lp
+import TauCeti.Analysis.Complex.Wirtinger.Beurling.Lp
 public import TauCeti.Analysis.Complex.Wirtinger.Lp
-public import TauCeti.Analysis.Sobolev.GraphStep.Coordinates
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Local
-public import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
+import TauCeti.Analysis.Sobolev.GraphStep.Coordinates
+import TauCeti.Analysis.Sobolev.WeakDeriv.Local
+import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
 public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
-public import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 public import TauCeti.Analysis.Complex.Wirtinger.Beurling.FiniteDimensional
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import TauCeti.Analysis.Complex.Pompeiu.Lp
+public import TauCeti.Analysis.Complex.Pompeiu.Basic
+import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
+public import TauCeti.Analysis.Sobolev.GraphStep.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cauchy and Beurling operators in finite-dimensional complex norms

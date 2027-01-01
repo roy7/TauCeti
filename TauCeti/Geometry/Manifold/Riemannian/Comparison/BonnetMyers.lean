@@ -5,7 +5,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
 public import Mathlib.Topology.MetricSpace.Bounded
 import TauCeti.Analysis.InnerProductSpace.Projection.Trace
@@ -13,6 +13,12 @@ import TauCeti.Analysis.SpecialFunctions.Integrals.Trigonometric.Squares
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Variation
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ParallelFrame
 import TauCeti.Geometry.Manifold.Riemannian.SecondVariation.Length
+import TauCeti.Geometry.Manifold.Riemannian.IndexForm.Normal
+import TauCeti.Geometry.Manifold.Riemannian.ArcLength
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 
 /-!
 # The Bonnet–Myers comparison theorem

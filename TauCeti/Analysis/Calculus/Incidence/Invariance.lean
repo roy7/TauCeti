@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Calculus.Incidence.Basic
 import Mathlib.Topology.Algebra.Module.Equiv.Prod
 import TauCeti.Analysis.Calculus.FDeriv.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Invariance of incidence regularity under coordinate changes

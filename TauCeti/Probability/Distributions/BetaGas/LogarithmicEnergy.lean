@@ -25,6 +25,7 @@ import TauCeti.MeasureTheory.Measure.Prod.Diagonal
 import TauCeti.Probability.ConditionalProbability
 import TauCeti.Topology.Compactness.Normed
 import TauCeti.Topology.Instances.EReal
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Logarithmic energy on the real line

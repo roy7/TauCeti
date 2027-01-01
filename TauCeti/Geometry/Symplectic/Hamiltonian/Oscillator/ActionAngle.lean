@@ -9,9 +9,10 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.Oscillator.Basic
 public import Mathlib.Analysis.SpecialFunctions.Complex.Arg
 public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 public import Mathlib.Analysis.SpecialFunctions.Sqrt
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.LinearAlgebra.BilinearForm.Isometry
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Action–angle coordinates of the harmonic oscillator

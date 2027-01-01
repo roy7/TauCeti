@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DedekindDomain.IntegralClosure
-public import TauCeti.FieldTheory.FunctionField.Place.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Filtration
-public import TauCeti.FieldTheory.FunctionField.Place.Map
+import TauCeti.FieldTheory.FunctionField.Place.Map
 public import TauCeti.RingTheory.Valuation.Discrete.Normalize
 -- Proof-only: modules over a field are torsion-free.
 import Mathlib.Algebra.Module.Torsion.Field
@@ -16,6 +16,7 @@ import Mathlib.Algebra.Module.Torsion.Field
 import TauCeti.RingTheory.Valuation.NontrivialComap
 -- Proof-only: a surjective valuation is nontrivial.
 import TauCeti.RingTheory.Valuation.Surjective
+import TauCeti.RingTheory.Valuation.IsTrivialOn
 
 /-!
 # Extensions of places: restriction, the ramification index, and the local model

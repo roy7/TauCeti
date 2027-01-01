@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Zeroth continuous cohomology with trivial `ZMod p` coefficients

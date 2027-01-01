@@ -7,11 +7,15 @@ module
 
 public import Mathlib.RingTheory.KrullDimension.Basic
 public import Mathlib.RingTheory.Nullstellensatz
-public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.HilbertFunction
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.HilbertFunction
 import Mathlib.FieldTheory.Separable
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
 import TauCeti.Algebra.Squarefree
 import TauCeti.RingTheory.KrullDimension.FiniteType
+public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Coset
+import TauCeti.Algebra.MvPolynomial.Equiv
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.Complex.Trigonometric
 
 /-!
 # The coset ideals are vanishing ideals

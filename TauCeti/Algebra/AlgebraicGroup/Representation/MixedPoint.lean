@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.NeatPoint.EigenvalueGroup
 public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
 public import TauCeti.NumberTheory.WeilNumber.GradedPure
-public import TauCeti.NumberTheory.WeilNumber.Mixed
+import TauCeti.NumberTheory.WeilNumber.Mixed
 import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
 import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Eigenvalue
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
@@ -21,6 +21,8 @@ import TauCeti.LinearAlgebra.Charpoly.Roots
 import TauCeti.LinearAlgebra.Eigenspace.Intertwining
 import TauCeti.LinearAlgebra.Eigenspace.Separation
 import TauCeti.NumberTheory.WeilNumber.Power
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
+import TauCeti.Algebra.Coalgebra.Comodule.Eigenvalue
 
 /-!
 # Mixed points of an affine group

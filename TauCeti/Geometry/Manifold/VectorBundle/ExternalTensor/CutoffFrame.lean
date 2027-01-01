@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TensorProduct.FiniteDimension
+import TauCeti.Analysis.Normed.Module.TensorProduct.FiniteDimension
 public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Prod
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cut-off frames of an external tensor product in product charts

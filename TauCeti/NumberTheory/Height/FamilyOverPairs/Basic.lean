@@ -13,6 +13,7 @@ import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.NumberTheory.Padics.Cardinality
 import TauCeti.NumberTheory.Padics.RatCast
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Heights of families of complex numbers over all places

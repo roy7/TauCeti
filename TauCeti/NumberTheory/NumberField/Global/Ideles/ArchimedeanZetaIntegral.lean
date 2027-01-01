@@ -10,6 +10,8 @@ public import Mathlib.Analysis.Analytic.Basic
 import TauCeti.Analysis.Complex.ParametricIntegralHolomorphy
 import TauCeti.MeasureTheory.Integral.Tent
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The archimedean zeta integral of a tent

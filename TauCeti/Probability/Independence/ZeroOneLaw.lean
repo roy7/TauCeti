@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Independence.Filtration
+import TauCeti.Probability.Independence.Filtration
 import Mathlib.Probability.Independence.ZeroOne
 import TauCeti.MeasureTheory.Group.Arithmetic
 import TauCeti.MeasureTheory.Measure.Continuity
 import TauCeti.Probability.Independence.Completion
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.MeasureTheory.Measure.HasOuterApproxClosed
+public import Mathlib.Probability.Process.Adapted
 
 /-!
 # The zero-one law for the start of a process with independent increments

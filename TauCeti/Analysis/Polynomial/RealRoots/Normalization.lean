@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Monic.Normalization
-public import TauCeti.Analysis.Analytic.FiniteFamily
+import TauCeti.RingTheory.Polynomial.Monic.Normalization
+import TauCeti.Analysis.Analytic.FiniteFamily
 import Mathlib.Analysis.Analytic.Constructions
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.IntegralNormalization
 
 /-!
 # Descending analytic roots of integral normalizations

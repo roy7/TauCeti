@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.PathSpace.BrokenPath
 public import TauCeti.Topology.PathSpace.Moore.Sampling
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Straightening the arcs of sampled Moore paths

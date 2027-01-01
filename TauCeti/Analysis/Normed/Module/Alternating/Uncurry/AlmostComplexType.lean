@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Module.Alternating.AlmostComplexType
-public import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.Fin
+import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.Fin
 import TauCeti.LinearAlgebra.Complex.LinearPart
+public import Mathlib.Analysis.Normed.Module.Alternating.Uncurry.Fin
 
 /-!
 # Alternation and the `(p,q)` type of complex-valued forms

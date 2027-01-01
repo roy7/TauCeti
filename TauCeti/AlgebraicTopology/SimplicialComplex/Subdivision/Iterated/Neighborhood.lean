@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.NDRPair
-public import TauCeti.Topology.Homotopy.DeformationRetract
+import TauCeti.Topology.Homotopy.DeformationRetract
 
 import Mathlib.Data.Nat.Cast.Order.Field
 import TauCeti.Algebra.BigOperators.Finprod

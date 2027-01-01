@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.MultipleRoots.Basic
+import TauCeti.Analysis.Polynomial.MultipleRoots.Basic
 public import TauCeti.Analysis.Analytic.Submanifold.Basic
+public import Mathlib.Algebra.Polynomial.Div
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Analytic roots on analytic submanifolds

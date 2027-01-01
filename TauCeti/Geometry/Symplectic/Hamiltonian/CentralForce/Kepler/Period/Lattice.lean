@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Action
+import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Action
 public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Fibration
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lattice
 import TauCeti.Analysis.SpecialFunctions.Sqrt
@@ -13,6 +13,7 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Period.Basic
 import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Rotation
 import TauCeti.Geometry.Manifold.MFDeriv.Opens
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The period lattice of the bound Kepler problem

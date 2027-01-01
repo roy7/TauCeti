@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Coalgebra.Cobar
 public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # Twisting cochains and the cobar universal property

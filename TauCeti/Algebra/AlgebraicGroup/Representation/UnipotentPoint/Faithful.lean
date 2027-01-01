@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Basic
 public import Mathlib.FieldTheory.Perfect
 import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Detecting unipotent points in a faithful representation

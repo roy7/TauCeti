@@ -8,6 +8,8 @@ module
 public import Mathlib.RingTheory.Unramified.Basic
 import TauCeti.RingTheory.Derivation.Basic
 import TauCeti.RingTheory.Kaehler.Conormal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Derivations preserving an ideal with formally unramified quotient

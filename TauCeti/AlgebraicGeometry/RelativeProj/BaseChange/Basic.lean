@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.BaseChange
 public import TauCeti.AlgebraicGeometry.RelativeProj.Basic
-public import TauCeti.AlgebraicGeometry.Sites.SmallAffineZariski
+import TauCeti.AlgebraicGeometry.Sites.SmallAffineZariski
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Base change of relative Proj

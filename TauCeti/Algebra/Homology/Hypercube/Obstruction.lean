@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.Hypercube.Hom
 import Mathlib.Data.Finset.Grade
 import TauCeti.Data.Finset.Card
+import TauCeti.LinearAlgebra.Pi.Map
 
 /-!
 # Lifting obstructions for maps of hypercubes of chain complexes

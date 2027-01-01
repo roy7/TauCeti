@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Statistics.Bayes.EvidenceLowerBound.Bool
+import TauCeti.Statistics.Bayes.EvidenceLowerBound.Bool
 public import Mathlib.Probability.Distributions.Bernoulli
 public import Mathlib.Probability.UniformOn
 import TauCeti.InformationTheory.KullbackLeibler.Finite
 import TauCeti.Probability.ConditionalProbability
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+public import TauCeti.Statistics.Bayes.EvidenceLowerBound.Basic
+import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
 
 /-!
 # Evidence lower bounds on a two-point latent space

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Unit
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Unit
 public import TauCeti.Data.Fin.Sum
 import TauCeti.RingTheory.MvPowerSeries.Rename
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Series
 
 /-!
 # The addition series presented over `Fin 2`

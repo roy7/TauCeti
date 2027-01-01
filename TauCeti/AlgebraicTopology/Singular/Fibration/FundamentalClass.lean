@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Fibration.LocalHomology
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.Analysis.Convex.Star
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
 
 /-!
 # The shriek map of a point sends fundamental classes to fundamental classes

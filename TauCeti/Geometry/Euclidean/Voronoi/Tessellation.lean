@@ -13,6 +13,7 @@ public import TauCeti.Geometry.Euclidean.Voronoi.Cell
 import Mathlib.Analysis.InnerProductSpace.Convex
 import Mathlib.Analysis.InnerProductSpace.LinearMap
 import TauCeti.Analysis.Convex.Exposed
+import TauCeti.Analysis.InnerProductSpace.HalfSpace
 
 /-!
 # The Voronoi tessellation

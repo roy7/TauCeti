@@ -14,6 +14,8 @@ import TauCeti.Geometry.Manifold.Degree.Global
 import TauCeti.Geometry.Manifold.SmoothApprox.Basic
 import TauCeti.Topology.Homotopy.Homotopic.With
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The mapping degree of a continuous map

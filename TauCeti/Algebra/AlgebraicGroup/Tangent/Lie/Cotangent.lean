@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Naturality
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
 public import Mathlib.Algebra.Lie.BaseChange
 public import Mathlib.Algebra.Lie.TransferInstance
-public import TauCeti.Algebra.Lie.RestrictScalars
+import TauCeti.Algebra.Lie.RestrictScalars
 import TauCeti.Algebra.Lie.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Basic
 
 /-!
 # The cotangent-dual model of the tangent Lie algebra

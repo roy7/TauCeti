@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.HighestWeight.Verma
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Induced.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Verma module as an induced module

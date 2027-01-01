@@ -13,6 +13,8 @@ import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Center
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Specializes
 import TauCeti.RingTheory.Valuation.Discrete.TameSymbol.Reciprocity
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.IntegrallyClosed
 
 /-!
 # Tame reciprocity on a normal scheme

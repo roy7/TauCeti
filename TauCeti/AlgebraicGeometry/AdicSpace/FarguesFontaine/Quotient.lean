@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.Window
-public import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Algebra.ConstMulAction
 
 import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
 import TauCeti.Dynamics.WanderingSet
 import TauCeti.Topology.Maps.IsOpenMap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Frobenius orbit space

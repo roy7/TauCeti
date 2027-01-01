@@ -7,8 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Pi
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.LTensor
-public import TauCeti.LowDimTopology.Bordered.TypeA.Basic
-public import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA
+import TauCeti.LowDimTopology.Bordered.TypeA.Basic
+import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Box.TypeDD
 import TauCeti.Algebra.BigOperators.Fin.ProdPath
 import TauCeti.Algebra.BigOperators.Group.List
@@ -16,6 +16,8 @@ import TauCeti.LinearAlgebra.Multilinear.TensorProduct
 import TauCeti.LowDimTopology.Bordered.TypeA.Associativity
 import TauCeti.LowDimTopology.Bordered.TypeA.Restrict
 import TauCeti.RingTheory.Idempotents.Corner.Peirce
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Associativity of the box tensor product of a type `A` module with a type `DD` structure

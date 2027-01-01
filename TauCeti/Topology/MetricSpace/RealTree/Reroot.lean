@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.RealTree.CodedTree
+import TauCeti.Topology.MetricSpace.RealTree.CodedTree
 public import TauCeti.Topology.UnitInterval.Rotate
 import TauCeti.MeasureTheory.Constructions.UnitInterval.Rotate
+public import TauCeti.Topology.MetricSpace.CodedTree
 
 /-!
 # Re-rooting coded trees

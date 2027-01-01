@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.EuclideanLin
-public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Skew-Hermitian matrices move points of the complex unit sphere tangentially

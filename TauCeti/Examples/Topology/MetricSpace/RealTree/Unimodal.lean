@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.RealTree.Unimodal
+import TauCeti.Topology.MetricSpace.RealTree.Unimodal
 
 /-!
 # Examples of coded segments and stars

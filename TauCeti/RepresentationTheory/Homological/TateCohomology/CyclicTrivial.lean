@@ -11,6 +11,7 @@ public import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
 import Mathlib.Data.ZMod.QuotientRing
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
 import TauCeti.RingTheory.QuotSMulTop
+public import TauCeti.RepresentationTheory.Invariants
 
 /-!
 # Tate cohomology of a finite cyclic group with trivial coefficients

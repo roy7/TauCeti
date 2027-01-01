@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.TensorZeroDivisor.Basic
-public import TauCeti.CategoryTheory.Products.Basic
+import TauCeti.CategoryTheory.Products.Basic
 
 /-!
 # Tensor zero-divisors in product categories

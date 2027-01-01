@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.BasisToDual
+import TauCeti.LinearAlgebra.BilinearForm.BasisToDual
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.HsymmPart
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.HsymmPart
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Hall inner product

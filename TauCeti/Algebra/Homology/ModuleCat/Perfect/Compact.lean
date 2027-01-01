@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ModuleCat.Perfect.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.DerivedCategory.Compact
+import TauCeti.Algebra.Homology.ModuleCat.DerivedCategory.Compact
 
 import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Generation
 import TauCeti.CategoryTheory.Triangulated.Compact.Basic
+public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Perfect complexes of modules are compact

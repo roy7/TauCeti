@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Hypoexponential.PDF
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Cdf
 public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
 import TauCeti.Probability.Distributions.Gamma.Cdf
 import TauCeti.Probability.Distributions.Gamma.PDF
+import TauCeti.Probability.Distributions.Hypoexponential.Support
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The cdf of hypoexponential laws

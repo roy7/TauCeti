@@ -11,6 +11,7 @@ import Mathlib.Basic.Finite.Sigma
 import Mathlib.Basic.Finite.Sum
 import Mathlib.Data.Set.Finite.List
 import Mathlib.Tactic.FinCases
+import TauCeti.GroupTheory.FreeGroup.Reduce
 
 /-!
 # The cut equation of a generalised equation

@@ -7,7 +7,11 @@ module
 
 public import Mathlib.Topology.Instances.ZMod
 public import TauCeti.MeasureTheory.Measure.Count.Topology
-public import TauCeti.MeasureTheory.Measure.Haar.RestrictedProduct.Integral
+import TauCeti.MeasureTheory.Measure.Haar.RestrictedProduct.Integral
+public import TauCeti.MeasureTheory.Measure.Haar.RestrictedProduct.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Checks for integrals of factorizable functions on restricted products

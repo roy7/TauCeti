@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.Sobolev.LocalMap
 import TauCeti.Analysis.Sobolev.Local.Examples
 import TauCeti.Analysis.Sobolev.Local.HalfPlane
 import TauCeti.Analysis.Sobolev.Local.Locality
+import Mathlib.Geometry.Manifold.Algebra.Monoid
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local Sobolev maps from a Riemann surface with boundary into a manifold

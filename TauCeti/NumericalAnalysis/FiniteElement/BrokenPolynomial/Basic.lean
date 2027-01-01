@@ -9,6 +9,8 @@ public import TauCeti.Analysis.MvPolynomial.PolynomialSpace
 public import TauCeti.NumericalAnalysis.FiniteElement.Mesh
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.LinearAlgebra.Pi
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Broken polynomials on a simplicial mesh

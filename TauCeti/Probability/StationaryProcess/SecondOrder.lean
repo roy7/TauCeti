@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomField.CenteredLp
+import TauCeti.Probability.RandomField.CenteredLp
 public import TauCeti.Probability.RandomField.MeanSquareContinuity
-public import TauCeti.Probability.StationaryProcess.WienerKhinchin
+import TauCeti.Probability.StationaryProcess.WienerKhinchin
 import TauCeti.Analysis.Bochner.CharFun.Basic
 import TauCeti.Analysis.Bochner.Operations
+public import TauCeti.Probability.StationaryProcess.Spectral.Measure
 
 /-!
 # The spectral measure of a second-order stationary process

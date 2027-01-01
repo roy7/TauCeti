@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Scalar
-public import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Scalar
+import TauCeti.RepresentationTheory.Stabilizer
 import TauCeti.RingTheory.LocalRing.RingHom.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level
+public import Mathlib.RepresentationTheory.Invariants
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Fixed spaces at the GL₂ congruence levels

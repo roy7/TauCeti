@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.GeometricStructure.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Curvature
-public import TauCeti.Geometry.Manifold.Riemannian.SMulGroupoid.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.SMulGroupoid.Curvature
+public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic
 
 /-!
 # Closed hyperbolic geometric manifolds are hyperbolic

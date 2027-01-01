@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.Unbroken
-public import TauCeti.Geometry.Manifold.Morse.Sphere.Boundary
-public import TauCeti.Geometry.Manifold.Morse.Sphere.TrajectorySpace
+import TauCeti.Geometry.Manifold.Morse.DG.Unbroken
+import TauCeti.Geometry.Manifold.Morse.Sphere.Boundary
+import TauCeti.Geometry.Manifold.Morse.Sphere.TrajectorySpace
+public import TauCeti.Geometry.Manifold.Morse.DG.TwistedComplex
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Representing chain systems of the height function on the sphere

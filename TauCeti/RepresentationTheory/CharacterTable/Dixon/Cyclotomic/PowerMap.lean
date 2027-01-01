@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.Reduction
-public import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic.PowerMap
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.Reduction
+import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic.PowerMap
 public import TauCeti.RingTheory.Cyclotomic.Power
-public import TauCeti.Algebra.Group.Conj
+import TauCeti.Algebra.Group.Conj
+public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.Checker
+public import TauCeti.RingTheory.Cyclotomic.Lift
 
 /-!
 # Power-map alignment of cyclotomic character-table residues

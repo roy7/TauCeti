@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Hankel.RepresentingMeasure
+import TauCeti.LinearAlgebra.Matrix.Hankel.RepresentingMeasure
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.LinearAlgebra.Lagrange
+import TauCeti.LinearAlgebra.Matrix.Hankel.PosSemidef
+public import TauCeti.LinearAlgebra.Matrix.Hankel
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # Atomic representations of singular positive Hankel sequences

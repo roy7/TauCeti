@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Morita.Basic
-public import TauCeti.CategoryTheory.Linear.LinearFunctor
-public import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
+import TauCeti.CategoryTheory.Linear.LinearFunctor
+import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
+public import TauCeti.CategoryTheory.Preadditive.SingleObj
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Basic
 
 /-!
 # Morita equivalence of algebras through one-object categories

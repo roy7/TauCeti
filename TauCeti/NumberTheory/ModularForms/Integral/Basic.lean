@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm
-public import TauCeti.NumberTheory.ModularForms.SturmBound
+import TauCeti.NumberTheory.ModularForms.SturmBound
 public import Mathlib.LinearAlgebra.FreeModule.PID
 
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic

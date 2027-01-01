@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Shimura.ShimuraData.ReflexField.Torus
+import TauCeti.Geometry.Shimura.ShimuraData.ReflexField.Torus
 public import TauCeti.Geometry.Shimura.ShimuraData.SpecialPair
+public import TauCeti.Geometry.Shimura.ShimuraData.ReflexField.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Reflex fields and special pairs

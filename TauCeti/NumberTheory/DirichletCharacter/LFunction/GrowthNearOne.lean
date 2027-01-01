@@ -13,6 +13,7 @@ import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.NearOne
 import Mathlib.Analysis.Complex.Hadamard
 import Mathlib.Analysis.Complex.Liouville
 import Mathlib.Analysis.Complex.ExponentialBounds
+import TauCeti.NumberTheory.PrimeFactors.Bounds
 
 /-!
 # Growth of Dirichlet L-functions near the line `Re s = 1`

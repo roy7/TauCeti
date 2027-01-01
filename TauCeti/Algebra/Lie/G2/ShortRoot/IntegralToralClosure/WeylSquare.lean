@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Basic
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.RankOne
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Squares of the pinned rank-one words in the short-root G₂ carrier

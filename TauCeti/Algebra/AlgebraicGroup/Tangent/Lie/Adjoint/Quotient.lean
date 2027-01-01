@@ -7,9 +7,20 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Ideal
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Quotient
-public import TauCeti.Algebra.Coalgebra.Comodule.Transport
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Kernel
-public import TauCeti.Algebra.Lie.Solvable.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Transport
+import TauCeti.Algebra.AlgebraicGroup.Representation.Kernel
+import TauCeti.Algebra.Lie.Solvable.Basic
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Differential
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
+public import TauCeti.Algebra.Lie.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The adjoint representation modulo a Lie ideal

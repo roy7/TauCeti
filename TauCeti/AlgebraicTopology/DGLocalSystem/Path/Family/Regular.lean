@@ -7,7 +7,10 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Family.Monodromy
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Regular
-public import TauCeti.RepresentationTheory.LeftRegular
+import TauCeti.RepresentationTheory.LeftRegular
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Pulling back the regular DG local system along a map that moves the basepoint

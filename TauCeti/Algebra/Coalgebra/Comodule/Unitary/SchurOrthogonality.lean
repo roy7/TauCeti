@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
-public import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Orthogonality
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
+import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Orthogonality
 public import TauCeti.Algebra.Coalgebra.Comodule.Unitary.UnitarizingMatrix
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Isotypic
+public import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Basic
+import TauCeti.Algebra.HopfAlgebra.Integral.Positive
+import TauCeti.Algebra.Coalgebra.Comodule.Schur
 
 /-!
 # Explicit weighted Schur orthogonality for finite unitary comodules

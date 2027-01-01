@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.PlanarMatching.Associativity
+import TauCeti.Combinatorics.PlanarMatching.Associativity
 public import TauCeti.Combinatorics.PlanarMatching.HalfDiagram.Glue
 import all TauCeti.Combinatorics.PlanarMatching.Glue
+import TauCeti.Combinatorics.PlanarMatching.Cut
+public import TauCeti.Combinatorics.PlanarMatching.Compose
 
 /-!
 # The through-strand factorization of Temperley–Lieb diagrams

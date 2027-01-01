@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Algebra.Lie.Sl2
 public import TauCeti.Algebra.Lie.NormTwoShell.ChevalleyBasis
-public import TauCeti.Algebra.Lie.Sl2.Straightening
+import TauCeti.Algebra.Lie.Sl2.Straightening
+public import TauCeti.RingTheory.DividedPowers.Associative
+public import TauCeti.Algebra.Module.Rat
+public import Mathlib.RingTheory.Binomial
 
 /-!
 # Opposite-root straightening in the signed shell Lie algebra

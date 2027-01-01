@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.DoubledBundle
+import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.DoubledBundle
+public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.Basic
 
 /-!
 # The doubled bundle over the double of the closed upper half-plane

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.QuantumGroups.QuantumInteger.Factorial
 public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Quantum divided powers in braided tensor products

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Coefficients
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Cube
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Coefficients
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Cube
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Linear
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
 import TauCeti.Topology.Algebra.Module.Equiv.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Linear
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The local cross product of oriented local orientations

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.TubularNeighborhood.Euclidean
-public import TauCeti.Topology.MetricSpace.ContinuousRadius
+import TauCeti.Topology.MetricSpace.ContinuousRadius
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Tubular neighbourhoods with a variable radius

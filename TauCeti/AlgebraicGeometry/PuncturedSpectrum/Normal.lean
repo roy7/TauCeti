@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Hartogs
-public import TauCeti.RingTheory.Etale.Normal
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Hartogs
+import TauCeti.RingTheory.Etale.Normal
 import TauCeti.RingTheory.Localization.Integral
 import Mathlib.RingTheory.LocalProperties.Reduced
+import TauCeti.RingTheory.IntegralClosure.ReducedArtinian
+public import Mathlib.RingTheory.Etale.Locus
+public import Mathlib.AlgebraicGeometry.Scheme
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.RingTheory.FiniteLength
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Normality from the Hartogs property

@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.ThinScale
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.UniformTransfer
 import TauCeti.NumberTheory.LSeries.RiemannZeta.PrimeNumberRemainder
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Thin-scale Riesz bounds from the character prime number theorem

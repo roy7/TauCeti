@@ -7,6 +7,7 @@ module
 
 import Mathlib.Data.ZMod.Basic
 import TauCeti.RingTheory.AdicCompletion.FactorialPower.TaylorWiles
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Checks for the Taylor–Wiles projector

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Action
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import TauCeti.Geometry.Symplectic.Floer.Action
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Analysis.ODE.SuperlinearBound
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
@@ -18,6 +18,11 @@ import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature.Pointwise
 import TauCeti.Geometry.Symplectic.Floer.Plane.End.Data
 import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
+import TauCeti.Geometry.Symplectic.Floer.CylindricalEnd
+public import TauCeti.Geometry.Symplectic.Floer.Energy
+public import TauCeti.Analysis.Complex.RealChart
+import TauCeti.Analysis.Calculus.FDeriv.Prod
 
 /-!
 # Bounded Floer planes have bounded energy

@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Mul
-public import TauCeti.Analysis.LocallyConvex.WeakSpace.Liminf
-public import TauCeti.Analysis.Normed.Module.WeakSpace.Bounded
+import TauCeti.Analysis.LocallyConvex.WeakSpace.Liminf
+import TauCeti.Analysis.Normed.Module.WeakSpace.Bounded
 public import TauCeti.Examples.Analysis.Variational.WeakLowerSemicontinuity
-public import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
 
 /-!
 # Checks: weakly convergent sequences of unit vectors in `ℓ²`

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Basic
-public import TauCeti.Algebra.Category.Ring.Under
+import TauCeti.Algebra.Category.Ring.Under
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.Ring
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.TestRing
 

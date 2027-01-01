@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Complex
-public import TauCeti.Analysis.PDE.Vortex.Gauge.ComplexStructure
-public import TauCeti.Analysis.PDE.Vortex.Index
-public import TauCeti.Geometry.Symplectic.Complex.Module.Hom
+import TauCeti.Analysis.Fredholm.DeterminantLine.Complex
+import TauCeti.Analysis.PDE.Vortex.Gauge.ComplexStructure
+import TauCeti.Analysis.PDE.Vortex.Index
+import TauCeti.Geometry.Symplectic.Complex.Module.Hom
+import TauCeti.Analysis.PDE.Vortex.Fredholm
+public import TauCeti.Analysis.PDE.Vortex.FieldSpace
+public import TauCeti.Analysis.PDE.Vortex.Sobolev.Realization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized vortex operator as a complex-linear family, and its kernel charts

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Finance.Bond.Trading
-public import TauCeti.MeasureTheory.VectorMeasure.Integral
+import TauCeti.MeasureTheory.VectorMeasure.Integral
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Approximation of bond gains on the full horizon

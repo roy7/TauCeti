@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Dickson.Kernel
-public import TauCeti.Examples.Algebra.AlgebraicGroup.QuadraticOrthogonal.Basic
+import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Dickson.Kernel
+import TauCeti.Examples.Algebra.AlgebraicGroup.QuadraticOrthogonal.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Examples of the Dickson invariant and the special orthogonal group of the split form

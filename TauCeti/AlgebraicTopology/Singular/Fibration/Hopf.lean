@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Fibration.FundamentalClass
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Sphere
+import TauCeti.AlgebraicTopology.Singular.Fibration.FundamentalClass
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Sphere
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Basic
 public import TauCeti.Topology.ComplexProjectiveSpace.Sphere2
+public import TauCeti.AlgebraicTopology.Singular.Fibration.LocalHomology
+public import TauCeti.AlgebraicTopology.Singular.AddCircle
 
 /-!
 # The fundamental class of the total space of the Hopf fibration lives over the base

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Values
+import TauCeti.RepresentationTheory.CharacterTable.Values
 public import TauCeti.RingTheory.Cyclotomic.Bounds
+public import Mathlib.RepresentationTheory.Character
+import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # Quantitative power-basis bounds for character values

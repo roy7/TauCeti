@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.ProperAction
-public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.ProperAction
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 public import TauCeti.Geometry.Manifold.Complex.Ball.Isometry
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.FreeLocus
 import TauCeti.Topology.Algebra.ConstMulAction.TorsionFree
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # `PU(1, n)` acts on the complex unit ball by holomorphic isometries

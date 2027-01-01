@@ -12,6 +12,8 @@ import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.DiscreteValuationRing.Valuation
 import TauCeti.RingTheory.Valuation.Integers
 import Mathlib.GroupTheory.ArchimedeanDensely
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Extending maps into the completed generic integers

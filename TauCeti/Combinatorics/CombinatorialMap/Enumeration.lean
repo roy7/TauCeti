@@ -8,6 +8,8 @@ module
 public import TauCeti.Combinatorics.CombinatorialMap.EulerCharacteristic
 public import TauCeti.Combinatorics.PermutationTriple.ComputedInvariants
 public import TauCeti.Combinatorics.PermutationTriple.Decidable
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Counting planar maps by evaluation

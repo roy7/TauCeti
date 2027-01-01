@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Geometrically.FunctionField
+import TauCeti.AlgebraicGeometry.Geometrically.FunctionField
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.AlgebraicGeometry.Geometrically.Connected
 public import Mathlib.AlgebraicGeometry.Geometrically.Reduced
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
-import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Descent
 import TauCeti.RingTheory.Idempotents.Connected.Algebraic
+public import Mathlib.AlgebraicGeometry.Geometrically.Integral
+public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Constant global functions without a rational point

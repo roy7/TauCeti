@@ -8,7 +8,7 @@ module
 public import Mathlib.Topology.Compactness.Paracompact
 public import TauCeti.Topology.FiberBundle.Principal.Trivialization.Basic
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Orientation
-public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 public import TauCeti.Topology.VectorBundle.SpinStructure.Basic
 import Mathlib.Analysis.Normed.Module.Connected
 import TauCeti.Topology.FiberBundle.Trivialization

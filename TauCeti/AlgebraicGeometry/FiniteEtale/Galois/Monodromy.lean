@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Category
 public import TauCeti.CategoryTheory.Action.Cartesian
-public import TauCeti.CategoryTheory.Galois.Equivalence
+import TauCeti.CategoryTheory.Galois.Equivalence
+public import Mathlib.CategoryTheory.Galois.Equivalence
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Limits
 
 /-!
 # The monodromy equivalence for finite étale covers of a connected scheme

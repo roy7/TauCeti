@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.NormLowerBound
+import TauCeti.Analysis.Fourier.RieszTransform.NormLowerBound
 public import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
 import TauCeti.Analysis.Fourier.Multiplier.Density
 import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
 import TauCeti.Analysis.Sobolev.BesselPotential.Multiplication
+public import TauCeti.Analysis.Fourier.RieszTransform.Regularized
+public import TauCeti.Analysis.Fourier.Multiplier.Norm
+import TauCeti.Analysis.Fourier.Continuous
 
 /-!
 # Sobolev estimates by Bessel-potential norms force a Hilbert transform bound

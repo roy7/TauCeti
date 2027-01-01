@@ -8,7 +8,7 @@ module
 public import Mathlib.Topology.Algebra.Group.Units
 public import Mathlib.Topology.ContinuousMap.Compact
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable.BlockSum
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.Group.Connected
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Biproduct
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Clutching.Existence
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Trivial.Matrix
@@ -18,6 +18,8 @@ import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
 import TauCeti.LinearAlgebra.Matrix.Submatrix.FinAdd
 import TauCeti.Topology.TietzeExtension
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Clutching.Homotopy
+import TauCeti.Topology.Category.TopCat.Pushout
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Bundles clutched by invertible matrices of functions

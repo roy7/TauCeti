@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Surgery.Basic
-public import TauCeti.Topology.Category.TopCat.Pushout
+import TauCeti.Topology.Category.TopCat.Pushout
 import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+public import Mathlib.Topology.Category.TopCat.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
 
 /-!
 # Constructing surgery on a framed sphere

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Basic
-public import TauCeti.Examples.Analysis.ODE.DiracSystem.Norm
+import TauCeti.Examples.Analysis.ODE.DiracSystem.Norm
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 /-!
 # Check: the reflection in the equation of `E`, for a purely imaginary constant potential

@@ -9,8 +9,10 @@ public import Mathlib.Analysis.Normed.Algebra.Exponential
 public import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
 public import Mathlib.RingTheory.PowerSeries.Exp
 public import Mathlib.RingTheory.PowerSeries.Restricted
-public import TauCeti.NumberTheory.LocalField.FactorialValuation
+import TauCeti.NumberTheory.LocalField.FactorialValuation
 import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The local exponential series

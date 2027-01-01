@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GramSize.Determinant
-public import TauCeti.LinearAlgebra.Matrix.Determinant.FrameGram
+import TauCeti.LinearAlgebra.Matrix.GramSize.Determinant
+import TauCeti.LinearAlgebra.Matrix.Determinant.FrameGram
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
 import TauCeti.LinearAlgebra.Matrix.Congruence
+public import TauCeti.LinearAlgebra.Matrix.GramSize.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pairing minors from bounded frame representatives

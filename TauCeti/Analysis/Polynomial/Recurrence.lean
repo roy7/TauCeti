@@ -9,6 +9,11 @@ public import Mathlib.Topology.Algebra.Order.Field
 public import Mathlib.Algebra.Polynomial.Eval.Degree
 import TauCeti.RingTheory.Polynomial.DegreeLT
 import TauCeti.Topology.Algebra.Polynomial.Convergence
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.RingTheory.LocalRing.Basic
 
 /-!
 # Degree loss and recurrence of polynomials

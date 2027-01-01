@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.Topology.Instances.ZMod
-public import TauCeti.GroupTheory.GroupExtension.ZModFour
-public import TauCeti.Topology.Algebra.Group.Profinite.Section
+import TauCeti.GroupTheory.GroupExtension.ZModFour
+import TauCeti.Topology.Algebra.Group.Profinite.Section
 import TauCeti.Topology.Circle.Degree
 
 /-!

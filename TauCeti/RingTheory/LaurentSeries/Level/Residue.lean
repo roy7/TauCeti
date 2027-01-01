@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.Puiseux.FiniteExtension
+import TauCeti.RingTheory.LaurentSeries.Puiseux.FiniteExtension
 public import TauCeti.RingTheory.LaurentSeries.Puiseux.Residue
+import TauCeti.RingTheory.LaurentSeries.Level.Trace
+import TauCeti.RingTheory.LaurentSeries.Level.Kummer
+public import TauCeti.RingTheory.LaurentSeries.Level.Basis
 
 /-!
 # Residues on ramified levels and on finite extensions of `K⸨X⸩`

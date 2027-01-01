@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Full
 public import TauCeti.Analysis.CStarAlgebra.Representation.Nondegenerate
 import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Intertwiner
+import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Nondegenerate
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Covariant representations and the full crossed product

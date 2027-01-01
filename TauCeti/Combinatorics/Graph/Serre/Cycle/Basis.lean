@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Serre.Cycle.Independence
+import TauCeti.Combinatorics.Graph.Serre.Cycle.Independence
 public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 public import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+public import TauCeti.Combinatorics.Graph.Serre.Cycle.Basic
 
 /-!
 # Fundamental cycle bases of spanning forests

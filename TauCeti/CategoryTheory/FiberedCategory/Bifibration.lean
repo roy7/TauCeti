@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.Adjunction.Mates
 public import Mathlib.CategoryTheory.CommSq
 public import TauCeti.CategoryTheory.FiberedCategory.Cocleavage
 public import TauCeti.CategoryTheory.FiberedCategory.Pseudofunctor
+import Mathlib.Tactic.SetLike
 
 /-!
 # Bifibration adjunctions and Beck–Chevalley comparisons

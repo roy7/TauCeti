@@ -8,9 +8,12 @@ module
 public import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.ClosedPoints
 public import Mathlib.Data.Finsupp.Basic
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Degree.Basic
-public import TauCeti.RingTheory.Polynomial.Monic.Factorization
+import TauCeti.RingTheory.Polynomial.Monic.Factorization
 import Mathlib.Data.Finsupp.Option
 import TauCeti.RingTheory.Polynomial.Monic.Count
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Effective divisors on the projective line

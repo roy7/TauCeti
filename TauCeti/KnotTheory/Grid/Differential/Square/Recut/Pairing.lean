@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Mixed
+import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Mixed
+import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Initial
+import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Terminal
+import TauCeti.KnotTheory.Grid.Differential.Square.OverlapOrder
+public import TauCeti.KnotTheory.Grid.Differential.Square.SideOverlap
+public import TauCeti.KnotTheory.Grid.Differential.Square.Repartition
+import TauCeti.KnotTheory.Grid.Rectangle.Swap
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The recut pairing on two-step grid rectangle decompositions

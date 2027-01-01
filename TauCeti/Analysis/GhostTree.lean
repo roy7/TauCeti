@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MarkCollision
+import TauCeti.Analysis.MarkCollision
 public import TauCeti.Order.NestedOrDisjoint
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.Order.Filter.AtTopBot
 import TauCeti.Topology.MetricSpace.Bounded
+import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Field.Power
+public import Mathlib.Analysis.Normed.Module.Basic
+import Mathlib.Analysis.Normed.Order.Lattice
 
 /-!
 # The ghost tree of colliding marked points

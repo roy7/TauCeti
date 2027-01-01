@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Diagonal
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Diagonal
 public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Operator
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Diagonal
 
 /-!
 # Spectral coordinates of the operator of a compact form pair

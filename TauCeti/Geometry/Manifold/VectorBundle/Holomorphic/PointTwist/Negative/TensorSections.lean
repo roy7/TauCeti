@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Divisor
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Negative.Vanishing
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Negative.Vanishing
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.TensorProduct
 import Mathlib.Algebra.Order.Group.Multiset
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Negative.Sections
+public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.Section.Vanishing
+import TauCeti.Topology.VectorBundle.TensorProduct.Operations
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Holomorphic sections of a negative divisor twist

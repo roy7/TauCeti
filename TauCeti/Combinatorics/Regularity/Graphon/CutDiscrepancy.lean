@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Regularity.Graphon.Energy
+import TauCeti.Combinatorics.Regularity.Graphon.Energy
 public import TauCeti.Combinatorics.Regularity.Graph.CutDiscrepancy
 public import TauCeti.Combinatorics.DenseGraphLimits.Kernel.CutNorm
 -- Non-public: used only inside the proof below.
 import TauCeti.Combinatorics.DenseGraphLimits.Kernel.Pullback
+public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Finpartition
+public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.FiniteGraph.Basic
+public import TauCeti.Combinatorics.SimpleGraph.Density
 
 /-!
 # Finite cut discrepancy as graphon cut norm

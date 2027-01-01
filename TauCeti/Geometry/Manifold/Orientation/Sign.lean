@@ -9,8 +9,9 @@ public import TauCeti.Geometry.Manifold.Orientation.Preserving
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.Orientation.Pullback
 public import TauCeti.Geometry.Manifold.RegularValue
-public import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
+import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
 public import TauCeti.LinearAlgebra.Orientation.LinearMapSign
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The orientation sign of a map at a point

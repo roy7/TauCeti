@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Ring.Completion
+import TauCeti.Analysis.Normed.Ring.Completion
 public import TauCeti.Analysis.Normed.Unbundled.RingSeminorm.Localization
-public import TauCeti.RingTheory.Huber.Completion.Basic
-public import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.Completion.Basic
+import TauCeti.RingTheory.Huber.Normed
 public import TauCeti.RingTheory.WittVector.Ramified.GaussNorm.Bounded
 
 import TauCeti.Algebra.Group.Action.Pow
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
 import TauCeti.RingTheory.Localization.Completion
+import TauCeti.RingTheory.WittVector.Ramified.GaussNorm.PowMul
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+public import Mathlib.Topology.Algebra.Nonarchimedean.Completion
+public import TauCeti.RingTheory.Huber.Uniform
+public import TauCeti.Analysis.Normed.Ring.Ultra
+public import TauCeti.Topology.Algebra.UniformRing
+public import Mathlib.Analysis.Normed.Module.Completion
 
 /-!
 # The ring of functions on a relative period annulus

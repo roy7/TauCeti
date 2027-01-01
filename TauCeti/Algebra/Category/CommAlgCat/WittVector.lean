@@ -13,6 +13,7 @@ import TauCeti.RingTheory.WittVector.Defs
 import TauCeti.RingTheory.WittVector.Quotient
 import TauCeti.RingTheory.WittVector.Tensor.Product
 import TauCeti.RingTheory.WittVector.Units
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Witt vectors of commutative algebras

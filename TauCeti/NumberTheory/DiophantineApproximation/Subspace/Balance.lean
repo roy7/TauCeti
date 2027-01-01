@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Rank
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Rank
 public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.SmallInteger
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.SuccessiveMinima.Basic
+public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.SuccessiveMinima
+public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Span
 
 
 /-!

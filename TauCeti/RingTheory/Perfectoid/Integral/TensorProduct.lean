@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.Integral.Map
+import TauCeti.RingTheory.Perfectoid.Integral.Map
 
 import TauCeti.RingTheory.TensorProduct.LiftEquiv
+public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # An integral perfectoid algebra is the base change of its `A_inf`

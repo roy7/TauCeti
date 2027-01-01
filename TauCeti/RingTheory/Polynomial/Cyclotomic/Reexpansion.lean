@@ -12,6 +12,9 @@ public import TauCeti.RingTheory.Polynomial.Cyclotomic.Transition
 import TauCeti.RingTheory.AdicCompletion.AdjoinRoot
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Reexpansion
+import Mathlib.Algebra.Order.Floor.Semifield
+import TauCeti.RingTheory.Ideal.Maps
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Convergent re-expansion along a prime edge of cyclotomic orders

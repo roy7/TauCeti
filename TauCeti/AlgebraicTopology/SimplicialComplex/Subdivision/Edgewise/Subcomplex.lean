@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Realization
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Edgewise subdivisions of a relabelled subcomplex

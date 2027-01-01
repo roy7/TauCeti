@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Foliation.EulerClass
-public import TauCeti.Topology.VectorBundle.Orientation.ThomClass
-public import TauCeti.Topology.VectorBundle.Orientation.Transverse
+import TauCeti.Topology.VectorBundle.Orientation.ThomClass
+import TauCeti.Topology.VectorBundle.Orientation.Transverse
+public import TauCeti.LinearAlgebra.Orientation.Transverse
 
 /-!
 # Transversely oriented foliations and their Euler classes

@@ -13,6 +13,7 @@ import TauCeti.Analysis.BoundedVariation.Isoperimetric.Basic
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.Geometry.Euclidean.Volume.Sphere
 import TauCeti.MeasureTheory.Measure.Haar.Hausdorff.Frontier
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The isoperimetric inequality for the topological frontier

@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Algebra.Lie.Sl2
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.HomConjugation
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.PointConjugation
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint.Points
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Cotangent
+import TauCeti.Algebra.AlgebraicGroup.Hopf.PointConjugation
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint.Points
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Cotangent
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Conjugation
 import TauCeti.Algebra.Lie.Sl2.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Cotangent
 
 /-!
 # Base-valued rational points act by Lie automorphisms on the tangent Lie algebra

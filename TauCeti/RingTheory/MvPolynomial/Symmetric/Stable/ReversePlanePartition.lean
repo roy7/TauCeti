@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.Young.ReversePlanePartition
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.PrincipalSpecialization
 import TauCeti.Combinatorics.Enumerative.CombinatorialClass.Basic
 import TauCeti.RingTheory.PowerSeries.ProdOneSubXPow
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The hook generating functions of reverse plane partitions

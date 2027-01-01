@@ -9,6 +9,11 @@ public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.GaloisCharacter
 public import TauCeti.RepresentationTheory.Continuous.Determinant.Basic
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Density
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Attachment to a rank-one Hecke system

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Normed.Module.ApproximationProperty.Basic
 public import Mathlib.Analysis.Normed.Module.Bases
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Schauder bases give the bounded approximation property

@@ -7,8 +7,10 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Assembly.LieType
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.TwistedA.Basic
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Simple
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Simple
 import TauCeti.FieldTheory.Finite.PowNeOne
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Perfect
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Simplicity of the twisted type-`A` groups on the classification list

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Finset.SuccessPositions
-public import TauCeti.Probability.Distributions.NegativeHypergeometric.Cdf
-public import TauCeti.Probability.Distributions.Hypergeometric.Sampling
-public import TauCeti.Probability.Distributions.Uniform.Permutation
+import TauCeti.Probability.Distributions.NegativeHypergeometric.Cdf
+import TauCeti.Probability.Distributions.Hypergeometric.Sampling
+import TauCeti.Probability.Distributions.Uniform.Permutation
+public import TauCeti.Probability.Distributions.NegativeHypergeometric.Basic
+import TauCeti.Probability.Distributions.Hypergeometric.Symmetry
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 
 /-!
 # Negative hypergeometric stopping counts from uniform success positions

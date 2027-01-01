@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.CayleySlice
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Endomorphism.Field
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Endomorphism.Field
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff.EndomorphismField
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.FixedLocus
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.FixedLocus
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.Analysis.Normed.Ring.Units
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff.FixedLocus
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Chart
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Banach manifolds of tame and compatible almost complex structures

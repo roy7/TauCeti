@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.List.Defs
-public import TauCeti.Data.Nat.Bit.Field
+import TauCeti.Data.Nat.Bit.Field
 public import TauCeti.Data.Nat.Bit.Pack
-public import TauCeti.Data.Nat.SumRange
+import TauCeti.Data.Nat.SumRange
 
 /-!
 # Inverse certificates modulo a prime, computed by the kernel

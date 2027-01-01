@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.Postcomp
+import TauCeti.Analysis.Sobolev.BesselPotential.Postcomp
+public import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
 
 /-!
 # The `H^s` norm on the Fourier side for finite-dimensional values

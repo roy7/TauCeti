@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Descent
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Descent
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cover
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Block almost complex structures on a symplectic suspension

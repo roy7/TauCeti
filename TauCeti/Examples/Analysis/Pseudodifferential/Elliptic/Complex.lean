@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.DeRham.Symbol
 public import TauCeti.Analysis.Sobolev.Circle.Green
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.CompactResolvent
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Checks for elliptic complexes and their Green operators

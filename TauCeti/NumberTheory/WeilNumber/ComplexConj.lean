@@ -11,6 +11,7 @@ import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.NumberTheory.NumberField.CMField.Basic
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.MaximalRealOrCMSubfield
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Transport
 
 /-!
 # Weil numbers and complex conjugation

@@ -5,9 +5,10 @@ Authors: Robert Joseph
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Acyclic
-public import TauCeti.Combinatorics.SimpleGraph.Degree
+import TauCeti.Combinatorics.SimpleGraph.Acyclic
+import TauCeti.Combinatorics.SimpleGraph.Degree
 public import TauCeti.Combinatorics.SimpleGraph.AdditiveFunction
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 
 /-!

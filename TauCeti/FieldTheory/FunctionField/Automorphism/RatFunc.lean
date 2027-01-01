@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Automorphism.Rigidity
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Automorphism
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.RatFunc
+import TauCeti.FieldTheory.FunctionField.Automorphism.Rigidity
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Automorphism
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.RatFunc
 import TauCeti.FieldTheory.FunctionField.Belyi.BranchPoints
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+import TauCeti.FieldTheory.RatFunc.Transcendental
+import TauCeti.FieldTheory.RatFunc.Automorphism
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Fixed rational places of automorphisms of the rational function field

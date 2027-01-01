@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.MvPolynomial.Symmetric.Symmetrizer
 import TauCeti.Data.Fin.Basic
 import TauCeti.RingTheory.MvPolynomial.DifferenceLocalization
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The longest divided difference is the symmetrizer

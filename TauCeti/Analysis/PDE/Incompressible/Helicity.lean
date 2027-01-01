@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Incompressible.EulerHsSolution
-public import TauCeti.Analysis.PDE.Incompressible.Vorticity.ThreeDim
+import TauCeti.Analysis.PDE.Incompressible.Vorticity.ThreeDim
 import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.PDE.Incompressible.Annihilator
 import TauCeti.Analysis.Sobolev.BesselPotential.Operator
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+import TauCeti.Analysis.Sobolev.BesselPotential.Complexification
+public import TauCeti.Analysis.PDE.Incompressible.Vorticity.Basic
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.CrossProduct
 
 /-!
 # Helicity of the Euler equations in three dimensions

@@ -12,6 +12,8 @@ public import TauCeti.RingTheory.ClassGroup.ProjectiveLine
 
 import TauCeti.NumberTheory.Height.Affine
 import TauCeti.NumberTheory.Height.NumberField
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # The Arakelov divisor of a point of projective space and its height

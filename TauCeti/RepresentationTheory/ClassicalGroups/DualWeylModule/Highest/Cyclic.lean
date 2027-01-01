@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Highest.Coefficient
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Highest.Coefficient
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Product.Basic
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Unitary.Irreducible
 import TauCeti.Algebra.Star.Pi

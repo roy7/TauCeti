@@ -12,6 +12,7 @@ import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
 import TauCeti.Geometry.Manifold.ContMDiff.Kernel
 import TauCeti.Geometry.Manifold.DifferentialForm.VectorField
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The kernel distribution of a two-form

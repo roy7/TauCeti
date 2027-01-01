@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Implicit.Functor
-public import TauCeti.CategoryTheory.DoubleCategory.Globular.Functor
+import TauCeti.CategoryTheory.DoubleCategory.Globular.Functor
 
 /-!
 # Double functors preserving representations

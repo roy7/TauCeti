@@ -6,9 +6,18 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.VonMisesFisher.Basic
-public import TauCeti.Probability.Distributions.Uniform.Sphere.Coordinate
-public import TauCeti.Probability.Distributions.Beta.PDF
+import TauCeti.Probability.Distributions.Uniform.Sphere.Coordinate
+import TauCeti.Probability.Distributions.Beta.PDF
 import TauCeti.Probability.Cdf.Density
+import TauCeti.Probability.Distributions.Beta.Basic
+import TauCeti.Probability.Distributions.Affine
+import TauCeti.MeasureTheory.Measure.Tilted
+public import Mathlib.Probability.Distributions.Beta
+import TauCeti.MeasureTheory.Measure.WithDensity
+public import TauCeti.Probability.Quantile
+import TauCeti.Probability.Cdf
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Mean-direction projections of von Mises–Fisher laws

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.FiniteType.CommHopfAlgCat
+import TauCeti.Algebra.AlgebraicGroup.FiniteType.CommHopfAlgCat
 public import TauCeti.Algebra.AlgebraicGroup.FiniteType.Product
 public import Mathlib.RingTheory.FiniteStability
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Base change of finite-type commutative Hopf algebras

@@ -6,15 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.ConjAct
-public import TauCeti.Geometry.Lie.FundamentalVectorField
+import TauCeti.Geometry.Lie.FundamentalVectorField
 public import TauCeti.Geometry.Lie.RepresentationSpace.GoodLocus.Basic
-public import TauCeti.Geometry.Manifold.GroupAction.Quotient.Effective
-public import TauCeti.Topology.Algebra.PointwiseTopology.ConjugacyClass
+import TauCeti.Geometry.Manifold.GroupAction.Quotient.Effective
+import TauCeti.Topology.Algebra.PointwiseTopology.ConjugacyClass
 import TauCeti.Geometry.Lie.Adjoint.WordMap
 import TauCeti.Geometry.Lie.Subgroup.Center
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.LinearAlgebra.LinearMap.Ker
 import TauCeti.Topology.Algebra.ProperAction.SubMulAction
+import TauCeti.GroupTheory.GroupAction.ConjAct.HomStabilizer
+public import TauCeti.Geometry.Lie.Subgroup.Quotient
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+public import TauCeti.GroupTheory.GroupAction.ConjAct.ToConjugacyClass
 
 /-!
 # The smooth moduli space of good representations of a surface group

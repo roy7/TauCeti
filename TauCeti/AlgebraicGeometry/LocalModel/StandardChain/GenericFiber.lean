@@ -8,7 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import Mathlib.LinearAlgebra.TensorProduct.Pi
 public import Mathlib.Order.Fin.Basic
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.BaseChange
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.BaseChange
 public import TauCeti.AlgebraicGeometry.LocalModel.StandardChain.Basic
 import TauCeti.Algebra.Module.Equiv.Basic
 import TauCeti.AlgebraicGeometry.Grassmannian.Smooth

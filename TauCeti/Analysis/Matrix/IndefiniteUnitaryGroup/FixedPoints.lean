@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Ball
 import TauCeti.Algebra.Group.Pi.Sum
 import TauCeti.Analysis.InnerProductSpace.UnitVector
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Isometry
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Algebra.Lie.Orthogonal.Basic
 
 /-!
 # Fixed points of `U(1, q)` on the closed unit ball

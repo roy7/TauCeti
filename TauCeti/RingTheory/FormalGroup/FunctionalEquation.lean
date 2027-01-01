@@ -14,6 +14,7 @@ import TauCeti.RingTheory.MvPowerSeries.Order
 import TauCeti.RingTheory.MvPowerSeries.Substitution
 import TauCeti.RingTheory.PowerSeries.Expand
 import TauCeti.RingTheory.PowerSeries.Substitution
+public import Mathlib.RingTheory.PowerSeries.Expand
 
 /-!
 # Hazewinkel's functional equation lemma

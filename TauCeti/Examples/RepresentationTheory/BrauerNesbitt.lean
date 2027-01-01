@@ -10,9 +10,12 @@ public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 public import Mathlib.RepresentationTheory.Character
 public import Mathlib.RepresentationTheory.Maschke
 public import TauCeti.Algebra.MonoidAlgebra.CyclicTwo
-public import TauCeti.RepresentationTheory.Charpoly
-public import TauCeti.RepresentationTheory.FDRep.Basic
-public import TauCeti.RepresentationTheory.BrauerNesbitt.TraceForm
+import TauCeti.RepresentationTheory.Charpoly
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.BrauerNesbitt.TraceForm
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Checks for the hypotheses of the Brauer–Nesbitt theorem

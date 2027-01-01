@@ -9,7 +9,7 @@ public import TauCeti.Geometry.Hodge.Decomposition
 public import TauCeti.Geometry.Hodge.Morphism
 public import TauCeti.Geometry.Hodge.Tate.Basic
 public import TauCeti.Geometry.Symplectic.AlmostComplex
-public import TauCeti.LinearAlgebra.Complex.Conjugation
+import TauCeti.LinearAlgebra.Complex.Conjugation
 
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Algebra.Ring.Parity

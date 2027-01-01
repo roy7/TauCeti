@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Block
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Compact
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Prod
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Neg
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Compact
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Prod
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Neg
 public import Mathlib.Topology.Algebra.Group.Quotient
 import TauCeti.RingTheory.RootsOfUnity.Basic
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.OneOne
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
 
 /-!
 # The compact block subgroup `K(p, q)` of `Spin(p, q)` as a topological group

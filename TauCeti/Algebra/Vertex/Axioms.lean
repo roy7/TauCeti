@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Vertex.Derivative
 public import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Formal vertex algebras

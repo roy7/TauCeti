@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence.Coefficients
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.SpectralSequence
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Transport
-public import TauCeti.AlgebraicTopology.Singular.Fibration.MooreReplacement
+import TauCeti.AlgebraicTopology.DGLocalSystem.Transport
+import TauCeti.AlgebraicTopology.Singular.Fibration.MooreReplacement
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Naturality
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Fibration
 
 /-!
 # Brown's theorem on spectral sequences for a fibration

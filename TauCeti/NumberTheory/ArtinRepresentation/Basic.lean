@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
 public import Mathlib.RepresentationTheory.Character
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 public import TauCeti.RepresentationTheory.Continuous.Character
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
 
@@ -17,6 +17,8 @@ import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 import TauCeti.LinearAlgebra.End.FiniteOrder
 import TauCeti.RepresentationTheory.CharacterTable.Values
 import TauCeti.RepresentationTheory.Continuous.Hom
+public import Mathlib.FieldTheory.AbsoluteGaloisGroup
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Artin representations of a field

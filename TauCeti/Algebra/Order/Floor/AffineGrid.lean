@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
-public import TauCeti.Algebra.Order.Floor.Ring
+import TauCeti.Algebra.Order.Floor.Ring
 
 import Mathlib.Data.Finset.NAry
 import Mathlib.Data.Fintype.Perm
+public import Mathlib.Algebra.Order.Floor.Defs
+public import Mathlib.Algebra.Group.End
+public import Mathlib.Algebra.Field.Defs
 
 /-!
 # Finite grids for affine sums

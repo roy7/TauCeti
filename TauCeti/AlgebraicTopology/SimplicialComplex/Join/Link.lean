@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Basic
 public import TauCeti.AlgebraicTopology.SimplicialComplex.LinkStar
+import TauCeti.Data.Finset.Sum
 
 /-!
 # Links in joins

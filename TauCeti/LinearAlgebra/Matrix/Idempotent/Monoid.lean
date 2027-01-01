@@ -7,12 +7,15 @@ module
 
 public import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
 public import Mathlib.LinearAlgebra.Dimension.DivisionRing
-public import TauCeti.Algebra.Ring.Pi
-public import TauCeti.LinearAlgebra.Matrix.Idempotent.Equivalence
+import TauCeti.Algebra.Ring.Pi
+import TauCeti.LinearAlgebra.Matrix.Idempotent.Equivalence
 public import TauCeti.RingTheory.Idempotents.Matrix
 
 import TauCeti.Data.Matrix.Basic
 import TauCeti.RingTheory.GrothendieckRing
+public import TauCeti.LinearAlgebra.Matrix.Idempotent.Basic
+public import TauCeti.Data.Matrix.Block
+import TauCeti.Data.Matrix.Mul
 
 /-!
 # The idempotent monoid `V(A)`

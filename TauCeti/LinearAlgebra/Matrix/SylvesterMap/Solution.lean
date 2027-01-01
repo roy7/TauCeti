@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.Matrix.Adjugate
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import Mathlib.LinearAlgebra.Matrix.Vec
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Sylvester
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Sylvester
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Block
 import TauCeti.LinearAlgebra.Matrix.Kronecker.MulLeftMulRight

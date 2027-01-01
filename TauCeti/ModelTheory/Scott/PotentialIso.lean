@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.BackAndForth.Presentation
+import TauCeti.ModelTheory.BackAndForth.Presentation
 public import TauCeti.ModelTheory.Scott.Sentence
+public import TauCeti.ModelTheory.BackAndForth.PotentialIso
 
 /-!
 # Models of Scott sentences are potentially isomorphic

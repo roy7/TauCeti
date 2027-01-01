@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Minimal
+import TauCeti.Algebra.Category.FGModuleCat.Minimal
 public import TauCeti.CategoryTheory.ObjectProperty.Approximation
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
+public import Mathlib.RingTheory.FiniteLength
 
 /-!
 # Minimal approximations of finitely generated modules

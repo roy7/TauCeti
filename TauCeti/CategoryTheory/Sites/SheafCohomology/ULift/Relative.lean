@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Relative
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.FreeYoneda
+import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.FreeYoneda
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Relative sheaf cohomology with coefficients in a larger universe

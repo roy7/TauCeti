@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.Gaussian.Basic
-public import TauCeti.Analysis.BoundedVariation.Compactness
+import TauCeti.Analysis.BoundedVariation.Weighted.Gaussian.Basic
+import TauCeti.Analysis.BoundedVariation.Compactness
 import Mathlib.MeasureTheory.Measure.TightNormed
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Order.Filter.AtTopBot
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 
 /-!
 # Compactness for sets of bounded weighted perimeter

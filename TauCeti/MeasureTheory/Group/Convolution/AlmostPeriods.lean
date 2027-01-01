@@ -10,6 +10,7 @@ public import TauCeti.MeasureTheory.Group.Convolution.Basic
 import TauCeti.MeasureTheory.Function.Lp.AverageProduct
 import TauCeti.MeasureTheory.Integral.Average
 import TauCeti.Probability.ConditionalProbability
+import TauCeti.MeasureTheory.Function.Lp.Iterated
 
 /-!
 # Normalised indicator convolutions and averaging

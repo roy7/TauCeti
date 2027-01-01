@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.ModularCurve.KatzMazurQuotient.Basic
 import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.InvariantDescent
 import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.Existence
+import TauCeti.AlgebraicGeometry.ModularCurve.Simultaneous.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The universal property of Katz–Mazur quotients

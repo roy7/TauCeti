@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.PadicEmbedding
+import TauCeti.NumberTheory.NumberField.CMField.PadicEmbedding
 public import TauCeti.NumberTheory.NumberField.CMType.Signature
 
 import TauCeti.NumberTheory.NumberField.PrimeIdeal
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
+public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The CM type of a place split in an imaginary quadratic subfield

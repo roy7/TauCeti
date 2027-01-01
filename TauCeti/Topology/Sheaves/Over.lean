@@ -6,15 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.LeftExact
-public import TauCeti.CategoryTheory.Sites.Preadditive
+import TauCeti.CategoryTheory.Sites.Preadditive
 public import Mathlib.Topology.Sheaves.Abelian
-public import TauCeti.CategoryTheory.Sites.Continuous
-public import TauCeti.CategoryTheory.Sites.GlobalSections
-public import TauCeti.CategoryTheory.Sites.Over.Basic
+import TauCeti.CategoryTheory.Sites.Continuous
+import TauCeti.CategoryTheory.Sites.GlobalSections
+import TauCeti.CategoryTheory.Sites.Over.Basic
 
 public import Mathlib.Topology.Sheaves.Over
-public import TauCeti.Topology.Sheaves.Stalks
+import TauCeti.Topology.Sheaves.Stalks
 public import TauCeti.Topology.Category.TopCat.Opens
+public import Mathlib.CategoryTheory.Sites.GlobalSections
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Open embeddings and over categories of open subsets

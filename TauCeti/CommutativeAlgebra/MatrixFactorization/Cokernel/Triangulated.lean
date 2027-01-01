@@ -7,8 +7,9 @@ module
 
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.GorensteinProjective
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Triangulated
-public import TauCeti.CategoryTheory.Exact.Stable.Functor.Triangulated
+import TauCeti.CategoryTheory.Exact.Stable.Functor.Triangulated
 public import Mathlib.CategoryTheory.Triangulated.Adjunction
+public import TauCeti.CategoryTheory.Exact.Stable.Functor.Shift
 
 /-!
 # The Gorenstein-projective stable cokernel functor is a triangle functor

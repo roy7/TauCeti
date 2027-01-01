@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Stalk
+import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Stalk
 import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Unique
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
 import TauCeti.AlgebraicGeometry.VectorBundle.GlueQuotient
 import TauCeti.CategoryTheory.Comma.Over.OverClass
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.OfDim
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Restriction
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Glueing locally free quotients of the differentials, and the stalk criterion

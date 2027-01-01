@@ -7,6 +7,9 @@ module
 
 public import Mathlib.Algebra.Ring.Int.Units
 public import TauCeti.AlgebraicGeometry.VectorBundle.ElementaryModification.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Elementary modifications of either sign

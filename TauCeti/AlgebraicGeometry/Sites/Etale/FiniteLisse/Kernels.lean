@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Kernels
 public import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
-public import TauCeti.CategoryTheory.Sites.LocallyConstant.Module
+import TauCeti.CategoryTheory.Sites.LocallyConstant.Module
 
 /-!
 # Kernels and cokernels of finite lisse étale sheaves

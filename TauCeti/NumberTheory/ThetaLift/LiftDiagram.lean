@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.OfRowLens
+import TauCeti.Combinatorics.Young.OfRowLens
 import Mathlib.Tactic.Ring
+public import Mathlib.Combinatorics.Young.YoungDiagram
+public import Mathlib.Order.Interval.Finset.Nat
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 
 /-!
 # Row lengths of theta-lift diagrams

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CWComplex.Classical.Image
-public import TauCeti.Topology.CWComplex.Classical.Zero
+import TauCeti.Topology.CWComplex.Classical.Image
+import TauCeti.Topology.CWComplex.Classical.Zero
 public import TauCeti.Topology.WedgeSum
+public import Mathlib.Topology.CWComplex.Classical.Basic
 
 /-!
 # The CW structure on a wedge sum of CW complexes

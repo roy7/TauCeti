@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.WeilPolynomial.PointCount
-public import TauCeti.NumberTheory.WeilPolynomial.Symmetric
+import TauCeti.NumberTheory.WeilPolynomial.Symmetric
 import TauCeti.Algebra.Regular.NatCast
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Newton
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Recovery of a symmetric polynomial from its first `g` curve counts

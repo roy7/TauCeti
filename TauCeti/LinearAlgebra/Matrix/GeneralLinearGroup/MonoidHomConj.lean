@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.Algebra.Group.Hom.Conj
+import TauCeti.Algebra.Group.Hom.Conj
 
 /-!
 # Conjugation of matrix-valued monoid homomorphisms

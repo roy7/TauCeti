@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Topology.Algebra.Valued.ValuativeRel
 public import Mathlib.Topology.Algebra.ValuativeRel.Completion
-public import TauCeti.Topology.Algebra.IsOpenUnits
+import TauCeti.Topology.Algebra.IsOpenUnits
+public import Mathlib.Topology.Algebra.IsOpenUnits
 
 /-!
 # The inclusion of the valuation ring

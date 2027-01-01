@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Basic
-public import TauCeti.Topology.Connected.PathConnected
+import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Basic
+import TauCeti.Topology.Connected.PathConnected
 public import Mathlib.Topology.Sets.Opens
 import Mathlib.Order.SuccPred.Nat
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
+public import Mathlib.Algebra.Category.Grp.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
 
 /-!
 # Successive van Kampen pushouts

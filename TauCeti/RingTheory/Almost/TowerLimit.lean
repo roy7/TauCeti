@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.ProIsomorphism
-public import TauCeti.Algebra.Category.ModuleCat.Tower.ProTorsion
+import TauCeti.Algebra.Category.ModuleCat.Tower.ProIsomorphism
+import TauCeti.Algebra.Category.ModuleCat.Tower.ProTorsion
 public import TauCeti.RingTheory.Almost.ProZero
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # `lim` and `lim¹` of almost-pro-zero towers

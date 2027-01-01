@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.WeaklyFiniteType
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.WeaklyFiniteType
+public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.WeaklyFiniteType
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Universally topological properties of morphisms of adic spaces

@@ -7,6 +7,7 @@ module
 
 import Mathlib.Data.ZMod.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Module.Derived
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The derived Habiro completion of a polynomial module: checks

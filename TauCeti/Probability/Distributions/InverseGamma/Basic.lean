@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.HasLaw
-public import TauCeti.Probability.Distributions.Gamma.Basic
-public import TauCeti.Probability.Distributions.Gamma.Measurability
+import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.Probability.Distributions.Gamma.Measurability
 
 import TauCeti.Analysis.SpecialFunctions.Exp.RpowMul
 import TauCeti.MeasureTheory.Measure.WithDensity
+public import Mathlib.Probability.Distributions.Gamma
 
 /-!
 # The inverse-gamma distribution: measure and density

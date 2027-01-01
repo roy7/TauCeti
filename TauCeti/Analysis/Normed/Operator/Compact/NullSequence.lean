@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.Normed.Lp.lpSpace
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import Mathlib.Analysis.RCLike.Basic
-import Mathlib.Analysis.Normed.Lp.lpHolder
-import Mathlib.Analysis.Normed.Operator.Mul
+public import Mathlib.Analysis.Normed.Lp.lpHolder
+public import Mathlib.Analysis.Normed.Operator.Mul
 import Mathlib.Analysis.RCLike.Lemmas
 import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
 import TauCeti.Analysis.Normed.Module.RCLike.TendstoZero

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Module.PiTensorProduct.Reindex.Basic
 public import TauCeti.Analysis.Normed.Module.PiTensorProduct.Projective.Completion
-public import TauCeti.Topology.Algebra.LinearMapCompletion
+import TauCeti.Topology.Algebra.LinearMapCompletion
 
 /-!
 # Symmetry of completed projective tensor products

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Eigenvalues.Order
+import TauCeti.Analysis.Matrix.Eigenvalues.Order
 import Mathlib.LinearAlgebra.Matrix.Hadamard
+import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+public import Mathlib.Analysis.Matrix.Order
 
 /-!
 # Schur's lower eigenvalue bound for Hadamard products

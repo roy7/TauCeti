@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Counting
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Integral
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Integral
 public import TauCeti.NumberTheory.NumberField.ResidueDegree
 import TauCeti.NumberTheory.EffectiveBounds.IdealCount.NormFiber
 import TauCeti.NumberTheory.NumberField.TotallyPositive
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Basic
 
 /-!
 # Prime norms from the trivial ray class

@@ -18,6 +18,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Regul
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.RepresentationTheory.Compact.Haar
 import TauCeti.Topology.VectorBundle.FiberNorm
+public import TauCeti.Geometry.Manifold.VectorBundle.LinearAction
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 
 /-!
 # Invariant connections by Haar averaging

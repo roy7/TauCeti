@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Quasicoherent.ZariskiComparison
 public import TauCeti.AlgebraicGeometry.Sites.Etale.ULift
 public import TauCeti.AlgebraicGeometry.Sites.Fppf.Quasicoherent.EtaleComparison
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.CoefficientChange
 
 /-!
 # Zariski, étale and fppf cohomology of a quasi-coherent module

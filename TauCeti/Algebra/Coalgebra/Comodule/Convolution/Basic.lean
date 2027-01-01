@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Basic
-public import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.Algebra.Coalgebra.Convolution
+public import Mathlib.RingTheory.Coalgebra.Convolution
 
 /-!
 # The convolution algebra acts on a comodule

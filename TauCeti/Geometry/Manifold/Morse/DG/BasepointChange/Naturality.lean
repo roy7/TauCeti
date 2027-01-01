@@ -9,12 +9,14 @@ public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Basic
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.CompositeChange
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Family.Pullback
 public import TauCeti.Geometry.Manifold.Morse.DG.BasepointChange
-public import TauCeti.Geometry.Manifold.Morse.DG.Pullback
+import TauCeti.Geometry.Manifold.Morse.DG.Pullback
 import TauCeti.Algebra.Homology.DG.Twisted.BimoduleContinuation.Coefficients
 import TauCeti.Algebra.Homology.HomologicalComplex.HomologyMapComp
 import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BasepointChange.Augmentation
 import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Family.Continuation
 import TauCeti.AlgebraicTopology.DGLocalSystem.Path.MarkedEvaluation.Entries
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Naturality and composition of the change of basepoint of DG Morse homology

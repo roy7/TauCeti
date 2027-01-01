@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Affine.Triangle
-public import TauCeti.MeasureTheory.Integral.CurveIntegral.Line
+import TauCeti.Analysis.Green.Affine.Triangle
+import TauCeti.MeasureTheory.Integral.CurveIntegral.Line
 public import Mathlib.Basic.Real.Sign
+public import TauCeti.Analysis.Green.Basic
+public import TauCeti.Analysis.Green.Polygonal.Geometry
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Green's theorem for degenerate triangles

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Star.Orthogonal
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.InnerProductSpace.OrthogonalFamily
+import TauCeti.Analysis.InnerProductSpace.OrthogonalFamily
 import TauCeti.Algebra.Ring.Idempotent.Basic
 
 /-!

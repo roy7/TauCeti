@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Corestriction
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.AllDegrees
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Finite-layer corestriction and generic Tate corestriction

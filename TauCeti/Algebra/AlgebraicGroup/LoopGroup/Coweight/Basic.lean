@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Polynomial.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
 public import TauCeti.RingTheory.LaurentSeries.Basic
 import TauCeti.RingTheory.LaurentSeries.LaurentPolynomial
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
 
 /-!
 # The loops `t^λ` of cocharacters

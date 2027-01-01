@@ -13,6 +13,8 @@ import TauCeti.Analysis.Distribution.Support
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Topology.Algebra.Support
 import TauCeti.Topology.Algebra.Support.LeftInverse
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exact supports of the Minkowski Riesz distributions

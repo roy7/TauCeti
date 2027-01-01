@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.Huber.Pair.Category
 public import TauCeti.RingTheory.Perfectoid.PerfectRing
-public import TauCeti.RingTheory.Perfectoid.Plus
+import TauCeti.RingTheory.Perfectoid.Plus
 public import TauCeti.RingTheory.Perfectoid.PrimitiveUntilt.Pair
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.OfHom
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Pair.Theta.Basic
@@ -15,6 +15,12 @@ import TauCeti.Data.Setoid.Basic
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.Perfectoid.PrimitiveUntilt.HomOfTilt
 import TauCeti.RingTheory.Perfectoid.UniformTilt.Pair.Theta.Kernel
+import TauCeti.RingTheory.Ideal.KerRingEquiv
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.CategoryTheory.IsomorphismClasses
+import Mathlib.CategoryTheory.Thin
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Marked untilts

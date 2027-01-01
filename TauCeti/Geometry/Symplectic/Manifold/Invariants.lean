@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.GroupAction.TangentRepresentation
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Action
-public import TauCeti.Geometry.Symplectic.Invariants
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Action
+import TauCeti.Geometry.Symplectic.Invariants
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 
 import TauCeti.Geometry.Manifold.GroupAction.InvariantForm
+public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
+public import Mathlib.Topology.VectorBundle.Riemannian
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Invariant tangent vectors of groups of symplectomorphisms

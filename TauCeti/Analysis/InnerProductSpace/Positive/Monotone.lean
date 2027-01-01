@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Positive.Basic
-public import TauCeti.Analysis.LocallyConvex.StrongOperatorTopology.Basic
+import TauCeti.Analysis.InnerProductSpace.Positive.Basic
+import TauCeti.Analysis.LocallyConvex.StrongOperatorTopology.Basic
 public import Mathlib.Analysis.Normed.Operator.Completeness
 public import Mathlib.Order.ConditionallyCompletePartialOrder.Indexed
 public import Mathlib.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+public import Mathlib.Analysis.InnerProductSpace.Positive
 
 /-!
 # Vigier's monotone convergence theorem

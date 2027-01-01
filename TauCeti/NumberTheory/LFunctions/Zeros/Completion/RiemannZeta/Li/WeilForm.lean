@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.Criterion
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.Criterion
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.Kernel
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.Pairing
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.Pairing
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.WeilForm
 import Mathlib.Analysis.Normed.Group.Tannery
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.Calculus.BumpFunction.Multiplicative
 import TauCeti.Analysis.MellinTransform.Convolution
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.ZeroFreeRegion
+public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Li.Coefficients
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weil's form at the truncated Li kernels, and Weil's criterion

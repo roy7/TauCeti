@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Basic
 
 import TauCeti.Analysis.Complex.UpperHalfPlane.IdealRegion
 import TauCeti.Data.Fin.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Triangle.Convex
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Orientation
 
 /-!
 # The Gauss–Bonnet formula for compact convex hyperbolic polygons

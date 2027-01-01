@@ -16,6 +16,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Supersingular.HasseCoefficient
 import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Height.Supersingular
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Supersingular Legendre curves

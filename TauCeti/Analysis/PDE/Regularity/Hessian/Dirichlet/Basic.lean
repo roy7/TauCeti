@@ -5,15 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Trace
-public import TauCeti.Analysis.PDE.Regularity.Hessian.CurvedBoundary
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Regularity
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.ContDiff
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.Morrey
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.RellichKondrachov
-public import TauCeti.Analysis.Sobolev.Wkp.Compactness
+import TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Trace
+import TauCeti.Analysis.PDE.Regularity.Hessian.CurvedBoundary
+import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Regularity
+import TauCeti.Analysis.Sobolev.LipschitzDomain.ContDiff
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.Morrey
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.RellichKondrachov
+import TauCeti.Analysis.Sobolev.Wkp.Compactness
 public import TauCeti.Analysis.Sobolev.Wkp.Exponent
-public import TauCeti.Analysis.Sobolev.Wkp.FirstOrderZero
+import TauCeti.Analysis.Sobolev.Wkp.FirstOrderZero
 import TauCeti.Analysis.InnerProductSpace.Positive.Definite
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Analysis.Normed.Operator.MethodOfContinuity
@@ -23,6 +23,11 @@ import TauCeti.Analysis.Sobolev.Wkp.Chain
 import TauCeti.Data.ENNReal.Mul
 import TauCeti.MeasureTheory.Function.LpSeminorm.PosPart
 import TauCeti.Topology.MetricSpace.Bounded
+import TauCeti.Analysis.PDE.Regularity.Hessian.Sobolev
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # The `W^{2,p}` Dirichlet problem with continuous coefficients: estimate and uniqueness

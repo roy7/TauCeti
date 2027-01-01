@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.JansonStefansson
+import TauCeti.Combinatorics.Tree.Plane.JansonStefansson
 
 /-!
 # Examples of the Janson–Stefánsson bijection

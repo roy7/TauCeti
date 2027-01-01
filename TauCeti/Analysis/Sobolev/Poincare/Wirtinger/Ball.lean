@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.FirstOrder
+import TauCeti.Analysis.Sobolev.Local.FirstOrder
 import Mathlib.Analysis.Calculus.BumpFunction.Normed
 import Mathlib.Analysis.Convolution
 import Mathlib.Topology.MetricSpace.ProperSpace.Lemmas
@@ -19,6 +19,8 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.CompactExhaustion
 import TauCeti.MeasureTheory.Function.MemLpLoc.Convolution
 import TauCeti.MeasureTheory.Integral.Average.Tendsto
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+public import Mathlib.MeasureTheory.Integral.Average
 
 /-!
 # The Poincaré–Wirtinger inequality on balls for weakly differentiable maps

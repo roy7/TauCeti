@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Poisson.Basic
-public import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.TriangleCount
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.TriangleCount
 import Mathlib.Analysis.SpecificLimits.Normed
 import TauCeti.Analysis.SpecialFunctions.Choose
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
@@ -18,6 +18,10 @@ import TauCeti.Probability.Combinatorics.BinomialRandomGraph.AddEdges
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Clique
 import TauCeti.Probability.Distributions.Poisson.Basic
 import TauCeti.Probability.Distributions.Poisson.TotalVariation
+public import TauCeti.Combinatorics.SimpleGraph.Clique.Triangle.Count
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # Poisson approximation of the triangle count of `G(n, p)`

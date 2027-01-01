@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
 public import Mathlib.Data.Nat.Factorial.NatCast
 
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Powers

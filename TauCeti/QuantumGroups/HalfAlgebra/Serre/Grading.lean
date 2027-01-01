@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Kernel
 public import TauCeti.RingTheory.GradedAlgebra.Generators
-public import TauCeti.RingTheory.GradedAlgebra.Rescale
+import TauCeti.RingTheory.GradedAlgebra.Rescale
 
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 

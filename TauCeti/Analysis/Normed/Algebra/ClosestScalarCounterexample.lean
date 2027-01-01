@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Algebra.Pi
 public import Mathlib.Analysis.InnerProductSpace.Convex
 public import Mathlib.Data.Fin.VecNotation
-public import TauCeti.Analysis.Normed.Group.Pi
+import TauCeti.Analysis.Normed.Group.Pi
 
 /-!
 # A closest-scalar prescription that fails subadditivity

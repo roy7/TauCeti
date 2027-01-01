@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
+import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 public import TauCeti.Combinatorics.SimpleGraph.Transitive.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Clique
 
 /-!
 # Cliques in edge-transitive graphs

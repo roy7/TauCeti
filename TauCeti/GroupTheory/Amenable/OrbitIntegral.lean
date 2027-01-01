@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 public import TauCeti.GroupTheory.Amenable.Basic
-public import TauCeti.MeasureTheory.Function.StronglyMeasurable.InnerRegular
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.InnerRegular
 
 /-!
 # Integrals of translation orbits in `UCB` and invariant means

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
+import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
 public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Hessian
 public import Mathlib.Topology.MetricSpace.Holder
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
@@ -15,6 +15,7 @@ import TauCeti.Analysis.InnerProductSpace.LinearMap
 import TauCeti.Analysis.Normed.Group.Lipschitz
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.MeasureTheory.Function.Jacobian
 
 /-!
 # Restrictions and `Lᵖ` bounds for changes of variables in `W^{k,p}`

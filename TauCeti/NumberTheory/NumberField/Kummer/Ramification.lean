@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.RamificationInertia.Unramified
 public import Mathlib.RingTheory.DedekindDomain.SInteger
-public import TauCeti.NumberTheory.NumberField.Kummer.LocalUnit
+import TauCeti.NumberTheory.NumberField.Kummer.LocalUnit
 public import TauCeti.RingTheory.Valuation.Discrete.Order
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
 import TauCeti.NumberTheory.NumberField.GeneratedField.Basic
@@ -15,6 +15,10 @@ import TauCeti.NumberTheory.NumberField.SplitsCompletely.GaloisClosure
 import TauCeti.NumberTheory.RamificationInertia.Tower
 import TauCeti.RingTheory.DedekindDomain.Different.Derivative
 import TauCeti.RingTheory.Ideal.LiesOver
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Ramification in radical extensions of number fields

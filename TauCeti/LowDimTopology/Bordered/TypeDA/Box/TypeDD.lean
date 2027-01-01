@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA
-public import TauCeti.LowDimTopology.Bordered.TypeDA.Identity
+import TauCeti.LowDimTopology.Bordered.TypeDA.Identity
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Equivalence
 public import TauCeti.LowDimTopology.Bordered.TypeDD
 import TauCeti.Algebra.BigOperators.Fin.ProdPath
@@ -16,10 +16,14 @@ import TauCeti.LinearAlgebra.Multilinear.Comp.Split
 import TauCeti.LinearAlgebra.Multilinear.ContractNth
 import TauCeti.LinearAlgebra.Multilinear.TensorProduct
 import TauCeti.LowDimTopology.Bordered.TypeDA.Box.Bounded
-public import TauCeti.LowDimTopology.Bordered.TypeDA.Invariance
+import TauCeti.LowDimTopology.Bordered.TypeDA.Invariance
 import TauCeti.RingTheory.Idempotents.Corner.Peirce
 public import TauCeti.RingTheory.Idempotents.TensorProduct
 public import TauCeti.RingTheory.TensorProduct.Basic
+public import TauCeti.LowDimTopology.Bordered.TypeDA.Morphism
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The box tensor product of a type `DA` bimodule with a type `DD` structure

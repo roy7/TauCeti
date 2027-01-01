@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Polygon.DeltaMove
-public import TauCeti.Geometry.Polygon.Subdivision
-public import TauCeti.Topology.Homotopy.Isotopy.Push
+import TauCeti.Geometry.Polygon.Subdivision
+import TauCeti.Topology.Homotopy.Isotopy.Push
 import Mathlib.Analysis.LocallyConvex.HahnBanach
+public import TauCeti.Topology.Homotopy.Isotopy.Basic
+public import Mathlib.Analysis.Normed.Group.AddTorsor
 
 /-!
 # Δ-moves are realized by ambient isotopies

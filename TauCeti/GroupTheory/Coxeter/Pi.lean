@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.Coxeter.Bruhat.Basic
 public import Mathlib.GroupTheory.NoncommPiCoprod
 import TauCeti.GroupTheory.Coxeter.Length
+public import TauCeti.GroupTheory.Coxeter.Basic
 
 /-!
 # Products of Coxeter systems

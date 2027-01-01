@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Quotient
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Index
+import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
+import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # The hyperbolic measure on the quotient `Γ \ ℍ`

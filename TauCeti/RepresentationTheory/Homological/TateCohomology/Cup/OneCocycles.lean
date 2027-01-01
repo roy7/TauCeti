@@ -7,7 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Cup
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Connecting.GroupCohomology
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Tate cup product of two one-cocycles

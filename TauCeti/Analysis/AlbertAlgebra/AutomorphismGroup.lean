@@ -8,8 +8,9 @@ module
 public import Mathlib.Topology.MetricSpace.IsometricSMul
 public import TauCeti.Algebra.Algebra.AutomorphismGroup
 public import TauCeti.Analysis.AlbertAlgebra.Compact
-public import TauCeti.Analysis.Normed.Module.FiniteDimension.LinearEquiv
+import TauCeti.Analysis.Normed.Module.FiniteDimension.LinearEquiv
 import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
 
 /-!
 # `F₄` is compact

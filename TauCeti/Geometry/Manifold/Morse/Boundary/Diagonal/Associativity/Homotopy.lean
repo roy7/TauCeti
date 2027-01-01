@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Algebra.Bilinear
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
-public import TauCeti.LinearAlgebra.Finsupp.LSum
+import TauCeti.LinearAlgebra.Finsupp.LSum
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The associativity homotopy of tree counts

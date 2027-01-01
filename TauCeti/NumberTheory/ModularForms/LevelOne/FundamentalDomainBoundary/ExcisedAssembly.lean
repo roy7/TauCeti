@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Assembly
+import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Assembly
 public import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.SingularSets
 
 import TauCeti.Analysis.Calculus.PeriodicDeriv
 import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.ExcisionSeparation
+import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.ArcPairing
+import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Ceiling.Bridge
+public import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.CuspCircle
+import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.VerticalCancel
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The excised boundary contour integral of a level-one logarithmic derivative

@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ContDiff.LocalInjectivity
-public import TauCeti.Geometry.Symplectic.Floer.Translation.Kernel
-public import TauCeti.Topology.Instances.Real.SliceInjective
+import TauCeti.Analysis.Calculus.ContDiff.LocalInjectivity
+import TauCeti.Geometry.Symplectic.Floer.Translation.Kernel
+import TauCeti.Topology.Instances.Real.SliceInjective
 import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft
 import Mathlib.Analysis.Calculus.LineDeriv.Basic
 import Mathlib.Analysis.Normed.Module.ContinuousInverse
 import TauCeti.Analysis.Calculus.LocalPotentials
 import TauCeti.Dynamics.Flow.Translation
+import TauCeti.Geometry.Symplectic.Floer.UniqueContinuation
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Regular points of Floer trajectories

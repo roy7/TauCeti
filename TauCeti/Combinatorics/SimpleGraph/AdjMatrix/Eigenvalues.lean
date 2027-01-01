@@ -23,6 +23,7 @@ import TauCeti.Data.Matrix.DotProduct
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 import TauCeti.Combinatorics.SimpleGraph.Degree
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The adjacency spectrum of a finite simple graph

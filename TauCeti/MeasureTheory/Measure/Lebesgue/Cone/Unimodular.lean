@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Integer
-public import TauCeti.MeasureTheory.Measure.Lebesgue.Cone.Basic
-import Mathlib.MeasureTheory.Constructions.Pi
+import TauCeti.MeasureTheory.Measure.Lebesgue.Cone.Basic
+public import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.Analysis.Convex.Join
+public import Mathlib.Analysis.Convex.Join
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The volume of a cone in unimodular coordinates

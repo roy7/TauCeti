@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Analysis.PDE.EllipticBoundary.DouglisNirenberg
 public import TauCeti.RingTheory.MvPolynomial.Rescale
-public import TauCeti.Analysis.Complex.Polynomial.Conjugation
+import TauCeti.Analysis.Complex.Polynomial.Conjugation
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.RingTheory.MvPolynomial.Line.Restriction
+import TauCeti.Analysis.PDE.EllipticBoundary.ProperEllipticity
 
 /-!
 # Proper ellipticity of real systems

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
-public import TauCeti.Topology.Convenient.Category
+import TauCeti.Topology.Convenient.Category
 import Mathlib.Algebra.Category.ModuleCat.EpiMono
+public import Mathlib.Topology.Convenient.Category
+public import TauCeti.Topology.Convenient.GeneratedBy
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Cubical chains and generated topologies

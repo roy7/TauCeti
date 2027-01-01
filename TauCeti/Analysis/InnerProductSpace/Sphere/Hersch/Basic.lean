@@ -5,7 +5,7 @@ Authors: Giada Franz, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Sphere.Basic
+import TauCeti.Analysis.InnerProductSpace.Sphere.Basic
 public import TauCeti.Analysis.InnerProductSpace.Sphere.Boost
 public import Mathlib.Analysis.InnerProductSpace.Calculus
 public import Mathlib.Analysis.SpecialFunctions.Sqrt

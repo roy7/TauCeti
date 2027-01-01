@@ -11,6 +11,7 @@ import TauCeti.Analysis.Complex.VerticalStrip.Line.Basic
 import TauCeti.Analysis.Contour.ConnectorLimit
 import TauCeti.Analysis.Contour.Residue.Rectangle
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Shifting a vertical line of integration past isolated singularities

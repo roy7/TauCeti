@@ -10,6 +10,8 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 import TauCeti.Geometry.Manifold.DifferentialForm.Squared
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.MapCoeff
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Assoc
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The square of the covariant exterior derivative and the Bianchi identity

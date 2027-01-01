@@ -5,11 +5,17 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.FieldTheory.RealClosure.IVT
+import TauCeti.FieldTheory.RealClosure.IVT
 public import TauCeti.Algebra.Polynomial.Eval.OneSided
 import TauCeti.Algebra.Polynomial.Eval.Infinity
 public import Mathlib.Basic.Sign.Basic
 import TauCeti.Data.Finset.Jumps
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Ring.IsFormallyReal
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.NormNum.GCD
 
 /-! # Polynomial signs between roots in a real closed field
 

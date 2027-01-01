@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.HomLocalDatum
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Integrable
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Integrable
 public import TauCeti.NumberTheory.ThetaLift.StandardData.Tame
 import TauCeti.NumberTheory.ThetaLift.StandardData.Frame
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Terms
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Growth
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
 
 /-!
 # Integrable terms of the standard row and column data

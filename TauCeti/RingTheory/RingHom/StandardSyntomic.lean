@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Syntomic.Localization
-public import TauCeti.RingTheory.Syntomic.Smooth
+import TauCeti.RingTheory.Syntomic.Localization
+import TauCeti.RingTheory.Syntomic.Smooth
 public import Mathlib.RingTheory.RingHom.StandardSmooth
 public import Mathlib.RingTheory.RingHom.Locally
 public import Mathlib.RingTheory.RingHom.Flat
 public import Mathlib.RingTheory.RingHom.FinitePresentation
 import TauCeti.RingTheory.RingHom.Locally
+import TauCeti.RingTheory.Syntomic.Composition
+public import TauCeti.RingTheory.Syntomic.StandardSyntomic
 
 /-!
 # Standard syntomic ring homomorphisms

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.TensorProduct
+import TauCeti.LinearAlgebra.BilinearForm.TensorProduct
 public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
-public import TauCeti.LinearAlgebra.TensorProduct.Congr
+import TauCeti.LinearAlgebra.TensorProduct.Congr
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # The orthogonal–symplectic dual pair

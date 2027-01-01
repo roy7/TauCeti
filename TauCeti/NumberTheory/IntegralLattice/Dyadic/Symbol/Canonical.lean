@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.Compartment
 import TauCeti.NumberTheory.LegendreSymbol.ZModChar
+public import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.JordanSplitting
 
 /-!
 # Trains, signways and the canonical `2`-adic symbol

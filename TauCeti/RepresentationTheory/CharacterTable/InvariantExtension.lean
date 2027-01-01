@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.GroupTheory.SemidirectProduct
 public import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
 import TauCeti.RepresentationTheory.CharacterTable.Automorphism
 import TauCeti.RepresentationTheory.Induction.Clifford.Decomposition
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
+public import Mathlib.GroupTheory.SemidirectProduct
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Extending an invariant irreducible character by a virtual character

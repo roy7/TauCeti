@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Measure.CharacterIntegral
+import TauCeti.NumberTheory.Padics.Measure.CharacterIntegral
 public import TauCeti.NumberTheory.Padics.Measure.JointFiniteProjection
 
 import Mathlib.Algebra.Group.TypeTags.Finite
 import Mathlib.Topology.Instances.ZMod
+public import Mathlib.NumberTheory.Padics.Measure.Monoid
 
 /-!
 # Finite measure algebras

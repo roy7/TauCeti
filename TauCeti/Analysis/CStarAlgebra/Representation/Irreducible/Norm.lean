@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.GNS.Irreducible
+import TauCeti.Analysis.CStarAlgebra.GNS.Irreducible
 import Mathlib.Analysis.CStarAlgebra.Unitization
 import TauCeti.Analysis.CStarAlgebra.GNS.Basic
 import TauCeti.Analysis.CStarAlgebra.State.Spectrum
+public import TauCeti.Analysis.CStarAlgebra.Representation.Irreducible.Basic
+public import TauCeti.Analysis.CStarAlgebra.State.Space
+public import Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal
 
 /-!
 # Irreducible representations detect the norm

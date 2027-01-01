@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Compactification.OnePoint.UnitBall
-public import TauCeti.Topology.Homotopy.Cube.Radius
+import TauCeti.Topology.Homotopy.Cube.Radius
+public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+public import Mathlib.Topology.Homotopy.HomotopyGroup
 
 /-!
 # Collapsing the boundary of the cube

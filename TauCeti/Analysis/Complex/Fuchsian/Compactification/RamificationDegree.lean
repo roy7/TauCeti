@@ -12,6 +12,7 @@ import TauCeti.Analysis.Complex.Fuchsian.Compactification.FiniteHolomorphicMap
 import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Cofinite
 import TauCeti.Analysis.Complex.Fuchsian.Cusp.Finite
 import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Cofinite
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Total ramification in terms of cusp counts and elliptic orders

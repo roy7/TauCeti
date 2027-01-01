@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FiniteAbelian.CosetLaw
+import TauCeti.GroupTheory.FiniteAbelian.CosetLaw
 import Mathlib.Analysis.Normed.Ring.Finite
+public import Mathlib.Analysis.Complex.Norm
 
 /-!
 # Weighted character sums with prescribed fibre counts

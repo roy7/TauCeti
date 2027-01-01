@@ -9,6 +9,11 @@ public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.GroupTheory.QuotientGroup.Basic
 import TauCeti.Analysis.Complex.Circle.Torsion
 import TauCeti.GroupTheory.QuotientGroup.CharacterExtension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finiteness of circle-valued character extensions

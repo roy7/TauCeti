@@ -18,7 +18,7 @@ import TauCeti.RingTheory.MvPowerSeries.Order
 -- Proof-only: coefficients of `H(a) - H(b)`.
 import TauCeti.RingTheory.MvPowerSeries.Substitution
 -- Proof-only: algebra maps out of `R⟦X⟧` agree with `aeval` on polynomials.
-import TauCeti.RingTheory.PowerSeries.Basic
+public import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Evaluation
 import TauCeti.RingTheory.PowerSeries.Order
 import Mathlib.RingTheory.MvPowerSeries.NoZeroDivisors

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Product
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Product
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Quotient.Basic
-public import TauCeti.CategoryTheory.Sites.CosetSheaf.Product
+import TauCeti.CategoryTheory.Sites.CosetSheaf.Product
+public import TauCeti.Algebra.AlgebraicGroup.Product
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Product
 
 /-!
 # The loop Grassmannian of a product of groups

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Algebraic.BaseChange.Boundary.Strata
+import TauCeti.Geometry.Toric.Algebraic.BaseChange.Boundary.Strata
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Hirzebruch
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Point
 public import TauCeti.Geometry.Toric.Algebraic.Fan.ProjectiveSpace.Basic
+public import TauCeti.Geometry.Toric.Algebraic.BaseChange.Boundary.Basic
+public import TauCeti.AlgebraicGeometry.NormalCrossings.BranchTuple
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
 
 /-!
 # Boundary strata of the point, Hirzebruch and projective plane fans

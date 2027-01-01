@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MonoidAlgebra.Basic
-public import TauCeti.Algebra.MonoidAlgebra.Center
-public import TauCeti.RingTheory.Idempotents.Primitive.Central
-public import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+import TauCeti.Algebra.MonoidAlgebra.Center
+import TauCeti.RingTheory.Idempotents.Primitive.Central
+import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+public import TauCeti.RingTheory.Idempotents.Primitive.Basic
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # Block idempotents of a group algebra

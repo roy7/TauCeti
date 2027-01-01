@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
-public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Rep
+import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Rep
+public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Objects of `Ell/B` which are flat over `Ell/B`

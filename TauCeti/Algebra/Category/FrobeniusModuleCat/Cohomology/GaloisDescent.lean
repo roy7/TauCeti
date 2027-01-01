@@ -9,7 +9,7 @@ public import TauCeti.Algebra.Category.FrobeniusModuleCat.Cohomology.Basic
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.GaloisDescent.ExtendScalars
 public import TauCeti.Algebra.Ring.Subring.EqLocus
 public import TauCeti.RepresentationTheory.RestrictScalars
-public import TauCeti.RepresentationTheory.Subrepresentation.Quotient
+import TauCeti.RepresentationTheory.Subrepresentation.Quotient
 import TauCeti.RepresentationTheory.Invariants
 import TauCeti.RepresentationTheory.NormInvariants
 

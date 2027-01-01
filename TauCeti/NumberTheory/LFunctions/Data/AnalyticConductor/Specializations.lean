@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.LFunctions.Data.AnalyticConductor.Basic
 public import TauCeti.NumberTheory.LFunctions.Data.Normalization
 public import TauCeti.NumberTheory.LFunctions.Data.RiemannZeta
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Normalization and the Riemann zeta analytic conductor

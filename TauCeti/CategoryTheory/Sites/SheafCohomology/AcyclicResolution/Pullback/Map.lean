@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution.Pullback
+import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution.Pullback
 import TauCeti.CategoryTheory.Sites.Limits
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Pullback
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
+import TauCeti.Algebra.Homology.HomologicalComplex.FunctorCategory
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # Inverse image of classes of sections, followed by a morphism of resolutions

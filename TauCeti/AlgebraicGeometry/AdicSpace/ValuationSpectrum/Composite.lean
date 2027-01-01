@@ -8,6 +8,7 @@ module
 public import Mathlib.RingTheory.Valuation.Extension
 public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.ZariskiRiemann
 public import TauCeti.RingTheory.Valuation.Composite.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
 
 /-!
 # Composite valuations and the valuation spectrum of a residue field

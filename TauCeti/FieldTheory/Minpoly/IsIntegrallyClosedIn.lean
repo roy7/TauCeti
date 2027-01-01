@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Polynomial.IsIntegral
-public import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
+import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
 
 import Mathlib.FieldTheory.PrimitiveElement
+public import Mathlib.FieldTheory.Relrank
+public import Mathlib.FieldTheory.LinearDisjoint
 
 /-!
 # Minimal polynomials over a relatively algebraically closed base field

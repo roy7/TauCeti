@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Homomorphism
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Homomorphism
 import TauCeti.AlgebraicGeometry.FiniteEtale.GeometricallyConnected
 import TauCeti.AlgebraicGeometry.Geometrically.SepClosed
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Functoriality
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 
 /-!
 # Finite étale covers under extension of a separably closed base field

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.NonlinearCaratheodory.Ball
+import TauCeti.Analysis.ODE.NonlinearCaratheodory.Ball
 import Mathlib.Analysis.Complex.ExponentialBounds
+public import Mathlib.Analysis.ODE.PicardLindelof
 
 /-!
 # Checks for the local nonlinear Carathéodory theorem

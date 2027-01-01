@@ -7,12 +7,13 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Trace
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.CommRing
-public import TauCeti.Geometry.Sphere.Connected
+import TauCeti.Geometry.Sphere.Connected
 public import TauCeti.Topology.Sphere.Coord
 
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import TauCeti.Geometry.Manifold.Degree.HairyBall
 import TauCeti.LinearAlgebra.Matrix.OneSubVecMulVec
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Continuous tangent sections on Euclidean spheres and failure of projective cancellation

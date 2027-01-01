@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Metric
-public import TauCeti.MeasureTheory.Measure.GiryMonad
-public import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.MeasureTheory.Measure.GiryMonad
+import TauCeti.Probability.Kernel.Composition.Power
+public import Mathlib.Probability.Kernel.Composition.Comp
 
 /-!
 # Lower bounds for products of kernels along walks in a graph

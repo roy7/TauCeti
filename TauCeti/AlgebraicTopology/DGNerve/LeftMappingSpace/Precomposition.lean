@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.DGNerve.LeftMappingSpace.Basic
 public import TauCeti.AlgebraicTopology.DGNerve.RightMappingSpace.Postcomposition
+import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
 
 /-!
 # Geometric precomposition on dg-nerve left mapping spaces

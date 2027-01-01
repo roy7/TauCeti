@@ -5,9 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.AsymptoticCone.Angular.Chord
+import TauCeti.Topology.MetricSpace.AsymptoticCone.Angular.Chord
 public import TauCeti.Topology.MetricSpace.Intrinsic.Basic
 import TauCeti.Topology.Instances.ENNReal
+public import TauCeti.Topology.MetricSpace.AsymptoticCone.Angular.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Angular lower bound for the intrinsic chord distance

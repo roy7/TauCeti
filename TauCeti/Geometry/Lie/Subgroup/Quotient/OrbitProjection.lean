@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Quotient
-public import TauCeti.Geometry.Manifold.GroupAction.ExtDeriv
-public import TauCeti.Geometry.Manifold.GroupAction.Quotient.Form
-public import TauCeti.Geometry.Manifold.Submersion.Split
+import TauCeti.Geometry.Manifold.GroupAction.ExtDeriv
+import TauCeti.Geometry.Manifold.GroupAction.Quotient.Form
+import TauCeti.Geometry.Manifold.Submersion.Split
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+public import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
+import TauCeti.Geometry.Manifold.Submersion.Basic
 
 /-!
 # Orbit spaces of a closed subgroup over those of the ambient group

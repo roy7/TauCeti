@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.AlexanderSpanier.Suspension.Relative
-public import TauCeti.Topology.Homotopy.Cube.Basic
+import TauCeti.AlgebraicTopology.AlexanderSpanier.Suspension.Relative
+import TauCeti.Topology.Homotopy.Cube.Basic
 public import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.Basic
 import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.Pair
 import Mathlib.Data.Fintype.Option
+public import TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Relative
+import TauCeti.AlgebraicTopology.AlexanderSpanier.Homotopy
+public import Mathlib.Topology.Homotopy.HomotopyGroup
 
 /-!
 # The cohomology of cube pairs

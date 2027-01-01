@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
-public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.GeneratedMap
-public import TauCeti.Geometry.Symplectic.Lagrangian.Exact
+import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
+import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.GeneratedMap
+import TauCeti.Geometry.Symplectic.Lagrangian.Exact
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
 import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Mixed
 import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Family.Basic
+public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.MixedHessian
+public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Correspondence
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Prod
+import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Basic
+public import TauCeti.Geometry.Manifold.RegularValue
+import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Generating families on manifolds

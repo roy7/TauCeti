@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.EtaleTransfer
+import TauCeti.LinearAlgebra.BilinearForm.EtaleTransfer
 public import TauCeti.RingTheory.Grassmannian.Isotropic
 public import TauCeti.RingTheory.Grassmannian.StableLocus
+public import TauCeti.LinearAlgebra.BilinearForm.CentralBaseChange
+import TauCeti.LinearAlgebra.BilinearForm.Transfer
+public import TauCeti.RingTheory.Trace.Projective
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Stable isotropic submodules of a scalar extension

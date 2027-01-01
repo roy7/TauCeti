@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Bracket
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Root.Differential
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Generated.Preserves
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Generated.Preserves
 import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Generation
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Bracket invariance for the short-root F₄ carrier over 𝔽₂

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Regular
+import TauCeti.MeasureTheory.Measure.Regular
 import TauCeti.Topology.UniformSpace.Compact
+public import Mathlib.MeasureTheory.Measure.Regular
 
 /-!
 # Approximating finite measurable labels by relabeling

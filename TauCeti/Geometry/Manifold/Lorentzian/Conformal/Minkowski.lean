@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Lorentzian.Conformal.Length
+import TauCeti.Geometry.Manifold.Lorentzian.Conformal.Length
 public import TauCeti.Geometry.Manifold.Lorentzian.Model.Minkowski
 import TauCeti.Analysis.Calculus.Deriv.Second
+public import TauCeti.Geometry.Manifold.Lorentzian.Curve.Length.Basic
+public import TauCeti.Geometry.Manifold.Lorentzian.Conformal.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conformal changes of the Minkowski metric

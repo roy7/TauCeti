@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import TauCeti.RepresentationTheory.LinearCharacter.Basic
 public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
 public import Mathlib.RingTheory.Ideal.Span
 import Mathlib.RepresentationTheory.Equiv
 import TauCeti.RepresentationTheory.OfMulAction.CharEigenspace
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Twisted augmentation and the obstruction to lifting character eigenvectors

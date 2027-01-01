@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Cellular.Coproduct
 public import TauCeti.Topology.CWComplex.Classical.Skeleton.CellMap
 import Mathlib.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # The cellular boundary on a cell generator

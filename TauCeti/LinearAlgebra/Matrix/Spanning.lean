@@ -21,6 +21,7 @@ import TauCeti.LinearAlgebra.Span.Pi
 import TauCeti.RingTheory.LocalRing.Module
 
 import TauCeti.Data.Matrix.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Families of matrices spanning the matrix algebra

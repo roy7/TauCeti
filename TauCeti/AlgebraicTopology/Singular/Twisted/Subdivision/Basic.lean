@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Subdivision.Homotopy
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
+import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Coeff
 import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
 
 /-!
 # Barycentric subdivision of singular chains with local coefficients

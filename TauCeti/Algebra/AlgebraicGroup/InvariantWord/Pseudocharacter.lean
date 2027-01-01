@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Pseudocharacter.Substitution
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Pseudocharacter.Substitution
 public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.ExcursionFamily.Basic
 public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.PointInvariants
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.Pseudocharacter.Basic
 
 /-!
 # The invariant word algebra represents pseudocharacters

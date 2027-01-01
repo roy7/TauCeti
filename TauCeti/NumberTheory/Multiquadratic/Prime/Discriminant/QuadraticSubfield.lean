@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Independence
-public import TauCeti.NumberTheory.Multiquadratic.Subfield.Classification
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.Discriminant
+import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Independence
+import TauCeti.NumberTheory.Multiquadratic.Subfield.Classification
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Discriminant
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.OfSquarefree
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Quadratic subfields of a prime-discriminant compositum

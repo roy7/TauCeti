@@ -18,6 +18,7 @@ import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.Charpoly.Degree
 import TauCeti.LinearAlgebra.Charpoly.Inverse
 import TauCeti.LinearAlgebra.Charpoly.Quotient
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The ring of class functions on all square matrices over a finite field

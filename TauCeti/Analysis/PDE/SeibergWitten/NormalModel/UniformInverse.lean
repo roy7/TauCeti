@@ -8,6 +8,10 @@ module
 public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.CompressedInverse
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 import TauCeti.Analysis.Calculus.IteratedFDeriv.RingInverse
+import TauCeti.Analysis.PDE.Vortex.Fredholm
+import TauCeti.Analysis.Fredholm.Criteria
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import TauCeti.Analysis.Normed.Operator.Banach
 
 /-!
 # The compressed inverse of the frozen normal model at every frequency

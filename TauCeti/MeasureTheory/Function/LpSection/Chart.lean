@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.VectorBundle.Constructions
 public import TauCeti.MeasureTheory.Function.LpSection.Basic
-public import TauCeti.Topology.FiberBundle.Trivial
+import TauCeti.Topology.FiberBundle.Trivial
 
 /-!
 # `Lᵖ` sections in local coordinates

@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Functor
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Representability
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Functor
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Representability
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.RingTheory.TensorProduct.Free
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.LeftMulMatrix
-public import TauCeti.RingTheory.FittingIdeal.TensorProduct
-public import TauCeti.RingTheory.TensorProduct.Free
+import TauCeti.RingTheory.FittingIdeal.TensorProduct
+import TauCeti.RingTheory.TensorProduct.Free
 import TauCeti.RingTheory.TensorProduct.Maps
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Basic
+public import TauCeti.RingTheory.FittingIdeal.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
 
 /-!
 # Closed subgroup schemes of `GL(C)` inside the units of an algebra `C`

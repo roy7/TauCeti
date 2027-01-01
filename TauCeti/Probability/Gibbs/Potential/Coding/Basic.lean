@@ -9,6 +9,8 @@ public import Mathlib.Probability.Independence.Basic
 public import TauCeti.Probability.Gibbs.Potential.SingleSite
 import TauCeti.Data.Finset.Update
 import TauCeti.MeasureTheory.Measure.PiWithDensity
+import TauCeti.MeasureTheory.Integral.Pi
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The coding lemma for Gibbs distributions

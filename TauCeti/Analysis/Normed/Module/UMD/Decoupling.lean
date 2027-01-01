@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Tangent
-public import TauCeti.Probability.Martingale.Difference.OperatorField
-public import TauCeti.Probability.IdentDistrib.Independent
+import TauCeti.Analysis.Normed.Module.UMD.Tangent
+import TauCeti.Probability.Martingale.Difference.OperatorField
+import TauCeti.Probability.IdentDistrib.Independent
 import TauCeti.Probability.IdentDistrib.OperatorField
+public import TauCeti.Probability.IdentDistrib.Conditional
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+import TauCeti.Probability.Martingale.Difference.OnCover
+public import TauCeti.Probability.Martingale.Difference.Finite
+public import Mathlib.Probability.Independence.Conditional
 
 /-!
 # Decoupling with predictable operator coefficients

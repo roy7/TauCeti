@@ -5,9 +5,13 @@ Authors: Jin-Cheng Guu
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.End
-public import TauCeti.CategoryTheory.Monoidal.Action.LinearFunctor
-public import TauCeti.CategoryTheory.Monoidal.Action.RigidAdjunction
+import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.End
+import TauCeti.CategoryTheory.Monoidal.Action.LinearFunctor
+import TauCeti.CategoryTheory.Monoidal.Action.RigidAdjunction
+public import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.Composition
+public import Mathlib.CategoryTheory.Monoidal.Action.LinearFunctor
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # The action tensor comparison for represented internal Homs

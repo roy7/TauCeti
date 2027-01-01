@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Dolbeault
-public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Symbol
+import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Symbol
 import Mathlib.Algebra.Lie.OfAssociative
 import TauCeti.Algebra.Ring.NegOnePow
 import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Uncurry
@@ -14,6 +14,9 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Leibniz
 import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
 import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Naturality
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Metric
+import TauCeti.Geometry.Symplectic.Complex.HermitianForm
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Dolbeault Laplacians and the conjugate Hodge star

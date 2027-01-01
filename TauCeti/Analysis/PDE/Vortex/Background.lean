@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.EndFraming
-public import TauCeti.Analysis.Complex.LogOneAddNormSq
-public import TauCeti.Analysis.Polynomial.AtInfinity
-public import TauCeti.Analysis.Normed.Module.Ball.UnivUnitBall
+import TauCeti.Analysis.PDE.Vortex.EndFraming
+import TauCeti.Analysis.Complex.LogOneAddNormSq
+import TauCeti.Analysis.Polynomial.AtInfinity
+import TauCeti.Analysis.Normed.Module.Ball.UnivUnitBall
 public import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.SpecialFunctions.Exp.UniformConvergence
+public import TauCeti.Analysis.PDE.Vortex.Reconstruction
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # The background amplitude of the prescribed-zero vortex problem

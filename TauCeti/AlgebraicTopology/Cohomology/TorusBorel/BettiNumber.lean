@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.TorusBorel
+import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.TorusBorel
 public import TauCeti.AlgebraicTopology.Singular.BettiNumber
 import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
 import TauCeti.AlgebraicTopology.Cellular.Lacunary
 import TauCeti.AlgebraicTopology.Cohomology.Fibration.FiberBundle
 import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Field
+import TauCeti.Topology.CWComplex.Classical.EvenCells
+public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Borel
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+import TauCeti.Topology.CWComplex.Classical.Product
+import Mathlib.Algebra.Category.ModuleCat.Projective
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.RingTheory.HopkinsLevitzki
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Betti numbers of the finite Borel constructions of a torus space

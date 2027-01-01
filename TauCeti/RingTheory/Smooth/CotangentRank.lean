@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.RingHom.LocallyStandardSmooth
 public import Mathlib.RingTheory.Smooth.Local
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
-public import TauCeti.RingTheory.FittingIdeal.BaseChange
+import TauCeti.RingTheory.FittingIdeal.BaseChange
 public import Mathlib.RingTheory.Smooth.Locus
 import Mathlib.RingTheory.Etale.Kaehler
 import Mathlib.RingTheory.Kaehler.Polynomial
@@ -19,6 +19,7 @@ public import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 import TauCeti.RingTheory.Extension.Presentation.Basic
 import TauCeti.RingTheory.RingHom.Locally
+public import TauCeti.RingTheory.FittingIdeal.Basic
 
 /-!
 # Smoothness from the rank of the differentials

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
 import TauCeti.CategoryTheory.Abelian.DiagramLemmas.CokernelComp
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExtClass
+public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.Algebra.Exact.Basic
 
 /-!
 # `Ext` out of the cokernel of a morphism in the image of a functor

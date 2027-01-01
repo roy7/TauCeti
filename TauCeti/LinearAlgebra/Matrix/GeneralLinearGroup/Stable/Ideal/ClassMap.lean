@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable.Ideal.StableRange
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable.Ideal.StableRange
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Congruence.Transvection
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Extend
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Extend
 public import TauCeti.RingTheory.TwoSidedIdeal.Operations
 import TauCeti.GroupTheory.Commutator.Subgroup
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable.Ideal.Determinant
+public import TauCeti.RingTheory.StableRange
 
 /-!
 # The class maps of principal congruence subgroups into relative `K₁`

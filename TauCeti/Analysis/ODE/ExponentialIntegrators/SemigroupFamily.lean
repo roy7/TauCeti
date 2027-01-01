@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.ExponentialIntegrators.EvolutionFamily
-public import TauCeti.Analysis.Semigroups.CauchyProblem.Uniqueness
+import TauCeti.Analysis.Semigroups.CauchyProblem.Uniqueness
 public import TauCeti.Analysis.Semigroups.GrowthBound
+public import TauCeti.Analysis.Semigroups.CauchyProblem.Basic
 
 /-!
 # Evolution families of strongly continuous semigroups

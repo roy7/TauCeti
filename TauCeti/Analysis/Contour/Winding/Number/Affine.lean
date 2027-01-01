@@ -5,8 +5,9 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.Analysis.Contour.Winding.Number.Scale
-public import TauCeti.Analysis.Contour.Winding.Number.Translate
+import TauCeti.Analysis.Contour.Winding.Number.Scale
+import TauCeti.Analysis.Contour.Winding.Number.Translate
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
 
 /-!
 # Affine coordinate changes for contour winding numbers

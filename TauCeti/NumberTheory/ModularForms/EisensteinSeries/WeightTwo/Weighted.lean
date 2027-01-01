@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Weighted
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Weighted
 public import Mathlib.NumberTheory.ModularForms.QExpansion
 public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.E2.Defs
 import TauCeti.Analysis.Complex.Basic
@@ -20,6 +20,7 @@ import TauCeti.NumberTheory.ModularForms.Basic
 import Mathlib.Algebra.BigOperators.Balance
 import Mathlib.Analysis.Normed.Group.Tannery
 import Mathlib.NumberTheory.ModularForms.LevelOne.DimensionFormula
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weight-two Eisenstein series weighted by a function of residues

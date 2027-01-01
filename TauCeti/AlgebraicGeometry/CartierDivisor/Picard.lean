@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.CartierDivisor.Representation
-public import TauCeti.AlgebraicGeometry.CartierDivisor.TensorProduct
+import TauCeti.AlgebraicGeometry.CartierDivisor.TensorProduct
 
 /-!
 # Cartier divisors and the Picard group

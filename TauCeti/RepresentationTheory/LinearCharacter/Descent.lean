@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.Exponent
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
-public import TauCeti.Algebra.Group.Hom.Lift
+import TauCeti.Algebra.Group.Hom.Lift
 
 /-!
 # Descent of linear characters

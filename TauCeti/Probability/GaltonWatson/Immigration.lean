@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.Process
+import TauCeti.Probability.GaltonWatson.Process
+public import TauCeti.Probability.GaltonWatson.Kernel
+import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.Independence.ConvolutionPower
+public import Mathlib.Probability.ProductMeasure
+import TauCeti.MeasureTheory.Group.Convolution.LIntegral
 
 /-!
 # Galton–Watson processes with immigration

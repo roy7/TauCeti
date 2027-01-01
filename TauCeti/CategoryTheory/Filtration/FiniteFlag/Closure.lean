@@ -7,14 +7,16 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.Subcategory
 public import Mathlib.CategoryTheory.Simple
-public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Extension
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.Extension
 public import TauCeti.CategoryTheory.Exact.ExtensionClosed
-public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 public import TauCeti.CategoryTheory.ObjectProperty.OfObjOn
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.Abelian.DiagramLemmas.ThreeByThree
 import TauCeti.CategoryTheory.Limits.Shapes.Kernels
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Kernels
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.Snoc
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Basic
 
 /-!
 # Objects with finite flags

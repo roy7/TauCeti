@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Depth.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.Support.LocalCohomology
+import TauCeti.AlgebraicGeometry.Cohomology.Support.LocalCohomology
 import TauCeti.AlgebraicGeometry.Cohomology.Support.RegularSequence
 import TauCeti.RingTheory.Depth.LocalCohomology
 import TauCeti.RingTheory.Depth.WeaklyRegular
+public import TauCeti.AlgebraicGeometry.Cohomology.Support
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Depth and cohomology with supports on an affine scheme

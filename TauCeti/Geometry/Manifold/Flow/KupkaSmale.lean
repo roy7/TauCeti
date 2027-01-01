@@ -13,6 +13,8 @@ import TauCeti.Geometry.Manifold.Flow.SectionFixedPoint
 import TauCeti.Geometry.Manifold.Flow.ShiftPerturbation
 import TauCeti.Geometry.Manifold.MFDeriv.Translation
 import TauCeti.Geometry.Manifold.RegularValue
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Generic perturbations make closed orbits nondegenerate

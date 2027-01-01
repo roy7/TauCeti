@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.MeasureTheory.Varifold.BlowUp
-public import TauCeti.Topology.Grassmannian.ImagePlane
+import TauCeti.Topology.Grassmannian.ImagePlane
 public import TauCeti.Topology.Grassmannian.StarProjection.Jacobian
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 import TauCeti.Analysis.Normed.Module.ContinuousSMul
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.Analysis.InnerProductSpace.RangeProjection
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Push-forward of varifolds in Euclidean spaces

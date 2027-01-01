@@ -16,6 +16,7 @@ import TauCeti.Analysis.InnerProductSpace.ExteriorPower.ThreeDimensional
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Basic
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Extension
 import TauCeti.Analysis.InnerProductSpace.Projection.OrthogonalVector
+import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
 
 /-!
 # Algebraic curvature tensors in dimension three

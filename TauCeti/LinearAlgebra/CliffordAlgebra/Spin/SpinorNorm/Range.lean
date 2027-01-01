@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.Representation
+import TauCeti.LinearAlgebra.QuadraticForm.Representation
 public import Mathlib.Algebra.Group.Pointwise.Set.Basic
 import Mathlib.GroupTheory.Index
 import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic

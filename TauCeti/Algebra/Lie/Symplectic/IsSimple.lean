@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Classical
-public import TauCeti.Algebra.Lie.Symplectic.Transvection
+import TauCeti.Algebra.Lie.Symplectic.Transvection
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Lie.SkewAdjoint
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
 import TauCeti.LinearAlgebra.SesquilinearForm.Separating
 import TauCeti.LinearAlgebra.SymplecticGroup
+public import Mathlib.Algebra.Lie.Semisimple.Defs
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
 
 /-!
 # Simplicity of the symplectic Lie algebra

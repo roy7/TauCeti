@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.LineDeriv.Basic
 public import Mathlib.Analysis.Complex.CauchyIntegral
-public import TauCeti.MeasureTheory.Integral.Torus.ContinuousMap
+import TauCeti.MeasureTheory.Integral.Torus.ContinuousMap
 import Mathlib.Analysis.Analytic.Constructions
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Analysis.Complex.LocallyUniformLimit
@@ -21,6 +21,7 @@ import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Basic
 import TauCeti.Topology.Compactness.Normed
+public import Mathlib.MeasureTheory.Integral.TorusIntegral
 
 /-!
 # The Cauchy integral formula on polydiscs and analyticity in several variables

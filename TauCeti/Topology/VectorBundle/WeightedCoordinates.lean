@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Countable
+import TauCeti.Topology.VectorBundle.Countable
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Basic
 public import Mathlib.LinearAlgebra.Finsupp.Defs
+public import TauCeti.Topology.PartitionOfUnity.Gap
+import TauCeti.Topology.PartitionOfUnity.Basic
 
 /-!
 # Locally finite weighted orthonormal coordinates

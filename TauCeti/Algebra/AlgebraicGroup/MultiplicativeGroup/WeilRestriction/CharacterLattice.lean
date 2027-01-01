@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CharacterValue
+import TauCeti.Algebra.AlgebraicGroup.CharacterValue
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Functoriality
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.WeilRestriction.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Embeddings
-public import TauCeti.RingTheory.TotallySplit
+import TauCeti.RingTheory.TotallySplit
 import TauCeti.Algebra.AlgebraicGroup.Torus.CharacterLattice.Characterization
 import TauCeti.Algebra.Bialgebra.GroupLike.ScalarTower
+public import Mathlib.RingTheory.TotallySplit
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The character lattice of the Weil restriction of the multiplicative group

@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.KLR.ResolutionIntertwiner.Scalars
 public import TauCeti.RepresentationTheory.KLR.Parameters.Content
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Basic
+import TauCeti.Algebra.Polynomial.Center
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Regular central scalars for cyclotomic induction

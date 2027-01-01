@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Braided.Basic
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.Hexagon
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Hexagon
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.Pentagon
 import TauCeti.LinearAlgebra.Matrix.Kronecker.BlockDiagonal
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The braiding of the F-symbol model

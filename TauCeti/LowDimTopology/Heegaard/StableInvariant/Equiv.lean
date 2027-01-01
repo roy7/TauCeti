@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Algebra.Homology.SquareZero.HomotopyEquiv
 public import TauCeti.Algebra.Module.GradedModule.StableFactor
-public import TauCeti.LinearAlgebra.TensorPower.Basic
+import TauCeti.LinearAlgebra.TensorPower.Basic
 public import TauCeti.LowDimTopology.Heegaard.AddBasepoint.Grading
 public import TauCeti.LowDimTopology.Heegaard.AddBasepoint.Iterate
 public import TauCeti.LowDimTopology.Heegaard.Stabilization.Flavor
+public import Mathlib.LinearAlgebra.PiTensorProduct.Basis
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Stable equivalences of complexes with a point count

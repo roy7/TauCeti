@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Deriv.ContinuousLinearMap
+import TauCeti.Analysis.Calculus.Deriv.ContinuousLinearMap
 public import TauCeti.Geometry.Lie.Exponential.Basic
 import Mathlib.Analysis.ODE.ExistUnique
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 
 /-!
 # Parameter dependence of invariant integral curves

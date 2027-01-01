@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicTopology.Cohomology.Local.ZeroClass
 public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
 import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Disjoint
+import TauCeti.AlgebraicTopology.Cohomology.ProdThomPair.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # The relative Euler class of a section vanishing to order `m`

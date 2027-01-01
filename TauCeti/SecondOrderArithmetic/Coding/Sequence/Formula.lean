@@ -7,6 +7,7 @@ module
 
 public import TauCeti.SecondOrderArithmetic.Coding.Sequence.Basic
 import TauCeti.ModelTheory.Semantics
+import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
 
 /-!
 # Bounded `Σ⁰₀` formulas for coded finite sequences

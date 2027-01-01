@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.LogMajorization
-public import TauCeti.Analysis.InnerProductSpace.SingularValues.Compression
+import TauCeti.Analysis.InnerProductSpace.SingularValues.Compression
 public import TauCeti.LinearAlgebra.Charpoly.EigenvalueModuli
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Weyl's majorant theorem

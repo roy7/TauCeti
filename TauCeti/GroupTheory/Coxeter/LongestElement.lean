@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.Coxeter.Bruhat.Basic
 import Mathlib.Tactic.Group
+import TauCeti.GroupTheory.Coxeter.StrongExchange
 
 /-!
 # The longest element reverses the Bruhat order

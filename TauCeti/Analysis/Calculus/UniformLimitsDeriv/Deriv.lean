@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.UniformLimitsDeriv
+import TauCeti.Analysis.Calculus.UniformLimitsDeriv
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Uniform limits of derivatives of functions of one variable on a convex set

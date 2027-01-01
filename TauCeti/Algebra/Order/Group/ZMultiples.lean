@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Order.Group.Defs
 public import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
 public import Mathlib.Algebra.Order.Group.Unbundled.Abs
-public import TauCeti.Algebra.Order.Monoid.Unbundled.Pow
+import TauCeti.Algebra.Order.Monoid.Unbundled.Pow
 import Mathlib.Algebra.Order.Group.Abs
 import Mathlib.Order.Monotone.Basic
 

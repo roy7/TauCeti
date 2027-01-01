@@ -10,6 +10,7 @@ public import Mathlib.Topology.VectorBundle.Riemannian
 public import Mathlib.Topology.Sets.Compacts
 import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Forms bounded by their coordinate expressions in a finite atlas

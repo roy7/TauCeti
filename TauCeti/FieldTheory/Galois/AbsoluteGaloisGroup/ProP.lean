@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.MaximalProP
+public import Mathlib.FieldTheory.AbsoluteGaloisGroup
 
 /-!
 # The maximal pro-`p` quotient of an absolute Galois group

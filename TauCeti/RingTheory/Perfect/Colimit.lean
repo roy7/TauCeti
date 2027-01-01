@@ -9,7 +9,8 @@ public import Mathlib.FieldTheory.PerfectClosure
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import TauCeti.Algebra.CharP.Frobenius.PowRingHom
 public import TauCeti.Algebra.Colimit.Ring.Iterate
-public import TauCeti.RingTheory.Perfect.IsPRadical.Basic
+import TauCeti.RingTheory.Perfect.IsPRadical.Basic
+public import Mathlib.FieldTheory.IsPerfectClosure
 
 /-!
 # The colimit perfection of a ring in which `p` vanishes

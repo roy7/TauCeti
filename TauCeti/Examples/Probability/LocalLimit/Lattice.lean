@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LocalLimit.Lattice.Basic
-public import TauCeti.Probability.Distributions.Bernoulli.Basic
+import TauCeti.Probability.LocalLimit.Lattice.Basic
+import TauCeti.Probability.Distributions.Bernoulli.Basic
 
 /-!
 # The span hypothesis of the lattice local limit theorem is needed

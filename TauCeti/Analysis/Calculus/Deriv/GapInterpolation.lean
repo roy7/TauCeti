@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Calculus.Deriv.Slope
 public import TauCeti.Topology.MetricSpace.Lipschitz.GapInterpolation
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import TauCeti.Topology.Order.Interval.Gap
+public import Mathlib.Analysis.Normed.Group.AddTorsor
 
 /-!
 # Affine interpolation across gaps of a closed set

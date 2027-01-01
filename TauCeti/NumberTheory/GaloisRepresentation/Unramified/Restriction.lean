@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.Unramified.Basic
-public import TauCeti.NumberTheory.LocalField.WildInertia.Extension
+import TauCeti.NumberTheory.LocalField.WildInertia.Extension
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Operations
+import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Extension
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 
 /-!
 # Restriction of unramified local Galois representations to a finite extension

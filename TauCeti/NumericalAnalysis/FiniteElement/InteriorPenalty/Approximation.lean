@@ -7,12 +7,16 @@ module
 
 public import TauCeti.NumericalAnalysis.FiniteElement.FacetTrace
 public import TauCeti.NumericalAnalysis.FiniteElement.InteriorPenalty.Error
-public import TauCeti.NumericalAnalysis.FiniteElement.SobolevSeminorm
+import TauCeti.NumericalAnalysis.FiniteElement.SobolevSeminorm
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Convex.Combination
 import TauCeti.Analysis.Convex.Measure
 import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.Approximation
 import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.FacetError
+public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Approximation in the augmented interior penalty norm

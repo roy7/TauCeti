@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.PathComponent
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.PathComponent
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.SpectralSequence.FiberHomology
-public import TauCeti.AlgebraicTopology.Singular.Fibration.PathComponent
+import TauCeti.AlgebraicTopology.Singular.Fibration.PathComponent
+public import TauCeti.Topology.PathSpace.Moore.Comparison.Between
+import TauCeti.Algebra.Homology.SpectralSequence.Colimit
 
 /-!
 # The second page of the Serre spectral sequence over a CW base that is not path connected

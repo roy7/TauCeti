@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Degree.Global
-public import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
+import TauCeti.Geometry.Manifold.Degree.Global
+import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
 public import Mathlib.Topology.Homotopy.Basic
 import Mathlib.Topology.Homotopy.Path
 import TauCeti.AlgebraicTopology.Sphere.Zero
@@ -16,6 +16,10 @@ import TauCeti.Geometry.Sphere.Connected
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
 import TauCeti.Topology.Homotopy.Antipodal
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import Mathlib.Topology.ContinuousMap.Algebra
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The hairy ball theorem

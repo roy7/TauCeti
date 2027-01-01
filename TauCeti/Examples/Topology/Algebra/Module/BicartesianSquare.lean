@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.Topology.Algebra.Module.BicartesianSquare
-public import TauCeti.Topology.Algebra.Module.Quotient
+import TauCeti.Topology.Algebra.Module.BicartesianSquare
+import TauCeti.Topology.Algebra.Module.Quotient
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Diagonal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Quotients of two-term presentations: checks

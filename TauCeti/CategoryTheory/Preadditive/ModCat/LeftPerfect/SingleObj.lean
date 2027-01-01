@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
-public import TauCeti.Algebra.Module.ProjectiveCover.ModuleCat
-public import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.DescendingChain
-public import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.TheoremP
+import TauCeti.Algebra.Module.ProjectiveCover.ModuleCat
+import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.DescendingChain
+import TauCeti.CategoryTheory.Preadditive.ModCat.LeftPerfect.TheoremP
 public import TauCeti.RingTheory.Flat.Balanced.Basic
 
 import TauCeti.Algebra.Category.ModuleCat.Equivalence
@@ -16,6 +16,13 @@ import TauCeti.Algebra.Homology.Ext.Equivalence
 import TauCeti.CategoryTheory.ObjectProperty.ColimitsOfShape
 import TauCeti.RingTheory.Flat.Balanced.SingleObj
 import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+public import TauCeti.SetTheory.Cardinal.AlephOne
+public import TauCeti.RingTheory.Jacobson.LeftPerfect
+public import TauCeti.RingTheory.SimpleModule.Socle
+import TauCeti.Algebra.Category.ModuleCat.Subobject
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+public import Mathlib.CategoryTheory.Presentable.Basic
 
 /-!
 # Bass's Theorem P for rings

@@ -20,6 +20,7 @@ import TauCeti.Probability.Distributions.Gaussian.Stein.Bounds
 import TauCeti.Probability.Distributions.Gaussian.Stein.Derivative
 import TauCeti.Probability.Distributions.Gaussian.Stein.SecondDerivative
 import TauCeti.Probability.Moments.Variance
+import Mathlib.Topology.Separation.CompletelyRegular
 
 /-!
 # The Wasserstein distance to the standard normal law through the Stein class

@@ -10,6 +10,8 @@ public import TauCeti.Probability.Distributions.Gaussian.Density
 public import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
 
 import TauCeti.LinearAlgebra.Matrix.Vec
+import TauCeti.MeasureTheory.Measure.WithDensity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Densities of matrix normal laws

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Frobenius.Basic
-public import TauCeti.Algebra.HopfAlgebra.Frobenius
+import TauCeti.Algebra.Category.ModuleCat.Frobenius.Basic
+import TauCeti.Algebra.HopfAlgebra.Frobenius
+public import TauCeti.CategoryTheory.Exact.Frobenius
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.RingTheory.HopfAlgebra.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # All modules over a finite-dimensional Hopf algebra form a Frobenius category (`ModuleCat`)

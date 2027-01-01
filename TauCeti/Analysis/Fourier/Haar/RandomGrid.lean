@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Circle.BinaryExpansion.Haar
+import TauCeti.Dynamics.Circle.BinaryExpansion.Haar
 import Mathlib.Probability.Independence.InfinitePi
 import Mathlib.Algebra.Order.Interval.Set.Group
 import TauCeti.Analysis.Real.OfDigits
+public import Mathlib.Analysis.Real.OfDigits
+public import Mathlib.Probability.ProductMeasure
 
 /-!
 # Random dyadic grids on the line

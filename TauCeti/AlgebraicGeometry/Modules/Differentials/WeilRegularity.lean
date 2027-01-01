@@ -6,9 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Rational
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Place
-public import TauCeti.FieldTheory.FunctionField.Differential.Regular
-public import TauCeti.RingTheory.Kaehler.MapSemilinear
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Place
+import TauCeti.FieldTheory.FunctionField.Differential.Regular
+import TauCeti.RingTheory.Kaehler.MapSemilinear
+import TauCeti.FieldTheory.FunctionField.Differential.Independence
+public import TauCeti.FieldTheory.FunctionField.Differential.Comparison
+public import TauCeti.AlgebraicGeometry.Scheme.Place.Basic
+public import Mathlib.AlgebraicGeometry.OrderOfVanishing.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Stalk
+import TauCeti.RingTheory.LocalRing.Module
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Regular rational differentials and Weil orders on curves

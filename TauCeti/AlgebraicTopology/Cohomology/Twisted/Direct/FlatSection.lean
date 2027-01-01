@@ -7,8 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Triple
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Constant.Relative
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Functoriality
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Functoriality
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Triple
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Pulling cohomology with values in a local system back to ordinary cohomology

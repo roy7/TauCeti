@@ -19,6 +19,9 @@ import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
 import TauCeti.AlgebraicGeometry.SpecialFiber.EffectiveCartier
 import TauCeti.AlgebraicGeometry.SpecialFiber.Subscheme
 import TauCeti.RingTheory.Normal.SmoothGenericFiber
+import TauCeti.AlgebraicGeometry.Scheme.IntegrallyClosed
+import TauCeti.AlgebraicGeometry.Pullback.SpecMap
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 
 /-!
 # Normality over a discrete valuation ring

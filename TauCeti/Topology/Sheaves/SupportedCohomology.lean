@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Topology.Sets.Closeds
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Relative
-public import TauCeti.Topology.Sheaves.Flasque.Basic
+import TauCeti.Topology.Sheaves.Flasque.Basic
 public import TauCeti.Topology.Sheaves.Stalks.Support
 import Mathlib.Algebra.Category.Grp.FilteredColimits
 import TauCeti.LinearAlgebra.Exact
+public import TauCeti.Topology.Sheaves.Cohomology.Instances
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.Topology.Sheaves.Flasque
 
 /-!
 # Sheaf cohomology with closed supports

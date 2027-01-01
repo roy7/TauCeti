@@ -7,7 +7,8 @@ module
 
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Basic
-public import TauCeti.FieldTheory.Galois.CompatibleRoots
+import TauCeti.FieldTheory.Galois.CompatibleRoots
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Galois conjugacy of points of the slope protorus

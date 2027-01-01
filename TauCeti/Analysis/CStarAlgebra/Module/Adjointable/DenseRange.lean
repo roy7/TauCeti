@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Range
+import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Range
 public import TauCeti.Analysis.CStarAlgebra.Module.Unitary
 public import Mathlib.Analysis.Normed.Operator.Extend
+public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Order
 
 /-!
 # The unitary of an adjointable map with dense range

@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Patching.GlueingPair
 public import Mathlib.CategoryTheory.ObjectProperty.EpiMono
 import Mathlib.Algebra.Category.ModuleCat.EpiMono
 import Mathlib.RingTheory.Localization.BaseChange
+import TauCeti.Algebra.Module.LocalizedModule.Kernel
+import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!
 # Glueable modules

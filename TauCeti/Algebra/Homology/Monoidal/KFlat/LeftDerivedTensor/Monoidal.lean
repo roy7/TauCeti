@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Localization.Monoidal.Braided
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Linear
-public import TauCeti.CategoryTheory.Localization.Monoidal.Functor
+import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Linear
+import TauCeti.CategoryTheory.Localization.Monoidal.Functor
 import TauCeti.CategoryTheory.Monoidal.Preadditive.OfAdditive
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Basic
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.Tensor
+public import Mathlib.Algebra.Homology.DerivedCategory.Linear
 
 /-!
 # The symmetric monoidal structure on the derived category

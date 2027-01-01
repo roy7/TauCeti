@@ -5,13 +5,18 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
-public import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
 import TauCeti.AlgebraicTopology.Sphere.Puncture
 import TauCeti.Geometry.Diffeomorphism.OrientationPreserving
 import TauCeti.Geometry.Manifold.Degree.Homological
 import TauCeti.Geometry.Manifold.Orientation.Pullback
 import TauCeti.Geometry.Sphere.Connected
+import TauCeti.Geometry.Diffeomorphism.Sphere
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.Orientation.Sign
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Orientation signs of fixed-point-free sphere diffeomorphisms

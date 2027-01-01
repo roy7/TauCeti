@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
-public import TauCeti.FieldTheory.Galois.Cyclic
-public import TauCeti.FieldTheory.Kummer.Cyclic
-public import TauCeti.RingTheory.LaurentSeries.IntegrallyClosed
+import TauCeti.FieldTheory.Galois.Cyclic
+import TauCeti.FieldTheory.Kummer.Cyclic
+import TauCeti.RingTheory.LaurentSeries.IntegrallyClosed
 public import TauCeti.RingTheory.LaurentSeries.Level.Adjoin
 public import TauCeti.RingTheory.LaurentSeries.Rescale
 public import TauCeti.RingTheory.RootsOfUnity.Basic
 import TauCeti.RingTheory.RootsOfUnity.IntegrallyClosed
+import TauCeti.Data.Rat.NumDenDvd
 
 /-!
 # The Kummer action on ramified Laurent levels

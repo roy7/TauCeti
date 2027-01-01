@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Adjoint
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Adjoint
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Adjoint.WeightSpace
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.RootLine
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.RootDatum
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The nontrivial adjoint weights of the symplectic diagonal torus

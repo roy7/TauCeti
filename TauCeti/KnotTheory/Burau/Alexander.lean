@@ -8,7 +8,7 @@ module
 public import TauCeti.KnotTheory.Alexander
 public import TauCeti.KnotTheory.Burau.Basic
 public import TauCeti.KnotTheory.Markov.Basic
-public import TauCeti.LinearAlgebra.Matrix.CornerMinor
+import TauCeti.LinearAlgebra.Matrix.CornerMinor
 
 /-!
 # The Alexander polynomial of a braid closure, from the Burau representation

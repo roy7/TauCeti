@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.NormalForm
+import TauCeti.Analysis.Calculus.Morse.NormalForm
 public import TauCeti.Analysis.Calculus.Morse.Parametric
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 

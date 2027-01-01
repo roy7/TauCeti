@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Deck
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Regular
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Deck
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Regular
 public import TauCeti.GroupTheory.TriangleGroup.Regular
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Monodromy
+public import TauCeti.Combinatorics.PermutationTriple.Examples
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Classification
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FundamentalGroup
+public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Basic
+import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import TauCeti.GroupTheory.Perm.PermCongr
 
 /-!
 # Regular covers of the thrice-punctured sphere

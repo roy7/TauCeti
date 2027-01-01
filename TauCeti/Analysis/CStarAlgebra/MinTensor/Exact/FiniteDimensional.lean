@@ -11,6 +11,7 @@ import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Nuclear.FiniteDimensi
 import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact.InductiveLimit
 import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact.Nuclear
 import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact.Unitization
+import TauCeti.Algebra.Algebra.Unitization
 
 /-!
 # Finite-dimensional and AF C⋆-algebras are exact

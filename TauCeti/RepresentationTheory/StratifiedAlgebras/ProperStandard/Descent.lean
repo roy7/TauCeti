@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperStandard.Hom
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.End
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Cover
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Descent of morphisms within a stratum

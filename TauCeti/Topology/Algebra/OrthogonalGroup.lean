@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Algebra.UnitaryGroup
 public import Mathlib.Topology.Connected.PathConnected
-public import TauCeti.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.Normed.Group.BallSphere
+import TauCeti.Analysis.InnerProductSpace.PiL2
+import TauCeti.Analysis.Normed.Group.BallSphere
 import Mathlib.LinearAlgebra.Matrix.DotProduct
 import Mathlib.Topology.Order.IntermediateValue
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic

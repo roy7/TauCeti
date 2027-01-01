@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Dynamics.FixedPoints.Defs
-public import TauCeti.Analysis.Complex.Conformal.SchwarzPick.Rigidity
+import TauCeti.Analysis.Complex.Conformal.SchwarzPick.Rigidity
 import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Parametrization
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Fixed points of holomorphic self-maps of the unit disc

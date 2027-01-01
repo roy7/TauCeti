@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Bessel.Group
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The string map up to elements of the Bessel groups

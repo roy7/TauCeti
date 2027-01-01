@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Basic
 
 import TauCeti.Topology.Maps.OpenQuotient
+import TauCeti.Topology.UniformSpace.DiscreteUniformity
 
 /-!
 # Topological finite type over a discrete ring

@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.SmoothEmbedding.Slice
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.Basic
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod.Chart
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal operator of a horizontal slice of a block almost complex structure

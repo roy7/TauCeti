@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.PropertyT.Basic
-public import TauCeti.RepresentationTheory.Continuous.LeftRegular.Foelner
+import TauCeti.RepresentationTheory.Continuous.LeftRegular.Foelner
+public import TauCeti.GroupTheory.Amenable.Foelner
 
 /-!
 # Følner sets obstruct relative property (T) for infinite subgroups

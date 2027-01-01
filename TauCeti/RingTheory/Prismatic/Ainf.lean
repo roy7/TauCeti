@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DeltaRing.WittVector
-public import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
 public import TauCeti.RingTheory.Prismatic.Prism
 import TauCeti.RingTheory.Prismatic.Orientation
 import TauCeti.RingTheory.Prismatic.Perfect
 import TauCeti.RingTheory.WittVector.Complete
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The perfect prism `(A_inf(A), ker θ)` of an integral perfectoid ring

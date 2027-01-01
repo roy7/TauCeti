@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Values
-public import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.RepresentationTheory.CharacterTable.Values
+import TauCeti.FieldTheory.Galois.FixedField
 import Mathlib.NumberTheory.Cyclotomic.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
+public import Mathlib.RepresentationTheory.Character
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.FieldTheory.Galois.Basic
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Fields of character values

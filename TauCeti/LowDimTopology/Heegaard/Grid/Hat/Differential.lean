@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.BlockedRectangle
+import TauCeti.KnotTheory.Grid.BlockedRectangle
 public import TauCeti.KnotTheory.Grid.Chain.Basic
 public import TauCeti.LowDimTopology.Heegaard.Grid.Basic
 import Mathlib.Algebra.BigOperators.Field
@@ -14,6 +14,7 @@ import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
 import TauCeti.KnotTheory.Grid.Differential.Square.Zero
 import TauCeti.KnotTheory.Grid.Rectangle.Swap
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The index-one domains of a grid diagram are its empty rectangles

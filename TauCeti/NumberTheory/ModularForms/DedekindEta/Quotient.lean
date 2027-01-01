@@ -7,8 +7,8 @@ module
 
 public import Mathlib.NumberTheory.ModularForms.OrderAtInfty
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Width
-public import TauCeti.NumberTheory.ModularForms.DedekindEta.Scaled.Transformation
-public import TauCeti.NumberTheory.ModularForms.Order.AtCusp
+import TauCeti.NumberTheory.ModularForms.DedekindEta.Scaled.Transformation
+import TauCeti.NumberTheory.ModularForms.Order.AtCusp
 import TauCeti.Algebra.BigOperators.ZPow
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.Complex.UpperHalfPlane.QExpansion.Order
@@ -17,6 +17,12 @@ import TauCeti.Basic.Complex.Basic
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
 import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+public import TauCeti.NumberTheory.ModularForms.DedekindEta.Transformation
+public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
+import TauCeti.Analysis.Complex.Periodic.Basic
+import TauCeti.Analysis.SpecialFunctions.QPochhammer
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.Analysis.Normed.Ring.Basic
 
 /-!
 # Eta quotients: transformation under `Γ₀(N)` and orders at the cusps

@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Isometry.Quotient
+import TauCeti.Analysis.Complex.UpperHalfPlane.Isometry.Quotient
 import Mathlib.Analysis.Complex.UpperHalfPlane.FixedPoints
 import Mathlib.Topology.Covering.Quotient
 import TauCeti.Topology.Algebra.ConstMulAction.TorsionFree
 import TauCeti.Topology.Covering.Quotient.Lift
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction.Discrete
+public import TauCeti.Topology.MetricSpace.Orbit.Quotient
+public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.ProjGenLinGroup
+public import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+public import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Based lifts of periodic hyperbolic quotient isometries

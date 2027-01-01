@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Szpiro
 public import TauCeti.NumberTheory.AsymptoticFermat
 import TauCeti.AlgebraicGeometry.EllipticCurve.FreyCurve.Abc
+import TauCeti.AlgebraicGeometry.EllipticCurve.FreyCurve.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Szpiro's conjecture for Frey curves, and asymptotic Fermat

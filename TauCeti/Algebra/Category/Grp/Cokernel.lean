@@ -5,10 +5,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.Algebra.Category.Grp.Basic
+import TauCeti.Algebra.Category.Grp.Basic
 public import Mathlib.Algebra.Group.Subgroup.Ker
 public import Mathlib.CategoryTheory.Limits.Shapes.Equalizers
 import Mathlib.Algebra.Category.Grp.EpiMono
+public import Mathlib.Algebra.Category.Grp.Basic
 
 /-!
 # Cokernels of homomorphisms of commutative groups

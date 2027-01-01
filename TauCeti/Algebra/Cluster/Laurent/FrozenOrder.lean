@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.CoefficientSemifield.Order
-public import TauCeti.Algebra.Cluster.YSeed.Geometric
+import TauCeti.Algebra.Cluster.YSeed.Geometric
+public import TauCeti.Algebra.Cluster.YSeed.Points
 
 /-!
 # Frozen orders in geometric cluster patterns

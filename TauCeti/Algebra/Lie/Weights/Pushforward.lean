@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.Weights.FormalCharacter
 public import Mathlib.Basic.Real.Basic
 import Mathlib.Algebra.BigOperators.Field
 import TauCeti.Data.Finsupp.MapDomain
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pushing normalized weight multiplicities along a lattice map

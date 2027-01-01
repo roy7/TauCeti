@@ -11,6 +11,7 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import TauCeti.Data.Finsupp.Nat
 import TauCeti.Data.Finsupp.Weight
+import TauCeti.Data.Finsupp.MapDomain
 
 /-!
 # Admissible sequences

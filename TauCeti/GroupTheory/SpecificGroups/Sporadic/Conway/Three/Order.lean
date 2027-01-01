@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Three.Orbits
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Three.Presentation
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Three.Orbits
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Three.Presentation
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Three.Basic
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Presentation
 
 /-!
 # The order of the third Conway permutation model

@@ -8,6 +8,8 @@ module
 public import TauCeti.KnotTheory.Grid.Grading.Unblocked.Chain
 public import TauCeti.KnotTheory.Grid.SmallGrid.Gradings
 import TauCeti.LinearAlgebra.Basis.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bigrading of `GC⁻` on the `2 × 2` unknot grid diagram

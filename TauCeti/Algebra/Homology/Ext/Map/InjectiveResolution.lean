@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.Map.AcyclicResolution
-public import TauCeti.Algebra.Homology.Ext.InjectiveResolution
+import TauCeti.Algebra.Homology.Ext.Map.AcyclicResolution
+import TauCeti.Algebra.Homology.Ext.InjectiveResolution
+public import Mathlib.CategoryTheory.Abelian.Injective.Ext
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Exact functors and classes of cocycles of injective resolutions

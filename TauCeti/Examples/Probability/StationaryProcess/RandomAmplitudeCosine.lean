@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Probability.StationaryProcess.Periodogram
-public import TauCeti.Probability.StationaryProcess.ExpectedPeriodogram
+import TauCeti.Examples.Probability.StationaryProcess.Periodogram
+import TauCeti.Probability.StationaryProcess.ExpectedPeriodogram
+import TauCeti.Probability.StationaryProcess.SecondOrder
+public import TauCeti.Probability.RandomField.CenteredLp
+public import TauCeti.Probability.StationaryProcess.Periodogram
 
 /-!
 # A cosine with random amplitudes

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.GroupAction.Discrete
+import TauCeti.Topology.Algebra.GroupAction.Discrete
 import TauCeti.Topology.Algebra.Group.LocallyConstant
-public import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+public import Mathlib.Topology.Algebra.OpenSubgroup
+public import Mathlib.Algebra.Ring.Action.Submonoid
 
 /-!
 # Descent of continuous functions to finite quotients

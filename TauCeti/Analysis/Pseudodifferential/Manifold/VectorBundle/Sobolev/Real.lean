@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Eigenspace
+import TauCeti.Analysis.Normed.Operator.Eigenspace
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.Conjugation
 public import TauCeti.Geometry.Symplectic.AlmostComplex
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Involution
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Real Sobolev realizations of real operators and their almost complex structures

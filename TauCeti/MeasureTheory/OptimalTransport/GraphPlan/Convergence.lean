@@ -7,8 +7,8 @@ module
 
 public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 public import Mathlib.MeasureTheory.Measure.Portmanteau
-public import TauCeti.MeasureTheory.Function.Lusin
-public import TauCeti.MeasureTheory.OptimalTransport.GraphPlan.Basic
+import TauCeti.MeasureTheory.Function.Lusin
+import TauCeti.MeasureTheory.OptimalTransport.GraphPlan.Basic
 
 import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 

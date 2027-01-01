@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Derivation.Killing
-public import TauCeti.Algebra.Lie.Derivation.JordanChevalley
+import TauCeti.Algebra.Lie.Derivation.JordanChevalley
 import TauCeti.Algebra.Lie.AdjointAction.Basic
 
 /-!

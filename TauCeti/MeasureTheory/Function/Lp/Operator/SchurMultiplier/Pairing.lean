@@ -11,6 +11,8 @@ import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Trace
 import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Transpose
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.MeasureTheory.Measure.Prod
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The pairing formula, lower semicontinuity and trace duality for Schur multipliers

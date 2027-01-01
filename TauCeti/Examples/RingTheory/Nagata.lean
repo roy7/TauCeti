@@ -14,6 +14,11 @@ import TauCeti.RingTheory.AdicCompletion.Principal
 import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
 import TauCeti.RingTheory.Nagata
 import TauCeti.RingTheory.Nagata.CompleteLocal
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.RingTheory.MvPowerSeries.Ideal.Basic
+import TauCeti.Algebra.Ring.Subgroup
+import TauCeti.RingTheory.GradedAlgebra.DirectSum
 
 /-!
 # Examples of Nagata rings

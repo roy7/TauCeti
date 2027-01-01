@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Statistics.Experiments.Mixture
+import TauCeti.Statistics.Experiments.Mixture
 public import TauCeti.Statistics.Sufficiency.Basic
-public import TauCeti.Statistics.Sufficiency.Mixture
+import TauCeti.Statistics.Sufficiency.Mixture
 
 import Mathlib.Probability.Kernel.CondDistrib
 import TauCeti.MeasureTheory.Measure.Decomposition.RNDeriv
 import TauCeti.Probability.Kernel.Disintegration.Map
+public import TauCeti.Statistics.Experiments.Density
+import TauCeti.MeasureTheory.Measure.WithDensity
 
 /-!
 # The Neyman–Fisher factorization theorem and minimal sufficiency of the likelihood ratio

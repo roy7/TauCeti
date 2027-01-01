@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Perfect
-public import TauCeti.FieldTheory.FunctionField.Place.Filtration
-public import TauCeti.RingTheory.Valuation.Discrete.PowerSubSelf
+import TauCeti.FieldTheory.FunctionField.Place.Filtration
+import TauCeti.RingTheory.Valuation.Discrete.PowerSubSelf
 import TauCeti.Algebra.CharP.LocalRing
+public import TauCeti.FieldTheory.FunctionField.Place.Basic
 
 /-!
 # Reduced Artin–Schreier representatives at a place

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
-public import TauCeti.RingTheory.Derivation.Localization
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.RingTheory.Derivation.Localization
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 
 /-!
 # Relative differentials of an affine scheme

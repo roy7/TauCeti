@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.Action.Quotient.Lift.Sheaf
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.GrpObj
+public import TauCeti.CategoryTheory.Sites.Canonical
 
 /-!
 # The torsor of lifts along the projection to a quotient

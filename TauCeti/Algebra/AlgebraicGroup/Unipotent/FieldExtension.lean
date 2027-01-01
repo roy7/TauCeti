@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Comodule
-public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
-public import TauCeti.Algebra.Coalgebra.Comodule.RestrictScalars
+import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.RestrictScalars
 public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 import TauCeti.Algebra.Coalgebra.Comodule.Fixed.BaseChange
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Unipotence and extension of the base field

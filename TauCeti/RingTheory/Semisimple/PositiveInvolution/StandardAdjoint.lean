@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Analysis.RCLike.Lemmas
 public import Mathlib.LinearAlgebra.Matrix.PosDef
-public import TauCeti.Algebra.Quaternion.Basic
+import TauCeti.Algebra.Quaternion.Basic
 public import TauCeti.Algebra.Star.Rosati
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.Positive
+public import Mathlib.Algebra.Quaternion
 
 /-!
 # Positive Hermitian involutions on matrix algebras are standard

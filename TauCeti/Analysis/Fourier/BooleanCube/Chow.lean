@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.BooleanCube.Plancherel
+import TauCeti.Analysis.Fourier.BooleanCube.Plancherel
+public import TauCeti.Analysis.Fourier.BooleanCube.Walsh
 
 /-!
 # Chow's theorem in degree `k`

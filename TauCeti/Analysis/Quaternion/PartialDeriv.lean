@@ -11,7 +11,7 @@ public import Mathlib.Analysis.Calculus.FDeriv.Linear
 public import Mathlib.Analysis.Normed.Operator.Mul
 public import Mathlib.Analysis.Quaternion
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Algebra.Quaternion.MulMatrix
+import TauCeti.Algebra.Quaternion.MulMatrix
 public import TauCeti.Analysis.Quaternion.Complex.Coords
 import Mathlib.Analysis.Calculus.FDeriv.RestrictScalars
 import TauCeti.Analysis.Calculus.FDeriv.Comp

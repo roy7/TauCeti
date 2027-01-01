@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Derivative.Serre.OrdinaryIterate
-public import TauCeti.NumberTheory.ModularForms.Derivative.NormalizedWronskian
+import TauCeti.NumberTheory.ModularForms.Derivative.NormalizedWronskian
 public import TauCeti.NumberTheory.ModularForms.Derivative.Wronskian
+public import TauCeti.Analysis.Calculus.IteratedDeriv.Wronskian
 
 /-!
 # Normalized initial jets and Serre initial jets

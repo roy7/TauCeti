@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Taylor
-public import TauCeti.RingTheory.PowerSeries.Entire.Division
-public import TauCeti.RingTheory.PowerSeries.Entire.Taylor
+import TauCeti.Algebra.Polynomial.Taylor
+import TauCeti.RingTheory.PowerSeries.Entire.Division
+import TauCeti.RingTheory.PowerSeries.Entire.Taylor
+public import TauCeti.RingTheory.PowerSeries.Taylor
+import TauCeti.RingTheory.PowerSeries.Entire.Eval
+public import TauCeti.RingTheory.PowerSeries.Entire.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Algebra.Polynomial.Div
 
 /-!
 # Good zeros of entire power series

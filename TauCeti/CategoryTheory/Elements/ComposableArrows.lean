@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.ComposableArrows.Basic
+import TauCeti.CategoryTheory.ComposableArrows.Basic
 public import TauCeti.CategoryTheory.FiberedCategory.Elements
+public import Mathlib.CategoryTheory.ComposableArrows.Basic
 
 /-!
 # Strings of composable arrows of the category of elements of a presheaf

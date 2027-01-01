@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Cohomology.Opens.LongExactSequence
 public import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Opens
 import TauCeti.CategoryTheory.Sites.SheafCohomology.CohomologyPresheafSequence.Pullback
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Pullback of the connecting map over an open subset

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.BaseChange
+import TauCeti.LinearAlgebra.SymmetricAlgebra.BaseChange
 public import TauCeti.RepresentationTheory.BaseChange
 import TauCeti.RepresentationTheory.BaseChange.Invariants
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.Reynolds
 import TauCeti.Algebra.TensorProduct.BaseChange
+public import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.BaseChange
+import TauCeti.RepresentationTheory.Invariants
 
 /-!
 # Scalar extension of polynomial invariants

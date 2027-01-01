@@ -23,6 +23,8 @@ import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.NumberTheory.Padics.SerreSigns
 import TauCeti.RingTheory.Valuation.ValuationRing.Basic
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.LinearAlgebra.BilinearForm.Basic
 
 /-!
 # Constituent signs and oddities of a dyadic Jordan splitting

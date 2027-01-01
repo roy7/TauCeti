@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearMap.Gram.Congruence
+import TauCeti.LinearAlgebra.BilinearMap.Gram.Congruence
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Hyperbolic
 public import Mathlib.RingTheory.Artinian.Module
 import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Dual
+import TauCeti.Algebra.Ring.Int.Units
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Gram determinants of signed hermitian spaces

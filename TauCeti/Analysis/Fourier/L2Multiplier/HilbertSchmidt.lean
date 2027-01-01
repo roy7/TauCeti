@@ -18,6 +18,7 @@ import TauCeti.Analysis.InnerProductSpace.Orthonormal.Basic
 import TauCeti.Analysis.Normed.Operator.Compact.HilbertAdjoint
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.MeasureTheory.Function.Lp.Star
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Products of a multiplication operator and a Fourier multiplier on `L²`

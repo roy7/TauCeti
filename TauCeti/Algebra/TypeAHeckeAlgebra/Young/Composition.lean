@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Conjugation
-public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Composition
+import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Conjugation
+import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Composition
+public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Parabolic
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic
+import TauCeti.Combinatorics.Enumerative.Composition
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.RingTheory.TwoSidedIdeal.Operations
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Composition symmetrizers and sorted Young shapes

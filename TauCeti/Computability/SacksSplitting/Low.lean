@@ -9,6 +9,8 @@ public import TauCeti.Computability.SacksSplitting.Basic
 public import TauCeti.Computability.Jump.Low
 import TauCeti.Computability.Approximation.Limit
 import TauCeti.Computability.SingleOracle.Probe
+import TauCeti.Computability.Priority.Agreement.Stabilization
+import TauCeti.Computability.Enumeration.Code
 
 /-!
 # Sacks splitting with low halves

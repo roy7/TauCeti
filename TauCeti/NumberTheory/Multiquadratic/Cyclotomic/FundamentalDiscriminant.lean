@@ -10,6 +10,11 @@ public import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.GaussSum
 public import Mathlib.RingTheory.RootsOfUnity.Complex
 public import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 import TauCeti.FieldTheory.IntermediateField.Rescale
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Factorization
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Construction
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
+import TauCeti.NumberTheory.FundamentalDiscriminant
+import TauCeti.Algebra.Squarefree
 
 /-!
 # A quadratic field lies in the cyclotomic field of its discriminant

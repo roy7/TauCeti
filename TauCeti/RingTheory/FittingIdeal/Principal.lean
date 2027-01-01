@@ -11,7 +11,7 @@ public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
 public import Mathlib.RingTheory.Localization.Finiteness
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
-public import TauCeti.RingTheory.FittingIdeal.BaseChange
+import TauCeti.RingTheory.FittingIdeal.BaseChange
 public import TauCeti.RingTheory.Ideal.AssociatedPrime.WeaklyAssociated
 import Mathlib.RingTheory.Flat.EquationalCriterion
 import Mathlib.RingTheory.Flat.Localization
@@ -29,6 +29,9 @@ import TauCeti.RingTheory.Ideal.RegularPrincipal
 import TauCeti.RingTheory.Spectrum.Prime.Rank.Projective
 import TauCeti.RingTheory.LocalRing.Module
 import TauCeti.RingTheory.Localization.Module
+public import TauCeti.RingTheory.FittingIdeal.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.GroupWithZero.Action.Regular
 
 /-!
 # Modules modulo the annihilator of a principal Fitting ideal

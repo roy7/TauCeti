@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.AssociationScheme.Inequalities
+import TauCeti.Combinatorics.AssociationScheme.Inequalities
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.Symmetric
 import TauCeti.RingTheory.Idempotents.Combination
+public import TauCeti.Combinatorics.AssociationScheme.Eigenmatrices
+public import TauCeti.Combinatorics.AssociationScheme.InnerDistribution
 
 /-!
 # Delsarte designs in association schemes

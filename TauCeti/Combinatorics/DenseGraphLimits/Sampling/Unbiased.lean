@@ -6,14 +6,15 @@ Authors: Codex, Claude
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Finite
-public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Structural
+import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Structural
 public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Finite
-public import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Closeness
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Measure.Restrict
 import Mathlib.Data.Fintype.CardEmbedding
 import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
+import TauCeti.Combinatorics.SimpleGraph.Counting
 
 /-!
 # Unbiased injective homomorphism densities

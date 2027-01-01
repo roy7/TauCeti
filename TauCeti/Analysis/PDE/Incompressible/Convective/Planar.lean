@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.Convective.Basic
-public import TauCeti.Analysis.Sobolev.Ladyzhenskaya.Basic
+import TauCeti.Analysis.PDE.Incompressible.Convective.Basic
+import TauCeti.Analysis.Sobolev.Ladyzhenskaya.Basic
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.Analysis.InnerProductSpace.TwoDim
 import TauCeti.Analysis.Sobolev.Ladyzhenskaya.Embedding
@@ -18,6 +18,10 @@ import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.Duality
 import TauCeti.MeasureTheory.Function.LpSeminorm.OperatorField.Comp
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.IntegrationByParts
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Basic
+import TauCeti.Analysis.Sobolev.WeakDeriv.Bilinear.Holder
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The convective term of a field in `H²` in dimension two

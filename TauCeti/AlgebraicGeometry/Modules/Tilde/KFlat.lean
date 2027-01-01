@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.AB
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Free
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.KFlat
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal
-public import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Free
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.KFlat
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.Resolution
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+import Mathlib.CategoryTheory.Monoidal.Closed.Braided
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-!
 # Free K-flat resolutions on an affine scheme

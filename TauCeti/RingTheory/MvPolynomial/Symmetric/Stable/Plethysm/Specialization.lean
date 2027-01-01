@@ -10,6 +10,11 @@ public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Monomial
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Monomial
 import TauCeti.Algebra.MvPolynomial.Map
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Monomial
+import TauCeti.Algebra.MvPolynomial.Monomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Plethysm of symmetric functions in finite alphabets

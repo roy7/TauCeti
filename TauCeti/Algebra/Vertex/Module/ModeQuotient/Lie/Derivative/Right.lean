@@ -5,9 +5,12 @@ Authors: Fedor K. Popov, jcguu95
 -/
 module
 
-public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Derivative.Left
+import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Derivative.Left
 import TauCeti.RingTheory.Binomial.Finsupp
 import TauCeti.Algebra.Vertex.Truncation
+public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.LoopBracket
+public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Right derivative descent of the mode bracket

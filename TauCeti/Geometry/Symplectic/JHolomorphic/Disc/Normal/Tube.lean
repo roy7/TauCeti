@@ -13,6 +13,9 @@ public import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Normal.Bundle
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Differential
 import TauCeti.Topology.VectorBundle.Radius
+public import Mathlib.Geometry.Manifold.Algebra.Structures
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The tube of pseudoholomorphic normal discs around a curve

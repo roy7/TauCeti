@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Transfer.LivesOver
+import TauCeti.AlgebraicTopology.Singular.Transfer.LivesOver
 public import TauCeti.Geometry.Manifold.Orientation.Cover.FundamentalClass
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
 import TauCeti.AlgebraicTopology.Singular.Fibration.LocalHomology.Twisted
+public import TauCeti.AlgebraicTopology.Singular.Twisted.LivesOver
 
 /-!
 # The twisted fundamental class lives over the fundamental class, and contracts to `1` locally

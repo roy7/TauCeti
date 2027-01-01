@@ -6,11 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
-public import TauCeti.Geometry.Manifold.Complex.Orientation
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Submanifold
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Transverse
-public import TauCeti.Geometry.Manifold.Projectivization.MarkedLine.Evaluation
-public import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.Geometry.Manifold.Complex.Orientation
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Submanifold
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Transverse
+import TauCeti.Geometry.Manifold.Projectivization.MarkedLine.Evaluation
+import TauCeti.LinearAlgebra.Quotient.Prod
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.PointedIncidence
+public import TauCeti.Geometry.Manifold.Instances.Grassmannian
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.FieldTheory.PurelyInseparable.Basic
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The evaluation of the pointed line incidence manifold

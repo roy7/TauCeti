@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Algebra.Ring.QPochhammer.Basic
+import TauCeti.Algebra.Ring.QPochhammer.Basic
 public import TauCeti.Analysis.Analytic.TaylorSeries
 public import TauCeti.RingTheory.QCalculus.FormalProduct
 public import TauCeti.RingTheory.QCalculus.FormalProgression
 import TauCeti.Analysis.Complex.Taylor.Basic
 import TauCeti.Analysis.Complex.Taylor.InfiniteProd
 import TauCeti.Analysis.SpecialFunctions.QPochhammer
+import TauCeti.Analysis.Normed.Ring.Basic
 
 /-!
 # Taylor series of q-Pochhammer products

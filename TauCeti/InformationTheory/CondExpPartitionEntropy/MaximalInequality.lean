@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.CondExpPartitionEntropy
-public import TauCeti.Probability.Martingale.MaximalInequality.Indicator
+import TauCeti.Probability.Martingale.MaximalInequality.Indicator
+public import Mathlib.Probability.Process.Filtration
 
 /-!
 # A maximal inequality for conditional information

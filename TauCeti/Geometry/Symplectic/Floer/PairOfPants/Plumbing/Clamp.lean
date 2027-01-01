@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.ThricePuncturedSphere.Plumbing
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Truncation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Truncation
 import TauCeti.Analysis.Complex.ThricePuncturedSphere.Plumbing.Clamp
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Clamping a map of a plumbed four-punctured sphere to maps of its two pairs of pants

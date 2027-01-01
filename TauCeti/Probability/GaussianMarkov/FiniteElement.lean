@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumericalAnalysis.Galerkin.FiniteElementPrecision
 public import TauCeti.Probability.Malliavin.Isonormal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian laws of finite-element weights

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Frobenius.Relative
 public import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Relative Frobenius of finite locally free commutative group schemes

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
 
 import Mathlib.RingTheory.Polynomial.RationalRoot
 import TauCeti.RingTheory.MvPowerSeries.Convolution
@@ -15,6 +15,7 @@ import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Map
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Rescale
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniqueFactorization
 import TauCeti.Topology.MetricSpace.Ultra.Completion
+public import Mathlib.RingTheory.MvPowerSeries.Restricted
 
 /-!
 # Restricted power series and Tate algebras are integrally closed

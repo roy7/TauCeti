@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.Divisor.JointSmooth
-public import TauCeti.Analysis.PDE.Vortex.FieldSpace
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.UniformDerivativeDecay
+import TauCeti.Analysis.PDE.Vortex.FieldSpace
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.UniformDerivativeDecay
 import Mathlib.Data.Fintype.Order
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Complex.Circle.Basic
@@ -17,6 +17,7 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod
 import TauCeti.Analysis.PDE.Vortex.FramedGauge.CoefficientDecay
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniform bounds for the normalized plane vortices over compact divisor windows

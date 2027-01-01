@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Hermite
+import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Hermite
 import TauCeti.NumberTheory.NumberField.Discriminant.RootDiscr
 import TauCeti.NumberTheory.NumberField.Discriminant.Tower
+public import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Basic
+public import Mathlib.NumberTheory.Chebyshev
+public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
 
 /-!
 # The root discriminant of an extension unramified outside a finite set

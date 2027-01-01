@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Cotangent
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Dimension
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Noetherian
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Regular
-public import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Cotangent
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Dimension
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Noetherian
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Regular
+import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
 import Mathlib.Algebra.Module.SpanRankOperations
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.MaximalIdeal
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
+public import Mathlib.Geometry.Manifold.Sheaf.LocallyRingedSpace
+public import Mathlib.RingTheory.Ideal.Cotangent
+public import Mathlib.RingTheory.Regular.RegularSequence
 
 /-!
 # Coordinate parameters of regular holomorphic local rings

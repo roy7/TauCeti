@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.BaerSum
-public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Scalar
+import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.BaerSum
+import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Scalar
 public import TauCeti.Algebra.Category.ModuleCat.Smooth.Linear
+public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Ext
+public import TauCeti.Algebra.Lie.Derivation.Continuous
 
 /-!
 # Center-linearity of the extension class map

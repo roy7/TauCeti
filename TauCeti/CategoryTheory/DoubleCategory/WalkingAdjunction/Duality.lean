@@ -7,7 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Basic
 public import Mathlib.CategoryTheory.IsoCat
-public import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.Combinatorics.Quiver.Prefunctor
+public import Mathlib.Combinatorics.Quiver.Cast
 
 /-!
 # Cell reversal in the walking adjunction

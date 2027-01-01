@@ -10,6 +10,11 @@ public import TauCeti.FieldTheory.GaloisGroups.Label
 
 import TauCeti.FieldTheory.GaloisGroups.Quintic
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Soundness of the quintic certificate routes

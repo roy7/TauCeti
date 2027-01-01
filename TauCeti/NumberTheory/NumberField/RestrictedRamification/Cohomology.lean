@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Finiteness
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Finiteness
 import Mathlib.FieldTheory.Galois.Profinite
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.BoundedIndex
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 import TauCeti.Topology.Algebra.GroupAction.Discrete
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Finiteness of `H¹(G_{K,S}, M)`

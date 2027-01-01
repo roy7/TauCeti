@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.HookLength.Formula
+import TauCeti.Combinatorics.Young.HookLength.Formula
+public import TauCeti.Combinatorics.Young.StandardTableau.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Tactic.NormNum.Ineq
 
 /-!
 # Bounding the tableau count by deleting the first row

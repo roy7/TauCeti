@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.SchemePoints
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Torus
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.SchemePoints
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Torus
+public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The prime-field F₄ carrier and its named simple roots

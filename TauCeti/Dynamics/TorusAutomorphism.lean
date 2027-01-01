@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Torus
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Torus
 public import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
 public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Zeta
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Zeta
 import Mathlib.Algebra.CharP.Algebra
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.Topology.Instances.AddCircle.Torus
+public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Fixed points of linear automorphisms of a torus

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.RingOpNorm.OpenMapping
+import TauCeti.Analysis.Normed.Operator.RingOpNorm.OpenMapping
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.GeneralizedInverse
 import TauCeti.Topology.Algebra.Module.Complement
+import TauCeti.Topology.MetricSpace.Algebra
+public import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Operators with a generalized inverse between Banach spaces

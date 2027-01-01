@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.SchwartzFunction.Adelic.TestFunction
-public import TauCeti.Geometry.Lie.TestFunction.Adelic.Convolution
+import TauCeti.Geometry.Lie.TestFunction.Adelic.Convolution
 public import TauCeti.RepresentationTheory.Automorphic.Smoothing.Basic
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Group.Prod

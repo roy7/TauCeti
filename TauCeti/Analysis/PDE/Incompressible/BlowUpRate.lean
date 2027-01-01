@@ -11,6 +11,8 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Analysis.PDE.Incompressible.MildSolution.Strong
 import TauCeti.Analysis.PDE.Incompressible.WeakStrongUniqueness
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.RestrictIoo
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Leray's lower bound on the blow-up rate

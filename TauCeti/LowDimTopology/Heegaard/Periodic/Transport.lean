@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.FingerMove.Left
 public import TauCeti.LowDimTopology.Heegaard.Periodic.Lattice
-public import TauCeti.LowDimTopology.Heegaard.Winding
+import TauCeti.LowDimTopology.Heegaard.Winding
 
 /-!
 # Transporting periodic domains along finger moves, and admissibility by winding

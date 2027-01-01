@@ -5,8 +5,10 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.LongExactSequence
+import TauCeti.RepresentationTheory.Homological.GroupHomology.LongExactSequence
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Basic
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Shapiro
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.LongExactSequence
 
 /-!
 # Transfer commutes with the connecting map

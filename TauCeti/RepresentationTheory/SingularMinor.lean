@@ -9,10 +9,10 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.InnerProductSpace.TensorProduct
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
-public import TauCeti.InformationTheory.Coding.CharacterSum
-public import TauCeti.LinearAlgebra.Matrix.Determinant.LeftKernel
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Translate
-public import TauCeti.GroupTheory.PositiveDefinite.GramSum
+import TauCeti.InformationTheory.Coding.CharacterSum
+import TauCeti.LinearAlgebra.Matrix.Determinant.LeftKernel
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Translate
+import TauCeti.GroupTheory.PositiveDefinite.GramSum
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 import Mathlib.NumberTheory.LegendreSymbol.Complex
 

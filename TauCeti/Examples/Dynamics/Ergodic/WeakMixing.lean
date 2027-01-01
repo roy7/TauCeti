@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.AddCircleAdd
-public import TauCeti.Dynamics.Ergodic.IsomorphicModNull
+import TauCeti.Dynamics.Ergodic.AddCircleAdd
+import TauCeti.Dynamics.Ergodic.IsomorphicModNull
 public import TauCeti.Dynamics.Ergodic.WeakMixing.Basic
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 
 /-!
 # Checks for weak mixing of a map

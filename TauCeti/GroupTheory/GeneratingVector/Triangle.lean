@@ -7,8 +7,11 @@ module
 
 public import TauCeti.GroupTheory.GeneratingVector.SurfaceKernel
 public import TauCeti.GroupTheory.TriangleGroup.PermutationRepresentation
-public import TauCeti.Combinatorics.PermutationTriple.GeometryType
+import TauCeti.Combinatorics.PermutationTriple.GeometryType
 import TauCeti.Algebra.Group.Subgroup.Ker
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The triangle case of generating vectors

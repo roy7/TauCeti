@@ -11,6 +11,7 @@ import TauCeti.Analysis.SpecialFunctions.Log.ScaledExp
 import TauCeti.MeasureTheory.Measure.Real
 import TauCeti.MeasureTheory.Measure.Tail
 import TauCeti.Probability.Moments.SubGaussian.LinearForms
+import TauCeti.Probability.Moments.SubGaussian.Basic
 
 /-!
 # Two-sided sub-Gaussian tails

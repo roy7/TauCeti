@@ -30,6 +30,7 @@ import TauCeti.Analysis.Normed.Operator.Bilinear
 import TauCeti.Analysis.PDE.Ellipticity.SymmetricPart
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Topology.MetricSpace.Bounded
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Changes of asymptotically Euclidean coordinates are rigid motions at infinity

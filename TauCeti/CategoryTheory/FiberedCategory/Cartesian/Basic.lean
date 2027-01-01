@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.FiberedCategory.Cartesian
 public import Mathlib.CategoryTheory.FiberedCategory.Cocartesian
 public import TauCeti.CategoryTheory.FiberedCategory.Fiber
-public import TauCeti.CategoryTheory.FiberedCategory.HomLift
+import TauCeti.CategoryTheory.FiberedCategory.HomLift
 
 /-!
 # Basic lemmas on cartesian and cocartesian morphisms

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.Measure
+import TauCeti.Analysis.Fourier.Multiplier.Measure
 public import TauCeti.MeasureTheory.Function.Lp.Convolution.ComplexMeasure
 import TauCeti.Analysis.Fourier.Multiplier.Extension
+import TauCeti.Analysis.Fourier.Multiplier.ScalarL1
+public import TauCeti.Analysis.Fourier.ComplexMeasure.Basic
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Realizing Fourier–Stieltjes multipliers by convolution

@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Polygon.DeltaMove
-public import TauCeti.Geometry.Polygon.Subdivision
+import TauCeti.Geometry.Polygon.Subdivision
 public import TauCeti.KnotTheory.GaussCode.Polygon.Basic
 import TauCeti.Analysis.Convex.Combination
 import TauCeti.LinearAlgebra.AffineSpace.Basis
 import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.LinearAlgebra.AffineSpace.Triangle.Exit
 import TauCeti.Order.Monotone.Basic
+import TauCeti.Algebra.Order.Floor.Ring
+import TauCeti.LinearAlgebra.AffineSpace.AffineMap
+import TauCeti.Logic.Equiv.Fin.Rotate
 
 /-!
 # Δ-moves that do not change the Gauss code

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Content.Basis
+import TauCeti.RepresentationTheory.KLR.Content.Basis
 public import TauCeti.RepresentationTheory.KLR.Content.Restrict.Basic
 public import TauCeti.RepresentationTheory.KLR.PBW
 public import TauCeti.RepresentationTheory.KLR.PolynomialNilCoxeter.Support
-public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Map
+import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Map
+public import TauCeti.RepresentationTheory.KLR.Content.Spanning
+import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Basis
+public import TauCeti.RingTheory.Idempotents.Corner.Grading
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The crossing-associated graded of fixed-content quiver Hecke algebras

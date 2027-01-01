@@ -6,14 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Uniqueness
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Inversions.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Basic
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Basic
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Triangular
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Decomposition
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Positive.Blocks
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Quotient
 import TauCeti.LinearAlgebra.RootSystem.LongestElement
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Borel
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Elementary
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Borel
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The big cell of a Chevalley datum over a field

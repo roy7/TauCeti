@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.AdPairing
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Adjoint
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.AdPairing
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Adjoint
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Exterior
+import TauCeti.Geometry.Manifold.FiberBundle.Submersion
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The invariant pairing of one-forms with values in the adjoint bundle

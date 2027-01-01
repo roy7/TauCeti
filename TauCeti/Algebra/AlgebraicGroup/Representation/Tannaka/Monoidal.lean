@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
+import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ScalarExtension
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarExtension.Monoidal
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarExtension.Monoidal
 import TauCeti.CategoryTheory.EqToHom
 
 /-!

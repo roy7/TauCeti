@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.Garding
-public import TauCeti.Analysis.PDE.Vortex.UniformDerivativeDecay
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Integral
+import TauCeti.Analysis.PDE.Vortex.UniformDerivativeDecay
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Integral
 import TauCeti.Analysis.PDE.Vortex.Gauge.IntegrationByParts
 import TauCeti.Analysis.PDE.Vortex.Gauge.Weitzenbock
+import TauCeti.Analysis.PDE.Vortex.ModulusBound
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exterior coercivity of the plane-vortex operator and its adjoint

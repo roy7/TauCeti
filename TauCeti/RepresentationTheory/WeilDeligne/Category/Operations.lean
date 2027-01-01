@@ -9,6 +9,9 @@ public import Mathlib.CategoryTheory.Equivalence
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
 public import TauCeti.RepresentationTheory.WeilDeligne.Category.Basic
 public import TauCeti.RepresentationTheory.WeilDeligne.Operations
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Direct sums and twists in the category of Weil–Deligne parameters

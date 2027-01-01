@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Normed
-public import TauCeti.RingTheory.Huber.ZeroSequenceOfUnits
-public import TauCeti.Analysis.Normed.Monoid.MulUnit
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.ZeroSequenceOfUnits
+import TauCeti.Analysis.Normed.Monoid.MulUnit
 public import TauCeti.Analysis.Normed.Group.Rounding
-public import TauCeti.Analysis.Normed.Unbundled.SmoothingSeminorm
+import TauCeti.Analysis.Normed.Unbundled.SmoothingSeminorm
 import TauCeti.Analysis.Normed.MulAction
 import TauCeti.Analysis.Normed.Unbundled.RingSeminorm
 import TauCeti.RingTheory.Subsemiring.SpanSingleton
+public import TauCeti.RingTheory.Huber.Basic
+public import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.ZeroSequenceOfUnits
+public import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # Multiplicative pseudo-uniformisers of seminormed rings

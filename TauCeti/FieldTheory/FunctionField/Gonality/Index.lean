@@ -12,6 +12,12 @@ public import TauCeti.FieldTheory.FunctionField.Gonality.Basic
 import TauCeti.FieldTheory.FunctionField.Consequences.Conic
 -- Proof-only: a divisor of degree one makes the constant field exact.
 import TauCeti.FieldTheory.FunctionField.Divisor.ConstantField
+import TauCeti.FieldTheory.FunctionField.Consequences.GenusZero
+import TauCeti.FieldTheory.FunctionField.Consequences.HighDegree
+import TauCeti.FieldTheory.FunctionField.Differential.CanonicalDivisor
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Gonality in genus zero and one

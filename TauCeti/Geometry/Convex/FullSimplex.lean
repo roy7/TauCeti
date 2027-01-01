@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Ball
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Ball
 import Mathlib.Logic.Equiv.Fin.Rotate
 import Mathlib.Analysis.Normed.Affine.AddTorsorBases
-public import TauCeti.Geometry.Convex.ConvexSpace.Topology
+import TauCeti.Geometry.Convex.ConvexSpace.Topology
 public import Mathlib.Analysis.Calculus.AddTorsor.AffineMap
 public import Mathlib.Analysis.Calculus.TangentCone.Real
 public import Mathlib.GroupTheory.Perm.Fin
 import Mathlib.LinearAlgebra.Finsupp.Pi
 import TauCeti.Geometry.Convex.ConvexSpace.Defs
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
+public import TauCeti.Analysis.Convex.CoordinateSimplex
 
 /-!
 # The full-dimensional standard simplex

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Ideal.CompositumArtinMap
+import TauCeti.NumberTheory.NumberField.Ideal.CompositumArtinMap
 public import Mathlib.NumberTheory.Cyclotomic.Gal
 import TauCeti.Examples.NumberTheory.NumberField.RestrictedRamification.CubeRootTwo
 import TauCeti.FieldTheory.Galois.Basic
@@ -19,6 +19,9 @@ import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.NumberTheory.RamificationInertia.Tower
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Basic
 import TauCeti.RingTheory.RootsOfUnity.Basic
+public import TauCeti.RingTheory.FractionalIdeal.RelNorm
+public import TauCeti.NumberTheory.NumberField.Ideal.ArtinMap
+import TauCeti.NumberTheory.NumberField.Frobenius
 
 /-!
 # Check: change of base field for the Artin map from `ℚ(i)` to `ℚ(∛2)` at `3`

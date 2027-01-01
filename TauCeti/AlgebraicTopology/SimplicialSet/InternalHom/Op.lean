@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Closed.Functor
 public import TauCeti.AlgebraicTopology.SimplicialSet.Op
 public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The opposite of a function complex

@@ -30,6 +30,7 @@ import TauCeti.NumberTheory.Padics.NormedAlgebra
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.Topology.Algebra.Ring.Compact
 import TauCeti.Topology.Algebra.Valued.Integer
+import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # p-adic coefficient rings in the algebraic closure of `ℚ_p`
